@@ -102,6 +102,15 @@ def build():
                                                          f"name, so by place: {how}")
             if a:
                 abrahamic[r["qid"]] = a
+    # Deeds or name, "whichever one's more notable" (Emma, 2026-11-27 ~19:5x; "We don't need to be ultra systematic
+    # about it"): wikibase/analysis/emperor_abrahamic_names.tsv names the emperors whose deeds outweigh the meaning of
+    # their temple name. The temple-name key (the tuple's second element, read by the Horus names) is kept.
+    over = Path(__file__).resolve().parent.parent / "wikibase" / "analysis" / "emperor_abrahamic_names.tsv"
+    if over.exists():
+        for r in csv.DictReader(open(over, encoding="utf-8"), delimiter="\t"):
+            if r["qid"] in abrahamic or any(x["qid"] == r["qid"] for x in rows):
+                key = (abrahamic.get(r["qid"]) or (None, ""))[1]
+                abrahamic[r["qid"]] = (r["abrahamic"], key, f"from his deeds: {r['why']}")
     # Horus names: Strong Bull and a second element, as in the New Kingdom (kꜣ-nḫt mrj-mꜣꜥt, "Strong Bull,
     # Beloved of Maat", Ramesses II). The second element comes from the meaning of the ruler's temple name
     # (generated, recorded, or by place); with none, from the qid, so that names vary. A byname still adds its

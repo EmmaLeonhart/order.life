@@ -43,6 +43,12 @@ restored on the pattern of their dynasty and marked as a restoration.
 A baptismal-style name chosen from the saint or prophet whose day or story is nearest the emperor's
 recorded deeds, in the neo-kun'yomi table where the root is there (`neo-kunyomi-names.md`).
 
+**Applied 2026-11-29:** `wikibase/analysis/emperor_abrahamic_names.tsv`, read by `wiki-scripts/monarch_names.py` after
+the temple-name step, gives the emperors whose deeds outweigh their temple name a name from the deeds: Qin Shi Huangdi
+Dhul-Qarnayn (the wall against Gog and Magog), Wen of Sui Saul, Yang of Sui Hezekiah (the Grand Canal), Kublai Khan Cyrus,
+Taizong of Tang David, Wu Zetian Deborah, Xuanzong of Tang Asaph, the Hongwu Emperor Moses, the Yongle Emperor Solomon.
+The rest keep the temple-name name; add a row to change one. Horus names are unchanged (they read the temple key).
+
 ## To apply, once she approves
 
 Typed NAME records in `export_gedcom7.py` (`PHRASE temple name`, `PHRASE Horus name`), and a column on
