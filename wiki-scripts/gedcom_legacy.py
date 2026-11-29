@@ -239,7 +239,8 @@ def one_note(blocks, legacy):
             if tr[k].startswith("2 TRAN ") and tr[k + 1].startswith("3 LANG ") and tr[k + 1] not in trans:
                 trans += tr[k:k + 2]
     word = "number" if len(legacy) == 1 else "numbers"
-    parts.append([f"Gaiad legacy {word}: {', '.join(str(x) for x in legacy)}"])
+    if legacy:   # someone new since the freeze has none (2026-11-28)
+        parts.append([f"Gaiad legacy {word}: {', '.join(str(x) for x in legacy)}"])
     lines = []
     for k, text in enumerate(parts):
         lines += ([""] if k else []) + text
@@ -252,6 +253,13 @@ def one_note(blocks, legacy):
 def apply(lines, register=True):
     """lines: the whole file. Returns (lines, stats)."""
     by_uid, by_id, by_name, top, shared = load_table()
+    # ⛔ THE LEGACY TABLE IS FROZEN (Emma, 2026-11-28: "the legacy numbers probably shouldn't be done, and we should
+    # just be migrating off of the legacy numbers"). Someone new gets a working number above the table, so the
+    # build's links hold, but no row is written and no "Gaiad legacy number" REFN: their identity is their UUID in
+    # authority/individuals.tsv. (A new verse tag had been stamped with a number the table had already given a
+    # split-off person, 90850 Prometheus against Bastian, and each build renumbered the split-off.)
+    register = False
+    frozen_top = top
     head, recs, tail = [], [], []   # recs: [xref, [lines]] for every level-0 record after the header
     for l in lines:
         if l.startswith("0 "):
@@ -303,7 +311,8 @@ def apply(lines, register=True):
             # the build's own number stays as a REFN (language_gedcom.py keys its matched names on it) beside this one
             blocks = blocks_of(body)
             at = max((k for k, b in enumerate(blocks) if b[0].startswith("1 REFN ")), default=len(blocks) - 1) + 1
-            blocks.insert(at, [f"1 REFN {n}", "2 TYPE Gaiad legacy number"])
+            if n <= frozen_top:   # a number from the frozen table; someone new has a working number only
+                blocks.insert(at, [f"1 REFN {n}", "2 TYPE Gaiad legacy number"])
             indis[n] = blocks
         else:
             others.append([first, body])
@@ -398,7 +407,7 @@ def apply(lines, register=True):
     for n in sorted(indis, key=lambda x: pos.get(x, len(pos) + x)):
         blocks = blocks_of(repoint([l for b in indis[n] for l in b]))
         n_joined += sum(b[0].startswith("1 NOTE ") for b in blocks) > 1
-        blocks = one_note(blocks, [n] + sorted(absorbed.get(n, [])))
+        blocks = one_note(blocks, [x for x in [n] + sorted(absorbed.get(n, [])) if x <= frozen_top])
         indi_out += [f"0 @I{n}@ INDI"] + [l for b in blocks for l in b]
 
     if register and new_rows:

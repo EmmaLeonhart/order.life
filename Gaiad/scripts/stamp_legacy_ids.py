@@ -27,6 +27,14 @@ def main():
     rows = [r.split("\t") for r in lines[1:]]
     by_uid = {r[3]: int(r[0]) for r in rows if r[1] == "text" and r[3]}
     top = max(int(r[0]) for r in rows)
+    # ⛔ THE LEGACY TABLE IS FROZEN (Emma, 2026-11-28: "we should just be migrating off of the legacy numbers"). A new
+    # tag still needs an ID, so it takes the next number above BOTH the table and every ID already in the verse (on
+    # 2026-11-25 new tags were stamped 90850-90858, numbers the table had given split-off people on 2026-11-20), and
+    # nothing is written to the table.
+    for n in range(1, 365):
+        f = EPIC / f"chapter_{n:03d}.md"
+        if f.exists():
+            top = max([top] + [int(x) for x in re.findall(r"\{\{c\|(\d+)\|", f.read_text(encoding="utf-8"))])
     new_rows, stamped, files = [], 0, 0
 
     def number(name):
@@ -56,10 +64,8 @@ def main():
         if out != raw:
             f.write_text(out, encoding="utf-8", newline="")
             files += 1
-    if new_rows:
-        with open(TABLE, "a", encoding="utf-8", newline="\n") as fh:
-            fh.write("\n".join(new_rows) + "\n")
-    print(f"{stamped} tags stamped in {files} chapters; {len(new_rows)} names new since the freeze given numbers")
+    print(f"{stamped} tags stamped in {files} chapters; {len(new_rows)} names new since the freeze given IDs "
+          f"(the legacy table is frozen and not written)")
 
 
 if __name__ == "__main__":
