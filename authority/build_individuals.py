@@ -103,8 +103,6 @@ def fin(n):
         seen.add(n); n = _into[n]
     return n
 index = {k: {fin(n) for n in ns} for k, ns in index.items()}
-own = []   # emma-ancestry @S@ records that no legacy row holds: (xref, ids)
-AUTH_NS = uuid.uuid5(uuid.NAMESPACE_URL, "https://order.life/authority/individual/")   # as wiki-scripts/gedcom_legacy.py
 for s, keys in indi.items():
     hits = set().union(*(index.get(k, set()) for k in keys)) if keys else set()
     if len(hits) == 1:
@@ -113,10 +111,8 @@ for s, keys in indi.items():
         report["@S@ on more than one row (left out)"] += 1
         left_out.append(("@S@ shares ids with more than one row", "@" + s + "@", sorted(v for _c, v in keys), sorted(hits, key=int)))
     else:
-        # its @S@ id is a stable identifier of its own (Emma, 2026-11-27: "Emma-ancestry.GED is a stable file that has
-        # stable identifiers in it [...] the individual IDs [...] are stable"): a row of its own, its UUID derived from it
-        report["@S@ with no row of the legacy table: a row of its own"] += 1
-        own.append(("@" + s + "@", keys))
+        report["@S@ sharing no id with any row (left out)"] += 1
+        left_out.append(("@S@ shares no id with any row", "@" + s + "@", sorted(v for _c, v in keys), []))
 
 # ---- ids that sit on more than one row: listed, never merged here ----
 for (col, v), ns in index.items():
@@ -153,13 +149,7 @@ with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
         rec = rows[n]
         w.writerow([uid[n], redirect.get(n, SENTINEL)] + [join(rec[c]) for c in COLUMNS[2:]])
     for r in carried:
-        if r.get("emma_ancestry") and not r.get("gaiad_verse_uid") and r["emma_ancestry"] in {x for x, _k in own}:
-            continue   # an @S@ row of an earlier run: written again below
         w.writerow([r.get(c, "") for c in COLUMNS])
-    for xref, keys in sorted(own, key=lambda t: int(t[0][2:-1])):
-        cols = {c: join(v for cc, v in keys if cc == c) for c in ("wiki_order_life", "familysearch", "geni", "wikidata")}
-        w.writerow([str(uuid.uuid5(AUTH_NS, "emma-ancestry " + xref)), SENTINEL, cols["wiki_order_life"],
-                    cols["familysearch"], cols["geni"], cols["wikidata"], "", "", xref, ""])
 report["rows new since the legacy freeze, kept"] = len(carried)
 print(f"{len(rows)} individuals -> {OUT.relative_to(ROOT)}")
 for k, v in sorted(report.items()): print(f"  {k}: {v}")
