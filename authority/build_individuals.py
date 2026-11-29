@@ -94,6 +94,15 @@ for line in open(ANCESTRY, encoding="utf-8-sig", errors="replace"):
         pending = None
 report = collections.Counter()
 left_out = []   # (case, key, ids, legacy numbers): written to authority/left-out.tsv, never merged here
+# rows merged in gaiad_legacy_merges.tsv are one person: a clash between a row and the row it merges into is not one
+_into = {r["legacy_number"]: r["target"] for r in csv.DictReader(open(MERGES, encoding="utf-8"), delimiter="\t")
+         if r["action"] == "into"}
+def fin(n):
+    seen = set()
+    while n in _into and n not in seen:
+        seen.add(n); n = _into[n]
+    return n
+index = {k: {fin(n) for n in ns} for k, ns in index.items()}
 for s, keys in indi.items():
     hits = set().union(*(index.get(k, set()) for k in keys)) if keys else set()
     if len(hits) == 1:

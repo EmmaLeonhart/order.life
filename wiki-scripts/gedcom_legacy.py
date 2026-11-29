@@ -456,8 +456,11 @@ def apply(lines, register=True):
                 # own), and so do its other-script names, which belong to the merged name
                 if any(l.startswith("3 PHRASE ") for l in b[1:]):
                     continue
-                at = max(k for k, d in enumerate(dst) if d[0].startswith("1 NAME ")) + 1
-                dst.insert(at, [b[0], "2 TYPE AKA"] + [l for l in b[1:] if not l.startswith("2 TYPE")])
+                have = [k for k, d in enumerate(dst) if d[0].startswith("1 NAME ")]
+                if not have:   # a survivor with no name of its own (an unnamed duplicate) takes the merged name as its name
+                    dst.insert(0, b)
+                    continue
+                dst.insert(have[-1] + 1, [b[0], "2 TYPE AKA"] + [l for l in b[1:] if not l.startswith("2 TYPE")])
             elif tag == "NOTE" and b[0].startswith("1 NOTE First named in the Gaiad"):
                 continue   # the survivor's own first naming stands; the stanzas stay as its citations
             elif tag == "SEX":
