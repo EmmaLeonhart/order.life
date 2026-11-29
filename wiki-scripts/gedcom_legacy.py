@@ -250,6 +250,79 @@ def one_note(blocks, legacy):
     return kept[:at] + [note] + kept[at:]
 
 
+AUTHORITY = ANALYSIS.parent.parent / "authority" / "individuals.tsv"
+AUTH_NS = uuid.uuid5(uuid.NAMESPACE_URL, "https://order.life/authority/individual/")
+AUTH_COLUMNS = ["uuid", "redirect", "wiki_order_life", "familysearch", "geni", "wikidata",
+                "gaiad_legacy_number", "gaiad_verse_uid", "emma_ancestry", "other"]
+
+
+class Authority:
+    """authority/individuals.tsv, the identity every record carries (Emma, 2026-11-28: "we should just be migrating off
+    of the legacy numbers"). A record is found by its legacy number (the frozen table), else its verse UID, else an id
+    it shares with exactly one row; someone found by none gets a new row once, keyed by the verse UID and ids it has,
+    so the next build finds it again. A redirected UUID gives way to its target. Someone with no UID and no id has no
+    durable key and gets none."""
+
+    def __init__(self):
+        self.rows, self.new = [], []
+        if AUTHORITY.exists():
+            text = AUTHORITY.read_text(encoding="utf-8").replace("\r", "").split("\n")
+            head = text[0].split("\t")
+            self.rows = [dict(zip(head, l.split("\t"))) for l in text[1:] if l]
+        self.by_uuid = {r["uuid"]: r for r in self.rows}
+        self.by_legacy, self.by_vuid, ids = {}, {}, collections.defaultdict(set)
+        for r in self.rows:
+            for x in filter(None, r.get("gaiad_legacy_number", "").split("|")):
+                self.by_legacy[int(x)] = r["uuid"]
+            for x in filter(None, r.get("gaiad_verse_uid", "").split("|")):
+                self.by_vuid[x] = r["uuid"]
+            for c in ("wiki_order_life", "familysearch", "geni", "wikidata"):
+                for x in filter(None, r.get(c, "").split("|")):
+                    ids[x].add(r["uuid"])
+        self.by_id = {x: next(iter(s)) for x, s in ids.items() if len(s) == 1}
+
+    def final(self, u):
+        seen = set()
+        while u in self.by_uuid and self.by_uuid[u].get("redirect", "-") not in ("-", "") and u not in seen:
+            seen.add(u)
+            u = self.by_uuid[u]["redirect"]
+        return u
+
+    def uuid_for(self, legacy, body):
+        vuid = next((l[6:].strip() for l in body if l.startswith("1 UID ")), "")
+        olq = [a[7:].strip() for a, b in zip(body, body[1:] + [""]) if a.startswith("1 REFN ") and b.strip() == "2 TYPE order.life"]
+        exid = [a[7:].strip() for a in body if a.startswith("1 EXID ")]
+        ids = olq + exid
+        u = (self.by_legacy.get(legacy) if legacy is not None else None) or self.by_vuid.get(vuid) \
+            or next((self.by_id[x] for x in ids if x in self.by_id), None)
+        if u:
+            return self.final(u)
+        if not vuid and not ids:
+            return None
+        kinds = {"wiki_order_life": list(olq), "familysearch": [], "geni": [], "wikidata": [], "other": []}
+        for x in exid:
+            k = ("wikidata" if re.fullmatch(r"Q\d+", x) else "familysearch" if re.fullmatch(r"[0-9A-Z]{4}-[0-9A-Z]{3,4}", x)
+                 else "geni" if re.fullmatch(r"6\d{15,18}", x) else "other")
+            kinds[k].append(x)
+        # derived from the person's own key, so every build, local or CI (which writes nothing back), gives the same one
+        key = vuid or "|".join(sorted(ids))
+        row = {"uuid": str(uuid.uuid5(AUTH_NS, key)), "redirect": "-", "gaiad_legacy_number": "", "gaiad_verse_uid": vuid,
+               "emma_ancestry": "", **{k: "|".join(sorted(set(v))) for k, v in kinds.items()}}
+        self.rows.append(row); self.new.append(row); self.by_uuid[row["uuid"]] = row
+        if vuid:
+            self.by_vuid[vuid] = row["uuid"]
+        for x in ids:
+            self.by_id.setdefault(x, row["uuid"])
+        return row["uuid"]
+
+    def save(self):
+        if not self.new:
+            return
+        with open(AUTHORITY, "a", encoding="utf-8", newline="\n") as fh:
+            for r in self.new:
+                fh.write("\t".join(r.get(c, "") for c in AUTH_COLUMNS) + "\n")
+
+
 def apply(lines, register=True):
     """lines: the whole file. Returns (lines, stats)."""
     by_uid, by_id, by_name, top, shared = load_table()
@@ -260,6 +333,7 @@ def apply(lines, register=True):
     # split-off person, 90850 Prometheus against Bastian, and each build renumbered the split-off.)
     register = False
     frozen_top = top
+    authority = Authority()
     head, recs, tail = [], [], []   # recs: [xref, [lines]] for every level-0 record after the header
     for l in lines:
         if l.startswith("0 "):
@@ -313,11 +387,21 @@ def apply(lines, register=True):
             at = max((k for k, b in enumerate(blocks) if b[0].startswith("1 REFN ")), default=len(blocks) - 1) + 1
             if n <= frozen_top:   # a number from the frozen table; someone new has a working number only
                 blocks.insert(at, [f"1 REFN {n}", "2 TYPE Gaiad legacy number"])
+                at += 1
+            u = authority.uuid_for(n if n <= frozen_top else None, body)
+            if u:
+                blocks.insert(at, [f"1 REFN {u}", "2 TYPE order.life authority UUID"])
             indis[n] = blocks
         else:
             others.append([first, body])
 
     n_split = split_records(indis, others, pos)
+    for n, blocks in indis.items():   # the records the splits made (Danaus, Conrad de Fribourg) take theirs here
+        if not any(b[0].startswith("1 REFN ") and b[1:2] == ["2 TYPE order.life authority UUID"] for b in blocks):
+            u = authority.uuid_for(n if n <= frozen_top else None, [l for b in blocks for l in b])
+            if u:
+                at = max((k for k, b in enumerate(blocks) if b[0].startswith("1 REFN ")), default=len(blocks) - 1) + 1
+                blocks.insert(at, [f"1 REFN {u}", "2 TYPE order.life authority UUID"])
     n_cut = cut_links(indis, others)
 
     # merges and drops
@@ -413,6 +497,7 @@ def apply(lines, register=True):
     if register and new_rows:
         with open(TABLE, "a", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(new_rows) + "\n")
+    authority.save()   # the people new to the authority file, once; their UUIDs are derived, so a build that does not save gives the same
     # the header and sources first, then the people in order of first appearance, then families and the rest
     head_recs, rest_recs, cur = [], [], None
     for l in body_out:

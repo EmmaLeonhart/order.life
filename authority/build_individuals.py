@@ -107,11 +107,14 @@ for (col, v), ns in index.items():
     if len(ns) > 1: report[f"{col} id on more than one row"] += 1
 
 # ---- UUIDs: kept from the existing file, new ones made once ----
-old = {}
+old, carried = {}, []
 if OUT.exists():
     for r in csv.DictReader(open(OUT, encoding="utf-8"), delimiter="\t"):
+        if not r["gaiad_legacy_number"]:
+            carried.append(r)   # someone new since the legacy freeze, added by the gaiad.ged build (2026-11-28): kept
         for n in r["gaiad_legacy_number"].split("|"):
-            old[n] = r["uuid"]
+            if n:
+                old[n] = r["uuid"]
 uid = {n: old.get(n) or str(uuid.uuid4()) for n in rows}
 report["new UUIDs"] = sum(1 for n in rows if n not in old)
 
@@ -127,5 +130,8 @@ with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
     for n in sorted(rows, key=int):
         rec = rows[n]
         w.writerow([uid[n], redirect.get(n, SENTINEL)] + [join(rec[c]) for c in COLUMNS[2:]])
+    for r in carried:
+        w.writerow([r.get(c, "") for c in COLUMNS])
+report["rows new since the legacy freeze, kept"] = len(carried)
 print(f"{len(rows)} individuals -> {OUT.relative_to(ROOT)}")
 for k, v in sorted(report.items()): print(f"  {k}: {v}")
