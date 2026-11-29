@@ -72,6 +72,17 @@ def load_table():
     return by_uid, by_id, by_name, top, shared
 
 
+#: authority UUID -> the record's number in this build, filled by apply() once every record carries its UUID, so the
+#: build-time tables (splits, cuts, merges, bios) can name someone by UUID as well as by legacy number: someone new
+#: since the legacy freeze has no number (Emma, 2026-11-28: "migrating off of the legacy numbers").
+BY_UUID = {}
+
+
+def key(x):
+    x = x.strip()
+    return int(x) if x.isdigit() else BY_UUID.get(x)
+
+
 def load_splits():
     """gaiad_legacy_splits.tsv: one record that is two people, split at every build (the unmerge of order.life's cycle
     policy). Each row moves, from record <legacy_number> to a new record <new_number> named <new_name>: the NAMEs listed,
@@ -83,8 +94,9 @@ def load_splits():
         return []
     rows = [r.split("\t") for r in SPLITS.read_text(encoding="utf-8").split("\n")[1:] if r.strip()]
     lst = lambda s: [x for x in s.split("|") if x]
-    return [dict(n=int(r[0]), m=int(r[1]), name=r[2], names=lst(r[3]), ids=lst(r[4]),
-                 child_of={int(x) for x in lst(r[5])}, spouses={int(x) for x in lst(r[6])}, links=lst(r[7]),
+    return [dict(n=key(r[0]), m=int(r[1]), name=r[2], names=lst(r[3]), ids=lst(r[4]),
+                 child_of={key(x) for x in lst(r[5])} - {None}, spouses={key(x) for x in lst(r[6])} - {None},
+                 links=lst(r[7]),
                  primary_trans=r[8].strip() == "yes", old_primary=r[9].strip())
             for r in rows]
 
@@ -158,7 +170,7 @@ def load_cuts():
     CHIL line, and the child its FAMC to it."""
     if not CUTS.exists():
         return []
-    return [(int(r.split("\t")[0]), int(r.split("\t")[1]))
+    return [(key(r.split("\t")[0]), key(r.split("\t")[1]))
             for r in CUTS.read_text(encoding="utf-8").split("\n")[1:] if r.strip()]
 
 
@@ -185,7 +197,7 @@ def load_merges():
         for r in MERGES.read_text(encoding="utf-8").split("\n")[1:]:
             if r.strip():
                 n, action, target = r.split("\t")[:3]
-                out.append((int(n), action, int(target) if action == "into" else None))
+                out.append((key(n), action, key(target) if action == "into" else None))
     return out
 
 
@@ -395,6 +407,11 @@ def apply(lines, register=True):
         else:
             others.append([first, body])
 
+    BY_UUID.clear()
+    for n, blocks in indis.items():
+        for b in blocks:
+            if b[0].startswith("1 REFN ") and b[1:2] == ["2 TYPE order.life authority UUID"]:
+                BY_UUID[b[0][7:].strip()] = n
     n_split = split_records(indis, others, pos)
     for n, blocks in indis.items():   # the records the splits made (Danaus, Conrad de Fribourg) take theirs here
         if not any(b[0].startswith("1 REFN ") and b[1:2] == ["2 TYPE order.life authority UUID"] for b in blocks):
@@ -454,7 +471,7 @@ def apply(lines, register=True):
             elif tag in ("SOUR", "NOTE", "FAMC", "FAMS", "OBJE"):
                 if b not in dst:
                     dst.append(b)
-    gone = {n for n, a, m in load_merges() if n not in indis}
+    gone = {n for n, a, m in load_merges() if n is not None and n not in indis}
     redirect = {n: final(n) for n in gone if target.get(n) is not None}
     dropped = gone - set(redirect)
 
@@ -486,8 +503,8 @@ def apply(lines, register=True):
         for r in BIOS.read_text(encoding="utf-8").split("\n")[1:]:
             if r.strip():
                 num, bio = r.split("\t", 1)
-                if int(num) in indis:
-                    indis[int(num)].append([f"1 NOTE {bio.strip()}"])
+                if key(num) in indis:
+                    indis[key(num)].append([f"1 NOTE {bio.strip()}"])
     for n in sorted(indis, key=lambda x: pos.get(x, len(pos) + x)):
         blocks = blocks_of(repoint([l for b in indis[n] for l in b]))
         n_joined += sum(b[0].startswith("1 NOTE ") for b in blocks) > 1
