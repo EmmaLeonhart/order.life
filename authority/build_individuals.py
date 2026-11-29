@@ -93,18 +93,27 @@ for line in open(ANCESTRY, encoding="utf-8-sig", errors="replace"):
         if col: indi[cur].add((col, pending))
         pending = None
 report = collections.Counter()
+left_out = []   # (case, key, ids, legacy numbers): written to authority/left-out.tsv, never merged here
 for s, keys in indi.items():
     hits = set().union(*(index.get(k, set()) for k in keys)) if keys else set()
     if len(hits) == 1:
         rows[next(iter(hits))]["emma_ancestry"].add("@" + s + "@"); report["@S@ joined"] += 1
     elif hits:
         report["@S@ on more than one row (left out)"] += 1
+        left_out.append(("@S@ shares ids with more than one row", "@" + s + "@", sorted(v for _c, v in keys), sorted(hits, key=int)))
     else:
         report["@S@ sharing no id with any row (left out)"] += 1
+        left_out.append(("@S@ shares no id with any row", "@" + s + "@", sorted(v for _c, v in keys), []))
 
 # ---- ids that sit on more than one row: listed, never merged here ----
 for (col, v), ns in index.items():
-    if len(ns) > 1: report[f"{col} id on more than one row"] += 1
+    if len(ns) > 1:
+        report[f"{col} id on more than one row"] += 1
+        left_out.append((f"{col} id on more than one row", v, [v], sorted(ns, key=int)))
+with open(OUT.parent / "left-out.tsv", "w", encoding="utf-8", newline="\n") as fh:
+    fh.write("case\tkey\tids\tlegacy_numbers\n")
+    for case, k, ids, ns in sorted(left_out):
+        fh.write(f"{case}\t{k}\t{'|'.join(ids)}\t{'|'.join(ns)}\n")
 
 # ---- UUIDs: kept from the existing file, new ones made once ----
 old, carried = {}, []
