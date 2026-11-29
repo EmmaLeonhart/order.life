@@ -44,6 +44,11 @@ def read(path):
             r = indi[cur]
             if line.startswith("1 NAME ") and not r["name"]:
                 r["name"] = line[7:].replace("/", "").strip()
+                r["_in_first_name"] = True
+            elif line.startswith("1 "):
+                r["_in_first_name"] = False
+            if line.startswith("2 GIVN ") and r.get("_in_first_name") and not r.get("givn"):
+                r["givn"] = line[7:].strip()
             elif line.startswith("1 FAMC "):
                 r["famc"].append(line[7:].strip())
             elif line.startswith("1 SEX "):
@@ -179,6 +184,31 @@ def main():
                 report["people with a designated line"] += 1
             elif x != aster:
                 report["people with no line to Aster"] += 1
+    # Stacked forms: the person's given name, then each step of the designated line as "son of" / "daughter of" the
+    # next one up, the whole way (Emma, 2026-11-27: "they go to Aster via the designated line"; "that's why the stacked
+    # form isn't a default form of their name"). Neutral wording, because a designated line runs through mothers as
+    # well as fathers (the session's call, 2026-11-29; the Welsh and Arabic forms stay in export_gedcom7.py).
+    def given(x):
+        r = indi[x]
+        g = r.get("givn") or r["name"].split(" ")[0] if r["name"] else ""
+        return g if g and g.upper() not in ("NN", "N.N.") else "NN"
+
+    # gzipped: the full forms are about 115 MB, over GitHub's 100 MB limit, and about 5.5 MB compressed
+    import gzip
+    stacked_out = ROOT / "wikibase" / "analysis" / "stacked_patronymics.tsv.gz"
+    with gzip.open(stacked_out, "wt", encoding="utf-8", newline="\n", compresslevel=9) as fh:
+        fh.write("person_uuid\tname\tgenerations\tstacked_form\n")
+        for x, r in indi.items():
+            if x not in chosen:
+                continue
+            parts, cur, seen = [given(x)], x, set()
+            while cur in chosen and cur not in seen:
+                seen.add(cur)
+                word = "daughter of" if indi[cur]["sex"] == "F" else "son of"
+                cur = chosen[cur][0]
+                parts.append(f"{word} {given(cur)}")
+            fh.write(f"{r['uuid']}\t{r['name']}\t{len(parts) - 1}\t{', '.join(parts)}\n")
+    print(f"-> {stacked_out.relative_to(ROOT)}")
     print(f"-> {OUT.relative_to(ROOT)}")
     for k, v in sorted(report.items()):
         print(f"  {k}: {v}")
