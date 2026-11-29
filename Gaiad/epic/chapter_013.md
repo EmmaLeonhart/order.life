@@ -15,7 +15,7 @@ Her fate was sealed, her path forever turned.
 A world of heat and clouds that choke within,
 Her beauty veiled by sulfur skies that burned.
 
-Then {{c|96|Earth}}, fair {{c|90852|Tsuchi}}, tells her vibrant tale,
+Then {{c|96|Earth}}, fair {{c|90931|Tsuchi}}, tells her vibrant tale,
 From seas arose the life that graced her face.
 With mountains high and skies where clouds set sail,
 A cradle formed for life's enduring race.

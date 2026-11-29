@@ -517,7 +517,13 @@ def text_uids():
     if not LEGACY.exists():
         return {}
     rows = [r.split("\t") for r in LEGACY.read_text(encoding="utf-8").split("\n")[1:] if r]
+    # the rows the build registered for a person by name (split-offs and the like: refn is not their own number), whose
+    # UID is the UID of that name; a tag row (refn = its number) is keyed by its tag, never by name (2026-11-28)
+    NAME_ROW_UIDS.update(r[3] for r in rows if len(r) > 4 and r[1] == "text" and r[3] and r[4] != r[0])
     return {r[0]: r[3] for r in rows if len(r) > 3 and r[1] == "text" and r[3]}
+
+
+NAME_ROW_UIDS = set()
 
 
 def appearances():
@@ -1421,7 +1427,11 @@ def build(out_path):
             add(f"1 SEX {sex}")
         add(f"1 REFN {n}")
         add("2 TYPE Gaiad individual number")
-        add(f"1 UID {uid_of.get(key) or uuid.uuid5(NS, name)}")
+        # a numbered tag the frozen legacy table does not hold takes its name's UID only where a person row of the table
+        # is keyed by that name (Bastian, tag 4775, row 90850); otherwise a UID of its tag and name, as a split-off
+        # person has: by name alone, the ch 16 Prometheus (tag 90923) took the Titan's UID (tag row 2001) (2026-11-28)
+        by_name = str(uuid.uuid5(NS, name))
+        add(f"1 UID {uid_of.get(key) or (by_name if not key.isdigit() or by_name in NAME_ROW_UIDS else uuid.uuid5(NS, key + '#' + name))}")
         if where:
             ch, st = where
             cites = cited.get(key) or [(ch, st, "")]

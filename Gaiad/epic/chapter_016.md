@@ -61,7 +61,7 @@ And {{c|220|Barberton}}, where life first stirred and dreamed,
 The temples' influence had just begun.
 
 From {{c|208|Arka}} sprang a lineage of might:
-{{c|221|Dipana}}, {{c|222|Yuri}}, {{c|90850|Prometheus}} rose;
+{{c|221|Dipana}}, {{c|222|Yuri}}, {{c|90923|Prometheus}} rose;
 Their daughters ventured forth into the light,
 To every corner where the wind now blows.
 
@@ -78,10 +78,10 @@ Won {{c|231|Salta}}, the {{c|61|sun}}, {{c|232|Carotenus}}' throne.
 Deep purple hues she harnessed from the sun,
 With {{c|232|Carotenus}}' colors intertwined;
 In salty realms, her daughters dwelt as one;
-{{c|90850|Prometheus}}' offspring spread unconfined.
+{{c|90923|Prometheus}}' offspring spread unconfined.
 
-Two children bore {{c|90850|Prometheus}}, the old:
-{{c|233|Asgarda}}, and {{c|90851|Thermeus}} of the heat,
+Two children bore {{c|90923|Prometheus}}, the old:
+{{c|233|Asgarda}}, and {{c|90930|Thermeus}} of the heat,
 Who dwelt where boiling springs their vapours rolled,
 In vents and pools where fire and water meet.
 

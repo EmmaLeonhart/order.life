@@ -824,7 +824,7 @@ Her fate was sealed, her path forever turned.
 A world of heat and clouds that choke within,
 Her beauty veiled by sulfur skies that burned.
 
-Then {{c|96|Earth}}, fair {{c|90852|Tsuchi}}, tells her vibrant tale,
+Then {{c|96|Earth}}, fair {{c|90931|Tsuchi}}, tells her vibrant tale,
 From seas arose the life that graced her face.
 With mountains high and skies where clouds set sail,
 A cradle formed for life's enduring race.
@@ -1198,7 +1198,7 @@ Their journey, driven by celestial birth,
 In hope its fertile lands would see them through.
 
 As they approached, a harbinger of doom,
-Great {{c|90853|Theia}}, like the thunder, pierced the sky,
+Great {{c|90924|Theia}}, like the thunder, pierced the sky,
 A cruel twist of fate, the planet's tomb,
 And shattered {{c|96|Earth}}, a million shards to fly.
 
@@ -1409,7 +1409,7 @@ And {{c|220|Barberton}}, where life first stirred and dreamed,
 The temples' influence had just begun.
 
 From {{c|208|Arka}} sprang a lineage of might:
-{{c|221|Dipana}}, {{c|222|Yuri}}, {{c|90850|Prometheus}} rose;
+{{c|221|Dipana}}, {{c|222|Yuri}}, {{c|90923|Prometheus}} rose;
 Their daughters ventured forth into the light,
 To every corner where the wind now blows.
 
@@ -1426,10 +1426,10 @@ Won {{c|231|Salta}}, the {{c|61|sun}}, {{c|232|Carotenus}}' throne.
 Deep purple hues she harnessed from the sun,
 With {{c|232|Carotenus}}' colors intertwined;
 In salty realms, her daughters dwelt as one;
-{{c|90850|Prometheus}}' offspring spread unconfined.
+{{c|90923|Prometheus}}' offspring spread unconfined.
 
-Two children bore {{c|90850|Prometheus}}, the old:
-{{c|233|Asgarda}}, and {{c|90851|Thermeus}} of the heat,
+Two children bore {{c|90923|Prometheus}}, the old:
+{{c|233|Asgarda}}, and {{c|90930|Thermeus}} of the heat,
 Who dwelt where boiling springs their vapours rolled,
 In vents and pools where fire and water meet.
 
@@ -1650,11 +1650,11 @@ Yet in the depths, new stories would unfold,
 As life found ways to heal beyond despair.
 
 From {{c|64|Nemla}}'s line, the Virosol, there came
-Bold {{c|90854|Gaius Virus}}, born of {{c|100|Gaia}}'s earth;
-His son was {{c|90855|Variðnos}}, of double frame;
-Then {{c|90856|Bamphor}} gave {{c|90857|Nucleocytos}} birth.
+Bold {{c|90925|Gaius Virus}}, born of {{c|100|Gaia}}'s earth;
+His son was {{c|90926|Variðnos}}, of double frame;
+Then {{c|90927|Bamphor}} gave {{c|90928|Nucleocytos}} birth.
 
-{{c|90857|Nucleocytos}} fathered {{c|283|Poxus}}, bold,
+{{c|90928|Nucleocytos}} fathered {{c|283|Poxus}}, bold,
 Who wed {{c|234|Heimdalla}}, watchful, fair and true,
 Called {{c|284|Mardöll}} too, of the archaean fold;
 And from their love two gifted children grew.
@@ -1665,11 +1665,11 @@ Then fair {{c|286|Cellina}}, his own sister, grew,
 Archaea of the noble, ancient vine.
 
 Then {{c|285|Feca}} wed {{c|286|Cellina}}, sister, bride;
-Their son was {{c|90858|Leca}}, gifted, rare and strong,
+Their son was {{c|90929|Leca}}, gifted, rare and strong,
 Their daughter fair {{c|287|Nuclella}} at his side,
 Who'd share with him the life where both belong.
 
-So {{c|90858|Leca}} wed {{c|287|Nuclella}}, as was fate,
+So {{c|90929|Leca}} wed {{c|287|Nuclella}}, as was fate,
 His sister, of the membrane's living wall;
 Together they would not procrastinate,
 But answer evolution's sacred call.

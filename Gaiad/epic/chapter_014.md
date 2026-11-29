@@ -326,7 +326,7 @@ Their journey, driven by celestial birth,
 In hope its fertile lands would see them through.
 
 As they approached, a harbinger of doom,
-Great {{c|90853|Theia}}, like the thunder, pierced the sky,
+Great {{c|90924|Theia}}, like the thunder, pierced the sky,
 A cruel twist of fate, the planet's tomb,
 And shattered {{c|96|Earth}}, a million shards to fly.
 

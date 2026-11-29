@@ -6,11 +6,11 @@ Yet in the depths, new stories would unfold,
 As life found ways to heal beyond despair.
 
 From {{c|64|Nemla}}'s line, the Virosol, there came
-Bold {{c|90854|Gaius Virus}}, born of {{c|100|Gaia}}'s earth;
-His son was {{c|90855|Variðnos}}, of double frame;
-Then {{c|90856|Bamphor}} gave {{c|90857|Nucleocytos}} birth.
+Bold {{c|90925|Gaius Virus}}, born of {{c|100|Gaia}}'s earth;
+His son was {{c|90926|Variðnos}}, of double frame;
+Then {{c|90927|Bamphor}} gave {{c|90928|Nucleocytos}} birth.
 
-{{c|90857|Nucleocytos}} fathered {{c|283|Poxus}}, bold,
+{{c|90928|Nucleocytos}} fathered {{c|283|Poxus}}, bold,
 Who wed {{c|234|Heimdalla}}, watchful, fair and true,
 Called {{c|284|Mardöll}} too, of the archaean fold;
 And from their love two gifted children grew.
@@ -21,11 +21,11 @@ Then fair {{c|286|Cellina}}, his own sister, grew,
 Archaea of the noble, ancient vine.
 
 Then {{c|285|Feca}} wed {{c|286|Cellina}}, sister, bride;
-Their son was {{c|90858|Leca}}, gifted, rare and strong,
+Their son was {{c|90929|Leca}}, gifted, rare and strong,
 Their daughter fair {{c|287|Nuclella}} at his side,
 Who'd share with him the life where both belong.
 
-So {{c|90858|Leca}} wed {{c|287|Nuclella}}, as was fate,
+So {{c|90929|Leca}} wed {{c|287|Nuclella}}, as was fate,
 His sister, of the membrane's living wall;
 Together they would not procrastinate,
 But answer evolution's sacred call.
