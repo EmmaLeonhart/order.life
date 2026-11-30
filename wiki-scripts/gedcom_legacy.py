@@ -265,7 +265,7 @@ def one_note(blocks, legacy):
 AUTHORITY = ANALYSIS.parent.parent / "authority" / "individuals.tsv"
 AUTH_NS = uuid.uuid5(uuid.NAMESPACE_URL, "https://order.life/authority/individual/")
 AUTH_COLUMNS = ["uuid", "redirect", "wiki_order_life", "familysearch", "geni", "wikidata",
-                "gaiad_legacy_number", "gaiad_verse_uid", "emma_ancestry", "other"]
+                "gaiad_legacy_number", "gaiad_verse_uid", "emma_ancestry", "old_wikibase", "other"]
 
 
 class Authority:
@@ -288,9 +288,10 @@ class Authority:
                 self.by_legacy[int(x)] = r["uuid"]
             for x in filter(None, r.get("gaiad_verse_uid", "").split("|")):
                 self.by_vuid[x] = r["uuid"]
-            for c in ("wiki_order_life", "familysearch", "geni", "wikidata"):
+            # never the old Wikibase's Qs (old_wikibase): "never joined on" (Emma, 2026-11-29); Wikidata as stored, wd:Qn
+            for c in ("familysearch", "geni", "wikidata"):
                 for x in filter(None, r.get(c, "").split("|")):
-                    ids[x].add(r["uuid"])
+                    ids[x[3:] if x.startswith("wd:") else x].add(r["uuid"])
         self.by_id = {x: next(iter(s)) for x, s in ids.items() if len(s) == 1}
 
     def final(self, u):
@@ -304,18 +305,18 @@ class Authority:
         vuid = next((l[6:].strip() for l in body if l.startswith("1 UID ")), "")
         olq = [a[7:].strip() for a, b in zip(body, body[1:] + [""]) if a.startswith("1 REFN ") and b.strip() == "2 TYPE order.life"]
         exid = [a[7:].strip() for a in body if a.startswith("1 EXID ")]
-        ids = olq + exid
+        ids = exid   # the old-Wikibase REFN Qs (olq) are kept on a new row as old:Qn and never looked up (2026-11-30)
         u = (self.by_legacy.get(legacy) if legacy is not None else None) or self.by_vuid.get(vuid) \
             or next((self.by_id[x] for x in ids if x in self.by_id), None)
         if u:
             return self.final(u)
         if not vuid and not ids:
             return None
-        kinds = {"wiki_order_life": list(olq), "familysearch": [], "geni": [], "wikidata": [], "other": []}
+        kinds = {"old_wikibase": ["old:" + q for q in olq], "familysearch": [], "geni": [], "wikidata": [], "other": []}
         for x in exid:
             k = ("wikidata" if re.fullmatch(r"Q\d+", x) else "familysearch" if re.fullmatch(r"[0-9A-Z]{4}-[0-9A-Z]{3,4}", x)
                  else "geni" if re.fullmatch(r"6\d{15,18}", x) else "other")
-            kinds[k].append(x)
+            kinds[k].append("wd:" + x if k == "wikidata" else x)
         # derived from the person's own key, so every build, local or CI (which writes nothing back), gives the same one
         key = vuid or "|".join(sorted(ids))
         row = {"uuid": str(uuid.uuid5(AUTH_NS, key)), "redirect": "-", "gaiad_legacy_number": "", "gaiad_verse_uid": vuid,

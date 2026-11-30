@@ -3,7 +3,7 @@ Does authority/individuals.tsv identify people the same way the gaiad.ged build 
 test to make sure that everything is all entity resolved in the same way first before we fully commit to this".)
 
 For every INDI of a built gaiad.ged: the authority UUID the build wrote on it (found by legacy number or verse UID)
-against the row each of its ids (wiki.order.life Q, FamilySearch, Geni, Wikidata) points to in individuals.tsv, where
+against the row each of its ids (FamilySearch, Geni, Wikidata; never an old-Wikibase Q) points to in individuals.tsv, where
 that id is on one row only, redirects followed. A disagreement means the two resolve that person differently.
 
     python authority/check_resolution.py <built gaiad.ged>
@@ -30,9 +30,11 @@ def final(u):
 
 ids = collections.defaultdict(set)
 for r in rows:
+    # the ids that identify: FamilySearch, Geni, Wikidata (stored wd:Qn). Never the old Wikibase's Qs (old_wikibase):
+    # "never joined on" (Emma, 2026-11-29); in: numbers of the new wiki are checked once that column is filled.
     for c in ("wiki_order_life", "familysearch", "geni", "wikidata"):
-        for x in filter(None, r[c].split("|")):
-            ids[x].add(final(r["uuid"]))
+        for x in filter(None, r.get(c, "").split("|")):
+            ids[x[3:] if x.startswith("wd:") else x].add(final(r["uuid"]))
 
 recs, cur = [], None
 for line in open(sys.argv[1], encoding="utf-8"):
@@ -52,7 +54,6 @@ for r in recs:
         continue
     u = final(mine[0])
     keys = [a[7:].strip() for a in r if a.startswith("1 EXID ")]
-    keys += [a[7:].strip() for a, b in zip(r, r[1:] + [""]) if a.startswith("1 REFN ") and b.strip() == "2 TYPE order.life"]
     agree = disagree = 0
     for k in keys:
         s = ids.get(k)
