@@ -32,7 +32,7 @@ Freed the {{p|Ionian}} {{p|Greeks}}; still alive,
 
 At {{p|Issus}}, fled, and left his wife and girls
 Behind; and {{c|1982|Alexander}} kept them well;
-{{c|2287|Darius}} offered land, and gold, and pearls,
+{{c|2294|Darius}} offered land, and gold, and pearls,
 And a daughter; {{c|2412|Parmenion}} said: I'd sell,
 
 If I were {{c|1982|Alexander}}. So would I,
@@ -53,15 +53,15 @@ He founded {{p|Alexandria}}, the one
 The greatest of the cities of his name,
 Where sea and {{p|Nile}} and {{p|Red Sea}} trade would meet.
 And east, at {{p|Gaugamela}}, there he came
-Against {{c|2287|Darius}}, many times his fleet
+Against {{c|2294|Darius}}, many times his fleet
 
-Of men, and beat him; and {{c|2287|Darius}} fled;
+Of men, and beat him; and {{c|2294|Darius}} fled;
 And {{p|Babylon}} and {{p|Susa}} opened wide,
 And then {{p|Persepolis}}, where, as he said,
 For {{p|Athens}}' burning, or for {{p|Persia}}'s pride,
 
 He let the palace burn. And {{c|2414|Bessus}}, then,
-The satrap, slew {{c|2287|Darius}}, and was king;
+The satrap, slew {{c|2294|Darius}}, and was king;
 And {{c|1982|Alexander}} caught him, killed him; when
 He'd done it, he was heir, not foreign thing,
 
