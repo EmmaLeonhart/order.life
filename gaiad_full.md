@@ -2895,7 +2895,7 @@ From fair {{c|402|Corona}}'s happy marriage came
 While {{c|401|Mebarasi}} claimed his share of fame
 Through {{c|405|Loricus the Strong}}'s enduring might.
 
-Now {{c|351|Diana}} wed {{c|406|Loricus}} the true,
+Now {{c|404|Diana}} wed {{c|405|Loricus}} the true,
 And from their love together there was born
 A nation blessed with silicon's bright hue,
 That would rise up to greet each coming morn.
