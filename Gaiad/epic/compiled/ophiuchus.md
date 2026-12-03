@@ -5236,7 +5236,7 @@ From his wheelchair. May eighth: white smoke; and wide,
 {{c|4764|Robert Francis Prevost}} was then chosen,
 Of {{p|Chicago}}, {{p|Peru}}; first from the States;
 {{c|4765|Leo}}, the fourteenth, name he had chosen;
-The tenth: named for {{c|3685|Leo}}, who, in the straits
+The tenth: named for {{c|90937|Leo}}, who, in the straits
 
 Of the industrial age, answered; now
 His church must answer the machines that think:
