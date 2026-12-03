@@ -3123,7 +3123,7 @@ Kept by the mothers of the clan, the same.
 # Chapter 248: The Sun Reborn
 
 The name returned like thunder from the tomb:
-Two hundred years since {{c|3606|Tupac Amaru}},
+Two hundred years since {{c|90935|Tupac Amaru}},
 The last {{c|3403|Inca}}, was strangled in the room
 Of captive stone in {{p|Cuzco}}, since the new
 
