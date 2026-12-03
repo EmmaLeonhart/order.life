@@ -2059,7 +2059,7 @@ Through canyon depths where only eagles roam
 His children swim from night until the day.
 
 But {{c|1648|Euple}} climbed to heights where thin air flows
-And begat {{c|1052|Pulmon}} and great {{c|1650|Acox}} there,
+And begat {{c|90932|Pulmon}} and great {{c|1650|Acox}} there,
 Among the peaks where neither ocean goes
 They learned to thrive in the rarefied air.
 
