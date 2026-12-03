@@ -2556,7 +2556,7 @@ And used the net for faith; its flag, its art.
 {{c|4658|Eric Garner}}, in {{p|Staten Island}}: one
 Held in a chokehold, for cigarettes, said
 Eleven times, I can't breathe; and was done;
-August ninth, {{p|Ferguson}}: {{c|4557|Michael Brown}}, dead,
+August ninth, {{p|Ferguson}}: {{c|90936|Michael Brown}}, dead,
 
 Unarmed, eighteen, my age; four hours, the street,
 His body lay; the town rose; armored cars;
