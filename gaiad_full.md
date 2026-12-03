@@ -13794,7 +13794,7 @@ This gift of nurturing, or come to bring
 The bond that motherhood would come to share
 To every child and every living thing.
 
-Now the sons of {{c|726|Arthur}} ({{c|1401|The Younger}}), men,
+Now the sons of {{c|1397|Arthur}} (The Younger), men,
 Became renowned and known both far and wide,
 Of greatness past all knowing and all ken,
 As those who would be leaders and the guide
