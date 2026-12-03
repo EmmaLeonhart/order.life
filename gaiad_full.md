@@ -33125,7 +33125,7 @@ No {{c|2837|Frank}} would have the crown they'd seized by might.
 
 {{p|Byzantium}} itself was shaken: then
 {{c|2839|Iconoclasm}} rose, seven-twenties,
-When {{c|2834|Leo III}}, emperor, bade men
+When {{c|90934|Leo III}}, emperor, bade men
 Break holy icons, for all their plenties.
 
 The fight was over who would hold the face:
