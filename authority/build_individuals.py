@@ -35,6 +35,11 @@ LEGACY = ROOT / "wikibase" / "analysis" / "gaiad_legacy_numbers.tsv"
 MERGES = ROOT / "wikibase" / "analysis" / "gaiad_legacy_merges.tsv"
 ANCESTRY = ROOT / "Gaiad" / "ancestry" / "emma-ancestry.ged"
 OUT = Path(__file__).resolve().parent / "individuals.tsv"
+# The new wiki's items (Emma, 2026-12-03, the first queue item in inochi-no-michikyo: "mass import with the IDs";
+# "anything unresolved gets a placeholder"): wiki-order-life-items.tsv, written by that repo's
+# scripts/wiki_items_authority.py from the forensic reconstruction of how each item was made, gives each in:Q its row:
+# a legacy number (= verse tag), a verse UID (a tag newer than the legacy freeze), or a placeholder row of its own.
+ITEMS = Path(__file__).resolve().parent / "wiki-order-life-items.tsv"
 SENTINEL = "-"
 # ⛔ NAMESPACED QIDs AND NO OLD WIKIBASE AS IDENTITY (Emma, 2026-11-29, the rework item in inochi-no-michikyo's queue):
 # "wd:Q1 = Wikidata, in:Q1 = the new wiki.order.life, old:Q1 = the old Wikibase"; the old Wikibase's QIDs are "literally
@@ -176,6 +181,21 @@ with open(OUT.parent / "left-out.tsv", "w", encoding="utf-8", newline="\n") as f
     for case, k, ids, ns in sorted(left_out):
         fh.write(f"{case}\t{k}\t{'|'.join(ids)}\t{'|'.join(ns)}\n")
 
+# ---- the new wiki's items: in:Q on the row each was made from (wiki-order-life-items.tsv) ----
+in_by_verse, placeholders = collections.defaultdict(set), {}
+if ITEMS.exists():
+    for r in csv.DictReader(open(ITEMS, encoding="utf-8"), delimiter="\t"):
+        v = "in:" + r["q"]
+        if r["key_kind"] == "legacy":
+            if r["key"] in rows:
+                rows[r["key"]]["wiki_order_life"].add(v); report["in:Q on its legacy row"] += 1
+            else:
+                report["in:Q whose legacy row is missing (NOT placed)"] += 1
+        elif r["key_kind"] == "verse_uid":
+            in_by_verse[r["key"]].add(v)
+        elif r["key_kind"] == "placeholder":
+            placeholders[v] = r["label"]
+
 # ---- UUIDs: kept from the existing file, new ones made once ----
 uid = {n: old.get(n) or str(uuid.uuid4()) for n in rows}
 report["new UUIDs"] = sum(1 for n in rows if n not in old)
@@ -189,6 +209,7 @@ report["redirects"] = len(redirect)
 with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
     w = csv.writer(fh, delimiter="\t", lineterminator="\n")
     w.writerow(COLUMNS)
+    placed = set()
     for n in sorted(rows, key=int):
         rec = rows[n]
         w.writerow([uid[n], redirect.get(n, SENTINEL)] + [join(rec[c]) for c in COLUMNS[2:]])
@@ -198,7 +219,18 @@ with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
             r["old_wikibase"] = "|".join("old:" + q for q in r["wiki_order_life"].split("|") if q)
             r["wiki_order_life"] = ""
         r["wikidata"] = "|".join(value("wikidata", q) for q in (r.get("wikidata") or "").split("|") if q)
+        # in: numbers come only from wiki-order-life-items.tsv: a verse-UID row's, and a placeholder row's own
+        mine = {v for v in (r.get("wiki_order_life") or "").split("|") if v in placeholders}
+        for u in filter(None, (r.get("gaiad_verse_uid") or "").split("|")):
+            mine |= in_by_verse.get(u, set())
+        report["in:Q on its verse-UID row"] += len(mine - set(placeholders))
+        placed |= mine
+        r["wiki_order_life"] = join(mine)
         w.writerow([r.get(c, "") or "" for c in COLUMNS])
+    for v in sorted(set(placeholders) - placed, key=lambda v: int(v[4:])):
+        w.writerow([str(uuid.uuid4()), SENTINEL, v] + [""] * (len(COLUMNS) - 3))
+        report["placeholder rows, new this run"] += 1
+    report["placeholder rows"] = len(placeholders)
     for S, keys in sorted(own.items(), key=lambda kv: int(kv[0][2:-1])):
         cols = collections.defaultdict(set)
         for c, v in keys:
