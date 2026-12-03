@@ -25629,7 +25629,7 @@ Whose worth was never measured by the miles;
 The oldest earth, among its forest aisles.
 
 And {{c|976|Cain}} was marked, and wandered, and he built
-A city, {{c|1844|Enoch}}, loud, but not for long;
+A city, {{p|Enoch}}, loud, but not for long;
 His sons were heirs of all their father's guilt,
 And all the din of them was short, though strong.
 

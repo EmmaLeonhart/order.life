@@ -2297,7 +2297,7 @@ B dwells in {{p|Africa}}, and keeps within
 The oldest earth, among its forest aisles.
 
 And Cain was marked, and wandered, and he built
-A city, Enoch, loud, but not for long;
+A city, {{p|Enoch}}, loud, but not for long;
 His sons were heirs of all their father's guilt,
 And all the din of them was short, though strong.
 
