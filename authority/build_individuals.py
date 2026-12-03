@@ -138,7 +138,8 @@ for s, keys in indi.items():
         n = fin(s_row[S])
         rows[n]["emma_ancestry"].add(S); report["@S@ kept on its row (by its @S@ id)"] += 1
         for c, v in keys:
-            if c == "old_wikibase": rows[n]["old_wikibase"].add(v)
+            # the @S@'s own ids go with it onto its row (2026-12-02: 323 people had their Geni id only on a second row)
+            if c in ("old_wikibase",) + JOIN_COLUMNS: rows[n][c].add(v)
         continue
     if S in carried_s:
         report["@S@ with a row of its own (kept)"] += 1
