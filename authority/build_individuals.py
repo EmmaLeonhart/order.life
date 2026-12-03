@@ -123,8 +123,14 @@ for line in open(ANCESTRY, encoding="utf-8-sig", errors="replace"):
 report = collections.Counter()
 left_out = []   # (case, key, ids, legacy numbers): written to authority/left-out.tsv, never merged here
 # rows merged in gaiad_legacy_merges.tsv are one person: a clash between a row and the row it merges into is not one
-_into = {r["legacy_number"]: r["target"] for r in csv.DictReader(open(MERGES, encoding="utf-8"), delimiter="\t")
-         if r["action"] == "into"}
+# the merges table names people by legacy number or, since 2026-12-02, by their row's own UUID: read either as the number
+_own_n = {u: n for n, u in old.items()}
+def num(x):
+    x = (x or "").strip()
+    return x if x.isdigit() else _own_n.get(x, x)
+_merges = [dict(r, legacy_number=num(r["legacy_number"]), target=num(r["target"]))
+           for r in csv.DictReader(open(MERGES, encoding="utf-8"), delimiter="\t")]
+_into = {r["legacy_number"]: r["target"] for r in _merges if r["action"] == "into"}
 def fin(n):
     seen = set()
     while n in _into and n not in seen:
@@ -175,7 +181,7 @@ uid = {n: old.get(n) or str(uuid.uuid4()) for n in rows}
 report["new UUIDs"] = sum(1 for n in rows if n not in old)
 
 redirect = {}
-for r in csv.DictReader(open(MERGES, encoding="utf-8"), delimiter="\t"):
+for r in _merges:
     if r["action"] == "into" and r["legacy_number"] in uid and r["target"] in uid:
         redirect[r["legacy_number"]] = uid[r["target"]]
 report["redirects"] = len(redirect)

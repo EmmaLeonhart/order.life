@@ -76,11 +76,14 @@ def load_table():
 #: build-time tables (splits, cuts, merges, bios) can name someone by UUID as well as by legacy number: someone new
 #: since the legacy freeze has no number (Emma, 2026-11-28: "migrating off of the legacy numbers").
 BY_UUID = {}
+#: authority UUID -> the legacy number of the row that IS that UUID (before redirects), filled in apply(). A merged-away
+#: record carries its target's UUID, so only this finds it by its own (2026-12-02, the merges keyed by UUID).
+OWN_UUID = {}
 
 
 def key(x):
     x = x.strip()
-    return int(x) if x.isdigit() else BY_UUID.get(x)
+    return int(x) if x.isdigit() else OWN_UUID.get(x, BY_UUID.get(x))
 
 
 def load_splits():
@@ -347,6 +350,8 @@ def apply(lines, register=True):
     register = False
     frozen_top = top
     authority = Authority()
+    OWN_UUID.clear()
+    OWN_UUID.update({u: n for n, u in authority.by_legacy.items()})
     head, recs, tail = [], [], []   # recs: [xref, [lines]] for every level-0 record after the header
     for l in lines:
         if l.startswith("0 "):
