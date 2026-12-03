@@ -412,7 +412,11 @@ def apply(lines, register=True):
     for n, blocks in indis.items():
         for b in blocks:
             if b[0].startswith("1 REFN ") and b[1:2] == ["2 TYPE order.life authority UUID"]:
-                BY_UUID[b[0][7:].strip()] = n
+                u = b[0][7:].strip()
+                # two records can carry one UUID until the merges run (2026-12-02: Emma's bio, keyed by her UUID, went
+                # to a second record that carried it and was merged away): the record whose own number is the row's wins
+                if u not in BY_UUID or authority.final(authority.by_legacy.get(n, "")) == u:
+                    BY_UUID[u] = n
     n_split = split_records(indis, others, pos)
     for n, blocks in indis.items():   # the records the splits made (Danaus, Conrad de Fribourg) take theirs here
         if not any(b[0].startswith("1 REFN ") and b[1:2] == ["2 TYPE order.life authority UUID"] for b in blocks):
