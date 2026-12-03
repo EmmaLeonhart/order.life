@@ -1111,7 +1111,7 @@ Old forms, for farms and voters, broke, came down:
 The legions served their generals; and the gold
 Of provinces drowned the {{p|Italian}} plough;
 The {{c|2475|Gracchi Brothers}} saw it, and they told
-The poor of land: {{c|2476|Tiberius}}, and how
+The poor of land: {{c|90933|Tiberius}}, and how
 
 His brother {{c|2477|Gaius}} too; and both were slain
 By {{x|Senate}} men, in streets; and so it learned
