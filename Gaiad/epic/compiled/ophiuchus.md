@@ -4669,7 +4669,7 @@ A lot of {{x|Shinto}} stuff fell to me; one
 Shrine, in effect, in my custody, clear,
 
 A charge to keep and answer for; I kept
-It; it came by the shrines I'd carried, page
+It; not through the shrines that I'd carried, page
 By page, to English; and December swept
 Me out: the encyclopedia's rage,
 
@@ -4710,20 +4710,20 @@ The sword and stick of aikido; the creed,
 The river. June the thirtieth, he took
 And closed the shrine, in his seventies; freed
 
-Himself, named no successor, sold the land,
+Himself, named no successor, left the land,
 And went to {{p|Florida}}, a shrine his own;
 No slip of the hand: a betrayal, planned;
 Given a kami's house in trust, he'd thrown
 
-The ground beneath it to the market; kept
-A shrine in the sun for himself; and left
-The forest one to whoever; he stepped
+Its charge aside; a shrine in the sun, kept
+For himself; and the forest one, he left
+To whoever, or no one; and he stepped
 Away, and broke the line; a priest bereft
 
 Of his own charge; it was not his to end;
 He ended it; the fault is his alone,
-Not the kami's, not mine; a thief, no friend
-To the kami's house: he sold its own stone.
+Not the kami's, not mine; he was no friend
+To the kami: he shut its door of stone.
 
 The kami and the sacred things went north
 To {{p|Knapp Island}}, near {{p|Victoria}}, mine,
@@ -4731,9 +4731,36 @@ My province; to the priest {{c|4746|Ann Evans}}; forth
 From {{p|Suzuka}}, trained; it took, by design,
 
 The American's name; and carried past
-Its border, a tradition lives; that year
-It fell into my hands; and, kept, held fast.
-The chat began last year; but this, the clear
+Its border, a tradition lives; that year,
+Another line came, through my hands, held fast:
+Not by that road; I'll tell it, plain and clear.
+
+## The call
+
+That year, I took up {{x|Shinto}}, orthodox;
+Ofuda came by mail, a bundle, three,
+{{p|Ise}}, {{p|Inari}}, {{p|Yasaka}}; all one box;
+But not the third a house needs: near to me,
+
+My ujigami, guard of my place;
+The nearest was {{p|Tsubaki}}'s, in the wood
+Of {{p|Granite Falls}}; I learned, then, that the space
+Was closing; and I dropped all that I could,
+
+And went at once, to get one, to go on
+Its line; and came the week before it closed,
+A day before, near: the priest nearly gone,
+Retiring; and the ofuda, enclosed,
+
+I brought it home; the line, so to speak, fell
+Into my hands: was this, I asked, the call
+To adventure? The month after, as well,
+I went to {{p|Japan}}; and from that, in all,
+
+The shrine began: {{p|Tsubaki}}'s is the first,
+My oldest, at the centre; for its threat
+Made my own practice a shrine; and the worst
+Of it, a line cut, is not ended yet.
 
 ## The machines argued over
 
@@ -4860,13 +4887,13 @@ Four charges, the escalator's; before
 The next, the hottest year that had been known.
 I, twenty-seven; finished; and the shrine
 Came to my keeping; blocked, I took them; flown
-Elsewhere, not left to sleep; a priest's sold line
+Elsewhere, not left to sleep; a priest's closed line
 
 ## The year held
 
 Of forest, no heir, a betrayal; north
-The kami came, to my province; one hand
-They fell into was mine; I kept them; forth,
+The kami went, to my province; my hand
+Took up the line the day before; and, forth,
 Two machines, one day; one wrote this book, and
 
 Its day is Gaian; a pause refused; one
