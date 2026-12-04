@@ -582,8 +582,8 @@ def resolved_names():
     if path.exists():
         with open(path, encoding="utf-8", newline="") as fh:
             for r in csv.DictReader(fh, delimiter="\t"):
-                if r["qid"]:
-                    by.setdefault(" ".join(r["name"].split()), set()).add((r["qid"], r["method"]))
+                if r["qid"]:   # old:Qn, the old Wikibase's number: used here only to find the recorded features
+                    by.setdefault(" ".join(r["name"].split()), set()).add((r["qid"].removeprefix("old:"), r["method"]))
     out = {}
     for name, hits in by.items():
         qids = {q for q, _ in hits}

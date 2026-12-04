@@ -1,4 +1,9 @@
-"""
+"""FROZEN 2026-12-04: this reads the old Wikibase's persons/edges/spouses.tsv and person_names.tsv, which were removed
+from order.life that day (the inochi-no-michikyo rework item: the old Wikibase "is not a thing that should exist"), so
+it no longer runs. Gaiad/genealogy/_resolution.tsv is final as written, its Qs prefixed old:. Resolving the verse
+names afresh belongs to the new wiki.order.life (each item's P24 verse name), not to this script.
+
+
 Resolve every {{c|}} tag in the Gaiad to a person in the order.life genealogy. Changes nothing.
 
 Step 1 of planning/entity-resolution.md. Reads each chapter's tags with their stanza number (the same
@@ -214,6 +219,10 @@ def main():
         for n, si, name, tid, line in occ:
             q, m, c = res[(n, norm(name))]
             methods[m] += 1
+            # Every Q here is the OLD Wikibase's, so it is written old:Qn (2026-12-04; Emma, 2026-11-29: every stored Q
+            # carries its namespace, and old Qs are never identity).
+            q = f"old:{q}" if q else q
+            c = re.sub(r"\b(Q\d+)", r"old:\1", c) if c else c
             w.writerow([n, si, name, tid, q, m, c, line])
     names = {norm(o[2]) for o in occ}
     print(f"wrote {OUT.relative_to(ROOT)}: {len(occ):,} tag occurrences, {len(names):,} distinct names")
