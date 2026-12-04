@@ -11,10 +11,9 @@ Build /gaiad.ged: one GEDCOM, strictly from the text, then Emma's ancestry. Emma
                                              (Gaiad/ancestry/emma-ancestry.ged, from synoptic/trim_to_ancestors.py
                                              in the inochi-no-michikyo repo), appended with its families. Her own
                                              record resolves as I2, and order.life's Aster (REFN Q1) and Andromeda
-                                             (REFN Q3) as I1 and I3, so her line joins through to them (Emma,
-                                             2026-10-15: "plus ancestry from me to Andromeda. Oh, and Aster").
-                                             F1 is Aster and Andromeda as husband and wife, with their children
-                                             (Emma, 2026-10-17).
+                                             (REFN Q3) as I1 and I3, so her line joins through to them (her
+                                             ancestry up to Andromeda and Aster).
+                                             F1 is Aster and Andromeda as husband and wife, with their children.
   feature lines (2026-10-17)                 text individuals: a source citation for every stanza the name is in,
                                              the first-named note in en/zh/ja/ko, and the order.life person's
                                              features where the entity resolution gives the name one id; ancestry:
@@ -37,19 +36,18 @@ ROOT = Path(__file__).resolve().parent.parent
 EPIC = ROOT / "Gaiad" / "epic"
 ANCESTRY = ROOT / "Gaiad" / "ancestry" / "emma-ancestry.ged"
 TAG = re.compile(r"\{\{c\|(?:([^}|]*)\|)?([^}|]+)\}\}")   # {{c|<tag id>|Name}}
-# Emma, 2026-10-29: "The ID indicates who they are." A text person is its tag ID, not its name: the same name under two
+# The ID indicates who they are: a text person is its tag ID, not its name: the same name under two
 # IDs is two people (the star Rhodes 19 and the red algae king 90839), one ID under two names is one person.
 LEGACY = ROOT / "wikibase" / "analysis" / "gaiad_legacy_numbers.tsv"
 TITLE = re.compile(r"^#\s+(?:Chapter\s+\d+:\s*)?(.*)")
 NS = uuid.uuid5(uuid.NAMESPACE_URL, "https://order.life/gaiad/individual/")
-# Emma, 2026-10-29: "Aster's last name is "Alpha" and Andromeda's last name is "Omega"" (the UIDs stay on the bare names).
-# Emma, 2026-11-15: "from Aster ... Aster, Emma, Andromeda, then down their descendants until we get to the trio of Bios,
-# Viros, and Dedos. And then after that is done in our numbering, then we go on to the like other entities" (order.life
-# Q1-Q9: Aster, Emma, Andromeda, Benzette, Hesper, Quinamette, Bios, Viros, Dedos).
-# Emma, 2026-11-15 ~21:5x: "I1, Aster, I2, Emma, I3, Andromeda, I4, Triangulum, I5, Magellan, I6, Juno, I7, Brunhilde,
-# I8, Ruby, I9, Cristela, I10, Celestella, I11, Gigastella, I12, Rhodes, I13, Marigold, I14, Benzet"; Aster and
-# Andromeda's children are numbered oldest first ("birth order is implicitly coded based off of the IDs"); Emma is not
-# their child but "the present day cosmological force" tying them together.
+# Aster's surname is Alpha and Andromeda's is Omega (the UIDs stay on the bare names).
+# The numbering starts from Aster: Aster, Emma, Andromeda, then down their descendants to the trio of Bios, Viros and
+# Dedos, and only then the other entities (order.life Q1-Q9: Aster, Emma, Andromeda, Benzette, Hesper, Quinamette, Bios,
+# Viros, Dedos). I1 Aster, I2 Emma, I3 Andromeda, I4 Triangulum, I5 Magellan, I6 Juno, I7 Brunhilde, I8 Ruby,
+# I9 Cristela, I10 Celestella, I11 Gigastella, I12 Rhodes, I13 Marigold, I14 Benzet; Aster and Andromeda's children
+# are numbered oldest first (birth order is coded in the IDs); Emma is not their child but the present-day
+# cosmological force tying them together.
 FIRST = [("Aster", "Aster"), ("Emma Leonhart", "Emma /Leonhart/ 命玥"), ("Andromeda", "Andromeda"),
          ("Triangulum", "Triangulum"), ("Magellan", "Magellan"), ("Juno", "Juno"), ("Brunhilda", "Brunhilda"),
          ("Ruby", "Ruby"), ("Chrystella", "Chrystella"), ("Celestella", "Celestella"), ("Gigastella", "Gigastella"),
@@ -70,12 +68,12 @@ RELATIONS = ROOT / "Gaiad" / "genealogy" / "gaiad-relations.tsv"
 
 SPLITS = ROOT / "Gaiad" / "genealogy" / "tag-splits.tsv"
 VERDICTS = ROOT / "Gaiad" / "genealogy" / "tag-person-verdicts.tsv"
-KEEP_ANYWAY = {"472"}   # God: "might be worth keeping as an edge thing" (Emma, 2026-11-21)
+KEEP_ANYWAY = {"472"}   # God: kept as an edge case
 
 
 def split_and_prune(w, key_xref, n_last):
-    """Records that are not people are left out, and shared tags are broken up into one record per person (Emma,
-    2026-11-21: "Break up the shared tags"; "Words that aren't people: God might be worth keeping as an edge thing").
+    """Records that are not people are left out, and shared tags are broken up into one record per person
+    (God is kept as an edge case).
     Gaiad/genealogy/tag-person-verdicts.tsv (hand verdicts: word, group, title, lineage are left out) and
     tag-splits.tsv (per tag: the chapters each person is meant in; "drop" = a plain word there). Left-out records
     leave their number empty; a split-off person gets a new number after the last one, its own chapters' citations,
@@ -218,8 +216,7 @@ def split_and_prune(w, key_xref, n_last):
 
 def scripture_relations(w, key_xref, person=None):
     """Every relationship the Gaiad's verse states (Gaiad/genealogy/gaiad-relations.tsv, read chapter by chapter;
-    Emma, 2026-11-20: "the gaiad.ged thing should have all of the relationships inbuilt into it ... check out the ones
-    that are actually in the scripture"). parent rows become families (a child's stated parents, two at most, together;
+    gaiad.ged has every relationship actually stated in the scripture built in). parent rows become families (a child's stated parents, two at most, together;
     a third goes to a family of its own), partner rows a family of the two; the looser kinds (sibling, descendant, line
     = stated only by order in a recited lineage, kin, made) become ASSO links with their words, not parentage. Every
     family and link cites the chapter, line and words, and says it is scripture-stated."""
@@ -350,7 +347,7 @@ def scripture_relations(w, key_xref, person=None):
 
 
 def walk_order_families(w):
-    """Every family renumbered by the walk and written as one block where the families stand (Emma, 2026-11-20: the
+    """Every family renumbered by the walk and written as one block where the families stand (on 2026-11-20 the
     scripture families, appended after the source records, were mislinked by MyHeritage into her own family's
     households; a test file with all families walk-ordered in one block imported with 0 wrong of 133,982 links).
     For each person in I-number order: their spouse families, then their parents' family and each generation above,
@@ -467,8 +464,8 @@ def early_families(w):
         indi[s].append(f"1 FAMS {f}")
     if fam1 is not None:
         fam1[:] = fam_children_in_order(fam1)
-    # The wiki's items Q1-Q19 were renumbered to match I1-I19 (Emma, 2026-11-15: strip Q4-Q9 and refill, then
-    # Q10-Q19): the first nineteen link to the wiki item of their own number; a dump number in that slot is replaced.
+    # The wiki's items Q1-Q19 were renumbered to match I1-I19 (Q4-Q9 stripped and refilled, then
+    # Q10-Q19, on 2026-11-15): the first nineteen link to the wiki item of their own number; a dump number in that slot is replaced.
     for r in recs:
         m = re.match(r"0 @I(\d+)@ INDI$", r[0])
         if not m or int(m.group(1)) > len(FIRST):
@@ -489,25 +486,24 @@ def early_families(w):
         pat = re.compile("|".join(re.escape(k) for k in remap))
         out = [pat.sub(lambda m: remap[m.group(0)], l) for l in out]
     return out
-# Their surnames go in SURN only, not in the NAME line (Emma, 2026-10-29: "NAME Aster / Givn Aster / Surn Alpha").
+# Their surnames go in SURN only, not in the NAME line (NAME Aster / GIVN Aster / SURN Alpha).
 FIRST_SURN = {"Aster": "Alpha", "Andromeda": "Omega"}
-EMMA_NAMES = ["Emma 李命玥"]  # beside her primary name, Emma /Leonhart/ 命玥 (Emma, 2026-10-16)
+EMMA_NAMES = ["Emma 李命玥"]  # beside her primary name, Emma /Leonhart/ 命玥
 # The primary name in other languages and scripts, as TRANs under the primary NAME (planning/name-schema.md, "Primary
-# names"). Emma, 2026-10-17: "change Emma Leonhart's name to 이명월 in Korean. This is the primary name and the old one
-# still stays as an alias". 이명월 is the Korean reading of 李命玥, which stays as her AKA.
-# Emma, 2026-10-29: "Aster in Japanese is 宇元親神 / Andromeda is 宇末親神"; no reading of either is recorded, so by her
-# word the surnames are "Alpha" and "Omega" in katakana.
+# names"). Emma Leonhart's Korean primary name is 이명월, with the old one kept as an alias. 이명월 is the Korean reading of 李命玥, which stays as her AKA.
+# Aster in Japanese is 宇元親神 and Andromeda 宇末親神; no reading of either is recorded, so the surnames are
+# "Alpha" and "Omega" in katakana.
 PRIMARY_TRAN = {"Emma Leonhart": [("이명월", "ko")],
                 "Aster": [("阿斯特尔", "zh"), ("宇元親神 /アルファ/", "ja"), ("아스터", "ko")],
                 "Andromeda": [("安德洛墨達", "zh"), ("宇末親神 /オメガ/", "ja"), ("안드로메다", "ko")]}
-FIRST_SEX = {"Aster": "M", "Emma Leonhart": "F", "Andromeda": "F"}  # Emma, 2026-10-16: "Aster has sex. M."
+FIRST_SEX = {"Aster": "M", "Emma Leonhart": "F", "Andromeda": "F"}  # Aster's sex is M.
 EMMA_FS = "PFR5-LDS"
 ORDERLIFE_FIRST = {"Q1": "@I1@", "Q3": "@I3@"}  # order.life ids of Aster and Andromeda
 # Ancestry records joined onto a text person of the same name, like Aster and Andromeda: their family links, ids and
-# citations are grafted onto the text record. Emma, 2026-11-08: join the two Jesus records, "Jesus is an exception
-# because of our big narrative on Jesus".
+# citations are grafted onto the text record. The two Jesus records are joined: Jesus is an exception because of the
+# Gaiad's large narrative on him.
 JOIN_TO_TEXT = {"Q138545": "Jesus"}
-# Father links the tree carries that she does not hold (Emma, 2026-11-08): Jesus's fathers are Joseph, Pantera and
+# Father links the tree carries that are not held (2026-11-08): Jesus's fathers are Joseph, Pantera and
 # Yahweh; "God the Father" goes. (order.life id of the child, NAME of the father to drop.)
 DROP_FATHER = {("Q138545", "God the Father")}
 
@@ -574,7 +570,7 @@ def citations():
 
 
 def in_puranic_block(qid):
-    """order.life's Q160xxx block, which is not to be used (Emma, 2026-08-18; order.life CLAUDE.md)."""
+    """order.life's Q160xxx block, which is not to be used (2026-08-18; order.life CLAUDE.md)."""
     return qid[1:].isdigit() and int(qid[1:]) // 1000 == 160
 
 
@@ -604,7 +600,7 @@ _SURNAME_OK = re.compile(r"^[A-Z][A-Za-z\- ]*$")
 def clade_surname(name, qid):
     """The surname the verse person carries in order.life ("Gedcom Full Name", P5), e.g. Hesper /Hesperides/.
 
-    Emma, 2026-10-30: the verse people "had surnames from their clades" in order.life, and surnames come from each
+    The verse people had surnames from their clades in order.life, and surnames come from each
     person's own sources, never guessed. Taken only where P5's given part is this same name and the surname is a plain
     Latin-script name: no parentheses (Callisto /(Mortal)/), no titles or descriptions ("of", "the"), no other script.
     """
@@ -748,7 +744,7 @@ def wikidata_names():
 
 
 def wikidata_first(lines, table):
-    """The primary NAME is the person's Wikidata label (Emma, 2026-10-17: "Wikidata generally gives the better name"),
+    """The primary NAME is the person's Wikidata label (Wikidata generally gives the better name),
     with the surname marked from Wikidata's family name (P734), else from the longest surname the tree's own names
     mark that the label contains. The tree's former primary stays, as an AKA."""
     qid = next((m.group(1) for l in lines for m in [re.search(r"wikidata\.org/(?:wiki|entity)/(Q\d+)", l)] if m), None)
@@ -760,8 +756,8 @@ def wikidata_first(lines, table):
     if i is None:
         return lines, False
     # The tree's own marked surname wins where the label does not carry it: a woman's maiden name over the married
-    # name a Wikidata label often has (Emma, 2026-10-30: "we consider the maiden name to be taking priority ... we're
-    # too Wikidata influenced"); Elly Olivia /Andersson/ stays, not "Elly Olivia Frisk".
+    # name a Wikidata label often has (the maiden name takes priority over Wikidata's
+    # married name); Elly Olivia /Andersson/ stays, not "Elly Olivia Frisk".
     own = re.search(r"/([^/]+)/", lines[i][7:])
     if own and not re.search(r"(?<!\w)" + re.escape(own.group(1).strip()) + r"(?!\w)", label, re.I):
         return lines, False
@@ -817,7 +813,7 @@ _FT_KINDS = {"fs": "https://www.familysearch.org/tree/person/details/", "geni": 
 def family_tree_surnames():
     """{(EXID type, id): (mode, value)} from inochi's scripts/family_tree_surnames.py: the surname her own trees mark,
     for a primary name that has none. "mark": the NAME text with the surname marked (same words); "surn": the NAME
-    line is left as it is and the surname is a SURN under it, as Aster's Surn Alpha (Emma, 2026-10-29)."""
+    line is left as it is and the surname is a SURN under it, as Aster's SURN Alpha."""
     out = {}
     if FAMILY_TREE_SURNAMES.exists():
         for row in FAMILY_TREE_SURNAMES.read_text(encoding="utf-8").splitlines()[1:]:
@@ -851,7 +847,7 @@ def family_tree_surname(lines, table):
 
 
 # Primary names settled with Emma, by the record's Wikidata EXID (ancestry records only; a verse person keeps its tag).
-# Q29201, the Yellow Emperor (Emma, 2026-10-30, "Good"): /Jī/ Xuānyuán, TRAN /姬/ 轩辕; Gongsun Xuanyuan (Shiji: 姓公孙，
+# Q29201, the Yellow Emperor (approved 2026-10-30): /Jī/ Xuānyuán, TRAN /姬/ 轩辕; Gongsun Xuanyuan (Shiji: 姓公孙，
 # 名曰轩辕) as an AKA.
 FIXED_NAMES = {"Q29201": ("/Jī/ Xuānyuán", ("/姬/ 轩辕", "zh"), ["/Gōngsūn/ Xuānyuán"])}
 
@@ -893,8 +889,8 @@ def fixed_primary_name(lines):
 
 
 def english_first(lines, table):
-    """gaiad.ged is an English file (Emma, 2026-10-17): the first NAME is the English primary name, and a name in
-    Chinese, Japanese or Korean script goes under it as a TRAN with its LANG ("cjk are all lesser things")."""
+    """gaiad.ged is an English file: the first NAME is the English primary name, and a name in Chinese, Japanese or
+    Korean script goes under it as a TRAN with its LANG (the CJK forms are lesser)."""
     i = next((k for k, l in enumerate(lines) if l.startswith("1 NAME ")), None)
     if i is None or not (CJK.search(lines[i]) or OTHER_SCRIPT.search(lines[i])):
         return lines, False
@@ -915,11 +911,11 @@ def english_first(lines, table):
 
 
 EMMA_NAME_BLOCK = [
-    # Emma, 2026-10-17: the primary name with its Chinese, Japanese and Korean translations; the Japanese is the
+    # The primary name with its Chinese, Japanese and Korean translations; the Japanese is the
     # katakana of her Wikidata item (Q140568870). The long name is her ceremonial neo-kun'yomi name, English in the
-    # original ("I consider it to be originally English and the Japanese as a translation"), with the kanji as its TRAN.
+    # original and the Japanese a translation, with the kanji as its TRAN.
     "1 NAME Emma /Leonhart/ 命玥", "2 GIVN Emma", "2 SURN Leonhart",
-    "2 TRAN /李/ 命玥", "3 LANG zh", "3 SURN 李", "3 GIVN 命玥",   # surname marked (Emma, 2026-10-30)
+    "2 TRAN /李/ 命玥", "3 LANG zh", "3 SURN 李", "3 GIVN 命玥",   # surname marked
     "2 TRAN エマ・/レオンハート/", "3 LANG ja", "3 GIVN エマ", "3 SURN レオンハート",
     "2 TRAN /이/ 명월", "3 LANG ko", "3 SURN 이", "3 GIVN 명월", "2 NOTE Usual name",
     "1 NAME /Lǐ/ Mìngyuè", "2 TYPE OTHER", "3 PHRASE Chinese name", "2 TRAN /李/ 命玥", "3 LANG zh",
@@ -974,8 +970,8 @@ NAME_LANG = re.compile(r"^3 PHRASE (zh|ja|ko) (name|reading \()")
 
 
 def mark_tran_surnames(primary):
-    """Mark the surname inside each TRAN of a primary NAME and give it its pieces (Emma, 2026-10-17: "why it is you're
-    not marking the surnames in the other languages"). The surname's own reading, from the same composer, is found at
+    """Mark the surname inside each TRAN of a primary NAME and give it its pieces (the surnames are marked in
+    the other languages too). The surname's own reading, from the same composer, is found at
     the end of the translation: ニルス・オルソン・オストレ・ボレ with Østre Bore read オストレ・ボレ becomes
     ニルス・オルソン・/オストレ・ボレ/, with 3 GIVN and 3 SURN."""
     sur = re.search(r"/([^/]+)/", primary[0][7:])
@@ -1016,7 +1012,7 @@ def mark_tran_surnames(primary):
                 continue
             # A translation of another surname, word for word the same length (the married name a source translated,
             # エリー・オリビア・フリスク under Elly Olivia /Andersson/): its last word becomes the surname's reading,
-            # since the maiden name is the name (Emma, 2026-10-30).
+            # since the maiden name is the name.
             words = re.split(r"[・· ]", text)
             name_words = primary[0][7:].replace("/", " ").split()
             if (r and "/" not in text and not has_pieces and r not in text and len(words) == len(name_words) > 1
@@ -1033,7 +1029,7 @@ def mark_tran_surnames(primary):
 
 
 def name_blocks_to_tran(body, emma=False):
-    """gaiad.ged is an English file (Emma, 2026-10-17): one English primary NAME, with its given name, and the
+    """gaiad.ged is an English file: one English primary NAME, with its given name, and the
     Chinese, Japanese and Korean forms under it as TRAN (one per language, a native name over a generated reading,
     with its name pieces). Other names (AKA, generated Chinese names, Horus and temple names, neo-kun'yomi) keep their
     own NAME lines."""
@@ -1089,7 +1085,7 @@ def name_blocks_to_tran(body, emma=False):
     if marker:
         drop |= set(reading.values())
         reading = {}
-    for lg in ("zh", "ja", "ko"):   # Wikidata's own label first (Emma: "try wikidata but then build readers")
+    for lg in ("zh", "ja", "ko"):   # Wikidata's own label first, then our own readers
         if lg not in native and lg not in have and wd.get(lg):
             primary += [f"2 TRAN {wd[lg]}", f"3 LANG {lg}"]
             have.add(lg)
@@ -1126,7 +1122,7 @@ def name_blocks_to_tran(body, emma=False):
             if kk is not None and kk != k and lg in have:
                 drop.add(kk)
     blocks[pi] = mark_tran_surnames(primary)
-    if "2 NOTE Usual name" not in blocks[pi]:   # the usual name, labelled (Emma, 2026-10-30)
+    if "2 NOTE Usual name" not in blocks[pi]:   # the usual name, labelled
         blocks[pi].append("2 NOTE Usual name")
     return [l for k, b in enumerate(blocks) if k not in drop for l in b]
 
@@ -1217,8 +1213,7 @@ def ancestry_records():
 def aster_andromeda_family(recs, imap):
     """One family for Aster and Andromeda, as husband and wife, first among the families (so it is F1).
 
-    Emma, 2026-10-17: they "currently are not displayed as being husband and wife in the family F1, and they should
-    be. Instead, both of them are shown as single parents of Benzet." The ancestry file has each of them as a single
+    They are shown as husband and wife in the family F1, not as single parents of Benzet. The ancestry file has each of them as a single
     parent of Benzette and the two as a childless couple; every family whose only parents are Aster and/or Andromeda
     becomes that one family, with all their children. Returns the new records and {dropped family: kept family}.
     """
@@ -1273,8 +1268,8 @@ def birth_year(lines):
 def walk_numbering(recs, imap, n):
     """Number the ancestry people and the families by the FamilySearch-style walk (planning/gaiad-ged-numbering.md).
 
-    Emma, 2026-10-14: "family search style algorithm altogether"; her 2026-10-15 answers: "the FamilySearch walk
-    replaces the spouse pass" and "each person's line in turn". For each person in individual order, the ones the
+    A FamilySearch-style algorithm altogether: the FamilySearch walk replaces the spouse pass, and takes each person's
+    line in turn. For each person in individual order, the ones the
     walk numbers included: their spouse families, then their parents' family, then each generation above it, father's
     side before mother's. In each family the father, the mother, then the children oldest first get the next I-number
     if they have none; each family the next F-number. People the walk never reaches follow, in the file's order.
@@ -1377,8 +1372,7 @@ def build(out_path):
     uid_of = text_uids()
     n = 0
     text_num = {}
-    # Every Gaiad figure has a SEX (Emma, 2026-10-16: "all of us actually have set sexes"): the three first ones as she
-    # set them, the others as order.life's genealogy has the person of that name (U where it does not say or the name
+    # Every Gaiad figure has a SEX: the three first ones as set in FIRST_SEX, the others as order.life's genealogy has the person of that name (U where it does not say or the name
     # is not one person there).
     recs = ancestry_records() if ANCESTRY.exists() else []
     feats = None
@@ -1420,8 +1414,8 @@ def build(out_path):
         for text, lg in PRIMARY_TRAN.get(name, ()):
             add(f"2 TRAN {text}")
             add(f"3 LANG {lg}")
-        # no SEX line where the sex is not known, not SEX U (Emma, 2026-10-29: marked unknown, a merged record's sex
-        # "turns into conflicting data about the sex, rather than just it inherits the sex marker")
+        # no SEX line where the sex is not known, not SEX U (marked unknown, a merged record's sex
+        # turns into conflicting data instead of inheriting the known sex)
         sex = FIRST_SEX.get(name) or sex_by_label.get(name)
         if sex:
             add(f"1 SEX {sex}")
@@ -1443,7 +1437,7 @@ def build(out_path):
                              ("ko", f"《가이아드》에서: 제{ch}장(Gaiad {ch}.{st})에 처음 등장, {k}개 연에서 언급.")):
                 add(f"2 TRAN {text}")
                 add(f"3 LANG {lg}")
-            for c_ch, c_st, line in cites:   # a citation for every stanza the name is in (Emma, 2026-10-14)
+            for c_ch, c_st, line in cites:   # a citation for every stanza the name is in
                 add("1 SOUR @S1@")
                 add(f"2 PAGE Gaiad {c_ch}.{c_st}")
                 if line:
@@ -1464,7 +1458,7 @@ def build(out_path):
     for name, ged in FIRST:
         indi(key_of.get(name, name), name, ged, first_seen.get(key_of.get(name, name)))
         if name == "Emma Leonhart":
-            # Her own names (Emma, 2026-10-16): 閻魔日巫女平連娘武李獅心命玥 comes from her label; these two beside it.
+            # Her own names: 閻魔日巫女平連娘武李獅心命玥 comes from her label; these two beside it.
             for other in EMMA_NAMES:
                 add(f"1 NAME {other}")
                 add("2 TYPE AKA")
@@ -1608,7 +1602,7 @@ def build(out_path):
                                 feats.counts["readings"] -= 1
                             else:
                                 lines = lines + b
-                # Every exact date gets its other calendars, not only those order.life holds (Emma, 2026-10-12).
+                # Every exact date gets its other calendars, not only those order.life holds.
                 cal = [c for c in calendar_notes(lines) if not any(l.startswith(c.split(":")[0]) for l in lines)]
                 n_cal += len(cal)
                 lines = lines + cal
@@ -1628,16 +1622,16 @@ def build(out_path):
             fixed = [l for i, l in enumerate(fixed) if not l.startswith(("1 FAMC ", "1 FAMS ")) or l not in fixed[:i]]
         if tag == "FAM":   # children in the order the walk numbered them, oldest first
             fixed = fam_children_in_order(fixed)
-        # The order.life item as its own EXID (Emma, 2026-11-15: "I1 (Aster) gets the exid Q1"; "the wiki-based items
-        # are external IDs on the gedcom file"), added before a graft, which keeps EXIDs and drops the REFN.
+        # The order.life item as its own EXID (I1 Aster gets the EXID Q1; the wiki's items are external ids in the
+        # GEDCOM), added before a graft, which keeps EXIDs and drops the REFN.
         if tag == "INDI":
             ol = [a[7:].strip() for a, b in zip(fixed, fixed[1:])
                   if a.startswith("1 REFN Q") and b.strip() == "2 TYPE order.life"]
             for q in dict.fromkeys(ol):
                 if f"1 EXID {q}" not in fixed:
                     fixed = fixed + [f"1 EXID {q}", f"2 TYPE {ORDERLIFE_ITEM}"]
-            # every external id on the person's Wikidata item, each its own EXID (Emma, 2026-11-15: "all the external
-            # ids on wikidata are over exids"); make_wikidata_external_ids.py writes the table
+            # every external id on the person's Wikidata item, each its own EXID;
+            # make_wikidata_external_ids.py writes the table
             wd = [a[7:].strip() for a, b in zip(fixed, fixed[1:])
                   if a.startswith("1 EXID Q") and b.strip() == "2 TYPE http://www.wikidata.org/entity/"]
             have = {(a[7:].strip(), b[7:].strip()) for a, b in zip(fixed, fixed[1:])
@@ -1663,7 +1657,7 @@ def build(out_path):
                      for _, lg in PRIMARY_TRAN.get(name, ())}
             if primary:   # a label that is already the primary name's TRAN is not repeated as another NAME, and a
                 # name in a language the primary name already has a TRAN for gives way to it (Aster's plain アスター
-                # beside her kami title, Emma 2026-10-29)
+                # beside her kami title)
                 blocks = []
                 for l in keep:
                     if l.startswith("1 ") or not blocks:
@@ -1709,11 +1703,11 @@ def build(out_path):
     add("0 TRLR")
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    # Gothic script for everyone (Emma, 2026-10-25: "applying Gothic as a standard label thing"; gothic.py).
+    # Gothic script for everyone, as a standard label (gothic.py).
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import gothic
     w, n_gothic = gothic.add_names(w)
-    # The Gaiad legacy numbers held in the pipeline: xrefs, merges, one NOTE per person (Emma, 2026-10-28; gedcom_legacy.py).
+    # The Gaiad legacy numbers held in the pipeline: xrefs, merges, one NOTE per person (gedcom_legacy.py).
     import gedcom_legacy
     w, legacy_stats = gedcom_legacy.apply(w)
     w = walk_order_families(w)
@@ -1758,11 +1752,11 @@ def _named_after(surname, parent_given):
 
 
 def patronymics(w):
-    """Mark a primary surname that is a patronymic or matronymic as such (Emma, 2026-10-30: "a patronymic can be a
-    surname ... a custom tag that says that it is a patronymic ... underscore PATR or underscore MATR"). Only where
+    """Mark a primary surname that is a patronymic or matronymic as such: a patronymic can be a
+    surname, marked by a custom tag saying it is a patronymic or matronymic. Only where
     the record itself shows it: the surname is the father's (or mother's) given name with a patronymic ending, so a
     hereditary Andersson whose father is not an Anders is left alone. Layout (the one in queue.md since 2026-10-30;
-    the _FATH/_MOTH part decided by the session on 2026-11-27 when Emma said to get on with the work):
+    the _FATH/_MOTH part decided by the session on 2026-11-27):
         1 NAME Magnus /Magnusson/
         2 SURN Magnusson
         3 _ROLE patronymic
@@ -1852,8 +1846,8 @@ def patronymics(w):
 
 
 def next_free(path):
-    """gaiad.ged, else gaiad1.ged, gaiad2.ged, ...: the first name not yet on disk. Emma, 2026-10-29: "put 1, 2, 3, 4,
-    etc. at the end of the file name ... as a part of the generation"; in CI the directory is new, so it is always
+    """gaiad.ged, else gaiad1.ged, gaiad2.ged, ...: the first name not yet on disk, numbered as part of
+    the generation; in CI the directory is new, so it is always
     gaiad.ged there, and locally each build is a new file, which gets around the deduplication some family tree
     programs do on import."""
     path = Path(path)
