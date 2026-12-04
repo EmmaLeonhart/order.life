@@ -220,6 +220,11 @@ Geography, in me, that none can throw.
 
 ## The bait
 
+Three months, that trip: {{p|Japan}}, and then the rest:
+{{p|Thailand}}, {{p|Singapore}}, and {{p|India}}, wide;
+The year before: two weeks, the first, and blessed,
+In August; and this one, the longer stride.
+
 But the trip was a bait. My father planned
 It, premeditated: go now, he said,
 Before you transition, while you can stand
