@@ -1,6 +1,6 @@
 """Classify each ancestry cycle by DEPTH, not width.
 
-Emma, 2026-07-30: the genealogy is a literary device linking people across time and space.
+The genealogy is a literary device linking people across time and space (order.life CLAUDE.md).
 The priority is ancestry going DEEP, not ancestry going WIDE. qa_cycles_load.tsv scores
 cycles by descendant count, which is width, which is the wrong metric.
 

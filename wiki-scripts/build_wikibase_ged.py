@@ -1,5 +1,4 @@
-# Build a GEDCOM 7 of the old order.life Wikibase from its family tables (Emma, 2026-11-17: "these TSV files essentially
-# could ... have us construct an entire GEDCOM of the old wiki base ... I want to do network analysis on it").
+# Build a GEDCOM 7 of the old order.life Wikibase from its family tables, for network analysis of it.
 # Built on every deploy and published as /wikibase.ged beside /gaiad.ged (deploy.yml, 2026-11-18).
 #
 #   python wiki-scripts/build_wikibase_ged.py [wikibase/analysis] [out.ged]

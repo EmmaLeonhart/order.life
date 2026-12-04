@@ -1,6 +1,6 @@
 """
-Write the GEDCOM of one language directory's download zip from gaiad.ged. Emma, 2026-10-14: those versions "only contain
-English, Japanese, Chinese, and then whatever ... other language the directory is in". So the English primary names, the
+Write the GEDCOM of one language directory's download zip from gaiad.ged. Those versions contain
+only English, Japanese, Chinese and the directory's own language. So the English primary names, the
 zh and ja forms and the sources' own original-script forms stay; Korean forms go (TRANs in ko, and the generated names
 whose PHRASE is ko) unless the directory is Korean; and each person with a Wikidata id gets Wikidata's label in the
 directory's language as a TRAN of the primary name (wikibase/analysis/wikidata_language_labels.tsv, from

@@ -1,7 +1,7 @@
 """
 List the monarchs in the order.life genealogy, for the name schema's temple and Horus names.
 
-Emma, 2026-10-13: "Every monarch ever ... needs to have a temple name and a Horus name." This finds
+Every monarch gets a temple name and a Horus name. This finds
 which people are monarchs by asking Wikidata, for every record with a wikidata_qid, whether they held
 a position (P39) that is a kind of monarch (Q116), and writes wikibase/analysis/monarchs.tsv with the
 positions found. Read-only against Wikidata; batches of 300 with a pause, and a User-Agent, as WDQS asks.

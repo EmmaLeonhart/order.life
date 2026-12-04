@@ -1,7 +1,7 @@
 """
 Write wikibase/analysis/wikidata_language_labels.tsv: Wikidata's label in each of the site's other languages (es, hi, ar,
-fr, ru, uk) for every person in gaiad.ged with a Wikidata id, for the per-language download zips. Emma, 2026-10-14: a
-language directory's zip holds "English, Japanese, Chinese, and then whatever ... other language the directory is in";
+fr, ru, uk) for every person in gaiad.ged with a Wikidata id, for the per-language download zips. A
+language directory's zip holds English, Japanese, Chinese and the directory's own language;
 language_gedcom.py adds the directory's language from this table. Run here with network; the site build reads the TSV.
 
     python wiki-scripts/make_language_labels.py <gaiad.ged>

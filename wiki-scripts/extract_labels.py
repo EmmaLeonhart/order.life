@@ -2,7 +2,7 @@
 Write every person's real labels in chosen languages from the wikibase items to a TSV the GEDCOM exporter reads.
 
 The name schema (planning/name-schema.md): "Chinese, Japanese, Korean, English are the primary ones", and each
-language directory's files add that directory's language (Emma, 2026-10-14). The items carry labels in 452
+language directory's files add that directory's language. The items carry labels in 452
 languages, about 12 per person; all of them in one GEDCOM would add some 50 MB, so the exporter takes the
 primary languages, and per-language files can take their own.
 

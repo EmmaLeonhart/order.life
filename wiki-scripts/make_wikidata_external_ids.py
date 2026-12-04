@@ -1,7 +1,7 @@
 """
 Write wikibase/analysis/wikidata_external_ids.tsv: for every person in Emma's ancestry with a Wikidata id, every
-external id on that Wikidata item (property, value). build_gaiad_ged.py writes each as its own EXID (Emma,
-2026-11-15: "all the external ids on wikidata are over exids"), TYPE http://www.wikidata.org/entity/Pnnn (the property
+external id on that Wikidata item (property, value). build_gaiad_ged.py writes each as its own EXID,
+TYPE http://www.wikidata.org/entity/Pnnn (the property
 as the authority).
 
 FamilySearch (P2889) and Geni (P2600) are left out: those are already EXIDs with their own TYPE.

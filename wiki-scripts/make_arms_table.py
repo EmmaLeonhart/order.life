@@ -1,6 +1,6 @@
 """
 Write wikibase/analysis/wikidata_arms.tsv: the real coat of arms of every person in gaiad.ged with a Wikidata id, as a
-Commons file, for the coats-of-arms item (queue, Emma 2026-10-20). A person's own coat-of-arms image (P94) is taken
+Commons file. A person's own coat-of-arms image (P94) is taken
 first; failing that, the image of their coat-of-arms item (P237 -> P94, or P18). People without either are left for
 the invented-arms step. Only items that are humans (P31 Q5) count: a few ids in gaiad.ged are places. Run here with
 network; make_arms.py reads the TSV.

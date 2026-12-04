@@ -1,6 +1,5 @@
 """
-Put the portraits (static/portraits/, scripts/make_portraits.py) into a GEDCOM 7 file (Emma, 2026-10-20: "And in the
-gedcom of course"). A person gets a portrait when their record links the portrait's Gaiad character page or carries
+Put the portraits (static/portraits/, scripts/make_portraits.py) into a GEDCOM 7 file. A person gets a portrait when their record links the portrait's Gaiad character page or carries
 one of its ids (static/portraits/index.tsv). With a zip dir, the image is copied into <zip dir>/media/portraits/ and
 named by relative path, as GEDZIP wants; without one, it is named by its URL on order.life. Stdlib only; run by
 deploy.yml.

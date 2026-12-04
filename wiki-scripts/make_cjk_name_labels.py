@@ -1,7 +1,6 @@
 """
 Write wikibase/analysis/name_cjk_labels.tsv: the Chinese, Japanese and Korean form of every person's primary name in
-gaiad.ged, made by the genealogy repo's own label composer, so gaiad.ged carries them as TRAN (Emma, 2026-10-17: "you
-should have them because of the very source").
+gaiad.ged, made by the genealogy repo's own label composer, so gaiad.ged carries them as TRAN.
 
 Nothing here reads a name itself. The composer is genealogy/scripts/build-garborg-day.py `label_in`: it drops
 markers and estates, renders titles and places from cjk_titles.py (an unknown place is dropped, never transliterated),

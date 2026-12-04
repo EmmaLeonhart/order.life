@@ -1,8 +1,7 @@
 """
 A date in the Gaian, Hebrew, Islamic and solar Hijri calendars, for the notes on every dated event in gaiad.ged.
 
-Emma, 2026-10-13: the dates "will all have notes giving their Gaian calendar dates too", and "notes that are
-basically like all of the different calendars ... the date in Hebrew, ... Islamic, solar Hijri. Etc."
+Every dated event gets a note with the date in each of these calendars.
 
 Arithmetic from Reingold and Dershowitz, *Calendrical Calculations* (fixed day numbers, R.D. 1 = Monday,
 1 January 1 CE, proleptic Gregorian). The Islamic date is the arithmetic (tabular) calendar and the solar Hijri

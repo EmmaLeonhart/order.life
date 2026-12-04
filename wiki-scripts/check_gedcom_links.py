@@ -3,8 +3,8 @@
 Usage: python check_gedcom_links.py [FILE.ged]
 
 Copied from genealogy/new/rootsmagic-import/check_gedcom_links.py (2026-09-29), where it was written for MyHeritage's export
-error ("families or individuals that are not stored properly"). Here it fails the build (exit 1) on any problem
-(Emma, 2026-10-29: "it probably should be part of a CI/CD and a failed test if it generates like this").
+error ("families or individuals that are not stored properly"). Here it fails the build (exit 1) on any problem, as a
+CI test.
 """
 import re, collections, sys
 G = sys.argv[1] if len(sys.argv) > 1 else "site/gaiad.ged"

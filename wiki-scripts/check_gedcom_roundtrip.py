@@ -2,7 +2,7 @@
 Check that every person in gaiad.ged can still be matched back after a program has imported
 and re-exported it (Gramps, RootsMagic, MyHeritage, webtrees ...).
 
-Emma, 2026-10-12: entity resolution has to survive "even when programs throw a lot out".
+Entity resolution has to survive programs that throw a lot out.
 export_gedcom7.py writes each person's order.life QID five ways (UID, EXID, REFN, NOTE, SOUR
 PAGE). This reads the original and the round-tripped file, finds which of those carriers each
 re-exported person still has, and reports how many of the original people match back, by

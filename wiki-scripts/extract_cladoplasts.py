@@ -1,7 +1,7 @@
 """
 Write the Gaiad's cladoplast links to wikibase/analysis/cladoplasts.tsv for the GEDCOM exporter.
 
-"Cladoplast is a Gaiad term" (Emma, 2026-10-12): a character who is the personification of a clade, so the
+A cladoplast (a Gaiad term) is a character who is the personification of a clade, so the
 tree of life and the family tree are one tree. The wikibase records it as P74 "Cladoplast of" (P59 until
 2026-11-18, when the wiki's properties were lined up with Wikidata's numbers), an
 external id holding the Wikidata item of the clade. This reads every item that has P74 and looks up each
