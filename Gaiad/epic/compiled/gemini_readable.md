@@ -1448,8 +1448,8 @@ and Petronilla married him, in trust.
 
 So let his son have a good life, I say:
 the father's road was horror all along;
-his line ran down to Theophylact's day,
-the corrupt popes, the punchline of the song.
+his line ran down, past Theophylact's day,
+to popes of his own blood; and that's the song.
 
 And in {{p|Jerusalem}}, a little band
 Met in an upper room, and all along
