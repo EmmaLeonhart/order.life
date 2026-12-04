@@ -1,8 +1,7 @@
 """
 Write wiki-scripts/data/english_names.tsv: an English primary name for every person in Emma's ancestry whose first NAME
-is in Chinese, Japanese or Korean script. gaiad.ged is an English file (Emma, 2026-10-17: "the first name better be the
-'primary name' ... English default plus Chinese, Japanese, and Korean representation ... cjk are all lesser things"),
-and build_gaiad_ged.py reads this table to put the English name first and the original under it as a TRAN.
+is in Chinese, Japanese or Korean script. gaiad.ged is an English file (the first NAME is the English primary name, with
+the Chinese, Japanese and Korean forms as lesser representations), and build_gaiad_ged.py reads this table to put the English name first and the original under it as a TRAN.
 
 The English name is the Wikidata English label where the record carries a Wikidata id; otherwise a romanization:
 pinyin for Han script (titles such as 皇后, 公主, 氏 in English), Revised Romanization for Hangul, Hepburn for kana.
@@ -181,7 +180,7 @@ def needs_english(name):
 
 def english(name):
     rom = other_script(name)
-    if rom:   # read into Latin by genealogy/scripts/romanize_scripts.py (Emma: "try wikidata but then build readers")
+    if rom:   # read into Latin by genealogy/scripts/romanize_scripts.py (Wikidata first, then our own readers)
         latin, lang = rom.romanize(name)
         return (latin, lang, "romanized (genealogy romanize_scripts)") if latin else None
     bare = "".join(name.replace("/", " ").split())
@@ -288,7 +287,7 @@ def main():
                 if got:
                     rows.setdefault(label, got)
     labels = wikidata_labels(qid_of) if qid_of else {}
-    # Their ja/zh/ko from Wikidata too, for the names in other scripts (Emma: "try wikidata" first).
+    # Their ja/zh/ko from Wikidata too, for the names in other scripts (Wikidata first).
     other = sorted(q for q, n in qid_of.items() if other_script(n))
     cjk_rows = []
     for i in range(0, len(other), 50):

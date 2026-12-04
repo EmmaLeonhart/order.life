@@ -1,12 +1,11 @@
 """
 Write each person's Gaiad legacy number into their {{c|...}} tags: {{c|Alpha}} becomes {{c|4|Alpha}}, the ID form of
-Gaiad/TAGS.md. Emma, 2026-10-29: "The idea is that we mass apply the existing numbers into the templates so that they
-become stable".
+Gaiad/TAGS.md: the existing numbers are applied to the tags en masse, so that they become stable.
 
 A tag's number is the legacy number of the record its name makes in gaiad.ged (the UID build_gaiad_ged.py gives that
 name, looked up in wikibase/analysis/gaiad_legacy_numbers.tsv): its own number, always. Merges are applied after, in
-the GEDCOM generation (wikibase/analysis/gaiad_legacy_merges.tsv). Emma, 2026-10-29: "Aster is 1 and Alpha is 4. The
-fact that 1 and 4 get merged after is the point". A name new since the freeze gets the next free number, added to the table.
+the GEDCOM generation (wikibase/analysis/gaiad_legacy_merges.tsv): Aster is 1 and Alpha is 4, and that 1 and 4 are
+merged afterwards is the point. A name new since the freeze gets the next free number, added to the table.
 Tags that already carry an ID are left as they are. Run again after new names are tagged.
 
     python Gaiad/scripts/stamp_legacy_ids.py
@@ -27,7 +26,7 @@ def main():
     rows = [r.split("\t") for r in lines[1:]]
     by_uid = {r[3]: int(r[0]) for r in rows if r[1] == "text" and r[3]}
     top = max(int(r[0]) for r in rows)
-    # ⛔ THE LEGACY TABLE IS FROZEN (Emma, 2026-11-28: "we should just be migrating off of the legacy numbers"). A new
+    # ⛔ THE LEGACY TABLE IS FROZEN (2026-11-28: the project is migrating off the legacy numbers). A new
     # tag still needs an ID, so it takes the next number above BOTH the table and every ID already in the verse (on
     # 2026-11-25 new tags were stamped 90850-90858, numbers the table had given split-off people on 2026-11-20), and
     # nothing is written to the table.

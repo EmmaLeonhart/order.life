@@ -1,6 +1,5 @@
 """
-A Chinese name for everyone without one: the method of planning/chinese-names.md, approved by Emma 2026-10-15
-("Build and apply").
+A Chinese name for everyone without one: the method of planning/chinese-names.md, approved 2026-10-15.
 
 Surname: one character for the first syllable of the house or family name (her example: Banu Hashim -> 哈 for
 Muhammad). Given name: one or two characters for the first syllables of the person's own given name. Characters come
@@ -139,14 +138,14 @@ def pinyin(chars):
     return out[:1].upper() + out[1:]
 
 
-# A person whose usual name is not transliterated into Chinese: the Chinese name is theirs, not generated
-# (Emma, 2026-10-30: "my name does not get transliterated"). qid -> (surname, given, surname pinyin, given pinyin).
+# A person whose usual name is not transliterated into Chinese: the Chinese name is theirs, not generated.
+# qid -> (surname, given, surname pinyin, given pinyin).
 OWN_CHINESE = {"Q2": ("李", "命玥", "Lǐ", "Mìngyuè")}
 
 
 def chinese_name_lines(sur, giv, sur_py=None, giv_py=None):
     """The Chinese-name object: pinyin with the surname in slashes, the characters as TRAN zh, labelled
-    "Chinese name" (Emma, 2026-10-30), generated or not. [] if the pinyin cannot be made."""
+    "Chinese name", generated or not. [] if the pinyin cannot be made."""
     sur_py = sur_py or pinyin(sur)
     giv_py = giv_py or pinyin(giv)
     if not sur_py or not giv_py:
