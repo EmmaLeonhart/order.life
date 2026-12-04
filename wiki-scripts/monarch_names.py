@@ -1,7 +1,5 @@
 """
-Temple names and Horus names for the monarchs (planning/monarch-names.md; Emma, 2026-10-15: "Build and apply").
-
-Emma, 2026-10-13: "Every monarch ever ... needs to have a temple name and a Horus name."
+Temple names and Horus names for the monarchs (planning/monarch-names.md): every monarch gets both.
 - Temple name (廟號), by the ruler's place among the holders of a position (wikibase/analysis/monarchs.tsv),
   ordered by birth year: the first 太祖, the second 太宗, the last 末帝, those between a virtue name in turn.
   Rulers whose own tradition gives temple or era names (Chinese, Korean, Vietnamese, Japanese) are left to those.
@@ -102,8 +100,7 @@ def build():
                                                          f"name, so by place: {how}")
             if a:
                 abrahamic[r["qid"]] = a
-    # Deeds or name, "whichever one's more notable" (Emma, 2026-11-27 ~19:5x; "We don't need to be ultra systematic
-    # about it"): wikibase/analysis/emperor_abrahamic_names.tsv names the emperors whose deeds outweigh the meaning of
+    # Deeds or name, whichever is more notable, without being strictly systematic about it: wikibase/analysis/emperor_abrahamic_names.tsv names the emperors whose deeds outweigh the meaning of
     # their temple name. The temple-name key (the tuple's second element, read by the Horus names) is kept.
     over = Path(__file__).resolve().parent.parent / "wikibase" / "analysis" / "emperor_abrahamic_names.tsv"
     if over.exists():
@@ -213,8 +210,7 @@ HORUS_FALLBACK = [("mrj-mꜣꜥt", "Beloved of Maat"), ("mrj-tꜣwj", "Beloved o
                   ("wꜣḥ-nswt", "Enduring in Kingship"), ("nfr-jb", "Good of Heart")]
 
 
-# ── Abrahamic names for Chinese emperors, from their temple names (Emma, 2026-10-15: "Abrahamic names of Chinese
-# emperors come from temple names"; by meaning, her choice): the temple name's first character, matched to the
+# ── Abrahamic names for Chinese emperors, from their temple names, by meaning: the temple name's first character, matched to the
 # Abrahamic name whose root means the same (the neo-kun'yomi table run backwards, plus a few roots beyond it).
 TEMPLE_TO_ABRAHAMIC = {
     "太祖": ("Abraham", "founder, as Abraham is father of many"), "高祖": ("Abraham", "founder"),
