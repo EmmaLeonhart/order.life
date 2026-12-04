@@ -2,10 +2,9 @@
 The Gaiad legacy numbers, held in the pipeline: gaiad.ged's numbering, its merges, and one NOTE per person, applied at
 the end of build_gaiad_ged.py.
 
-Emma, 2026-10-28: "I want all of the current IDs to be put in place as reference numbers with the string of gaiad
-legacy number", "they'd be put in the notes thing", "There's supposed to be one note" (the links first, then the
-quotes, then any article), and the duplicates the textual identification makes are merged "in the gedcom generation
-process", "we merge to the earlier one". And: "it needs to hold within the pipeline itself. Otherwise, it's useless."
+Every current id goes in as a reference number of type "Gaiad legacy number" and into the person's one NOTE (the
+links first, then the quotes, then any article); the duplicates the textual identification makes are merged in the
+GEDCOM generation, into the earlier one. All of it holds within the pipeline itself.
 
 The build numbers people by position (first appearance in the Gaiad, then the ancestry walk), so every chapter edit
 moved everyone after it (from I2663 on, 86,224 people moved between 2026-10-20 and 2026-10-29). So here:
@@ -17,8 +16,8 @@ moved everyone after it (from I2663 on, 86,224 people moved between 2026-10-20 a
               REFN <number> / TYPE Gaiad legacy number. Someone new gets the next free number, in file
               order, and is written into the table, so the number holds from then on (commit the table).
   order       the @I@ numbers are the order of first appearance, made again at every build with the gaps closed
-              (Emma, 2026-10-29: the people are created in order of appearance; the legacy numbers are "the internal
-              legacy reference numbers", in the REFN). Making each @I@ the legacy number (687c2954b) was a mistake.
+              (the people are created in order of appearance; the legacy numbers are the internal legacy
+              reference numbers, in the REFN). Making each @I@ the legacy number (687c2954b) was a mistake.
   merges      wikibase/analysis/gaiad_legacy_merges.tsv only: "<n> into <m>" moves n's names (as AKA), sources, notes and
               family links onto m and repoints everything at n to m; "<n> drop" removes a record that is not a person.
   one note    all of a person's NOTEs become one, at the place of the first: the links (with the legacy number at
@@ -74,7 +73,7 @@ def load_table():
 
 #: authority UUID -> the record's number in this build, filled by apply() once every record carries its UUID, so the
 #: build-time tables (splits, cuts, merges, bios) can name someone by UUID as well as by legacy number: someone new
-#: since the legacy freeze has no number (Emma, 2026-11-28: "migrating off of the legacy numbers").
+#: since the legacy freeze has no number (the project is migrating off the legacy numbers).
 BY_UUID = {}
 #: authority UUID -> the legacy number of the row that IS that UUID (before redirects), filled in apply(). A merged-away
 #: record carries its target's UUID, so only this finds it by its own (2026-12-02, the merges keyed by UUID).
@@ -194,7 +193,7 @@ def cut_links(indis, others):
 
 def load_merges():
     """[(n, "into", m) or (n, "drop", None)], from the table only. A tag ID that is not its name's number is a person of
-    its own, never a merge (Emma, 2026-10-29: "The ID indicates who they are"; the merges "get merged after")."""
+    its own, never a merge (the ID indicates who they are; merges are applied after)."""
     out = []
     if MERGES.exists():
         for r in MERGES.read_text(encoding="utf-8").split("\n")[1:]:
@@ -272,8 +271,7 @@ AUTH_COLUMNS = ["uuid", "redirect", "wiki_order_life", "familysearch", "geni", "
 
 
 class Authority:
-    """authority/individuals.tsv, the identity every record carries (Emma, 2026-11-28: "we should just be migrating off
-    of the legacy numbers"). A record is found by its legacy number (the frozen table), else its verse UID, else an id
+    """authority/individuals.tsv, the identity every record carries (replacing the legacy numbers). A record is found by its legacy number (the frozen table), else its verse UID, else an id
     it shares with exactly one row; someone found by none gets a new row once, keyed by the verse UID and ids it has,
     so the next build finds it again. A redirected UUID gives way to its target. Someone with no UID and no id has no
     durable key and gets none."""
@@ -291,7 +289,7 @@ class Authority:
                 self.by_legacy[int(x)] = r["uuid"]
             for x in filter(None, r.get("gaiad_verse_uid", "").split("|")):
                 self.by_vuid[x] = r["uuid"]
-            # never the old Wikibase's Qs (old_wikibase): "never joined on" (Emma, 2026-11-29); Wikidata as stored, wd:Qn
+            # never the old Wikibase's Qs (old_wikibase), which are never joined on; Wikidata as stored, wd:Qn
             for c in ("familysearch", "geni", "wikidata"):
                 for x in filter(None, r.get(c, "").split("|")):
                     ids[x[3:] if x.startswith("wd:") else x].add(r["uuid"])
@@ -342,8 +340,7 @@ class Authority:
 def apply(lines, register=True):
     """lines: the whole file. Returns (lines, stats)."""
     by_uid, by_id, by_name, top, shared = load_table()
-    # ⛔ THE LEGACY TABLE IS FROZEN (Emma, 2026-11-28: "the legacy numbers probably shouldn't be done, and we should
-    # just be migrating off of the legacy numbers"). Someone new gets a working number above the table, so the
+    # ⛔ THE LEGACY TABLE IS FROZEN (2026-11-28: the project is migrating off the legacy numbers). Someone new gets a working number above the table, so the
     # build's links hold, but no row is written and no "Gaiad legacy number" REFN: their identity is their UUID in
     # authority/individuals.tsv. (A new verse tag had been stamped with a number the table had already given a
     # split-off person, 90850 Prometheus against Bastian, and each build renumbered the split-off.)
