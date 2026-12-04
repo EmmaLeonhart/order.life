@@ -1,5 +1,10 @@
 # Chapter 265: The Monkey and the Hill of Crosses
 
+When {{c|3262|Nobunaga}} rose to bring the land
+Under one sword, he burned all {{p|Mount Hiei}} down,
+Fifteen-seventy-one; and by his hand
+Fell the warrior monks' thousand years' renown.
+
 In {{p|Nakamura}}, {{p|Owari}}, born low,
 A foot soldier's son, called the {{c|3846|Monkey}}, small,
 Warmed {{c|3262|Oda Nobunaga}}'s shoes so

@@ -55,11 +55,6 @@ Forged in the wars. The temples took up arms:
 For centuries; {{c|3270|Ikkō-ikki}}, from farms,
 Peasant Buddhists, held provinces in sway.
 
-And {{c|3262|Nobunaga}} would burn {{p|Mount Hiei}} down,
-Fifteen-seventy-one, and end the might
-Of warrior monks, a thousand years' renown;
-But in the fifteenth age, they still could fight.
-
 {{p|Japan}}, in fifty-three, the year that fell
 {{p|Constantinople}}, was split in its reign,
 But flowered in its arts; and, as a knell,
