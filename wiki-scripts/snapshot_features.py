@@ -13,6 +13,9 @@ SnapshotFeatures replays that table. The one thing still computed live is the na
 with no order.life id (readings, neo-kun'yomi, a generated Chinese name), which need no old-Wikibase data.
 
     python wiki-scripts/snapshot_features.py      # record: builds gaiad.ged once with the old tables, writes the table
+
+The old tables it recorded from were removed on 2026-12-04, so the table is final: it cannot be re-recorded, and
+that is intended (the old Wikibase "is not a thing that should exist"). Changes go into the table itself.
 """
 import csv
 import json
