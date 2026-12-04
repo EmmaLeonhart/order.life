@@ -42,17 +42,16 @@ jobs:
       - run: python build.py
 
       # Every family link written from both sides, or the build fails: MyHeritage will not export a GEDCOM that
-      # breaks this ("families or individuals that are not stored properly"). Emma, 2026-10-29.
+      # breaks this ("families or individuals that are not stored properly").
       - run: python wiki-scripts/check_gedcom_links.py site/gaiad.ged
 
-      # The old Wikibase as its own GEDCOM, beside gaiad.ged, for network analysis (Emma, 2026-11-17: "We can easily
-      # have GitHub Actions build a GEDCOM of the old Wikibase on the site ... I want to do network analysis on it").
+      # The old Wikibase as its own GEDCOM, beside gaiad.ged, for network analysis.
       # Built from the committed family tables; "<private>" records left out.
       - run: |
           python wiki-scripts/build_wikibase_ged.py wikibase/analysis site/wikibase.ged
           python wiki-scripts/check_gedcom_links.py site/wikibase.ged
 
-      # The downloads (Emma, 2026-10-14): the English Gaiad as PDF and EPUB, and a zip holding them
+      # The downloads: the English Gaiad as PDF and EPUB, and a zip holding them
       # with the GEDCOM. The zip is a GEDZIP (GEDCOM 7's package: gedcom.ged at the root, media files
       # beside it by relative path), so genealogy programs can open it and attachments can follow.
       - name: Install pandoc and Typst
@@ -61,7 +60,7 @@ jobs:
           sudo dpkg -i /tmp/pandoc.deb
           curl -sSfL https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz | tar -xJ -C /tmp
           sudo mv /tmp/typst-x86_64-unknown-linux-musl/typst /usr/local/bin/
-          # A CJK font, so the author line's 命玥 (Emma, 2026-11-10) prints instead of empty boxes.
+          # A CJK font, so the author line's 命玥 prints instead of empty boxes.
           sudo apt-get install -y -q fonts-noto-cjk > /dev/null
           pandoc --version | head -1 && typst --version
 
@@ -69,14 +68,14 @@ jobs:
         run: |
           python scripts/build_book.py /tmp/gaiad_book.md
           pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks --toc --toc-depth=2 -o site/gaiad.epub
-          # One book, two formats (Emma, 2026-10-15: "the PDF would be built from the EPUB"): the PDF is made from the EPUB.
-          # The filter drops the EPUB's hidden navigation. The subtitle is "A Daily Meditation on the History of Life", and the date line is "PDF built on" and the Gaian date (Emma, 2026-11-10).
+          # One book, two formats: the PDF is made from the EPUB.
+          # The filter drops the EPUB's hidden navigation. The subtitle is "A Daily Meditation on the History of Life", and the date line is "PDF built on" and the Gaian date.
           pandoc site/gaiad.epub -f epub --lua-filter scripts/epub_to_pdf.lua --toc --toc-depth=1 --pdf-engine=typst -M subtitle="A Daily Meditation on the History of Life" -M date="$(python scripts/build_book.py --built-on)" -o site/gaiad.pdf
-          # The PDF's title page as a picture, shown on /gaiad/ as the preview (Emma, 2026-11-10: "Cover image").
+          # The PDF's title page as a picture, shown on /gaiad/ as the preview.
           sudo apt-get install -y -q poppler-utils > /dev/null
           pdftoppm -png -f 1 -l 1 -singlefile -scale-to 900 site/gaiad.pdf site/gaiad-cover
           ls -la site/gaiad-cover.png
-          # "all these other formats" (Emma, 2026-10-14): Word, OpenDocument and plain text beside PDF and EPUB.
+          # The other formats: Word, OpenDocument and plain text beside PDF and EPUB.
           pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks --toc --toc-depth=2 -o site/gaiad.docx
           pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks --toc --toc-depth=2 -o site/gaiad.odt
           pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks -t plain -s --wrap=none -o site/gaiad.txt
@@ -88,8 +87,7 @@ jobs:
           (cd /tmp/gaiad-zip && zip -q -r -9 "$GITHUB_WORKSPACE/site/gaiad.zip" .)
           ls -la site/gaiad.pdf site/gaiad.epub site/gaiad.docx site/gaiad.odt site/gaiad.txt site/gaiad.zip
 
-      # One zip under each language directory (Emma, 2026-10-14: those versions "only contain English, Japanese,
-      # Chinese, and then whatever ... other language the directory is in"): its GEDCOM keeps English, Chinese and
+      # One zip under each language directory: its GEDCOM keeps English, Chinese and
       # Japanese, adds Wikidata's labels in that language, and leaves out Korean (wiki-scripts/language_gedcom.py);
       # the books in it are the English text, in every format the root zip has.
       - name: Build the language zips
