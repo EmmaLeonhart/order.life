@@ -31523,11 +31523,11 @@ One year, four ruled: first {{c|2495|Galba}}, losing life,
 {{c|2496|Otho}}, {{c|2497|Vitellius}}; and then the man,
 {{c|2498|Vespasian}}, who held it, and who planned
 {{p|Colosseum}}; and {{c|2499|Titus}}, son, began
-To burn the {{p|Second Temple}}, and the land
+To open it with games, and ruled the land;
 
-Was emptied: in the {{p|Arch of Titus}}, carved,
-The menorah borne west; the {{c|2500|Jews}} were spread
-Through all the realm; the {{p|Temple}}'s rite was starved.
+Was mourned in two short years; his brother came,
+Who feared all men, and by the knife fell dead;
+So the Flavian line ran out its name;
 And then the {{x|Five Good Emperors}}, who led:
 
 {{c|2501|Nerva}}, {{c|2502|Trajan}}, who took {{p|Dacia}}'s gold,
@@ -31782,6 +31782,16 @@ They waited his return; and then, in flame,
 The spirit came on them, on tongues, to burn;
 And so the word went out, in his own name,
 To all the world, to all who'd hear and learn.
+
+A generation later, in its turn,
+{{c|2499|Titus}} came with {{p|Rome}}'s legions to the town,
+And set the {{p|Second Temple}} there to burn;
+The menorah, in his arch carved, went down
+
+In triumph through {{p|Rome}}; and the {{c|2500|Jews}} were spread
+Through all the realm, the {{p|Temple}}'s rite was done;
+And still the little band would break the bread,
+And sing, and wait for the returning one.
 
 
 # Chapter 181: Buddhism Enters the Han
