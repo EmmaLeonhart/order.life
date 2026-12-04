@@ -100,8 +100,8 @@ BRIDGES = {
     # TWO RECORDS END OFF-ASTER: Q4617 Pedaiah of Rumah and his daughter Q4626 Zebudah.
     # That is the sources' own position rather than a loss -- **Wikidata records no parent
     # of any kind for Q20101444**, and Zebudah is a king's mother by marriage, not a
-    # Davidic descendant. This is the test that separates it from the six cases parked on
-    # Emma's ruling in queue.md: there, the record left rootless HAS a recorded parent that
+    # Davidic descendant. This is the test that separates it from the six cases parked for
+    # a ruling in queue.md: there, the record left rootless HAS a recorded parent that
     # the dump simply cannot route to Aster; here there is no parent to record.
     #
     # This tool cannot write P61, so Q200003 does not carry wd Q116923358 and Q4617 keeps
@@ -180,7 +180,7 @@ BRIDGES = {
     },
     # 2026-08-01. Tangle 22 of cycles_review.md, the Welsh Cynwrig/Tudur pedigree. This is
     # PURELY ADDITIVE and removes NO loop on its own -- it fills the hole that makes the
-    # loop's false edge look load-bearing. The cut itself needs Emma's ruling; see queue.md.
+    # loop's false edge look load-bearing. The cut itself needs a ruling; see queue.md.
     #
     # THE HOLE. Welsh names are the pedigree, and three of the four edges in that tangle are
     # spelled out by them:
@@ -357,8 +357,8 @@ BRIDGES = {
                                  "mother Takano no Niigasa"),
         ],
     },
-    # 2026-08-05. queue.md item 0c -- the severed Japanese imperial line. Emma ruled
-    # "create Ojin and reconnect" when asked.
+    # 2026-08-05. queue.md item 0c -- the severed Japanese imperial line: Ojin is created
+    # and the line reconnected (decided 2026-08-05).
     #
     # THE BREAK. The dump already holds an unbroken chain from Jimmu down eleven
     # generations: Q6432 Jimmu -> Q6456 Suizei -> Q6481 Annei -> Q6538 Itoku ->
@@ -501,9 +501,8 @@ BRIDGES = {
         ],
     },
     # 2026-08-06. queue.md item 0, THE HEADLINE -- the Indian line reaching living Koreans.
-    # Emma, 2026-08-06: "connect Heo Hwang-ok into the line with generated minor noble
-    # lineage connecting with our established people up to Rama ... like Rama's known
-    # descendants at one point continue the generations to Heo Hwang-ok."
+    # Heo Hwang-ok is connected into the line by a generated minor noble lineage: Rama's
+    # known descendants continue, generation by generation, down to her (decided 2026-08-06).
     #
     # THE STORY THE LINE TELLS, which is the only thing that makes it a result:
     #
@@ -618,7 +617,7 @@ BRIDGES = {
     # queue.md item 0c (2026-08-18), the rest of the Haji line. Two chains, fourteen
     # generations, every one of them an attested Wikidata record with a documented
     # filiation -- this imports records the original import skipped, it does not invent
-    # people. Emma ruled on 2026-08-18 that the five records with no English label anywhere
+    # people. Decided 2026-08-18: the five records with no English label anywhere
     # get a romanisation with the kanji kept as an alias, rather than a kanji label or
     # being left out. Those five say so in their own note; the other nine carry Wikidata's
     # English label unchanged.
