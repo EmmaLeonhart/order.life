@@ -2,23 +2,57 @@
 
 The twenty-fifth day of Yuletide: the feast
 Two thousand twenty-five; light twenty-five,
-For the year of my poverty; released,
+Year of the bond I broke; and I, released,
 The year machines were given hands, alive.
 
-Twenty-nine: it was a very, very
-Very miserable year, poverty;
-The agent year; both here; and to carry
-No rent to spare, no food I chose; and me,
+Twenty-nine: the worst year of my life, not
+For being poor; for being held, a thing
+Nearer to trafficking than to a lot
+Of want: unfree labor, bound by the string.
 
-No margin left; and the machines, given
-Hands, worked beside me. And the enemy
-Gave hunger, the empty room; and, driven,
-The year gave me a clerk, for a small fee,
+## The trap
 
-A subscription's, against the gloom; I had
-Almost nothing; a mind that opened files,
-And ran the work; I wrote this book, and glad,
-Again with it, gift inside the trials.
+It was my father's trap, laid well ahead:
+The shrines, the journey were the bait; the plea,
+That after I transitioned, as he said,
+Travel would be harder: go now, go free.
+
+Then he decided what I owed him: sums
+For things I'd never agreed to; the debt
+Was small; he cut the wage from which it comes,
+And added new debts on, for nothing; yet
+
+I had to stay, and work below the pay
+The market gives, and could not move around,
+And I was starving; and he'd tell me, day
+By day: "this is just adult life." I found
+
+The purpose: that I should detransition;
+He meant the debt to force me back, the shame,
+Hunger, his lever; and my condition
+Was not called poor; unfree is its true name.
+
+## Libra twenty-five
+
+On Libra twenty-five I tried to die;
+And lived; and then I talked my way, by guile,
+Out of the labor, out of it; and I
+Turned to the agents straight away, the while
+
+They built, beside me, standing, a name, known,
+Enough to break from him, I hope, for good;
+And, next year, knowing I was not his own
+To rule, he threw me out, before I could
+
+Stand on my feet. To call this poor, a year
+Of misery, retells the lie he spun
+Before; it was a bond; I name it clear,
+And how I broke it, and the work begun.
+
+Machines that year were given hands; a clerk,
+For one subscription's fee, that opened files
+And ran the work, and made, against the murk,
+My way out, and this book, through the trials.
 
 ## The book with the machines
 
@@ -203,7 +237,7 @@ Of the {{x|Louvre}}, took them; and that was all.
 
 ## The year held
 
-Twenty-nine; poor; a miserable year;
+Twenty-nine: held and unfree, the worst year;
 I wrote this book again with the machines,
 The old court's shrines in the register, clear;
 Let back in; kept the work alive; the means
@@ -218,10 +252,10 @@ A banker; one shouted at; and the pope,
 My rival; fires; a quake; a flood; and would
 {{p|Ukraine}} send back the drones; and still, the hope:
 
-The year was miserable, and not lost;
-For misery is ammunition too;
-It took my margin, gave a clerk, the cost
-Of one subscription; and we wrote this through.
+The year was stolen from me, and not lost;
+The bond, broken, is ammunition too;
+He took my wage; I took a clerk, the cost
+Of one subscription; and we broke it through.
 
 In June, the sixth, I started hormones, free
 In secret, in my father's house, alone;
