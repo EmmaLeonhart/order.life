@@ -74,7 +74,7 @@ MONTHS = [
     {"num": 14, "id": "horus",       "symbol": "𓅃", "element": "intercalary"},
 ]
 
-# Map wiki month names to our IDs. It is Scorpio, not Scorpius (Emma, 2026-11-09); the old id is kept as a redirect.
+# Map wiki month names to our IDs. It is Scorpio, not Scorpius; the old id is kept as a redirect.
 WIKI_MONTH_TO_ID = {
     "Sagittarius": "sagittarius", "Capricorn": "capricorn", "Aquarius": "aquarius",
     "Pisces": "pisces", "Aries": "aries", "Taurus": "taurus", "Gemini": "gemini",
@@ -191,7 +191,7 @@ MONTH_THEMES = {
 # to the planets where a language only counts them. Friday-Sunday are the three Sabbaths,
 # whose own names are kept; each has its tradition, function, letter and Gaiad figure.
 # element/stem: the PROPOSED Gaian five elements (odd heavenly stems over Tuesday-Saturday,
-# in the generating cycle). A proposal, not settled doctrine (Emma, 2026-10-20).
+# in the generating cycle). A proposal, not settled doctrine.
 WEEKDAYS = [
     {"num": 1, "id": "monday",    "planet": "Moon",    "symbol": "☽", "role": "mundane"},
     {"num": 2, "id": "tuesday",   "planet": "Mars",    "symbol": "♂", "role": "mundane",
@@ -422,8 +422,8 @@ def load_chapters():
 
 
 TAG_RE = re.compile(r'\{\{[cpx]\|(?:[^}|]*\|)?([^}|]+)\}\}')
-# A footnote, {{fn|plain prose}}, at the end of a verse line (Emma, 2026-10-24: "a footnote on every verse",
-# visible on the site and in the PDF; unstructured, unlike the tags). Gaiad/FOOTNOTES.md has the rules.
+# A footnote, {{fn|plain prose}}, at the end of a verse line, possible on every verse,
+# visible on the site and in the PDF; unstructured, unlike the tags. Gaiad/FOOTNOTES.md has the rules.
 FN_RE = re.compile(r'[ \t]*\{\{fn\|([^{}]*)\}\}')
 CHAR_TAG_RE = re.compile(r'\{\{([cpx])\|(?:[^}|]*\|)?([^}|]+)\}\}')
 
@@ -739,7 +739,7 @@ def _is_gaian_leap(gaian_year):
 def _neighbor_day(month_num, day, step, t):
     """The previous or next day of the perpetual calendar, across months, as (month_num, day, name).
 
-    The year is a cycle (Emma, 2026-10-13: "the final chapter wraps around to the first chapter"):
+    The year is a cycle (the final chapter wraps around to the first):
     Ophiuchus 28 is followed by Sagittarius 1, and Sagittarius 1 is preceded by Ophiuchus 28. The
     seven Horus days (month 14, leap years only) sit between Ophiuchus 28 and Sagittarius 1 on their
     own pages: Horus 1 follows from Ophiuchus 28 backwards, Horus 7 leads to Sagittarius 1.
@@ -783,9 +783,8 @@ _ICAL_DTSTAMP = f"DTSTAMP:{datetime.datetime.now(datetime.timezone.utc):%Y%m%dT%
 
 
 def _ical_built_on():
-    """The last line of every iCal description: the Gaian date the feed was built, so Emma can read when her calendar
-    last synced (Emma, 2026-11-10: "Add 'ical built on (Gaian date)' as a simple indicator ... at the end of every
-    description")."""
+    """The last line of every iCal description: the Gaian date the feed was built, so the subscriber can read when the
+    calendar last synced: "ical built on (Gaian date)" at the end of every description."""
     g = gregorian_to_gaian(site_today())
     name = "Horus" if g["month"] > 13 else MONTHS[g["month"] - 1]["id"].capitalize()
     return f"\U0001F504 iCal built on {name} {g['day']}, {g['year']} GE"
@@ -815,7 +814,7 @@ def _vevent(dtstart, summary, description, uid):
 
 # Load holiday and day-note data from the editable JSON file.
 _GAIAN_DAYS = json.loads((CONTENT_DIR / "gaian_days.json").read_text(encoding="utf-8"))
-# Each month's sign tied to its book of the Gaiad (Emma, 2026-11-10), shown on the month pages.
+# Each month's sign tied to its book of the Gaiad, shown on the month pages.
 _MONTH_SIGNS = json.loads((CONTENT_DIR / "month_signs.json").read_text(encoding="utf-8"))
 
 # Emma's ancestors' births and deaths keyed by Gaian day of the year (365-371 = Horus 1-7).
@@ -841,8 +840,7 @@ def _ancestor_lines(month_num, day_num, names=True):
 
 
 def _ancestor_when(e):
-    """The Gaian year only (Emma, 2026-10-17: the iCal was too large to sync; "Just have the Gaian dates ...
-    Just the Gaian years. No, not the Gregorian years, not the other stuff like that"). The day and month are
+    """The Gaian year only (the iCal was too large to sync with the Gregorian years and the rest). The day and month are
     the event's own day, so only the year is new information."""
     m = re.search(r"(\d+) GE", e.get("gaian") or "")
     if m:
@@ -1247,8 +1245,8 @@ def gaian_day_description(gaian_year, month_num, day_num):
         intro = (f"\U0001F4C5 {weekday_name}, Horus {day_num}, {gaian_year} GE "
                  f"(intercalary) · {greg}")
     # Fridays to Sundays are the three Sabbaths; Friday's begins with the 5pm candle lighting
-    # Each Sabbath with its letter, figure, function and tradition (WEEKDAYS; Emma, 2026-10-12 and 2026-10-20), and
-    # her words "On Friday I'm a Muslim, Saturday a Jew, Sunday a Christian" (Emma, 2026-11-10: "more texture").
+    # Each Sabbath with its letter, figure, function and tradition (WEEKDAYS), and
+    # the line "On Friday I'm a Muslim, Saturday a Jew, Sunday a Christian", for more texture.
     sabbath = {"Friday": ("\U0001F56F️ The first Sabbath: Alpha (Α), Aster's day, gathering and unification. "
                           "On Friday I'm a Muslim: \U0001F54C Jummah at 1pm; candles at 5pm Vancouver time begin the three Sabbaths"),
                "Saturday": ("\U0001F54A️ The second Sabbath: Lambda (Λ), Leona's day, rest, growth and discipline. "
@@ -1454,8 +1452,7 @@ def _ical_year_holidays(gy, month_display, lang="en"):
 
 def _ical_year_daily(gy, month_display, lang="en", ancestor_window=None):
     """Return list of (date, vevent_str) for every day of a Gaian year. With ancestor_window (lo, hi), only days in it
-    name the ancestors (Emma, 2026-11-12: "extend it to full current calendar year plus two adjacent ones, but only
-    ancestors listed in +/- 6 months from it")."""
+    name the ancestors (the feeds cover three years, the ancestors only +/- 6 months)."""
     events = []
     is_leap = _is_gaian_leap(gy)
     num_months = 14 if is_leap else 13
@@ -1562,7 +1559,7 @@ def _ical_year_seasons(gy, lang="en"):
 
     # Halloween week (Libra 21-28) and the Niinamesai/Thanksgiving period (Scorpio 16-25), as multi-day spans like
     # Lent: the same two spans as the year-festivals page (static/js/year-festivals.js), in the feed her Google
-    # Calendar subscribes to (Emma, 2026-11-27: "they are to be in the .ics").
+    # Calendar subscribes to.
     try:
         h_start = _gaian_day_to_greg(gy, 11, 21)
         h_end   = _gaian_day_to_greg(gy, 11, 28)
@@ -1622,9 +1619,8 @@ def _ical_year_seasons(gy, lang="en"):
             f"gaian-{gy}-eastertide@order.life"
         )))
 
-        # Ramadan as a span beside its four Fridays (Emma, 2026-10-24: "Ramadan should appear as a span plus the four
-        # Fridays, but ... our effective way that we treat Ramadan is through the four Fridays"; "when Ramadan
-        # overlaps with Lent, we perceive it as being auspicious").
+        # Ramadan as a span beside its four Fridays: the span is shown, but Ramadan is kept through the four
+        # Fridays; when Ramadan overlaps with Lent, that is taken as auspicious.
         ram, fitr, _adha = _islamic_events_for_year(iso_year)
         if ram:
             ram_desc = (f"Ramadan: {_fmt_greg(ram)} to {_fmt_greg(fitr - datetime.timedelta(days=1))}. "
@@ -1642,11 +1638,11 @@ def _ical_year_seasons(gy, lang="en"):
 
 
 # The daily prayers, timed on Pacific time (the site's own clock, site_today()) and repeated by RRULE so they
-# cost a few lines rather than one event a day. Emma, 2026-10-23: "noon prayers for every place", "5pm candle
-# lighting", "Jummah whenever on Friday it is appropriate", "Noon and 5pm prayers all time". Jummah is held in
+# cost a few lines rather than one event a day: noon prayers for every place, 5pm candle lighting, Jummah on
+# Friday when appropriate, noon and 5pm prayers always. Jummah is held in
 # the noon (Dhuhr) hour; 1pm is the usual congregation time.
 _ICAL_TZ_PACIFIC = (
-    # Vancouver time (Emma, 2026-11-10: "switch to Vancouver time"). British Columbia kept UTC-7 when the clocks went
+    # Vancouver time. British Columbia kept UTC-7 when the clocks went
     # back on 1 November 2026, while Los Angeles went to UTC-8, so a feed pinned to Los Angeles showed every prayer an
     # hour late in Vancouver. Summer/winter time until then; UTC-7 all year from 1 November 2026.
     "BEGIN:VTIMEZONE\r\nTZID:America/Vancouver\r\n"
@@ -1660,14 +1656,14 @@ _ICAL_TZ_PACIFIC = (
 )
 
 # (uid key, hour, minutes long, BYDAY or None for daily, summary en, summary ja, description en)
-# The four daily prayers (Emma, 2026-10-24: "11:45 pm, 5pm, Noon, 8am") and the two Friday ones; hours on Pacific
+# The four daily prayers (11:45 pm, 5pm, noon, 8am) and the two Friday ones; hours on Pacific
 # time, (hour, minute) where the minute is not 0.
 _ICAL_PRAYERS = [
     ("morning", 8, 15, None, "\U0001F557 Morning prayer", "\U0001F557 \u671d\u306e\u7948\u308a",
      "\U0001F557 The morning prayer, every day at 8:00 Vancouver time.\n\U0001F4D6 the day's chapter: https://order.life/gaiad/"),
     ("noon", 12, 15, None, "\U0001F55B Noon prayer", "\U0001F55B \u6b63\u5348\u306e\u7948\u308a",
      "\U0001F55B The noon prayer, every day at 12:00 Vancouver time.\n\U0001F4D6 the readings: https://order.life/gaiad/"),
-    # The 2pm prayer (Emma, 2026-11-10: "Need 2pm event every day").
+    # The 2pm prayer, every day.
     ("afternoon", 14, 15, None, "\U0001F551 2pm prayer", "\U0001F551 午後2時の祈り",
      "\U0001F551 The afternoon prayer, every day at 14:00 Vancouver time.\n\U0001F4D6 the readings: https://order.life/gaiad/"),
     ("five", 17, 15, None, "\U0001F554 5pm prayer", "\U0001F554 \u5348\u5f8c5\u6642\u306e\u7948\u308a",
@@ -1680,7 +1676,7 @@ _ICAL_PRAYERS = [
      "\U0001F4C5 the week: https://order.life/calendar/week/"),
     ("jummah", 13, 60, "FR", "\U0001F54C Jummah", "\U0001F54C \u30b8\u30e5\u30e0\u30a2\uff08\u91d1\u66dc\u793c\u62dd\uff09",
      "\U0001F54C Friday congregational prayer, in the noon hour.\n\U0001F4C5 the week: https://order.life/calendar/week/"),
-    # More texture for the second and third Sabbaths (Emma, 2026-11-10: "Three Sabbaths need more texture").
+    # More texture for the second and third Sabbaths.
     ("shabbat", 10, 60, "SA", "\U0001F54D Shabbat morning", "\U0001F54D 安息日の朝",
      "\U0001F54D The second Sabbath, Lambda (Λ), Leona's day: rest, growth and discipline. The Shabbat morning gathering.\n"
      "\U0001F4C5 the week: https://order.life/calendar/week/saturday/"),
@@ -1692,9 +1688,8 @@ _ICAL_PRAYERS = [
 
 def _ical_prayers(first_day, last_day, lang="en"):
     """The timed prayers as one VEVENT per prayer per day, from first_day to last_day (dates), each titled with its
-    Gaian date and chapter (Emma, 2026-10-24: "The entire purpose of them is to include the date"; she chose
-    "Gaian date + chapter"). They are intentionally NOT repeating events (Emma: "They are intentionally not repeating
-    events ... the purpose of them is to force Apple Watch to display the date"). Never turn them back into an RRULE."""
+    Gaian date and chapter: their whole purpose is to carry the date. They are intentionally NOT repeating events,
+    so that Apple Watch displays the date. Never turn them back into an RRULE."""
     out = []
     d = first_day
     while d <= last_day:
@@ -1774,9 +1769,8 @@ def generate_ical_files(site_dir):
     }
 
     # The current feeds cover the whole current Gaian year and the years either side of it, and name the ancestors only
-    # within six months of the build (Emma, 2026-11-12: "the calendar isn't even a full year. Is way too small in order
-    # to get the ancestors to fit. Imo extend it to full current calendar year plus two adjacent ones, but only
-    # ancestors listed in +/- 6 months from it"). This replaces her 2026-10-24 "+/- 6 months" window for everything:
+    # within six months of the build (2026-11-12; less than a full year was too small to fit the ancestors). This
+    # replaces the 2026-10-24 "+/- 6 months" window for everything:
     # three whole years with every ancestor named had made 7 MB.
     anc_window = (today - datetime.timedelta(days=183), today + datetime.timedelta(days=183))
 
@@ -1960,7 +1954,7 @@ def generate_gedcom7(out_path):
     """
     try:
         sys.path.insert(0, str(SCRIPT_DIR / "wiki-scripts"))
-        # The one /gaiad.ged (Emma, 2026-10-15): the Gaiad's individuals by first appearance, then her ancestry.
+        # The one /gaiad.ged: the Gaiad's individuals by first appearance, then her ancestry.
         from build_gaiad_ged import build as build_gaiad_ged, next_free
 
         stats = build_gaiad_ged(next_free(out_path))
@@ -2275,7 +2269,7 @@ def build_site():
     # The same genealogy as GEDCOM 7 with permanent IDs on every person, served at /gaiad.ged
     print("Exporting GEDCOM 7...")
     gedcom7_stats = generate_gedcom7(SITE_TMP_DIR / "gaiad.ged")
-    # The preview on /gaiad/ (Emma, 2026-11-10: the PDF and the GEDCOM "with preview text explaining what they are"):
+    # The preview on /gaiad/ (the PDF and the GEDCOM, with preview text explaining what they are):
     # the counts, and the opening of the file's first person record (I1, Aster) as it really reads.
     gedcom_preview = None
     try:
@@ -2292,12 +2286,12 @@ def build_site():
 
     # Generate iCal files (language-agnostic, root-level). Moved up from the end of the build so the /gaiad/ page can
     # preview them. /gaiad.ical is the daily feed, a copy of /calendar/ical/current.ics, the one Emma subscribes to
-    # (Emma, 2026-11-10: "gaiad.ical should exist ... ical is the standard calendar should mirror the one I use").
+    # (the standard calendar mirrors the one in use).
     print("\nGenerating iCal files...")
     generate_ical_files(SITE_TMP_DIR)
     shutil.copyfile(SITE_TMP_DIR / "calendar" / "ical" / "current.ics", SITE_TMP_DIR / "gaiad.ical")
     # /gaiad.ics is the same feed under the standard extension, the one to subscribe to; .ical is the download
-    # (Emma, 2026-11-10: "Current.ics i guess would be gaiad.ics"). current.ics stays: her Google Calendar uses it.
+    # current.ics stays: her Google Calendar uses it.
     shutil.copyfile(SITE_TMP_DIR / "calendar" / "ical" / "current.ics", SITE_TMP_DIR / "gaiad.ics")
     ical_preview = None
     try:
@@ -2314,7 +2308,7 @@ def build_site():
             if "T" in start:
                 timed.append((f"{start[9:11]}:{start[11:13]}", what))
             elif not title:
-                # The day's all-day event as a calendar app shows it (Emma's screenshot, 2026-11-10): its title, then
+                # The day's all-day event as a calendar app shows it: its title, then
                 # its description: the date, the chapter's summary, the links, the first ancestors.
                 title = what
                 description = [l for l in unescape(fields.get("DESCRIPTION", "")).split("\\n") if l.strip()]
@@ -2652,7 +2646,7 @@ def build_site():
                 "wiki_overview": wiki_month.get("overview"),
                 "month_theme_title": theme[0] if theme else None,
                 "month_theme_desc": theme[1] if theme else None,
-                # the sign and the book (Emma, 2026-11-10)
+                # the sign and the book
                 "month_sign": _MONTH_SIGNS.get(m["id"]),
                 "month_holidays": {
                     h["day"]: {
@@ -2711,7 +2705,7 @@ def build_site():
         render_page(env, "gaiad/index.html", gaiad_dir / "index.html",
                     {**ctx, "chapters": chapters, "gedcom_preview": gedcom_preview,
                      "ical_preview": ical_preview, "epub_preview": epub_preview})
-        # /gaiad/pdf/: the shareable link for the PDF, with a link preview (Emma, 2026-11-10: "I see no preview here")
+        # /gaiad/pdf/: the shareable link for the PDF, with a link preview
         (gaiad_dir / "pdf").mkdir(parents=True, exist_ok=True)
         render_page(env, "gaiad/pdf.html", gaiad_dir / "pdf" / "index.html", ctx)
 
@@ -2723,8 +2717,7 @@ def build_site():
             ch_data = chapters.get(ch_num)
             ch_notes = []
             # Stanzas, numbered from 1, so a passage can be cited as Gaiad N.S and linked as #sS.
-            # Each tagged name links to its character page (Emma's backlog item, chosen 2026-10-21: "names in
-            # the verse link nowhere"); the tagged text splits into the same stanzas as the plain one.
+            # Each tagged name links to its character page (so names in the verse link somewhere); the tagged text splits into the same stanzas as the plain one.
             ch_stanzas = [link_stanza(s.strip("\n"), genealogy, ch_notes)
                           for s in re.split(r"\n\s*\n", ch_data[2].replace("\r", "")) if s.strip()] if ch_data and ch_data[1] else []
             ch_ctx = {
@@ -2741,8 +2734,8 @@ def build_site():
                 "further_reading": further_reading.get(ch_num, []) if lang == DEFAULT_LANG else [],
             }
             render_page(env, "gaiad/chapter.html", ch_dir / "index.html", ch_ctx)
-            # /gaiad/1/ and /gaiad/01/ redirect to /gaiad/001/ (Emma, 2026-10-29: "Leading zeroes get added so that it
-            # reaches a normal length of 3 characters"); a stanza anchor (#s7) is carried across
+            # /gaiad/1/ and /gaiad/01/ redirect to /gaiad/001/ (leading zeroes are added to
+            # a normal length of 3 characters); a stanza anchor (#s7) is carried across
             target = f"{base}/gaiad/{ch_num:03d}/"
             for short in {str(ch_num), f"{ch_num:02d}"} - {f"{ch_num:03d}"}:
                 (gaiad_dir / short).mkdir(parents=True, exist_ok=True)
@@ -2835,7 +2828,7 @@ def build_site():
             sec_dir.mkdir(parents=True, exist_ok=True)
             render_page(env, f"sections/{section}.html", sec_dir / "index.html", ctx)
 
-        # ── About page (English only; Emma, 2026-10-18: from her ChatGPT conversation of that day) ──
+        # ── About page (English only; from a ChatGPT conversation of 2026-10-18) ──
         if lang == "en":
             about_dir = lang_dir / "about"
             about_dir.mkdir(parents=True, exist_ok=True)
@@ -2921,7 +2914,7 @@ def build_site():
     # Write custom 404 page for GitHub Pages
     shutil.copy(TEMPLATES_DIR / "404.html", SITE_TMP_DIR / "404.html")
 
-    # order.life/artifact.pdf (Emma, 2026-10-18): the briefing on Lifeism and its traditions, written for ChatGPT.
+    # order.life/artifact.pdf: the briefing on Lifeism and its traditions, written for ChatGPT.
     # Built locally from docs/artifact.md with pandoc + Typst (CI has no CJK fonts), so the PDF itself is committed.
     shutil.copy(SCRIPT_DIR / "docs" / "artifact.pdf", SITE_TMP_DIR / "artifact.pdf")
 
