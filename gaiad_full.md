@@ -35458,11 +35458,6 @@ Forged in the wars. The temples took up arms:
 For centuries; {{c|3270|Ikkō-ikki}}, from farms,
 Peasant Buddhists, held provinces in sway.
 
-And {{c|3262|Nobunaga}} would burn {{p|Mount Hiei}} down,
-Fifteen-seventy-one, and end the might
-Of warrior monks, a thousand years' renown;
-But in the fifteenth age, they still could fight.
-
 {{p|Japan}}, in fifty-three, the year that fell
 {{p|Constantinople}}, was split in its reign,
 But flowered in its arts; and, as a knell,
@@ -41159,6 +41154,11 @@ Set the place for the absent, there, below.
 
 
 # Chapter 265: The Monkey and the Hill of Crosses
+
+When {{c|3262|Nobunaga}} rose to bring the land
+Under one sword, he burned all {{p|Mount Hiei}} down,
+Fifteen-seventy-one; and by his hand
+Fell the warrior monks' thousand years' renown.
 
 In {{p|Nakamura}}, {{p|Owari}}, born low,
 A foot soldier's son, called the {{c|3846|Monkey}}, small,
