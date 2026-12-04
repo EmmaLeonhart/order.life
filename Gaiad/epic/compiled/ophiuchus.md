@@ -4700,7 +4700,7 @@ Of {{p|Stockton}}, eighty-six: a branch was raised,
 {{c|4744|Sarutahiko}}'s, of {{p|Suzuka}}, praised;
 In ninety-two, at {{p|Granite Falls}}, begun
 
-By {{c|4745|Lawrence Barrish}}, in the wood; the two
+By {{c|4745|Koichi Barrish}}, in woods; the two
 Became one; licensed by the chief priest, he,
 One teacher to one student; they came through
 For the river, misogi, cold; to be
