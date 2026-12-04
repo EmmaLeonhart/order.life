@@ -231,14 +231,17 @@ def graft_synoptic(persons, parents_of, mode="emma"):
             persons[r["sid"]] = {"qid": r["sid"], "label": r["name"],
                                  "sex": {"M": SEX_MALE, "F": SEX_FEMALE}.get(r["sex"], ""),
                                  "birth": r["birth"], "death": r["death"], "gedcom": "",
-                                 "wikidata_qid": r["wikidata"], "geni_id": r["geni"],
+                                 "wikidata_qid": r["wikidata"].removeprefix("wd:"), "geni_id": r["geni"],
                                  "_fs": r["familysearch"], "_synoptic": True}
     with open(ana / "synoptic_drop.tsv", encoding="utf-8", newline="") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
-            if r["parent"] in parents_of.get(r["child"], []):
-                parents_of[r["child"]].remove(r["parent"])
+            # old:Qn / wd:Qn in the file since 2026-12-04 (every stored Q carries its namespace); bare in use
+            pa, ch = r["parent"].removeprefix("old:"), r["child"].removeprefix("old:")
+            if pa in parents_of.get(ch, []):
+                parents_of[ch].remove(pa)
     with open(ana / "synoptic_edges.tsv", encoding="utf-8", newline="") as fh:
-        edges = [(r["parent"], r["child"]) for r in csv.DictReader(fh, delimiter="\t")]
+        edges = [(r["parent"].removeprefix("old:"), r["child"].removeprefix("old:"))
+                 for r in csv.DictReader(fh, delimiter="\t")]
     if mode == "emma":
         up = {}
         for p, c in edges:

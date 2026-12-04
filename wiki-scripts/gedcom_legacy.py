@@ -96,9 +96,12 @@ def load_splits():
         return []
     rows = [r.split("\t") for r in SPLITS.read_text(encoding="utf-8").split("\n")[1:] if r.strip()]
     lst = lambda s: [x for x in s.split("|") if x]
-    return [dict(n=key(r[0]), m=int(r[1]), name=r[2], names=lst(r[3]), ids=lst(r[4]),
+    # The file stores old:Qn (an old Wikibase REFN) and wd:Qn (a Wikidata EXID or link), every stored Q carrying its
+    # namespace (2026-12-04); the records at this stage still hold them bare, so the prefix is dropped to match.
+    bare = lambda s: [x.split(":", 1)[1] if x.startswith(("old:", "wd:")) else x for x in lst(s)]
+    return [dict(n=key(r[0]), m=int(r[1]), name=r[2], names=lst(r[3]), ids=bare(r[4]),
                  child_of={key(x) for x in lst(r[5])} - {None}, spouses={key(x) for x in lst(r[6])} - {None},
-                 links=lst(r[7]),
+                 links=bare(r[7]),
                  primary_trans=r[8].strip() == "yes", old_primary=r[9].strip())
             for r in rows]
 
