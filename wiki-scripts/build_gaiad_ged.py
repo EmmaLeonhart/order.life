@@ -592,7 +592,20 @@ def resolved_names():
     return out
 
 
-ITEMS = ROOT / "wikibase" / "items"
+OLD_P5 = ROOT / "wikibase" / "analysis" / "old_wikibase_gedcom_full_names.tsv"
+_OLD_P5 = None
+
+
+def _old_p5():
+    """{old:Qn: [P5 text, ...]} from the extracted table, read once."""
+    global _OLD_P5
+    if _OLD_P5 is None:
+        _OLD_P5 = {}
+        if OLD_P5.exists():
+            for row in OLD_P5.read_text(encoding="utf-8").splitlines()[1:]:
+                q, t = (row.split("\t") + [""])[:2]
+                _OLD_P5.setdefault(q, []).append(t)
+    return _OLD_P5
 _CLADE = re.compile(r"^(.*?)\s*/([^/]+)/\s*$")
 _SURNAME_OK = re.compile(r"^[A-Z][A-Za-z\- ]*$")
 
@@ -604,17 +617,10 @@ def clade_surname(name, qid):
     person's own sources, never guessed. Taken only where P5's given part is this same name and the surname is a plain
     Latin-script name: no parentheses (Callisto /(Mortal)/), no titles or descriptions ("of", "the"), no other script.
     """
-    p = ITEMS / f"{qid}.json"
-    if not p.exists():
-        return None
-    try:
-        import json
-        d = json.loads(p.read_text(encoding="utf-8"))
-    except Exception:
-        return None
-    for c in d.get("claims", {}).get("P5", []):
-        v = c.get("mainsnak", {}).get("datavalue", {}).get("value", {})
-        t = v.get("text", "") if isinstance(v, dict) else ""
+    # 2026-12-04 (rework item, the old Wikibase on its way out of order.life): read from the extracted table
+    # wikibase/analysis/old_wikibase_gedcom_full_names.tsv, every old item's P5 that marks a surname, instead of the
+    # 165,117 item files; the same texts, so the build does not change.
+    for t in _old_p5().get(f"old:{qid}", []):
         m = _CLADE.match(t)
         if not m:
             continue
