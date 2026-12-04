@@ -39919,6 +39919,21 @@ Of numbers westward, and the sky's own key,
 The abacus; at one thousand, the signs
 Were read as doom; the world went on, set free.
 
+And yet the blood ran on: from Jesus' line,
+By Mary Magdalene, through Justus, and
+Then Rome's Petronii, through whom the old vine
+Ran on, a thousand years, from hand to hand,
+
+Through counts of Nordgau, Egisheim, the Rhine,
+Of Carinthia, Burgundy, Lorraine;
+Until his blood took up the keys: a sign
+That heaven's chair was his by blood again:
+
+Gregory the Fifth; Leo the Ninth; then
+Damasus the Second, Victor; the reign
+Of Stephen; Urban, who called out the men
+To march; Callixtus; seven, of his vein.
+
 In ten-fifty-four, legates at the stone
 At {{p|Hagia Sophia}} laid their bull
 Of excommunication; {{p|East}}, alone,
