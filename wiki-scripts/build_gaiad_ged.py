@@ -734,12 +734,12 @@ PLACEHOLDER = re.compile(r"^(nn|n\.n\.|unknown|unnamed|\?+|q\d+)(\s|$)", re.I)
 
 
 def wikidata_names():
-    """{qid: (label, family name)} from make_wikidata_primary_names.py."""
+    """{qid: (label, family name, family-name item)} from make_wikidata_primary_names.py (the item bare, wd: taken off)."""
     out = {}
     if WIKIDATA_NAMES.exists():
         for row in WIKIDATA_NAMES.read_text(encoding="utf-8").splitlines()[1:]:
-            q, label, fam = (row.split("\t") + ["", ""])[:3]
-            out[q] = (label, fam)
+            q, label, fam, fq = (row.split("\t") + ["", "", ""])[:4]
+            out[q] = (label, fam, fq.removeprefix("wd:"))
     return out
 
 
@@ -751,7 +751,7 @@ def wikidata_first(lines, table):
     hit = table.get(qid) if qid else None
     if not hit or not hit[0] or PLACEHOLDER.match(hit[0]):
         return lines, False
-    label, fam = hit
+    label, fam, fam_q = hit
     i = next((k for k, l in enumerate(lines) if l.startswith("1 NAME ")), None)
     if i is None:
         return lines, False
@@ -763,16 +763,19 @@ def wikidata_first(lines, table):
         return lines, False
     surnames = [l[7:].strip() for l in lines if l.startswith("2 SURN ")]
     sur = None
+    sur_q = ""
     for cand in ([fam] if fam else []) + sorted(surnames, key=len, reverse=True):
         m = re.search(r"(?<!\w)" + re.escape(cand) + r"(?!\w)", label, re.I) if cand else None
         if m:
             sur = m
+            sur_q = fam_q if cand == fam else ""
             break
     new_text = label if not sur else f"{label[:sur.start()]}/{sur.group(0)}/{label[sur.end():]}"
     new_text = " ".join(new_text.split())
     old = lines[i][7:].strip()
-    if " ".join(old.replace("/", " ").split()) == " ".join(new_text.replace("/", " ").split()) and "/" in old:
-        return lines, False   # the tree already has this name, with its surname marked
+    if " ".join(old.replace("/", " ").split()) == " ".join(new_text.replace("/", " ").split()) and "/" in old \
+            and not sur_q:
+        return lines, False   # the tree already has this name, with its surname marked (and no family-name item to add)
     j = i + 1
     while j < len(lines) and not lines[j].startswith(("0 ", "1 ")):
         j += 1
@@ -789,7 +792,15 @@ def wikidata_first(lines, table):
             continue
         k += 1
     usual = ["2 NOTE Usual name"] if "2 NOTE Usual name" in old_block else []
-    new = [f"1 NAME {new_text}"] + ([f"2 SURN {sur.group(0)}"] if sur else []) + trans + usual
+    # Emma, 2026-11-30 ("Everything here is intentional"): the Wikidata display name is NAME with no slashes; the parts are
+    # GIVN and SURN, each with its Wikidata item as a level-3 _QID, bare. Only the family-name item is known (P734); no
+    # given-name item is fetched, so GIVN carries none rather than a guess.
+    if sur:
+        givn = " ".join((label[:sur.start()] + " " + label[sur.end():]).split())
+        parts = ([f"2 GIVN {givn}"] if givn else []) + [f"2 SURN {sur.group(0)}"] + ([f"3 _QID {sur_q}"] if sur_q else [])
+        new = [f"1 NAME {' '.join(label.split())}"] + parts + trans + usual
+    else:
+        new = [f"1 NAME {new_text}"] + trans + usual
     aka = ["1 NAME " + old_block[0][7:], "2 TYPE AKA"] + [l for l in old_block[1:] if not l.startswith("2 TYPE") and l not in usual]
     out = lines[:i] + new + aka + lines[j:]
     # A later NAME that is now the same as the primary is a repeat, not another name.

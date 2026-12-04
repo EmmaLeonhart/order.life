@@ -53,13 +53,19 @@ def main():
         with open(LIVE, encoding="utf-8", newline="") as fh:
             for r in csv.DictReader(fh, delimiter="\t"):
                 if r["family_name"]:
-                    live[r["qid"]] = r["family_name"]
+                    live[r["qid"]] = (r["family_name"], r["family_name_qid"])
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
-        f.write("qid\tlabel\tfamily_name\n")
+        # family_name_qid: the family-name item itself, wd:-prefixed (every stored Q carries its namespace); the GEDCOM
+        # writes it bare as SURN's level-3 _QID (Emma, 2026-11-30: "Everything here is intentional").
+        f.write("qid\tlabel\tfamily_name\tfamily_name_qid\n")
         for q in sorted(want):
             lb = labels.get(q, "")
             if lb:
-                f.write(f"{q}\t{lb}\t{sur.get(fam.get(q, ''), '') or live.get(q, '')}\n")
+                fq = fam.get(q, "")
+                name = sur.get(fq, "")
+                if not name and q in live:
+                    name, fq = live[q]
+                f.write(f"{q}\t{lb}\t{name}\t{('wd:' + fq) if name and fq else ''}\n")
     print(f"{len(want)} Wikidata ids in the ancestry, {sum(1 for q in want if labels.get(q))} with a label -> {OUT}")
 
 
