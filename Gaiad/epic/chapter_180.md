@@ -229,3 +229,13 @@ They waited his return; and then, in flame,
 The spirit came on them, on tongues, to burn;
 And so the word went out, in his own name,
 To all the world, to all who'd hear and learn.
+
+A generation later, in its turn,
+{{c|2499|Titus}} came with {{p|Rome}}'s legions to the town,
+And set the {{p|Second Temple}} there to burn;
+The menorah, in his arch carved, went down
+
+In triumph through {{p|Rome}}; and the {{c|2500|Jews}} were spread
+Through all the realm, the {{p|Temple}}'s rite was done;
+And still the little band would break the bread,
+And sing, and wait for the returning one.
