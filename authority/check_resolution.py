@@ -63,7 +63,9 @@ for r in recs:
             agree += 1
         else:
             disagree += 1
-            bad.append((r[0], next((l[7:] for l in r if l.startswith("1 NAME ")), ""), k, u, next(iter(s))))
+            # a Wikidata EXID is stored wd:Qn (every stored Q carries its namespace; Emma, 2026-11-29)
+            kk = "wd:" + k if k[:1] == "Q" and k[1:].isdigit() else k
+            bad.append((r[0], next((l[7:] for l in r if l.startswith("1 NAME ")), ""), kk, u, next(iter(s))))
     report["records whose ids all agree" if agree and not disagree else
            "records with an id pointing elsewhere" if disagree else "records with no id to check"] += 1
 with open(HERE / "resolution-check.tsv", "w", encoding="utf-8", newline="\n") as fh:

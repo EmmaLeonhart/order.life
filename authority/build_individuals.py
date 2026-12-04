@@ -180,7 +180,7 @@ with open(OUT.parent / "left-out.tsv", "w", encoding="utf-8", newline="\n") as f
 in_by_verse, own_rows, in_by_uuid = collections.defaultdict(set), {}, collections.defaultdict(set)
 if ITEMS.exists():
     for r in csv.DictReader(open(ITEMS, encoding="utf-8"), delimiter="\t"):
-        v = "in:" + r["q"]
+        v = r["q"] if r["q"].startswith("in:") else "in:" + r["q"]   # written in:Qn since 2026-12-04
         if r["key_kind"] == "legacy":
             if r["key"] in rows:
                 rows[r["key"]]["wiki_order_life"].add(v); report["in:Q on its legacy row"] += 1
