@@ -1361,6 +1361,28 @@ def walk_numbering(recs, imap, n):
     return imap, fmap, n
 
 
+OLD_TYPE = "old order.life Wikibase number, not an identity"
+
+
+def mark_old_wikibase_ids(w):
+    """Every `1 REFN Qn` / `2 TYPE order.life` in the output becomes `1 REFN old:Qn` / `2 TYPE <OLD_TYPE>`.
+
+    Those numbers are the old Wikibase's (the legacy GEDCOM's REFNs and the joins made from them), not the new
+    wiki.order.life's. Emma, 2026-11-29 (the inochi-no-michikyo rework item): old Qs are "literally nothing", never
+    identity, and every stored Q carries its namespace. The build still uses them internally to find each person's
+    features; only the published file is marked, at the last step."""
+    out, n = [], 0
+    for i, line in enumerate(w):
+        if line.startswith("2 TYPE order.life") and line.strip() == "2 TYPE order.life" and out \
+                and re.fullmatch(r"1 REFN Q\d+", out[-1].strip()):
+            out[-1] = "1 REFN old:" + out[-1].strip()[7:]
+            out.append(f"2 TYPE {OLD_TYPE}")
+            n += 1
+        else:
+            out.append(line)
+    return out, n
+
+
 def build(out_path):
     w = []
     add = w.append
@@ -1728,8 +1750,9 @@ def build(out_path):
     import gedcom_legacy
     w, legacy_stats = gedcom_legacy.apply(w)
     w = walk_order_families(w)
+    w, n_old = mark_old_wikibase_ids(w)
     out_path.write_text("\n".join(w) + "\n", encoding="utf-8-sig", newline="\n")
-    stats = {"text individuals": n_text, "ancestry individuals": n - n_text, "families": nf,
+    stats = {"old Wikibase numbers marked old:": n_old, "text individuals": n_text, "ancestry individuals": n - n_text, "families": nf,
              "text individuals with resolved features": n_resolved_text[0],
              "ancestors newly joined to order.life": len(joins), "calendar notes from the tree's own dates": n_cal,
              "link notes newly naming FamilySearch": n_fs, "CJK first names given an English primary name": n_en, "primary names from Wikidata": n_wd, "family-tree surnames": n_ft,
