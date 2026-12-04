@@ -209,7 +209,7 @@ def main():
     with OUT.open("w", encoding="utf-8", newline="\n") as f:
         f.write("qid\tlang\tname\n")
         for r in rows:
-            f.write("\t".join(r) + "\n")
+            f.write("\t".join(("wd:" + r[0],) + tuple(r[1:])) + "\n")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
     print(f"{len(rows)} generated names for {len({r[0] for r in rows})} people in {len(per_lang)} languages -> {OUT}")
     print("top languages: " + ", ".join(f"{lg} {n}" for lg, n in per_lang.most_common(15)))
 

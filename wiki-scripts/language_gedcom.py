@@ -40,6 +40,7 @@ def composed(lang):
     if COMPOSED.exists():
         for row in COMPOSED.read_text(encoding="utf-8").splitlines()[1:]:
             q, lg, nm = row.split("\t")
+            q = q.removeprefix("wd:")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
             if lg == lang:
                 exact[q] = nm
             elif lg.startswith(lang + "-") and (q not in variant or lg < variant[q][0]):

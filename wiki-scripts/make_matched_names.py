@@ -331,7 +331,7 @@ def main():
     with OUT.open("w", encoding="utf-8", newline="\n") as f:
         f.write("refn\tlatin\tlang\tname\tname_items\n")
         for r in rows:
-            f.write("\t".join(r) + "\n")
+            f.write("\t".join(tuple(r[:4]) + (re.sub(r"(?<![:\w])(Q\d+)", r"wd:\1", r[4]),) + tuple(r[5:])) + "\n")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
     print(f"{reached['all']} people have one name item for every part of the name "
           f"({reached['by sex']} with a given name chosen by sex, {reached['with a patronymic']} with a patronymic)")
     people_rows = {r[0] for r in rows}
