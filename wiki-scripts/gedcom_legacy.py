@@ -533,11 +533,13 @@ def apply(lines, register=True):
         cur.append(l)
     out, n_fam = one_family_per_couple(head + head_recs + indi_out + rest_recs + tail)
     out, n_self = no_child_of_own_family(out)
+    out, n_twice = no_parent_twice(out)
     out = by_first_appearance(out)
     return out, {"Gaiad legacy numbers": len(indis), "new legacy numbers": len(new_rows), "split": n_split, "cut": n_cut, "merged": n_merged,
                  "dropped": n_dropped, "records whose notes were joined into one": n_joined,
                  "families joined after the merges": n_fam,
-                 "child links dropped where the child is a parent of the same family": n_self}
+                 "child links dropped where the child is a parent of the same family": n_self,
+                 "families where the merges made one person both parents": n_twice}
 
 
 def by_first_appearance(lines):
@@ -632,3 +634,31 @@ def no_child_of_own_family(lines):
             continue
         out.append(l)
     return out, len(bad)
+
+
+def no_parent_twice(lines):
+    """A family whose HUSB and WIFE are the same person after the merges (two verse tags of one man, each recorded as a
+    parent of the same children: Temujin and Genghis Khan in ch 204) keeps the HUSB only; the person's second FAMS to
+    that family goes too. check_gedcom_links.py fails the deploy on "HUSB is WIFE"."""
+    twice, cur, husb = set(), None, None
+    for l in lines:
+        if l.startswith("0 "):
+            cur = l.split(" ")[1] if l.endswith(" FAM") else None
+            husb = None
+        elif cur and l.startswith("1 HUSB "):
+            husb = l.split(" ")[2]
+        elif cur and l.startswith("1 WIFE ") and l.split(" ")[2] == husb:
+            twice.add(cur)
+    out, cur, seen = [], None, set()
+    for l in lines:
+        if l.startswith("0 "):
+            cur = l.split(" ")[1]
+            seen = set()
+        elif l.startswith("1 WIFE ") and cur in twice:
+            continue
+        elif l.startswith("1 FAMS ") and l.split(" ")[2] in twice:
+            if l in seen:
+                continue
+            seen.add(l)
+        out.append(l)
+    return out, len(twice)
