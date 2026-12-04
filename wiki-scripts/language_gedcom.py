@@ -28,6 +28,7 @@ def labels(lang):
     if LABELS.exists():
         for row in LABELS.read_text(encoding="utf-8").splitlines()[1:]:
             q, lg, lb = row.split("\t")
+            q = q.removeprefix("wd:")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
             if lg == lang:
                 out[q] = lb
     return out

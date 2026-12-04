@@ -301,7 +301,7 @@ def main():
     with (ROOT / "wikibase" / "analysis" / "wikidata_cjk_labels.tsv").open("w", encoding="utf-8", newline="\n") as f:
         f.write("qid\tja\tzh\tko\n")
         for row in cjk_rows:
-            f.write("\t".join(row) + "\n")
+            f.write("\t".join(("wd:" + row[0],) + tuple(row[1:])) + "\n")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
     print(f"{len(other)} people in other scripts with a Wikidata id, {len(cjk_rows)} with ja/zh/ko labels")
     for name, en in wikidata_by_ja_label([n for n, r in rows.items() if r[1] == "ja"]).items():
         rows[name] = (en, "ja", "Wikidata English label (by Japanese label)")

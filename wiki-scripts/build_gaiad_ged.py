@@ -689,6 +689,7 @@ def wikidata_external_ids():
     if not _WDEXT and WIKIDATA_EXT.exists():
         for row in WIKIDATA_EXT.read_text(encoding="utf-8").splitlines()[1:]:
             q, pid, val = row.split("\t")
+            q = q.removeprefix("wd:")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
             _WDEXT.setdefault(q, []).append((pid, val))
     return _WDEXT
 
@@ -719,6 +720,7 @@ def wikidata_cjk():
     if not _WDCJK and WIKIDATA_CJK.exists():
         for row in WIKIDATA_CJK.read_text(encoding="utf-8").splitlines()[1:]:
             q, ja, zh, ko = (row.split("	") + ["", "", ""])[:4]
+            q = q.removeprefix("wd:")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
             _WDCJK[q] = {k: v for k, v in (("ja", ja), ("zh", zh), ("ko", ko)) if v}
     return _WDCJK
 
@@ -745,6 +747,7 @@ def wikidata_names():
     if WIKIDATA_NAMES.exists():
         for row in WIKIDATA_NAMES.read_text(encoding="utf-8").splitlines()[1:]:
             q, label, fam, fq = (row.split("\t") + ["", "", ""])[:4]
+            q = q.removeprefix("wd:")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
             out[q] = (label, fam, fq.removeprefix("wd:"))
     return out
 

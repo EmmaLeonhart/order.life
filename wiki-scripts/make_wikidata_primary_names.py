@@ -65,7 +65,7 @@ def main():
                 name = sur.get(fq, "")
                 if not name and q in live:
                     name, fq = live[q]
-                f.write(f"{q}\t{lb}\t{name}\t{('wd:' + fq) if name and fq else ''}\n")
+                f.write(f"wd:{q}\t{lb}\t{name}\t{('wd:' + fq) if name and fq else ''}\n")
     print(f"{len(want)} Wikidata ids in the ancestry, {sum(1 for q in want if labels.get(q))} with a label -> {OUT}")
 
 

@@ -117,7 +117,7 @@ def main():
     files = {}
     with open(ROOT / "wikibase" / "analysis" / "wikidata_arms.tsv", encoding="utf-8") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
-            files[r["qid"]] = r["file"]
+            files[r["qid"].removeprefix("wd:")] = r["file"]  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
     real = {x: files[q] for x, q in real_q.items() if q in files}
     dominion = set()
     dom_path = ROOT / "wikibase" / "analysis" / "wikidata_arms_dominion.tsv"

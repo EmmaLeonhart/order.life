@@ -76,7 +76,7 @@ def main():
     with OUT.open("w", encoding="utf-8", newline="\n") as f:
         f.write("qid\tfile\tvia\n")
         for r in rows:
-            f.write("\t".join(r) + "\n")
+            f.write("\t".join(("wd:" + r[0],) + tuple(r[1:])) + "\n")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
     print(f"{len(qids)} people with a Wikidata id; {len(rows)} with arms "
           f"({sum(r[2] == 'P94' for r in rows)} by P94); {len(via_item)} with a P237 item -> {OUT}")
     print(f"left out, not a human (P31 Q5) but with arms: {' '.join(not_human)}")

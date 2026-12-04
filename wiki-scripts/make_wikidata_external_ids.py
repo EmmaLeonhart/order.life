@@ -61,7 +61,7 @@ def main():
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write("qid\tproperty\tvalue\n")
         for r in rows:
-            f.write("\t".join(r) + "\n")
+            f.write("\t".join(("wd:" + r[0],) + tuple(r[1:])) + "\n")  # wd:Qn in the file (every stored Q carries its namespace, 2026-12-04)
     print(f"{len(want)} Wikidata ids in the ancestry, {len(found)} in the store, {len(rows)} external ids -> {OUT}")
 
 
