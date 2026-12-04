@@ -183,7 +183,7 @@ with open(OUT.parent / "left-out.tsv", "w", encoding="utf-8", newline="\n") as f
         fh.write(f"{case}\t{k}\t{'|'.join(ids)}\t{'|'.join(ns)}\n")
 
 # ---- the new wiki's items: in:Q on the row each was made from (wiki-order-life-items.tsv) ----
-in_by_verse, own_rows = collections.defaultdict(set), {}
+in_by_verse, own_rows, in_by_uuid = collections.defaultdict(set), {}, collections.defaultdict(set)
 if ITEMS.exists():
     for r in csv.DictReader(open(ITEMS, encoding="utf-8"), delimiter="\t"):
         v = "in:" + r["q"]
@@ -196,6 +196,8 @@ if ITEMS.exists():
             in_by_verse[r["key"]].add(v)
         elif r["key_kind"] == "own_row":
             own_rows[v] = r["label"]
+        elif r["key_kind"] == "uuid":   # an item made for a person by authority UUID (the one import, 2026-12-03)
+            in_by_uuid[r["key"]].add(v)
 
 # ---- UUIDs: kept from the existing file, new ones made once ----
 uid = {n: old.get(n) or str(uuid.uuid4()) for n in rows}
@@ -213,6 +215,8 @@ with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
     placed = set()
     for n in sorted(rows, key=int):
         rec = rows[n]
+        if uid[n] in in_by_uuid:
+            rec["wiki_order_life"] |= in_by_uuid[uid[n]]; report["in:Q on its UUID's row"] += len(in_by_uuid[uid[n]])
         w.writerow([uid[n], redirect.get(n, SENTINEL)] + [join(rec[c]) for c in COLUMNS[2:]])
     for r in carried:
         # an older file's carried row: its wiki_order_life (if any) was an old-Wikibase Q, and wikidata unprefixed
@@ -225,6 +229,8 @@ with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
         for u in filter(None, (r.get("gaiad_verse_uid") or "").split("|")):
             mine |= in_by_verse.get(u, set())
         report["in:Q on its verse-UID row"] += len(mine - set(own_rows))
+        if r.get("uuid") in in_by_uuid:
+            mine |= in_by_uuid[r["uuid"]]; report["in:Q on its UUID's row"] += len(in_by_uuid[r["uuid"]])
         placed |= mine
         r["wiki_order_life"] = join(mine)
         w.writerow([r.get(c, "") or "" for c in COLUMNS])
