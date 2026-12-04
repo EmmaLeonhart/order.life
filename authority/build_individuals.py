@@ -1,13 +1,9 @@
 """
-The central authority file for individuals: authority/individuals.tsv (Emma, 2026-11-27/28).
-
-Her design (inochi-no-michikyo queue, 2026-11-27 ~20:0x-22:4x BCDT): "every single individual gets [...] a UUID
-assigned to them durably"; "the standard form of UUID that's globally unique. There's no ordering"; "UUIDs have the
-ability to redirect"; "a central file that [...] does the sort of universal entity resolution [...] a TSV file";
-"First column is the UUID as the primary key. Second column, either [...] a sentinel value [...] or [...] the UUID it
-redirects to. And then all the rest of the values are the other keys", in the order "wiki.order.life first, then
-family search, then [Geni], then Wikidata, and then any other random thing it might join on." Sentinel: "-". Place
-and name: authority/individuals.tsv in order.life (Emma, 2026-11-28: "Yeah do both").
+The central authority file for individuals: authority/individuals.tsv, the universal entity resolution of the
+genealogy. Every individual gets a durable UUID (the standard, globally unique form, with no ordering); a UUID can
+redirect to another. The first column is the UUID (the primary key), the second the UUID it redirects to or the
+sentinel "-", and the rest are the other keys, in the order wiki.order.life, FamilySearch, Geni, Wikidata, then any
+other id it joins on.
 
 What joins what (nothing is matched by name, position or date; only an id the two records both carry):
   wikibase/analysis/gaiad_legacy_numbers.tsv   one row per legacy number = one individual. Its refn holds the
@@ -35,16 +31,14 @@ LEGACY = ROOT / "wikibase" / "analysis" / "gaiad_legacy_numbers.tsv"
 MERGES = ROOT / "wikibase" / "analysis" / "gaiad_legacy_merges.tsv"
 ANCESTRY = ROOT / "Gaiad" / "ancestry" / "emma-ancestry.ged"
 OUT = Path(__file__).resolve().parent / "individuals.tsv"
-# The new wiki's items (Emma, 2026-12-03, the first queue item in inochi-no-michikyo: "mass import with the IDs";
-# "They're real individuals"): wiki-order-life-items.tsv, written by that repo's
+# The new wiki's items (all real individuals): wiki-order-life-items.tsv, written by that repo's
 # scripts/wiki_items_authority.py from the forensic reconstruction of how each item was made, gives each in:Q its row:
-# a legacy number (= verse tag), a verse UID (a tag newer than the legacy freeze), or a row of its own (untagged items are real people:
-# Emma, 2026-12-03, "They're not fucking placeholders. They're generations").
+# a legacy number (= verse tag), a verse UID (a tag newer than the legacy freeze), or a row of its own (untagged items are real people,
+# the unnamed generations, never placeholders).
 ITEMS = Path(__file__).resolve().parent / "wiki-order-life-items.tsv"
 SENTINEL = "-"
-# ⛔ NAMESPACED QIDs AND NO OLD WIKIBASE AS IDENTITY (Emma, 2026-11-29, the rework item in inochi-no-michikyo's queue):
-# "wd:Q1 = Wikidata, in:Q1 = the new wiki.order.life, old:Q1 = the old Wikibase"; the old Wikibase's QIDs are "literally
-# nothing", "never authoritative, never joined on, never carried as identity". Until 2026-11-30 the wiki_order_life
+# ⛔ NAMESPACED QIDs AND NO OLD WIKIBASE AS IDENTITY (2026-11-29): wd:Q1 = Wikidata, in:Q1 = the new wiki.order.life,
+# old:Q1 = the old Wikibase; the old Wikibase's QIDs are never authoritative, never joined on, never carried as identity. Until 2026-11-30 the wiki_order_life
 # column held the legacy GEDCOMs' "REFN Qn TYPE order.life", i.e. OLD Wikibase numbers, and @S@ people were joined on
 # them. Now: wiki_order_life holds in: numbers of the new wiki only (filled from its own creation records); the old
 # numbers sit in old_wikibase as old:Qn and join nothing; wikidata holds wd:Qn.
@@ -87,8 +81,8 @@ for r in csv.DictReader(open(LEGACY, encoding="utf-8"), delimiter="\t"):
     rows[n] = rec
 
 # ---- the existing file: UUIDs, the @S@ joins already made, rows added since the legacy freeze ----
-# An @S@ already on a row stays on it (its @S@ id is stable: Emma, 2026-11-27, "Emma-ancestry.GED is a stable file
-# that has stable identifiers in it"). 5,807 of those joins had been made only through an old-Wikibase Q; they are kept
+# An @S@ already on a row stays on it (emma-ancestry.ged is a stable file and its @S@ ids
+# are stable identifiers). 5,807 of those joins had been made only through an old-Wikibase Q; they are kept
 # as made, by the @S@ id, and no new join is ever made through an old Q.
 old, carried, s_row = {}, [], {}
 if OUT.exists():
@@ -163,7 +157,7 @@ for s, keys in indi.items():
         for c, v in keys:
             if c == "old_wikibase": rows[n]["old_wikibase"].add(v)
         continue
-    # Everyone gets a UUID (Emma, 2026-11-29: "Everything has its own UUID"): an @S@ no id joins to exactly one row
+    # Everyone gets a UUID: an @S@ no id joins to exactly one row
     # gets a row of its own, keyed by its @S@ id; one that matches several rows is also listed for her.
     own[S] = keys
     if hits:
