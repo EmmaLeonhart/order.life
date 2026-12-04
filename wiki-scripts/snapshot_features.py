@@ -119,6 +119,8 @@ class SnapshotFeatures:
                     continue
                 q = r["old_qid"][4:]
                 self.persons[q] = {"qid": q, **{c: r[c] for c in COLS}}
+                # wikidata_qid is stored wd:Qn (every stored Q carries its namespace, 2026-12-04); bare in use
+                self.persons[q]["wikidata_qid"] = self.persons[q]["wikidata_qid"].removeprefix("wd:")
                 if r["calls"]:
                     self.calls[q] = json.loads(r["calls"])
         self.sex_of = {q: "M" if r.get("sex") == SEX_MALE else "F" if r.get("sex") == SEX_FEMALE else "U"
