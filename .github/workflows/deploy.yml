@@ -87,6 +87,21 @@ jobs:
           (cd /tmp/gaiad-zip && zip -q -r -9 "$GITHUB_WORKSPACE/site/gaiad.zip" .)
           ls -la site/gaiad.pdf site/gaiad.epub site/gaiad.docx site/gaiad.odt site/gaiad.txt site/gaiad.zip
 
+      # The 13 month-books as separate volumes, for Amazon (Emma, 2026-11-10: "publish each book of the Gaiad
+      # independently on Amazon as like The Gaiad: Sagittarius: Book of Yarn"): site/gaiad-volumes/<month>.epub and .pdf.
+      # KDP has no upload API: these are the files to upload there.
+      - name: Build the volumes
+        continue-on-error: true   # a failed volume must not stop the site deploying
+        run: |
+          mkdir -p site/gaiad-volumes
+          for m in $(python scripts/build_book.py --months); do
+            f=$(echo $m | tr A-Z a-z)
+            python scripts/build_book.py --volume $m /tmp/vol-$f.md
+            pandoc /tmp/vol-$f.md -f markdown+hard_line_breaks --toc --toc-depth=2 -o site/gaiad-volumes/$f.epub
+            pandoc site/gaiad-volumes/$f.epub -f epub --lua-filter scripts/epub_to_pdf.lua --toc --toc-depth=1 --pdf-engine=typst -M subtitle="A Daily Meditation on the History of Life" -M date="$(python scripts/build_book.py --built-on)" -o site/gaiad-volumes/$f.pdf
+          done
+          ls -la site/gaiad-volumes
+
       # One zip under each language directory: its GEDCOM keeps English, Chinese and
       # Japanese, adds Wikidata's labels in that language, and leaves out Korean (wiki-scripts/language_gedcom.py);
       # the books in it are the English text, in every format the root zip has.

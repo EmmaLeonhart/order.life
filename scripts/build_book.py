@@ -75,9 +75,13 @@ def gaian_today():
     return f"{month} {day}, {year + 10000} GE"
 
 
-def main(out):
+def main(out, volume=None):
+    # A volume is one month-book on its own, for Amazon (Emma, 2026-11-10: "I want to publish each book of the Gaiad
+    # independently on Amazon as like The Gaiad: Sagittarius: Book of Yarn").
+    months = [volume] if volume else MONTHS
+    title = f"The Gaiad: {volume}: {BOOKS[volume]}" if volume else "The Gaiad"
     parts = ["---",
-             "title: The Gaiad",
+             f"title: \"{title}\"",
              "subtitle: A Daily Meditation on the History of Life",
              "author: Emma Leonhart 命玥",
              f"date: PDF built on {gaian_today()}",
@@ -85,7 +89,8 @@ def main(out):
              "rights: https://order.life/",
              "---", ""]
     n_ch = 0
-    for m, name in enumerate(MONTHS):
+    for name in months:
+        m = MONTHS.index(name)
         parts.append(f"# {name}: {BOOKS[name]}\n")
         # The book's opening: its sign tied to its theme (content/month_signs.json).
         sign = SIGNS.get(name.lower())
@@ -107,5 +112,11 @@ def main(out):
 if __name__ == "__main__":
     if sys.argv[1:] == ["--built-on"]:
         print(f"PDF built on {gaian_today()}")
+    elif sys.argv[1:2] == ["--volume"]:   # --volume Sagittarius out.md
+        if sys.argv[2] not in MONTHS:
+            sys.exit(f"no month {sys.argv[2]!r}; one of {', '.join(MONTHS)}")
+        main(sys.argv[3], volume=sys.argv[2])
+    elif sys.argv[1:] == ["--months"]:
+        print(" ".join(MONTHS))
     else:
         main(sys.argv[1] if len(sys.argv) > 1 else "gaiad_book.md")
