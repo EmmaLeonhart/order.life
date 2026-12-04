@@ -1,6 +1,6 @@
 """
-The central authority file for families: authority/families.tsv, beside individuals.tsv (Emma, 2026-11-27: "The family
-IDs are also stable. So both of these count"; the place, 2026-11-28: "Yeah do both").
+The central authority file for families: authority/families.tsv, beside individuals.tsv. The family ids of
+emma-ancestry.ged (@SF@) are stable, like its individual ids, so both are keys.
 
 One row per emma-ancestry.ged FAM (@SF@), with a UUID derived from its @SF@ id, so every run gives the same one (the
 standard UUID form, globally unique, no ordering). Columns: uuid, redirect ("-": none yet), emma_ancestry (the @SF@),

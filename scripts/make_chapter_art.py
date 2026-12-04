@@ -1,5 +1,5 @@
 """
-Make one image for every chapter of the Gaiad (Emma, 2026-10-20: "try making art for every single chapter"), with the
+Make one image for every chapter of the Gaiad, with the
 local free model of the book covers (scripts/make_cover_art.py: Stable Diffusion XL base 1.0, CreativeML
 OpenRAIL++-M) and in their illuminated style. Each prompt is the chapter's title and its summary
 (content/gaian_days.json). Written to static/chapters/NNN.jpg at half size, so 364 of them stay small;

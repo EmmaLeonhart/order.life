@@ -1,7 +1,7 @@
 """
 Add Further Reading links for the people, places and things each Gaiad chapter tags.
 
-Emma, 2026-10-14: "add more links to the secondary reading." Each chapter's {{p|}} places, {{x|}}
+Each chapter's {{p|}} places, {{x|}}
 things and (from chapter 130, where the people are historical) {{c|}} characters are looked up on
 English Wikipedia; a name that is a real article (redirects followed, disambiguation pages skipped)
 is added to that chapter's list in Gaiad/epic/further_reading.json, up to MAX_PER_CHAPTER links.

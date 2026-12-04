@@ -1,6 +1,5 @@
 """
-Make the cover art of the Gaiad's 13 books (Emma, 2026-10-20: the covers come from AI art, made "using a local free
-model"; what they show is left to this script). One painting per book in one shared style, written to
+Make the cover art of the Gaiad's 13 books with a local free model (what they show is left to this script). One painting per book in one shared style, written to
 static/covers/<month>.jpg, which scripts/epub_to_pdf.lua puts on each book's cover page in the PDF.
 
 The model is Stable Diffusion XL base 1.0 (stabilityai/stable-diffusion-xl-base-1.0, CreativeML OpenRAIL++-M), run

@@ -1,6 +1,5 @@
 """
-Choose who gets a portrait in the larger batch (Emma, 2026-10-20: "More portraits too", everyone with a character
-page and no likeness from life) and write scripts/portrait_batch.tsv for scripts/make_portraits.py.
+Choose who gets a portrait in the larger batch (everyone with a character page and no likeness from life) and write scripts/portrait_batch.tsv for scripts/make_portraits.py.
 
 Many character files are not people (peoples, empires, words), so "everyone" is read as the people in gaiad.ged whose
 record links a character page. Left out: anyone Wikidata gives an image (P18) and a birth from 1400 on, whose likeness

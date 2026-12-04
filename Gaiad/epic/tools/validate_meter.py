@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Meter check for the Gaiad, run by CI (.github/workflows/gaiad-meter.yml).
 
-The verse form (order.life CLAUDE.md, "Gaiad verse form"; Emma, 2026-11-03 and 2026-11-06): every chapter is in
+The verse form (order.life CLAUDE.md, "Gaiad verse form"): every chapter is in
 quatrains, ten syllables a line, rhymed ABAB. There is no stress requirement (Gaian stanzas, not iambic pentameter).
 
 It checks; it rewrites nothing.
@@ -85,7 +85,7 @@ _G2P = None
 
 def g2p_phones(word):
     """Pronunciation of a word in no dictionary, from g2p_en (open-source grapheme-to-phoneme model trained on
-    CMUdict; same ARPAbet phones). Emma, 2026-11-08: use an existing library, not a home-made spelling guess."""
+    CMUdict; same ARPAbet phones): an existing library, not a home-made spelling guess."""
     global _G2P
     if _G2P is None:
         from g2p_en import G2p  # pip install g2p_en

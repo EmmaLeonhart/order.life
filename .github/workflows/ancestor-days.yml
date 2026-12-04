@@ -1,7 +1,5 @@
 # Rebuild content/ancestor_days.json (ancestors' births and deaths by Gaian day) here, in order.life's own Actions.
-# Emma, 2026-11-26: "Everything works through the public repo"; ancestor days had never been published by CI.
-# The inputs live in the public genealogy repo (rootsmagic/ancestor-days-inputs/, pushed 2026-11-27 on her explicit
-# authorization, and rootsmagic/second_attempt.rmtree). Replace an input there and the next run builds from it.
+# The inputs live in the public genealogy repo (rootsmagic/ancestor-days-inputs/ and rootsmagic/second_attempt.rmtree). Replace an input there and the next run builds from it.
 name: Ancestor days
 
 on:

@@ -1,9 +1,8 @@
 """
-Portraits of the Gaiad's people with a local free model (backlog item "Portraits with a local free model", moved to
-the queue by Emma 2026-10-20). Same model and environment as the covers and chapter art
+Portraits of the Gaiad's people with a local free model. Same model and environment as the covers and chapter art
 (scripts/make_chapter_art.py: Stable Diffusion XL base 1.0, CreativeML OpenRAIL++-M, whose outputs carry no claim
 from the model's licensors); the images are released CC0. The first twelve have prompts written by hand below (who they
-are, their era and dress, since a name alone gives the model little); the larger batch (Emma: "More portraits too")
+are, their era and dress, since a name alone gives the model little); the larger batch
 follows from scripts/portrait_batch.tsv (scripts/portrait_candidates.py), most-cited first, each prompted with its
 name and description. A portrait already drawn is skipped, so a stopped run resumes, and the index is rewritten after
 each one, so a commit at any time is consistent. Needs torch with CUDA and diffusers (scratch/art-venv in
