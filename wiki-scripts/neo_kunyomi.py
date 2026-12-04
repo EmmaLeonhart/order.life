@@ -1,8 +1,8 @@
 """
 Neo-kun'yomi: one kanji form per Abrahamic or Christian name root, read as the person's own name.
 
-The table of planning/neo-kunyomi-names.md, approved by Emma 2026-10-15 ("Apply as drafted"). Her rule: "all
-versions of John are the same, all versions of David are the same"; the kanji carry the root's meaning, the
+The table of planning/neo-kunyomi-names.md, approved 2026-10-15. The rule: all versions of John are the same, all
+versions of David are the same; the kanji carry the root's meaning, the
 reading is the person's own name (George = 地働, read George; Iván = 神恵, read Iván).
 
     kanji_for("Giovanni") -> "神恵"

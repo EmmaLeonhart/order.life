@@ -1,10 +1,7 @@
 """
 The GEDCOM protocol: generate gaiad.ged exactly as CI does, into the folder CI writes it to (site/, gitignored), and
-open it in the default program. Run it after every change to the GEDCOM pipeline, every time, the same way.
-
-Emma, 2026-10-29: "we should be having a specific protocol that we run all the time for generating the GEDCOM and then
-opening it up in the main program. That does not rely at all on your discretion", in "the git ignored folder that's
-also the place where the CI/CD GitHub runner generates the GEDCOM file."
+open it in the default program. Run it after every change to the GEDCOM pipeline, every time, the same way: a fixed
+protocol, not left to discretion.
 
 Steps, in the order of build.py and .github/workflows/deploy.yml:
   1. wiki-scripts/build_gaiad_ged.py -> site/gaiad<k>.ged (k: the first free number; next_free())

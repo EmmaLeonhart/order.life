@@ -978,8 +978,8 @@ CUTS = {
     "scipio-REVERTED-do-not-apply": [],
 
     # ================================================================================
-    # THE INVERSION CLASS. queue.md item 5. Emma ruled on 2026-08-02, asked directly:
-    # "may these records lose their route to Aster?" -- YES, cut all five.
+    # THE INVERSION CLASS (queue.md item 5, decided 2026-08-02): these records may lose their
+    # route to Aster, so all five are cut.
     #
     # THE SHAPE, identical in all five: the head of a lineage is recorded as the CHILD of
     # one of its own descendants. That false edge is also the head's only route upward, so

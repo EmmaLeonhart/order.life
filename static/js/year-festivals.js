@@ -424,7 +424,7 @@ function buildFestivalsCalendar(gaianYear) {
   const islamicFitr  = findIslamicInRange('fitr');
   const islamicAdha  = findIslamicInRange('adha');
 
-  // Gaian periods, fixed Gaian days (Emma, 2026-11-26: marked "in the same way that Lent is marked"):
+  // Gaian periods, fixed Gaian days, marked the same way as Lent:
   // Halloween week Libra 21-28 (days 301-308); Thanksgiving period Scorpio 16-25 (days 324-333), the span of
   // Niinamesai (23 November: Scorpio 16-23) and both US Thanksgiving days (Scorpio 18, 25).
   const halloweenStart = gregDates[300], halloweenEnd = gregDates[307];
@@ -570,7 +570,7 @@ function buildMonthFestivalsCalendar(gaianYear, gaianMonth) {
   const islamicRam    = findIslamicInRange('ram');
   const islamicFitr   = findIslamicInRange('fitr');
   const islamicAdha   = findIslamicInRange('adha');
-  // Gaian periods, fixed Gaian days (Emma, 2026-11-26: marked "in the same way that Lent is marked"):
+  // Gaian periods, fixed Gaian days, marked the same way as Lent:
   // Halloween week Libra 21-28 (days 301-308); Thanksgiving period Scorpio 16-25 (days 324-333), the span of
   // Niinamesai (23 November: Scorpio 16-23) and both US Thanksgiving days (Scorpio 18, 25).
   const halloweenStart = gregDates[300], halloweenEnd = gregDates[307];

@@ -262,7 +262,7 @@ MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "
 
 
 def shown_date(value):
-    """The date as the source gives it (Emma, 2026-10-12: the Gregorian or native date, not a
+    """The date as the source gives it (the Gregorian or native date, not a
     bare zero-padded year): an exact date written out ("3 October 825"), anything else verbatim
     ("abt 825", "from 1650 to 1660")."""
     d = exact_date(value)

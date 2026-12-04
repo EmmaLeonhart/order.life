@@ -219,12 +219,10 @@ CLUSTERS = {
         ("Q72984", "Q144060", "Quintus Caecilius Metellus -- same father Q73146, both "
                               "recorded as father of Q72858; Q144060 carries wd Q929498"),
     ],
-    # M3 from wikibase/analysis/adnan_merge_proposed.md. DECIDED BY EMMA 2026-07-31:
-    # "You merge them lol" -- i.e. merge all three Adnan records rather than pick a
-    # survivor and drop the other two. The report itself recommended choosing one, and
-    # asked for the R1 decision first; R1 was decided 2026-07-30 (the Emesene route is
-    # intentional and the splice stays), and Emma's answer supersedes the choose-one
-    # framing entirely.
+    # M3 from wikibase/analysis/adnan_merge_proposed.md, decided 2026-07-31: merge all three
+    # Adnan records rather than pick a survivor and drop the other two (the report had
+    # recommended choosing one). R1 was decided 2026-07-30: the Emesene route is
+    # intentional and the splice stays.
     #
     #   Q65555   "Adnaan Bin Imaam 'Udd"  3 parents, 9 children, 10 anc, 8,527 desc
     #   Q86433   "Adnan Banu Ismail"      1 parent,  1 child,  434 anc, 32,976 desc

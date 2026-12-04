@@ -2823,7 +2823,7 @@ def build_site():
                     "father_url": father_url,
                     "mother_url": mother_url,
                     "child_urls": child_urls,
-                    # A portrait from scripts/make_portraits.py (Emma, 2026-10-20), by its index of slugs.
+                    # A portrait from scripts/make_portraits.py, by its index of slugs.
                     "portrait_url": f"/static/portraits/{portraits[safe_name]}" if safe_name in portraits else None,
                 }
 
