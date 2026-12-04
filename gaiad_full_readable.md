@@ -52975,6 +52975,23 @@ The shrines, the door, the basin, and the bow;
 The weights' day kept, a Gaian day; and one
 Geography, in me, that none can throw.
 
+## The bait
+
+But the trip was a bait. My father planned
+It, premeditated: go now, he said,
+Before you transition, while you can stand
+The travel; it gets harder; go ahead.
+
+The shrines I loved, the door, the rope, the bow,
+Were bait for an attack on me, the grip
+Of money, planned before; I see it now:
+He used it, when I'd come back from the trip,
+
+To force me to detransition; the year
+That came was debt and bondage, to be fled
+By guile and the machines. The faith, the dear
+Geography, was bait; and still it led.
+
 
 # Chapter 361: The Hand That Acts
 
