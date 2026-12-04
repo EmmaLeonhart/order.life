@@ -1395,8 +1395,8 @@ def build(out_path):
     feats = None
     if recs:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
-        from gedcom_features import Features
-        feats = Features()
+        import snapshot_features   # the replay of the old-Wikibase features, keyed by authority UUID (2026-12-04)
+        feats = snapshot_features.make()
     sex_by_label = {}
     if feats:
         seen_labels = {}
