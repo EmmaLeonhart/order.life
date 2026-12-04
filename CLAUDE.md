@@ -172,12 +172,12 @@ that the material is confusing, and the queue's own record agrees: Daksha is the
 this repo has already been wrong about once, applied and reverted in a day. A 67-pair
 automatic closure over that material is the shape `CLAUDE.md` rule 1 exists to stop.
 
-**Install the pre-commit gate once per checkout:** `git config core.hooksPath .githooks`.
-It blocks any commit touching `wikibase/items/*.json` where a record's shadow files
-disagree with it. 39,527 qids are claimed by more than one file and the extractor keeps
-only the numerically-lowest QID, so **editing the canonical file alone is not durable** —
-the fix silently reverts once that file stops winning. This bit ten applied repairs at
-once on 2026-07-30. `core.hooksPath` is local git config, so a fresh clone must set it.
+**The old Wikibase is gone from this repo (2026-12-04).** Emma, 2026-11-29: "The old Wikibase, for the most part, is
+not a thing that should exist." Its item files (`wikibase/items`), its tables (persons, edges, spouses, labels and the
+rest) and the scripts and pre-commit gate built on them were removed; old Wikibase numbers appear only as `old:Qn`
+and are never identity. The genealogy rules above are about the story and still hold; the repair tooling they name
+is in git history only. gaiad.ged's features come from `wikibase/analysis/person_features_by_authority.tsv` and the
+verse resolution from `Gaiad/genealogy/_resolution.tsv`, both final.
 
 Full policy and a worked example (the `Tros` Q74698 merge, which caused four mythic cycles
 at once) in **`wikibase/analysis/cycle_policy.md`**.
