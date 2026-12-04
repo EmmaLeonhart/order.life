@@ -2,7 +2,7 @@
 Each person's canonical line to Aster (Q1) and Andromeda (Q3): which parent it runs through.
 
 The name schema (planning/name-schema.md) sets a person's patronymic or matronymic by this line,
-"not defaulting to patronymic" (Emma, 2026-10-13: "my canonical line goes through my mother").
+not defaulting to the patronymic.
 The canonical line is the shortest descent from the person up to Q1 or Q3; its first link is a
 father (patronymic) or a mother (matronymic), by that parent's recorded sex.
 
@@ -10,7 +10,7 @@ A person with no route to either root (most of the graph today) falls back to th
 the larger known ancestry, since "load-bearing" in this repo means the ancestors reached upward
 through a node (CLAUDE.md); a tie there goes to the mother. These rows say "fallback".
 
-Her own words override the computation where she has said which line is hers (OVERRIDES).
+A person's stated line overrides the computation (OVERRIDES).
 
 When both parents are equally near, the tie goes to the parent whose own line is shorter to the
 *other* root as well (so a line reaching both Aster and Andromeda wins), then to the mother, since
@@ -33,7 +33,7 @@ ROOTS = ("Q1", "Q3")
 MALE, FEMALE = "Q153718", "Q153719"
 # Lines a person has named themselves. Q2's parents are placeholders in this graph (her real
 # ancestry is in the genealogy repository), so the computation cannot see her line.
-OVERRIDES = {"Q2": ("mother", "Emma, 2026-10-13: \"my canonical line goes through my mother\"")}
+OVERRIDES = {"Q2": ("mother", "her stated canonical line, 2026-10-13")}
 ANCESTOR_CAP = 5000  # enough to rank two parents; stops runaway counts in large trees
 
 

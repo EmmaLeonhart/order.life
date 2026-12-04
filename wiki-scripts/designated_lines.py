@@ -1,7 +1,6 @@
 """
-Designated lines: each person's one line to Aster, which a stacked patronymic follows (Emma, 2026-11-27: "they go to
-Aster via the designated line"; 2026-11-29: "It just grabs whatever line [...] in an algorithmic way [...] that gets
-to Aster, and otherwise the designated line will [...] go through a certain line of people").
+Designated lines: each person's one line to Aster, which a stacked patronymic follows. The line is found
+algorithmically (any line that reaches Aster) unless a designated line through certain people is set.
 
 From a built gaiad.ged:
   default   each person's designated parent is the parent whose own line reaches Aster in the fewest generations
@@ -185,8 +184,7 @@ def main():
             elif x != aster:
                 report["people with no line to Aster"] += 1
     # Stacked forms: the person's given name, then each step of the designated line as "son of" / "daughter of" the
-    # next one up, the whole way (Emma, 2026-11-27: "they go to Aster via the designated line"; "that's why the stacked
-    # form isn't a default form of their name"). Neutral wording, because a designated line runs through mothers as
+    # next one up, the whole way to Aster; so the stacked form is not a default form of the name. Neutral wording, because a designated line runs through mothers as
     # well as fathers (the session's call, 2026-11-29; the Welsh and Arabic forms stay in export_gedcom7.py).
     def given(x):
         r = indi[x]

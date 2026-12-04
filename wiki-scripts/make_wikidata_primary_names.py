@@ -1,8 +1,8 @@
 """
 Write wikibase/analysis/wikidata_primary_names.tsv: for every person in Emma's ancestry with a Wikidata id, the
 item's English label (or mul) and the label of its family name (P734). build_gaiad_ged.py makes that label the
-primary NAME, with the P734 surname marked (Emma, 2026-10-17: "Wikidata generally gives the better name ... Wikidata
-itself oftentimes contains the surname too ... it links to a surname object").
+primary NAME, with the P734 surname marked: Wikidata's label is generally the better name, and its family-name
+item gives the surname.
 
 The labels and P734 come from the caches synoptic/wikidata_names.py writes from the Wikidata store
 (wikidata-fresh/out/wikidata/labels.tsv, p734.tsv; research/wikidata-family-name-labels.tsv). Run here; the site
@@ -46,8 +46,8 @@ def main():
     with open(SURNAMES, encoding="utf-8", newline="") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
             sur[r["qid"]] = r["label"]
-    # P734 fetched live from Wikidata where the cache has none (scripts/fetch_p734_live.py in the superproject,
-    # Emma 2026-10-30: "even wikidata gives surnames"); the cache wins where it has one.
+    # P734 fetched live from Wikidata where the cache has none (scripts/fetch_p734_live.py in the superproject);
+    # the cache wins where it has one.
     live = {}
     if LIVE.exists():
         with open(LIVE, encoding="utf-8", newline="") as fh:
