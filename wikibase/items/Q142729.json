@@ -1,0 +1,204 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "NN ferch Ieuan ap Gwilym ap Hywel Grach"
+      }
+    ]
+  },
+  "claims": {
+    "P1819": [
+      {
+        "id": "old:Q142729$8208CC48-C48F-4C05-8B6A-21E816F37D5E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "I00777347"
+          },
+          "hash": "edf99d110b6800016f50d4e87d8573c37803c10a",
+          "property": "P1819",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P40": [
+      {
+        "id": "old:Q142729$CF8DC1D5-500A-4854-896E-D07F600AB830",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q140710",
+              "numeric-id": 140710
+            }
+          },
+          "hash": "b9268e2116000d50a13248f4694b76625d461372",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q142729$FD90D4D0-32F3-4B4D-90B3-E8A76BD276B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q140711",
+              "numeric-id": 140711
+            }
+          },
+          "hash": "8eec0f4f200efc287c0992a14fe886ac529b5322",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "old:Q142729$3B2718DB-88D9-4418-B7B5-0C4B517B2848",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153801",
+              "numeric-id": 153801
+            }
+          },
+          "hash": "b90991d245ed2a6e8cec5d5ae903ed799cdc2705",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q142729$70DF8171-53DB-4D4E-9318-9D637093F898",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153802",
+              "numeric-id": 153802
+            }
+          },
+          "hash": "b9eb3a19c3f2fb9d80823c0663c5704bf3f90255",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "old:Q142729$7278BD2B-8034-4340-B44F-4376DB907356",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q139086",
+              "numeric-id": 139086
+            }
+          },
+          "hash": "5962f6afc7e8f9635a3de1cd6d2eb486cf4dc98f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P22": [
+      {
+        "id": "old:Q142729$4CB0E009-2E3D-465C-98AD-9EF95CB83F81",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q140450",
+              "numeric-id": 140450
+            }
+          },
+          "hash": "01897987ba60e124eb55b7e07935600a521d34b1",
+          "property": "P22",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "old:Q142729$0FC06C6C-A268-4D9F-B076-82D5A19EE7EE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153719",
+              "numeric-id": 153719
+            }
+          },
+          "hash": "b13089fc8bec4016f0842734a590d288c2e6ef4b",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "old:Q142729$6860A78B-94E5-40EA-8265-73A8445483FA",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "wd:Q116812258"
+          },
+          "hash": "5884fb57801e1c47646b2dc02b26db5c1d82d150",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "old:Q142729",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "NN ferch Ieuan ap Gwilym ap Hywel Grach"
+    }
+  },
+  "lastrevid": 17563670,
+  "modified": "2025-09-17T13:20:13Z",
+  "ns": 860,
+  "pageid": 171114,
+  "sitelinks": {},
+  "title": "Item:Q142729",
+  "type": "item"
+}

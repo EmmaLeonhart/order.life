@@ -1,0 +1,118 @@
+{
+ "type": "item",
+ "id": "old:Q200028",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tsusa no Mikoto"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Tsusahime no Mikoto"
+   },
+   {
+    "language": "en",
+    "value": "津狭命"
+   }
+  ]
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Izumo kuni no miyatsuko line; fourth generation from Ame no Hohi"
+  }
+ },
+ "claims": {
+  "P29": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q153801",
+       "numeric-id": 153801
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q153802",
+       "numeric-id": 153802
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P55": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P55",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q153718",
+       "numeric-id": 153718
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200027",
+       "numeric-id": 200027
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200029",
+       "numeric-id": 200029
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

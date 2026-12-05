@@ -1,0 +1,68 @@
+{
+  "type": "item",
+  "id": "old:Q300054",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Emperor Wu of Han"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "seventh emperor of the Han dynasty of China (157 BC–87 BC); record created 2026-10-21 for the Gaiad's tags, from Wikidata Q7225"
+    }
+  },
+  "claims": {
+    "P75": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P75",
+          "datavalue": {
+            "value": "Q7225",
+            "type": "string"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P55": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P55",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153718",
+              "numeric-id": 153718
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P25": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P25",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q19341",
+              "numeric-id": 19341
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "Annes ferch Llywelyn ap Gruffudd ap Dafydd Ddynaw"
+      }
+    ]
+  },
+  "claims": {
+    "P1819": [
+      {
+        "id": "old:Q150771$964EAB98-D9E3-482A-9F71-25210C189BDB",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "I00802863"
+          },
+          "hash": "86612bef273dcfaa3016292bef855a7adb6e283c",
+          "property": "P1819",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P40": [
+      {
+        "id": "old:Q150771$C05E3641-98E8-4A4E-88AA-54085876A3CD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q146127",
+              "numeric-id": 146127
+            }
+          },
+          "hash": "6902ec3e83b5db43d2ff8d82f15f21f48ae92d7e",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q150771$13FFCAA2-D4A2-4BA6-90AA-686E51A4AB66",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q146128",
+              "numeric-id": 146128
+            }
+          },
+          "hash": "a294bcaee51674107326957d5ab876eaf9fe610d",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "old:Q150771$67F0870E-C132-4F31-B02B-87BC43BDFB39",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153801",
+              "numeric-id": 153801
+            }
+          },
+          "hash": "b90991d245ed2a6e8cec5d5ae903ed799cdc2705",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q150771$4A3BBE77-8C94-4D2C-B156-BC890015081E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153802",
+              "numeric-id": 153802
+            }
+          },
+          "hash": "b9eb3a19c3f2fb9d80823c0663c5704bf3f90255",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "old:Q150771$C967936F-79B6-445C-A6E9-F0937FD20CDE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q142936",
+              "numeric-id": 142936
+            }
+          },
+          "hash": "ae8b8066bb1a7cf2f596ef33cab065765407e70d",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "old:Q150771$4CF5D778-A09A-4855-BC6B-89BA72105247",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q146265",
+              "numeric-id": 146265
+            }
+          },
+          "hash": "42ecdcff791df929cc015b0d24a643a44579213f",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "old:Q150771$C49E7840-9E69-4E9F-8018-C3CE15578E89",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153719",
+              "numeric-id": 153719
+            }
+          },
+          "hash": "b13089fc8bec4016f0842734a590d288c2e6ef4b",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "old:Q150771$7BD1C026-17E2-404B-AC83-BCB672E9F8D8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "wd:Q130358419"
+          },
+          "hash": "f9731d18dccefc60f92a884b8e1e04932a4922e3",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "old:Q150771",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Annes ferch Llywelyn ap Gruffudd ap Dafydd Ddynaw"
+    }
+  },
+  "lastrevid": 17578024,
+  "modified": "2025-09-17T16:42:49Z",
+  "ns": 860,
+  "pageid": 179225,
+  "sitelinks": {},
+  "title": "Item:Q150771",
+  "type": "item"
+}

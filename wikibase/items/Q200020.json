@@ -1,0 +1,84 @@
+{
+ "type": "item",
+ "id": "old:Q200020",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mrityu"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Mrtyu"
+   },
+   {
+    "language": "en",
+    "value": "Death"
+   },
+   {
+    "language": "en",
+    "value": "Mrityu, father of Sunitha"
+   }
+  ]
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Death personified; father of Sunitha, wife of Anga and mother of Vena. Created 2026-08-07 to separate him from Yama, who had been carrying Sunitha's parentage. His own descent (Adharma, Himsa, Nikriti, Bhaya) is not in this dump."
+  }
+ },
+ "claims": {
+  "P55": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P55",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q153718",
+       "numeric-id": 153718
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P75": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P75",
+     "datavalue": {
+      "value": "Q12735987",
+      "type": "string"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q153444",
+       "numeric-id": 153444
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

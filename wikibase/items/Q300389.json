@@ -1,0 +1,86 @@
+{
+  "type": "item",
+  "id": "old:Q300389",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mileva Marić"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Serbian mathematician and wife of Albert Einstein (1875–1948); record created 2026-10-21 for the Gaiad's tags, from Wikidata Q76346"
+    }
+  },
+  "claims": {
+    "P75": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P75",
+          "datavalue": {
+            "value": "Q76346",
+            "type": "string"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P55": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P55",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153719",
+              "numeric-id": 153719
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P40": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P40",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q300391",
+              "numeric-id": 300391
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P26": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P26",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q300388",
+              "numeric-id": 300388
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ]
+  }
+}

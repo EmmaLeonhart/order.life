@@ -1,0 +1,206 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "NN ferch Hywel Gibbon ap Gibbon Payn ap Dafydd"
+      }
+    ]
+  },
+  "claims": {
+    "P1819": [
+      {
+        "id": "old:Q142819$AB6FF77E-DDB5-4E35-B713-68A52D23B402",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "I00752673"
+          },
+          "hash": "775758b699e66e8537e92b82728eda9034253762",
+          "property": "P1819",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P40": [
+      {
+        "id": "old:Q142819$50BFF59B-08BE-4636-977C-D085E9A2B90D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q142828",
+              "numeric-id": 142828
+            }
+          },
+          "hash": "973cd1147a793a4762926ae68a5aa53a45a29191",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "old:Q142819$4ABF0F50-F7AD-4271-BEBD-1906BFCF8F10",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153801",
+              "numeric-id": 153801
+            }
+          },
+          "hash": "b90991d245ed2a6e8cec5d5ae903ed799cdc2705",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q142819$A6235ECC-2A64-43F5-98F1-EA65152C6B09",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153802",
+              "numeric-id": 153802
+            }
+          },
+          "hash": "b9eb3a19c3f2fb9d80823c0663c5704bf3f90255",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "old:Q142819$A6042E51-2684-47A8-85A7-283AB5CAB70B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q140524",
+              "numeric-id": 140524
+            }
+          },
+          "hash": "ce034abc822de0572bf17316331c715152d66974",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P22": [
+      {
+        "id": "old:Q142819$7846C53E-3D8C-4B75-B672-BB8B975AEF63",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q140518",
+              "numeric-id": 140518
+            }
+          },
+          "hash": "043dfc65ca6daef4aa6054610f373cf186b023a3",
+          "property": "P22",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "old:Q142819$CFFA95D0-4403-48E5-9E2E-1A9A1718411D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q144964",
+              "numeric-id": 144964
+            }
+          },
+          "hash": "e300942e7f2babef26c9dafdb9d662cf460ab119",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "old:Q142819$C9DE256F-008E-4034-B78F-53271C93B195",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153719",
+              "numeric-id": 153719
+            }
+          },
+          "hash": "b13089fc8bec4016f0842734a590d288c2e6ef4b",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "old:Q142819$0BE148AD-7204-44F5-9492-CEA7DF8B423B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "wd:Q122260604"
+          },
+          "hash": "7d8b13c9443344dc13c61a63c6f8dc067cce0de1",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "old:Q142819",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "NN ferch Hywel Gibbon ap Gibbon Payn ap Dafydd"
+    }
+  },
+  "lastrevid": 17563850,
+  "modified": "2025-09-17T13:22:45Z",
+  "ns": 860,
+  "pageid": 171204,
+  "sitelinks": {},
+  "title": "Item:Q142819",
+  "type": "item"
+}

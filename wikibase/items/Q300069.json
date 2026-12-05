@@ -1,0 +1,86 @@
+{
+  "type": "item",
+  "id": "old:Q300069",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Amenemhat I"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Egyptian-Sudanese king; record created 2026-10-21 for the Gaiad's tags, from Wikidata Q18771"
+    }
+  },
+  "claims": {
+    "P75": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P75",
+          "datavalue": {
+            "value": "Q18771",
+            "type": "string"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P55": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P55",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153718",
+              "numeric-id": 153718
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P40": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P40",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q300160",
+              "numeric-id": 300160
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P26": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P26",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q86043",
+              "numeric-id": 86043
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ]
+  }
+}

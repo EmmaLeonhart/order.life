@@ -1,0 +1,65 @@
+{
+ "type": "item",
+ "id": "old:Q200012",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ōjin"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Emperor Ojin"
+   },
+   {
+    "language": "en",
+    "value": "Homutawake"
+   },
+   {
+    "language": "en",
+    "value": "Hachiman"
+   }
+  ]
+ },
+ "descriptions": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200011",
+       "numeric-id": 200011
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q6950",
+       "numeric-id": 6950
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

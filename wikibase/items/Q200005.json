@@ -1,0 +1,57 @@
+{
+ "type": "item",
+ "id": "old:Q200005",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Osoriki no Kimi"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Osoriki no Kimi"
+   }
+  ]
+ },
+ "descriptions": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200004",
+       "numeric-id": 200004
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200006",
+       "numeric-id": 200006
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

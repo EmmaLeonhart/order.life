@@ -1,0 +1,68 @@
+{
+  "type": "item",
+  "id": "old:Q300323",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wu Sangui"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Chinese general and rebel (1612-1678); record created 2026-10-21 for the Gaiad's tags, from Wikidata Q468701"
+    }
+  },
+  "claims": {
+    "P75": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P75",
+          "datavalue": {
+            "value": "Q468701",
+            "type": "string"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P55": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P55",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153718",
+              "numeric-id": 153718
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P26": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P26",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q300324",
+              "numeric-id": 300324
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "type": "item",
+ "id": "old:Q200008",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wajosoku"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Wajosoku"
+   }
+  ]
+ },
+ "descriptions": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200007",
+       "numeric-id": 200007
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200009",
+       "numeric-id": 200009
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

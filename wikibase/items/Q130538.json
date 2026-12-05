@@ -1,0 +1,272 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "Dolos"
+      }
+    ]
+  },
+  "claims": {
+    "P29": [
+      {
+        "id": "old:Q130538$DD15AF39-2A0D-49B2-95DF-ECCF50A72CBD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153801",
+              "numeric-id": 153801
+            }
+          },
+          "hash": "b90991d245ed2a6e8cec5d5ae903ed799cdc2705",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q130538$D722398D-AD54-4100-A679-5D444B28AF94",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153802",
+              "numeric-id": 153802
+            }
+          },
+          "hash": "b9eb3a19c3f2fb9d80823c0663c5704bf3f90255",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P22": [
+      {
+        "id": "old:Q130538$0C5C78FB-1A99-4C14-958A-B816DE3AEB9A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q130392",
+              "numeric-id": 130392
+            }
+          },
+          "hash": "65bd09d4f4c5641abc02fb25a95588a2dfdbc006",
+          "property": "P22",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "old:Q130538$E8672789-5058-438C-B872-5FFDA2C36F3D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q130498",
+              "numeric-id": 130498
+            }
+          },
+          "hash": "a8ec557a644cedefb24b4e8404c80023c267ff79",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P25",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q74720",
+              "numeric-id": 74720
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P55": [
+      {
+        "id": "old:Q130538$A73F24E7-A4C7-4F6B-99EB-CF61A893A828",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153718",
+              "numeric-id": 153718
+            }
+          },
+          "hash": "2c0169b343dfa052299eaa3878c187394e4e584c",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "old:Q130538$CABE94AC-D533-4A59-9668-EB5A443D5BEA",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "wd:Q1236399"
+          },
+          "hash": "fa716e1a1a7a99ea7cdaf50ca6630e8277391024",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "ca": {
+      "language": "ca",
+      "value": "a la mitologia grega"
+    },
+    "cs": {
+      "language": "cs",
+      "value": "řecké božstvo"
+    },
+    "de": {
+      "language": "de",
+      "value": "griechische Gottheit"
+    },
+    "en": {
+      "language": "en",
+      "value": "deity"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "divinité mineure de la mythologie grecque"
+    },
+    "it": {
+      "language": "it",
+      "value": "personificazione di trucchi, inganni, astuzie e artifici nella mitologia greca"
+    },
+    "ru": {
+      "language": "ru",
+      "value": "божество из древнегреческой мифологии"
+    },
+    "tr": {
+      "language": "tr",
+      "value": "Yunan mitolojisinde tanrı"
+    }
+  },
+  "id": "old:Q130538",
+  "labels": {
+    "ca": {
+      "language": "ca",
+      "value": "Dolos"
+    },
+    "cs": {
+      "language": "cs",
+      "value": "Dolos"
+    },
+    "de": {
+      "language": "de",
+      "value": "Dolos"
+    },
+    "el": {
+      "language": "el",
+      "value": "Δόλος"
+    },
+    "en": {
+      "language": "en",
+      "value": "Dolos"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Doloso"
+    },
+    "es": {
+      "language": "es",
+      "value": "Dolos"
+    },
+    "fa": {
+      "language": "fa",
+      "value": "دولوس"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Dolos"
+    },
+    "hy": {
+      "language": "hy",
+      "value": "Դոլոս"
+    },
+    "it": {
+      "language": "it",
+      "value": "Dolos"
+    },
+    "ku": {
+      "language": "ku",
+      "value": "Dolos"
+    },
+    "ku-latn": {
+      "language": "ku-latn",
+      "value": "Dolos"
+    },
+    "nl": {
+      "language": "nl",
+      "value": "Dolos"
+    },
+    "pt": {
+      "language": "pt",
+      "value": "Dolo"
+    },
+    "ru": {
+      "language": "ru",
+      "value": "Долос"
+    },
+    "sv": {
+      "language": "sv",
+      "value": "Dolos"
+    },
+    "tr": {
+      "language": "tr",
+      "value": "Dolos"
+    },
+    "uz": {
+      "language": "uz",
+      "value": "Dolos"
+    },
+    "zh": {
+      "language": "zh",
+      "value": "多洛斯"
+    }
+  },
+  "lastrevid": 17543466,
+  "modified": "2025-09-17T08:32:00Z",
+  "ns": 860,
+  "pageid": 158530,
+  "sitelinks": {},
+  "title": "Item:Q130538",
+  "type": "item"
+}

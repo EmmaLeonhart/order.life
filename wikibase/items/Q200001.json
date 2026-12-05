@@ -1,0 +1,57 @@
+{
+ "type": "item",
+ "id": "old:Q200001",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cadwgan Fottwm ab Ednyfed ap Cadwgan Ddu ap Llywarch Gochh"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Cadwgan Fottwm"
+   }
+  ]
+ },
+ "descriptions": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q148767",
+       "numeric-id": 148767
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q148522",
+       "numeric-id": 148522
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

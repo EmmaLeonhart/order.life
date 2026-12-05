@@ -1,0 +1,61 @@
+{
+ "type": "item",
+ "id": "old:Q200011",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chūai"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Emperor Chuai"
+   },
+   {
+    "language": "en",
+    "value": "Tarashinakatsuhiko"
+   }
+  ]
+ },
+ "descriptions": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q6804",
+       "numeric-id": 6804
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "id": "old:Q200012",
+       "numeric-id": 200012
+      },
+      "type": "wikibase-entityid"
+     }
+    },
+    "type": "statement",
+    "rank": "normal"
+   }
+  ]
+ }
+}

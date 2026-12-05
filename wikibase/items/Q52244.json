@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P29": [
+      {
+        "id": "old:Q52244$6A04D65B-EC81-4AEF-9B32-FF5E19FEA17A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153801",
+              "numeric-id": 153801
+            }
+          },
+          "hash": "b90991d245ed2a6e8cec5d5ae903ed799cdc2705",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q52244$9E5351A9-28DD-4AD6-90AC-EAFA20D153DC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153802",
+              "numeric-id": 153802
+            }
+          },
+          "hash": "b9eb3a19c3f2fb9d80823c0663c5704bf3f90255",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P40": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P40",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q2018",
+              "numeric-id": 2018
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      },
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P40",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q2021",
+              "numeric-id": 2021
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P25": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P25",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153437",
+              "numeric-id": 153437
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "old:Q52244",
+  "labels": {},
+  "lastrevid": 17458186,
+  "modified": "2025-09-16T11:52:58Z",
+  "ns": 860,
+  "pageid": 67075,
+  "sitelinks": {},
+  "title": "Item:Q52244",
+  "type": "item"
+}

@@ -1,0 +1,104 @@
+{
+  "type": "item",
+  "id": "old:Q300265",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bayezid I"
+    }
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "fourth Sultan of the Ottoman Empire (1389–1402); record created 2026-10-21 for the Gaiad's tags, from Wikidata Q128358"
+    }
+  },
+  "claims": {
+    "P75": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P75",
+          "datavalue": {
+            "value": "Q128358",
+            "type": "string"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P55": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P55",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153718",
+              "numeric-id": 153718
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P22": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P22",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q55080",
+              "numeric-id": 55080
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P40": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P40",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q300266",
+              "numeric-id": 300266
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ],
+    "P26": [
+      {
+        "mainsnak": {
+          "snaktype": "value",
+          "property": "P26",
+          "datavalue": {
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q55435",
+              "numeric-id": 55435
+            },
+            "type": "wikibase-entityid"
+          }
+        },
+        "type": "statement",
+        "rank": "normal"
+      }
+    ]
+  }
+}

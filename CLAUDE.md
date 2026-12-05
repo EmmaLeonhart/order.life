@@ -172,10 +172,15 @@ that the material is confusing, and the queue's own record agrees: Daksha is the
 this repo has already been wrong about once, applied and reverted in a day. A 67-pair
 automatic closure over that material is the shape `CLAUDE.md` rule 1 exists to stop.
 
-**The old Wikibase is gone from this repo (2026-12-04).** Emma, 2026-11-29: "The old Wikibase, for the most part, is
-not a thing that should exist." Its item files (`wikibase/items`), its tables (persons, edges, spouses, labels and the
-rest) and the scripts and pre-commit gate built on them were removed; old Wikibase numbers appear only as `old:Qn`
-and are never identity. The genealogy rules above are about the story and still hold; the repair tooling they name
+**The old Wikibase in this repo: its item files stay, namespaced (2026-12-05).** Emma, 2026-11-29: "The old
+Wikibase, for the most part, is not a thing that should exist." Its tables (persons, edges, spouses, labels and the
+rest) and the scripts and pre-commit gate built on them were removed on 2026-12-04, and its item files with them; the
+item files (`wikibase/items/Qn.json`, 165,117, with `items_index.txt`) were brought back on 2026-12-05 at her word:
+it is "the most comprehensive record of the genealogy. It's not going to always be it, but it's the most
+comprehensive one right now", required for building the genealogy. They carry wiki.order.life's current property
+numbers (since 2026-11-18) and every Q as `old:Qn` (P74 and P75 values, which are Wikidata's, as `wd:Qn`); file names
+stay `Qn.json`, since Windows file names cannot hold a colon. Do not remove them: reducing them is gradual and
+long-term. Old Wikibase numbers are never identity. The genealogy rules above are about the story and still hold; the repair tooling they name
 is in git history only. gaiad.ged's features come from `wikibase/analysis/person_features_by_authority.tsv` and the
 verse resolution from `Gaiad/genealogy/_resolution.tsv`, both final.
 

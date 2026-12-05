@@ -1,0 +1,230 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "Abe Masatada"
+      }
+    ]
+  },
+  "claims": {
+    "P40": [
+      {
+        "id": "old:Q73324$657F7C75-7CEB-4985-9853-55DE068D70B4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q68445",
+              "numeric-id": 68445
+            }
+          },
+          "hash": "0de325020f7eec34bdc9ed8ebf6aa17eca176997",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q73324$E2DB5E5F-3297-4D23-981F-5C5940399F94",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q78139",
+              "numeric-id": 78139
+            }
+          },
+          "hash": "f00da118f59ccc5c68f42e800f849a3833cac798",
+          "property": "P40",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "old:Q73324$CDEB613E-DE9A-4361-9852-7A2630637A46",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153801",
+              "numeric-id": 153801
+            }
+          },
+          "hash": "b90991d245ed2a6e8cec5d5ae903ed799cdc2705",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "old:Q73324$4DE74C84-1AA2-4283-A4D3-679799A1A554",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153802",
+              "numeric-id": 153802
+            }
+          },
+          "hash": "b9eb3a19c3f2fb9d80823c0663c5704bf3f90255",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "old:Q73324$6725C585-A262-4D12-B37B-AF056D1B5984",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "old:Q153718",
+              "numeric-id": 153718
+            }
+          },
+          "hash": "2c0169b343dfa052299eaa3878c187394e4e584c",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "old:Q73324$3DAA38C9-6405-4FFE-9FAF-7B66AE3A26B4",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1795-10-16T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a1a6cf10cd652860dd69ac6e8dd11858105996ff",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P72": [
+      {
+        "id": "old:Q73324$2D2D9DCA-C289-4A2D-9688-36E63434745C",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1836-03-16T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "6eb63813c764d3eb7d4f6610b8c64f6f91b24a2e",
+          "property": "P72",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "old:Q73324$961B3D5B-1A85-4DFD-8A0C-1465F789F067",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "wd:Q10565449"
+          },
+          "hash": "2f32e91d272924ae7b73c11677f400bfa5cd9a99",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "ja": {
+      "language": "ja",
+      "value": "江戸時代後期の備後国福山藩の世嗣。"
+    },
+    "ru": {
+      "language": "ru",
+      "value": "наследник княжества Фукуяма"
+    }
+  },
+  "id": "old:Q73324",
+  "labels": {
+    "ast": {
+      "language": "ast",
+      "value": "Abe Masatada"
+    },
+    "de": {
+      "language": "de",
+      "value": "Abe Masatada"
+    },
+    "en": {
+      "language": "en",
+      "value": "Abe Masatada"
+    },
+    "es": {
+      "language": "es",
+      "value": "Abe Masatada"
+    },
+    "ja": {
+      "language": "ja",
+      "value": "阿部正粹"
+    },
+    "ko": {
+      "language": "ko",
+      "value": "아베 마사타다"
+    },
+    "ru": {
+      "language": "ru",
+      "value": "Масатада Абэ"
+    },
+    "zh": {
+      "language": "zh",
+      "value": "阿部正粹"
+    }
+  },
+  "lastrevid": 17486054,
+  "modified": "2025-09-16T18:43:42Z",
+  "ns": 860,
+  "pageid": 88155,
+  "sitelinks": {},
+  "title": "Item:Q73324",
+  "type": "item"
+}
