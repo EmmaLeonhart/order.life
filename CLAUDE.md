@@ -187,6 +187,14 @@ verse resolution from `Gaiad/genealogy/_resolution.tsv`, both final.
 Full policy and a worked example (the `Tros` Q74698 merge, which caused four mythic cycles
 at once) in **`wikibase/analysis/cycle_policy.md`**.
 
+## Every Q carries its namespace (Emma, 2026-11-28/29)
+
+`wd:Q1` is Wikidata (the universe), `in:Q1` the new wiki.order.life (Aster), `old:Q1` the old Wikibase (Aster).
+The prefix is present everywhere a Q is stored: files, columns, scripts, notes, messages; a bare Q is how the three
+got commingled. Her words: "with the prefixes having to be present everywhere, so that if anything ever touches one of
+these, it becomes clear which ones it's actually referring to." Only the step that sends to a site strips it, at the
+moment of sending, never written back. Old Wikibase numbers are never identity and never joined on.
+
 ## Topaz — this repo is driven from the box (2026-07-30)
 
 order.life is **incorporated into Topaz**, the hosted agent box. Agents are
