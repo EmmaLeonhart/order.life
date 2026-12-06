@@ -49117,8 +49117,8 @@ And {{x|Kyoto}} signed, the climate kept in mind;
 
 In January, {{x|Netflix}} streamed; and then
 {{x|Amazon}}'s {{x|Kindle}}, a library, grey;
-The last {{x|Harry Potter}}, July; and when
-Eleven, I read it one night, till day.
+Its pages light to carry; and, again,
+The shelf of books in one hand, every day.
 
 In February: {{x|Tumblr}}, small things posed,
 Where many of my age would find the words
@@ -49134,7 +49134,7 @@ A college, thirty-two; the surge; the shock
 
 Of saffron; Bhutto killed; the warming, plain;
 The villain's net war; and I, eleven,
-Read wizards in a night; the phone, the chain
+Watched the world fit a pocket; phone, the chain
 {{x|Tumblr}}, new; the words, a kind of heaven,
 
 That year my parents parted; he was gone
