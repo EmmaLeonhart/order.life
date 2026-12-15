@@ -1,10 +1,13 @@
 {% extends "base.html" %}
 {% block title %}{{ t.gaiad }}{% if daily_reading_chapter %} {{ daily_reading_chapter }}{% if daily_chapter_title %}: {{ daily_chapter_title }}{% endif %}{% endif %}{% endblock %}
 {% block meta_description %}{{ t.gaiad_subtitle }}. {% if daily_reading_chapter %}{{ t.daily_reading }}: {{ t.chapter }} {{ daily_reading_chapter }}{% if daily_chapter_title %} — {{ daily_chapter_title }}{% endif %}.{% endif %}{% endblock %}
-{% block og_type %}article{% endblock %}
-{% block og_title %}{% if daily_reading_chapter %}{{ t.gaiad }} · {{ t.chapter }} {{ daily_reading_chapter }}{% if daily_chapter_title %}: {{ daily_chapter_title }}{% endif %}{% else %}{{ t.gaiad }}{% endif %} — {{ t.site_title }}{% endblock %}
+{# The home page shows the chapter of the day, but its link previews must not: Discord and the like cache one preview per URL, so a
+   chapter title here froze on order.life/ for good (Emma, 2026-12-04: Chapter 341 in a Discord DM). The home page describes itself;
+   each chapter page carries its own permanent og:url (/gaiad/N/). #}
+{% block og_type %}website{% endblock %}
+{% block og_title %}{{ t.gaiad }} — {{ t.site_title }}{% endblock %}
 {% block og_description %}{{ t.gaiad_subtitle }}.{% endblock %}
-{% block twitter_title %}{% if daily_reading_chapter %}{{ t.gaiad }} · {{ t.chapter }} {{ daily_reading_chapter }}{% if daily_chapter_title %}: {{ daily_chapter_title }}{% endif %}{% else %}{{ t.gaiad }}{% endif %} — {{ t.site_title }}{% endblock %}
+{% block twitter_title %}{{ t.gaiad }} — {{ t.site_title }}{% endblock %}
 {% block twitter_description %}{{ t.gaiad_subtitle }}.{% endblock %}
 
 {% block content %}
