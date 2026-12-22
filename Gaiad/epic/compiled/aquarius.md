@@ -1473,7 +1473,7 @@ A creature learned the secret how to fly
 Without the aid of wind or tree or knife.
 
 Great {{c|1595|Hexapter}} begat a noble son:
-{{c|745|Insectus}} who first lived beneath the sea
+{{c|90942|Insectus}} who first lived beneath the sea
 And when his youth and learning days were done
 He turned the final page to be set free
 
@@ -1482,8 +1482,8 @@ To soar through air forever more in flight,
 He spread his wings to let the whole world know
 Of insects' wondrous and amazing sight.
 
-{{c|745|Insectus}} bore two sons of different ways:
-{{c|1596|Ephemeros}} the quick and {{c|640|Draco}}'s art
+{{c|90942|Insectus}} bore two sons of different ways:
+{{c|1596|Ephemeros}} the quick and {{c|90943|Draco}}'s art
 Of flying through the long and patient days
 With wisdom dwelling always in his heart.
 
@@ -1522,7 +1522,7 @@ For love that lasts much longer than a day,
 Don't follow their example if you can
 But find love that will never fade away.
 
-Great {{c|640|Draco}} lived his life at different pace
+Great {{c|90943|Draco}} lived his life at different pace
 Without the hurried strife of mayfly ways,
 He counted all his days with patient grace
 And wisdom guided all his nights and days.
@@ -1532,7 +1532,7 @@ To fly with grace that touches every heart
 That sees his beauty bright, and souls that yearn
 For truth would see his flight as highest art.
 
-{{c|640|Draco}} bore two sons in the waters clear:
+{{c|90943|Draco}} bore two sons in the waters clear:
 {{c|1598|Neopter}}, bright and precious, filled with light,
 And {{c|1599|Odonatos}} strong and without fear
 Who lived his life devoted to the fight.
@@ -1622,7 +1622,7 @@ To {{c|1595|Hexapter}}'s great revolution's flight,
 From streams beneath, where {{c|1567|Remus}} and other
 {{c|1605|Dwellers}} keep vigil far from morning light
 
-To great {{c|745|Insectus}}' mark upon the world
+To great {{c|90942|Insectus}}' mark upon the world
 Above, as built by those who chose to love
 The light and air where hope's flag is unfurled
 Throughout eternity by One above,

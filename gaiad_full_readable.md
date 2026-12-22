@@ -4514,7 +4514,7 @@ These lichens, and their fungal friends and kin,
 Like them, would open evolution's door,
 And make a greener age on land begin.
 
-The Cryogenian's ice had long gone;
+The Cryogenian's long ice had flown;
 The world, once frozen, white and bitter cold,
 Had thawed, and on its rocks the lichens shone,
 And there their mighty reign would take its hold.

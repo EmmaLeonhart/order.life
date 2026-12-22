@@ -4514,7 +4514,7 @@ These lichens, and their fungal friends and kin,
 Like them, would open evolution's door,
 And make a greener age on land begin.
 
-The {{c|587|Cryogenian}}'s ice had long gone;
+The {{c|587|Cryogenian}}'s long ice had flown;
 The world, once frozen, white and bitter cold,
 Had thawed, and on its rocks the lichens shone,
 And there their mighty reign would take its hold.
@@ -13760,11 +13760,11 @@ And {{c|1394|Uther}} saw each single labor through;
 And {{c|1395|Petallon}} would fill the world with sight.
 
 And {{c|1394|Uther}} then begat two children, men,
-{{c|726|Arthur}}, and {{c|1396|Maxil}}, who was also strong,
+{{c|90941|Arthur}}, and {{c|1396|Maxil}}, who was also strong,
 Whose greatness went beyond all mortal ken,
 And both of them lived on through ages long.
 
-And {{c|726|Arthur}}, when his time had come, bore two,
+And {{c|90941|Arthur}}, when his time had come, bore two,
 A son and daughter, fine and fair, and good:
 {{c|1397|Arthur the Younger}}, son, who'd come to do
 Much more than ever any other could,
@@ -13889,7 +13889,7 @@ When power was the one and only law,
 Within that age, which was an age of fire,
 That everyone throughout the whole world saw.
 
-But {{c|1396|Maxil}}, who was {{c|726|Arthur}}'s brother, bore
+But {{c|1396|Maxil}}, who was {{c|90941|Arthur}}'s brother, bore
 {{c|1419|Qilinyu}}, and that would be the child's name,
 A child unlike all others gone before,
 The one who would win an eternal fame.
@@ -16105,7 +16105,7 @@ A creature learned the secret how to fly
 Without the aid of wind or tree or knife.
 
 Great {{c|1595|Hexapter}} begat a noble son:
-{{c|745|Insectus}} who first lived beneath the sea
+{{c|90942|Insectus}} who first lived beneath the sea
 And when his youth and learning days were done
 He turned the final page to be set free
 
@@ -16114,8 +16114,8 @@ To soar through air forever more in flight,
 He spread his wings to let the whole world know
 Of insects' wondrous and amazing sight.
 
-{{c|745|Insectus}} bore two sons of different ways:
-{{c|1596|Ephemeros}} the quick and {{c|640|Draco}}'s art
+{{c|90942|Insectus}} bore two sons of different ways:
+{{c|1596|Ephemeros}} the quick and {{c|90943|Draco}}'s art
 Of flying through the long and patient days
 With wisdom dwelling always in his heart.
 
@@ -16154,7 +16154,7 @@ For love that lasts much longer than a day,
 Don't follow their example if you can
 But find love that will never fade away.
 
-Great {{c|640|Draco}} lived his life at different pace
+Great {{c|90943|Draco}} lived his life at different pace
 Without the hurried strife of mayfly ways,
 He counted all his days with patient grace
 And wisdom guided all his nights and days.
@@ -16164,7 +16164,7 @@ To fly with grace that touches every heart
 That sees his beauty bright, and souls that yearn
 For truth would see his flight as highest art.
 
-{{c|640|Draco}} bore two sons in the waters clear:
+{{c|90943|Draco}} bore two sons in the waters clear:
 {{c|1598|Neopter}}, bright and precious, filled with light,
 And {{c|1599|Odonatos}} strong and without fear
 Who lived his life devoted to the fight.
@@ -16254,7 +16254,7 @@ To {{c|1595|Hexapter}}'s great revolution's flight,
 From streams beneath, where {{c|1567|Remus}} and other
 {{c|1605|Dwellers}} keep vigil far from morning light
 
-To great {{c|745|Insectus}}' mark upon the world
+To great {{c|90942|Insectus}}' mark upon the world
 Above, as built by those who chose to love
 The light and air where hope's flag is unfurled
 Throughout eternity by One above,
