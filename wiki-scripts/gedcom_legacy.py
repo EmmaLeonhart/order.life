@@ -258,6 +258,8 @@ def one_note(blocks, legacy):
     word = "number" if len(legacy) == 1 else "numbers"
     if legacy:   # someone new since the freeze has none (2026-11-28)
         parts.append([f"Gaiad legacy {word}: {', '.join(str(x) for x in legacy)}"])
+    if not parts:   # someone new with no link, bio, quote or legacy number has no note (2026-12-22)
+        return blocks
     lines = []
     for k, text in enumerate(parts):
         lines += ([""] if k else []) + text

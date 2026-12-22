@@ -407,7 +407,7 @@ chapter	line	a	relation	b	words
 32	58	618|Ectus	parent	634|Ishmael	From Ectus came two sons ... clever Isaac ... Bold Ishmael
 32	58	618|Ectus	parent	635|Isaac	From Ectus came two sons ... clever Isaac ... Bold Ishmael
 32	73	636|Priapus	descendant	634|Ishmael	And out of Ishmael's faithful, ancient line ... There came Priapus
-32	88	640|Draco	sibling	636|Priapus	Draco, Priapus' brother
+32	88	90943|Draco	sibling	636|Priapus	Draco, Priapus' brother
 32	98	635|Isaac	parent	642|Nematus	From Isaac came two sons of lasting fame, / And Rhineheart ... Nematus
 32	98	635|Isaac	parent	643|Rhineheart	From Isaac came two sons of lasting fame, / And Rhineheart ... Nematus
 32	104	642|Nematus	parent	642|Nematus the Second	He bore two sons ... Nematus the Second, and Gordy strong
@@ -959,10 +959,10 @@ chapter	line	a	relation	b	words
 60	255	1594|Octapter	line	1595|Hexapter	Then came Hexapter
 60	283	1595|Hexapter	parent	90942|Insectus	Great Hexapter begat a noble son: / Insectus
 60	293	90942|Insectus	parent	1596|Ephemeros	Insectus bore two sons ... Ephemeros ... and Draco
-60	293	90942|Insectus	parent	90943|Draco	Insectus bore two sons ... Ephemeros ... and Draco
+60	293	90942|Insectus	parent	640|Draco	Insectus bore two sons ... Ephemeros ... and Draco
 60	308	1597|Mayflies	descendant	1596|Ephemeros	The sons of Ephemeros ... The Mayflies
-60	343	90943|Draco	parent	1598|Neopter	Draco bore two sons ... Neopter ... And Odonatos
-60	343	90943|Draco	parent	1599|Odonatos	Draco bore two sons ... Neopter ... And Odonatos
+60	343	640|Draco	parent	1598|Neopter	Draco bore two sons ... Neopter ... And Odonatos
+60	343	640|Draco	parent	1599|Odonatos	Draco bore two sons ... Neopter ... And Odonatos
 61	13	1606|Rhipidistius	parent	1607|Dipnos	Rhipidistius then bore two sons ... Dipnos and Tetram
 61	13	1606|Rhipidistius	parent	1608|Tetram	Rhipidistius then bore two sons ... Dipnos and Tetram
 61	68	1608|Tetram	parent	1610|Kenicthus	Tetram bore a son ... Kenicthus
