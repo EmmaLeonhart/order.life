@@ -2890,12 +2890,12 @@ While Mebarasi claimed his share of fame
 Through Loricus the Strong's enduring might.
 
 Now Diana wed Loricus the true,
-And from their love together there was born
-A nation blessed with silicon's bright hue,
-That would rise up to greet each coming morn.
+Their house was armoured, and it stood alone;
+It shone with silicon of brilliant hue,
+And from that branch no further branch has grown.
 
-Their first two children, ever bound as one,
-Were Sibhozo and Embili the fair.
+But Metaz and Metaza, bound as one,
+Bore Sibhozo and Embili the fair.
 Four cells together, all their work begun,
 "E Pluribus Unum" was their prayer.
 

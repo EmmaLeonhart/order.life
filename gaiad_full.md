@@ -2896,12 +2896,12 @@ While {{c|401|Mebarasi}} claimed his share of fame
 Through {{c|405|Loricus the Strong}}'s enduring might.
 
 Now {{c|404|Diana}} wed {{c|405|Loricus}} the true,
-And from their love together there was born
-A nation blessed with silicon's bright hue,
-That would rise up to greet each coming morn.
+Their house was armoured, and it stood alone;
+It shone with silicon of brilliant hue,
+And from that branch no further branch has grown.
 
-Their first two children, ever bound as one,
-Were {{c|407|Sibhozo}} and {{c|408|Embili}} the fair.
+But {{c|90938|Metaz}} and {{c|90939|Metaza}}, bound as one,
+Bore {{c|407|Sibhozo}} and {{c|408|Embili}} the fair.
 Four cells together, all their work begun,
 "E {{c|409|Pluribus}} {{c|410|Unum}}" was their prayer.
 
@@ -5788,7 +5788,7 @@ Of how his house would rise, and rise so well:
 {{c|704|Paucipodes}}, who was there all along,
 
 {{c|705|Microdictyon}}, who was brave and true,
-And then {{c|458|Therion}} {{c|701|Velvetclaw}}, who saw,
+And then {{c|90940|Therion}} {{c|701|Velvetclaw}}, who saw,
 {{c|706|Xenianus}}, who was so through and through,
 And followed what was given, nature's law.
 
@@ -5797,7 +5797,7 @@ And {{c|708|Diania}}, the {{c|709|Cactus}}, the bright:
 {{c|707|Xenusia}}, who lived within the glades,
 With all her spines, to help her win the fight.
 
-{{c|458|Therion}} {{c|701|Velvetclaw}} in time begot,
+{{c|90940|Therion}} {{c|701|Velvetclaw}} in time begot,
 And {{c|711|Hallucigena}}, who was so strange,
 {{c|710|Cardios}}, a warrior son who fought,
 Throughout the whole of all his living range.
