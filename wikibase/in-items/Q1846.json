@@ -2,8 +2,8 @@
  "pageid": 30577,
  "ns": 860,
  "title": "Item:Q1846",
- "lastrevid": 291754,
- "modified": "2026-12-22T08:33:41Z",
+ "lastrevid": 294818,
+ "modified": "2026-12-22T21:00:47Z",
  "type": "item",
  "id": "Q1846",
  "labels": {
@@ -11,69 +11,17 @@
    "language": "en",
    "value": "Aepa"
   },
-  "ar": {
-   "language": "ar",
-   "value": "أيبا"
-  },
-  "ast": {
-   "language": "ast",
-   "value": "Aepa"
-  },
-  "ba": {
-   "language": "ba",
-   "value": "Ҡәйеп"
-  },
-  "brh": {
-   "language": "brh",
-   "value": "Ayyúb Xán"
-  },
-  "cs": {
-   "language": "cs",
-   "value": "Ajjúb chán"
-  },
-  "de": {
-   "language": "de",
-   "value": "Ayyub Khan"
-  },
   "es": {
    "language": "es",
-   "value": "Aepa"
-  },
-  "it": {
-   "language": "it",
-   "value": "Aepa"
-  },
-  "ja": {
-   "language": "ja",
-   "value": "アエパ"
-  },
-  "pl": {
-   "language": "pl",
-   "value": "Aepa"
+   "value": "Aepa Osenev"
   },
   "ru": {
    "language": "ru",
-   "value": "Аепа, хан половецкий"
+   "value": "Аепа Осенев"
   },
-  "tt": {
-   "language": "tt",
-   "value": "Äyyüb xan"
-  },
-  "uk": {
-   "language": "uk",
-   "value": "Аєпа"
-  },
-  "zh": {
-   "language": "zh",
-   "value": "阿尤布汗"
-  },
-  "zh-hans": {
-   "language": "zh-hans",
-   "value": "阿尤布汗"
-  },
-  "zh-hant": {
-   "language": "zh-hant",
-   "value": "阿尤布汗"
+  "nl": {
+   "language": "nl",
+   "value": "Aepa, Khan of the Polowcen"
   }
  },
  "descriptions": {
@@ -303,136 +251,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "77fe9611cd717f671181ac765c9d8b210c9e4e10",
+     "hash": "c2f63fb2cb9e4cfcf5754e1b41bfa2187536aaec",
      "datavalue": {
-      "value": "Q16147421",
+      "value": "Q101247285",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "8d01934ae16d76dcdc1b32904a0a3f928d2bf8ad",
-       "datavalue": {
-        "value": "Aepa",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1846$30AB3C34-09FA-448A-81E2-32288957F664",
+    "id": "Q1846$18D6B33A-B8E2-45D8-BD72-FD5E1AD75764",
     "rank": "normal"
    }
   ],
-  "P569": [
+  "P1819": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P569",
-     "hash": "e7b2737f1dd3ab6d1ccd68596f68a5368e2798ff",
+     "property": "P1819",
+     "hash": "819dbc2ea382fdecd737d83fa600dfa85c0185db",
      "datavalue": {
-      "value": {
-       "time": "+1070-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q1846$DE78EE36-01FD-4776-BE1A-1237B51939EE",
-    "rank": "normal"
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "239d92a2ac2cf366c84d1805e7ffc2815621b007",
-     "datavalue": {
-      "value": {
-       "time": "+1050-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 7,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q1846$91025BFB-717A-4DD7-BA91-589F894DD433",
-    "rank": "normal"
-   }
-  ],
-  "P570": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P570",
-     "hash": "b87c2444cb2a57b76ea2885ccc94204d99ae5372",
-     "datavalue": {
-      "value": {
-       "time": "+1117-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q1846$B05E5A16-0589-4350-AF78-EA469655EAFD",
-    "rank": "normal"
-   }
-  ],
-  "P646": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P646",
-     "hash": "139781f74261ede95636870b7559e8d747a99f8e",
-     "datavalue": {
-      "value": "/m/08lq48",
+      "value": "I00339148",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1846$286FE105-5365-4433-8E09-3E8AAC8B93E2",
-    "rank": "normal"
-   }
-  ],
-  "P2671": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2671",
-     "hash": "862f143c649dd5aae319f1758bed1a0dab9ddd48",
-     "datavalue": {
-      "value": "/g/121zjp0n",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q1846$F31BE82D-C727-4A28-9627-579728EB9D32",
+    "id": "Q1846$5EFFC6ED-63FC-4F04-A0E5-19919CBA9CD3",
     "rank": "normal"
    }
   ]

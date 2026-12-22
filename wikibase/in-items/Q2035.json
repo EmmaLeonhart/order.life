@@ -2,8 +2,8 @@
  "pageid": 30766,
  "ns": 860,
  "title": "Item:Q2035",
- "lastrevid": 281976,
- "modified": "2026-12-15T13:45:33Z",
+ "lastrevid": 294839,
+ "modified": "2026-12-22T21:15:09Z",
  "type": "item",
  "id": "Q2035",
  "labels": {
@@ -11,29 +11,17 @@
    "language": "en",
    "value": "Arriaga"
   },
-  "de": {
-   "language": "de",
-   "value": "Arriaga"
-  },
   "es": {
    "language": "es",
-   "value": "Arriaga"
-  },
-  "fr": {
-   "language": "fr",
-   "value": "Arriaga"
-  },
-  "it": {
-   "language": "it",
-   "value": "Arriaga"
+   "value": "Antonio de Arriaga"
   },
   "nl": {
    "language": "nl",
-   "value": "Arriaga"
+   "value": "Antonio de Arriaga"
   },
-  "sq": {
-   "language": "sq",
-   "value": "Arriaga"
+  "ast": {
+   "language": "ast",
+   "value": "Antonio de Arriaga"
   }
  },
  "descriptions": {
@@ -122,49 +110,56 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "c340956ae7d9525d90d2ecae52364260098fdaae",
+     "hash": "a12da7a05ebb7a28bdbea53374af1b2621902fe8",
      "datavalue": {
-      "value": "Q102281634",
+      "value": "Q61999005",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "8f3b7e5ab5e05d00254af3f2b68369ef23897b43",
-       "datavalue": {
-        "value": "Arriaga",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2035$9475D3AA-DB5D-4EF3-A1BF-85ACB3148ABA",
+    "id": "Q2035$56F6E0BA-1005-4600-8EDC-2F35BCDFF82C",
     "rank": "normal"
    }
   ],
-  "P8290": [
+  "P569": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P8290",
-     "hash": "b33ded7b10a26ee09c8503eea7daf88bd7fa1ab2",
+     "property": "P569",
+     "hash": "c01446b1516c103897c790ecb08caba61d4165f8",
      "datavalue": {
-      "value": "2343",
+      "value": {
+       "time": "+1727-06-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2035$5BF42817-11E7-4DAA-AE0B-D8A7BAED431A",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "b315b8511c589c20dd95c8c317e76a7793d7320c",
+     "datavalue": {
+      "value": "/g/11h5q77xzl",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2035$7E12DE90-E668-4184-8154-D2E1735E5FC4",
+    "id": "Q2035$7B1C48C9-0BD8-40D1-BB4F-4BA7C4D21F78",
     "rank": "normal"
    }
   ]

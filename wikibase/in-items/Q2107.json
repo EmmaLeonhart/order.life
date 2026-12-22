@@ -2,8 +2,8 @@
  "pageid": 30838,
  "ns": 860,
  "title": "Item:Q2107",
- "lastrevid": 282047,
- "modified": "2026-12-15T13:50:53Z",
+ "lastrevid": 294851,
+ "modified": "2026-12-22T21:23:00Z",
  "type": "item",
  "id": "Q2107",
  "labels": {
@@ -13,15 +13,167 @@
   },
   "de": {
    "language": "de",
-   "value": "Albrecht"
+   "value": "Albrecht von Brandenburg"
   },
   "nl": {
    "language": "nl",
-   "value": "Albrecht"
+   "value": "Albrecht van Brandenburg"
   },
   "sq": {
    "language": "sq",
+   "value": "Albert of Mainz"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Alberto de Brandemburgo"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "阿尔布雷希特"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Albrecht Hohenzollern"
+  },
+  "be": {
+   "language": "be",
+   "value": "Альбрэхт Брандэнбургскі"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Альбрехт Бранденбургский"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Albert de Brandebourg"
+  },
+  "he": {
+   "language": "he",
+   "value": "אלברכט מברנדנבורג"
+  },
+  "es": {
+   "language": "es",
+   "value": "Alberto de Brandeburgo"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Albert de Brandenburg"
+  },
+  "it": {
+   "language": "it",
+   "value": "Alberto di Hohenzollern"
+  },
+  "be-tarask": {
+   "language": "be-tarask",
+   "value": "Альбрэхт Брандэнбурскі"
+  },
+  "et": {
+   "language": "et",
    "value": "Albrecht"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Albrekt av Magdeburg och Mainz"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Alberto de Mainz"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Albrecht av Brandenburg"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Албрехт фон Бранденбург"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "آلبرشت کاردینال براندنبورگ"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Albrecht Braniborský"
+  },
+  "da": {
+   "language": "da",
+   "value": "Albrecht von Brandenburg"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Albrecht von Brandenburg"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Brandenburgi Albert"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アルブレヒト・フォン・ブランデンブルク (1490-1545)"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Albrecht von Brandenburg"
+  },
+  "id": {
+   "language": "id",
+   "value": "Albertus dari Brandenburg"
+  },
+  "el": {
+   "language": "el",
+   "value": "Αλβέρτος του Βρανδεμβούργου"
+  },
+  "en-ca": {
+   "language": "en-ca",
+   "value": "Albert of Brandenburg"
+  },
+  "en-gb": {
+   "language": "en-gb",
+   "value": "Albert of Brandenburg"
+  },
+  "azb": {
+   "language": "azb",
+   "value": "آلبرشت کاردینال براندنبورق"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Альбрехт Бранденбурзький"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "البرت ماينز"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Albrecht de Brandenburg"
+  },
+  "mg": {
+   "language": "mg",
+   "value": "Albrecht von Brandenburg"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Ալբրեխտ Բրանդենբուրգցի"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Albrekt"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Albert wa Brandenburg"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "ألبرت فون براندنبورغ"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Albert Brandenburški"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "मेन्ज़ का अल्ब्रेक्ट"
   }
  },
  "descriptions": {
@@ -110,83 +262,141 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "9f3f2d692b02d468f55da16fdad88b7460f2e29d",
+     "hash": "5c1d0f06a6c350a4003d94724582ae98c1ac8344",
      "datavalue": {
-      "value": "Q97763861",
+      "value": "Q60951",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "f698028603e3b4880105592056e11f426711ec79",
-       "datavalue": {
-        "value": "Albrecht",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2107$8D84ED77-E892-4676-BA83-E1997290C4F6",
+    "id": "Q2107$28F63503-D519-4D8E-B830-51C5CAF14949",
     "rank": "normal"
    }
   ],
-  "P9441": [
+  "P214": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P9441",
-     "hash": "208388aceecc2c860cc2960d51d698b211a1b4d8",
+     "property": "P214",
+     "hash": "ff0b72dfd6d015526d81776bde5bea20dfbdde9f",
      "datavalue": {
-      "value": "WIAG-Pers-EPISCGatz-21094-001",
+      "value": "42631444",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2107$5CF34C1D-1047-4E22-AADF-8E55E97FC124",
+    "id": "Q2107$08EC0300-D4D1-4944-9D74-9164FA6A95AA",
     "rank": "normal"
    }
   ],
-  "P8168": [
+  "P213": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P8168",
-     "hash": "7a98c003c21cb66c33dae007004f49917ec2edc6",
+     "property": "P213",
+     "hash": "934156c083637fd500bc69c09faa973a9e098e68",
      "datavalue": {
-      "value": "Q652129",
+      "value": "0000000066518612",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2107$E54704F1-4D74-42D0-B224-24F2379E236D",
+    "id": "Q2107$F8E719DB-7720-43EC-B870-A95B79FC0E85",
     "rank": "normal"
    }
   ],
-  "P1047": [
+  "P244": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P1047",
-     "hash": "0703a6f77af19e62b3f798aecf19fbafb3ec0e41",
+     "property": "P244",
+     "hash": "4da9c675ded03b1dec88c2a9938ee7bda6c62db6",
      "datavalue": {
-      "value": "albertc",
+      "value": "n80056922",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2107$7C3386BF-6740-45A1-A544-0B06B14255A7",
+    "id": "Q2107$3AAEAD70-345E-42FD-988D-45B4438D2D35",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "396f06fdd1f1da81a77dae02ad04646cc3866eb5",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$B4B11A0F-4011-45E8-B552-6C0842ECA3A0",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "2f3975f2d8dc32973e298554f3721ebbaef7067b",
+     "datavalue": {
+      "value": "13321959w",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$5CC9A5A4-A9FD-4C68-968B-058238AA5C28",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "06e1dd8e8131e5b322c46996829506e5c2b23059",
+     "datavalue": {
+      "value": "035558970",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$E969F4DE-53F6-4071-BD4E-5B7E3DC57000",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3c4a4311f0e08ccd70975fb4434bef2093c0848f",
+     "datavalue": {
+      "value": {
+       "time": "+1490-06-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2107$D50B79AC-E716-403B-908D-670FEDE776FF",
     "rank": "normal"
    }
   ],
@@ -195,22 +405,1348 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P570",
-     "hash": "9217d8088d2231c5348c1bf06591b9abc9ebca8e",
+     "hash": "dcd725de24b8031c1f3854083929d7bd6690947b",
      "datavalue": {
       "value": {
-       "time": "+1373-00-00T00:00:00Z",
+       "time": "+1545-09-24T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
       },
       "type": "time"
      },
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2107$49675A24-699E-45C6-9764-54B8594F4B97",
+    "id": "Q2107$126299B1-9BEE-4A7D-8498-D7A2ECF973E7",
+    "rank": "normal"
+   }
+  ],
+  "P1047": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1047",
+     "hash": "734374a2ce89ad5e7d612fb64889208bec02bb55",
+     "datavalue": {
+      "value": "brana",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$E2C31847-E355-4D42-A8D4-029CA0D74940",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "a2077f2e9dec278299ea1a1b37a8058594eb1b02",
+     "datavalue": {
+      "value": "/m/0qh3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$204B64E7-940C-4ED6-93E5-FA7C111B95F9",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "12ce4a16ba44fc0e8575340cec6685ec7497e79b",
+     "datavalue": {
+      "value": "095145060",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$38F349FF-0659-4F8F-B13C-903F730C8000",
+    "rank": "normal"
+   }
+  ],
+  "P245": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P245",
+     "hash": "0e13040c5976492b242bc99b134647bb117a183e",
+     "datavalue": {
+      "value": "500341656",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$6C1D4082-815B-4489-AD8A-91C1151613F1",
+    "rank": "normal"
+   }
+  ],
+  "P1296": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1296",
+     "hash": "e6fddaf3de67ab2940a4b7ce35d732595ccd88b5",
+     "datavalue": {
+      "value": "0001816",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$710DA506-5200-4D4E-9D3F-C1AFF2918167",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "83139f85416f63dd078d36633a723e0b957e1077",
+     "datavalue": {
+      "value": "cnp02155036",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$0DF49A7E-9A68-4770-930A-74F3743C6D8D",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "a29c46348adb1f7c506d627eaaf5ad98b18de476",
+     "datavalue": {
+      "value": "42971229",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$8FD275CD-E7AC-4403-BBB4-C5582720ACDD",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "bc75d1f76f709ff987399b8d806ad1fd79b3865f",
+     "datavalue": {
+      "value": "54659",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$21FFFCA4-1134-4466-98A7-61E14A10E265",
+    "rank": "normal"
+   }
+  ],
+  "P3430": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3430",
+     "hash": "5a29e66ee9048c7c2cbb3ed37189b73ecf5b80cb",
+     "datavalue": {
+      "value": "w64b4xwv",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$DC83EF6A-C602-4C0A-9B74-183D45DF6761",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "68f2240c6848c97a260248a366238a13bfbc8ab5",
+     "datavalue": {
+      "value": "Albert of Mainz (1)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$AD5B7026-32A9-4946-84A9-4265C415F311",
+    "rank": "normal"
+   }
+  ],
+  "P3241": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3241",
+     "hash": "d88ac47106ca977f23adb95973fa059bd2302e00",
+     "datavalue": {
+      "value": "01262a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$7B0B6E74-D20B-4ED1-9BD5-83299A4EE5C6",
+    "rank": "normal"
+   }
+  ],
+  "P1017": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1017",
+     "hash": "28e128ec67cf5e6c3c197c3c8dee89273e0a7935",
+     "datavalue": {
+      "value": "ADV10084736",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$DFCEE16F-7BF6-4F5F-B0FA-74E235504D4F",
+    "rank": "normal"
+   }
+  ],
+  "P1207": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1207",
+     "hash": "9c381df996854165684f1e4ccbdbc9d14ada7340",
+     "datavalue": {
+      "value": "n2010118842",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$59E4BC47-5884-4EBD-BE67-EE714E0C9ABE",
+    "rank": "normal"
+   }
+  ],
+  "P3219": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3219",
+     "hash": "3e3766d0c45afbf55701937160ad9fdb0596ec0d",
+     "datavalue": {
+      "value": "albert-de-hohenzollern",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$49478216-F637-4C4D-88A2-9327571C8801",
+    "rank": "normal"
+   }
+  ],
+  "P3544": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3544",
+     "hash": "55b9dc7b306b3c60713fbad230363d67e51671db",
+     "datavalue": {
+      "value": "32318",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$468C9F6F-3FC0-464B-8C49-26E11A92DF7C",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "be0a4d4cb564eca2625c4c3c75849a365aa3f5f4",
+     "datavalue": {
+      "value": "I00335828",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$9C3C2E53-BB24-45DA-9929-30707A6FC126",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "9a9e9b84379c659bb964e1d3cf474d618b2a991c",
+     "datavalue": {
+      "value": "OL5489295A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$7FCBA8D8-51FC-4547-85C9-A2461A746FE9",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "252a4f3c213bb33355b5c927f44405076b132766",
+     "datavalue": {
+      "value": "biography/Albert-German-cardinal-margrave-of-Brandenburg-and-elector-of-Mainz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$F20FAA0E-C708-4875-9F30-508D1272427A",
+    "rank": "normal"
+   }
+  ],
+  "P691": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P691",
+     "hash": "59e6889469a3faa1c3388e4e1fe0b7ff72aeef65",
+     "datavalue": {
+      "value": "js20050710002",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$5F10B270-DD24-483C-8523-168DF8F5E64D",
+    "rank": "normal"
+   }
+  ],
+  "P4638": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4638",
+     "hash": "696d4aa10566cd9e184174ad0414a354992e0e96",
+     "datavalue": {
+      "value": "p11419.htm#i114189",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$E52F7432-728E-4488-AF98-728CE43118E1",
+    "rank": "normal"
+   }
+  ],
+  "P3222": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3222",
+     "hash": "885d6b71103b9cd899f4b99714537d6aa8dac390",
+     "datavalue": {
+      "value": "albrekt",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$534F13DC-AC48-4BB3-BB5F-964881FC568E",
+    "rank": "normal"
+   }
+  ],
+  "P6404": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6404",
+     "hash": "fb96fb3f064701f718714a0d1545972a3b25b19c",
+     "datavalue": {
+      "value": "alberto-di-hohenzollern",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$D69E2511-C42A-4752-AA33-90FE88FD57C2",
+    "rank": "normal"
+   }
+  ],
+  "P6706": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6706",
+     "hash": "b1af6b387629760f5ce9482d9c7d6206ce35d5d7",
+     "datavalue": {
+      "value": "Albèrto+di+Hohenzollern+(arcivescovo)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$0AC9993D-3E7E-412F-8268-62D201606E7E",
+    "rank": "normal"
+   }
+  ],
+  "P5019": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5019",
+     "hash": "d91d19385b515697e284d0ee78bff0bf83565a5a",
+     "datavalue": {
+      "value": "albrecht-albrecht-ii-30",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$DB47F398-2A9A-495E-93FA-B85AE1863EFE",
+    "rank": "normal"
+   }
+  ],
+  "P3762": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3762",
+     "hash": "be4efdad38dbcceacd20800bdcd201d73049cb8e",
+     "datavalue": {
+      "value": "50482",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$C45EE140-A78D-4DE2-AAD2-1204B2D9B18F",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "5ea25bbd7514c7100d767a02322f5d98caec98cb",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$C88FCC9E-6120-4259-945D-36564AAF10BC",
+    "rank": "normal"
+   }
+  ],
+  "P8172": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8172",
+     "hash": "2db60d3da92b82a4f2f024765c6b514a3ec9d29f",
+     "datavalue": {
+      "value": "dw.3429",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$D6890461-6C2E-4175-9783-F277F8557CA4",
+    "rank": "normal"
+   }
+  ],
+  "P8034": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8034",
+     "hash": "6693c09bbb31d91b8103d5cfc191ba789f79f18c",
+     "datavalue": {
+      "value": "495/8419",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$1B2CD024-C225-4EC6-B3F8-B838B1674EE3",
+    "rank": "normal"
+   }
+  ],
+  "P8440": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8440",
+     "hash": "7f2b1edc24cb21f73f6725c5b1d580a017bf9200",
+     "datavalue": {
+      "value": "063-00008-001",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$D4EC4C82-FE53-4F37-B6E3-11B9E9A2A1B8",
+    "rank": "normal"
+   }
+  ],
+  "P8748": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8748",
+     "hash": "4b133268298d4fc8d57aeb242faa3df57e7e85aa",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$79202139-68E8-4CC9-A1A7-75AD6EE5FD6F",
+    "rank": "normal"
+   }
+  ],
+  "P7293": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7293",
+     "hash": "5216b8d4ebd36b9dd4f3b21bf133d8cf504b8443",
+     "datavalue": {
+      "value": "9810620101605606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$2EACDB13-B5C3-43E0-86CF-5DF0A929889D",
+    "rank": "normal"
+   }
+  ],
+  "P1015": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1015",
+     "hash": "7423b014e513b0b88cd8eb807809b371f4bf571e",
+     "datavalue": {
+      "value": "90257225",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$770BF4D4-7897-4482-85B5-D15C340FF7EC",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "daee86d226e60a310f6da5cea0e0c37cb315f6ce",
+     "datavalue": {
+      "value": "987007257399705171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$6FFC73E9-FA5D-4350-B4C3-8E73F8E68C52",
+    "rank": "normal"
+   }
+  ],
+  "P7699": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7699",
+     "hash": "9d433e05bc22a68e15fc371480d6ea59d489e10a",
+     "datavalue": {
+      "value": "LNB:BJai;=Bm",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$EF5EAC71-D32E-49B1-AC4E-B3EDE24FF727",
+    "rank": "normal"
+   }
+  ],
+  "P7029": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7029",
+     "hash": "44ba4dcdbb4d551978a6bd585450adb4281d38b4",
+     "datavalue": {
+      "value": "770153636",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$3F2B297F-5AFC-4626-B7C3-CD963CF89100",
+    "rank": "normal"
+   }
+  ],
+  "P3065": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3065",
+     "hash": "09d6bd61a19246683aa4a1cf13e69fb12f956e61",
+     "datavalue": {
+      "value": "A003037652",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$CF883DD0-CC83-4A97-A2DC-51B847719E5D",
+    "rank": "normal"
+   }
+  ],
+  "P8168": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8168",
+     "hash": "142d7f792031ae99ef92ad5d81a16b1e8c82f60b",
+     "datavalue": {
+      "value": "Q234594",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$5F824F89-7B18-4013-9DF0-CEE5366B0EDE",
+    "rank": "normal"
+   }
+  ],
+  "P6844": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6844",
+     "hash": "0037e43b7b997235519db7ac19dfb226913f99b7",
+     "datavalue": {
+      "value": "170503",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$4913CE0D-3C7F-4257-9792-16B980ACC20C",
+    "rank": "normal"
+   }
+  ],
+  "P7619": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7619",
+     "hash": "d733b2b0a426e5b9f9efa057cd7bca98d2c64d40",
+     "datavalue": {
+      "value": "1518:Brandenburg",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$2CF5CF70-1DA5-4AC5-898D-51B2C48AC219",
+    "rank": "normal"
+   }
+  ],
+  "P9441": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9441",
+     "hash": "341afb8c89e178548d371c67d5d3ad3c50c25dd5",
+     "datavalue": {
+      "value": "WIAG-Pers-EPISCGatz-20014-001",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$A03771FB-C1B2-423E-9EA1-151A3B489880",
+    "rank": "normal"
+   }
+  ],
+  "P9756": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9756",
+     "hash": "8c4483368aeafd34963da763e1247832ea479992",
+     "datavalue": {
+      "value": "22348",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$71C9EC33-44A7-4FD5-8A59-6DC9C8B41550",
+    "rank": "normal"
+   }
+  ],
+  "P6385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6385",
+     "hash": "9eb7402fcfb153523931b9393f6f8b3d26184357",
+     "datavalue": {
+      "value": "kultura_i_obrazovanie/religiya/ALBREHT.html",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$BCAA85A5-B87D-448D-8BB1-138833439E37",
+    "rank": "normal"
+   }
+  ],
+  "P8313": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8313",
+     "hash": "62a332dd0559f0411c7a8f812cc2c8689b4cd065",
+     "datavalue": {
+      "value": "Albrecht_af_Brandenburg",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$27EA97D9-D003-4E22-AF11-033434068CD6",
+    "rank": "normal"
+   }
+  ],
+  "P1260": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1260",
+     "hash": "ae50b5debeb5aba60bef4c5cb39d6ac64e28a1d0",
+     "datavalue": {
+      "value": "LSH/agents/481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$ED1A8348-C5F2-4889-A40F-579128253289",
+    "rank": "normal"
+   }
+  ],
+  "P10553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10553",
+     "hash": "8979734efd2263be494f85b104f02db8b950aa20",
+     "datavalue": {
+      "value": "079433375",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$B0DDF7F2-C434-4578-93C9-98D820FB9E0D",
+    "rank": "normal"
+   }
+  ],
+  "P10297": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10297",
+     "hash": "32599bd8f4e2fea8995081a93a3e3d4b95e54942",
+     "datavalue": {
+      "value": "m0qh3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$3A12E3A2-560C-485F-AF3F-46732735BC59",
+    "rank": "normal"
+   }
+  ],
+  "P5002": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5002",
+     "hash": "8a198b30d06be36073bbb35b6022dd5dcf817b36",
+     "datavalue": {
+      "value": "115836",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$0F89CC44-0C35-4CCD-AFE4-227B97464E7C",
+    "rank": "normal"
+   }
+  ],
+  "P1695": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1695",
+     "hash": "fbdb52efdc25c530610d3b3cc43f3204831d4a5a",
+     "datavalue": {
+      "value": "a0000002482338",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$DDD300F6-D71C-41DD-A3DE-B6E901079D1C",
+    "rank": "normal"
+   }
+  ],
+  "P9495": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9495",
+     "hash": "f9fbba43cad6853667109125d8371a385527b5fb",
+     "datavalue": {
+      "value": "person/CFF6A640-A0E0-4266-90BF-61304C28BF2E",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$4BB4546D-D40A-4845-A7DC-99EEC33BADE3",
+    "rank": "normal"
+   }
+  ],
+  "P4342": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4342",
+     "hash": "40d244ab8d5c1a4eff8790c347f90d7b2733292b",
+     "datavalue": {
+      "value": "Albrecht",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$50CCA975-EFA2-4974-8054-F439283AE2C2",
+    "rank": "normal"
+   }
+  ],
+  "P10882": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10882",
+     "hash": "a3cee32c7be73355225daff690c548cdd327eafc",
+     "datavalue": {
+      "value": "166022",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$7BCC0FBB-D078-4947-9926-90D59821FC1C",
+    "rank": "normal"
+   }
+  ],
+  "P723": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P723",
+     "hash": "0dffea15f98b354391ac98e604513b24595d6977",
+     "datavalue": {
+      "value": "bran206",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$D90C9889-A7B5-459E-9FBF-0F711EA20D7F",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "d4a605e86f9be8340e0ab2b96c21e1f0717e020b",
+     "datavalue": {
+      "value": "17037",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$FC4BC262-DFB0-4EE5-B88D-D42B7CDEE73D",
+    "rank": "normal"
+   }
+  ],
+  "P11239": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11239",
+     "hash": "28a2fcf3368f413270ec334f4ff1135c2219c8bb",
+     "datavalue": {
+      "value": "0009041340",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$8B622DF5-BBC8-4717-A106-059C89169887",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "cccf6951abacc5c6063e6eeff5cfcff862cf5c75",
+     "datavalue": {
+      "value": "107991",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$29D81E91-6089-4966-A7C3-F5EA6C4B04C8",
+    "rank": "normal"
+   }
+  ],
+  "P11249": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11249",
+     "hash": "9e3e9418ae4cf2b584fe4dbcadc006b24ff63689",
+     "datavalue": {
+      "value": "14106315",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$FA94DC4E-8B53-4959-82AA-07652654F5DE",
+    "rank": "normal"
+   }
+  ],
+  "P11835": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11835",
+     "hash": "962417776f5c8c982f92b24d3028d8d994d34fc0",
+     "datavalue": {
+      "value": "3205",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$235DAA99-B0B3-4B8D-A65E-EB5CF84EE8A1",
+    "rank": "normal"
+   }
+  ],
+  "P1802": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1802",
+     "hash": "ffa637701d3be27f5a6843368c72b11a20420d9e",
+     "datavalue": {
+      "value": "6d3b9952-1fe6-4e27-bea4-60ec297c935f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$7E4B8A40-4B97-41DF-802C-9A5A536C066F",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "470e63e92cee21e67e0712102ff6c48c769ea339",
+     "datavalue": {
+      "value": "Brandenburg-218",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$ED8F3B0D-A93E-4D96-A3DF-C02A01D0821E",
+    "rank": "normal"
+   }
+  ],
+  "P12385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12385",
+     "hash": "e1c9ce9652831bd8d831445cad7e043e669f3b82",
+     "datavalue": {
+      "value": "albert-de-brandenburg",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$61ED6C66-8166-438F-B139-C1F285469E72",
+    "rank": "normal"
+   }
+  ],
+  "P12597": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12597",
+     "hash": "cc44e3eeba223571d75f31567293ea1c893ffcb5",
+     "datavalue": {
+      "value": "21872",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$901E1EF9-277E-4525-B054-AE38BC751907",
+    "rank": "normal"
+   }
+  ],
+  "P12582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12582",
+     "hash": "f5f79e4429b550e847561f251299978e3222b3c4",
+     "datavalue": {
+      "value": "20110803095359973",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$46FF7177-A8A1-47DC-8572-7DE32C647DD7",
+    "rank": "normal"
+   }
+  ],
+  "P12697": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12697",
+     "hash": "2878b17b865a2a7bb2f32ae35f627801532b7ce6",
+     "datavalue": {
+      "value": "ngXN3O678XP4gmtFrXGm7VjO",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$FBAE66FE-5B11-4FA5-8A15-65E8D4A81144",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "796cd0d8595fe97a1ff7efff5f56ee9fd49e2cb9",
+     "datavalue": {
+      "value": "E39PBJpPGJY8rw4QXWKhyY8pyd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$379C0A71-62E0-4B20-AFB1-4B6615DA15F9",
+    "rank": "normal"
+   }
+  ],
+  "P13030": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13030",
+     "hash": "03947de16c9e35dc6bb77c71375adf0bf5fd29d1",
+     "datavalue": {
+      "value": "person/251",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$1EBE2E3C-D189-4AB7-84CE-C56AF5D4E4EF",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "0802d2602ef6bccdba4aef56d312d90ebf4b7c1a",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$CADC97A2-E5C7-417D-918A-AEC07756F244",
+    "rank": "normal"
+   }
+  ],
+  "P7929": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7929",
+     "hash": "89397b2496c2c033144a1ba8921061cecff30f98",
+     "datavalue": {
+      "value": "p=albrecht;n=von hohenzollern;oc=1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$B3F7F961-499B-4EB6-883C-DBA75719F755",
+    "rank": "normal"
+   }
+  ],
+  "P9964": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9964",
+     "hash": "35a0be7232f41b12c42b333925c09b278f6e4304",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$F0D7BB15-4AC4-449C-A05D-1B599EBA0A1F",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "d171eb86f66b56cba551d6075e146b328cb8fbc2",
+     "datavalue": {
+      "value": "6000000006727790761",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$03D11877-CAF9-4553-9CF8-1667BFA3289D",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "55fa4d14e2cd469ce243b8fdb64249bd54a77248",
+     "datavalue": {
+      "value": "person/d2e778bc-6a72-4407-b44e-98fed2c07e9a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$59B52C40-7BC5-4010-8285-CBB28C37C2C1",
+    "rank": "normal"
+   }
+  ],
+  "P14536": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14536",
+     "hash": "7acd54fb56038660dea84fa1bd305ac64caf9bc0",
+     "datavalue": {
+      "value": "390506",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$D6ADB7B4-FA64-4AD3-94A7-84336C1657C0",
+    "rank": "normal"
+   }
+  ],
+  "P14585": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14585",
+     "hash": "36b57b8528318dc91866ea8ed2311bcd63a9f233",
+     "datavalue": {
+      "value": "88315",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$9D8E41F6-2696-468C-BEA3-CE83563C3BB7",
+    "rank": "normal"
+   }
+  ],
+  "P14608": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14608",
+     "hash": "dcb049fc2222ea7b0edd11afdd4aed895a784ca9",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$B58EF019-7478-48E8-ADCD-8359CD8DA209",
+    "rank": "normal"
+   }
+  ],
+  "P13613": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13613",
+     "hash": "faa4591fab04e6ffde2d41e90c2f4ac345d681de",
+     "datavalue": {
+      "value": "70622",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$914CE0E4-7266-4B87-AE4B-F3A63FCB7A79",
+    "rank": "normal"
+   }
+  ],
+  "P11493": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11493",
+     "hash": "99aa74b889a6cc2cbddff51e1b45dad0454dd884",
+     "datavalue": {
+      "value": "Q312921",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$2C4BFF5E-82A0-4F0D-A98C-595D7676E089",
+    "rank": "normal"
+   }
+  ],
+  "P3390": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3390",
+     "hash": "941a77b9405944425d67e6349417737feaa9b35e",
+     "datavalue": {
+      "value": "NLB-ar13494038",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$4C299D08-B50E-401C-9636-D008168E3BD5",
+    "rank": "normal"
+   }
+  ],
+  "P14927": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14927",
+     "hash": "60a50e4ae5405d3fa03f6d1c74da194b0340a459",
+     "datavalue": {
+      "value": "118647733",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$5F64F8A7-D169-459B-8CC2-1CA6BAA8AE29",
+    "rank": "normal"
+   }
+  ],
+  "P9171": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9171",
+     "hash": "a0c62e3d18183173d8dadccc1bc1a6b477e576c4",
+     "datavalue": {
+      "value": "271834",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2107$B6847765-FC84-4121-BC6F-EDEB37DF5027",
     "rank": "normal"
    }
   ]

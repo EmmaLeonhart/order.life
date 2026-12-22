@@ -2,8 +2,8 @@
  "pageid": 30574,
  "ns": 860,
  "title": "Item:Q1843",
- "lastrevid": 291751,
- "modified": "2026-12-22T08:33:07Z",
+ "lastrevid": 294816,
+ "modified": "2026-12-22T20:59:35Z",
  "type": "item",
  "id": "Q1843",
  "labels": {
@@ -13,67 +13,131 @@
   },
   "be": {
    "language": "be",
-   "value": "Дзьёрдзь"
+   "value": "Георгій I"
   },
   "ca": {
    "language": "ca",
-   "value": "Jordi"
+   "value": "Jordi I de Geòrgia"
   },
   "de": {
    "language": "de",
-   "value": "Georg, Sohn von Andreas I. von Ungarn"
+   "value": "Giorgi I."
   },
   "el": {
    "language": "el",
-   "value": "Γεώργιος, γιος του Ανδρέα Α΄ της Ουγγαρίας"
-  },
-  "en-ca": {
-   "language": "en-ca",
-   "value": "George, son of Andrew I of Hungary"
-  },
-  "en-gb": {
-   "language": "en-gb",
-   "value": "George, son of Andrew I of Hungary"
+   "value": "Γεώργιος Α΄ της Γεωργίας"
   },
   "es": {
    "language": "es",
-   "value": "George, son of Andrew I of Hungary"
+   "value": "Jorge I de Georgia"
   },
   "hu": {
    "language": "hu",
-   "value": "György"
+   "value": "I. György"
   },
   "it": {
    "language": "it",
-   "value": "Giorgio d'Ungheria"
+   "value": "Giorgio I di Georgia"
   },
   "ja": {
    "language": "ja",
-   "value": "ジェルジュ"
-  },
-  "ml": {
-   "language": "ml",
-   "value": "ജോർജ്"
-  },
-  "nb": {
-   "language": "nb",
-   "value": "György"
+   "value": "ギオルギ1世"
   },
   "nl": {
    "language": "nl",
-   "value": "George, son of Andrew I of Hungary"
+   "value": "George I van Georgië"
   },
   "ro": {
    "language": "ro",
-   "value": "George de Ungaria"
+   "value": "George I al Georgiei"
   },
   "ru": {
    "language": "ru",
-   "value": "Дьёрдь"
+   "value": "Георгий I"
   },
   "uk": {
    "language": "uk",
-   "value": "Георгій"
+   "value": "Георгій I Багратіоні"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Georgo la 1-a"
+  },
+  "ab": {
+   "language": "ab",
+   "value": "Гьаргь I"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Georges Ier de Géorgie"
+  },
+  "he": {
+   "language": "he",
+   "value": "גיאורגי הראשון, מלך גאורגיה"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "I. Giorgi"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Giorgi I od Gruzije"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "გიორგი I"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Jorge I da Geórgia"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Գեորգի I"
+  },
+  "hr": {
+   "language": "hr",
+   "value": "Đuro I. Gruzijski"
+  },
+  "be-tarask": {
+   "language": "be-tarask",
+   "value": "Георгі I (цар Грузіі)"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "喬治一世"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "乔治一世"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "乔治一世"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Jorge I da Geórgia"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Георгије I Грузијски"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Jiří I. Gruzínský"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Georg I av Georgien"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "جورج الأول ملك جورجيا"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Jerzy I (król Gruzji)"
   }
  },
  "descriptions": {
@@ -256,32 +320,39 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "f8ec6dbd9992d6306a545284b5c2b3aaa702cd6c",
+     "hash": "f4d62116a4344bc5dc296266661737021bdc73ef",
      "datavalue": {
-      "value": "Q4171758",
+      "value": "Q560244",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "15b281ad816cb78d0a84aa70f3a4d6c0c6cfebe8",
-       "datavalue": {
-        "value": "George",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
+    "id": "Q1843$89B83F7A-9CBC-46FC-B931-70437172975B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6aa5cf6c9b8aca6e7afe8cf5e1de3e0cd91cbe84",
+     "datavalue": {
+      "value": {
+       "time": "+1027-08-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
     },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1843$1A87DE8D-D72D-4501-BD7F-279DC8AD6366",
+    "type": "statement",
+    "id": "Q1843$1E0B5C02-755B-4A4E-A8C1-276CA3D56EE4",
     "rank": "normal"
    }
   ],
@@ -290,15 +361,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P646",
-     "hash": "1531fb8dc129ec7ccf8361396f58e21aa3215907",
+     "hash": "7aa034a9386d8dfbadf3d8d52abbf1b61c551659",
      "datavalue": {
-      "value": "/m/0cnz4nq",
+      "value": "/m/059ywn",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1843$AC76CA0C-1964-4A57-841A-94C4E670167E",
+    "id": "Q1843$BC04FDBF-2274-46DE-A0AF-C36CE0558DD8",
     "rank": "normal"
    }
   ],
@@ -307,14 +378,14 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "1b64c16d488008b9110211e3bc1ac2eaada9ffa6",
+     "hash": "e2478bf45ee2de69e1fe78aa1ffe1652a881f633",
      "datavalue": {
       "value": {
-       "time": "+1035-00-00T00:00:00Z",
+       "time": "+0996-01-01T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 8,
+       "precision": 9,
        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
       },
       "type": "time"
@@ -322,58 +393,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q1843$71D9B9BF-455C-4A92-A57F-CF63E79AF82D",
-    "rank": "normal"
-   }
-  ],
-  "P2889": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2889",
-     "hash": "a297a96294e6bf4ebbbc4f674eb87f54083363db",
-     "datavalue": {
-      "value": "LD91-95X",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q1843$634C81ED-8F9D-4F45-980C-C4D489CD4ABD",
-    "rank": "normal"
-   }
-  ],
-  "P2949": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2949",
-     "hash": "2615c0f4b574678b9b907cdaf6076f23aa86a47d",
-     "datavalue": {
-      "value": "Arpadhazi-88",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q1843$D3989828-834A-4FC7-A68D-3CE0BECB0CEB",
-    "rank": "normal"
-   }
-  ],
-  "P1185": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1185",
-     "hash": "0432740b2d42ac7baa33f896a22a9dcb3fb7799c",
-     "datavalue": {
-      "value": "116956",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q1843$FE7AEF5E-6C22-4A48-A6C8-0EB29CAACA81",
+    "id": "Q1843$D1E46A8B-673E-4946-B466-3996DC6F9736",
     "rank": "normal"
    }
   ],
@@ -382,15 +402,151 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P4159",
-     "hash": "0df122202b4811b87eff1b2e53e9a851fe5b5897",
+     "hash": "d4e83881d1f65fe941e3293fc6f9bef2ad1a9f7b",
      "datavalue": {
-      "value": "Georgyu_Arpad_(1)",
+      "value": "George_I_of_Georgia_(1)",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1843$04AA5A71-E082-4185-9F02-D6DD40BB46D7",
+    "id": "Q1843$BFA22C00-3C2F-4EA6-914B-22A923CA994A",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "b79db64c8a25bb4bed7fdf6852a010456a88c07d",
+     "datavalue": {
+      "value": "9177308",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$A21AB051-ECA9-4F65-A758-6304D60088E1",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "bd4229590cbf78bec31dfdc81cfd04bbc5263eb3",
+     "datavalue": {
+      "value": "1820658",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$97BB4E3D-9A89-4C32-AB8D-70652E4C0800",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "da08988cece004db0a969481b31af0b6b6381aee",
+     "datavalue": {
+      "value": "n99030489",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$63F4F78C-CDA5-412E-9D64-AC8C7306A436",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "d5372f0b5df2376794b77fcc812105cb2f046f4c",
+     "datavalue": {
+      "value": "I00627747",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$7C1F36A5-5125-4E48-BDDE-6935FB3C101E",
+    "rank": "normal"
+   }
+  ],
+  "P4991": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4991",
+     "hash": "8fe19fcf24af69413794e2f52d08179e1eb8374d",
+     "datavalue": {
+      "value": "00007100",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$BB4CED1E-2BF8-4142-9222-F4D3199DBCA9",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "378f485d48de2eb05ad6b2d28c17649f5aae2c8a",
+     "datavalue": {
+      "value": "372135",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$23D864F6-8928-47B4-9E06-F4DFB20AE7A3",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "a2d3db63269ac2a718051802163cd03dfa6e0e9f",
+     "datavalue": {
+      "value": "E39PBJbWvffMjDvTXw78FymGHC",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$2107D702-8763-4206-A504-3A2E18D6DF6A",
+    "rank": "normal"
+   }
+  ],
+  "P13691": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13691",
+     "hash": "6c0b9f984a94d97f88b7b8658e37780936f8654c",
+     "datavalue": {
+      "value": "15939",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$6272E086-5911-4D5F-A764-498F1030483A",
     "rank": "normal"
    }
   ]

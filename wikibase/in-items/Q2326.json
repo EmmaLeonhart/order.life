@@ -2,8 +2,8 @@
  "pageid": 31057,
  "ns": 860,
  "title": "Item:Q2326",
- "lastrevid": 282256,
- "modified": "2026-12-15T14:06:55Z",
+ "lastrevid": 294878,
+ "modified": "2026-12-22T21:40:48Z",
  "type": "item",
  "id": "Q2326",
  "labels": {
@@ -11,17 +11,9 @@
    "language": "en",
    "value": "John Murray"
   },
-  "ar": {
-   "language": "ar",
-   "value": "جون موراي"
-  },
   "ast": {
    "language": "ast",
    "value": "John Murray"
-  },
-  "bho": {
-   "language": "bho",
-   "value": "जॉन मरे (समुंद्र बिज्ञानी)"
   },
   "bn": {
    "language": "bn",
@@ -29,10 +21,6 @@
   },
   "ca": {
    "language": "ca",
-   "value": "John Murray"
-  },
-  "cs": {
-   "language": "cs",
    "value": "John Murray"
   },
   "da": {
@@ -47,10 +35,6 @@
    "language": "el",
    "value": "Τζον Μάρεϊ"
   },
-  "eo": {
-   "language": "eo",
-   "value": "John Murray"
-  },
   "es": {
    "language": "es",
    "value": "John Murray"
@@ -63,49 +47,17 @@
    "language": "fr",
    "value": "John Murray"
   },
-  "ga": {
-   "language": "ga",
-   "value": "John Murray"
-  },
-  "he": {
-   "language": "he",
-   "value": "ג'ון מארי"
-  },
   "hu": {
    "language": "hu",
    "value": "John Murray"
-  },
-  "hy": {
-   "language": "hy",
-   "value": "Ջոն Մյուրեյ"
   },
   "it": {
    "language": "it",
    "value": "John Murray"
   },
-  "ja": {
-   "language": "ja",
-   "value": "ジョン・マレー"
-  },
-  "nb": {
-   "language": "nb",
-   "value": "John Murray"
-  },
   "nl": {
    "language": "nl",
-   "value": "John Murray"
-  },
-  "nn": {
-   "language": "nn",
-   "value": "John Murray"
-  },
-  "pap": {
-   "language": "pap",
-   "value": "John Murray"
-  },
-  "pl": {
-   "language": "pl",
-   "value": "John Murray"
+   "value": "John Murray (1808–1892)"
   },
   "pt": {
    "language": "pt",
@@ -117,11 +69,7 @@
   },
   "ru": {
    "language": "ru",
-   "value": "Джон Меррей"
-  },
-  "scn": {
-   "language": "scn",
-   "value": "John Murray"
+   "value": "Джон Мюррей"
   },
   "sl": {
    "language": "sl",
@@ -133,15 +81,15 @@
   },
   "sv": {
    "language": "sv",
+   "value": "John Murray (1808–1892)"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "جون موراى"
+  },
+  "tr": {
+   "language": "tr",
    "value": "John Murray"
-  },
-  "uk": {
-   "language": "uk",
-   "value": "Джон Меррей"
-  },
-  "zh": {
-   "language": "zh",
-   "value": "約翰·莫瑞"
   }
  },
  "descriptions": {
@@ -230,32 +178,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "4c428558d52f024effb2767b1869d82dd09169f4",
+     "hash": "8a74a97cade97e5787080bf8eb52a760620d0dda",
      "datavalue": {
-      "value": "Q703564",
+      "value": "Q1701176",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "89953433c413fa233d3b886bd3cd1363cf1dc4bf",
-       "datavalue": {
-        "value": "John Murray",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2326$7A0D987F-40BF-413C-9155-85904E4F1B8D",
+    "id": "Q2326$2659C2EF-324F-4D6B-A170-A9B04A5ADE7C",
     "rank": "normal"
    }
   ],
@@ -264,66 +195,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P214",
-     "hash": "a754933c4a0b69a687fd30388da8daa6e2b0b4f5",
+     "hash": "9054b99fec54f711460bbfd2b70984151540fbb2",
      "datavalue": {
-      "value": "229178654",
+      "value": "10089843",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$36C92E62-F4A4-4B7A-9FA1-BEB063149407",
-    "rank": "normal"
-   }
-  ],
-  "P213": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P213",
-     "hash": "055a835bbc46d373f18d01e6611b26a2360b2778",
-     "datavalue": {
-      "value": "0000000365422987",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$64D865A5-9473-44F3-A76B-ADCEFFE93410",
-    "rank": "normal"
-   }
-  ],
-  "P428": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P428",
-     "hash": "3688e9439e0e39721206e03c6bfbd17801a7af64",
-     "datavalue": {
-      "value": "J.Murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$62BFD81E-AE46-4613-BFC8-EB011D37AC4D",
-    "rank": "normal"
-   }
-  ],
-  "P244": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P244",
-     "hash": "00da66f67a6b74065b91e2ae5790add54eb834da",
-     "datavalue": {
-      "value": "n83828802",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$8A0486B7-6ED9-4483-B179-0602EA6B3DBC",
+    "id": "Q2326$EBA364F8-DF27-45EA-8B16-E7AF0FD3EFC9",
     "rank": "normal"
    }
   ],
@@ -332,454 +212,49 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P227",
-     "hash": "ddab3c1db2836f89ec4c5d72cb17fb6ba0810aa5",
+     "hash": "3f98c53140bd0bbd955e323613d43763426b2d6e",
      "datavalue": {
-      "value": "118735330",
+      "value": "117624047",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$44B2B62D-FA50-4B27-B4D7-063AC6771C0F",
+    "id": "Q2326$24D84EEB-3E20-4C56-9F06-3172F8596238",
     "rank": "normal"
    }
   ],
-  "P569": [
+  "P244": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P569",
-     "hash": "3cae96abd41e0d68624cb5e1bccbc031ba5c75ef",
+     "property": "P244",
+     "hash": "f3788044632e2825fe62ef89be5134466e835fa1",
      "datavalue": {
-      "value": {
-       "time": "+1841-03-03T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2326$712ADE5E-6C88-46AF-A18F-F9240E574BB6",
-    "rank": "normal"
-   }
-  ],
-  "P570": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P570",
-     "hash": "543d9216b37f37bced6691feb3aece72d430da97",
-     "datavalue": {
-      "value": {
-       "time": "+1914-03-16T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2326$BD9FF016-0CEE-4C95-A094-B4C7481FBAD5",
-    "rank": "normal"
-   }
-  ],
-  "P646": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P646",
-     "hash": "7bb8a5abebd372110f7216b7d8de0efef5898525",
-     "datavalue": {
-      "value": "/m/05brwn",
+      "value": "nr93006989",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$5ABDA88A-C9D6-4F7A-A44C-4067C9FE0D79",
+    "id": "Q2326$A64BF4C5-F2A3-4061-887E-EB01C01B28C1",
     "rank": "normal"
    }
   ],
-  "P1006": [
+  "P213": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P1006",
-     "hash": "d4ec9d6ed15bd2d14bb1e0168897446f2ecf9ad9",
+     "property": "P213",
+     "hash": "ff4d188abc4270b0f35f8f941a8bba9643f67454",
      "datavalue": {
-      "value": "181086514",
+      "value": "0000000120990636",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$D122854C-C6A2-4BCD-99C2-315A14D36692",
-    "rank": "normal"
-   }
-  ],
-  "P1599": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1599",
-     "hash": "695c96ac01c5b8b767ac3d1c2e63deccf3d058db",
-     "datavalue": {
-      "value": "MRY895J",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$E145D548-7662-4B44-AB90-379BB212A23E",
-    "rank": "normal"
-   }
-  ],
-  "P1816": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1816",
-     "hash": "cc83bff6adb331ec6707f4e7f10c7624f16daa7b",
-     "datavalue": {
-      "value": "mp05610",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$58FC451A-1F37-418D-B88B-E8D6DC499521",
-    "rank": "normal"
-   }
-  ],
-  "P271": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P271",
-     "hash": "544f6e27e07ff7eb3e1d213bf814286a6ae48fd7",
-     "datavalue": {
-      "value": "DA07650875",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$A4B24F77-504B-4390-89E8-C122F1F741E8",
-    "rank": "normal"
-   }
-  ],
-  "P409": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P409",
-     "hash": "375869d2cb7ea49a6a35293b8f1ac08ba9e62dcb",
-     "datavalue": {
-      "value": "35714891",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$69360996-8B99-4FC6-92AD-5F77831FE47F",
-    "rank": "normal"
-   }
-  ],
-  "P1315": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1315",
-     "hash": "fdbe204c1b1f1a637682e750e749d3c86533b6d3",
-     "datavalue": {
-      "value": "1054527",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$26FD4061-0A31-4A04-A576-9488FFF69751",
-    "rank": "normal"
-   }
-  ],
-  "P2163": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2163",
-     "hash": "260e97472b79d62a1c7deaec7c7784df288ba7cb",
-     "datavalue": {
-      "value": "123522",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$AF6BD283-B772-48DB-A102-95E7952EADC5",
-    "rank": "normal"
-   }
-  ],
-  "P586": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P586",
-     "hash": "44c57dc3134617e74ea2fc545847e758bcd6fe83",
-     "datavalue": {
-      "value": "33593-1",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$A68705CB-61AE-47E3-AFAC-03E7F1786961",
-    "rank": "normal"
-   }
-  ],
-  "P3430": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3430",
-     "hash": "d0df217768e008cdce27f2220d30df3ca628cba1",
-     "datavalue": {
-      "value": "w6qf9wj5",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$C13F189C-8907-467B-8B78-6F123554D32A",
-    "rank": "normal"
-   }
-  ],
-  "P3222": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3222",
-     "hash": "d985e7e011d13cb30bb70b0fd664dcc572378e9a",
-     "datavalue": {
-      "value": "john-murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$96191741-09BD-420D-8C89-2E9F528FDE39",
-    "rank": "normal"
-   }
-  ],
-  "P1417": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1417",
-     "hash": "ad86f711366f0f896cee61c24abc464c19a1fc12",
-     "datavalue": {
-      "value": "biography/John-Murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$7419D29D-1179-4D5D-8E62-7B0A775D0313",
-    "rank": "normal"
-   }
-  ],
-  "P3219": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3219",
-     "hash": "e265ee3f8d6782d8eae2f9761c75ac719efdf181",
-     "datavalue": {
-      "value": "john-murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$7AF2999F-DA34-4634-AA0F-15FAA32D464C",
-    "rank": "normal"
-   }
-  ],
-  "P1415": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1415",
-     "hash": "d4d27a3fa044f6c99f858bad0ac64bd2a6d701ff",
-     "datavalue": {
-      "value": "35165",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$79B9DB19-6872-4688-9EB9-C630D24C7B5F",
-    "rank": "normal"
-   }
-  ],
-  "P4638": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P4638",
-     "hash": "594c000349420fcdada1fa123dfc7d9c8fcfb37b",
-     "datavalue": {
-      "value": "p45775.htm#i457750",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$39CC524C-64A7-45D0-A6D0-60563F7DD79E",
-    "rank": "normal"
-   }
-  ],
-  "P1296": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1296",
-     "hash": "4f071e9e94b38b1a396aba272aff47a817ed5e79",
-     "datavalue": {
-      "value": "0045025",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$A1087B6D-616E-4C49-A16F-793205767368",
-    "rank": "normal"
-   }
-  ],
-  "P648": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P648",
-     "hash": "4fc783fe7f712e60535cb0183612cf97df775bd3",
-     "datavalue": {
-      "value": "OL165985A",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$C9C96B3B-9B1F-480B-9319-2E37634380BB",
-    "rank": "normal"
-   }
-  ],
-  "P3029": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3029",
-     "hash": "62c279748f323e6bcf4e87754ca2ff5db9d4b469",
-     "datavalue": {
-      "value": "F52243",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$15F630DF-A887-4EC1-8D31-64F1A7870B59",
-    "rank": "normal"
-   }
-  ],
-  "P3987": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3987",
-     "hash": "7a72e45573f74d9a623c6fa68af76c74293d6fdf",
-     "datavalue": {
-      "value": "129585",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$95E70F7B-65F0-4C77-ABCE-CD2ADB7D152B",
-    "rank": "normal"
-   }
-  ],
-  "P4081": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P4081",
-     "hash": "8a21d43d59a2c5417be663371511a768546f312c",
-     "datavalue": {
-      "value": "1166",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$3491FD57-0199-4EAF-AEB5-A8B4F3B907F6",
-    "rank": "normal"
-   }
-  ],
-  "P5370": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5370",
-     "hash": "2af48db8957ef8d52e25e8f190320b3a1ae8daff",
-     "datavalue": {
-      "value": "16318",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$B47DDD90-6E40-48A7-909D-C56B90801331",
-    "rank": "normal"
-   }
-  ],
-  "P269": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P269",
-     "hash": "2977d58f2c9f4bb858581d18fdfafd0b553f900b",
-     "datavalue": {
-      "value": "084356812",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$ED5C5E7A-611D-4094-9AAD-3D836745C158",
-    "rank": "normal"
-   }
-  ],
-  "P950": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P950",
-     "hash": "735df8d69150ac698617e08a22cef897f1348479",
-     "datavalue": {
-      "value": "XX5040375",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$5285F142-66B7-4927-99E0-B1ABE76EF4E1",
+    "id": "Q2326$4EF46703-E7A8-42F9-ADF0-F58E7F586E0C",
     "rank": "normal"
    }
   ],
@@ -788,83 +263,433 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P268",
-     "hash": "8ff9ae5b96831cde7641dbdf91075c8eb8b2fe3f",
+     "hash": "0f65ddbe1ac803626725c3c7821e9e99e60e7e64",
      "datavalue": {
-      "value": "12278623g",
+      "value": "145540984",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$F469849E-5A2A-46B5-9531-80B76B8524C8",
+    "id": "Q2326$102B8CF5-5188-46F9-99E3-641203347F70",
     "rank": "normal"
    }
   ],
-  "P691": [
+  "P569": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P691",
-     "hash": "6b1a89412b35b0cfc0c33a5b64a2ec450a61b167",
+     "property": "P569",
+     "hash": "def59c0f7fa2de468819833ee44a3a5f26854f36",
      "datavalue": {
-      "value": "mub2017972566",
-      "type": "string"
+      "value": {
+       "time": "+1808-04-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
      },
-     "datatype": "external-id"
+     "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2326$76633499-F95A-4438-8B81-9909E1400630",
+    "id": "Q2326$06CFBBD3-61D4-41A2-8E24-64272DEF4DB1",
     "rank": "normal"
    }
   ],
-  "P6264": [
+  "P570": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P6264",
-     "hash": "4d364f941e11514644c3e2f237b1b3fc3abc7429",
+     "property": "P570",
+     "hash": "fa5aec21fdfe5f3c5972bf6b937248c038195a18",
      "datavalue": {
-      "value": "70125",
-      "type": "string"
+      "value": {
+       "time": "+1892-04-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
      },
-     "datatype": "external-id"
+     "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2326$780A8C32-B19F-4076-80E2-08A8E8A73316",
+    "id": "Q2326$1503B068-3334-42F3-A3F0-5B3DA270C734",
     "rank": "normal"
    }
   ],
-  "P2924": [
+  "P1006": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P2924",
-     "hash": "bc40ad2275a39c82460296bfd852c037d4b1bc01",
+     "property": "P1006",
+     "hash": "68804f0cdb716a49d39b42be32a0f6c9d1807035",
      "datavalue": {
-      "value": "2206028",
+      "value": "070832013",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$371A3151-D67E-4001-A8A0-0B2A4D3B2423",
+    "id": "Q2326$6443AEE7-5F82-48B1-B461-5911FED2DDD1",
     "rank": "normal"
    }
   ],
-  "P7349": [
+  "P245": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P7349",
-     "hash": "7480566fa446f8de6749b8f5f6b794bd9a8cb572",
+     "property": "P245",
+     "hash": "6737ca40f167ec06c467eff49bf9200539b64437",
      "datavalue": {
-      "value": "1236",
+      "value": "500323012",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$C9A8DEF1-5C6D-4FE9-A21B-D96767948963",
+    "id": "Q2326$7B209185-AD8D-41B6-98E9-F623829D5E8F",
+    "rank": "normal"
+   }
+  ],
+  "P1816": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1816",
+     "hash": "a5fb5c818d08637f04840bb494affdab726f12d2",
+     "datavalue": {
+      "value": "mp03238",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$58ED0F87-98D8-4542-AC3A-56C9EA4516BF",
+    "rank": "normal"
+   }
+  ],
+  "P1938": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1938",
+     "hash": "ca7b33960829d50836171f9c9539c93aa1f4354e",
+     "datavalue": {
+      "value": "399",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$B1D2C639-D883-41F8-B734-7E14C1BC20EE",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "cc5017e5620c8acefca772a5496ff2ca9b2d3495",
+     "datavalue": {
+      "value": "cni00074609",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$13C6C849-5CE9-4BE7-9575-890EAFBD4949",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "29535d53364c023da4a32d29280c628ffd3c3d98",
+     "datavalue": {
+      "value": "cnp01504377",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$8C21FA18-CF61-40B5-8651-A1A26D2810EC",
+    "rank": "normal"
+   }
+  ],
+  "P949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P949",
+     "hash": "9130fc1ecbbde13cac8fbe5372d518fee4d8ea5c",
+     "datavalue": {
+      "value": "000231463",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$072B3B6D-4983-4D09-B53F-AAE5E3E77743",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "447ffd5f83c0d9acf93469a6c859ebe58bd5ab9a",
+     "datavalue": {
+      "value": "317631",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$24CC8346-CC66-4A45-B2FB-EA34F834D87A",
+    "rank": "normal"
+   }
+  ],
+  "P2750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2750",
+     "hash": "6850a4c27736f01c81ea00a3c42d88fed3d2377b",
+     "datavalue": {
+      "value": "21210",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$EFD3167C-4C9A-4C1B-A1AC-6B249425DB85",
+    "rank": "normal"
+   }
+  ],
+  "P4553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4553",
+     "hash": "366cfbd04132fd3536aabf84aa657a31d7d74ed1",
+     "datavalue": {
+      "value": "12772",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$29259D00-85D0-420D-A989-8648ACE33BB5",
+    "rank": "normal"
+   }
+  ],
+  "P1415": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1415",
+     "hash": "cddf3f4d42ad7d6068e98d9bf62fccfe035f6487",
+     "datavalue": {
+      "value": "19637",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$7E3C9F0E-F9A3-422A-A2CC-8B5825A664F0",
+    "rank": "normal"
+   }
+  ],
+  "P4808": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4808",
+     "hash": "2859a79d6bcbd4ec842cc1e511f5f5a81ee676d6",
+     "datavalue": {
+      "value": "john-murray-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$743A2A81-55CF-49C6-B2BF-8A931C78EC54",
+    "rank": "normal"
+   }
+  ],
+  "P950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P950",
+     "hash": "50be70008064eff83bd7912c53ec0d9569cc0844",
+     "datavalue": {
+      "value": "XX5329741",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$7AEFC186-4BA2-416A-96EB-37A36B2A2734",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P950",
+     "hash": "85eaadf226987623b181bc12ca2e42aa71dddeba",
+     "datavalue": {
+      "value": "XX5163148",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$7F666350-3ABF-419F-8870-5418504BF01E",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "3148b70e9776ccb9b0f03c809879da1d4f0d3ec8",
+     "datavalue": {
+      "value": "OL2325567A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$E0C1D8FC-0B38-41B5-BB47-273A458C2E01",
+    "rank": "normal"
+   }
+  ],
+  "P3029": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3029",
+     "hash": "e2c82d6d21573336d48a683a7092564e4f47dcf9",
+     "datavalue": {
+      "value": "F52014",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$7505836C-B9D6-4719-89E2-3E977DF88CEB",
+    "rank": "normal"
+   }
+  ],
+  "P4081": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4081",
+     "hash": "a1b5ad1c2feb0a5f85ca226819e5cb4d610e9743",
+     "datavalue": {
+      "value": "127073",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$52A21C9E-4E9E-40A9-A052-78FE4DB728FD",
+    "rank": "normal"
+   }
+  ],
+  "P4169": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4169",
+     "hash": "e2b26c3938b514e2827e8f94f7d0222f95cb05fd",
+     "datavalue": {
+      "value": "8496",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$8E604DF2-C653-4EB1-924C-0BE2E660CE95",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "b315f515d3d403f5972390f0cafb99febb20c296",
+     "datavalue": {
+      "value": "207203",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$AF483DC7-CB02-40FA-87DA-5CCAD7B43813",
+    "rank": "normal"
+   }
+  ],
+  "P2977": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2977",
+     "hash": "3dda6034f383bfad2e761ebea7f7ac6d735dd9eb",
+     "datavalue": {
+      "value": "JoMurra1892",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$53AA2839-CE83-454B-9A95-6CB152064A21",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "1568da4a72a3ccc8d124f9f1e07eb88b648a0700",
+     "datavalue": {
+      "value": "103805699",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$0A375D20-2065-4475-9FF6-70AC8EF9BAF6",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "05ed0b202c295c031ea3ad7aeba0a8d2a05da24b",
+     "datavalue": {
+      "value": "Murray-16327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$DFD01D91-F450-4F42-928B-424AB4AC7BE8",
     "rank": "normal"
    }
   ],
@@ -873,83 +698,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P6821",
-     "hash": "eac907977dcfa73608bef0f061f0a5446a88e927",
+     "hash": "d2ffb8b992056416271ffbf8284dafc699c519ab",
      "datavalue": {
-      "value": "alvin-person:25096",
+      "value": "alvin-person:3029",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$B2929C19-4D73-4F8C-AD98-17A55AFFD263",
-    "rank": "normal"
-   }
-  ],
-  "P3365": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3365",
-     "hash": "30955808f4c97bf1e96f9f2e235b2792e9202ff6",
-     "datavalue": {
-      "value": "sir-john-murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$C42CB904-66C9-4C66-8019-78D34A765A01",
-    "rank": "normal"
-   }
-  ],
-  "P4223": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P4223",
-     "hash": "fc026824ae0f97dd0746a5ead5899938931a76a0",
-     "datavalue": {
-      "value": "sir-john-murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$146C79D8-A9BF-471A-856C-A9F813EB3256",
-    "rank": "normal"
-   }
-  ],
-  "P5380": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5380",
-     "hash": "47b5dfb81a9eedb27afa1a4d9522210328ef58b8",
-     "datavalue": {
-      "value": "20001224",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$E678944E-7486-4CCA-80B6-AE83972A274A",
-    "rank": "normal"
-   }
-  ],
-  "P5019": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5019",
-     "hash": "ab3b57b5105b34f3731abd62e465f40cede80bcb",
-     "datavalue": {
-      "value": "murray-john",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$A90D1A77-C264-4448-B4DF-74C6F91CCB4E",
+    "id": "Q2326$190F9FEC-7882-43BC-908B-D0BE3C8C8D40",
     "rank": "normal"
    }
   ],
@@ -958,15 +715,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P7902",
-     "hash": "64f37c8b90a241d645421db9cb803803489be40a",
+     "hash": "a0c41b1aced209c3725d4bdd1651008c2c464945",
      "datavalue": {
-      "value": "118735330",
+      "value": "117624047",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$0F7DB0AB-FB0C-4F77-804E-AFC1712CB711",
+    "id": "Q2326$51ECA660-A33A-4787-8D64-12F414682E2F",
+    "rank": "normal"
+   }
+  ],
+  "P8406": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8406",
+     "hash": "8587758d02c4b9d1ddf4f124df7226d33d2d68f6",
+     "datavalue": {
+      "value": "T060510",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$D9B32C95-D59B-4831-837E-A44DDFC1A43B",
     "rank": "normal"
    }
   ],
@@ -975,15 +749,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1207",
-     "hash": "01bce092863c5b405934904a77ea6df38f086604",
+     "hash": "b6dce4d2774353b2f9f7963ae9afc067f7cb2950",
      "datavalue": {
-      "value": "n2012061777",
+      "value": "n2014093161",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$DACF30B8-1F27-4054-ADD6-D8D161B3B469",
+    "id": "Q2326$5E5D3C6D-1226-4F8A-8420-F9623D6F5D58",
     "rank": "normal"
    }
   ],
@@ -992,117 +766,83 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P8496",
-     "hash": "4e07f19c5187fff2b3bd31c38769d480644174c1",
+     "hash": "34248f49ece7e9a06069791cf89318d288fc6fc5",
      "datavalue": {
-      "value": "murray-sir-john-1841-1914-marine-scientist-and-oceanographer",
+      "value": "murray-john-1808-1892-publisher-2",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$E15704E2-919C-48DF-9161-6D65782AB4FB",
+    "id": "Q2326$E70A1452-F55B-4925-8AA4-A754DFC2CD06",
     "rank": "normal"
    }
   ],
-  "P7982": [
+  "P8795": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P7982",
-     "hash": "6760d8b2864fe0ba091d8cf2c39f510e2f94ef9f",
+     "property": "P8795",
+     "hash": "eb5058de40d18e2d4bea2ac322d48f3363694535",
      "datavalue": {
-      "value": "42509",
+      "value": "28173",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$B24AF56F-1F70-42F0-BA6B-BB0D822B3D6C",
+    "id": "Q2326$08E45CFC-24A3-4D6E-B9FF-FFA54A465C31",
     "rank": "normal"
    }
   ],
-  "P6683": [
+  "P8826": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P6683",
-     "hash": "f006df64af1f33fcc05eb72b6d7fbe1bf550d672",
+     "property": "P8826",
+     "hash": "34730b34d619d4079d786336dc033b5e7ec64eb7",
      "datavalue": {
-      "value": "92891",
+      "value": "H0014458",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$655DCDA3-FD45-4B7B-931F-23655008E31C",
+    "id": "Q2326$01D499E0-5A09-4B67-81A3-ABCA24B1DEC7",
     "rank": "normal"
    }
   ],
-  "P6706": [
+  "P646": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P6706",
-     "hash": "df0f3471acc2dfc7670a610852d67dc386e378e9",
+     "property": "P646",
+     "hash": "f431c6c960a849e465f25e102c481b94ba9dcd3f",
      "datavalue": {
-      "value": "Murray,+sir+John",
+      "value": "/m/0y5n1b8",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$03622F98-723B-441B-B399-E416A889576B",
+    "id": "Q2326$B9AEB320-0EE3-4022-BB4B-56F7658AD52D",
     "rank": "normal"
    }
   ],
-  "P4342": [
+  "P8902": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P4342",
-     "hash": "c7f3ba988e7e64c3d1faece09b52e055e8b7f92f",
+     "property": "P8902",
+     "hash": "7c7a4d6a84840589b18f30d0e3cc42dd7984e546",
      "datavalue": {
-      "value": "John_Murray",
+      "value": "people/92023",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$551E3E4C-6A3E-45F5-BBDB-7FC47CD1E84B",
-    "rank": "normal"
-   }
-  ],
-  "P7666": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P7666",
-     "hash": "cf9d61baca5982622eeaae84021b41d3b8817f04",
-     "datavalue": {
-      "value": "john-murray",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$38B809B7-7B61-4BAD-B00A-E282D0CFDBF0",
-    "rank": "normal"
-   }
-  ],
-  "P2732": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2732",
-     "hash": "0d0611ce69d80b1228ff9fd21a29a2d059ed7929",
-     "datavalue": {
-      "value": "722763",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$43917843-A3CA-4256-8874-A9D2291913CD",
+    "id": "Q2326$FC720805-AB78-4B6E-8425-475B80606BE0",
     "rank": "normal"
    }
   ],
@@ -1111,151 +851,66 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P8189",
-     "hash": "d113d4580631526fd7e854ba58ffe6eac027fe62",
+     "hash": "b1322f024203db88152b8ad42eff1ec2b368ea5f",
      "datavalue": {
-      "value": "987007390259805171",
+      "value": "987007300581705171",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$E06403A6-AE82-4F6B-B231-F78D1C213600",
+    "id": "Q2326$5DB1F61D-25AB-4F20-B14A-68F2745A5B64",
     "rank": "normal"
    }
   ],
-  "P7305": [
+  "P3368": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P7305",
-     "hash": "66b74e991cb2cb63267e57aee4063e48acfd121d",
+     "property": "P3368",
+     "hash": "5ce575e596463dcc003cf8dba29709b1101ebd2a",
      "datavalue": {
-      "value": "3944509",
+      "value": "2233442",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$9807F3E3-10EE-4CB9-BF79-6597C6432EBE",
+    "id": "Q2326$739D3B3A-0833-4AE3-A4F9-22D5F35D8F7A",
     "rank": "normal"
    }
   ],
-  "P1015": [
+  "P10553": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P1015",
-     "hash": "433fa630bd7e62bd33a754a30743021f80961b47",
+     "property": "P10553",
+     "hash": "f9d9729bcbdf2bad1828544412a6879fe098a01b",
      "datavalue": {
-      "value": "8077147",
+      "value": "079047203",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$42E2B221-A1EF-4DD8-866A-0F8A5C81A79A",
+    "id": "Q2326$B679EA7D-B2CD-4960-BD88-67AC4D540EF3",
     "rank": "normal"
    }
   ],
-  "P8179": [
+  "P9594": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P8179",
-     "hash": "bb47fe728edf764aba73e391929d5a9cddf51995",
+     "property": "P9594",
+     "hash": "03f354854aec197b3bdeeb2744e15e0a5e59469a",
      "datavalue": {
-      "value": "ncf10140907",
+      "value": "3906",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$C6B06568-5130-4D43-B1E9-21582D8ED1A5",
-    "rank": "normal"
-   }
-  ],
-  "P10227": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P10227",
-     "hash": "0c0b475b77b1860ecae0297dec1a000f28eeca20",
-     "datavalue": {
-      "value": "vtls001284035",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$557B3CBE-9788-4064-A4CD-5E7C779B7997",
-    "rank": "normal"
-   }
-  ],
-  "P3065": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3065",
-     "hash": "0ce34257227230b7d58531d409c0a0a8a6375d90",
-     "datavalue": {
-      "value": "A000117064",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$F9914674-CCFB-4A5E-989D-F7C90E0A6285",
-    "rank": "normal"
-   }
-  ],
-  "P8612": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8612",
-     "hash": "7f35cfec0df903211447a880aaf04aa55985548f",
-     "datavalue": {
-      "value": "NA1654",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$714EC566-D958-48DD-8A54-E9893B09E8C6",
-    "rank": "normal"
-   }
-  ],
-  "P11496": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P11496",
-     "hash": "921247d9e0eccb1b0c2d526854887300122387ed",
-     "datavalue": {
-      "value": "1140000791710889216",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$657EFE61-046D-44CD-B6E9-F124B9783DB5",
-    "rank": "normal"
-   }
-  ],
-  "P2383": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2383",
-     "hash": "15461ef4e1dc168c08177451c457658ab6053009",
-     "datavalue": {
-      "value": "113837",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$8C8C665F-C7FD-4DB9-9BD5-19DB539B3750",
+    "id": "Q2326$4878C963-340A-4FCE-ADED-12AEBF1B8C2B",
     "rank": "normal"
    }
   ],
@@ -1264,66 +919,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P396",
-     "hash": "0d26e93db18aba31d4a88f6368c98ed635e5e20d",
+     "hash": "81c80b525210ec269b80a61cc91e7850c8736425",
      "datavalue": {
-      "value": "SBLV225815",
+      "value": "BVEV199844",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$0AB6E984-BB5E-4F80-946B-ED675658D1B2",
+    "id": "Q2326$678AAA7A-5A28-4D8A-8B06-01DE6327A49C",
     "rank": "normal"
    }
   ],
-  "P12385": [
+  "P12597": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P12385",
-     "hash": "11562afa14900dabc4c8a87a4bc90b495c41f360",
+     "property": "P12597",
+     "hash": "5810967cf33d80698b9a13351797921c78df5f29",
      "datavalue": {
-      "value": "john-murray",
+      "value": "125575",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$DC63B8A6-2E84-423A-B75C-5273C2CD1584",
-    "rank": "normal"
-   }
-  ],
-  "P12582": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P12582",
-     "hash": "2d04ecd41a64d1870bf6a780194ae79b5cb27028",
-     "datavalue": {
-      "value": "20110803100217625",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$774159D6-6A8D-4AE9-B978-A3E74328708E",
-    "rank": "normal"
-   }
-  ],
-  "P6944": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P6944",
-     "hash": "c55dd70be15763488c6c3f439e1b38c6156c1643",
-     "datavalue": {
-      "value": "Q703564",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$8FB37DA2-814C-4848-A7E3-46CA897FFBE3",
+    "id": "Q2326$FA942E51-1F2C-4384-A731-B8D3FEEE341D",
     "rank": "normal"
    }
   ],
@@ -1332,117 +953,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P10832",
-     "hash": "0f7a4528d584aedb9959f24dfa2603d484164de9",
+     "hash": "389d65092bb44d98e7f35c8fc3791b0110764404",
      "datavalue": {
-      "value": "E39PBJmP4jM9mbYWx63gkMpF8C",
+      "value": "E39PBJtmqDJm3JMryTGWtVH9jC",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$7C83120C-7305-4024-B2DF-9C05B7E7E33A",
-    "rank": "normal"
-   }
-  ],
-  "P3544": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3544",
-     "hash": "673fcc5f6455df48f24ca51d103c77a1541f400c",
-     "datavalue": {
-      "value": "37329",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$2B1174D9-73AA-4105-9EE4-AC305269D84A",
-    "rank": "normal"
-   }
-  ],
-  "P9964": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P9964",
-     "hash": "a139ceeb9adb921b2ad5e1d0e7b1a7237e4fb3e3",
-     "datavalue": {
-      "value": "118735330",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$369DB43C-A23C-48E9-9CD9-8FAC040C7B29",
-    "rank": "normal"
-   }
-  ],
-  "P10133": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P10133",
-     "hash": "14ccfe6f7b84855579d57d3d9d0115d5868a8571",
-     "datavalue": {
-      "value": "51299",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$0B495E67-7414-4EE2-9150-C3515533611C",
-    "rank": "normal"
-   }
-  ],
-  "P13576": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P13576",
-     "hash": "5b3e78559fa73d8fb52d47032ca7fcc9e994f65b",
-     "datavalue": {
-      "value": "murrayjohnsir",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$F7DC97BF-D39C-4F51-9170-E3A07AD93CDF",
-    "rank": "normal"
-   }
-  ],
-  "P13613": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P13613",
-     "hash": "20cb6cdd857854036964934fef752d181b31493b",
-     "datavalue": {
-      "value": "154813",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$F3753A91-8093-41C6-AD47-E104A6E235A7",
-    "rank": "normal"
-   }
-  ],
-  "P13591": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P13591",
-     "hash": "9da06ddd305eccceb206113149bc94dce79dcbc8",
-     "datavalue": {
-      "value": "person/8b831001-a0c9-44a3-8f2e-6ca501c9be1c",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$47A9FAAD-E55A-408C-98F7-23822D50C7D6",
+    "id": "Q2326$CA5C0638-3221-460F-A6B1-79C6551538D6",
     "rank": "normal"
    }
   ],
@@ -1451,15 +970,83 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P13049",
-     "hash": "4327b22eca2c5f0aefcb3d74f9b8de5b77caa687",
+     "hash": "d51747ba6698441ba5a4b204af678ae9bdbca844",
      "datavalue": {
-      "value": "118735330",
+      "value": "117624047",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$06558C96-A793-4992-B114-BEF9E1FA23D0",
+    "id": "Q2326$9C479530-AC2F-4927-AACC-E2F4059957F0",
+    "rank": "normal"
+   }
+  ],
+  "P2889": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "ce453ef06e20ab057b63921e1ec33992b841ab1e",
+     "datavalue": {
+      "value": "GSPT-164",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$FC2460EA-5546-4722-A9F2-C52A7B4A4D3B",
+    "rank": "normal"
+   }
+  ],
+  "P13022": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13022",
+     "hash": "4443257d2f20e2baac50627bc909d4692758b321",
+     "datavalue": {
+      "value": "161360",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$40F35E0F-301F-4E43-944A-4D9C437401E1",
+    "rank": "normal"
+   }
+  ],
+  "P9964": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9964",
+     "hash": "ef1881a901d84ed1713177ef2ff5c575f4167d1f",
+     "datavalue": {
+      "value": "117624047",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$E0EBA697-ED45-4CCC-B574-0DE0A5EAB0F6",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "22f0d9fc841b3c8cc80ecc66a43ef4d5e15451cd",
+     "datavalue": {
+      "value": "person/9566a820-8fcb-4afe-b26b-9b17d58ccd02",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$75B4CBAB-743A-4C32-8EE5-0573EDE63B7A",
     "rank": "normal"
    }
   ],
@@ -1468,49 +1055,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P13951",
-     "hash": "664cd8c617859cc8927bef741e91415656e7fe84",
+     "hash": "7df435ac5352331f8a9c5f729fa85517c013791a",
      "datavalue": {
-      "value": "485892",
+      "value": "282983",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$700E51C0-125B-4A8D-A331-EBE68FD91B6F",
-    "rank": "normal"
-   }
-  ],
-  "P14091": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P14091",
-     "hash": "8a0270f9510c633451972db9f2fd1f5ecbaaa912",
-     "datavalue": {
-      "value": "1605-murray-john",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$05D9871E-DC31-4174-A972-C60DC9F81F78",
-    "rank": "normal"
-   }
-  ],
-  "P13204": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P13204",
-     "hash": "0967882deb2705ae324f581b3de486a765c5ea55",
-     "datavalue": {
-      "value": "hhbtsext",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2326$3AFE4E56-D180-4B50-9CFE-C6FDC21B11BA",
+    "id": "Q2326$725F4A12-F5AA-42CE-B995-8E0D44EDB93A",
     "rank": "normal"
    }
   ],
@@ -1519,32 +1072,66 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P14397",
-     "hash": "ab00b2260ad894d134cef1d2c9d858d15aefbbc4",
+     "hash": "59128b9d247e7a501d9058c9fcf103a1f9e26dd5",
      "datavalue": {
-      "value": "3464",
+      "value": "3463",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$06103D25-C03A-4CBD-8F28-139E5EF7CA98",
+    "id": "Q2326$0BF22BCF-8CC8-4EBE-9A2E-8B07C2FA7FCC",
     "rank": "normal"
    }
   ],
-  "P13772": [
+  "P12749": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P13772",
-     "hash": "833538b858fd98fb0a073aa9717e5c12b6bd42bb",
+     "property": "P12749",
+     "hash": "d21bd07bfe105b2d06ce02ee5cd28fbbf6d0757e",
      "datavalue": {
-      "value": "john-sir-murray",
+      "value": "Q161886",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2326$C8B827EE-44F2-4292-A329-E735788374B0",
+    "id": "Q2326$987CCD90-E456-454A-8DBB-C8A2D1D49399",
+    "rank": "normal"
+   }
+  ],
+  "P14585": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14585",
+     "hash": "4041dc28be86675bfe6d688415ec1970b99d58ea",
+     "datavalue": {
+      "value": "50135",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$54FE8C31-1089-4008-BF19-07F5F50B1137",
+    "rank": "normal"
+   }
+  ],
+  "P4802": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4802",
+     "hash": "57b31dee35b74fdd42edb5177aa8861ad4591175",
+     "datavalue": {
+      "value": "64843",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2326$254CC58C-82C7-492C-BE27-04BFC02B798C",
     "rank": "normal"
    }
   ]

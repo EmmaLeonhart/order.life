@@ -2,8 +2,8 @@
  "pageid": 30947,
  "ns": 860,
  "title": "Item:Q2216",
- "lastrevid": 291801,
- "modified": "2026-12-22T08:42:48Z",
+ "lastrevid": 294864,
+ "modified": "2026-12-22T21:31:23Z",
  "type": "item",
  "id": "Q2216",
  "labels": {
@@ -13,55 +13,95 @@
   },
   "ca": {
    "language": "ca",
-   "value": "Nils, pare de Henrik Nilsson"
-  },
-  "da": {
-   "language": "da",
-   "value": "Nils, far til Henrik Nilsson"
+   "value": "Nils Ingemarsson Linnaeus"
   },
   "de": {
    "language": "de",
-   "value": "Nils, Vater von Henrik Nilsson"
+   "value": "Nils Linnæus"
   },
   "es": {
    "language": "es",
-   "value": "Nils, padre de Henrik Nilsson"
+   "value": "Nils Ingemarsson Linnaeus"
   },
   "fr": {
    "language": "fr",
-   "value": "Nils, père de Henrik Nilsson"
-  },
-  "it": {
-   "language": "it",
-   "value": "Nils, padre di Henrik Nilsson"
-  },
-  "ja": {
-   "language": "ja",
-   "value": "ニルス"
-  },
-  "ko": {
-   "language": "ko",
-   "value": "닐스"
+   "value": "Nils Ingemarsson Linnaeus"
   },
   "nb": {
    "language": "nb",
-   "value": "Nils, far til Henrik Nilsson"
+   "value": "Nils Linnæus"
   },
   "nl": {
    "language": "nl",
-   "value": "Nils, vader van Henrik Nilsson"
-  },
-  "pt": {
-   "language": "pt",
-   "value": "Nils, pai de Henrik Nilsson"
+   "value": "Nils Ingemarsson Linnaeus"
   },
   "sv": {
    "language": "sv",
-   "value": "Nils, far till Henrik Nilsson"
+   "value": "Nils Linnæus"
   },
-  "zh": {
-   "language": "zh",
-   "value": "尼尔斯"
+  "hy": {
+   "language": "hy",
+   "value": "Նիլս Լիննեյ"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "el": {
+   "language": "el",
+   "value": "Νιλς Ινγκέμαρσον"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Нильс Ингемарссон Линнеус"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Nils Linnaeus"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "ნილს ინგემარსონ ლინე"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "be": {
+   "language": "be",
+   "value": "Нільс Інгемарсан Лінеус"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Nils Ingemarsson Linnaeus"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Нільс Лінней"
   }
  },
  "descriptions": {
@@ -218,49 +258,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "a6736ba29b7bae76f0dc2101ba0e47f8ac2afd3f",
+     "hash": "35ab42305000b2b6a13d5c7916e5c78c3d1c90d5",
      "datavalue": {
-      "value": "Q141562802",
+      "value": "Q1992380",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "e227a41fd1d7d2dc996bb27316893d3b82f77152",
-       "datavalue": {
-        "value": "Nils",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2216$D6442D92-E883-4C1D-B701-353419E57B19",
+    "id": "Q2216$23497CD3-3F74-4108-8CFD-76F31FC800C4",
     "rank": "normal"
    }
   ],
-  "P2600": [
+  "P214": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P2600",
-     "hash": "53411a75a3fde9a66045d6a3315075bf0d4e655e",
+     "property": "P214",
+     "hash": "8cdc62a7cb30e911b93e9659dd7e0039b19f8702",
      "datavalue": {
-      "value": "6000000016956755092",
+      "value": "39359700",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2216$02322BFC-0BAE-4220-810D-1AAD98CF6FB3",
+    "id": "Q2216$4B5D4D35-10B4-44C1-BE4A-F0BED6813E6F",
     "rank": "normal"
    }
   ],
@@ -269,14 +292,14 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "9cf6336399e4d16a4e2840dc40b019220fe3d710",
+     "hash": "bb7c4d38333654255d8371c3e56c560aa3be84b9",
      "datavalue": {
       "value": {
-       "time": "+1535-00-00T00:00:00Z",
+       "time": "+1674-07-01T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 9,
+       "precision": 11,
        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
       },
       "type": "time"
@@ -284,7 +307,184 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2216$511E2BF4-19E4-4B07-B666-CFA52AAA6B13",
+    "id": "Q2216$005BE2F8-FCCA-4383-8FCD-C4A081231223",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "51f91699f44aa76d33c30a247e000e8b979efd73",
+     "datavalue": {
+      "value": {
+       "time": "+1748-05-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2216$770FD158-EAE3-4284-AC14-AB130BEA29BE",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "3da7a0286e4dc1255471f7c2b73e4a50067106a1",
+     "datavalue": {
+      "value": "Linnaeus-2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$EFE3AD5D-2417-47D7-8626-8FFDF5561055",
+    "rank": "normal"
+   }
+  ],
+  "P906": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P906",
+     "hash": "f2a9718ea54aa3ad7c85afb3515cccd5973c36e1",
+     "datavalue": {
+      "value": "287860",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$FAFDCE1C-47BB-4B28-86A8-117569CE5F6D",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "44f7caa3c13ed143d7b1ddb2e851a177e62c6eb2",
+     "datavalue": {
+      "value": "0000000053826018",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$18E232C0-9B07-40BB-BE66-E237522F8F0A",
+    "rank": "normal"
+   }
+  ],
+  "P5587": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5587",
+     "hash": "c9ec7acf96b3ea5656f14937d859f9cec41a089f",
+     "datavalue": {
+      "value": "sq47bz5b186n2cq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$6C9B292A-0F8D-4305-B21B-6C68C18ED7D4",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "de9b81ff7a4ac497b1d828bc347501239b63008d",
+     "datavalue": {
+      "value": "6000000006836790143",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$33AA95AC-A306-428E-8D85-016EB6E023F0",
+    "rank": "normal"
+   }
+  ],
+  "P6821": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6821",
+     "hash": "7ff5209accaf381e3a56c0d99a9e050b058467f4",
+     "datavalue": {
+      "value": "alvin-person:57626",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$27FD9816-92D9-4D11-871B-6B739BCF562B",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "8ebd8511625dd199e27a37544aa1aebc9eacf7a3",
+     "datavalue": {
+      "value": "/g/1214lwxp",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$23F600C5-D8A2-4FD4-A141-0C592CA499FF",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "e5fbf57238a01e008e26a1dc1a0b93986101a5e2",
+     "datavalue": {
+      "value": "I00702526",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$5FD0C32A-D21B-4536-8681-59D5998E4A11",
+    "rank": "normal"
+   }
+  ],
+  "P12749": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12749",
+     "hash": "43bf9448508653fce11e0a9f05ca199a94632818",
+     "datavalue": {
+      "value": "Q81435",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$2CE28369-9E4B-4587-954B-33F7673FC5CB",
     "rank": "normal"
    }
   ]

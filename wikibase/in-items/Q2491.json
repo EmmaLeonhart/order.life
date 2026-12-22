@@ -2,30 +2,14 @@
  "pageid": 31222,
  "ns": 860,
  "title": "Item:Q2491",
- "lastrevid": 282416,
- "modified": "2026-12-15T14:19:14Z",
+ "lastrevid": 294900,
+ "modified": "2026-12-22T21:54:54Z",
  "type": "item",
  "id": "Q2491",
  "labels": {
   "en": {
    "language": "en",
    "value": "Þorsteinn Guðjónsson"
-  },
-  "ast": {
-   "language": "ast",
-   "value": "Þorsteinn Guðjónsson"
-  },
-  "es": {
-   "language": "es",
-   "value": "Þorsteinn Guðjónsson"
-  },
-  "nl": {
-   "language": "nl",
-   "value": "Þorsteinn Guðjónsson"
-  },
-  "sq": {
-   "language": "sq",
-   "value": "THorsteinn Gudjonsson"
   }
  },
  "descriptions": {
@@ -106,149 +90,6 @@
      "P2868"
     ],
     "id": "Q2491$C210E2BF-3ECE-432B-93C6-02EA99328B7D",
-    "rank": "normal"
-   }
-  ],
-  "P1": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1",
-     "hash": "e9b88ab3041cd035a67af4cef96b10f4dc2ba605",
-     "datavalue": {
-      "value": "Q24007113",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "ab6bdd8e3a484ece74d23ec29d33f553573aff3c",
-       "datavalue": {
-        "value": "Þorsteinn Guðjónsson",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2491$646E8F96-2FDA-45F6-8A62-6EA8F9B025D0",
-    "rank": "normal"
-   }
-  ],
-  "P569": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "e40c78026e8be0e7cc6e927a56349a37dabf6134",
-     "datavalue": {
-      "value": {
-       "time": "+1969-06-05T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2491$74AE67D4-1E31-41B8-9572-0D55A3B3009B",
-    "rank": "normal"
-   }
-  ],
-  "P2446": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2446",
-     "hash": "aedc8c3f426e1aaa048bd4207795b70b34d9397b",
-     "datavalue": {
-      "value": "420822",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2491$0C9D6515-34B0-41FF-97C3-2F0EEE4F0F62",
-    "rank": "normal"
-   }
-  ],
-  "P3537": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3537",
-     "hash": "6aa926eece96aea081067910a601a6b9d8726b1e",
-     "datavalue": {
-      "value": "34841",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2491$C277FBFE-70DD-46D2-A976-72F8099C22F0",
-    "rank": "normal"
-   }
-  ],
-  "P2671": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2671",
-     "hash": "a151e8449ab4108850482330a2d4f0a1617462fd",
-     "datavalue": {
-      "value": "/g/11gmzh8b7n",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2491$9114AF06-3F4C-4346-BA21-B9C379ECBF08",
-    "rank": "normal"
-   }
-  ],
-  "P3726": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3726",
-     "hash": "d0dfe3c8d5d07a7d2a8aeb8ecf17d99f0307c776",
-     "datavalue": {
-      "value": "7372",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2491$BEBE018F-B597-4402-BB63-BA883ED30A92",
-    "rank": "normal"
-   }
-  ],
-  "P3047": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3047",
-     "hash": "c7988b01d6cc6f1fa4d987ec323faa0b9f0838f8",
-     "datavalue": {
-      "value": "348813",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2491$2DD29126-366D-4993-99E8-5AEFEAD8AF6B",
     "rank": "normal"
    }
   ]

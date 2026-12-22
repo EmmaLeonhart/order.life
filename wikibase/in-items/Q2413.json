@@ -2,8 +2,8 @@
  "pageid": 31144,
  "ns": 860,
  "title": "Item:Q2413",
- "lastrevid": 282340,
- "modified": "2026-12-15T14:13:23Z",
+ "lastrevid": 294892,
+ "modified": "2026-12-22T21:49:36Z",
  "type": "item",
  "id": "Q2413",
  "labels": {
@@ -13,7 +13,39 @@
   },
   "tr": {
    "language": "tr",
-   "value": "Zeki Bey"
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "es": {
+   "language": "es",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Zeki Kadirbeyoğlu"
+  },
+  "pap": {
+   "language": "pap",
+   "value": "Zeki Kadirbeyoğlu"
   }
  },
  "descriptions": {
@@ -102,32 +134,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "1e09ce427566fa2424123ee949b244a5251f638a",
+     "hash": "7b76b8982fd6bba6ca1b4d027492ae36a851ebdc",
      "datavalue": {
-      "value": "Q116616167",
+      "value": "Q6032924",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "74d9493bbcab8b72abde671d264f6e410cc77e2e",
-       "datavalue": {
-        "value": "Zeki Bey",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2413$219216A7-BC74-44F1-AF1D-51C767AFF679",
+    "id": "Q2413$8940946D-AF5B-4F2B-B54E-524BABA9C5DE",
     "rank": "normal"
    }
   ],
@@ -136,10 +151,10 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P570",
-     "hash": "c0ed924ceb819ee0bd3e22e0235a297e697c5fa5",
+     "hash": "6ad21146d63c32dca366e664f2753514c82e398a",
      "datavalue": {
       "value": {
-       "time": "+1911-07-10T00:00:00Z",
+       "time": "+1952-07-09T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -151,7 +166,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2413$E24018D2-85FE-4F5B-8EA9-3875EDD90215",
+    "id": "Q2413$D9AE30B1-8278-4AC6-B708-F626CF0157E2",
     "rank": "normal"
    }
   ],
@@ -160,10 +175,10 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "0163d5307882e6df16c59d83866099899de81598",
+     "hash": "ec1e9414572f180d034858a6e68bb9f6356161e1",
      "datavalue": {
       "value": {
-       "time": "+1866-00-00T00:00:00Z",
+       "time": "+1884-00-00T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -175,7 +190,109 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2413$A96F36EF-FA49-4767-AD40-0EA35AA64E49",
+    "id": "Q2413$A5312A73-1A3C-4437-8E5E-551AE50EACCC",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "47677bfe3ff7888ad05c8c95c02c1eedaf68347a",
+     "datavalue": {
+      "value": "2382564",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2413$E35BC743-3511-4CDC-82A5-F526CFBB56F1",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "508533f0881de5e4e6a5d32300c694b4d1acd25e",
+     "datavalue": {
+      "value": "nr98028101",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2413$1D49C4DD-10E2-43C7-8741-F8A65CE6F632",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "c7cc8929349c6f78aba73d941709f26425da2b9b",
+     "datavalue": {
+      "value": "420999",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2413$239FA690-10F3-46FA-85D9-8E48AE2F6C2B",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "3e053bcaa14257b6beed65fd3c8d653983a2a607",
+     "datavalue": {
+      "value": "OL6708453A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2413$704FC1E8-47DA-4437-8605-D1549DEFDCCE",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "70bffc42c9f85f654fd183b419ef4bad0433dc9c",
+     "datavalue": {
+      "value": "/g/11x7vlwtl",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2413$41657B89-53B4-444D-92D8-AE67BD66AB18",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "227dbc494225acd2765cd35ad6b1bd103db9db8c",
+     "datavalue": {
+      "value": "E39PBJk4GmBMYpwb8JFRjmRFrq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2413$5DE82968-18AC-42ED-85F6-B49667F6B9BD",
     "rank": "normal"
    }
   ]

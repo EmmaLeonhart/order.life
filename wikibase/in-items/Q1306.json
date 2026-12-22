@@ -2,8 +2,8 @@
  "pageid": 30037,
  "ns": 860,
  "title": "Item:Q1306",
- "lastrevid": 291646,
- "modified": "2026-12-22T08:12:53Z",
+ "lastrevid": 294769,
+ "modified": "2026-12-22T20:27:25Z",
  "type": "item",
  "id": "Q1306",
  "labels": {
@@ -11,17 +11,13 @@
    "language": "en",
    "value": "Manasseh"
   },
-  "arz": {
-   "language": "arz",
-   "value": "منسى (الكاهن الاعظم)"
-  },
   "es": {
    "language": "es",
    "value": "Manasés"
   },
   "he": {
    "language": "he",
-   "value": "מנשה הכהן הגדול"
+   "value": "מנשה"
   },
   "it": {
    "language": "it",
@@ -31,9 +27,161 @@
    "language": "la",
    "value": "Manasses"
   },
-  "sq": {
-   "language": "sq",
+  "pt": {
+   "language": "pt",
+   "value": "Manassés"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Manasses"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Манассия, сын Иосифа"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "므낫세"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Manassé"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Manase"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Manassès, fill de Josep"
+  },
+  "id": {
+   "language": "id",
+   "value": "Manasye"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "マナセ"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Manasse"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "منسى بن يوسف"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Manases"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Manasse"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Манассія (син Йосипа)"
+  },
+  "da": {
+   "language": "da",
+   "value": "Manasse"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "مناسه"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "瑪拿西"
+  },
+  "de": {
+   "language": "de",
    "value": "Manasseh"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Manase"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Manasse"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Manassze"
+  },
+  "ta": {
+   "language": "ta",
+   "value": "மனாசே"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Manase"
+  },
+  "br": {
+   "language": "br",
+   "value": "Menashe"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "منسی"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Menaşe"
+  },
+  "sco": {
+   "language": "sco",
+   "value": "Manasseh"
+  },
+  "mg": {
+   "language": "mg",
+   "value": "Manase (zanak'i Josefa)"
+  },
+  "el": {
+   "language": "el",
+   "value": "Μανασσής (πατριάρχης)"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Manasse"
+  },
+  "mk": {
+   "language": "mk",
+   "value": "Манасија"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Манасија (син Јосифов)"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Manaise"
+  },
+  "az": {
+   "language": "az",
+   "value": "Manassiya"
+  },
+  "sah": {
+   "language": "sah",
+   "value": "Манасия"
+  },
+  "tok": {
+   "language": "tok",
+   "value": "jan Manase"
+  },
+  "lua": {
+   "language": "lua",
+   "value": "Manassé"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Манасия"
+  },
+  "yi": {
+   "language": "yi",
+   "value": "מנשה (זון פון יוסף)"
   }
  },
  "descriptions": {
@@ -169,32 +317,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "03d2a4ddeb1cf932cf64ccb88ef0ef636f3293a5",
+     "hash": "b8b1369f8a6e669c50d9d47ddff1c8ffab3758de",
      "datavalue": {
-      "value": "Q6747024",
+      "value": "Q1056931",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "8247b22779582b55faf5ead8976ea565469804e6",
-       "datavalue": {
-        "value": "Manasseh",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1306$08EB186D-ED6D-4150-8E4A-0C950C112D03",
+    "id": "Q1306$B6855125-8B6A-4BC0-A6C8-35956E355812",
     "rank": "normal"
    }
   ],
@@ -203,15 +334,168 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P646",
-     "hash": "d22d8d43c34f4663e68cd38e03fd80d61a16040c",
+     "hash": "09fb7e055aad8ec907b7bed74093378fad382c08",
      "datavalue": {
-      "value": "/m/0p8_03w",
+      "value": "/m/02r2zzz",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1306$F96A3E71-132B-4E4B-9D41-E453190B95E5",
+    "id": "Q1306$3D2B498A-F33F-4AE4-87F4-25EAD22BDD26",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "a0d5b4de8afae98e2eabe5ac3ce0f1f2a32dbe81",
+     "datavalue": {
+      "value": "74316",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$15E6069F-E0A5-4702-849D-BFA91EA4BD24",
+    "rank": "normal"
+   }
+  ],
+  "P1296": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1296",
+     "hash": "d828df88394bcd5891bafe1d83d2295bd4bfeab1",
+     "datavalue": {
+      "value": "0039675",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$5BE36FDC-7C15-4814-9EC0-B029970431E0",
+    "rank": "normal"
+   }
+  ],
+  "P6404": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6404",
+     "hash": "b506d4e43f29299f6082d47d1f2ed85dbddd312d",
+     "datavalue": {
+      "value": "manasse_res-e086dc14-bfac-11e1-bb7e-d5ce3506d72e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$E6F5C49D-493E-4C7A-BAAD-73E8F869EA73",
+    "rank": "normal"
+   }
+  ],
+  "P6126": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6126",
+     "hash": "4566dffb42c60f9f15e8a538a74a5df0702181b8",
+     "datavalue": {
+      "value": "93743",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$D89791CB-92A0-4C33-A48E-12D43C9B43D0",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "8f164c41887b837f34f5b237a014214fdd04bcbe",
+     "datavalue": {
+      "value": "1069697338",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$54DD15B4-F037-46A9-B038-642648A2C025",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "eed8a88c5587decb8f68cf21081fd815ae0e98c9",
+     "datavalue": {
+      "value": "315561990",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$C8EA0F24-D7E3-45A8-AFE8-1538368C0126",
+    "rank": "normal"
+   }
+  ],
+  "P1438": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1438",
+     "hash": "bc7792227cc7e4e7b53f8ee03ead9cccc28dd13b",
+     "datavalue": {
+      "value": "12708",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$0339F211-D13F-4B88-BA77-E53471DC35EE",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "08248825ca8e7f89c257e63ecc078149e32d33c6",
+     "datavalue": {
+      "value": "987007515299805171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$974E5B99-F67B-45BE-A2D2-21C92570EC11",
+    "rank": "normal"
+   }
+  ],
+  "P4342": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4342",
+     "hash": "218341692bda01f707cf41a4dc6654fd4a17e8a0",
+     "datavalue": {
+      "value": "Manasse_-_bibelsk_stamfar",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$8CDD3952-D6F7-4CCA-9C53-268725326B35",
     "rank": "normal"
    }
   ],
@@ -220,15 +504,66 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1185",
-     "hash": "90e628ad33fb0664a5c6c2b86792eaca618663f8",
+     "hash": "79c1734987b2a94142562d463cd420ec5ca60f6b",
      "datavalue": {
-      "value": "970883",
+      "value": "79535",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1306$6F9CE8F0-BD53-4825-8B55-2E8FC63D529C",
+    "id": "Q1306$EB8FAB39-F067-48C6-8E35-2EEDCA21EEA5",
+    "rank": "normal"
+   }
+  ],
+  "P12385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12385",
+     "hash": "14777449ee0e664336636dee3b57280f93cda3cb",
+     "datavalue": {
+      "value": "manasses-0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$59A5F624-3B46-4023-9934-B7A0A986BF19",
+    "rank": "normal"
+   }
+  ],
+  "P11493": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11493",
+     "hash": "2cff39911e27e9b81631fe07db5fd9fa152b117d",
+     "datavalue": {
+      "value": "Q292129",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$37E9C8F2-AAD9-46B7-9B84-34CFA162328A",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "517aa0f5e3ce1b31de06ddfe2ee8e0eb226664ee",
+     "datavalue": {
+      "value": "54CC-DBFB-9FC8-5D5D-DC97",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$210BFCC0-6721-4507-B224-28299C8CD22B",
     "rank": "normal"
    }
   ]

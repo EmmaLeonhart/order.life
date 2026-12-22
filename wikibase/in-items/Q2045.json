@@ -2,8 +2,8 @@
  "pageid": 30776,
  "ns": 860,
  "title": "Item:Q2045",
- "lastrevid": 281985,
- "modified": "2026-12-15T13:46:14Z",
+ "lastrevid": 294841,
+ "modified": "2026-12-22T21:16:27Z",
  "type": "item",
  "id": "Q2045",
  "labels": {
@@ -19,10 +19,6 @@
    "language": "ast",
    "value": "Elias Boudinot"
   },
-  "azb": {
-   "language": "azb",
-   "value": "الیاس بودینوت"
-  },
   "ca": {
    "language": "ca",
    "value": "Elias Boudinot"
@@ -37,10 +33,6 @@
   },
   "da": {
    "language": "da",
-   "value": "Elias Boudinot"
-  },
-  "dag": {
-   "language": "dag",
    "value": "Elias Boudinot"
   },
   "de": {
@@ -59,10 +51,6 @@
    "language": "es",
    "value": "Elias Boudinot"
   },
-  "fa": {
-   "language": "fa",
-   "value": "الیاس بودینوت"
-  },
   "fi": {
    "language": "fi",
    "value": "Elias Boudinot"
@@ -79,10 +67,6 @@
    "language": "gl",
    "value": "Elias Boudinot"
   },
-  "he": {
-   "language": "he",
-   "value": "אליאס בודינות"
-  },
   "hi": {
    "language": "hi",
    "value": "एलियास बौडिनॉट"
@@ -94,14 +78,6 @@
   "it": {
    "language": "it",
    "value": "Elias Boudinot"
-  },
-  "ja": {
-   "language": "ja",
-   "value": "エリアス・ブーディノット"
-  },
-  "ko": {
-   "language": "ko",
-   "value": "일라이어스 부디놋"
   },
   "nb": {
    "language": "nb",
@@ -147,25 +123,13 @@
    "language": "sv",
    "value": "Elias Boudinot"
   },
-  "tr": {
-   "language": "tr",
-   "value": "Elias Boudinot"
-  },
-  "vi": {
-   "language": "vi",
-   "value": "Elias Boudinot"
-  },
-  "yo": {
-   "language": "yo",
-   "value": "Elias Boudinot"
-  },
   "zh": {
    "language": "zh",
-   "value": "伊賴亞斯·保迪諾"
+   "value": "埃利亚斯·布迪诺"
   },
-  "zh-hant": {
-   "language": "zh-hant",
-   "value": "伊萊亞斯·布迪諾"
+  "ru": {
+   "language": "ru",
+   "value": "Элиас Будино"
   }
  },
  "descriptions": {
@@ -254,49 +218,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "2b466f0675dcfc54dc736ece2631c6f14c3b2328",
+     "hash": "e181e9677b3038e8e2548881590b2c7c7ca1558c",
      "datavalue": {
-      "value": "Q51753",
+      "value": "Q51754",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "803d0c13264de325783c2172127ca3029126c08b",
-       "datavalue": {
-        "value": "Elias Boudinot",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2045$4E6526E3-4FB6-460D-ABE2-900BC7C0EC3F",
-    "rank": "normal"
-   }
-  ],
-  "P535": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P535",
-     "hash": "bd90cd3f2a8b241ca49663220c808b3464de1a38",
-     "datavalue": {
-      "value": "12858",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$C46B6AF6-5463-4BB5-B6DD-38F4751C2878",
+    "id": "Q2045$302F7C63-99E4-4752-88E9-40EDFA1BA67F",
     "rank": "normal"
    }
   ],
@@ -305,15 +235,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P214",
-     "hash": "665557d631ed9ff07a03ad0d625f6173aa2254f6",
+     "hash": "1650b14161c616fef9fb74f976696388acd925bb",
      "datavalue": {
-      "value": "47844246",
+      "value": "34807802",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$6D70059E-57AA-4458-94F8-FD6145B14157",
+    "id": "Q2045$2651E67F-FBBD-4421-99FD-5AC475402168",
     "rank": "normal"
    }
   ],
@@ -322,95 +252,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P213",
-     "hash": "7e4e6756097dded6decea76db17973e86c3507e9",
+     "hash": "3fcc3ecd2ab9d3288beb9be654cdc11256cb7066",
      "datavalue": {
-      "value": "000000008380301X",
+      "value": "0000000081141112",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$DBBFA7E1-EBA7-4054-B902-13717E77688B",
+    "id": "Q2045$135896A5-BA6E-4A41-AC5C-39FBBAE80DC5",
     "rank": "normal"
    }
   ],
-  "P227": [
+  "P535": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P227",
-     "hash": "6cf934de48fe4d17e981171f70162d5200260b60",
+     "property": "P535",
+     "hash": "7f6f218ad10fcae33fef14f8d479d4943da05a66",
      "datavalue": {
-      "value": "129530239",
+      "value": "1211",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$064BD972-5BF1-4A74-8493-980D988371E6",
-    "rank": "normal"
-   }
-  ],
-  "P244": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P244",
-     "hash": "6fe94a4ebc6d3dbe2f4503e765ed4a0d3ae736cf",
-     "datavalue": {
-      "value": "n50042114",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$6550F58B-7370-470F-B518-2F0A4CE3E679",
-    "rank": "normal"
-   }
-  ],
-  "P569": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "af28285f7e2f4a5fcd0eb500a0c11f5c44d3dd11",
-     "datavalue": {
-      "value": {
-       "time": "+1740-05-02T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2045$8F87AC83-5331-4918-B51E-859FD7CE5642",
-    "rank": "normal"
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "6bb5d2935f1b205e3e839dad9c7b4e9f8cd49fe7",
-     "datavalue": {
-      "value": {
-       "time": "+1740-01-01T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2045$6EE49BA0-B6BF-4954-9D7D-1D09969B1B3C",
+    "id": "Q2045$DF6C712F-240D-46BF-91CB-D939A69E8C53",
     "rank": "normal"
    }
   ],
@@ -419,10 +286,10 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P570",
-     "hash": "c9fc0409dec1ccd1acea10afecf6e403c4ef8d61",
+     "hash": "bf07e03981e76bc085db7ba2fe04a18b65f45f3f",
      "datavalue": {
       "value": {
-       "time": "+1821-10-24T00:00:00Z",
+       "time": "+1839-06-22T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -434,17 +301,36 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2045$461694CF-945F-4EBC-AA01-31488F8E33FC",
+    "id": "Q2045$61B4D2FB-7007-46E2-BA88-3D1D3B25B932",
     "rank": "normal"
-   },
+   }
+  ],
+  "P646": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P570",
-     "hash": "9f32125d1cc60720fb65d60987fe6d42ffef08d5",
+     "property": "P646",
+     "hash": "adae86df6b299338ab045149b923877b8d3f9e7c",
+     "datavalue": {
+      "value": "/m/028jty",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$96649842-A702-4216-9EC3-A448A42268EC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bf2b90230edd1e777cc096472700c64ffc2dd01f",
      "datavalue": {
       "value": {
-       "time": "+1821-01-01T00:00:00Z",
+       "time": "+1802-01-01T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -456,58 +342,29 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2045$52906503-4BDB-43DD-BEBE-361A669B596E",
+    "id": "Q2045$897816CA-C007-4565-BFB3-B61A555B3A41",
     "rank": "normal"
-   }
-  ],
-  "P1006": [
+   },
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P1006",
-     "hash": "b71d2fbf43d56a9a78c294e731b6090d015a7068",
+     "property": "P569",
+     "hash": "268f2ae5b9f89682be8416ad8ffe07f990c0a463",
      "datavalue": {
-      "value": "071945946",
-      "type": "string"
+      "value": {
+       "time": "+1803-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
      },
-     "datatype": "external-id"
+     "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2045$277FB640-C335-49DA-B5CB-39535E7538D3",
-    "rank": "normal"
-   }
-  ],
-  "P1157": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1157",
-     "hash": "6f016b0ad088365487161108b12e6c7974adf66f",
-     "datavalue": {
-      "value": "B000661",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$4072377A-AD19-4789-85F6-3DF37829C36E",
-    "rank": "normal"
-   }
-  ],
-  "P1871": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1871",
-     "hash": "c17310f2254c84cd820f46bdef786183193e24ee",
-     "datavalue": {
-      "value": "cnp01266034",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$63672117-C0FE-43AE-87B4-FF9ABCFB4096",
+    "id": "Q2045$30C63811-634D-4D5A-9F8E-8525BC6A832F",
     "rank": "normal"
    }
   ],
@@ -516,66 +373,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P2163",
-     "hash": "7b7bec6b3ebb8b88d53eb8320344fe7f1bb6d99e",
+     "hash": "528559507f29755b93d26a220b5ea2864a6a8896",
      "datavalue": {
-      "value": "14451",
+      "value": "1809095",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$60A5CCD6-3436-4D6D-9475-CC9569D633A6",
+    "id": "Q2045$4262A0C9-C0F9-40E3-9B18-D73553B8F18A",
     "rank": "normal"
    }
   ],
-  "P949": [
+  "P244": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P949",
-     "hash": "bfed2e1a60a9a7db2baf434895cb722878c66dad",
+     "property": "P244",
+     "hash": "259c0330a50796cf7109b77f29249cc80794dd12",
      "datavalue": {
-      "value": "000410143",
+      "value": "n82073920",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$A23D697C-643F-4EE5-93D0-EF09C70C58F9",
-    "rank": "normal"
-   }
-  ],
-  "P2949": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2949",
-     "hash": "32d9f4d9a82dd6f0e773bcb1e2a9e43cb28d610f",
-     "datavalue": {
-      "value": "Boudinot-3",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$17324AD3-53B5-4E0F-9623-F8BD0AE7487C",
-    "rank": "normal"
-   }
-  ],
-  "P646": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P646",
-     "hash": "45ba5b351002f3934453a821115e80584ad80137",
-     "datavalue": {
-      "value": "/m/02rjz",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$467B9125-418E-4383-A0CC-C2A9BEEB0515",
+    "id": "Q2045$6ED69CDF-F143-4DAF-B471-F8082651EEC8",
     "rank": "normal"
    }
   ],
@@ -584,66 +407,66 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P3430",
-     "hash": "d306d5a99376e7c4c2882d077703775fea979a4a",
+     "hash": "d42a2b6a454ff09cd9b85a0a816c895c8661843f",
      "datavalue": {
-      "value": "w6qf8qt9",
+      "value": "w61558df",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$4E12C64A-4175-437D-9971-90981D429F7B",
+    "id": "Q2045$E20ACEAD-B215-4291-A4B8-ADDD81FD14F0",
     "rank": "normal"
    }
   ],
-  "P3429": [
+  "P3762": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P3429",
-     "hash": "6d0910614c054ab4059dd8c8c31e1a52a788702e",
+     "property": "P3762",
+     "hash": "082d4afa98053127eb8ab6b2f3ae41e8d279cba8",
      "datavalue": {
-      "value": "boudielias024863",
+      "value": "136726",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$909BCF3D-196A-40A5-BDAD-157C2B08689B",
+    "id": "Q2045$B910BE4A-0C2F-4653-B213-B084AB7F7363",
     "rank": "normal"
    }
   ],
-  "P1417": [
+  "P4903": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P1417",
-     "hash": "c55f8fd56ffbb620bdf3cf9609841c54368bd52b",
+     "property": "P4903",
+     "hash": "a6439dfc31e981b945703db8c1ebf45b8ac83bca",
      "datavalue": {
-      "value": "biography/Elias-Boudinot",
+      "value": "history-archaeology/elias-boudinot-ca-1804-1839",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$34EF5ADF-E681-4ED3-94F3-B709CEB4E2CD",
+    "id": "Q2045$4C1855F7-D6AA-45B3-854D-9BC485BC04EB",
     "rank": "normal"
    }
   ],
-  "P648": [
+  "P1006": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P648",
-     "hash": "736a154e54130f0817e7b797929fb396d49052fa",
+     "property": "P1006",
+     "hash": "7c896db94dd472bbf9dad2e67332e9c1afe5ca1f",
      "datavalue": {
-      "value": "OL1520807A",
+      "value": "212934961",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$B601B30F-860E-4D3D-BFB5-BEA3F3AD30E9",
+    "id": "Q2045$70197D06-53E3-4D92-A681-94DD726FB0EE",
     "rank": "normal"
    }
   ],
@@ -652,15 +475,49 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P4823",
-     "hash": "053be76f355d0b4ce48ec6172d9c037302b7185d",
+     "hash": "3c8266e7d8ae1baa49dc66e9fc132720254680ed",
      "datavalue": {
-      "value": "0200037",
+      "value": "2000092",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$9998CC9A-BF07-4ED8-9181-DF13F7198E36",
+    "id": "Q2045$D630EA4E-B63F-4902-88A7-1A7F2B1CA4D1",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "0a1f8f9cfad20b9ef7ec741fea2e0e25199aca26",
+     "datavalue": {
+      "value": "110498402",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$70F2269D-CEDC-415C-8089-B1D3A796A74B",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "73c3c566dc7879ed67e70247070fc9fbdd2e1571",
+     "datavalue": {
+      "value": "12044936q",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$F110A576-80EE-447F-A340-F723DF065BDA",
     "rank": "normal"
    }
   ],
@@ -669,15 +526,83 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1225",
-     "hash": "179518ad3a7a6579dd364541ce33139b4edcb100",
+     "hash": "45db4a0dc69804a2a685dceef71bf51f89ff1d84",
      "datavalue": {
-      "value": "10583142",
+      "value": "10567900",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$5DE02D5F-0877-49F9-A1B6-241CA470B45D",
+    "id": "Q2045$502DD34D-3505-44CF-BDF5-55D2796068D2",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "ca30123ba358b35dec9c4d85c471b7c56adafe60",
+     "datavalue": {
+      "value": "Watie-6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$D8145AD4-1A3B-4A42-9278-5892A5098D8D",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "ed857940a7fea2fcd327defb6cea35a58e74d35a",
+     "datavalue": {
+      "value": "cnp00552511",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$B30741B8-2199-41FC-BC6C-4BDAD3F3962A",
+    "rank": "normal"
+   }
+  ],
+  "P7723": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7723",
+     "hash": "8fe1460202125372ca2dd9f28a388db9c077ed46",
+     "datavalue": {
+      "value": "BO025",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$277CFDDF-9C61-4DE2-A41B-3861B3E6ABB0",
+    "rank": "normal"
+   }
+  ],
+  "P6016": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6016",
+     "hash": "1332be2b5a7b1cff71d5bc6e7d58ef98f9d853dd",
+     "datavalue": {
+      "value": "elias-boudinot",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2045$34C73CC6-C8BC-4CBB-A34C-BF4CE277D9A7",
     "rank": "normal"
    }
   ],
@@ -686,100 +611,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P2600",
-     "hash": "5982ec852711552594f7bb14c9d020f52f100b44",
+     "hash": "7f8dfa8b79776548ea3f5c18d67c53de123527da",
      "datavalue": {
-      "value": "6000000000967175610",
+      "value": "6000000001636586636",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$02D0C8E6-34E3-4609-9748-AAAC61810753",
-    "rank": "normal"
-   }
-  ],
-  "P7902": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P7902",
-     "hash": "2ece979dc03d02fbf462f868f7643645da6b7bf0",
-     "datavalue": {
-      "value": "129530239",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$D9C5B135-2326-4501-900F-1B2235C8948A",
-    "rank": "normal"
-   }
-  ],
-  "P8636": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8636",
-     "hash": "26a65ccc9884369fbcadb98e87a87cd96ce82359",
-     "datavalue": {
-      "value": "B/boudinot-elias-lld",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$2E5F5941-A886-486D-86B5-4715783745EA",
-    "rank": "normal"
-   }
-  ],
-  "P8902": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8902",
-     "hash": "9382623cc69c7a41ea7b1a5653e3a73081a2d6c6",
-     "datavalue": {
-      "value": "people/88016",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$D7E9E3B1-32EE-49BB-84D6-6D26C72D8DE9",
-    "rank": "normal"
-   }
-  ],
-  "P8462": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8462",
-     "hash": "3083ba3b19e87a267ef64108d06b151442a78d0e",
-     "datavalue": {
-      "value": "boude-bowe.html#418.31.89",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$120F9BDE-5CD0-44CE-BC9E-64671A120AFB",
-    "rank": "normal"
-   }
-  ],
-  "P8143": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8143",
-     "hash": "68ad27a3f03eb753400fdcbad7785415f5eae40b",
-     "datavalue": {
-      "value": "118168",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$4C5D96E6-946A-40A7-B6BA-54A65BD1AFB9",
+    "id": "Q2045$2A5CBC58-4620-4869-85FF-9CE27E132DD5",
     "rank": "normal"
    }
   ],
@@ -788,66 +628,49 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P8189",
-     "hash": "866402427c5a1f3103d5d9a16db8c507a33f204e",
+     "hash": "0fc1637a7b0aec1c66292fb4d5fb555f71c0e351",
      "datavalue": {
-      "value": "987007274126405171",
+      "value": "987007385862905171",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$B44CEC43-F11A-4101-934D-2B3FEA711638",
+    "id": "Q2045$8482F92B-B756-4001-B351-1F36E0B616F9",
     "rank": "normal"
    }
   ],
-  "P11500": [
+  "P4342": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P11500",
-     "hash": "4cb2abe321441518788f5736bd982557333e899c",
+     "property": "P4342",
+     "hash": "d7ad5f5d34e51f125e924b137223e7e050e516ec",
      "datavalue": {
-      "value": "9640",
+      "value": "Elias_Boudinot",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$23D3A963-FE8F-4A01-B8A3-B9C6980F0037",
+    "id": "Q2045$62F1E608-DAAA-4603-B444-6AF6366D6456",
     "rank": "normal"
    }
   ],
-  "P12173": [
+  "P227": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P12173",
-     "hash": "9dd6df73edaf6fbaaa010633e3027d1d3d2a69f9",
+     "property": "P227",
+     "hash": "57d8bbe01187aa662ba5a492bc2c4403aae170f2",
      "datavalue": {
-      "value": "295",
+      "value": "119304716",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$32F30D9C-62B4-43F3-B5A3-1F960130DE44",
-    "rank": "normal"
-   }
-  ],
-  "P12582": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P12582",
-     "hash": "94ee7b773a446f76a71a36a29f94d0f67bb41be5",
-     "datavalue": {
-      "value": "20110803095520491",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$4D012E1A-06B6-4ECA-9374-5864CBBB75A9",
+    "id": "Q2045$8B8C4C41-1F37-4ADC-97A2-9AC838F74327",
     "rank": "normal"
    }
   ],
@@ -856,83 +679,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P10832",
-     "hash": "5dac1a92d8708b32be1b2db0a84be36309b9e32d",
+     "hash": "c23ca1e05f056e2ddf48afaa105e677f050971eb",
      "datavalue": {
-      "value": "E39PBJhCDdq9BxCqRCKr9jkMT3",
+      "value": "E39PBJhH7vqDbBX8HYtwPQRtKd",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$33302F21-B792-4C7F-B7F0-DDFC11237C09",
-    "rank": "normal"
-   }
-  ],
-  "P6240": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P6240",
-     "hash": "1345beb51e0312d74b0e29391d9ce56440a2eae6",
-     "datavalue": {
-      "value": "18003",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$87E7266C-B2D2-406D-A782-12017F175C2E",
-    "rank": "normal"
-   }
-  ],
-  "P9964": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P9964",
-     "hash": "46c25ecf360074f7f9fae322f76dea575be2cd74",
-     "datavalue": {
-      "value": "129530239",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$C072821D-D565-4308-9F65-261CCF90349A",
-    "rank": "normal"
-   }
-  ],
-  "P12578": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P12578",
-     "hash": "7c5dac3e4b5a8134f6be012a94c0cf38520764a1",
-     "datavalue": {
-      "value": "BE0179",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$6DC84CCD-5FF6-407A-AF4D-98E5EBFA7BAA",
-    "rank": "normal"
-   }
-  ],
-  "P8445": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8445",
-     "hash": "3a70bf8a061b8f65d5226245a88fbaf852ee1bfc",
-     "datavalue": {
-      "value": "8024",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$1B1168D8-2DA3-4F71-A93D-ADEA97731A49",
+    "id": "Q2045$9DA57C5A-291D-4A42-918D-0D9B165E3647",
     "rank": "normal"
    }
   ],
@@ -941,49 +696,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P13591",
-     "hash": "82d80576d5442fb1c6e27956d43c2b5d8bf4f9dc",
+     "hash": "7807feed1bb514ea2e42788a401c4c1955cb0bdf",
      "datavalue": {
-      "value": "person/1d831c99-c882-4726-8df1-fd170c1d4bb8",
+      "value": "person/f32a5e53-c9f4-48f4-ac2c-6260d373f71d",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$7C3255C4-639A-4B49-8348-38407B8FE70D",
+    "id": "Q2045$6C561AE0-F622-447D-BC5B-F0A06CAB495D",
     "rank": "normal"
    }
   ],
-  "P2963": [
+  "P3368": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P2963",
-     "hash": "e2323e83973ce86e3d6b4a27b404dbac302e84ee",
+     "property": "P3368",
+     "hash": "e79868a870d9ef7a8e2ee91e19e75bef6b9352a8",
      "datavalue": {
-      "value": "273740",
+      "value": "1079863",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2045$1A69EF50-5068-479D-B633-63CAF1305068",
-    "rank": "normal"
-   }
-  ],
-  "P396": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P396",
-     "hash": "592b36a77de3893307ab0df0f475e105703e1f70",
-     "datavalue": {
-      "value": "RMLV049297",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2045$9984F4A8-F0F7-4AB2-B484-519FB87D4E17",
+    "id": "Q2045$E1E8A096-F3ED-46AD-A3B9-307EEE1FD1C7",
     "rank": "normal"
    }
   ]

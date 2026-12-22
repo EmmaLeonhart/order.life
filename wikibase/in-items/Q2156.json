@@ -2,8 +2,8 @@
  "pageid": 30887,
  "ns": 860,
  "title": "Item:Q2156",
- "lastrevid": 282093,
- "modified": "2026-12-15T13:54:21Z",
+ "lastrevid": 294857,
+ "modified": "2026-12-22T21:26:42Z",
  "type": "item",
  "id": "Q2156",
  "labels": {
@@ -11,13 +11,49 @@
    "language": "en",
    "value": "Antonio"
   },
-  "ast": {
-   "language": "ast",
-   "value": "Antonio"
-  },
   "es": {
    "language": "es",
-   "value": "Antonio"
+   "value": "Antoine Deynan"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Antoine Deynan"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Antoine Deynan"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Antoni wa Nagasaki"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "長崎のアントニオ"
+  },
+  "de": {
+   "language": "de",
+   "value": "Antonius Deynan"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Antonio el Nagasako"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Antoine Deynan"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "انطوان دينان"
+  },
+  "ig": {
+   "language": "ig",
+   "value": "Antoine Deynan"
+  },
+  "la": {
+   "language": "la",
+   "value": "Antonius"
   }
  },
  "descriptions": {
@@ -106,32 +142,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "4921d952d3e7d500ce18c4a3aaf358348b052a33",
+     "hash": "811ead3e98a903a51c5d892e96e33bcabcbfc2a8",
      "datavalue": {
-      "value": "Q18945022",
+      "value": "Q2853866",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "3c0e273c6857b8a038a2dfda0a2c160d54dfec93",
-       "datavalue": {
-        "value": "Antonio",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2156$821ED547-6E70-4D10-A3C0-CAE28641A065",
+    "id": "Q2156$AAC97987-6141-4D95-91C7-55F74F07A3EA",
     "rank": "normal"
    }
   ],
@@ -140,10 +159,10 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "698bf647b8a89e779527a366c16db7173d63b60c",
+     "hash": "e53bb5de6fef4eecf44ecd7155b39826ba488330",
      "datavalue": {
       "value": {
-       "time": "+1601-01-01T00:00:00Z",
+       "time": "+1584-00-00T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -155,7 +174,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2156$20C458CA-6FDF-49FD-9E78-9722103E0B05",
+    "id": "Q2156$1FBCF1BD-69E6-417B-8004-030362C65458",
     "rank": "normal"
    }
   ],
@@ -164,14 +183,14 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P570",
-     "hash": "8cfc4b396142b1cbdaf3df6030f0c65599596433",
+     "hash": "7f8d94428b7b1396ece6a5292ca479d30326c2de",
      "datavalue": {
       "value": {
-       "time": "+1700-01-01T00:00:00Z",
+       "time": "+1597-02-05T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 9,
+       "precision": 11,
        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
       },
       "type": "time"
@@ -179,7 +198,41 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2156$9F6D8C73-57B5-45B1-88FF-049A338C10DE",
+    "id": "Q2156$78EFF2F0-6E7C-4B32-9346-1A9F386AACB6",
+    "rank": "normal"
+   }
+  ],
+  "P4286": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4286",
+     "hash": "26aa8771d859063863df233403d4e63270274edf",
+     "datavalue": {
+      "value": "5625/Saint-Antoine-Deynan",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2156$0B71CC6A-B7BF-4438-B04E-77F4BD3A4251",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "d871a73dff9e71ed3ce60c05b6497c8d14516b2a",
+     "datavalue": {
+      "value": "/g/121bwlyz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2156$9D4EB18B-C45A-4726-8BBD-41D5607497E6",
     "rank": "normal"
    }
   ]

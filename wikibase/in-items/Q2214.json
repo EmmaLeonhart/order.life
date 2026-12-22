@@ -2,8 +2,8 @@
  "pageid": 30945,
  "ns": 860,
  "title": "Item:Q2214",
- "lastrevid": 282149,
- "modified": "2026-12-15T13:58:36Z",
+ "lastrevid": 294862,
+ "modified": "2026-12-22T21:30:12Z",
  "type": "item",
  "id": "Q2214",
  "labels": {
@@ -11,25 +11,85 @@
    "language": "en",
    "value": "Tournon"
   },
-  "ast": {
-   "language": "ast",
-   "value": "Dominique Jérôme Tournon"
-  },
   "de": {
    "language": "de",
-   "value": "Dominique Jérôme Tournon"
+   "value": "Charles Thomas Maillard de Tournon"
   },
   "es": {
    "language": "es",
-   "value": "Dominique Jérôme Tournon"
+   "value": "Charles-Thomas Maillard De Tournon"
   },
   "nl": {
    "language": "nl",
-   "value": "Dominique Jérôme Tournon"
+   "value": "Charles-Thomas Maillard De Tournon"
   },
   "sq": {
    "language": "sq",
-   "value": "Dominique Jerome Tournon"
+   "value": "Charles-Thomas Maillard De Tournon"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Charles Thomas Maillard de Tournon"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "铎罗"
+  },
+  "it": {
+   "language": "it",
+   "value": "Carlo Tommaso Maillard de Tournon"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Karol de Tournon"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Charles Thomas Maillard de Tournon"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Charles-Thomas Maillard de Tournon"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Шарль Тома де Турнон"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "鐸羅"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "シャルル＝トマ・マヤール・ド・トゥルノン"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Charles Thomas Maillard de Tournon"
+  },
+  "he": {
+   "language": "he",
+   "value": "שארל-תומא מאיירד דה טורנון"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Charles Thomas Maillard de Tournon"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Charles Thomas Maillard de Tournon"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "تشارلز توماس ميلارد دى تورنون"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Charles-Thomas Maillard De Tournon"
+  },
+  "id": {
+   "language": "id",
+   "value": "Charles-Thomas Maillard De Tournon"
   }
  },
  "descriptions": {
@@ -118,49 +178,66 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "a916d35e068354c638b2450fce9233244dad12e1",
+     "hash": "70cec3cf564327cbcc8a81ce874f655d34957f7b",
      "datavalue": {
-      "value": "Q21610903",
+      "value": "Q1066243",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "6ff44a23d4d3947aac5a22a7f639d74681bf9b0c",
-       "datavalue": {
-        "value": "Tournon",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2214$463A6ABC-3F92-4CFA-83B7-8D026F5906AA",
+    "id": "Q2214$0DB55F26-F9C0-44ED-BAED-9CF3B6B83C3C",
     "rank": "normal"
    }
   ],
-  "P428": [
+  "P214": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P428",
-     "hash": "8310a768ba215c20c9725686526917885536b020",
+     "property": "P214",
+     "hash": "7dab18bffc349bf1ade38fb0cd73857b3cf4380b",
      "datavalue": {
-      "value": "Tournon",
+      "value": "2461263",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2214$BDB75C3F-4C4D-4E6C-A6BB-BB4A83C7C764",
+    "id": "Q2214$C9BE6F5A-64FE-4B91-B4F5-F2AD4871742B",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "5a4862a122d82512d517ff533ddc36d3ada8973c",
+     "datavalue": {
+      "value": "0000000113126962",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$C51FCECB-F3C8-4D0D-83AE-C43871D1C3CE",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "1fd62ce253ec56f6ef09d97c70fcf330de65f87b",
+     "datavalue": {
+      "value": "100644783",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$E4B14EC0-E612-4C46-B4CD-6D455876CB5B",
     "rank": "normal"
    }
   ],
@@ -169,14 +246,14 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "bf3acc6a8384971228add6d818639ceeaddac2b6",
+     "hash": "17cf7aaa987df633b9e7f7e4c6138a89fc70da62",
      "datavalue": {
       "value": {
-       "time": "+1758-01-01T00:00:00Z",
+       "time": "+1668-12-21T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 9,
+       "precision": 11,
        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
       },
       "type": "time"
@@ -184,41 +261,741 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2214$B78DC656-C225-4061-BC93-5C0B2B50D2FE",
+    "id": "Q2214$B05175C8-F66F-4B38-82DC-768FFBBCF9C8",
     "rank": "normal"
    }
   ],
-  "P586": [
+  "P570": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P586",
-     "hash": "51a48c1b8c4e743becfcc2caeaaff6ae61ab17ee",
+     "property": "P570",
+     "hash": "148bf7f2e0934fb85b86b31458bebd5241bd3901",
      "datavalue": {
-      "value": "10765-1",
+      "value": {
+       "time": "+1710-06-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2214$E49AB16B-85FB-4B6B-9CEB-A1DAD2C23871",
+    "rank": "normal"
+   }
+  ],
+  "P1047": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1047",
+     "hash": "ac1ba3100a0bd444ca4080f88238fea745d11234",
+     "datavalue": {
+      "value": "maidt",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2214$F24D132A-C808-4FBD-BE2D-0F4A8CB235E1",
+    "id": "Q2214$0667EF3C-78C4-4AE3-AC7B-5B103A994DD5",
     "rank": "normal"
    }
   ],
-  "P6264": [
+  "P646": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P6264",
-     "hash": "2b56120206aac2fb0bd4d1600f8040115ba29141",
+     "property": "P646",
+     "hash": "7ab717584cb7507da0a17cc28cc809a60bcc68be",
      "datavalue": {
-      "value": "75571",
+      "value": "/m/0f_pjg",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2214$478C8C9E-37BC-4174-AB65-63F8A7261DA9",
+    "id": "Q2214$90FD64F5-6D8A-455A-A189-04B52852B8BC",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "be5166fae3c68ce1ff24d30bda0c8e4ba1b9bc48",
+     "datavalue": {
+      "value": "no2014009444",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$E1B925E0-A3EF-4AEE-9426-5E196D773F71",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "52e24a13ee6c3af8a377bf53f7500977d1a7dbfa",
+     "datavalue": {
+      "value": "cnp02311759",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$B1F1D6E2-2532-42A1-9631-4D163E700951",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "310a2631afcea62e4c0aa47e821a4b4444cb6e6d",
+     "datavalue": {
+      "value": "1915109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$AFDCFC61-937D-4F32-A1EF-68E8A8296E4A",
+    "rank": "normal"
+   }
+  ],
+  "P950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P950",
+     "hash": "604a36e7a77075c888579e3bf9d358c59e6a5d15",
+     "datavalue": {
+      "value": "XX1665755",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$67FB5526-7111-4D9F-A436-A72F81EDE81E",
+    "rank": "normal"
+   }
+  ],
+  "P3430": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3430",
+     "hash": "d65d3806d4a61515b826004efbf0dd9f222f7276",
+     "datavalue": {
+      "value": "w6bp0jt6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$C3043C75-ACBD-41F2-8B83-8927932427CD",
+    "rank": "normal"
+   }
+  ],
+  "P1986": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1986",
+     "hash": "d1baf2631af3c7521d6a071488b25c86bf9c6119",
+     "datavalue": {
+      "value": "maillard-de-tournon-carlo-tommaso",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$4F085AC6-0CB4-439F-981E-337C8D402CB6",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "723d0318853abfa4f4d65182a54cf233f5934a3d",
+     "datavalue": {
+      "value": "biography/Charles-Thomas-Maillard-de-Tournon",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$E7EF45C3-FC53-4613-A75A-EC84B9601EAF",
+    "rank": "normal"
+   }
+  ],
+  "P3241": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3241",
+     "hash": "41bbdbfc546fe8ba2778631eff6ee6f033fc04ec",
+     "datavalue": {
+      "value": "15001a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$B2B9F503-D509-49A6-8B71-F91907BAF5F3",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "285e8121f6e37e0e64e913d1a3a78c99a0888ba0",
+     "datavalue": {
+      "value": "293103895",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$A6EBEADD-8965-4146-BE0A-94C8EEE6742A",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "f34492fa9feed65f94e4a0b74fe623e3daaa1932",
+     "datavalue": {
+      "value": "111261481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$B4C11BF4-9A17-433A-BEEE-5453B56D607F",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "e61bc470debb069dece329501e71f2399f28cb6b",
+     "datavalue": {
+      "value": "10725037b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$9F708CDD-DFED-4927-A018-6AA2D94B9B07",
+    "rank": "normal"
+   }
+  ],
+  "P396": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P396",
+     "hash": "bc458d05b37b1b2b7512ac9ad8634eb6c681ea22",
+     "datavalue": {
+      "value": "UFIV135425",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$76052B21-EF8A-43BC-B4B3-8634F1E75C2A",
+    "rank": "normal"
+   }
+  ],
+  "P691": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P691",
+     "hash": "b97a96ecb8b4643f147534fb6a55ae50f896b05d",
+     "datavalue": {
+      "value": "mzk2004250952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$43186B60-A877-4898-9C80-BD7C1DB71CFE",
+    "rank": "normal"
+   }
+  ],
+  "P7619": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7619",
+     "hash": "6f365af54c5292533dcf643de5c403f4c6c67480",
+     "datavalue": {
+      "value": "1707:Maillard",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$A4605765-E5F0-4B4B-9C74-83F78723BFC8",
+    "rank": "normal"
+   }
+  ],
+  "P4223": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4223",
+     "hash": "f9c97e5a9b19d17d2018be32a9caea85ceb03bc1",
+     "datavalue": {
+      "value": "maillard-de-tournon-carlo-tommaso",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$C7061D04-4986-4DB9-AEFD-37E3B9EBB633",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "0a41f8b7bf978eb5a9066f9b63d5b13857a9aa92",
+     "datavalue": {
+      "value": "100644783",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$900D37FB-38FA-4963-B626-650A3373D3A6",
+    "rank": "normal"
+   }
+  ],
+  "P1580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1580",
+     "hash": "b8e739455beaa46d007b428bbee2aa9541af2ba3",
+     "datavalue": {
+      "value": "a1228399",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$744A6230-14A1-4561-9908-A54637248ECE",
+    "rank": "normal"
+   }
+  ],
+  "P8034": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8034",
+     "hash": "2f115592b75805f56bcffee5990142a49bf1bb7f",
+     "datavalue": {
+      "value": "495/83174",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$A3F5A26C-12CC-4E90-B842-E8BD0358AA4E",
+    "rank": "normal"
+   }
+  ],
+  "P8636": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8636",
+     "hash": "fbd2ecc627207a06aec9231b6f20773740b60606",
+     "datavalue": {
+      "value": "T/tournon-charles-thomas-maillard-de",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$BB595141-244A-438D-BB3D-810B05951BA4",
+    "rank": "normal"
+   }
+  ],
+  "P1005": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1005",
+     "hash": "d7e2c548728cd7b38ee018dbbdc3e27b974d4310",
+     "datavalue": {
+      "value": "1651959",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$22DCA17E-AE20-497E-BEE3-5DD6BE4B9B78",
+    "rank": "normal"
+   }
+  ],
+  "P7293": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7293",
+     "hash": "6e4d14e78a15ab73cfc5bfdde3c308dd6e436987",
+     "datavalue": {
+      "value": "9810646171705606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$73838442-B397-46B2-A588-530D3535D64B",
+    "rank": "normal"
+   }
+  ],
+  "P8902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8902",
+     "hash": "b600571da82acde803ab79a48e423803341a9245",
+     "datavalue": {
+      "value": "people/74787",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$71406866-029A-4929-A24E-EA2901A072F6",
+    "rank": "normal"
+   }
+  ],
+  "P9564": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9564",
+     "hash": "865fbd49630a603cbab2f6f4399e004bb77e9446",
+     "datavalue": {
+      "value": "de-tournon-charles-thomas-maillard",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$E5913EBB-D11E-40D7-A7A4-0F12CF38B611",
+    "rank": "normal"
+   }
+  ],
+  "P9507": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9507",
+     "hash": "dbac8df6de67f382a4afca7f6b6277d566bfe09b",
+     "datavalue": {
+      "value": "20769",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$672D4043-B968-431D-A372-C4D0FBE9F734",
+    "rank": "normal"
+   }
+  ],
+  "P10553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10553",
+     "hash": "a62f340c17f1f9d90ccd8115ea570617d6a98983",
+     "datavalue": {
+      "value": "392604574",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$D92844C6-BD64-42F7-B752-EDB34EE8F138",
+    "rank": "normal"
+   }
+  ],
+  "P7929": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7929",
+     "hash": "c1bfadbeee33f1e87aef68fbf114e60692e1efc6",
+     "datavalue": {
+      "value": "p=charles+thomas;n=de+maillard+de+tournon;",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$16761CB6-14B6-40E1-9C5C-A7004B8EDC3D",
+    "rank": "normal"
+   }
+  ],
+  "P12458": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12458",
+     "hash": "2a46fe5938888a12fc4f69a519055915c0955256",
+     "datavalue": {
+      "value": "56034",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$928478C6-1B7F-4F0A-B36A-A34D55EC76B9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12458",
+     "hash": "74b65d06a3988e449cfc30cdbc57c7bbd9ebc738",
+     "datavalue": {
+      "value": "447448",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$9CD096EB-8E42-45CD-BB56-7F072CADA340",
+    "rank": "normal"
+   }
+  ],
+  "P12597": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12597",
+     "hash": "57b8acaf780c1f208b2362420bc776a041084506",
+     "datavalue": {
+      "value": "136866",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$4D7B9071-80A4-440C-AEEC-6ABA279D7C87",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "f651e21d5d390b42f911f61aa5e25cd7d418ffad",
+     "datavalue": {
+      "value": "E39PBJf49FWYBjkd7GGHhVDyVC",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$5351C7DE-DCFA-470E-979D-4F361CD31B3D",
+    "rank": "normal"
+   }
+  ],
+  "P3365": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3365",
+     "hash": "da342b3984c1e8f4e941056f3e05cfc021735f32",
+     "datavalue": {
+      "value": "maillard-de-tournon-charles-thomas",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$1CFAFF8F-AF8D-48BD-945D-EF4C1E15369D",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "9b8e058557995e650756b789860e1c16ac006fdf",
+     "datavalue": {
+      "value": "100644783",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$F8BD5F0A-9EAC-419E-BCA2-8044F34616F5",
+    "rank": "normal"
+   }
+  ],
+  "P13166": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13166",
+     "hash": "4814d48a27e6a62b22521323e42f1ddc7a68a350",
+     "datavalue": {
+      "value": "113843",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$3BAE9059-6E0C-4DFA-8D97-EAB970035A5C",
+    "rank": "normal"
+   }
+  ],
+  "P9964": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9964",
+     "hash": "7bcf8cdb343632abb4e460fcadd0f6f9d25044d1",
+     "datavalue": {
+      "value": "100644783",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$62F13345-80BB-43F2-996E-498B2937A288",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "4fe0afa799c9edc15131538f959655988ba209a0",
+     "datavalue": {
+      "value": "person/12d5c42e-2e72-4b95-8b1a-81fafaa3433d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$CAA7B865-150A-40C9-B877-4C125808131A",
+    "rank": "normal"
+   }
+  ],
+  "P8366": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8366",
+     "hash": "7bc72fbe3abe603d9e170aba51e67d5dd0f6117c",
+     "datavalue": {
+      "value": "16156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$648F20DA-8066-4427-81EA-2BA9D0605F7B",
+    "rank": "normal"
+   }
+  ],
+  "P14608": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14608",
+     "hash": "bc75840ba18cd3f32667cf2105e96461cadc11dd",
+     "datavalue": {
+      "value": "100644783",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$46BEAF68-8E13-4501-80B2-4E0863D44484",
+    "rank": "normal"
+   }
+  ],
+  "P14611": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14611",
+     "hash": "b6700feca08c83858eb2c2e516e82a1620c577d3",
+     "datavalue": {
+      "value": "57080",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$2787CD89-3ADC-4349-BBF9-7F6D3676BDD3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14611",
+     "hash": "7e0209bf1369813b0e28002acce62e067038eaa1",
+     "datavalue": {
+      "value": "234510",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$8C18E134-45AE-411B-BDC2-CB53526980F0",
+    "rank": "normal"
+   }
+  ],
+  "P14977": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14977",
+     "hash": "9dc3a7b0ee0b0c619591db8cc7ac22e8c32602bf",
+     "datavalue": {
+      "value": "RETE086316",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$987D1B46-87C9-4EFE-830C-19DC3F565CA4",
     "rank": "normal"
    }
   ]

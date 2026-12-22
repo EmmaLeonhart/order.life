@@ -2,13 +2,45 @@
  "pageid": 31470,
  "ns": 860,
  "title": "Item:Q2739",
- "lastrevid": 282656,
- "modified": "2026-12-15T14:37:43Z",
+ "lastrevid": 294912,
+ "modified": "2026-12-22T22:02:46Z",
  "type": "item",
  "id": "Q2739",
  "labels": {
   "en": {
    "language": "en",
+   "value": "Margaret Keenan"
+  },
+  "de": {
+   "language": "de",
+   "value": "Margaret Keenan"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Margaret Keenan"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Margaret Keenan"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Margaret Keenan"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Margaret Keenan"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Margaret Keenan"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Margaret Keenan"
+  },
+  "sl": {
+   "language": "sl",
    "value": "Margaret Keenan"
   }
  },
@@ -98,49 +130,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "010eb28641c5b7c9240faa339c9ad4454c4f6d86",
+     "hash": "8114898207074f33f36cf84dba4c2278bc88161c",
      "datavalue": {
-      "value": "Q124418328",
+      "value": "Q104089209",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "0ab5da7454e0acb44e480164101a096bb0d32a8d",
-       "datavalue": {
-        "value": "Margaret Keenan",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2739$FC40302D-212B-40CE-8FA7-1E449CC240E2",
-    "rank": "normal"
-   }
-  ],
-  "P2889": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2889",
-     "hash": "9d82377427ed2c20e1ee50fcacffe5c10a82c066",
-     "datavalue": {
-      "value": "L4Q4-27B",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2739$84BB7219-0906-4D13-921B-9C8B500BA396",
+    "id": "Q2739$9E9F14E0-4F65-4255-B74D-C65D14DF1A5A",
     "rank": "normal"
    }
   ],
@@ -149,14 +147,14 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "09ef11f71dde0da9aec3aaf9067c80ec27fca41e",
+     "hash": "5bd86bcc86f011a6a386b34dd00637c5326df6c8",
      "datavalue": {
       "value": {
-       "time": "+1872-09-23T00:00:00Z",
+       "time": "+1929-12-01T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 11,
+       "precision": 10,
        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
       },
       "type": "time"
@@ -164,48 +162,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2739$0AE6A424-0C2E-4D7F-80F8-71C3239A9B4D",
-    "rank": "normal"
-   }
-  ],
-  "P570": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P570",
-     "hash": "463c343f9025bf2a6d24a48d582b249163de8caa",
-     "datavalue": {
-      "value": {
-       "time": "+1964-04-26T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2739$514C3D45-EED3-4182-B6A2-551F0A9F515E",
-    "rank": "normal"
-   }
-  ],
-  "P2671": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2671",
-     "hash": "609d8fd849835a19a6c29681c7c8950f4569e67f",
-     "datavalue": {
-      "value": "/g/11vsgfw9b6",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2739$9C963FEF-47EE-4740-A802-5FB65871295B",
+    "id": "Q2739$A901153F-C496-4096-BFE7-C116C603A7BB",
     "rank": "normal"
    }
   ]

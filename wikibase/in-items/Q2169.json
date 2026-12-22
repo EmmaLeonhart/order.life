@@ -2,8 +2,8 @@
  "pageid": 30900,
  "ns": 860,
  "title": "Item:Q2169",
- "lastrevid": 282106,
- "modified": "2026-12-15T13:55:20Z",
+ "lastrevid": 294858,
+ "modified": "2026-12-22T21:27:25Z",
  "type": "item",
  "id": "Q2169",
  "labels": {
@@ -11,65 +11,89 @@
    "language": "en",
    "value": "Berik"
   },
-  "ast": {
-   "language": "ast",
-   "value": "Bérik"
-  },
   "ca": {
    "language": "ca",
-   "value": "Bérik"
-  },
-  "da": {
-   "language": "da",
-   "value": "Bérik"
+   "value": "Berig"
   },
   "de": {
    "language": "de",
-   "value": "Bérik"
+   "value": "Berig"
   },
   "es": {
    "language": "es",
-   "value": "Bérik"
+   "value": "Berig"
   },
   "fr": {
    "language": "fr",
-   "value": "Bérik"
+   "value": "Berig"
   },
   "hu": {
    "language": "hu",
-   "value": "Bérik"
+   "value": "Berig"
   },
   "it": {
    "language": "it",
-   "value": "Bérik"
-  },
-  "nb": {
-   "language": "nb",
-   "value": "Bérik"
+   "value": "Berig"
   },
   "nl": {
    "language": "nl",
-   "value": "Bérik"
-  },
-  "nn": {
-   "language": "nn",
-   "value": "Bérik"
+   "value": "Berik"
   },
   "sl": {
    "language": "sl",
-   "value": "Bérik"
-  },
-  "sq": {
-   "language": "sq",
-   "value": "Berik"
+   "value": "Berig"
   },
   "sv": {
    "language": "sv",
-   "value": "Bérik"
+   "value": "Berig"
   },
-  "tr": {
-   "language": "tr",
-   "value": "Bérik"
+  "ru": {
+   "language": "ru",
+   "value": "Бериг"
+  },
+  "scn": {
+   "language": "scn",
+   "value": "Berig"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Бериг"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Berig"
+  },
+  "got": {
+   "language": "got",
+   "value": "𐌱𐌰𐌹𐍂𐌹𐌺𐌰/Bairika"
+  },
+  "am": {
+   "language": "am",
+   "value": "ቤሪክ"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Berigo"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Беріг"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Berig"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ベリグ"
+  },
+  "el": {
+   "language": "el",
+   "value": "Βέριγος"
+  },
+  "os": {
+   "language": "os",
+   "value": "Бериг"
   }
  },
  "descriptions": {
@@ -158,348 +182,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "f8f9fe1a67c4ba6b4746958ed1c89c337cd31622",
+     "hash": "dafa76d1959b9a770bc843ade3cc47057ac77d3e",
      "datavalue": {
-      "value": "Q2930001",
+      "value": "Q793487",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "aa161515e80f3b50fc3155aaddd07520c3d1c3b5",
-       "datavalue": {
-        "value": "Berik",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2169$3E90BB3C-7706-455B-8F41-89561293A475",
+    "id": "Q2169$2BC719E3-0CE9-4C4F-94F3-A9E718D9B7AF",
     "rank": "normal"
    }
   ],
-  "P569": [
+  "P646": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P569",
-     "hash": "d5ada583a8f969bce9fb6ad6aa9867ece9a9beb1",
+     "property": "P646",
+     "hash": "fdf8b7d136c74ccf1bea6eceb1dc659b4dfcd77a",
      "datavalue": {
-      "value": {
-       "time": "+1967-11-07T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2169$A245EE30-7231-4A2F-BE89-072630EBC9EF",
-    "rank": "normal"
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "af6c6a0343baa5dc0065b972f6f97bed8fa1d214",
-     "datavalue": {
-      "value": {
-       "time": "+1967-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2169$C008526C-039F-478A-BA81-677B5619979C",
-    "rank": "normal"
-   }
-  ],
-  "P5035": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5035",
-     "hash": "3f875232d42f704f91f8c1491f80859b28055579",
-     "datavalue": {
-      "value": "b/berik",
+      "value": "/m/06jksv",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2169$2EBB36B1-0E7F-45F2-9BA6-829D3589585D",
-    "rank": "normal"
-   }
-  ],
-  "P213": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P213",
-     "hash": "08a509c437e6ed8ed3f53adf9c5f4f1b6c0c01bd",
-     "datavalue": {
-      "value": "0000000001607198",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$48B253E0-1760-4724-97C9-D5A962F90B61",
-    "rank": "normal"
-   }
-  ],
-  "P214": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P214",
-     "hash": "3b3ea7a213591c086299762e7fefcfb1e99b0f24",
-     "datavalue": {
-      "value": "12438634",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$E52D14FF-38DC-4C64-AD61-C7A66C53A233",
-    "rank": "normal"
-   }
-  ],
-  "P269": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P269",
-     "hash": "8e9b5c9881b34c8ceb0f0f506dbf0a59a64c0efc",
-     "datavalue": {
-      "value": "155601377",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$DFED0BAF-279D-41E1-9ED8-A73EF4C10E16",
-    "rank": "normal"
-   }
-  ],
-  "P1006": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1006",
-     "hash": "20afaaaaee189cf086e77a56634e0215c34df752",
-     "datavalue": {
-      "value": "107767368",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$422EEBC7-BF7B-489A-9BEF-FEFE29CD70EB",
-    "rank": "normal"
-   }
-  ],
-  "P268": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P268",
-     "hash": "cd3e1f99cd6d9114ea9c5f33fa9e7e11a06dfac2",
-     "datavalue": {
-      "value": "129763508",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$4F86F792-7D68-4FA2-B3D9-2350DC3B5D26",
-    "rank": "normal"
-   }
-  ],
-  "P5491": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5491",
-     "hash": "b097089892c427f656afc878efb717a4c4a10c41",
-     "datavalue": {
-      "value": "6347",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$4720E9B1-7F6D-4F32-BC80-06B80C6B454E",
-    "rank": "normal"
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5491",
-     "hash": "00f8100a015768667af273266a4e5b32a977deae",
-     "datavalue": {
-      "value": "517",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$A237EDA4-D8CA-4346-BF9A-6967740402AE",
-    "rank": "normal"
-   }
-  ],
-  "P3630": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3630",
-     "hash": "e5df7ad70174dc87e2dcb9cc19d351b329afd4cf",
-     "datavalue": {
-      "value": "127522",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$027F5695-11E9-4DE9-8D45-7D56239E98A4",
-    "rank": "normal"
-   }
-  ],
-  "P2671": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2671",
-     "hash": "07c2df8815b5ded940314cec3edeba3b998908ed",
-     "datavalue": {
-      "value": "/g/121z_6lk",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$18AD6A86-731A-46AB-B2B8-75111CEAC8D2",
-    "rank": "normal"
-   }
-  ],
-  "P11249": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P11249",
-     "hash": "6273040bebdbad5639b31d97502c5330baafaa2c",
-     "datavalue": {
-      "value": "14726112",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$4B285653-E378-4DF8-AADD-12235FDCBD5E",
-    "rank": "normal"
-   }
-  ],
-  "P244": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P244",
-     "hash": "a05b91db25a1314b25ccb582134246ce3a6a6115",
-     "datavalue": {
-      "value": "nb2009025038",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$BC88B6F9-EFA0-4502-BECF-542CA04B0489",
-    "rank": "normal"
-   }
-  ],
-  "P9707": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P9707",
-     "hash": "310ff07107de60719c0e2d6241e9f7553be8f03c",
-     "datavalue": {
-      "value": "33490",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$2FF9E79B-047A-4570-A605-9A4AE2A3A5E9",
-    "rank": "normal"
-   }
-  ],
-  "P227": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P227",
-     "hash": "950407920effeb6537ebbee2da681e5fe0ab3ffc",
-     "datavalue": {
-      "value": "1297422090",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$20A92B28-6529-496A-BDF5-9FFE1B805E9C",
-    "rank": "normal"
-   }
-  ],
-  "P3065": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3065",
-     "hash": "9d878cecf93725e00c7bd1582634c9b62cb5b614",
-     "datavalue": {
-      "value": "A027242808",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$A39A1061-A4F6-4886-88E6-65C6A9D79C36",
-    "rank": "normal"
-   }
-  ],
-  "P5905": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P5905",
-     "hash": "594e78583d862b8b9d48692548cb97f9e5faa0e6",
-     "datavalue": {
-      "value": "4040-109084",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2169$59AC695D-E2B1-41F9-A0DF-574E62E5195F",
+    "id": "Q2169$372E0DEA-F17F-4311-9D2C-CE6ED5A68346",
     "rank": "normal"
    }
   ]

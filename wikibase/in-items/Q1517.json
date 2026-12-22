@@ -2,8 +2,8 @@
  "pageid": 30248,
  "ns": 860,
  "title": "Item:Q1517",
- "lastrevid": 281490,
- "modified": "2026-12-15T13:08:07Z",
+ "lastrevid": 294788,
+ "modified": "2026-12-22T20:40:28Z",
  "type": "item",
  "id": "Q1517",
  "labels": {
@@ -13,87 +13,155 @@
   },
   "arz": {
    "language": "arz",
-   "value": "كليتوس الابيض"
+   "value": "كليتوس الاسود"
   },
   "ast": {
    "language": "ast",
-   "value": "Clit"
+   "value": "Kleitos"
   },
   "bg": {
    "language": "bg",
-   "value": "Клит"
+   "value": "Клит Черния"
   },
   "ca": {
    "language": "ca",
-   "value": "Clitos el Blanc"
+   "value": "Clitos el Negre"
   },
   "de": {
    "language": "de",
-   "value": "Kleitos der Weiße"
+   "value": "Kleitos der Schwarze"
   },
   "de-ch": {
    "language": "de-ch",
-   "value": "Kleitos der Weisse"
+   "value": "Kleitos der Schwarze"
   },
   "el": {
    "language": "el",
-   "value": "Κλείτος"
+   "value": "Κλείτος ο Μέλας"
   },
   "es": {
    "language": "es",
-   "value": "Clito el Blanco"
+   "value": "Clito el Negro"
   },
   "fi": {
    "language": "fi",
-   "value": "Kleitos Valkoinen"
+   "value": "Kleitos Musta"
   },
   "fr": {
    "language": "fr",
-   "value": "Cleitos le Blanc"
+   "value": "Cleitos le Noir"
   },
   "he": {
    "language": "he",
-   "value": "קלייטוס הלבן"
+   "value": "קלייטוס השחור"
   },
   "hu": {
    "language": "hu",
-   "value": "Fehér Kleitosz"
+   "value": "Fekete Kleitosz"
   },
   "it": {
    "language": "it",
-   "value": "Clito il Bianco"
+   "value": "Clito il Nero"
   },
   "ja": {
    "language": "ja",
-   "value": "白のクレイトス"
+   "value": "クレイトス"
   },
   "ru": {
    "language": "ru",
-   "value": "Клит Белый"
-  },
-  "tr": {
-   "language": "tr",
-   "value": "Ak Kleitos"
+   "value": "Клит Чёрный"
   },
   "vi": {
    "language": "vi",
-   "value": "Cleitos Trắng"
+   "value": "Cleitos Đen"
   },
   "zh": {
    "language": "zh",
-   "value": "克利圖斯"
-  },
-  "zh-hans": {
-   "language": "zh-hans",
-   "value": "克利图斯"
+   "value": "克雷托斯 (黑塔)"
   },
   "zh-hant": {
    "language": "zh-hant",
-   "value": "克利圖斯"
+   "value": "克雷圖斯"
   },
-  "zh-hk": {
-   "language": "zh-hk",
-   "value": "克利圖斯"
+  "pl": {
+   "language": "pl",
+   "value": "Klejtos Czarny"
+  },
+  "mk": {
+   "language": "mk",
+   "value": "Клит Црниот"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "კლიტოს შავი"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Klit Crni"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Clitus"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "كليتوس الأسود"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Kleitos"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "کلیتوس سیاه"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "克雷图斯"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Klejto la Nigra"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "클레이토스"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Clito, o Negro"
+  },
+  "br": {
+   "language": "br",
+   "value": "Kleitos an Du"
+  },
+  "id": {
+   "language": "id",
+   "value": "Kleitus si Hitam"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Кліт Чорний"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Klit"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Clito, o Negro"
+  },
+  "grc": {
+   "language": "grc",
+   "value": "Κλεῖτος ὁ Μέλας"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Clito o Negro"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "क्लाइटस द ब्लैक"
   }
  },
  "descriptions": {
@@ -182,32 +250,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "fc56d86b77df3bbf642f74a9110a8cc9ca2c894c",
+     "hash": "b629d329d61b051a371f72099898f06d65c8e10e",
      "datavalue": {
-      "value": "Q983668",
+      "value": "Q26341",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "b57aea6ad7e15b9da3ae6f264919e9816de8eb85",
-       "datavalue": {
-        "value": "Cleitus",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1517$2A8A6093-3A8B-4CE1-903E-08E6F9387AA5",
+    "id": "Q1517$C1294D2B-2548-4A7D-A089-D8615C3B7F8D",
     "rank": "normal"
    }
   ],
@@ -216,10 +267,10 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P570",
-     "hash": "884992d52edda897aa97c1b78b7869a09490a2b2",
+     "hash": "fb3423c17533a59e1cd905be8ec7eb5493e53bfe",
      "datavalue": {
       "value": {
-       "time": "-0318-01-01T00:00:00Z",
+       "time": "-0328-01-01T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -231,7 +282,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q1517$D18F8190-332A-4F9D-9451-CB13E82DA024",
+    "id": "Q1517$C8202C4E-CC6B-4322-9CE7-D33FDE709A34",
     "rank": "normal"
    }
   ],
@@ -240,39 +291,49 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P646",
-     "hash": "637af8c65f41a4cf9f4cc005c3eadd2d441516a0",
+     "hash": "d0818e9c07227ba01aa7da7719995a3a50e7c702",
      "datavalue": {
-      "value": "/m/0860g7",
+      "value": "/m/07jzck",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$045B8882-7CA3-4DF7-A634-AC6394B39B83",
+    "id": "Q1517$59693D7B-A76D-48C7-B7AB-A7CE827C22EA",
     "rank": "normal"
    }
   ],
-  "P569": [
+  "P1422": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P569",
-     "hash": "d03ad56f45d915048bce18250bd2fd5a6f50d269",
+     "property": "P1422",
+     "hash": "5ae28ef42c95c89d6e40bc5e5ea2304f0bfefd2b",
      "datavalue": {
-      "value": {
-       "time": "-0400-01-01T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 7,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
+      "value": "4011",
+      "type": "string"
      },
-     "datatype": "time"
+     "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$C3473221-38F1-4761-97B9-1DFC4E696781",
+    "id": "Q1517$9FC57AE8-81E6-4237-8818-E4DBC0781392",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "8ebfe0e8e759b18a7fe8cea958d81e1a05b121d7",
+     "datavalue": {
+      "value": "174166",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$2F04215A-B58E-4B98-92B8-B9A4D19104AD",
     "rank": "normal"
    }
   ],
@@ -281,49 +342,56 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1296",
-     "hash": "a656024ab61db025a07aeb9c6a89eb95e78e71e8",
+     "hash": "ab2d33f1be4db5155d2a06ae41881c6a0cc03d8c",
      "datavalue": {
-      "value": "0018262",
+      "value": "0018263",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$D8C367B6-162E-4D91-A040-3A810A5AE1D2",
+    "id": "Q1517$A121CDF5-5E05-4DC2-A501-88F83F77636C",
     "rank": "normal"
    }
   ],
-  "P8069": [
+  "P569": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P8069",
-     "hash": "f71371dffc6c5fff4bb7e1a07fffc2577ddfd18a",
+     "property": "P569",
+     "hash": "6c2c16e5e3ae1600316e46692694827fb79a11a2",
      "datavalue": {
-      "value": "16284",
-      "type": "string"
+      "value": {
+       "time": "-0375-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
      },
-     "datatype": "external-id"
+     "datatype": "time"
     },
     "type": "statement",
-    "id": "Q1517$C0459819-F5B4-4AE6-B6AB-767D4134F9EC",
+    "id": "Q1517$0ACFE5AC-4CA8-457F-B5C8-20824F9F56C3",
     "rank": "normal"
    }
   ],
-  "P9106": [
+  "P1417": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P9106",
-     "hash": "e9ef0c96355aacfbb90d2fd5da8d887fca90e269",
+     "property": "P1417",
+     "hash": "46cf464efdd70a85bae52837c7360f29ab1676c3",
      "datavalue": {
-      "value": "1658",
+      "value": "biography/Cleitus",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$E92D6944-FBCA-4AD0-96DF-441367B838F3",
+    "id": "Q1517$C75EAE0C-C454-4379-BCB8-946132865AF3",
     "rank": "normal"
    }
   ],
@@ -332,32 +400,83 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P6706",
-     "hash": "f86a674cf63c43c31feab1f013fc1e212a139f38",
+     "hash": "e87bccc2d0ff244da353b096a951ed45ad15b2fe",
      "datavalue": {
-      "value": "Clito+il+Bianco",
+      "value": "Clito+il+Néro",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$B5707873-C2B7-4B77-BC2A-D2908E35689D",
+    "id": "Q1517$96E3F0AB-21C9-447F-BD56-3D7DB24E602E",
     "rank": "normal"
    }
   ],
-  "P3368": [
+  "P1207": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P3368",
-     "hash": "e63295b3a9df1515612e997dac48be19e975d077",
+     "property": "P1207",
+     "hash": "e9ac3df79135312d4bc7338be6706f66f52e38fb",
      "datavalue": {
-      "value": "2514181",
+      "value": "n2013146957",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$38D0DBAC-4D7F-4939-8ACB-0CA89478BB55",
+    "id": "Q1517$ADBB034B-07F1-4D48-8545-FB645D3B1580",
+    "rank": "normal"
+   }
+  ],
+  "P7666": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7666",
+     "hash": "825fa9963929baa4615349b296c38d637ae10fc4",
+     "datavalue": {
+      "value": "kleitas",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$35273B6D-05C5-4305-82BF-5379701C4F4A",
+    "rank": "normal"
+   }
+  ],
+  "P9106": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9106",
+     "hash": "c3f1323e6bc81f6786d41ed242d292f7609765eb",
+     "datavalue": {
+      "value": "1657",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$293B4D6F-CD05-4CB1-9F60-2FEB27B7F4A0",
+    "rank": "normal"
+   }
+  ],
+  "P7305": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7305",
+     "hash": "416cb0634b05ee6c784d4bb6286429fb3b529f0a",
+     "datavalue": {
+      "value": "3922827",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$5BCA70A1-0632-4C15-BF21-541E392CB844",
     "rank": "normal"
    }
   ],
@@ -366,15 +485,32 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P5019",
-     "hash": "03f7357d27274ed7776d6aaa34d82ad40ba48f1b",
+     "hash": "a81e0a760ccba6cd0e97faa45d07f17bf1ea6062",
      "datavalue": {
-      "value": "kleitos-kleitos",
+      "value": "kleitos-kleitos-20",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$9B65712C-AA6A-4183-A5E5-295FD1594615",
+    "id": "Q1517$C36A324D-950D-4EC3-A251-D66D8E8AC1EE",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "3d5f57841cde246f09c8cd6f28c3bcc3b5d792ca",
+     "datavalue": {
+      "value": "18648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$8523D5AF-81D2-40CB-9B68-7AB381F3F801",
     "rank": "normal"
    }
   ],
@@ -383,15 +519,83 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P12385",
-     "hash": "d1e39ad803a7cec8fe152c6563a31e7a9efe6e4c",
+     "hash": "ccf03ec03f846fb0022ae9fc1797128aefb6c127",
      "datavalue": {
-      "value": "clit-0",
+      "value": "clit",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1517$4D57090D-020E-46F3-9196-B5FE321A6C5E",
+    "id": "Q1517$4D0C3925-6F15-4C49-9123-E67D5DE17F15",
+    "rank": "normal"
+   }
+  ],
+  "P11493": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11493",
+     "hash": "67cb567b67c08325ab2fbdac96aaf7c7dcb1c695",
+     "datavalue": {
+      "value": "Q230929",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$0726C5CD-B0E5-47A3-A355-CD8D0A32233B",
+    "rank": "normal"
+   }
+  ],
+  "P13613": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13613",
+     "hash": "024522487373997f085458fcba2ed59d125b8bdb",
+     "datavalue": {
+      "value": "101627",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$0E39F31C-FF57-4EE3-9348-57527EE43CDA",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "8930e15479c9317b609c2c0e5ed2a726daf097b2",
+     "datavalue": {
+      "value": "6928176021816801500006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$9AB95620-E637-4F6E-AE88-029A9C8D3B3D",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "24cc4d2ed82ba2d03b905412124a2c33a5f2a25b",
+     "datavalue": {
+      "value": "1421965283",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$9ACBC0B8-C9DB-4068-84F6-17223E2865CB",
     "rank": "normal"
    }
   ]

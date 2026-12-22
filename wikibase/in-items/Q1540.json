@@ -2,8 +2,8 @@
  "pageid": 30271,
  "ns": 860,
  "title": "Item:Q1540",
- "lastrevid": 281510,
- "modified": "2026-12-15T13:09:40Z",
+ "lastrevid": 294792,
+ "modified": "2026-12-22T20:43:16Z",
  "type": "item",
  "id": "Q1540",
  "labels": {
@@ -13,47 +13,139 @@
   },
   "de": {
    "language": "de",
-   "value": "Flaminius"
+   "value": "Gaius Flaminius"
   },
   "es": {
    "language": "es",
-   "value": "Flaminius"
+   "value": "Cayo Flaminio"
   },
   "fi": {
    "language": "fi",
-   "value": "Flaminius"
+   "value": "Gaius Flaminius"
   },
   "fr": {
    "language": "fr",
-   "value": "Flaminius"
-  },
-  "gl": {
-   "language": "gl",
-   "value": "Flaminius"
+   "value": "Caius Flaminius Nepos"
   },
   "it": {
    "language": "it",
-   "value": "Flaminius"
+   "value": "Gaio Flaminio Nepote"
   },
   "la": {
    "language": "la",
-   "value": "Flaminius"
+   "value": "Gaius Flaminius"
   },
   "nl": {
    "language": "nl",
-   "value": "Flaminius"
+   "value": "Gaius Flaminius Nepos"
   },
   "pt": {
    "language": "pt",
-   "value": "Flaminius"
+   "value": "Caio Flamínio"
   },
   "pt-br": {
    "language": "pt-br",
-   "value": "Flaminius"
+   "value": "Caio Flamínio"
   },
   "sv": {
    "language": "sv",
-   "value": "Flaminius"
+   "value": "Gajus Flaminius"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Flaminiusz"
+  },
+  "he": {
+   "language": "he",
+   "value": "גאיוס פלאמיניוס נפוס"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "가이우스 플라미니우스"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Гай Фламиний"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Gai Flamini"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Гай Фламіній"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ガイウス・フラミニウス"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Гай Фламиний"
+  },
+  "el": {
+   "language": "el",
+   "value": "Γάιος Φλαμίνιος Νέπος"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Gaj Flaminije"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "جايوس فلامينيوس نيبوس"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "გაიუს ფლამინიუსი"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Gaius Flaminius"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "盖乌斯·弗拉米尼乌斯·尼波斯"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Gaius Flaminius Nepos"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Гај Фламиније"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Cayo Flaminio Nepote"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Gaius Flaminius"
+  },
+  "da": {
+   "language": "da",
+   "value": "Gaius Flaminius"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Gaius Flaminius"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Gaj Flaminij"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Gaius Flaminius"
+  },
+  "oc": {
+   "language": "oc",
+   "value": "Caius Flaminius Nepos"
+  },
+  "lt": {
+   "language": "lt",
+   "value": "Gajus Flaminijus"
   }
  },
  "descriptions": {
@@ -142,32 +234,326 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "611861a63f2e9fe0a6740bb6cf29de44388428fa",
+     "hash": "68c5a16e6d69ce2819f6a3626733933fc0d9d2cd",
      "datavalue": {
-      "value": "Q129096969",
+      "value": "Q318879",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "90377d96b2e148f02d89a221e0642e28993e764e",
-       "datavalue": {
-        "value": "Flaminius",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
+    "id": "Q1540$B05870C4-4B1C-4A6C-A958-6EF6E78D07E0",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "b07786dd6c66529f6b3979b7b02f6c7fb551eac9",
+     "datavalue": {
+      "value": "59878337",
+      "type": "string"
+     },
+     "datatype": "external-id"
     },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1540$378D62BF-0DC2-444C-877E-16EBCCF4A15E",
+    "type": "statement",
+    "id": "Q1540$EBC3BD97-1946-4F8B-841D-17AC1A65ADAD",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "788e6ee451e832646ad86d2c52f30924df3409c0",
+     "datavalue": {
+      "value": "47159234085203370562",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$6BE3F94D-3B2B-4D9C-91A6-DDA4F67D827F",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "f4abdf823c0645bc2e2919fd80f4a5e4ab710f5e",
+     "datavalue": {
+      "value": "118683853",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$BA98FBB0-DBA7-4FBD-961A-866AAFF5E643",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "03d9cb95f65049bd47ebcf204677fc0d16037983",
+     "datavalue": {
+      "value": "0000000079762091",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$0610E3A7-E7B1-45E6-B413-4E7D6B21D2E0",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "b6cd686f4598de059586fa2d2494716e0988b9bf",
+     "datavalue": {
+      "value": "/m/02fhnn",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$8C7A203C-E35F-4A67-A31E-653831BDD29C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8527369553cf49bbeb8925f0ee65eefb55282690",
+     "datavalue": {
+      "value": {
+       "time": "-0217-06-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1540$F2ADC420-DCCB-46DA-BE30-2507B86F01B7",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "d637726644a9e986ec8a78852db14a3d7288f128",
+     "datavalue": {
+      "value": "cnp01343181",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$628EF4C1-8646-4C05-B3FB-750D11657D14",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "452053905f71dcb839583e31557abb7dfd44dc9c",
+     "datavalue": {
+      "value": "nr94023064",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$8EAAFF1C-FE8C-4E05-8FAF-1E82E93A8266",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "ecd33282cba21f82680b193542cc13e99b3f955b",
+     "datavalue": {
+      "value": "127621504",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$C97F49E8-F4A1-4E2B-B45E-E6110519F684",
+    "rank": "normal"
+   }
+  ],
+  "P1017": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1017",
+     "hash": "565fcf7a8fdee36d63068c559162710a3034b5c3",
+     "datavalue": {
+      "value": "ADV11502032",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$84DC1CF8-2A42-44C2-9C34-A7A24059F3CE",
+    "rank": "normal"
+   }
+  ],
+  "P1296": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1296",
+     "hash": "7e1dc2f2905884114bc391f1db6d5b28e9de35cd",
+     "datavalue": {
+      "value": "0027156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$CD0E7371-1BF5-4153-8D42-C08247CB5266",
+    "rank": "normal"
+   }
+  ],
+  "P2924": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2924",
+     "hash": "50647d95ce015a6512097c04a84eee77d16aba1a",
+     "datavalue": {
+      "value": "4715207",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$FC7E895C-1EBC-4AD8-A8A2-34A254C52037",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "49a4e0ec8121de254d1c48b1bb5b5960d76d2941",
+     "datavalue": {
+      "value": "1818651",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$C8AE680C-51FC-408A-A5F8-F45ECB168096",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "f5d6ec9255c6116740c155e0243f6798b2b9c17b",
+     "datavalue": {
+      "value": "biography/Gaius-Flaminius",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$AE81A430-29E6-4BA9-AD53-2CC303DF169B",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "e2cabc83f911a212007d4661235cbad0b504d6cc",
+     "datavalue": {
+      "value": "12436644g",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$6F0FDCED-AF41-4CA0-9318-C384D94347D9",
+    "rank": "normal"
+   }
+  ],
+  "P6404": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6404",
+     "hash": "6c9ca1f266a7d6b0b3f88db9560464e63c480fbd",
+     "datavalue": {
+      "value": "gaio-flaminio",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$13ADDA31-C7F2-43D6-84A1-7222A5109593",
+    "rank": "normal"
+   }
+  ],
+  "P7704": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7704",
+     "hash": "419e2d1d44a59824aa1e04aad0732728f45b0950",
+     "datavalue": {
+      "value": "agent/base/149173",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$3350155D-85FA-46F2-9BBF-E6D991CD3199",
+    "rank": "normal"
+   }
+  ],
+  "P5063": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5063",
+     "hash": "aa151a0699cc66a5a9bf6ab2d567cae0784a1df8",
+     "datavalue": {
+      "value": "i95115",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$7BF3F23C-D6AD-4865-91D7-5972E5DD428D",
     "rank": "normal"
    }
   ],
@@ -176,15 +562,564 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P6863",
-     "hash": "49e4734c3241e0691764543b4de29816f6867878",
+     "hash": "53300baee6cbbd38e470dff9ebe28450909b6266",
      "datavalue": {
-      "value": "1489",
+      "value": "793",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1540$24556BCD-F331-4D6B-9E4A-73702CAB57B5",
+    "id": "Q1540$7485F69F-5D9D-4A78-BC54-457255280FBC",
+    "rank": "normal"
+   }
+  ],
+  "P9097": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9097",
+     "hash": "1f5320b71bb3b49c114b8d62f024f49b18abb7f4",
+     "datavalue": {
+      "value": "12387549",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$459B8097-C2A9-4162-8493-801A04F6B8C8",
+    "rank": "normal"
+   }
+  ],
+  "P4342": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4342",
+     "hash": "965d194de323cd5d1f038668d96e46cd61458189",
+     "datavalue": {
+      "value": "Gaius_Flaminius",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$029E37AA-15D8-4203-BC1A-792921C77FD7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c1f9f1e3e1d0f0a054275e96e22a59edc16499ba",
+     "datavalue": {
+      "value": {
+       "time": "-0275-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1540$4EF95210-E321-42C3-9CB5-0A4282721D7D",
+    "rank": "normal"
+   }
+  ],
+  "P3222": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3222",
+     "hash": "3167d204c8c95ff8ba324a94d150794f8d337197",
+     "datavalue": {
+      "value": "flaminius",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$68D7186A-2E97-4E66-8C55-D9BB9F858865",
+    "rank": "normal"
+   }
+  ],
+  "P10242": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10242",
+     "hash": "a51e6e7460e044c339237f514b9fa55114e8ac7b",
+     "datavalue": {
+      "value": "02187/eu_f_0763/f0763",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$6BAD6201-6C60-4D28-B944-16AC23A5A19E",
+    "rank": "normal"
+   }
+  ],
+  "P10297": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10297",
+     "hash": "c6f3832a4f0599ceb6e193a0bb65bfd4d52f33e1",
+     "datavalue": {
+      "value": "m02fhnn",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$46D72885-4032-419B-B967-ADF823852C9A",
+    "rank": "normal"
+   }
+  ],
+  "P6385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6385",
+     "hash": "235ab913d583dfecd73a9e6c04aef29187d810b0",
+     "datavalue": {
+      "value": "istoriya/FLAMINI_GA.html",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$7463FB22-BEDA-413C-9D38-A8C150AA230F",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "c829a800ddae4ea4a0bfd0ae16b61403a87c84c9",
+     "datavalue": {
+      "value": "15618",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$2A322A48-AA60-4C0A-8196-0D8C53D48C86",
+    "rank": "normal"
+   }
+  ],
+  "P8313": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8313",
+     "hash": "ea05575958d2a3fd8e4efb861400dc2e3f91567f",
+     "datavalue": {
+      "value": "Gajus_Flaminius",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$A34BB2F4-1782-476B-9134-11826BDF3C94",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "7d1e72ee4f5653ecc1ebdc248a555a68b2ab80c8",
+     "datavalue": {
+      "value": "2454937",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$2EE335F8-AF19-4B6D-A1FA-D51510293E03",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "636c86f668afbc035875fe8bda8fac6f8336cf66",
+     "datavalue": {
+      "value": "728775",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$A2E41A58-4D1F-42F6-B6EA-6A1A53F5CE9E",
+    "rank": "normal"
+   }
+  ],
+  "P7305": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7305",
+     "hash": "6ad7e06d2d8bff963fb685c2a45df1ece9e79199",
+     "datavalue": {
+      "value": "3901411",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$AB337DF8-B397-4ED6-93F6-A4976E140896",
+    "rank": "normal"
+   }
+  ],
+  "P7982": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7982",
+     "hash": "082c08c3deee626c3178ab200b936c7ed5dcfea9",
+     "datavalue": {
+      "value": "19836",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$E9E6C4C4-885E-4FEC-A16D-CEF2BDD74275",
+    "rank": "normal"
+   }
+  ],
+  "P8349": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8349",
+     "hash": "a6abb2c6e610b2dec01ae871baf974c6313bbb67",
+     "datavalue": {
+      "value": "21545",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$A06E3F77-3F5E-4A89-B5FE-5A12BB1342AC",
+    "rank": "normal"
+   }
+  ],
+  "P5019": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5019",
+     "hash": "e6f3771b77b4ae006b77a049d8b7e4545039a0a2",
+     "datavalue": {
+      "value": "flaminius-gaius",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$03769145-D729-4CA8-8EA7-58F9AD2B383F",
+    "rank": "normal"
+   }
+  ],
+  "P7293": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7293",
+     "hash": "bdfb854210dfaeb094d05360e16c8ea0b1311d12",
+     "datavalue": {
+      "value": "9811506858705606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$71AE66B9-3C69-4985-B350-431F5414AF2D",
+    "rank": "normal"
+   }
+  ],
+  "P9164": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9164",
+     "hash": "7b93a43ca3d6faa5688c35d9585987c07612c933",
+     "datavalue": {
+      "value": "21041",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$6DA6E959-E048-4050-821D-088B721944EA",
+    "rank": "normal"
+   }
+  ],
+  "P3348": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3348",
+     "hash": "ca615c1ea5ac5b20edbd4f09e851ea7cb1765013",
+     "datavalue": {
+      "value": "227557",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$D156D9E9-2335-46C2-B4DF-DD4126D8F8E7",
+    "rank": "normal"
+   }
+  ],
+  "P6327": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6327",
+     "hash": "7eb26321bb24f7b1a48e78f74219ad376adab7c8",
+     "datavalue": {
+      "value": "985714",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$1EE0B938-B416-41CF-9470-A1E185CEF69B",
+    "rank": "normal"
+   }
+  ],
+  "P8034": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8034",
+     "hash": "3312b2e0d1421fd46f3eebc246198bcc5f9b5145",
+     "datavalue": {
+      "value": "495/44483",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$F5915381-9C57-41E8-95F5-163772FCC7B3",
+    "rank": "normal"
+   }
+  ],
+  "P9171": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9171",
+     "hash": "74c5ff03b46b69c751cdcf142ac50a371d45a156",
+     "datavalue": {
+      "value": "290680",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$837A02C5-C5BD-45A5-AD8F-7B8D7FD72339",
+    "rank": "normal"
+   }
+  ],
+  "P9106": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9106",
+     "hash": "9d55cd41eb391d67f7747ae47859b3f387157c04",
+     "datavalue": {
+      "value": "2674",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$594D4426-37C1-4C3D-B4FA-7E1A0FE4F744",
+    "rank": "normal"
+   }
+  ],
+  "P12385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12385",
+     "hash": "236bc15689312076a5e122ac022aa52bce572f26",
+     "datavalue": {
+      "value": "gai-flamini",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$C2B9DA44-F86E-4DCD-957D-FCEBB2C3ECFC",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "7029d92d4e7d664ef1cbe03b5eeb51bd8f286b85",
+     "datavalue": {
+      "value": "E39PBJm4Kx6JDW8Vp3xwGhRkDq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$97C8508F-5F8F-49F3-8583-2044DC8CD7BB",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "993f5d33e1333e72ac401572961485ae473f5152",
+     "datavalue": {
+      "value": "118683853",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$A3B4DFAB-F329-41E5-94A4-173C459620BB",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "7c40c1d88c6774c85cc6a614b3ee379a6ffe4185",
+     "datavalue": {
+      "value": "person/374a84cb-9a2e-4991-90e1-d15e0845aed7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$2402F1CC-6E17-45E7-8C42-FDBA0ACAF15C",
+    "rank": "normal"
+   }
+  ],
+  "P7666": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7666",
+     "hash": "9e70df92f9af02f35224202191a50bf7b2306bbf",
+     "datavalue": {
+      "value": "flaminijus",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$B1F4DBB1-3ACC-4B62-8523-08E1335C1FDD",
+    "rank": "normal"
+   }
+  ],
+  "P14536": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14536",
+     "hash": "ae20a096cdc40b3e25d96cbb01328f30d0308583",
+     "datavalue": {
+      "value": "363047",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$3A8FACA6-9F3F-4523-9726-3451665409F5",
+    "rank": "normal"
+   }
+  ],
+  "P11493": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11493",
+     "hash": "4011e5fcda47d565725839ac2f252118bb96e294",
+     "datavalue": {
+      "value": "Q229625",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$97E34EAA-B11F-42E7-9668-26483980211F",
+    "rank": "normal"
+   }
+  ],
+  "P8814": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8814",
+     "hash": "aa19d50fab7f1d0f53004e9cdb0669649377fd5a",
+     "datavalue": {
+      "value": "10992487-n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$0FAD64A1-D470-4733-9AD6-E0FA8599BD3B",
+    "rank": "normal"
+   }
+  ],
+  "P12451": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12451",
+     "hash": "67b5b9e5114265240b82d84ded6179af9d7c36ce",
+     "datavalue": {
+      "value": "151059631",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$C744DF21-C9CC-4E6D-85AA-7B530D688418",
+    "rank": "normal"
+   }
+  ],
+  "P2581": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2581",
+     "hash": "24d83b7fa3bff8bda08b13e9f71369f39e38f83f",
+     "datavalue": {
+      "value": "00035016n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$CB972772-B277-4344-812D-4CD42507B24A",
     "rank": "normal"
    }
   ]

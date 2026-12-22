@@ -2,8 +2,8 @@
  "pageid": 30337,
  "ns": 860,
  "title": "Item:Q1606",
- "lastrevid": 291713,
- "modified": "2026-12-22T08:26:01Z",
+ "lastrevid": 294799,
+ "modified": "2026-12-22T20:48:13Z",
  "type": "item",
  "id": "Q1606",
  "labels": {
@@ -11,69 +11,41 @@
    "language": "en",
    "value": "Theophylact"
   },
-  "ar": {
-   "language": "ar",
-   "value": "فيفولاكت"
-  },
   "be": {
    "language": "be",
-   "value": "Феафілакт"
+   "value": "Тэафілакт I"
   },
   "bg": {
    "language": "bg",
-   "value": "Теофилакт Рангаве"
-  },
-  "bs": {
-   "language": "bs",
-   "value": "Teofilakt"
+   "value": "Теофилакт I от Тускулум"
   },
   "ca": {
    "language": "ca",
-   "value": "Teofilacte"
+   "value": "Teofilacte I"
   },
   "cs": {
    "language": "cs",
-   "value": "Theofýlaktos Rangabe"
+   "value": "Teofylakt I. Tuskulský"
   },
   "de": {
    "language": "de",
-   "value": "Theophylaktos Rhangabe"
+   "value": "Theophylakt I. von Tusculum"
   },
   "el": {
    "language": "el",
-   "value": "Θεοφύλακτος, γιος του Μιχαήλ Α΄"
+   "value": "Θεαφύλακτος Α΄ του Τούσκουλου"
   },
   "es": {
    "language": "es",
-   "value": "Teofilacto (hijo de Miguel I Rangabé)"
-  },
-  "eu": {
-   "language": "eu",
-   "value": "Teofilakto"
+   "value": "Teofilacto I"
   },
   "fr": {
    "language": "fr",
-   "value": "Théophylacte"
-  },
-  "he": {
-   "language": "he",
-   "value": "תאופילקטוס"
+   "value": "Théophylacte Ier de Tusculum"
   },
   "it": {
    "language": "it",
    "value": "Teofilatto"
-  },
-  "ja": {
-   "language": "ja",
-   "value": "テオプヒラクト"
-  },
-  "ko": {
-   "language": "ko",
-   "value": "테오피라크트"
-  },
-  "la": {
-   "language": "la",
-   "value": "Theophylactus"
   },
   "pl": {
    "language": "pl",
@@ -81,39 +53,51 @@
   },
   "pt": {
    "language": "pt",
-   "value": "Teofilacto"
+   "value": "Teofilato I"
   },
   "pt-br": {
    "language": "pt-br",
-   "value": "Teofilacto"
-  },
-  "ro": {
-   "language": "ro",
-   "value": "Theophilaktos (asociat)"
+   "value": "Teofilato I"
   },
   "ru": {
    "language": "ru",
-   "value": "Феофилакт"
-  },
-  "sq": {
-   "language": "sq",
-   "value": "Theophylact"
-  },
-  "sr": {
-   "language": "sr",
-   "value": "Теофилакт (син цара Михајла I)"
+   "value": "Теофилакт I"
   },
   "tr": {
    "language": "tr",
-   "value": "Theofilaktos (I. Mihail'in oğlu)"
+   "value": "Theophylact I"
   },
-  "uk": {
-   "language": "uk",
-   "value": "Феофілакт Рангаве"
+  "gl": {
+   "language": "gl",
+   "value": "Teofilacto"
   },
-  "zh": {
-   "language": "zh",
-   "value": "特奥普希拉克特"
+  "sh": {
+   "language": "sh",
+   "value": "Teofilatto I od Tuscola"
+  },
+  "br": {
+   "language": "br",
+   "value": "Teofilaktos Iañ"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "تئوفیلاکت یکم"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Theophylact I, Count of Tusculum"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Teofilakt I. Tuskulski"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "ثيوفيلاكت الاول"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "थियोफिलैक्ट प्रथम"
   }
  },
  "descriptions": {
@@ -270,136 +254,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "61a2a32e1b53180978746d62ac0355416289975c",
+     "hash": "c605d82aba3d368ff022ee637fda1d541d3d661a",
      "datavalue": {
-      "value": "Q7782336",
+      "value": "Q44975",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "8aa309619025bc6bbcb0129faf5e83efd01aae08",
-       "datavalue": {
-        "value": "Theophylact",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1606$64704C93-4ECE-45C6-85B9-D9DB013B2E07",
-    "rank": "normal"
-   }
-  ],
-  "P569": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "64558956eb742547dc9925cfd5b43c7b9c5e81ac",
-     "datavalue": {
-      "value": {
-       "time": "+0793-01-01T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q1606$86A1C79A-961A-4952-A0E2-C1A4F4C5B236",
-    "rank": "normal"
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "7bff5dbc8b35e0f9e0ca66b25e51dc165f627056",
-     "datavalue": {
-      "value": {
-       "time": "+0792-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q1606$D5299438-7934-443A-B2FB-35D82103E4F8",
-    "rank": "normal"
-   }
-  ],
-  "P570": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P570",
-     "hash": "6395f6d93939fc8d846a7c01707d7ef0b0761201",
-     "datavalue": {
-      "value": {
-       "time": "+0849-01-15T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 11,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q1606$090AFDAC-6BB7-42A8-89C8-83EE072B4A6E",
-    "rank": "normal"
-   }
-  ],
-  "P2950": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2950",
-     "hash": "cddbdadf285dc1f8ec5bafd6e694d4c48d0a53a8",
-     "datavalue": {
-      "value": "theophylacus",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q1606$AFD02F88-4FB5-4CE8-88E1-5F0F7B2FD8E9",
-    "rank": "normal"
-   }
-  ],
-  "P1711": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1711",
-     "hash": "487601f37f52e02196ec0b344916d202c2e45e9f",
-     "datavalue": {
-      "value": "149886",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q1606$FF1AF61F-18CA-431A-B396-534D69E0423A",
+    "id": "Q1606$9100C36F-B4E0-47E9-BB74-B45B063267E1",
     "rank": "normal"
    }
   ],
@@ -408,15 +271,187 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P646",
-     "hash": "95b903564fd6cc4cf422ae453698ff23a20c96fa",
+     "hash": "f55fd1c4324213fa336b02a581d12fc29f8030a3",
      "datavalue": {
-      "value": "/m/0jkzs94",
+      "value": "/m/04tmn_",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1606$4E02400C-FDDE-438A-918B-F10198C4F3AA",
+    "id": "Q1606$ED55CCE7-E5C8-4CB0-BB91-19A65A9E4C59",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "f557b5d80c00f4aba0d137394937d8969c3ad6a8",
+     "datavalue": {
+      "value": "Teofilacto-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$BE146C0A-C945-4354-BEC7-BEB5BAA838F2",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "d013523b14a576a6d4f0a235e1f4cc65793512cd",
+     "datavalue": {
+      "value": "1123881448",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$84A14C53-39D5-4FA1-AC9D-1059C15B8519",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "48076fba584ad1ab0521174bb5dd86f1537ae4a1",
+     "datavalue": {
+      "value": "Theophylact_I,_Count_of_Tusculum_(1)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$D71DE535-9207-46D6-A3C8-FDC6548AFF95",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bab6b8d48bb929d5efa1158b1ca8ea7400f6055a",
+     "datavalue": {
+      "value": {
+       "time": "+0860-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1606$C77CD6F5-61B0-4D2B-B7F5-BAC19C6C7DCD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b892a6b14e40554a5d9e0441792778af576b0238",
+     "datavalue": {
+      "value": {
+       "time": "+0920-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1606$5AAE2839-93ED-409A-8AF8-FBDE5E6914F1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f27d57b7862027fb3b165b5866d38c823a62565a",
+     "datavalue": {
+      "value": {
+       "time": "+0927-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1606$FB2A2871-48C5-4F4C-923E-A4F927AB6493",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "5f42b1050d6b96b2f492c8fa568b8a915b239e72",
+     "datavalue": {
+      "value": "37148570346824310615",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$BB99A975-DF5B-4B51-B641-2A3C234B3335",
+    "rank": "normal"
+   }
+  ],
+  "P6404": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6404",
+     "hash": "bc5d7d7cfc397ac9f982a48cd3ddc00a0e863536",
+     "datavalue": {
+      "value": "teofilatto",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$6FFF987F-1C69-4B17-9C85-1629B19A144D",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "eda597cc4bb3aaa65527998738caae446ca57cc4",
+     "datavalue": {
+      "value": "I00312811",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$C983DEFD-A955-465D-B02A-E55B848E6B87",
     "rank": "normal"
    }
   ],
@@ -425,66 +460,83 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1185",
-     "hash": "baf377b23302a2042245512b5faf899eaf56d7eb",
+     "hash": "b9f6fa685c8fecdabc2e66e77a08f312cbbf7da8",
      "datavalue": {
-      "value": "473420",
+      "value": "447750",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1606$BBB3726D-BFF6-4026-82CD-B98E648356A2",
+    "id": "Q1606$080D1A28-656C-4B42-B4B7-3E2A00A636B2",
     "rank": "normal"
    }
   ],
-  "P13030": [
+  "P1417": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P13030",
-     "hash": "65b727ba33bb02c14f14a4a857d4e809399f125b",
+     "property": "P1417",
+     "hash": "78fa61b55ba762c7e4c9720d35b680c8d0911123",
      "datavalue": {
-      "value": "person/7002",
+      "value": "biography/Theophylactus",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1606$50C89826-C1CC-4BA7-9B48-F535B2F87B59",
+    "id": "Q1606$1CA828B4-84A0-465F-AD9B-83563A9B584A",
     "rank": "normal"
    }
   ],
-  "P2600": [
+  "P6706": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P2600",
-     "hash": "4e8d43ede07da153bf23499b8c8cb43d9f076733",
+     "property": "P6706",
+     "hash": "7810f7d359911f7c5dc9b8334b1beba589b46692",
      "datavalue": {
-      "value": "6000000003645870789",
+      "value": "Teofilatto",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1606$7B9977D4-439A-4347-9BE9-279DC45568F7",
+    "id": "Q1606$3554E24A-DAE1-458C-8A8A-4A35231EBBA2",
     "rank": "normal"
    }
   ],
-  "P2889": [
+  "P7929": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P2889",
-     "hash": "105c806d3bac7ce2d5845502bd0367c3aaaa08e6",
+     "property": "P7929",
+     "hash": "b5b50cfc87582fb194a0b94a6a477424428b5887",
      "datavalue": {
-      "value": "GN29-D9J",
+      "value": "p=teofilatto;n=di tuscolo",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1606$FD830E3A-3034-435C-B54E-DA79D7A75565",
+    "id": "Q1606$DD1D7342-8C91-462D-8404-AD8A490CD8BB",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "9bdb01ac8ea47e497d8956e2027ffeb4ae54dd5e",
+     "datavalue": {
+      "value": "E39PBJmP84KCYBrdgXwpYP7j4q",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$46B825B8-AA5E-431A-819C-E79E991F214F",
     "rank": "normal"
    }
   ]

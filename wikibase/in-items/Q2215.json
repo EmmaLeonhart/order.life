@@ -2,14 +2,22 @@
  "pageid": 30946,
  "ns": 860,
  "title": "Item:Q2215",
- "lastrevid": 291800,
- "modified": "2026-12-22T08:42:35Z",
+ "lastrevid": 294863,
+ "modified": "2026-12-22T21:30:47Z",
  "type": "item",
  "id": "Q2215",
  "labels": {
   "en": {
    "language": "en",
    "value": "Ingemar"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Ingemar Bengtsson"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ингемар Бенгтссон"
   }
  },
  "descriptions": {
@@ -145,32 +153,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "aa8f6ab2f709df7546f920e440acfb05f0b5d5f1",
+     "hash": "d104fc642bd98ba866ca0fe012791470920b1880",
      "datavalue": {
-      "value": "Q131725936",
+      "value": "Q112483999",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "1dae860bc7651a91e2f1f80c199bd0b0c2e1710a",
-       "datavalue": {
-        "value": "Ingemar",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2215$844E17B0-9161-4C7C-879B-168B561197DB",
+    "id": "Q2215$AE4E8F35-0955-44BE-B007-0005E1BE3130",
     "rank": "normal"
    }
   ],
@@ -179,15 +170,80 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1819",
-     "hash": "932a8dd353800cf0fbd16ed186c014d3b3115e0f",
+     "hash": "bc76a23e9b0498d721891709249e86d19e00f2ef",
      "datavalue": {
-      "value": "I00808663",
+      "value": "I00702524",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2215$FE371CA9-630E-491A-ACCB-6D10B6515DFD",
+    "id": "Q2215$F3D48493-4689-45A3-932F-3B50E0BECC92",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "89c1b769d91b1bcc44ea30658394c377b6a951d3",
+     "datavalue": {
+      "value": "Bengtsson-2004",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2215$362B2FC0-4B6B-4590-B4E6-B297C9FAC7E0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c51af7d7985eb4ecf0ab142027afccc5d6965031",
+     "datavalue": {
+      "value": {
+       "time": "+1693-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2215$9E881CC9-1FD3-490A-867F-E5798D877BAC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "575619e14fda8cb3cb3a784d7342c424a46b325b",
+     "datavalue": {
+      "value": {
+       "time": "+1633-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2215$F306C9AA-4D69-405E-BC8C-75874B1752EB",
     "rank": "normal"
    }
   ]

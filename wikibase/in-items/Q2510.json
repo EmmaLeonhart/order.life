@@ -2,46 +2,14 @@
  "pageid": 31241,
  "ns": 860,
  "title": "Item:Q2510",
- "lastrevid": 282434,
- "modified": "2026-12-15T14:20:41Z",
+ "lastrevid": 294901,
+ "modified": "2026-12-22T21:55:35Z",
  "type": "item",
  "id": "Q2510",
  "labels": {
   "en": {
    "language": "en",
    "value": "Usov"
-  },
-  "ast": {
-   "language": "ast",
-   "value": "Mikhail Mikhailovitch Ussov"
-  },
-  "cs": {
-   "language": "cs",
-   "value": "Michail Michajlovič Usov"
-  },
-  "es": {
-   "language": "es",
-   "value": "Mikhail Mikhailovitch Ussov"
-  },
-  "ga": {
-   "language": "ga",
-   "value": "Mikhail Mikhailovitch Ussov"
-  },
-  "nl": {
-   "language": "nl",
-   "value": "Mikhail Mikhailovitch Ussov"
-  },
-  "ru": {
-   "language": "ru",
-   "value": "Усов, Михаил Михайлович"
-  },
-  "sq": {
-   "language": "sq",
-   "value": "Mikhail Mikhailovitch Ussov"
-  },
-  "uk": {
-   "language": "uk",
-   "value": "Усов Михайло Михайлович"
   }
  },
  "descriptions": {
@@ -122,156 +90,6 @@
      "P2868"
     ],
     "id": "Q2510$10A3F1A6-0A03-4032-8E47-79D75EFC4055",
-    "rank": "normal"
-   }
-  ],
-  "P1": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1",
-     "hash": "d36ed0ba829ec685272b13a0da03ad1bc40c3fd6",
-     "datavalue": {
-      "value": "Q4477843",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "31bee84ea2ba3cbf1d0726a64192c67a1f87389b",
-       "datavalue": {
-        "value": "Usov",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2510$FCA648C6-332B-4FC0-B9AF-7E553A1EBAA1",
-    "rank": "normal"
-   }
-  ],
-  "P569": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "d4bfeaa2241bd0bc9a93c4d48a833d09e7a3690f",
-     "datavalue": {
-      "value": {
-       "time": "+1845-01-01T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2510$72238330-DAB2-42F0-B762-8CD26445508B",
-    "rank": "normal"
-   }
-  ],
-  "P570": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P570",
-     "hash": "ec0692d2145421b6a566ef57a7ad5d040dec0172",
-     "datavalue": {
-      "value": {
-       "time": "+1902-01-01T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2510$DF2B4F5C-0553-4642-B7E3-ECEE6598968D",
-    "rank": "normal"
-   }
-  ],
-  "P691": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P691",
-     "hash": "df5fc5cd31ced47591bc09b0d291467e24c7701c",
-     "datavalue": {
-      "value": "js20181010499",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2510$0ECB7DA6-6872-428B-BE0D-3CDEEEE89D33",
-    "rank": "normal"
-   }
-  ],
-  "P214": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P214",
-     "hash": "757f67673c0f61666de4210f5721f0d1c24fa497",
-     "datavalue": {
-      "value": "32154135798415082171",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2510$24F6C1B8-6B88-467E-B151-EDA9835EA489",
-    "rank": "normal"
-   }
-  ],
-  "P2671": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2671",
-     "hash": "570706ef542c0759f17d32d7cb3136a78b481e2c",
-     "datavalue": {
-      "value": "/g/121l5tpt",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2510$C0FBE6CA-9C12-4471-A241-CD8E2CA32FEA",
-    "rank": "normal"
-   }
-  ],
-  "P10033": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P10033",
-     "hash": "8987361ee135ff4387ebc85ff931c9868c238459",
-     "datavalue": {
-      "value": "usov-mikhail-mikhajlovich",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2510$1C917C26-C40A-40B5-BDB5-1B66A865A9F8",
     "rank": "normal"
    }
   ]

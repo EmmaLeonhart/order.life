@@ -2,8 +2,8 @@
  "pageid": 31086,
  "ns": 860,
  "title": "Item:Q2355",
- "lastrevid": 291810,
- "modified": "2026-12-22T08:44:36Z",
+ "lastrevid": 294881,
+ "modified": "2026-12-22T21:42:39Z",
  "type": "item",
  "id": "Q2355",
  "labels": {
@@ -11,69 +11,25 @@
    "language": "en",
    "value": "Pavel Gagarin"
   },
-  "arz": {
-   "language": "arz",
-   "value": "بافل جاجارين"
-  },
   "cs": {
    "language": "cs",
-   "value": "Pavel Pavlovič Gagarin"
+   "value": "Pavel Ivanovič Gagarin"
   },
   "de": {
    "language": "de",
-   "value": "Pawel Pawlowitsch Gagarin"
-  },
-  "es": {
-   "language": "es",
-   "value": "Pavel Gagarin"
-  },
-  "fr": {
-   "language": "fr",
-   "value": "Pavel Pavlovitch Gagarine"
-  },
-  "he": {
-   "language": "he",
-   "value": "פאבל גגארין"
-  },
-  "hu": {
-   "language": "hu",
-   "value": "Pavel Gagarin"
-  },
-  "it": {
-   "language": "it",
-   "value": "Pavel Pavlovič Gagarin"
+   "value": "Pawel Iwanowitsch Gagarin"
   },
   "nl": {
    "language": "nl",
-   "value": "Pavel Gagarin"
-  },
-  "pl": {
-   "language": "pl",
-   "value": "Paweł Gagarin"
+   "value": "Pavel Ivanovich Gagarin"
   },
   "ru": {
    "language": "ru",
-   "value": "Павел Павлович Гагарин"
+   "value": "Павел Иванович Гагарин"
   },
-  "sv": {
-   "language": "sv",
-   "value": "Pavel Pavlovitj Gagarin"
-  },
-  "zh": {
-   "language": "zh",
-   "value": "帕维尔·加加林"
-  },
-  "zh-cn": {
-   "language": "zh-cn",
-   "value": "帕维尔·加加林"
-  },
-  "zh-hans": {
-   "language": "zh-hans",
-   "value": "帕维尔·加加林"
-  },
-  "zh-hant": {
-   "language": "zh-hant",
-   "value": "帕維爾·加加林"
+  "uk": {
+   "language": "uk",
+   "value": "Гагарін Павло Іванович"
   }
  },
  "descriptions": {
@@ -209,49 +165,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "8acc7f262728576329aa72a42f9a733a174419cf",
+     "hash": "b6f329aa94690114686e246ebd282672bdc95282",
      "datavalue": {
-      "value": "Q2464279",
+      "value": "Q104863948",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "e524dc8eb5e2b9ac8d487086e89813f3c9032720",
-       "datavalue": {
-        "value": "Pavel Gagarin",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2355$16FB2571-DDD3-4E8F-B3CE-A6A035107EB2",
-    "rank": "normal"
-   }
-  ],
-  "P214": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P214",
-     "hash": "072b94441d8c434a8b3c625920f4b81d3499bc35",
-     "datavalue": {
-      "value": "74636206",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$0360D785-B046-4534-BFF3-8A1084637E10",
+    "id": "Q2355$80E831A7-7E53-4E25-9C03-BCA2DB135A1C",
     "rank": "normal"
    }
   ],
@@ -260,10 +182,10 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P569",
-     "hash": "0038314c1a0c55e900a2adad7e30ba587741fcee",
+     "hash": "a28020fddebc8c4ded7d47e5850c80399e0b4b66",
      "datavalue": {
       "value": {
-       "time": "+1789-03-15T00:00:00Z",
+       "time": "+1798-01-01T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
@@ -275,7 +197,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2355$754CC17A-C8CB-400E-ADAC-27DAD8DC2D2F",
+    "id": "Q2355$206666E7-144E-4060-85AD-86B6106AAD31",
     "rank": "normal"
    }
   ],
@@ -284,14 +206,14 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P570",
-     "hash": "9e3135301a49ac3ed6bb12769deed886edc6a225",
+     "hash": "342317206d5c84344c4b87b90d56c9654c79a0b5",
      "datavalue": {
       "value": {
-       "time": "+1872-03-04T00:00:00Z",
+       "time": "+1872-00-00T00:00:00Z",
        "timezone": 0,
        "before": 0,
        "after": 0,
-       "precision": 11,
+       "precision": 9,
        "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
       },
       "type": "time"
@@ -299,160 +221,7 @@
      "datatype": "time"
     },
     "type": "statement",
-    "id": "Q2355$62942F7A-4AD9-42D8-985F-E226F780C384",
-    "rank": "normal"
-   }
-  ],
-  "P646": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P646",
-     "hash": "9a47a934b88e63daf6eecbd5e10d3ca47c4e2ecd",
-     "datavalue": {
-      "value": "/m/0g5992n",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$044C0265-C37E-45A7-A1D0-F439B50753EA",
-    "rank": "normal"
-   }
-  ],
-  "P227": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P227",
-     "hash": "0e0e2573ef79073e3b3588c25a070d3d4c437391",
-     "datavalue": {
-      "value": "117671134",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$91DAA88A-C315-4699-9B44-1B2FA1DE38DC",
-    "rank": "normal"
-   }
-  ],
-  "P1871": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1871",
-     "hash": "a84278e1517fc4e15955a8e49523893e18efbed9",
-     "datavalue": {
-      "value": "cnp01090568",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$95E40968-01AB-4B6F-9EE3-8B4E3E7FCF1D",
-    "rank": "normal"
-   }
-  ],
-  "P2924": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2924",
-     "hash": "dd773141223b5841abcabbdb9c9003ce8ded5c4b",
-     "datavalue": {
-      "value": "2338808",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$815B361E-B5DE-4B1D-A8DD-252A004C1258",
-    "rank": "normal"
-   }
-  ],
-  "P7902": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P7902",
-     "hash": "d1dfdccf13fa8ef5cb639f3ca89434b09ee80196",
-     "datavalue": {
-      "value": "117671134",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$A784955F-9668-4F4E-8133-2DDCE55040C7",
-    "rank": "normal"
-   }
-  ],
-  "P1207": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1207",
-     "hash": "8f1e6fc6a7a624d4e4c33f18af0faa3196d9ce73",
-     "datavalue": {
-      "value": "n2007106052",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$B01305E4-B46C-4702-93E5-72E49C2FCEA3",
-    "rank": "normal"
-   }
-  ],
-  "P8643": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8643",
-     "hash": "65ea440e844a45fd7a0d37034e28f4d840c3a922",
-     "datavalue": {
-      "value": "Gagarin_P_P",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$88188D71-26A6-4F05-9394-A7CDE8AF025C",
-    "rank": "normal"
-   }
-  ],
-  "P3368": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P3368",
-     "hash": "e1a432185d8f0624fedd49a755c30b4e23ba20f7",
-     "datavalue": {
-      "value": "2180962",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$853E18B9-E94C-455F-B08A-E750DAD61EB3",
-    "rank": "normal"
-   }
-  ],
-  "P2949": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2949",
-     "hash": "232b9748e03a0715e99139bbf2aaecd42a087548",
-     "datavalue": {
-      "value": "Gagarin-4",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$EFC7E1A8-7760-40C5-B545-F9201BB9A630",
+    "id": "Q2355$C09FFD00-2C5E-424A-BFE3-ADF616043F4A",
     "rank": "normal"
    }
   ],
@@ -461,83 +230,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1185",
-     "hash": "93e80078c3619738ac6ac7327663bc1a2ca78c57",
+     "hash": "3c44df720c7e033efc54448dbb1bfcd58e0f867c",
      "datavalue": {
-      "value": "231410",
+      "value": "307209",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q2355$8374332E-574F-4A06-985C-75AC95B949C6",
-    "rank": "normal"
-   }
-  ],
-  "P9964": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P9964",
-     "hash": "83ec190cdc42c6981473476a5ece7cb96e7c32df",
-     "datavalue": {
-      "value": "117671134",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$14C5C25E-1721-4029-BA6E-DDDCBCEC21F3",
-    "rank": "normal"
-   }
-  ],
-  "P7929": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P7929",
-     "hash": "f70b7ba2c95e5a1a6978508b29c48630be40df67",
-     "datavalue": {
-      "value": "p=pavel pavlovitch;n=gagarine",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$6FD6079A-0937-49A7-A5B6-F64058016455",
-    "rank": "normal"
-   }
-  ],
-  "P1819": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1819",
-     "hash": "e6f408d8ea9e1ddda7d553b096f9fe845a0ada48",
-     "datavalue": {
-      "value": "I00540230",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$1C8DB6E3-E24A-4AE5-BA1C-2927AC8BF664",
-    "rank": "normal"
-   }
-  ],
-  "P8669": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P8669",
-     "hash": "9af21ed165ed2c1ea55b6131033e528f81a77d20",
-     "datavalue": {
-      "value": "gagarin-pavol-pavlovic",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2355$04CE267B-7ED6-4A63-9E5D-376203578D38",
+    "id": "Q2355$EB6A2885-3060-484E-8EA9-E8B774E8C17A",
     "rank": "normal"
    }
   ]

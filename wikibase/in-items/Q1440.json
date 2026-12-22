@@ -2,8 +2,8 @@
  "pageid": 30171,
  "ns": 860,
  "title": "Item:Q1440",
- "lastrevid": 281426,
- "modified": "2026-12-15T13:03:07Z",
+ "lastrevid": 294780,
+ "modified": "2026-12-22T20:34:33Z",
  "type": "item",
  "id": "Q1440",
  "labels": {
@@ -13,15 +13,11 @@
   },
   "be": {
    "language": "be",
-   "value": "Аміціс"
+   "value": "Амітыс Мідыйская"
   },
   "ca": {
    "language": "ca",
-   "value": "Amitis"
-  },
-  "el": {
-   "language": "el",
-   "value": "Άμυτις"
+   "value": "Amitis de Mèdia"
   },
   "es": {
    "language": "es",
@@ -29,63 +25,107 @@
   },
   "fa": {
    "language": "fa",
-   "value": "امیتیس (دختر خشایارشا)"
+   "value": "امیتیس"
   },
   "fr": {
    "language": "fr",
-   "value": "Amytis"
-  },
-  "ga": {
-   "language": "ga",
-   "value": "Amytis"
+   "value": "Amytis de Médie"
   },
   "hy": {
    "language": "hy",
-   "value": "Ամիթիս"
+   "value": "Ամիտիս"
   },
   "id": {
    "language": "id",
-   "value": "Amytis"
+   "value": "Amitis dari Media"
   },
   "ig": {
    "language": "ig",
-   "value": "Amytis (nwa nwanyị nke Xerxes nke Mbụ)"
+   "value": "Amytis nke mgbasa ozi"
   },
   "ja": {
    "language": "ja",
-   "value": "アミティス"
-  },
-  "nl": {
-   "language": "nl",
-   "value": "Amytis"
-  },
-  "pl": {
-   "language": "pl",
-   "value": "Amytis"
+   "value": "アミュティス (メディア)"
   },
   "pt": {
    "language": "pt",
-   "value": "Amitis"
+   "value": "Amitis da Média"
   },
   "pt-br": {
    "language": "pt-br",
-   "value": "Amitis"
+   "value": "Amitis da Média"
   },
   "ru": {
    "language": "ru",
-   "value": "Амитис"
-  },
-  "sq": {
-   "language": "sq",
-   "value": "Amytis"
-  },
-  "tl": {
-   "language": "tl",
-   "value": "Amytis"
+   "value": "Амитис Мидийская"
   },
   "uk": {
    "language": "uk",
-   "value": "Амітіс"
+   "value": "Амітіс Мідійська"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Амитис от Мидия"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "ამიტა"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Amitis od Medije"
+  },
+  "hr": {
+   "language": "hr",
+   "value": "Amitis od Medije"
+  },
+  "az": {
+   "language": "az",
+   "value": "Amitis"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Amytis din Media"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "هماتة"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Амитис од Медије"
+  },
+  "da": {
+   "language": "da",
+   "value": "Amytis af Media"
+  },
+  "it": {
+   "language": "it",
+   "value": "Amytis"
+  },
+  "ku": {
+   "language": "ku",
+   "value": "Emitis"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Amytis av Medien"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "阿米蒂斯 (巴比伦)"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Amytis av Media"
+  },
+  "ckb": {
+   "language": "ckb",
+   "value": "ئەمیدیا"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Amitis"
   }
  },
  "descriptions": {
@@ -174,32 +214,15 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1",
-     "hash": "fbca32284f6c32141903f8272448d941dfdedf13",
+     "hash": "7e7cdcc89add8056af2c9c25502afeba195efc5e",
      "datavalue": {
-      "value": "Q3306534",
+      "value": "Q1574056",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "5dda4a6e0f2c24175ab104b9318699e87868d2de",
-       "datavalue": {
-        "value": "Amytis",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q1440$BB159B4E-EC8E-4FD3-A193-80669BB48EE6",
+    "id": "Q1440$B1011A96-12A3-4D17-89FD-A430F06A45BA",
     "rank": "normal"
    }
   ],
@@ -208,15 +231,39 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P646",
-     "hash": "d80699ff93b692b6b8d2946a5448965e55ea3665",
+     "hash": "16266ae548f4479986e82b9858e994b9dd37ce41",
      "datavalue": {
-      "value": "/m/02q6z1l",
+      "value": "/m/02w3w5d",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1440$F177BB91-97A8-456C-A2CB-3F06D95D8663",
+    "id": "Q1440$D445C289-F669-4E6E-852D-51C71C52435F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "63b416c106e2a5ee7966129e120503be71fde634",
+     "datavalue": {
+      "value": {
+       "time": "-0630-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1440$46A5D4F2-2DDB-4AA9-BB2E-FC6C93F664A1",
     "rank": "normal"
    }
   ],
@@ -225,15 +272,90 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P1819",
-     "hash": "8b3a58262c97a4334ac2ab079dad0febdc300e80",
+     "hash": "b5b83b0447233c7c30d38c0b04544c4be1bacb77",
      "datavalue": {
-      "value": "I00738575",
+      "value": "I00738294",
       "type": "string"
      },
      "datatype": "external-id"
     },
     "type": "statement",
-    "id": "Q1440$FB93F9C5-F16C-4C80-89A3-123DF6E0D040",
+    "id": "Q1440$D51D9DAB-54CF-45BA-9296-37BADC28EA1D",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "551397c2fcfce9ba280e1605301b255415dbb73c",
+     "datavalue": {
+      "value": "6000000006090671495",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1440$4FCD3B14-1990-4B5A-8D78-E6CF09EDFB7F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b7926812077e0efb6abc6331bc2a7e8609f3d96e",
+     "datavalue": {
+      "value": {
+       "time": "-0565-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1440$042EB703-E20A-45AC-BF81-D609AED42743",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "3fbc40d71db013e37aeee899d3cbe7d8150dc73d",
+     "datavalue": {
+      "value": "61201030",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1440$3565A57F-904A-4E14-82EF-0EE1C0CCEE02",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "9ac522476a1a3b94421c3624fa870d7ac020833c",
+     "datavalue": {
+      "value": "no2001076812",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1440$6AC9193A-A2A4-4B83-871A-B12B5C341B01",
     "rank": "normal"
    }
   ]

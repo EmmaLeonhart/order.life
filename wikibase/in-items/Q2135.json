@@ -2,66 +2,14 @@
  "pageid": 30866,
  "ns": 860,
  "title": "Item:Q2135",
- "lastrevid": 291789,
- "modified": "2026-12-22T08:40:28Z",
+ "lastrevid": 294856,
+ "modified": "2026-12-22T21:26:00Z",
  "type": "item",
  "id": "Q2135",
  "labels": {
   "en": {
    "language": "en",
    "value": "Kerstin"
-  },
-  "ca": {
-   "language": "ca",
-   "value": "Kerstin, esposa de Måns Andersson"
-  },
-  "da": {
-   "language": "da",
-   "value": "Kerstin, hustru til Måns Andersson"
-  },
-  "de": {
-   "language": "de",
-   "value": "Kerstin, Ehefrau von Måns Andersson"
-  },
-  "es": {
-   "language": "es",
-   "value": "Kerstin, esposa de Måns Andersson"
-  },
-  "fr": {
-   "language": "fr",
-   "value": "Kerstin, épouse de Måns Andersson"
-  },
-  "it": {
-   "language": "it",
-   "value": "Kerstin, moglie di Måns Andersson"
-  },
-  "ja": {
-   "language": "ja",
-   "value": "モンス・アンデションの妻カースティン"
-  },
-  "ko": {
-   "language": "ko",
-   "value": "케르스틴"
-  },
-  "nb": {
-   "language": "nb",
-   "value": "Kerstin, hustru til Måns Andersson"
-  },
-  "nl": {
-   "language": "nl",
-   "value": "Kerstin, echtgenote van Måns Andersson"
-  },
-  "pt": {
-   "language": "pt",
-   "value": "Kerstin, esposa de Måns Andersson"
-  },
-  "sv": {
-   "language": "sv",
-   "value": "Kerstin, maka till Måns Andersson"
-  },
-  "zh": {
-   "language": "zh",
-   "value": "蒙斯·安德松之妻凯尔斯廷"
   }
  },
  "descriptions": {
@@ -189,105 +137,6 @@
      "P2868"
     ],
     "id": "Q2135$48D5E0FA-6E30-4254-BFF0-08BB2762561C",
-    "rank": "normal"
-   }
-  ],
-  "P1": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P1",
-     "hash": "2613aebfd410013aa307344088e092760d242ba7",
-     "datavalue": {
-      "value": "Q141551403",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "qualifiers": {
-     "P1810": [
-      {
-       "snaktype": "value",
-       "property": "P1810",
-       "hash": "7ba13b3504c0c33dbda54a8fd79b5150eb246717",
-       "datavalue": {
-        "value": "Kerstin",
-        "type": "string"
-       },
-       "datatype": "string"
-      }
-     ]
-    },
-    "qualifiers-order": [
-     "P1810"
-    ],
-    "id": "Q2135$D92B1C4D-0E55-442B-A806-190FF2B69C9F",
-    "rank": "normal"
-   }
-  ],
-  "P2600": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P2600",
-     "hash": "de42dc1b4103f070efce919a3e428c29cd4602cf",
-     "datavalue": {
-      "value": "6000000012959018657",
-      "type": "string"
-     },
-     "datatype": "external-id"
-    },
-    "type": "statement",
-    "id": "Q2135$30F144A4-97BE-435A-8DB2-87EF01D62F98",
-    "rank": "normal"
-   }
-  ],
-  "P569": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P569",
-     "hash": "e50cc91ad758401fff7dd8dd340719fccb962a9c",
-     "datavalue": {
-      "value": {
-       "time": "+1580-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2135$A78B195A-85AA-4B98-8BD7-FEB2D9B7FFDE",
-    "rank": "normal"
-   }
-  ],
-  "P570": [
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P570",
-     "hash": "08b35982aeedbae0821a47bb326517857f20ad1d",
-     "datavalue": {
-      "value": {
-       "time": "+1663-00-00T00:00:00Z",
-       "timezone": 0,
-       "before": 0,
-       "after": 0,
-       "precision": 9,
-       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-      },
-      "type": "time"
-     },
-     "datatype": "time"
-    },
-    "type": "statement",
-    "id": "Q2135$43E73E82-7E6F-4065-89B1-30ABA844831A",
     "rank": "normal"
    }
   ]
