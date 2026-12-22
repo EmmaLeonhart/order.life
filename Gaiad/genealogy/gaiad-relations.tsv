@@ -62,15 +62,15 @@ chapter	line	a	relation	b	words
 12	111	93|Romas	line	64|Nemla	Nemla recites the line of Viros, each name following the last
 12	66	63|Nolah	descendant	24|Bios	From Hesper's land came Bios ... And now Nolah, who bears the line ahead
 12	111	64|Nemla	descendant	25|Viros	My heritage runs deep ... Through Viros' blood, our line was fierce and strong ... Till now Nemla carries the line secure
-13	3	61|Sol	parent	94|Mercury	In Sol's embrace, her daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
-13	3	61|Sol	parent	95|Venus	In Sol's embrace, her daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
-13	3	61|Sol	parent	96|Earth	In Sol's embrace, her daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
-13	3	61|Sol	parent	97|Mars	In Sol's embrace, her daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
-13	3	61|Sol	parent	98|Ceres	In Sol's embrace, her daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
-13	33	61|Sol	parent	101|Jupiter	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
-13	33	61|Sol	parent	102|Saturn	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
-13	33	61|Sol	parent	103|Uranus	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
-13	33	61|Sol	parent	104|Neptune	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
+13	3	61|Amaterasu	parent	94|Mercury	Amaterasu's daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
+13	3	61|Amaterasu	parent	95|Venus	Amaterasu's daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
+13	3	61|Amaterasu	parent	90931|Tsuchi	Amaterasu's daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too ... Then Earth, fair Tsuchi
+13	3	61|Amaterasu	parent	97|Mars	Amaterasu's daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
+13	3	61|Amaterasu	parent	98|Ceres	Amaterasu's daughters came to be ... Mercury, Venus, Earth, and Mars ... With Ceres too
+13	33	61|Amaterasu	parent	101|Jupiter	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
+13	33	61|Amaterasu	parent	102|Saturn	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
+13	33	61|Amaterasu	parent	103|Uranus	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
+13	33	61|Amaterasu	parent	104|Neptune	The giants vast, gaseous daughters four, / Jupiter, Saturn, Uranus, Neptune
 13	50	102|Saturn	parent	108|Enceladus	In Saturn's grasp, her moons of ice reside, / Enceladus and Titan ... A frozen kin around their mother glide
 13	50	102|Saturn	parent	109|Titan	In Saturn's grasp, her moons of ice reside, / Enceladus and Titan ... A frozen kin around their mother glide
 14	70	109|Titan	parent	126|Kraken	Five sisters grand ... Daughters of Titan, born of fates' advance (Kraken, Ligeia, Punga, Jingpo, Ontario)
@@ -81,14 +81,15 @@ chapter	line	a	relation	b	words
 15	49	206|Luca	descendant	24|Bios	Daughters of Bios thrived ... a daughter stood, / Named Luca ... The legacy of Bios on the land
 16	3	206|Luca	parent	208|Arka	From Luca's lineage, two daughters sprang, / Arka and Bacta (Luna: 'My child, your daughters shall divide the Earth')
 16	3	206|Luca	parent	209|Bacta	From Luca's lineage, two daughters sprang, / Arka and Bacta (Luna: 'My child, your daughters shall divide the Earth')
-16	63	208|Arka	parent	221|Dipana	From Arka sprang a lineage of might: / Dipana, Yuri, Proteus arose (ch 17 makes Proteus Hydra's child)
-16	63	208|Arka	parent	222|Yuri	From Arka sprang a lineage of might: / Dipana, Yuri, Proteus arose (ch 17 makes Proteus Hydra's child)
-16	63	208|Arka	parent	223|Proteus	From Arka sprang a lineage of might: / Dipana, Yuri, Proteus arose (ch 17 makes Proteus Hydra's child)
+16	63	208|Arka	parent	221|Dipana	From Arka sprang a lineage of might: / Dipana, Yuri, Prometheus rose
+16	63	208|Arka	parent	222|Yuri	From Arka sprang a lineage of might: / Dipana, Yuri, Prometheus rose
+16	63	208|Arka	parent	90923|Prometheus	From Arka sprang a lineage of might: / Dipana, Yuri, Prometheus rose
 16	70	222|Yuri	kin	226|Methana	And Yuri Archaea, leading her band— / Methana, Halo, Pyra at her side
 16	70	222|Yuri	kin	227|Halo	And Yuri Archaea, leading her band— / Methana, Halo, Pyra at her side
 16	70	222|Yuri	kin	228|Pyra	And Yuri Archaea, leading her band— / Methana, Halo, Pyra at her side
 16	73	226|Methana	partner	229|Methanius	Methana, wife to Methanius fair
-16	83	233|Asgarda	descendant	223|Proteus	While Proteus' offspring spread unconfined. / Among them all, Asgarda held the throne
+16	84	90923|Prometheus	parent	233|Asgarda	Two children bore Prometheus, the old: / Asgarda, and Thermeus of the heat
+16	84	90923|Prometheus	parent	90930|Thermeus	Two children bore Prometheus, the old: / Asgarda, and Thermeus of the heat
 16	84	233|Asgarda	parent	234|Heimdalla	And from her sprang a million daughters strong: / Heimdalla, Odina, Thora ... Lokia and Hela
 16	84	233|Asgarda	parent	235|Odina	And from her sprang a million daughters strong: / Heimdalla, Odina, Thora ... Lokia and Hela
 16	84	233|Asgarda	parent	236|Thora	And from her sprang a million daughters strong: / Heimdalla, Odina, Thora ... Lokia and Hela
@@ -124,20 +125,24 @@ chapter	line	a	relation	b	words
 17	69	258|Fermus	parent	267|Conan	Fermus ... Had two dear daughters: Firmicutie mild ... And Conan
 18	29	261|Prasina	parent	262|Saya	Prasina, green ... From her did Saya, Chloroflexi yield
 18	29	261|Prasina	parent	268|Chloroflexi	From her did Saya, Chloroflexi yield (ch 17 tags her 263|Chloroflexa)
-19	8	280|Starvos	descendant	81|Mehuthen	From Mehuthen's line came Starvos the keen
-19	9	280|Starvos	parent	281|Navros	Who bore his son bright Navros in the night
-19	10	281|Navros	parent	282|Gravros	Then Navros fathered Gravros, strong and lean
-19	13	282|Gravros	partner	234|Heimdalla	Now Gravros wed fair Heimdalla the true
-19	16	282|Gravros	parent	283|Poxus	Their union blessed ... With Poxus born to take the viral helm
-19	16	234|Heimdalla	parent	283|Poxus	Their union blessed ... With Poxus born to take the viral helm
-19	23	282|Gravros	partner	284|Mardöll	So Gravros took another bride to wife, / Sweet Mardöll
-19	28	282|Gravros	parent	285|Proto-One	From this great match came Proto-One the first
-19	28	284|Mardöll	parent	285|Proto-One	From this great match came Proto-One the first
-19	33	285|Proto-One	partner	286|Cellina	Proto-One then wedded Cellina fair
-19	35	285|Proto-One	parent	285|Proto-Two	Their son was Proto-Two beyond compare (Proto-One and Proto-Two share tag 285)
-19	35	286|Cellina	parent	285|Proto-Two	Their son was Proto-Two beyond compare (Proto-One and Proto-Two share tag 285)
-19	38	285|Proto-Two	partner	287|Nuclella	Proto-Two in turn found his destined mate, / In fair Nuclella
-19	44	285|Proto-Two	parent	288|Euka	And from their union ... Came Euka ... His father's virus ... his mother's cell
+19	8	64|Nemla	parent	90925|Gaius Virus	From Nemla's line, the Virosol, there came / Bold Gaius Virus, born of Gaia's earth
+19	9	100|Gaia	parent	90925|Gaius Virus	Bold Gaius Virus, born of Gaia's earth
+19	10	90925|Gaius Virus	parent	90926|Variðnos	His son was Variðnos, of double frame
+19	11	90926|Variðnos	parent	90927|Bamphor	Then Bamphor (the next in the line; 'then came')
+19	11	90927|Bamphor	parent	90928|Nucleocytos	Then Bamphor gave Nucleocytos birth
+19	13	90928|Nucleocytos	parent	283|Poxus	Nucleocytos fathered Poxus, bold
+19	14	283|Poxus	partner	234|Heimdalla	Who wed Heimdalla, watchful, fair and true, / Called Mardöll too
+19	18	283|Poxus	parent	285|Feca	And from their love two gifted children grew. / First Feca came ... Then fair Cellina, his own sister
+19	18	234|Heimdalla	parent	285|Feca	And from their love two gifted children grew. / First Feca came
+19	20	283|Poxus	parent	286|Cellina	Then fair Cellina, his own sister, grew
+19	20	234|Heimdalla	parent	286|Cellina	Then fair Cellina, his own sister, grew
+19	23	285|Feca	partner	286|Cellina	Then Feca wed Cellina, sister, bride
+19	24	285|Feca	parent	90929|Leca	Their son was Leca ... Their daughter fair Nuclella
+19	24	286|Cellina	parent	90929|Leca	Their son was Leca ... Their daughter fair Nuclella
+19	25	285|Feca	parent	287|Nuclella	Their daughter fair Nuclella at his side
+19	25	286|Cellina	parent	287|Nuclella	Their daughter fair Nuclella at his side
+19	28	90929|Leca	partner	287|Nuclella	So Leca wed Nuclella, as was fate, / His sister
+19	44	90929|Leca	parent	288|Euka	And from their union ... Came Euka ... His father's virus ... his mother's cell
 19	44	287|Nuclella	parent	288|Euka	And from their union ... Came Euka ... His father's virus ... his mother's cell
 19	60	289|Eve	sibling	290|Lilith	Two sisters ... Fair Eve and Lilith, from one mother showed
 19	63	289|Eve	kin	223|Proteus	Daughters of the proteobacter line (Eve and Lilith; no tag on the line)
@@ -162,9 +167,9 @@ chapter	line	a	relation	b	words
 20	43	288|Euka	parent	308|Seth	For Seth, his son ... Seth son of Euka
 20	43	308|Seth	partner	309|Azura	Seth son of Euka wed Azura fair, / His sister-bride
 20	44	308|Seth	sibling	309|Azura	His sister-bride
-20	48	308|Seth	line	310|Resan	Through Seth came Resan, master of the scroll
+20	48	308|Seth	parent	310|Resan	Through Seth came Resan, master of the scroll
 20	50	310|Resan	parent	311|Theron	Then Resan's son was Theron
-20	53	311|Theron	line	312|Protea	From Theron came fair Protea the bright
+20	53	311|Theron	parent	312|Protea	From Theron came fair Protea the bright
 20	54	312|Protea	parent	313|Chronos	Who bore twin sons ... Bold Chronos ... And Bios-Neos (tagged 24|Bios + 314|Neos)
 20	54	312|Protea	parent	314|Bios-Neos	Who bore twin sons ... Bold Chronos ... And Bios-Neos (tagged 24|Bios + 314|Neos)
 20	58	313|Chronos	partner	315|Cylla	Now Chronos wed his sister Cylla sweet
@@ -298,11 +303,12 @@ chapter	line	a	relation	b	words
 24	43	402|Corona	parent	404|Diana the Augmented	From fair Corona's happy marriage came / Diana the Augmented
 24	43	403|Silicarius	parent	404|Diana the Augmented	From fair Corona's happy marriage came / Diana the Augmented
 24	45	401|Mebarasi	kin	405|Loricus the Strong	While Mebarasi claimed his share of fame / Through Loricus the Strong's enduring might
-24	48	351|Diana	partner	406|Loricus	Now Diana wed Loricus the true (from the stanza before, likely Diana the Augmented 404 and Loricus the Strong 405; tagged 351 and 406)
-24	53	404|Diana the Augmented	parent	407|Sibhozo	Their first two children ... Were Sibhozo and Embili the fair (line 48 retagged 2026-12-03: Diana the Augmented and Loricus the Strong of lines 44-46; Q220 Diana and Q417 Loricus are others)
-24	53	405|Loricus the Strong	parent	407|Sibhozo	Their first two children ... Were Sibhozo and Embili the fair (line 48 retagged 2026-12-03: Diana the Augmented and Loricus the Strong of lines 44-46; Q220 Diana and Q417 Loricus are others)
-24	53	404|Diana the Augmented	parent	408|Embili	Their first two children ... Were Sibhozo and Embili the fair (line 48 retagged 2026-12-03: Diana the Augmented and Loricus the Strong of lines 44-46; Q220 Diana and Q417 Loricus are others)
-24	53	405|Loricus the Strong	parent	408|Embili	Their first two children ... Were Sibhozo and Embili the fair (line 48 retagged 2026-12-03: Diana the Augmented and Loricus the Strong of lines 44-46; Q220 Diana and Q417 Loricus are others)
+24	48	404|Diana the Augmented	partner	405|Loricus the Strong	Now Diana wed Loricus the true ... And from that branch no further branch has grown (no children)
+24	53	90938|Metaz	partner	90939|Metaza	But Metaz and Metaza, bound as one, / Bore Sibhozo and Embili the fair (rewritten 2026-12-22 to the tree, as Emma said 2026-12-21)
+24	53	90938|Metaz	parent	407|Sibhozo	But Metaz and Metaza, bound as one, / Bore Sibhozo and Embili the fair (rewritten 2026-12-22 to the tree, as Emma said 2026-12-21)
+24	53	90938|Metaz	parent	408|Embili	But Metaz and Metaza, bound as one, / Bore Sibhozo and Embili the fair (rewritten 2026-12-22 to the tree, as Emma said 2026-12-21)
+24	53	90939|Metaza	parent	407|Sibhozo	But Metaz and Metaza, bound as one, / Bore Sibhozo and Embili the fair (rewritten 2026-12-22 to the tree, as Emma said 2026-12-21)
+24	53	90939|Metaza	parent	408|Embili	But Metaz and Metaza, bound as one, / Bore Sibhozo and Embili the fair (rewritten 2026-12-22 to the tree, as Emma said 2026-12-21)
 24	58	407|Sibhozo	parent	411|Trios	From Sibhozo, Embili, in their turn, / Came Trios and bold Tetra
 24	58	408|Embili	parent	411|Trios	From Sibhozo, Embili, in their turn, / Came Trios and bold Tetra
 24	58	407|Sibhozo	parent	412|Tetra	From Sibhozo, Embili, in their turn, / Came Trios and bold Tetra
@@ -346,7 +352,7 @@ chapter	line	a	relation	b	words
 27	153	483|Enki	parent	515|Xiangus	From Enki there came two sons ... Paraxus ... And Xiangus
 27	163	516|Daihua	descendant	515|Xiangus	From Xiangus there came, and in his line, / Fair Daihua
 27	167	517|Dinomischus	descendant	516|Daihua	And from Daihua's noble race there came / Dinomischus
-27	173	517|Dinomischus	line	518|Siphus	And from this ancient lord came Siphus (the lord: Dinomischus, the stanza before)
+27	173	517|Dinomischus	parent	518|Siphus	And from this ancient lord came Siphus (the lord: Dinomischus, the stanza before)
 28	53	514|Paraxus	parent	530|Bilateron	And from Paraxus came three sons: ... Bilateron ... Cnider ... Placus
 28	53	514|Paraxus	parent	531|Cnider	And from Paraxus came three sons: ... Bilateron ... Cnider ... Placus
 28	53	514|Paraxus	parent	532|Placus	And from Paraxus came three sons: ... Bilateron ... Cnider ... Placus
@@ -434,17 +440,18 @@ chapter	line	a	relation	b	words
 35	50	691|Brachios	descendant	619|Spiralius	Among Spiralius' own noble line ... The sons of Brachios
 35	73	693|Onychodictyon	descendant	647|Lobopus	And out of Lobopus there came a son, / And this son, in his turn, would bear two more: / Onychodictyon ... Tactopus (the son between is not named)
 35	73	694|Tactopus	descendant	647|Lobopus	And out of Lobopus there came a son, / And this son, in his turn, would bear two more: / Onychodictyon ... Tactopus (the son between is not named)
+35	73	695|Xenu	descendant	647|Lobopus	And out of Lobopus there came a son, / And this son, in his turn, would bear two more: ... Tactopus ... And Xenu (Tactopus's brother; the son between is not named)
 35	83	694|Tactopus	parent	697|Ferox	Tactopus bore twin sons of strength and might, / And Ferox ... Ferreus
 35	83	694|Tactopus	parent	696|Ferreus	Tactopus bore twin sons of strength and might, / And Ferox ... Ferreus
 35	94	695|Xenu	parent	700|Gracilis	But Gracilis, who was his noble son (his: Xenu)
 35	104	700|Gracilis	parent	704|Paucipodes	From Gracilis there came four sons ... Paucipodes ... Microdictyon ... Therion Velvetclaw ... Xenianus
 35	104	700|Gracilis	parent	705|Microdictyon	From Gracilis there came four sons ... Paucipodes ... Microdictyon ... Therion Velvetclaw ... Xenianus
-35	104	700|Gracilis	parent	458|Therion Velvetclaw	From Gracilis there came four sons ... Paucipodes ... Microdictyon ... Therion Velvetclaw ... Xenianus
+35	104	700|Gracilis	parent	90940|Therion Velvetclaw	From Gracilis there came four sons ... Paucipodes ... Microdictyon ... Therion Velvetclaw ... Xenianus
 35	104	700|Gracilis	parent	706|Xenianus	From Gracilis there came four sons ... Paucipodes ... Microdictyon ... Therion Velvetclaw ... Xenianus
 35	113	706|Xenianus	parent	707|Xenusia	Xenianus then bore twin daughters, maids, / And Diania ... Xenusia
 35	113	706|Xenianus	parent	708|Diania	Xenianus then bore twin daughters, maids, / And Diania ... Xenusia
-35	118	458|Therion Velvetclaw	parent	711|Hallucigena	Therion Velvetclaw in time begot, / And Hallucigena ... Cardios
-35	118	458|Therion Velvetclaw	parent	710|Cardios	Therion Velvetclaw in time begot, / And Hallucigena ... Cardios
+35	118	90940|Therion Velvetclaw	parent	711|Hallucigena	Therion Velvetclaw in time begot, / And Hallucigena ... Cardios
+35	118	90940|Therion Velvetclaw	parent	710|Cardios	Therion Velvetclaw in time begot, / And Hallucigena ... Cardios
 35	123	711|Hallucigena	parent	712|Sparsa	And from Hallucigena then there came / Four children ... Sparsa ... Hongmen ... Fortis ... Annika
 35	123	711|Hallucigena	parent	714|Hongmen	And from Hallucigena then there came / Four children ... Sparsa ... Hongmen ... Fortis ... Annika
 35	123	711|Hallucigena	parent	713|Fortis	And from Hallucigena then there came / Four children ... Sparsa ... Hongmen ... Fortis ... Annika
@@ -1460,7 +1467,7 @@ chapter	line	a	relation	b	words
 261	70	2|Emma Leonhart	descendant	3809|Bures	The writer of this scripture, by the side / Her mother's, comes from Bures (the writer is not tagged here; 2|Emma Leonhart is the wiki item for her)
 261	79	3812|Gustav Vasa	kin	3798|Gustav Eriksson	Gustav Eriksson, Vasa ... Gustav Vasa died in sixty (the same man, two tags)
 263	3	3823|Akbar	descendant	3189|Babur	Akbar, son / Of Babur's line
-265	24	3263|Toyotomi Hideyoshi	parent	3860|Hideyori	Young Hideyori on his father's throne (his father: the Monkey, Hideyoshi, also tagged 3846)
+265	19	3263|Toyotomi Hideyoshi	parent	3860|Hideyori	Young Hideyori on his father's throne (his father: the Monkey, Hideyoshi, also tagged 3846)
 266	60	3866|Iemitsu	descendant	3859|Ieyasu	His grandson, Iemitsu
 268	4	3808|Johannes Bureus	descendant	3807|Bure	Johannes Bureus, of the old Bure line
 270	4	3897|Gustav Adolf	descendant	3812|Gustav Vasa	Gustav Adolf, heir / Of Gustav Vasa (also tagged 3883 Gustavus Adolphus in ch 268)
@@ -1514,6 +1521,8 @@ chapter	line	a	relation	b	words
 347	187	4617|Kim Jong-il	parent	4646|Kim Jong-un	Kim Jong-il, and his young son took it all (the son is named Kim Jong-un in ch 349)
 356	50	4715|Naruhito	sibling	4716|Fumihito	His brother said, the rite, / Fumihito
 356	72	4715|Naruhito	descendant	2708|Jimmu	The line / This book's register follows, from the first / Of the old tellings, Jimmu ... To Naruhito
+
+14	329	90924|Theia	partner	90931|Tsuchi	Great Theia, like the thunder, pierced the sky [...] And shattered Earth (Emma: Theia the husband of Tsuchi, father of Gaia and Luna)
 60	250	1592|Duzapter	parent	1593|Decapter	{{Duzapter}} [...] Then followed by Decapter among men (CLAUDE.md: "and then came X" makes X the child of the one before)
 60	255	1594|Octapter	parent	1595|Hexapter	Decapter begat Octapter the strong [...] Then came Hexapter who had lived life long (CLAUDE.md: "and then came X" makes X the child of the one before)
 63	44	1653|Temna	parent	1657|Eryops	From Temna came a dynasty of might: / Young Eryops walked on the solid shore
