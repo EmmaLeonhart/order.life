@@ -1483,7 +1483,7 @@ He spread his wings to let the whole world know
 Of insects' wondrous and amazing sight.
 
 {{c|90942|Insectus}} bore two sons of different ways:
-{{c|1596|Ephemeros}} the quick and {{c|90943|Draco}}'s art
+{{c|1596|Ephemeros}} the quick and {{c|640|Draco}}'s art
 Of flying through the long and patient days
 With wisdom dwelling always in his heart.
 
@@ -1522,7 +1522,7 @@ For love that lasts much longer than a day,
 Don't follow their example if you can
 But find love that will never fade away.
 
-Great {{c|90943|Draco}} lived his life at different pace
+Great {{c|640|Draco}} lived his life at different pace
 Without the hurried strife of mayfly ways,
 He counted all his days with patient grace
 And wisdom guided all his nights and days.
@@ -1532,7 +1532,7 @@ To fly with grace that touches every heart
 That sees his beauty bright, and souls that yearn
 For truth would see his flight as highest art.
 
-{{c|90943|Draco}} bore two sons in the waters clear:
+{{c|640|Draco}} bore two sons in the waters clear:
 {{c|1598|Neopter}}, bright and precious, filled with light,
 And {{c|1599|Odonatos}} strong and without fear
 Who lived his life devoted to the fight.
