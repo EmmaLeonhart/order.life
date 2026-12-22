@@ -1,0 +1,227 @@
+{
+ "pageid": 31205,
+ "ns": 860,
+ "title": "Item:Q2474",
+ "lastrevid": 282400,
+ "modified": "2026-12-15T14:17:58Z",
+ "type": "item",
+ "id": "Q2474",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tan Houlan"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Tan Houlan"
+  },
+  "es": {
+   "language": "es",
+   "value": "Tan Houlan"
+  },
+  "it": {
+   "language": "it",
+   "value": "Tan Houlan"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Tan Houlan"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Tan Houlan"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "谭厚兰"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose band broke the Kong tombs, in the Gaiad (chapter 325)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8f342fde2b0d7ad64e2f0dfd3d5ccbc95e8ac969",
+     "datavalue": {
+      "value": "92f9dd71-1930-4282-904f-f46e32394154",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2474$6D221CFE-D120-444C-82AA-97CA3E74E47C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2474$DDF3329F-1491-48AC-9607-CD0F388B301F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b555045429a824f9fc5f03cb70c31b6b9948ce12",
+     "datavalue": {
+      "value": "Q19391907",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2b7fb7f8fb0d59b27a4e023b1337329a3d533cce",
+       "datavalue": {
+        "value": "Tan Houlan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2474$7746DBE5-40F8-4AC7-BE58-9E6DDA325065",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "691adecf013819dbb9f74b6d50e1994ee57cbd92",
+     "datavalue": {
+      "value": {
+       "time": "+1982-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2474$35932375-F837-41B7-9D3E-89CA48E3739E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f879453ede0a0c3995b2950f369db11349929106",
+     "datavalue": {
+      "value": {
+       "time": "+1940-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2474$C05971BA-16FA-4056-A4B5-8B2A508CE9C7",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "11b26569fc2e9ed4b808b118c2dc0e5657f0149d",
+     "datavalue": {
+      "value": "/g/120q6_r5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2474$BDED5969-F898-41D5-8027-D29F27B148C3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tan Houlan",
+   "badges": []
+  }
+ }
+}

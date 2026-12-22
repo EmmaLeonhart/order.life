@@ -1,0 +1,273 @@
+{
+ "pageid": 14235,
+ "ns": 860,
+ "title": "Item:Q134",
+ "lastrevid": 292028,
+ "modified": "2026-12-22T09:09:14Z",
+ "type": "item",
+ "id": "Q134",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bactero"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Korba, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7080bfa737f228034b7b17429ff925ae78e8499a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 122,
+       "id": "Q122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q134$7F0FCE75-F2E2-487C-9DD5-DB9398FD2925",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ae77bf8b843e88d246dfffe5dadc914cd1e1860c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 133,
+       "id": "Q133"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q134$27F36760-E151-43C1-AFC6-ECEDFC8808C1",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c5e830cf37812548cc5d989f15f7111188298fb6",
+     "datavalue": {
+      "value": "9323fc47-37f8-4045-b4ff-7e379186749b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q134$B5D46CF2-FBCF-40ED-BC5D-AC1F5C2935D9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a2136b6fc10d03adfc2225b662dacb4176f337ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2859,
+       "id": "Q2859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q134$FB20CACE-70B1-47A0-AE29-FE28F5F0BF68",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "0bcf37586c0e730b62e115d99924a35b6d6ca9b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 122,
+       "id": "Q122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q134$368FAD6F-2A1F-44F9-8014-96D0FF492F0B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q134$9B2E19EA-DFDD-4CA7-BC69-6749EBDBD9E3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3c027540c8d34185c93d9849aae65f4833915b66",
+     "datavalue": {
+      "value": "Q9810870",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ccfca434ac74a775b52312db11aa154fc78a8bb0",
+       "datavalue": {
+        "value": "Bacteroidota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "45e02637eb6aa37a14eff283fc39da7bf5168c2d",
+       "datavalue": {
+        "value": "10707955",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "d89727cd111137bd53efabb8f558e07fb77ebc79",
+       "datavalue": {
+        "value": "976",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13490": [
+      {
+       "snaktype": "value",
+       "property": "P13490",
+       "hash": "485f62a416092fe64c0c6bebe449ca41994ff78d",
+       "datavalue": {
+        "value": "894",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P685",
+     "P13490"
+    ],
+    "id": "Q134$0CF68075-563F-4B11-9C12-FB1AE5765378",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bactero",
+   "badges": []
+  }
+ }
+}

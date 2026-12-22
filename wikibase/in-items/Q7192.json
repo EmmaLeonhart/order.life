@@ -1,0 +1,117 @@
+{
+ "pageid": 39054,
+ "ns": 860,
+ "title": "Item:Q7192",
+ "lastrevid": 292870,
+ "modified": "2026-12-22T15:58:22Z",
+ "type": "item",
+ "id": "Q7192",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Diploda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7192$C19BC53B-E5E0-4AF7-B04D-1DAAD6445013",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "05ed147dc7c4c76d1bbbd8d640a465501e4aa086",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1135,
+       "id": "Q1135"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7192$B3042C2C-093B-4A99-9366-1A4AEF2F0560",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b5472320380cabbf42a8cccb75a145125f6bfc82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1135,
+       "id": "Q1135"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7192$5553020D-56CB-461E-9C4E-58FC6A7F9AFE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "62d20120bd32961bb7765b720b610d7403998533",
+     "datavalue": {
+      "value": "Q14330",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "71ab666d1390e05d8dd1f6cef37fa076d1413d9a",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7192$4F86BD4C-BD70-4731-B039-4CA5B8C1AF5D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,219 @@
+{
+ "pageid": 14615,
+ "ns": 860,
+ "title": "Item:Q514",
+ "lastrevid": 291096,
+ "modified": "2026-12-22T06:28:12Z",
+ "type": "item",
+ "id": "Q514",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Buchan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Brachy, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e7c16ba68a0139039b81fff486362952a9c15f62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 498,
+       "id": "Q498"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q514$06D16473-E2E6-4B35-AB0C-256A232A3B9F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "349cd0e1d50cbac551b8b168daf1728754c10201",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 512,
+       "id": "Q512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q514$BCC69EB0-C310-4F63-A9E7-F9C2AB69C0AA",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4a42296f6404c8c5aa734bb31a013fa2109852d4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 513,
+       "id": "Q513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q514$054E17C4-5B4B-4EF1-9FC1-0D4923E908BB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "de9a890ab314f040d4ef4a9522d59491dbadd52d",
+     "datavalue": {
+      "value": "43cc3d86-71c2-4dde-876b-4d9498f598b4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q514$6B750882-A2BD-47DD-A4B3-3DA65A06253E",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "693311744d5c7424de1f6a78927395d0f064a0f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 498,
+       "id": "Q498"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q514$02CCF422-DC56-420A-AB98-D97A7CD4BD03",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q514$793E1BE0-345C-47E2-88D2-76AA71929874",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1c37beae0d76b3d94183410c04d43b0094a045d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2963,
+       "id": "Q2963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q514$EB785557-0A3F-4A3F-9A4C-76FC5C2784CD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Buchan",
+   "badges": []
+  }
+ }
+}

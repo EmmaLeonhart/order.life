@@ -1,0 +1,427 @@
+{
+ "pageid": 14727,
+ "ns": 860,
+ "title": "Item:Q626",
+ "lastrevid": 293372,
+ "modified": "2026-12-22T16:48:32Z",
+ "type": "item",
+ "id": "Q626",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pterygo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Slimon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1246781db6e8d53ed65a82db5fde618c673936b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 631,
+       "id": "Q631"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$37A97FD4-FDEE-4706-BC55-08BE84622676",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "96ac5175f96e66d7c0ba3a984bec3d28a29983c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 613,
+       "id": "Q613"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$2027EB14-704F-48D0-982E-EB95EB832555",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "65d7bb9490755d62e61e980d9a22f53d635c96aa",
+     "datavalue": {
+      "value": "fc6d106e-fb91-4b2e-b1ee-33c897da70ff",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q626$7590E840-A570-4A9E-AB35-510181E175BF",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "331e883b6f3379c1c41e013522b13b0d45be57d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 613,
+       "id": "Q613"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$F9110EEA-E9CE-46C2-8592-8C404A4A9EE4",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q626$62123743-08E0-46E2-8580-6D45AE8F7FCE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c2e8f9c6951c5ca5bc475e64032f18a8d03d9597",
+     "datavalue": {
+      "value": "Q137150",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3c939b4a0f11cbcb32e4a4190d8e39869a095917",
+       "datavalue": {
+        "value": "Pterygotus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2d1ba623286215c9c3601bc64248499933b69e7a",
+       "datavalue": {
+        "value": "/m/05d3vq",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "4719f800bd5301da54dd1ae918f4464ab2c5d14d",
+       "datavalue": {
+        "value": "18992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b12a18c911d862453b7a492322c00f36d2967090",
+       "datavalue": {
+        "value": "4305746",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8d3885027c17788e1f7bbcc2f0f1a5a64297b996",
+       "datavalue": {
+        "value": "3255182",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "63b817ca2c4242e09b1e58f28bc81e93e9cbd24d",
+       "datavalue": {
+        "value": "1500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "976bc4c455b153839a40110528ab4aeb385166b7",
+       "datavalue": {
+        "value": "2780761809",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "ac995d8b42cc26870112dcc9569c4ebec80fc74e",
+       "datavalue": {
+        "value": "prehistoric-wiki:Pterygotus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "a402a165f4375fcf577fdae21adff74e8f4c7aaa",
+       "datavalue": {
+        "value": "fr:Pterygotus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P7346",
+     "P6366",
+     "P6262",
+     "P12800"
+    ],
+    "id": "Q626$28543F5C-5AC8-4B6D-9D83-89D01AFEA77B",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "57edbef01f3bcbf0633dfdc7cb4695b976a22432",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2981,
+       "id": "Q2981"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$128CDB6C-F528-453C-B8FE-E92A30EFB24F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d46026d11ecb8552ca222c6616f8a09aefd41410",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6917,
+       "id": "Q6917"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$6BE18CE6-89FF-4BD2-BECC-FA025E9E1D6C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1a27fdc1084e7d13077b30cbb2687c260744a272",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6929,
+       "id": "Q6929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$E829477D-E697-496A-805E-13AFB3A7F49B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "485f825cbc80d806ed75e9deedb787ac5121fb6c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6929,
+       "id": "Q6929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q626$E44DAEB8-B730-48C1-A999-D3CA93DC0230",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Pterygo",
+   "badges": []
+  }
+ }
+}

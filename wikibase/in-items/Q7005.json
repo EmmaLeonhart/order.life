@@ -1,0 +1,180 @@
+{
+ "pageid": 38867,
+ "ns": 860,
+ "title": "Item:Q7005",
+ "lastrevid": 292683,
+ "modified": "2026-12-22T15:39:36Z",
+ "type": "item",
+ "id": "Q7005",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pyrina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7005$236A192A-2D09-497F-8DD2-97E0AD3427ED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1d9964c144a6143c4597b8a25353b528578221b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 782,
+       "id": "Q782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7005$9A7174A1-C23D-410A-BC8F-7A25F378DF8F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ecc57b379b4d61b686d45118dd85f4a16190c770",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 782,
+       "id": "Q782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7005$A5AD25C5-51A4-4D3E-8765-9D93BD6BBC00",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "704d68bbef8f385021ddc44a8ee9e0f080d2addc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7005$E40D6319-2583-4F1F-8E39-41AA96BE29A5",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7005$9FA8089B-5107-4635-8CBD-6945D4056827",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2de9098762a78049e161544a1e98f6b964a22545",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7005$0A338E24-5F7D-4EC0-9167-4B884619535A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3ca88877f62911964f39c7b5a65064d9a0d2d2b2",
+     "datavalue": {
+      "value": "Q4913878",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7cf71ac3ab25fc8efee369ec21d688dc1b2b9417",
+       "datavalue": {
+        "value": "Pyrosomatidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7005$D7E8C1EE-5201-47B3-AD70-118ED6B929E9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

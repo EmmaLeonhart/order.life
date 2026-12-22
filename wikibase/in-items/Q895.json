@@ -1,0 +1,655 @@
+{
+ "pageid": 29626,
+ "ns": 860,
+ "title": "Item:Q895",
+ "lastrevid": 293910,
+ "modified": "2026-12-22T17:42:30Z",
+ "type": "item",
+ "id": "Q895",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xylon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Knoxy's husband, who made the xylem, in the Gaiad (chapter 53)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "62744eff8e89cd93b3e6c7e43d24967b718d9fa1",
+     "datavalue": {
+      "value": "b24cf8e6-5140-4f4e-9b57-13d4623bdd89",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q895$C8CEFDA8-D481-4357-828F-554EAE1A3ABC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "713908870d2e79f3fb50257b1cba6aed73cc0acb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 894,
+       "id": "Q894"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q895$69470D67-41CE-4E48-A607-B71EC0385FCC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0e396a81f2d5888f109f207e3f7cb372cffac29b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 896,
+       "id": "Q896"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q895$E8A1CD79-DFF5-4EBE-B02F-2220EA7F7FB9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6b3118cacea0a338e1513db8f5078ef3848b1ea4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7068,
+       "id": "Q7068"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q895$98565A39-E646-4927-A0CB-E935D7A84802",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q895$F67AE36C-F85B-4B8E-B076-20D313DD091D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b0814a95f339aeb940a398b7d1358d871a1d6151",
+     "datavalue": {
+      "value": "Q122811",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ece53a6495c82dec37a028d19491ca3ac243fd9c",
+       "datavalue": {
+        "value": "xylem",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0b74256d5d827d2817dd76bad5e14ab4518c8645",
+       "datavalue": {
+        "value": "/m/0clrj",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3569": [
+      {
+       "snaktype": "value",
+       "property": "P3569",
+       "hash": "4135332e8cf7ed1c00af045b809b173d81f5fca5",
+       "datavalue": {
+        "value": "levenswetenschappen-en-geneeskunde/xyleem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "972ca97f8e94245b50a0b6f790c3ef7e1d581c99",
+       "datavalue": {
+        "value": "xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "f51abaabf2d31d3a415d24c2efb4a17f4520bdd9",
+       "datavalue": {
+        "value": "secondary-xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "c78d59abe1ba3caec1417af7b476aee907b65fc3",
+       "datavalue": {
+        "value": "science/xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "200cffde4daaa84a0d6644197f3cbb270fc8ee7e",
+       "datavalue": {
+        "value": "D052584",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "642f676f24ab5edbf18ba78a57d6a8ef0d9908f3",
+       "datavalue": {
+        "value": "scot/8445",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "2b605e400e40218aa9d46f239dfc201f690f594b",
+       "datavalue": {
+        "value": "0151729",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "f99fdb1e4a03a5d1f66ffe14742c64712a883c21",
+       "datavalue": {
+        "value": "1139148",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6771": [
+      {
+       "snaktype": "value",
+       "property": "P6771",
+       "hash": "dc90e6ea8e9935bb400b532e8ef00bf6b204d849",
+       "datavalue": {
+        "value": "293407",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "0def42e88845478c470c44cf646bea367725c418",
+       "datavalue": {
+        "value": "49799701",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "614f7e2de7c7fee033d7f62e0ff7c4d1f14fd360",
+       "datavalue": {
+        "value": "XylemNetwork",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "529c972cc05fcc19a9b455337065056b89bde6e1",
+       "datavalue": {
+        "value": "i105549",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7293": [
+      {
+       "snaktype": "value",
+       "property": "P7293",
+       "hash": "c045f21e4c81dcab843d349879558acee527c343",
+       "datavalue": {
+        "value": "9810541504405606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9272": [
+      {
+       "snaktype": "value",
+       "property": "P9272",
+       "hash": "f9b6f511396228012762ea63e16a4abbd519635b",
+       "datavalue": {
+        "value": "52091",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "4cacd6ca375d9629dd2e5fb8a60d77a812775523",
+       "datavalue": {
+        "value": "C49799701",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "48d6ac3e34508c788369a788555761a7ad87745d",
+       "datavalue": {
+        "value": "xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "886ad1dbeb018c2c795e7d1a445fda741fb0ae24",
+       "datavalue": {
+        "value": "13119407-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "5d3423dd227bb5d44b3e8aef4dff0f56f43bce14",
+       "datavalue": {
+        "value": "62734",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "65c48af97a8c8ed2bc96cac27ca040bd75212d15",
+       "datavalue": {
+        "value": "4190391-2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "eb33a9a041c2d5efcf19f63b2bd0960ca0d215bc",
+       "datavalue": {
+        "value": "575.46",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "e6c7027b14cff25cd3f48e5614f5c22d490c41b8",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "d3073118cdfb99af0396d0fcf1ba803fe3442021",
+       "datavalue": {
+        "value": "medicine-and-dentistry/xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "a345b1bebbc0cc7a287ee21a29d0a6efa997169f",
+       "datavalue": {
+        "value": "immunology-and-microbiology/xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "6cf1f75b28f253daaef485e31f6bfc3158c6e6f9",
+       "datavalue": {
+        "value": "earth-and-planetary-sciences/xylem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "691511673e0735767eea30df91d65d24af9b2aaa",
+       "datavalue": {
+        "value": "C1720877",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "657af90ffd56eb5ac04732fec59cec0174e06c7f",
+       "datavalue": {
+        "value": "xilema",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "dfb65e04289a3bdfeaf3d2159f1d1b76fca4e7cd",
+       "datavalue": {
+        "value": "A18.450.500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "670529390573dce4a60f72d1e621d5d9bb57e5a6",
+       "datavalue": {
+        "value": "2117281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "43976213088833e043c40f8a3aa9075e89ed8b24",
+       "datavalue": {
+        "value": "vgqhh5mf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "ed414bf155b19ded15f594be1a9975f3f9ffb1af",
+       "datavalue": {
+        "value": "79992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "f913318ccdd754dddfff37a598ef771cc24c72d6",
+       "datavalue": {
+        "value": "199896",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P3569",
+     "P3827",
+     "P1417",
+     "P486",
+     "P7033",
+     "P1296",
+     "P1245",
+     "P6771",
+     "P6366",
+     "P8408",
+     "P5063",
+     "P7293",
+     "P9272",
+     "P10283",
+     "P8313",
+     "P8814",
+     "P2004",
+     "P227",
+     "P1036",
+     "P10376",
+     "P2892",
+     "P12385",
+     "P672",
+     "P2924",
+     "P13204",
+     "P508",
+     "P13613"
+    ],
+    "id": "Q895$2ABC93E8-EBF3-413C-B96A-349460FA49FF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Xylon",
+   "badges": []
+  }
+ }
+}

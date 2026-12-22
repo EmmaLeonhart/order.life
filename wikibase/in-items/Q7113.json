@@ -1,0 +1,138 @@
+{
+ "pageid": 38975,
+ "ns": 860,
+ "title": "Item:Q7113",
+ "lastrevid": 292791,
+ "modified": "2026-12-22T15:50:20Z",
+ "type": "item",
+ "id": "Q7113",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rhizodona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7113$871F45D2-0E84-4AD1-8B9E-D086775075FF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fb671c8ead5fd74de9deeac90766914cf48a609f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1022,
+       "id": "Q1022"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7113$7CEE475D-3A05-47D5-95BF-F16B7B0C89D3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5bc75eb1c37121a9cd6a99fc4925d1ed59e68673",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1022,
+       "id": "Q1022"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7113$1FF73922-6FA1-4C7D-8661-2C783FA4C511",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1fbc32c767d943953628e6939a180ffbf4ed9d1f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1021,
+       "id": "Q1021"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7113$28961ECE-7EFF-4ACF-A1AC-316EFF362A1A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "503d01a65b624bdb5c9539b0efecb4998169f49b",
+     "datavalue": {
+      "value": "Q3934109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9df529e5c36aaa6743a0e544c64978759b7e6982",
+       "datavalue": {
+        "value": "Rhizodontiformes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7113$5A5953CD-6929-45B5-8AD3-9D4F97356682",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

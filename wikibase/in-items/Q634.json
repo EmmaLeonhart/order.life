@@ -1,0 +1,200 @@
+{
+ "pageid": 14735,
+ "ns": 860,
+ "title": "Item:Q634",
+ "lastrevid": 291215,
+ "modified": "2026-12-22T06:50:35Z",
+ "type": "item",
+ "id": "Q634",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thalasson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Repton, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "14067ba0da21ce5a8a2c04bfe63f55c8efa702be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 632,
+       "id": "Q632"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q634$9A2427B0-B01D-4F46-88F8-C628709A131E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1507f514c812e607ddca679fa304094fec00b55a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 635,
+       "id": "Q635"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q634$E2B4ACFF-DEEA-4646-9BC1-799FFEB8B178",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3187213ff221f519a0cc5f90ee9b05d4b5929d67",
+     "datavalue": {
+      "value": "ea0429f0-31fb-4bfe-ad52-a11bc33d0864",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q634$15E91BC1-E306-4F7E-9946-61217E140D23",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "20aeef21ec39e0f527e6d9522543d55989eb62ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 632,
+       "id": "Q632"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q634$A841908F-82E4-4AD1-9710-3B03E526C3B4",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q634$A01DAE68-E1C6-4166-A97F-A59103D78CD7",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "faed823612db158602e63767ea076f4ca752c210",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2985,
+       "id": "Q2985"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q634$B6BC2ABA-84ED-4F26-A1D9-1DA74F3F45A3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thalasson",
+   "badges": []
+  }
+ }
+}

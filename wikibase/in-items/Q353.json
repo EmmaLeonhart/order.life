@@ -1,0 +1,707 @@
+{
+ "pageid": 14454,
+ "ns": 860,
+ "title": "Item:Q353",
+ "lastrevid": 292132,
+ "modified": "2026-12-22T09:20:22Z",
+ "type": "item",
+ "id": "Q353",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Placus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Paraxus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "df5d0262f420f0da81ba9404a54b6f288dcb7b3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 344,
+       "id": "Q344"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$6620C453-D6B9-4534-91B3-5B0B6CC199CC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d9bf246212044ebb666549d90522e6c38ff8f22c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 349,
+       "id": "Q349"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$6AA4973B-A4D2-4B22-A4D7-64B387515598",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3721cfcbe4352a3607064c867cde44e6e5b003ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 350,
+       "id": "Q350"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$9A4489A4-18A8-4F11-B6F8-7A8D5F5F33A0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4347175b645aebf9be638c91f206db04dc5faae8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 351,
+       "id": "Q351"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$D6DB5D65-B46D-45CB-9321-BB3959DC0980",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9a1ece434f8f69bbb024b79b7a661ffe8630f329",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 352,
+       "id": "Q352"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$9EE53E4F-2BBC-4904-BA10-844A07D3F476",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dce1ce2144c66aa85f080f0ce84c3117b543f4d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6752,
+       "id": "Q6752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$984B8209-515F-426E-B71C-2EE44DF82566",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1bbbc26dda69c95384a6aa737ac1c7d6bf73079a",
+     "datavalue": {
+      "value": "56141610-d7f5-4194-81de-bef06be7e155",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q353$F308B0BD-47E7-4BC8-8306-DDD27AE1F22F",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "98dfe9cd3e4007bb57cf82841833f80fa9af72c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 344,
+       "id": "Q344"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$E9CD3B45-6B4F-4AB6-875F-65CDE37CA62F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q353$37E088E0-96B2-4FC2-84D7-0F2FA38136D6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ad327fc5c94e5f72fa5554e40d8a04707096da8c",
+     "datavalue": {
+      "value": "Q131040",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "36b9c89487472908ec7034c957a476c8928fcb8b",
+       "datavalue": {
+        "value": "Placozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "5842e2f2cfe400fe615f106d61d7a17e2649ca55",
+       "datavalue": {
+        "value": "563955",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "b840da1e8438365539924b73c67a386cf989fc4e",
+       "datavalue": {
+        "value": "10226",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "846cbb7d9b2de67a321b98980163a641569fd2a3",
+       "datavalue": {
+        "value": "22737",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "1e5a6417bac9d944272c6860f6634bca2d76dc72",
+       "datavalue": {
+        "value": "8773",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "4f80931dcb960e2d9a29b9b21c36df39b40e90e7",
+       "datavalue": {
+        "value": "5000099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f84031c72e59345f23dbfa2f89d5992f97a2849a",
+       "datavalue": {
+        "value": "67099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "cfa3ce72e410f3786dd0e7aaf644e99c3f4a7f8c",
+       "datavalue": {
+        "value": "187",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "98c214ba671ba116bfc4c9298738129d354b72ba",
+       "datavalue": {
+        "value": "animal/Placozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "5aa2bae00c6d12f87a762c74a0390428dcabc793",
+       "datavalue": {
+        "value": "151837",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "6631c34e803b90f77c0b426bc5f036b2a0023bb0",
+       "datavalue": {
+        "value": "76",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "ca0af0c2c173122033b5f69cc164a30c2aa62a63",
+       "datavalue": {
+        "value": "3143780",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "6d84f1692437f9591cd5849a0f9aa1f134e6217d",
+       "datavalue": {
+        "value": "0282330",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "2a09d45f3ebf0f11459fa9900762fb9f89ca66ba",
+       "datavalue": {
+        "value": "D054909",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "54205933782e61542767e1b0bdb30d3659b82c3e",
+       "datavalue": {
+        "value": "2781038222",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "8ee38af35d47c94f26a9d5708619c3308fc6c01f",
+       "datavalue": {
+        "value": "/m/0bv1k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "3a3bbfd3c55a7c6d0156317422d033590d7b1b15",
+       "datavalue": {
+        "value": "321215",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "15fb9d89981ef2ea109728fa263c61ab83d03460",
+       "datavalue": {
+        "value": "555",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "8f5dafb389f5cc4492ca6c687cd6fefc85859f54",
+       "datavalue": {
+        "value": "Placozoer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "157b34ba6b5603085a28a4d30adb3193dcf3b17f",
+       "datavalue": {
+        "value": "174009",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "bb114c927737a55867fb33195d728ababa9a7e3f",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/placozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "6e5e1e97b4f15cfdcb8e375e19e7b310b9f669ef",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/placozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "6747f93048dcb8e81f8f6cdcc299b0d32ed8ef8a",
+       "datavalue": {
+        "value": "immunology-and-microbiology/placozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "8faad3e9ff66967da73253281d1a2a5b051e98b1",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/placozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "85a095078a085498f78f38e0e17abb4e4d949251",
+       "datavalue": {
+        "value": "placozous",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "32783db8d2ec9e792bdfe9f013b000d7a8ea2072",
+       "datavalue": {
+        "value": "570376",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "b774dab34b50a958a6329e6d955b47423e3d4c3e",
+       "datavalue": {
+        "value": "ru.naturalpedia:Пластинчатые",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "7a4c6092075668b0b41f34a11dea3eab19317b6e",
+       "datavalue": {
+        "value": "B01.050.500.740",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "36f122d4d441e02fd3168300797357fccca385f5",
+       "datavalue": {
+        "value": "concept/b55277d8-af26-4daf-97ab-5e50f3c538b7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P850",
+     "P830",
+     "P1939",
+     "P842",
+     "P5055",
+     "P1417",
+     "P3151",
+     "P846",
+     "P2924",
+     "P1296",
+     "P486",
+     "P6366",
+     "P646",
+     "P3606",
+     "P8707",
+     "P4342",
+     "P838",
+     "P10376",
+     "P12385",
+     "P9157",
+     "P6262",
+     "P672",
+     "P13591"
+    ],
+    "id": "Q353$870AA5F4-E0F7-49EE-833C-A07D3D4DFADB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bd5fb5a2ab23868352d56eef4dce3af34bab6a4a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6752,
+       "id": "Q6752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$4C8C1FBC-D0F4-453F-8157-1A5DBC00DA00",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1a662af460b96866c4b6bb78b019afbae583af23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6749,
+       "id": "Q6749"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$C4BBACEA-4C71-4CDF-86DE-B87C137EF0EF",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "8c5314590866e399421df93c835a00fa07817d8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2925,
+       "id": "Q2925"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q353$32E4D6B7-F883-4255-938E-70B40D67B69E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Placus",
+   "badges": []
+  }
+ }
+}

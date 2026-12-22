@@ -1,0 +1,1788 @@
+{
+ "pageid": 29824,
+ "ns": 860,
+ "title": "Item:Q1093",
+ "lastrevid": 294278,
+ "modified": "2026-12-22T18:19:43Z",
+ "type": "item",
+ "id": "Q1093",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ginkga"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Gymnos' last child, the ginkgo, in the Gaiad (chapter 69)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "08c1b950a8f623ec362829a4234a066aee72f825",
+     "datavalue": {
+      "value": "8f2a0e08-2fc5-4bcc-8414-9243e4385d9a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1093$E8F75E94-3982-45F8-9E73-AC46F27F3370",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ce7a779d32d7b3ae3d6138bb7c3c6e9fa8a312e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 944,
+       "id": "Q944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1093$6F8CD39D-E5FA-42DC-BB74-7C67CEE58BAE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1093$052AE88B-0172-481A-875F-571834FEF90A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "06d6bec30454517ad244b880f405c62b32b99e61",
+     "datavalue": {
+      "value": "Q43284",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9e47d5729bb7e5e7f7d889ce47e83c14e0f3890d",
+       "datavalue": {
+        "value": "Ginkgo biloba",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "c218319653d7f87c474d1942232d9bfb2de74b67",
+       "datavalue": {
+        "value": "00564327",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "a82800a242afb2b0bee698d9c6a59a141393c721",
+       "datavalue": {
+        "value": "3311",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "a517ea82c5bbdbf913efe3cbb71f1dea492a9112",
+       "datavalue": {
+        "value": "183269",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "155e3c636bd31ba1f558de78db94e9fb6602de65",
+       "datavalue": {
+        "value": "/m/0htd3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1070": [
+      {
+       "snaktype": "value",
+       "property": "P1070",
+       "hash": "3cb25749210df06b1de924afe9ba3f59c5b2abfc",
+       "datavalue": {
+        "value": "kew-334053",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "b10444458f9cf6a3aba670e3b3350ca0e3c92c03",
+       "datavalue": {
+        "value": "14100001",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P961": [
+      {
+       "snaktype": "value",
+       "property": "P961",
+       "hash": "c4013543f702de57d71d5791edc2d71280f71cab",
+       "datavalue": {
+        "value": "262125-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1727": [
+      {
+       "snaktype": "value",
+       "property": "P1727",
+       "hash": "6513d7cfc565d4117dd42f8d9115b0dda650c265",
+       "datavalue": {
+        "value": "200005235",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1747": [
+      {
+       "snaktype": "value",
+       "property": "P1747",
+       "hash": "fa0ef30ed410274cd22ef9d8e55edfd28f84bfc8",
+       "datavalue": {
+        "value": "200005235",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1772": [
+      {
+       "snaktype": "value",
+       "property": "P1772",
+       "hash": "8c30538e100f1c1061da5016a7ef0ff0a342dab4",
+       "datavalue": {
+        "value": "GIBI2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "5fefe72e18abd99f5fc3f642b390d0c0a2505d3e",
+       "datavalue": {
+        "value": "1156278",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "fc06cf14c8485731610c648ddcf0010b4d7350b1",
+       "datavalue": {
+        "value": "2687885",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "447ee6ecd11487d9e09f31a2ab224465615bd536",
+       "datavalue": {
+        "value": "259676",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1940": [
+      {
+       "snaktype": "value",
+       "property": "P1940",
+       "hash": "a75cd936a5a4ffa255278bb20b95c29767ba0fd6",
+       "datavalue": {
+        "value": "gi/Ginkgoaceae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "2f025fb8510ef5bbd2911c95aa0694b228095b08",
+       "datavalue": {
+        "value": "4198536-9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2167": [
+      {
+       "snaktype": "value",
+       "property": "P2167",
+       "hash": "3f762eb753c2ad3ab0e95845c863e94524bf7114",
+       "datavalue": {
+        "value": "51212027",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "f509601ac163dcdc5a210644d82684186c4ca244",
+       "datavalue": {
+        "value": "c7a434f2-a5bd-4ee7-aba5-bc4155c4d0b4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P627": [
+      {
+       "snaktype": "value",
+       "property": "P627",
+       "hash": "ffcd7f279309384ca7e1b6128632cdcab9e935ba",
+       "datavalue": {
+        "value": "32353",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2833": [
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "675719000d30257ecaaab59016e43a48c1ec330f",
+       "datavalue": {
+        "value": "ginkgo-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "a2f472aae182086899c19b50da907bb6d0c9a8c8",
+       "datavalue": {
+        "value": "maidenhair-tree/ginkgo-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3088": [
+      {
+       "snaktype": "value",
+       "property": "P3088",
+       "hash": "316fc9f0438fa6e9090b1594536b027562368d05",
+       "datavalue": {
+        "value": "418202",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3105": [
+      {
+       "snaktype": "value",
+       "property": "P3105",
+       "hash": "ce802934a758ef17884776c00f83bd847d44bfbc",
+       "datavalue": {
+        "value": "30178",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "2d3d3c14add6809179c02229e755e5d5374adfd8",
+       "datavalue": {
+        "value": "GIKBI",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "65189feaab8f76924bfe44efb7841e7d979327dd",
+       "datavalue": {
+        "value": "64350",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3186": [
+      {
+       "snaktype": "value",
+       "property": "P3186",
+       "hash": "d5bf4b1e966002dc6f5308056b98d8c3c9d126b2",
+       "datavalue": {
+        "value": "100258",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "a9870dd25464c19aa757e030f9084ce6d400e037",
+       "datavalue": {
+        "value": "NBNSYS0000042115",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3591": [
+      {
+       "snaktype": "value",
+       "property": "P3591",
+       "hash": "4cddf108d4a1099a4c88e8d6b91d5b6cc81096ef",
+       "datavalue": {
+        "value": "334053",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "fc07d604e3de2a68d32cac9b6babd388fd403c40",
+       "datavalue": {
+        "value": "2305",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3420": [
+      {
+       "snaktype": "value",
+       "property": "P3420",
+       "hash": "f91fcba8acf643b2658897a04aefa7e906e03130",
+       "datavalue": {
+        "value": "9340",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4122": [
+      {
+       "snaktype": "value",
+       "property": "P4122",
+       "hash": "1369efb25ce23078c3ba01003119d8c03672475f",
+       "datavalue": {
+        "value": "Ginkgo_biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4301": [
+      {
+       "snaktype": "value",
+       "property": "P4301",
+       "hash": "710e126fd3071a47726c93ae740c1c64dd706f89",
+       "datavalue": {
+        "value": "Ginkgo biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "bb867997768150f920d42f407089647510c5a47c",
+       "datavalue": {
+        "value": "sh85054984",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "aae6836214ad792fcd18578c3f9e97bb025df485",
+       "datavalue": {
+        "value": "plant/ginkgo-tree",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4311": [
+      {
+       "snaktype": "value",
+       "property": "P4311",
+       "hash": "ed1400b081c03f8140de0f39a5de5b677b7a3ba0",
+       "datavalue": {
+        "value": "530",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5037": [
+      {
+       "snaktype": "value",
+       "property": "P5037",
+       "hash": "04cc556c4bcd89dfe14f9d7ac7e11f146ab85227",
+       "datavalue": {
+        "value": "urn:lsid:ipni.org:names:262125-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5179": [
+      {
+       "snaktype": "value",
+       "property": "P5179",
+       "hash": "44ae1b4947bdf4b8899438357052b4986c0e9523",
+       "datavalue": {
+        "value": "VTax107",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5263": [
+      {
+       "snaktype": "value",
+       "property": "P5263",
+       "hash": "9d0426ac384f02e11007507a8d6b7d773308d3f1",
+       "datavalue": {
+        "value": "37225",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2e7aea546d1f96987ab6642eae4e751a96e717d7",
+       "datavalue": {
+        "value": "10200404",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6034": [
+      {
+       "snaktype": "value",
+       "property": "P6034",
+       "hash": "29c967ab030b9a4f839f5e00e0b7bc6c194d1f6d",
+       "datavalue": {
+        "value": "280988",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6034",
+       "hash": "c1eeb4397e933ebbe347fac944b836ee07a91466",
+       "datavalue": {
+        "value": "267947",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4235": [
+      {
+       "snaktype": "value",
+       "property": "P4235",
+       "hash": "1901a24950667e2271aac1580eb3f4906322a443",
+       "datavalue": {
+        "value": "ginkgo-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6864": [
+      {
+       "snaktype": "value",
+       "property": "P6864",
+       "hash": "6e026f5030f87bce2ef692b33b39fdb247c12352",
+       "datavalue": {
+        "value": "4914",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3550": [
+      {
+       "snaktype": "value",
+       "property": "P3550",
+       "hash": "49bb71d28372a854c33faa2a9e52dce7d7ba9c35",
+       "datavalue": {
+        "value": "304097",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3550",
+       "hash": "cf70b36701c1352168b9545e8d263d03747e83ba",
+       "datavalue": {
+        "value": "247135",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "d1000153a5f2356ae5931993e8c196175e943b12",
+       "datavalue": {
+        "value": "D020441",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7546": [
+      {
+       "snaktype": "value",
+       "property": "P7546",
+       "hash": "a6789a2ddabea54a779471334d54461e5e83ca57",
+       "datavalue": {
+        "value": "Ginkgo",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6142": [
+      {
+       "snaktype": "value",
+       "property": "P6142",
+       "hash": "9b75799bd8bb525cc3f660b7268087c455201a03",
+       "datavalue": {
+        "value": "6940",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7830": [
+      {
+       "snaktype": "value",
+       "property": "P7830",
+       "hash": "2fbeae34c08eee1dbeeee6fdb262752a5f1e96e7",
+       "datavalue": {
+        "value": "Ginkgo",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "488e8e01330e8df8f3ffcdf53641dc4f668aec3b",
+       "datavalue": {
+        "value": "2778998842",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "292fb02f8e6db78fcb248653e5448711ccb3cdb2",
+       "datavalue": {
+        "value": "2909219661",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ea1151b0b14b1cecca86e2a6fb8d50d3b69c23a0",
+       "datavalue": {
+        "value": "2909430115",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6105": [
+      {
+       "snaktype": "value",
+       "property": "P6105",
+       "hash": "06f131657611362c434d00992f8bdf2d12aad8ca",
+       "datavalue": {
+        "value": "118279",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8061": [
+      {
+       "snaktype": "value",
+       "property": "P8061",
+       "hash": "7f510289fdc9678dc791f666299eee9b7a0756d7",
+       "datavalue": {
+        "value": "c_3265",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "902117a6a7c1fdd23b19acef1496d75acb78e392",
+       "datavalue": {
+        "value": "42980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "e11bc0c5da82933960cf1492a90c8a343bb14435",
+       "datavalue": {
+        "value": "42979",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "019976a4d69fac98aca56ae198a52c2a68c00395",
+       "datavalue": {
+        "value": "42978",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "de41b9862a76265dbd2811fa4274f30df7410c7d",
+       "datavalue": {
+        "value": "148059",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7715": [
+      {
+       "snaktype": "value",
+       "property": "P7715",
+       "hash": "4d41442d3fb1aead8d4045fbb0d623ebc27766e2",
+       "datavalue": {
+        "value": "wfo-0000795526",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8892": [
+      {
+       "snaktype": "value",
+       "property": "P8892",
+       "hash": "5a383678bcb7227dbea3787b0b105ed61b65e4ec",
+       "datavalue": {
+        "value": "Ginkgo biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8892",
+       "hash": "69ac2cee2c7c92c4bbd95c77717e1bc445c622d0",
+       "datavalue": {
+        "value": "Gingko biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8915": [
+      {
+       "snaktype": "value",
+       "property": "P8915",
+       "hash": "7e81328dca0b3054032c1e591fc9f962575ae63d",
+       "datavalue": {
+        "value": "150115",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "d38dd7e60e87672c8896e6f8fa411cb4340417d0",
+       "datavalue": {
+        "value": "181477",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P652": [
+      {
+       "snaktype": "value",
+       "property": "P652",
+       "hash": "a811fd7eaee8f00174a0783c8367bcc6eef281dc",
+       "datavalue": {
+        "value": "660486U6OI",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "371703883fdfdfbc938812c2acd04250cc5f87e3",
+       "datavalue": {
+        "value": "994084",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8468": [
+      {
+       "snaktype": "value",
+       "property": "P8468",
+       "hash": "bd8e4813063c29daec8c2d03b2bd954949b0a644",
+       "datavalue": {
+        "value": "37398",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "39fe998fa268b96a3f9193e39807cbcc87003673",
+       "datavalue": {
+        "value": "00040509n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9272": [
+      {
+       "snaktype": "value",
+       "property": "P9272",
+       "hash": "fe69d41ecaaf4de8771bd227499a34a8f651073d",
+       "datavalue": {
+        "value": "33751",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9741": [
+      {
+       "snaktype": "value",
+       "property": "P9741",
+       "hash": "19825faa10699785f1343cc3021e8308802a7c9c",
+       "datavalue": {
+        "value": "2763",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "c51fc9d95c3a29126fd826b170e4a5ebe987b506",
+       "datavalue": {
+        "value": "tempeltre",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10243": [
+      {
+       "snaktype": "value",
+       "property": "P10243",
+       "hash": "742a89ae2f3f2e27e3439ef44664ac34e308e60a",
+       "datavalue": {
+        "value": "2.158473",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "8d99236f779c8bb2a1d4f3b94b3345a76522079d",
+       "datavalue": {
+        "value": "C2778998842",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "2dcff0643f99742ba40322cb49bc5721b43d90e9",
+       "datavalue": {
+        "value": "tempeltræ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3073": [
+      {
+       "snaktype": "value",
+       "property": "P3073",
+       "hash": "0cdf7a70977500a79441987365b2b27e1d5475ab",
+       "datavalue": {
+        "value": "56173",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6114": [
+      {
+       "snaktype": "value",
+       "property": "P6114",
+       "hash": "31ba6f35df80fd7f80bfa3bd8619a919546d7a91",
+       "datavalue": {
+        "value": "8487",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10561": [
+      {
+       "snaktype": "value",
+       "property": "P10561",
+       "hash": "303c97eb98bd5677e7001d07f0be176f55e0e828",
+       "datavalue": {
+        "value": "122",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "128e3db5a38ced12e2bb22794abfa1f37145ecdb",
+       "datavalue": {
+        "value": "3G3B3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "757454d724c421d23bf2019e7c104ae95d50d38d",
+       "datavalue": {
+        "value": "11684869-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10793": [
+      {
+       "snaktype": "value",
+       "property": "P10793",
+       "hash": "b249f0a1661a078d5e29c763c5fca96f51c7f82f",
+       "datavalue": {
+        "value": "102",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "5f7627a58b01fe57ef81b709e94b71b1b934cc9d",
+       "datavalue": {
+        "value": "120997",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "08d695ca4d253b03f1d46cb7118fde1eded69c9f",
+       "datavalue": {
+        "value": "119189",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "f58369c7bf41a9ab4ff912d83ca6ececd59db75b",
+       "datavalue": {
+        "value": "646570",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "d96be9ab57c7db079ef5c0c56041717668b11887",
+       "datavalue": {
+        "value": "ph184787",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "708c936a53a88704a102bd585a4b154037f899d5",
+       "datavalue": {
+        "value": "nauka_i_tehnika/biologiya/GINKGO_DVULOPASTNI.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11074": [
+      {
+       "snaktype": "value",
+       "property": "P11074",
+       "hash": "a47e99d2769833822c2c21b9133aa06112f91dc7",
+       "datavalue": {
+        "value": "32992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11189": [
+      {
+       "snaktype": "value",
+       "property": "P11189",
+       "hash": "92d3aafa15466470ac2863cda8ef86f2e7d0b894",
+       "datavalue": {
+        "value": "ginkgo/ginkgo",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10778": [
+      {
+       "snaktype": "value",
+       "property": "P10778",
+       "hash": "b8b6f030167390050945890101ee90ed6ebdb81a",
+       "datavalue": {
+        "value": "230-2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11067": [
+      {
+       "snaktype": "value",
+       "property": "P11067",
+       "hash": "cc161825b3ea5b359f9867954b3959b38444205e",
+       "datavalue": {
+        "value": "193",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "ab2412467ffe5938d3f6e066f1163a2577a1ea27",
+       "datavalue": {
+        "value": "FB615811",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10366": [
+      {
+       "snaktype": "value",
+       "property": "P10366",
+       "hash": "3307dfcbf9c668e67e4bf0178d2a73993f201865",
+       "datavalue": {
+        "value": "4698",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9503": [
+      {
+       "snaktype": "value",
+       "property": "P9503",
+       "hash": "2a5e4f7f5df56dcd140f4ac9673c2299d06e4320",
+       "datavalue": {
+        "value": "1008",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11824": [
+      {
+       "snaktype": "value",
+       "property": "P11824",
+       "hash": "3fdeb336f36c6e78dd542625e3f7c2975590b878",
+       "datavalue": {
+        "value": "gibi",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9799": [
+      {
+       "snaktype": "value",
+       "property": "P9799",
+       "hash": "012ad1e0a4358b33c35daf813dce2c65f6eb5470",
+       "datavalue": {
+        "value": "2461",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7537": [
+      {
+       "snaktype": "value",
+       "property": "P7537",
+       "hash": "68ba1ccb0461f0dc358d22e482996545af4fb761",
+       "datavalue": {
+        "value": "229788",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4333": [
+      {
+       "snaktype": "value",
+       "property": "P4333",
+       "hash": "bb894892a361729f624e4ed18dcbb746c91971fc",
+       "datavalue": {
+        "value": "GCA_024626585.1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11829": [
+      {
+       "snaktype": "value",
+       "property": "P11829",
+       "hash": "45f293faaba12d7cda20dcb40ec88d33f3e87f91",
+       "datavalue": {
+        "value": "ginkgo_biloba--ginkgo",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10709": [
+      {
+       "snaktype": "value",
+       "property": "P10709",
+       "hash": "dd7e4e373a057d315f7a20fb99b8a7a815ed7713",
+       "datavalue": {
+        "value": "ginkgo-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8765": [
+      {
+       "snaktype": "value",
+       "property": "P8765",
+       "hash": "17eb2054cb75afdbec5e1b52bce3aabb7f05412f",
+       "datavalue": {
+        "value": "7990",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12100": [
+      {
+       "snaktype": "value",
+       "property": "P12100",
+       "hash": "6c76f4c9b1773661cf4a336701f5c0c4d1af3ad6",
+       "datavalue": {
+        "value": "Ginkgo biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6098": [
+      {
+       "snaktype": "value",
+       "property": "P6098",
+       "hash": "4383bd1637e421e0a30c47f2247111d7294eb121",
+       "datavalue": {
+        "value": "ginkgo-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12137": [
+      {
+       "snaktype": "value",
+       "property": "P12137",
+       "hash": "e32f31191b7ca9e0ed38f6201525e52978bd6b27",
+       "datavalue": {
+        "value": "specie/gingko-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12138": [
+      {
+       "snaktype": "value",
+       "property": "P12138",
+       "hash": "2dc8789597b98d12c5d9bd79f559e94b5bb5c04a",
+       "datavalue": {
+        "value": "1552",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12136": [
+      {
+       "snaktype": "value",
+       "property": "P12136",
+       "hash": "a5dff015add58e640234abfb3ffddcc6f8f7ae00",
+       "datavalue": {
+        "value": "3787",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12179": [
+      {
+       "snaktype": "value",
+       "property": "P12179",
+       "hash": "96ca9f52adfeb9e8fbfb06e6552066c433d69d4a",
+       "datavalue": {
+        "value": "234",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6035": [
+      {
+       "snaktype": "value",
+       "property": "P6035",
+       "hash": "6311b431f9ff16f48f16427dde64b1403c28e3f1",
+       "datavalue": {
+        "value": "127217",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12296": [
+      {
+       "snaktype": "value",
+       "property": "P12296",
+       "hash": "9d307caef0f769834328c13e6616bf4b87f40167",
+       "datavalue": {
+        "value": "32992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "ba8e0ecc95c81523337dc7a0494e7bde8346a24e",
+       "datavalue": {
+        "value": "39545",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12670": [
+      {
+       "snaktype": "value",
+       "property": "P12670",
+       "hash": "c94919e3a8f754773f60b5900ef33ba7ea2d5553",
+       "datavalue": {
+        "value": "171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "c7b26b9916762715607eb0e910f5cfe8246cca36",
+       "datavalue": {
+        "value": "d45603d3-a867-4bc7-b90f-1b5a1262beca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "605d8e43945f7e2d730ae346591b896dd18a5cfd",
+       "datavalue": {
+        "value": "fr:Ginkgo_biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12554": [
+      {
+       "snaktype": "value",
+       "property": "P12554",
+       "hash": "820082667274eebe3328178c6784b4923450396d",
+       "datavalue": {
+        "value": "Ginkgo+biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "91ed0e039ab4a620ef8d6b67fd055f36640b3301",
+       "datavalue": {
+        "value": "B01.875.800.575.912.125",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12218": [
+      {
+       "snaktype": "value",
+       "property": "P12218",
+       "hash": "8be852d51a43298af00353254215ff37e5e058e9",
+       "datavalue": {
+        "value": "t0053818",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13329": [
+      {
+       "snaktype": "value",
+       "property": "P13329",
+       "hash": "a602b474892e260e7638e9754a20347303d1dcc9",
+       "datavalue": {
+        "value": "7017",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "95c61628e565d6afccacdd8a172138aba8937068",
+       "datavalue": {
+        "value": "concept/e5641aac-d696-40a4-98da-939ff316899c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13330": [
+      {
+       "snaktype": "value",
+       "property": "P13330",
+       "hash": "5180d05c0797b1dc76631fd37666105b4aff450e",
+       "datavalue": {
+        "value": "120000059936",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13734": [
+      {
+       "snaktype": "value",
+       "property": "P13734",
+       "hash": "26007879c93a7d6a53bb8019946b14d9807db15c",
+       "datavalue": {
+        "value": "R06736",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "071fc37ca7d7da509b428e00f40c4460dfbcdf0e",
+       "datavalue": {
+        "value": "h0009842-jinan-dvoulalocny",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "f3b9ee42643dac6ad354df1c01491387af4ac7ca",
+       "datavalue": {
+        "value": "14rS3H",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7496": [
+      {
+       "snaktype": "value",
+       "property": "P7496",
+       "hash": "39c916b6ee7659fab1de674289249473996b6111",
+       "datavalue": {
+        "value": "ginkgo-biloba",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "dd524990f9eae4c62161808a67949d72591551d2",
+       "datavalue": {
+        "value": "103174",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "57fba38031b64357f92c8fdc254bde0d5b5174f3",
+       "datavalue": {
+        "value": "205935",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P349",
+     "P685",
+     "P815",
+     "P646",
+     "P1070",
+     "P960",
+     "P961",
+     "P1727",
+     "P1747",
+     "P1772",
+     "P830",
+     "P846",
+     "P1939",
+     "P1940",
+     "P227",
+     "P2167",
+     "P2752",
+     "P627",
+     "P2833",
+     "P3088",
+     "P3105",
+     "P3031",
+     "P3151",
+     "P3186",
+     "P3240",
+     "P3591",
+     "P838",
+     "P3420",
+     "P4122",
+     "P4301",
+     "P244",
+     "P1417",
+     "P4311",
+     "P5037",
+     "P5179",
+     "P5263",
+     "P5055",
+     "P6034",
+     "P4235",
+     "P6864",
+     "P3550",
+     "P486",
+     "P7546",
+     "P6142",
+     "P7830",
+     "P6366",
+     "P6105",
+     "P8061",
+     "P2004",
+     "P7715",
+     "P8892",
+     "P8915",
+     "P3405",
+     "P652",
+     "P9157",
+     "P8468",
+     "P2581",
+     "P9272",
+     "P9741",
+     "P4342",
+     "P10243",
+     "P10283",
+     "P8313",
+     "P3073",
+     "P6114",
+     "P10561",
+     "P10585",
+     "P8814",
+     "P10793",
+     "P10565",
+     "P691",
+     "P6385",
+     "P11074",
+     "P11189",
+     "P10778",
+     "P11067",
+     "P10701",
+     "P10366",
+     "P9503",
+     "P11824",
+     "P9799",
+     "P7537",
+     "P4333",
+     "P11829",
+     "P10709",
+     "P8765",
+     "P12100",
+     "P6098",
+     "P12137",
+     "P12138",
+     "P12136",
+     "P12179",
+     "P6035",
+     "P12296",
+     "P12596",
+     "P12670",
+     "P12292",
+     "P12800",
+     "P12554",
+     "P672",
+     "P12218",
+     "P13329",
+     "P13591",
+     "P13330",
+     "P13734",
+     "P9322",
+     "P14541",
+     "P7496",
+     "P4802",
+     "P13613"
+    ],
+    "id": "Q1093$1E10F213-E8D8-450D-9716-2423BD79EDE5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebf60952a07c4b7b115770efa8282884d37b9af9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7086,
+       "id": "Q7086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1093$77E67244-933C-4B15-88BA-A7688BC45EF1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3c16b4e3328fb99e98cf199d60a5cdcf14a40ff2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7152,
+       "id": "Q7152"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1093$2A86DD6E-C1C0-46FB-ADD4-8A8041DA67A4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f1c780d6acfbe05833d30dddd213553b17b2d8aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7152,
+       "id": "Q7152"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1093$F5CA0D03-9DDB-4C4A-9844-92B8F10E6E77",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ginkga",
+   "badges": []
+  }
+ }
+}

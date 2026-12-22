@@ -1,0 +1,106 @@
+{
+ "pageid": 36199,
+ "ns": 860,
+ "title": "Item:Q4410",
+ "lastrevid": 288405,
+ "modified": "2026-12-15T19:03:39Z",
+ "type": "item",
+ "id": "Q4410",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Virgo"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "71e71894b3bb4371905a97d8ec3ec37e02d0eed6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6700,
+       "id": "Q6700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4410$17C6575A-B15F-4676-A2AD-1D1B576DAEDC",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "51210afb13f62d7537a51c61ba9b9586db143c24",
+     "datavalue": {
+      "value": "10",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4410$EE123FB1-50A3-495C-8EA3-BD27E234766E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "61659df3a2a24dbf29bf60fb412a079830f382ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4409,
+       "id": "Q4409"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4410$4D64C777-FA65-4DA5-83D6-E8F90C638D07",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "02f614d20eadb5a41992a88e87aa9a4550d73646",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4411,
+       "id": "Q4411"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4410$9097ECEE-6AE7-4CF9-BD2E-ACE01BCA85BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Virgo",
+   "badges": []
+  }
+ }
+}

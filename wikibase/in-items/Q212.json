@@ -1,0 +1,327 @@
+{
+ "pageid": 14313,
+ "ns": 860,
+ "title": "Item:Q212",
+ "lastrevid": 290930,
+ "modified": "2026-12-22T05:54:39Z",
+ "type": "item",
+ "id": "Q212",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thaumatus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Filoses, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cd70bd1abea9e5c418dabfa99e8d2c8c64697796",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 231,
+       "id": "Q231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$B3BABA7D-7EA6-4E5E-B56A-4228F214520D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ca214e64b3f16a9489f25a7e58f4bd74770ca602",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6735,
+       "id": "Q6735"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$08AAD33A-618A-48BC-90A8-40EEE32E80AA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d4ab9ab7e4ca4d8aab79c479ed43fecd18c0ec67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 199,
+       "id": "Q199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$5E921522-CB60-443F-964E-EB844647F86E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3efc8740d568e7890e031d3c3aa67ccece630f21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 216,
+       "id": "Q216"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$943CD52C-2BB8-4367-B7E6-4689E9B84804",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2f581b06263d40ee6823e90748e72098d56618c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6730,
+       "id": "Q6730"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$02DF5C57-8B88-4B51-BC3F-D20EBFC3E08B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a21c617665591bd1fe39f08e2225a987d386f515",
+     "datavalue": {
+      "value": "25014ef9-7365-4078-a934-c1e5046dbf37",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q212$E1B513B0-F446-4696-9200-076A5787A195",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "59239a8b02debfe30f4b636b2fbb14779f8e4698",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2885,
+       "id": "Q2885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$36E75313-E4AC-4333-A0E2-B0B43FC99178",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e31f358534bc6797c79c3e1b83e1623cb4c6cfd0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 199,
+       "id": "Q199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$DF7ECBF7-E111-4B15-9E15-AECD22E3B774",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q212$3105758B-4946-4847-A432-773334E9F4F8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "203475cddb188f2d24b45793103f703d1481e800",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6730,
+       "id": "Q6730"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$94000112-2240-4D9F-BB66-85D22D2AAEDE",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d82713bd6cdf9f01e87f8ab3781128e7134b27c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6722,
+       "id": "Q6722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q212$EA858D56-8349-4E6D-9ECB-E5E303A3ED24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thaumatus",
+   "badges": []
+  }
+ }
+}

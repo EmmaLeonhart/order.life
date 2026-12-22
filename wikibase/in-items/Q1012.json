@@ -1,0 +1,184 @@
+{
+ "pageid": 29743,
+ "ns": 860,
+ "title": "Item:Q1012",
+ "lastrevid": 291507,
+ "modified": "2026-12-22T07:46:27Z",
+ "type": "item",
+ "id": "Q1012",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quatorzapter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Seizapter's son, of fourteen gills, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4bfd750a8f5c0b27124fa5eede7e923482048f65",
+     "datavalue": {
+      "value": "dec97c1a-8f87-4909-8520-c7906ac38cda",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1012$A3AD0A1A-E759-4A6C-9A11-18A7670FA8ED",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5711605184a373519f9f54fc5ca4ecdecd7817f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1013,
+       "id": "Q1013"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1012$370679FC-4246-4990-99ED-FA2F85C6DC66",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b8ccf5e45f1d9b6e8db662699aa7b1fff266c114",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1011,
+       "id": "Q1011"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1012$9F2D0DE5-0BAF-4F2B-95DC-89341C2D75F5",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1012$0CEBCC9F-CD77-4D80-9B91-054311BC6B57",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Quatorzapter",
+   "badges": []
+  }
+ }
+}

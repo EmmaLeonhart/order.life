@@ -1,0 +1,117 @@
+{
+ "pageid": 38918,
+ "ns": 860,
+ "title": "Item:Q7056",
+ "lastrevid": 292734,
+ "modified": "2026-12-22T15:44:32Z",
+ "type": "item",
+ "id": "Q7056",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anomalocara"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7056$FB1488DE-AEC9-41C6-8562-95EC52847520",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ceeb837912dbd0f9f0a8d7393f1254aa78934f3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 868,
+       "id": "Q868"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7056$EF45B222-7BD6-432B-BAA4-371B6A3922BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c24de3625c68abf0ce8c702c19eaf9db5988f9b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 868,
+       "id": "Q868"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7056$6D22F13C-C263-4E8E-802C-87D753F5F139",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "25df2a6994e372598fbea58909b0f61bf8d29dca",
+     "datavalue": {
+      "value": "Q37395",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bd140b63ddd87e7b27a9e344662382654aa82664",
+       "datavalue": {
+        "value": "Anomalocaris",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7056$3CC8F4FB-AB2C-42E6-B47A-C3D10263FFA3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

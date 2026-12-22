@@ -1,0 +1,592 @@
+{
+ "pageid": 31399,
+ "ns": 860,
+ "title": "Item:Q2668",
+ "lastrevid": 282587,
+ "modified": "2026-12-15T14:32:22Z",
+ "type": "item",
+ "id": "Q2668",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jim Watkins"
+  },
+  "af": {
+   "language": "af",
+   "value": "Jim Watkins"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "جيم واتكينز"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Jim Watkins"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Jim Watkins"
+  },
+  "de": {
+   "language": "de",
+   "value": "James Arthur Watkins"
+  },
+  "en-ca": {
+   "language": "en-ca",
+   "value": "Jim Watkins"
+  },
+  "en-gb": {
+   "language": "en-gb",
+   "value": "Jim Watkins"
+  },
+  "es": {
+   "language": "es",
+   "value": "Jim Watkins"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Jim Watkins"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Jim Watkins"
+  },
+  "it": {
+   "language": "it",
+   "value": "Jim Watkins"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ジム・ワトキンス"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "짐 왓킨스"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Jim Watkins"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Jim Watkins"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Jim Watkins"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "吉姆·沃特金斯"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who bought the boards, in the Gaiad (chapter 350)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2267f4280bd515ff04b5baf08b5b1c91ca10cbff",
+     "datavalue": {
+      "value": "d942f875-1df8-40a6-982d-cba87fea0e41",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$12ECADA6-7D28-4C70-9256-49E2569176F5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2668$76CA9971-7859-4F3B-91F1-661FF9768470",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e27777e076bfcc77fdf49f6b7065411fd892f698",
+     "datavalue": {
+      "value": "Q11309638",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9470719c645009cc6515596c23fdc391ab74428d",
+       "datavalue": {
+        "value": "Jim Watkins",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2668$D57FA3D6-1CCD-43E1-8DA3-6A6D898966C0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "22ea25008f219444b8ebdcbea9b9829be2d2006d",
+     "datavalue": {
+      "value": {
+       "time": "+1963-11-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2668$534E3F06-9783-4D21-81B9-4ED0F0EC2EBE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e38682809e09b36c426ed76e58e7f8c998a6d991",
+     "datavalue": {
+      "value": {
+       "time": "+1963-11-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2668$F612F172-31BE-4268-B4F2-9F2C1575A606",
+    "rank": "normal"
+   }
+  ],
+  "P2002": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2002",
+     "hash": "fbe50b6a47224ebf7d9ff4606d0b3fa2c4c9efc2",
+     "datavalue": {
+      "value": "xerxeswatkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$2DF5CF0E-C20B-485F-BEDD-DF87B52EF107",
+    "rank": "normal"
+   }
+  ],
+  "P2003": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "f8cfc4d02704c52c95e3575d21f238456a8bf783",
+     "datavalue": {
+      "value": "xerxeswatkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$BA340480-CD61-4DA2-B8CF-0793BB7074CA",
+    "rank": "normal"
+   }
+  ],
+  "P3040": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3040",
+     "hash": "70703091e9fa4c62209b6950dd869c53f8255749",
+     "datavalue": {
+      "value": "xerxeswatkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$15CE85BB-6E6D-4D7A-9FC0-C9F6709E264C",
+    "rank": "normal"
+   }
+  ],
+  "P3836": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3836",
+     "hash": "a1d4f3ce1a7e9a15158b3f05d1aeaa3043d9192f",
+     "datavalue": {
+      "value": "xerxeswatkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$6EF556BF-D6B0-4D50-BCCC-62667366E01C",
+    "rank": "normal"
+   }
+  ],
+  "P3899": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3899",
+     "hash": "cc19bf38dca8f9f5f61c463256d5f1d5fc6e5776",
+     "datavalue": {
+      "value": "xerxeswatkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$1CBD00D0-7834-40E8-95BC-828BDDF7DA74",
+    "rank": "normal"
+   }
+  ],
+  "P2087": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2087",
+     "hash": "b1b51ad0c961e8206b6cebd5069607d944000470",
+     "datavalue": {
+      "value": "jim-watkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$E9A55E2D-7873-4675-9EE2-74688B6D8D4B",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "5ad5305915166fb436515b8ab03eb0dea2ee3070",
+     "datavalue": {
+      "value": "/m/010n_09m",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$9DE6EB7C-1BD3-4960-B3AF-AF85C7F913C4",
+    "rank": "normal"
+   }
+  ],
+  "P2581": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2581",
+     "hash": "18f6bc29b61494b640cf28767bc9c208a5b04604",
+     "datavalue": {
+      "value": "08165185n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$2D60949A-C5CA-4015-B950-05C7B45BE6F3",
+    "rank": "normal"
+   }
+  ],
+  "P5337": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5337",
+     "hash": "d5d9d8c3aa14456e5cd3fe3c8f27cb16c9a31b1f",
+     "datavalue": {
+      "value": "CAAqIggKIhxDQkFTRHdvSkwyMHZNR1kyYzNjeEVnSmxiaWdBUAE",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$2B9485DC-DBB6-44F2-8EFF-B2E73AAB4A99",
+    "rank": "normal"
+   }
+  ],
+  "P3388": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3388",
+     "hash": "c67ea1c324eb9e5859c8830bff6e5ba3ecbf9ec1",
+     "datavalue": {
+      "value": "358524",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$FB2645C2-1E01-4E37-B7D8-64AB2D0C4153",
+    "rank": "normal"
+   }
+  ],
+  "P8919": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8919",
+     "hash": "c4b3627a84810eb0f03631ad7a375fd9c4ac077b",
+     "datavalue": {
+      "value": "JimWatkins",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$72405D75-6E0A-4F2E-B813-FD53FE899C83",
+    "rank": "normal"
+   }
+  ],
+  "P3789": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3789",
+     "hash": "3a60660dd826acd4d2063052b8e96889c3d85002",
+     "datavalue": {
+      "value": "sharejim",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$300E380F-E8C1-4CF4-9922-BB2E613DEBC0",
+    "rank": "normal"
+   }
+  ],
+  "P345": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P345",
+     "hash": "a8ef177084eeea7850b311de7aa86bbaf0829b41",
+     "datavalue": {
+      "value": "nm12410477",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$F17B7309-1EC6-4097-8DB3-E9DF3D3AA866",
+    "rank": "normal"
+   }
+  ],
+  "P6900": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6900",
+     "hash": "7912850ef74580c2ffe3d6d8f3f6020ec3d6641a",
+     "datavalue": {
+      "value": "ジム・ワトキンス",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$4B99A50E-FF20-42BE-9C12-5EAB41364456",
+    "rank": "normal"
+   }
+  ],
+  "P4985": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4985",
+     "hash": "12ed3b7e7c19c8d751069dfe5609646e93b9642f",
+     "datavalue": {
+      "value": "3354228",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$B6EF8BE6-333D-4811-AEB5-FD807FC1D323",
+    "rank": "normal"
+   }
+  ],
+  "P8879": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8879",
+     "hash": "6f34cf7f6a661100c30b0a8733274ccc4d2a1700",
+     "datavalue": {
+      "value": "5800030",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$D6148385-6335-4A2D-8558-C416039B891A",
+    "rank": "normal"
+   }
+  ],
+  "P8013": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8013",
+     "hash": "431134ef06262320d083b4d707a766682548bbb3",
+     "datavalue": {
+      "value": "people/jim-watkins-6d2a5bc1-d437-4a3f-9b3f-a05de5c85eef",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$D4B20CFE-E044-40AA-BCD8-0FCF6813C7B8",
+    "rank": "normal"
+   }
+  ],
+  "P2604": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2604",
+     "hash": "4f2c819f7a577b6352dfd41cc4e8cc8c65599095",
+     "datavalue": {
+      "value": "6373949",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$F4D5114F-1B83-4430-9422-1B8926132590",
+    "rank": "normal"
+   }
+  ],
+  "P12309": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12309",
+     "hash": "fe9e2846eaca3cd11356f224aa47388ace76af44",
+     "datavalue": {
+      "value": "VYyaoEfoAox7dCaclrKdq5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$366F6C2E-8415-4C22-82E0-64A39C8BAFEC",
+    "rank": "normal"
+   }
+  ],
+  "P14983": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14983",
+     "hash": "a46a07130a0750228f922606a749a3e298576d47",
+     "datavalue": {
+      "value": "5211824",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2668$F7380189-DBA6-4DDB-835A-D5D07B5C74E3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jim Watkins",
+   "badges": []
+  }
+ }
+}

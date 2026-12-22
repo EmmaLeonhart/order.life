@@ -1,0 +1,193 @@
+{
+ "pageid": 29541,
+ "ns": 860,
+ "title": "Item:Q810",
+ "lastrevid": 291329,
+ "modified": "2026-12-22T07:12:53Z",
+ "type": "item",
+ "id": "Q810",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marius"
+  },
+  "de": {
+   "language": "de",
+   "value": "Marius"
+  },
+  "la": {
+   "language": "la",
+   "value": "Marius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "819b71b7941c8e3f615d96e728228989b2c069d7",
+     "datavalue": {
+      "value": "37001ada-29f1-4f8c-8f11-ef5a66a4f5c7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q810$04C64FDD-5B76-44D9-9C0B-323A17493A51",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09b6a0459c9f4da2c9c50fe2e3ba120fa9ccffc5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 809,
+       "id": "Q809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q810$73FD448C-110B-4B36-8504-A515869DC433",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q810$91B1B600-839D-4CB3-A20B-DDC45C2FA352",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fff13e1cc54ee020334719a8312cfca370771ceb",
+     "datavalue": {
+      "value": "Q131765067",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2d928424281a95d21bf7396a123e292092557359",
+       "datavalue": {
+        "value": "Marius",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q810$64BAB90A-5B6E-477B-841A-66538550D8FF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Marius",
+   "badges": []
+  }
+ }
+}

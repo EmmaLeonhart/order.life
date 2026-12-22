@@ -1,0 +1,295 @@
+{
+ "pageid": 14305,
+ "ns": 860,
+ "title": "Item:Q204",
+ "lastrevid": 292068,
+ "modified": "2026-12-22T09:13:35Z",
+ "type": "item",
+ "id": "Q204",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bigyres"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Heterokon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "80d0ef6b8aa885f464109cb4773880461a83bca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 192,
+       "id": "Q192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$6F461AA1-74F2-4FCA-AC17-D62D89F1333B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1d06e38134021d25554e2c6d218789cd6c8a6e0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 201,
+       "id": "Q201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$1B7A65A4-D395-40FC-8CE1-20CB47A713A7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6c07f59bbf7140c26080b5995b85dda3c1cc2359",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 203,
+       "id": "Q203"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$795C5EF4-2B53-46ED-8964-C493739F6248",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "aaa9404442dc19a442a4b82c1277be48113384ae",
+     "datavalue": {
+      "value": "Q4907045",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5db6460438d45016ea0a05ea7e466bf7e63b9380",
+       "datavalue": {
+        "value": "Bigyra",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q204$7BDABF47-22E0-4C8E-86DB-7649445602A2",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4352a73b01fcf16c1b91775d608c728831244b2e",
+     "datavalue": {
+      "value": "60ef7b3a-02a2-4618-baf5-3bdeb6d4ab24",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q204$01F2D1ED-BBF6-4FF0-839D-5FAEDDD03E24",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9450741a2e18940a09e213ce250ba7be361bdca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2883,
+       "id": "Q2883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$A346A9ED-EEC7-488C-A978-5F0F0D3EA974",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "a150cd53dff55cef4fd1ae529beaf3e4c0531f3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 192,
+       "id": "Q192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$23B8AFB5-75B9-4883-ACA5-6A0FCBC307B9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q204$744A0174-829D-4D53-A800-34584153F972",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "45116091392855c5d02631ab04e8f6e260bbb0a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 203,
+       "id": "Q203"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$164652F3-4C03-4578-A69D-2937147E52F3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "156abfcff222b97be4798afaebf7090d6c8d7aa7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6715,
+       "id": "Q6715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q204$CA692EA0-F211-47F8-9ABA-595BE3A88F40",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bigyres",
+   "badges": []
+  }
+ }
+}

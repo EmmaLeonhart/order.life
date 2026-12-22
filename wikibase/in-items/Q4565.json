@@ -1,0 +1,100 @@
+{
+ "pageid": 36354,
+ "ns": 860,
+ "title": "Item:Q4565",
+ "lastrevid": 288481,
+ "modified": "2026-12-15T19:09:23Z",
+ "type": "item",
+ "id": "Q4565",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 65: The Dragon Kindred"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4565$AC0EB596-CCAB-4F32-B35A-800FB74A8FFC",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "aac0bf494586e937151e8402417eb94bdba0b54a",
+     "datavalue": {
+      "value": "65",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4565$75944690-D6A6-4E2C-9D21-B9DDF2228A57",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "7c4c4b2cdfcbfc9da39743fbab2c7ba5e3a2697e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4564,
+       "id": "Q4564"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4565$16F2461A-2A38-4AF5-8725-1BC57EBF9C7A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "791eec79748dde9d88992e7190bc308161a81f90",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4566,
+       "id": "Q4566"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4565$0D2EEC40-F190-4861-9395-566277B2221C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,242 @@
+{
+ "pageid": 14508,
+ "ns": 860,
+ "title": "Item:Q407",
+ "lastrevid": 291024,
+ "modified": "2026-12-22T06:12:14Z",
+ "type": "item",
+ "id": "Q407",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hydrover"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Gnathifer, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ebf4d5b9585548a4dc01fed1df9cb09a59ffc910",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 398,
+       "id": "Q398"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q407$3112FA47-614F-42D6-91AF-942F8E6D5E28",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3dc814752626b8137a8f37789c3029d63f4f090c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 406,
+       "id": "Q406"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q407$91245E1D-5228-44E2-B06A-974BD6491736",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7990e1e17a9050f748ff264939ae34e63103d6b2",
+     "datavalue": {
+      "value": "b12beaa6-42a1-4158-86ac-6711fa838c06",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q407$1781988B-3991-4A15-9B91-DDF899D8EC6A",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "a38ee626256a5412a328e4d8078425e24663d7ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 398,
+       "id": "Q398"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q407$05BAE9B5-8E4F-4657-8159-7D9C2B5E6D94",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q407$6D643201-86EC-40E3-96E0-C70DE5A86225",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "97ee7d5b94582bdf807fad754a6a7621e8cd82cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 406,
+       "id": "Q406"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q407$22EAFA42-1282-4406-917C-E6E750286EEC",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5bc38cfee7b676a820503f6d447e64f9f9b68b25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6764,
+       "id": "Q6764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q407$B823B34A-490E-4388-9BDB-164AA4A5D8DA",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "f8f8caef018472fc503d27755152965c05f0018a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2939,
+       "id": "Q2939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q407$7875FF8F-A301-4094-967D-0D920C9ECDDC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hydrover",
+   "badges": []
+  }
+ }
+}

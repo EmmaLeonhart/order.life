@@ -1,0 +1,200 @@
+{
+ "pageid": 14135,
+ "ns": 860,
+ "title": "Item:Q34",
+ "lastrevid": 290794,
+ "modified": "2026-12-22T05:28:08Z",
+ "type": "item",
+ "id": "Q34",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nolah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Lammes in the line of Bios, in the Gaiad (chapter 12)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0f01e72fb76c449f8b21ea1aad5022b97962e9a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 33,
+       "id": "Q33"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q34$F90ABAB7-9766-48B0-8594-62CD1AF3F3B2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bda9f179d7a9d007a4718247b8b4d72fc33dd014",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 77,
+       "id": "Q77"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q34$85604CA6-E600-4225-971A-6999839E840C",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "06de72e3f2d957706f4fe92ae745ce1305eaff8a",
+     "datavalue": {
+      "value": "ed89d5c2-f9b6-44d0-89ea-64507f660cfd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q34$DB3957B3-6D3F-4BB9-8B06-04734397C235",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "25da74e606424a7c829948f17e7852acba32cc00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2845,
+       "id": "Q2845"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q34$0478AB1C-3908-47C6-B4DB-92EA839A910B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2f2587a28e5e5d8ba5409e0a138099c145bf6588",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 33,
+       "id": "Q33"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q34$DC9152EB-07C6-45CE-B9BC-BB6D8B4A332F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q34$2876969D-6C26-47F3-8981-816D99FDAAEC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nolah",
+   "badges": []
+  }
+ }
+}

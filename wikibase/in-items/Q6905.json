@@ -1,0 +1,180 @@
+{
+ "pageid": 38767,
+ "ns": 860,
+ "title": "Item:Q6905",
+ "lastrevid": 292583,
+ "modified": "2026-12-22T15:29:35Z",
+ "type": "item",
+ "id": "Q6905",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carcina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6905$9129AA15-B27A-4B50-976A-0293B69041E2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "78d3479949cc3f68b432f2a2b7bfd7cffd6ca31c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 589,
+       "id": "Q589"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6905$EA98DE4E-C622-4EBB-BE84-687AAA75FDD1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "34a067f906dbed3e9408f3acc4114dc5253f6839",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 589,
+       "id": "Q589"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6905$FD3471AA-1715-4C9C-9447-9F736233F02B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e8d5b6a96c61bd8c774486e079a6523ec7db9714",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 580,
+       "id": "Q580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6905$59578FF2-CCE1-4BFD-8818-44A7E973D1AE",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6905$C7773D76-62C7-4764-B4AB-AA7C7CAB83D6",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2c1c58b355d8ff8973016cff2fff7b3fe1961262",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 580,
+       "id": "Q580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6905$0D55E6F0-4178-4592-BE33-DD2BB4A0F311",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7757bc809723a160110de4477745025b1fedc14e",
+     "datavalue": {
+      "value": "Q5038169",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f5b151bca354d83d527f1014609696398bb5a7d2",
+       "datavalue": {
+        "value": "Carcinosomatidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6905$C9442086-A64E-4462-8434-15AD0FE05377",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

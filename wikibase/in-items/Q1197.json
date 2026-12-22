@@ -1,0 +1,645 @@
+{
+ "pageid": 29928,
+ "ns": 860,
+ "title": "Item:Q1197",
+ "lastrevid": 294540,
+ "modified": "2026-12-22T18:46:05Z",
+ "type": "item",
+ "id": "Q1197",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alouattos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the howler monkey, in the Gaiad (chapter 125)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "cf4de5a043d42b0c5b23ff42b0669e2e38870742",
+     "datavalue": {
+      "value": "1d1b6ade-b52c-4db4-97b8-d31df6f67e00",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1197$2A9CAECA-1202-4BA3-8C8C-651A9BD993D5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1197$F2C20A34-6FD5-4434-952F-DC901446CFC6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7151d3bcf23571958eb2a76d8723d73fa9efaa77",
+     "datavalue": {
+      "value": "Q504247",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b9db5c4343f67db08d637d425b6c9fb31e27b09d",
+       "datavalue": {
+        "value": "Alouatta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "f7ac3ec06506179700560ca5c75b8378b01142a0",
+       "datavalue": {
+        "value": "572810",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "d1eb0dcb9158cb5ce0b1ef3a46508c2c6d84091d",
+       "datavalue": {
+        "value": "9499",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "a31d3144a589d0dc22d9c51a922abb6c176653fe",
+       "datavalue": {
+        "value": "41553",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "86dec2bff59cbda13aad28e2da7c428aeded45df",
+       "datavalue": {
+        "value": "12100374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "c2340b6cbd934f0a8fa7285c26f833f6c88f804c",
+       "datavalue": {
+        "value": "92602",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8a73dc014ad9e8f3c33c7b5aa0f9b4a37d55e49a",
+       "datavalue": {
+        "value": "2436647",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "8e230b4c53e4faeb5f8a484b9d10ec4f19edcc77",
+       "datavalue": {
+        "value": "0077277",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "bc6209d16e45d6a8ca404044c102e7d7362f7ee2",
+       "datavalue": {
+        "value": "1ALOUG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "ab28920386e617537795646797536ff686428aeb",
+       "datavalue": {
+        "value": "Alouattinae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d0276ff8059633ea34b0224a35af7712e043657a",
+       "datavalue": {
+        "value": "animal/howler-monkey",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "508279c18b2d2067cede7bec389efd64206d2c6b",
+       "datavalue": {
+        "value": "1007369",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "7d0b5626084325fd095603e39251b68a39b459b4",
+       "datavalue": {
+        "value": "43434",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "1756abe8bd820a33ab323ef2b51378ed604bd3a1",
+       "datavalue": {
+        "value": "4146751-6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "5479f41ef5ff1d3b9fbb0bd7b92119d2079869c4",
+       "datavalue": {
+        "value": "D000508",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "500909c135fc8a1cad4d3588fec5b4b528239ec2",
+       "datavalue": {
+        "value": "2780707527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "2b157781d596c1ed2c9d64b8b360c0f02192dcc3",
+       "datavalue": {
+        "value": "3502350",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "4ff6473261981c4c1d0315e5e24e43a1abd48c5b",
+       "datavalue": {
+        "value": "HowlerMonkey",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "764ad5bdf01514b20152ac99f573f8dd3d9e25f9",
+       "datavalue": {
+        "value": "/m/02cby3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "667f079583e1c77980e879f7208fe698b1310ad2",
+       "datavalue": {
+        "value": "296352",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "d4930660a0ce9a37e0dba9fec265149ae6142cf6",
+       "datavalue": {
+        "value": "01FA1E29-EE76-4844-A05E-7D5D10E1871F",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "ae4c746455d28acde94e34d1f043fccbc2674d06",
+       "datavalue": {
+        "value": "95778C36-20A8-F10F-D45F-80BA0D5D1EFA",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10242": [
+      {
+       "snaktype": "value",
+       "property": "P10242",
+       "hash": "cb0fd8eeca329fff5d64eca07e9e614b4c381903",
+       "datavalue": {
+        "value": "00269/eu_a_2699/a2699",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10242",
+       "hash": "9c260dffd900d06a8ec232f19240ee6eb78932c7",
+       "datavalue": {
+        "value": "00408/eu_a_4080/a4080",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "28c9439e4c44d90ad15d197515c2d10851e7ffd7",
+       "datavalue": {
+        "value": "brølaper",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "c2e01dc33a815c88411b1fef670a7b2f65fdbd21",
+       "datavalue": {
+        "value": "brøleaber",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "631986369801b0c2ce3f5d76e173dcd42d10c64d",
+       "datavalue": {
+        "value": "02495291-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "5606cdbd88efd2c08b970743ee7c2feac7527e9a",
+       "datavalue": {
+        "value": "6295H",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "5c7b61f894b93579933d90d25f92212bb50aa9df",
+       "datavalue": {
+        "value": "C0002184",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8647": [
+      {
+       "snaktype": "value",
+       "property": "P8647",
+       "hash": "909c6585cf2801a35c11a0398b58dc37c590611c",
+       "datavalue": {
+        "value": "sj2021055574",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "5ecd26538ac14c36b9f7d686293cc785f092c246",
+       "datavalue": {
+        "value": "aluata",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "c38ac7846b61e481dfcec74099b6b45399db0f31",
+       "datavalue": {
+        "value": "489216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "af4745a051b061a18765f43b9a502dc21882166b",
+       "datavalue": {
+        "value": "fr:Singe_hurleur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "b17b2266c43a6ae4cd32c6ded67ea28b00b21054",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.988.400.600.075.050.075",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "870e16c4e02b6a52b3f75a4c4fc112759505aaf4",
+       "datavalue": {
+        "value": "92602",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "4888ecbfaf00edd84753875e086344fdc0c36e90",
+       "datavalue": {
+        "value": "concept/14e98b25-40fb-4f10-b7b9-cf982c71ab5a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "830a605ac171059cc2172808ffc2230c65e8e978",
+       "datavalue": {
+        "value": "sh85062666",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P830",
+     "P959",
+     "P842",
+     "P846",
+     "P1296",
+     "P3031",
+     "P4024",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P227",
+     "P486",
+     "P6366",
+     "P2924",
+     "P8408",
+     "P646",
+     "P3606",
+     "P1746",
+     "P1992",
+     "P10242",
+     "P4342",
+     "P8313",
+     "P8814",
+     "P10585",
+     "P2892",
+     "P8647",
+     "P12385",
+     "P9157",
+     "P12800",
+     "P672",
+     "P10907",
+     "P13591",
+     "P244"
+    ],
+    "id": "Q1197$369FFD84-62A6-40C9-B64D-629C591DD744",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ded50eee406253005b22f1a3634502950651072f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7249,
+       "id": "Q7249"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1197$EB2515CA-2E14-4956-A247-9F44E10D0059",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "04254aa8ec2686f5f916bcd857dd9bc68d860654",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7249,
+       "id": "Q7249"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1197$5EF34EB3-71B6-418F-99CF-4EA1732A93A0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Alouattos",
+   "badges": []
+  }
+ }
+}

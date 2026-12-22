@@ -1,0 +1,259 @@
+{
+ "pageid": 14633,
+ "ns": 860,
+ "title": "Item:Q532",
+ "lastrevid": 293111,
+ "modified": "2026-12-22T16:22:38Z",
+ "type": "item",
+ "id": "Q532",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Necta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trilobon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "89a27c0c7790c8b66234c1a7ab8c7a8ae49c40fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$6A9A5732-6C32-4214-8D5C-142AF6E390CF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6082bd1a4380da49c0e1123efb327aa8bac47d02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 533,
+       "id": "Q533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$30A25D4D-1457-4F31-B1FF-2D500E8198E3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "10ff72f53d383cf8425f51c83c75422c40c7e55b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 534,
+       "id": "Q534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$0FEA6A43-9161-4C05-8DE9-95BAB36D3602",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5aaa8f34ebf81a455ba2cb003ed68c0e89bc2d2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 535,
+       "id": "Q535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$7D34316B-B6ED-4920-A4EE-D726563BC482",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "50034de4905e047075debd3a643d0e52b2acd3f6",
+     "datavalue": {
+      "value": "4a62d992-8593-4f34-94f2-40f1dfa7fea1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q532$289133DC-C5AF-449C-AE90-7FCECB1A1048",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "962018ccd7b6be71e4526e8ee78ff1bab8979ca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$766C4153-5596-44EE-BB04-D2BEFAE2AA72",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q532$CDB78C62-133E-437D-901B-113F2FF3BB89",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "802636c551a11cddd7c5b12abfb630a364661153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2967,
+       "id": "Q2967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$8BF8BFDC-056A-4953-A2D5-E29432F335FA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7c9f918ada574c1efb9c92ea6130df4f2d929bf0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6875,
+       "id": "Q6875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q532$FBFE65BA-51C7-4884-B6A8-E0709F0941B1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Necta",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "pageid": 38780,
+ "ns": 860,
+ "title": "Item:Q6918",
+ "lastrevid": 292596,
+ "modified": "2026-12-22T15:30:52Z",
+ "type": "item",
+ "id": "Q6918",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ricinulona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6918$1C00CE09-1103-4A48-913F-1B6A94307386",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ec0ab536eaea507a43b7ed3b58fd2893ade08640",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 614,
+       "id": "Q614"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6918$CBDFDD23-EE2A-442E-BBA2-E817BB41E912",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "98940355e051ce62c34d7582720e751ec102dd0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 614,
+       "id": "Q614"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6918$051A4A3A-EDE9-4EEE-8577-44C7E812E08A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "27b2c6a26d92310355bea5ba385c1be3d4338a71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 604,
+       "id": "Q604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6918$437D84CF-E18A-4ED2-BAAE-E3C92EFC8416",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "378490b822924bb1a80837957dad37f3d9e9f880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2979,
+       "id": "Q2979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6918$72EAEC32-1B01-4991-BC68-78ECABE36BBB",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ac2a1b33ba2c0994b2b7ff56f848319eb2940bb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 604,
+       "id": "Q604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6918$5B8EB619-23CE-45B6-B1DB-3B15FA7F6D34",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b0001c3e4090bca5c66f2f41632abda4080208ff",
+     "datavalue": {
+      "value": "Q19120",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d697438d6f9282b1a4d56e29505b04886166a756",
+       "datavalue": {
+        "value": "Ricinulei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6918$55E77D3D-B228-499E-AEDC-96DCF2DBAAF8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

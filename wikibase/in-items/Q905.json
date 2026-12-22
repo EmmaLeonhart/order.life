@@ -1,0 +1,470 @@
+{
+ "pageid": 29636,
+ "ns": 860,
+ "title": "Item:Q905",
+ "lastrevid": 293921,
+ "modified": "2026-12-22T17:43:32Z",
+ "type": "item",
+ "id": "Q905",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Acantho"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Caradoc's child, the acanthodians, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "60430f37f8183491b6cb8202bca880e9e0428d82",
+     "datavalue": {
+      "value": "f9e53a4f-c9b5-4f9a-b0b1-aaa067aecb41",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q905$87C08097-E18A-45DC-A120-419645B2459E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8a3f9c01e22430a775a4392101826aa51032589e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 904,
+       "id": "Q904"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q905$D6102FA1-1AAF-4A8C-B101-AC181A7CE1D1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q905$F6C4B766-EB41-4FE2-A06D-88CF594E4C6E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "07507343929294aa932a75d52487793660c25240",
+     "datavalue": {
+      "value": "Q130955",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6613e7ac465d2af2897068fdeaa10b4e14df30d4",
+       "datavalue": {
+        "value": "Acanthodii",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c3075ea7f66f9bd5217a181909b90c55c671d5dd",
+       "datavalue": {
+        "value": "/m/03s7z_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "55b4d2a8ffe8e93f54aa142593aa70f7ee703cf4",
+       "datavalue": {
+        "value": "4656026",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "30bcadbe82c00f7510e0676bb131d21dc3e4029a",
+       "datavalue": {
+        "value": "0074047",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "3fe130a20eff46fab4c477c3607d92c5663f2c79",
+       "datavalue": {
+        "value": "34849",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "312f02c8845320ec53b70fe0deeb3f78ae8700cb",
+       "datavalue": {
+        "value": "307423",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "a0f4232f002e90bacb979b18d04000876a30df28",
+       "datavalue": {
+        "value": "1806123",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "7a6757ca8287992a71dcf2d032525eb2a357aad2",
+       "datavalue": {
+        "value": "Acanthodii",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "2e24ebebf2b2f8c925a64e6ecccc329d1f6be69a",
+       "datavalue": {
+        "value": "animal/spiny-shark",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "eb2ecb4f6c089f2d05ceb6a84185951bf1a64d12",
+       "datavalue": {
+        "value": "acanthodiens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "610a250198f5c0a9e370d6a63db3d354e31a3316",
+       "datavalue": {
+        "value": "132542",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "8a106f52f767950c32f461b0927f056bf0b89f35",
+       "datavalue": {
+        "value": "1106",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "cf9bd6adb6010cfe5e89a397645486d4c901a49d",
+       "datavalue": {
+        "value": "281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "649721e0e5c6924f588018d6bf185beda524075b",
+       "datavalue": {
+        "value": "2777808109",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "18e4e798b9a1de3c8568f0fb0d09fd3ca26e98f1",
+       "datavalue": {
+        "value": "Acantòdi",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "df92256cdc91e4b7b382ea31671b8ee677f8a701",
+       "datavalue": {
+        "value": "ph116917",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "1046d070ed152ebdfdfaf0fcfad18bb0a83a15df",
+       "datavalue": {
+        "value": "Acanthodii",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "1a569a12a2661d7eb4d82911ad869e71c246042c",
+       "datavalue": {
+        "value": "acantodis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "e15f453b727891a3e0e55037a80fd421dead9dde",
+       "datavalue": {
+        "value": "5292500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12789": [
+      {
+       "snaktype": "value",
+       "property": "P12789",
+       "hash": "6c1fbd746a4c6eb74de8c937d280e77da1ee723f",
+       "datavalue": {
+        "value": "22",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "71a0ab4090f2517ce46d1c5813b273cd90f4949a",
+       "datavalue": {
+        "value": "67216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P1296",
+     "P842",
+     "P2924",
+     "P3417",
+     "P1417",
+     "P3219",
+     "P4746",
+     "P5055",
+     "P7346",
+     "P6366",
+     "P6706",
+     "P691",
+     "P4342",
+     "P12385",
+     "P9157",
+     "P12789",
+     "P13613"
+    ],
+    "id": "Q905$9B2C8AC6-B41E-443C-85FB-95F9FCA3B2E4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "78ab5c9f5fdc9a13ff9ecc0e69d471fa32b9710d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7071,
+       "id": "Q7071"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q905$BD93CBD2-FDAD-4E1D-BC26-32BB3052966E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bab8005f48433fd222a642826b47cea1df47fca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7071,
+       "id": "Q7071"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q905$D39925D1-18E9-4588-BCE5-D40453EE86B7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Acantho",
+   "badges": []
+  }
+ }
+}

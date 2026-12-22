@@ -1,0 +1,117 @@
+{
+ "pageid": 39101,
+ "ns": 860,
+ "title": "Item:Q7239",
+ "lastrevid": 292917,
+ "modified": "2026-12-22T16:03:04Z",
+ "type": "item",
+ "id": "Q7239",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Basilosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7239$F4042530-68E4-4D2F-AD9E-1E2B2FA9D2EF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8338742ca8c36a0ac4203b4ecd7ceefd756af18f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1185,
+       "id": "Q1185"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7239$22885A40-A600-4693-B80E-D6B8EC186D53",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5e667f02ef4cc4783b07db79941389f471abda74",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1185,
+       "id": "Q1185"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7239$799689DE-B262-44D7-8A23-B7F776B23D7A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e8aa7b8a69d9a4d5153491a235fb13e05e8645b6",
+     "datavalue": {
+      "value": "Q134884",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "beb9dd440014ea14af900bd9530252020a5d4110",
+       "datavalue": {
+        "value": "Basilosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7239$944DE720-4DAB-4B15-8330-93A7AA52BD66",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

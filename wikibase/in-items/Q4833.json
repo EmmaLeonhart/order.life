@@ -1,0 +1,100 @@
+{
+ "pageid": 36622,
+ "ns": 860,
+ "title": "Item:Q4833",
+ "lastrevid": 288749,
+ "modified": "2026-12-15T19:29:10Z",
+ "type": "item",
+ "id": "Q4833",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 333: The Morning Trains"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4833$EFFE34E8-8666-4FC0-962A-F94FF8030073",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "1838a9b5e6fc7e7ad3f836866d216d819b4f90ea",
+     "datavalue": {
+      "value": "333",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4833$5BD43B03-9F83-4A6A-88C3-631045F0A710",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2723f833f746b25a8a99ed2a9f0ff489213e8ff3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4832,
+       "id": "Q4832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4833$5C24F987-653A-4A51-9F77-FD9F6336B7CA",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "47a4c55b39453b8fbab590718de4a2454d3eb98f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4834,
+       "id": "Q4834"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4833$8CA934CA-C6D8-4504-A6E2-47239F2AA811",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

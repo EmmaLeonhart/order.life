@@ -1,0 +1,463 @@
+{
+ "pageid": 29860,
+ "ns": 860,
+ "title": "Item:Q1129",
+ "lastrevid": 294401,
+ "modified": "2026-12-22T18:32:05Z",
+ "type": "item",
+ "id": "Q1129",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quetzal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the largest flier, of Pteros' children, in the Gaiad (chapter 94)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7e55df841fd4357ffe991d307068e810be735db2",
+     "datavalue": {
+      "value": "ffbba980-cbac-4681-8e46-9919ef57bffd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1129$BC08DA11-7EFE-4645-8FB9-F68FB77D3921",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1129$B443CE44-F8D3-43E8-BE38-D0DC06B4FC12",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "474e942a8ff774fd606f901af363d7e66bd2fbbe",
+     "datavalue": {
+      "value": "Q131205",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9f322fb16a283db1bb774d338f1a14647e67753c",
+       "datavalue": {
+        "value": "Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1e9b88a2fcb40adb759e7f0b381c4c8628f9f6a7",
+       "datavalue": {
+        "value": "/m/06bcz",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "263245ee4b6dd4d660ea521f2cdf3bdeedd8e15c",
+       "datavalue": {
+        "value": "38504",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "dad2037d2c8685770598667eed7238423efe6532",
+       "datavalue": {
+        "value": "4532239",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "bc8770bae675aae5c5c17680b32ffcb0ac982a74",
+       "datavalue": {
+        "value": "4818447",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "f53e979fa840e1724976226a8d7c1a6432825039",
+       "datavalue": {
+        "value": "animal/Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "6f6d5f37434ecd6cfcc68ad3cd02c3c59e238506",
+       "datavalue": {
+        "value": "1042058",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "6234f86c48ba648bb7064d178037cc4d1e6b0187",
+       "datavalue": {
+        "value": "523016",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "47024ca0d15b86f84d4ca3698301bfc95d5d70f3",
+       "datavalue": {
+        "value": "2777118025",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "36bd102e2ffca788b53039f0d9afa4c4ac986e70",
+       "datavalue": {
+        "value": "Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "71b7e30d53450904f8d2b70cfd44fd14aca74cf7",
+       "datavalue": {
+        "value": "dinopedia:Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "271d37941f457b35691a6a23db8822b025ecba41",
+       "datavalue": {
+        "value": "prehistoric-wiki:Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "29386a34372e85cf1f5f675e9d42585522c7b609",
+       "datavalue": {
+        "value": "Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "092336df1f211f0dbd01436f90b971768309db0c",
+       "datavalue": {
+        "value": "4946961",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "c73f830947a7a1a568baf908ba02e2943ac061f9",
+       "datavalue": {
+        "value": "38504",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "694d99fef393df33aff593dae671b1005e54f108",
+       "datavalue": {
+        "value": "50752",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "8a0799ba9c74e98d38eabfd978dce7aa14b8f419",
+       "datavalue": {
+        "value": "44218",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "5342cd2ef01e5cd284b716e741a35c55d1b7a1c4",
+       "datavalue": {
+        "value": "quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "11ccca1b5ac936048ecc9e0c2617a57d8eff7efb",
+       "datavalue": {
+        "value": "케찰코아틀루스",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "629b8cc65ecac8be0aa80ccab1057a4bc3fa5c6c",
+       "datavalue": {
+        "value": "concept/f8d606e0-627a-4b3f-9ca9-5d2c44f687a6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "c3ac3b0973825de5c28b69117227e30bb4fb94af",
+       "datavalue": {
+        "value": "FB09A631-4B6A-451A-90C2-12969365CEAD",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14607": [
+      {
+       "snaktype": "value",
+       "property": "P14607",
+       "hash": "4ed02b215349f4089504170dd7470c8b380fa1ae",
+       "datavalue": {
+        "value": "SG6GB",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "0dabc477c715a068a132fc168a61d140f6c3db78",
+       "datavalue": {
+        "value": "SG6GB",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P4342",
+     "P6262",
+     "P12086",
+     "P9157",
+     "P10907",
+     "P7066",
+     "P838",
+     "P11137",
+     "P8885",
+     "P13591",
+     "P1746",
+     "P14607",
+     "P10585"
+    ],
+    "id": "Q1129$A29FABC6-60A1-4041-BD46-85F0D41922ED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bdaa5c07d355beee3ae83207b0453a3330f6e153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7186,
+       "id": "Q7186"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1129$372D5FA7-8E36-4E6B-A456-A304B272C698",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5b0cb58c8c0cc393850a606c0748f490308c680a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7186,
+       "id": "Q7186"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1129$BF67CA0A-C59D-4FCF-AE14-EF37679637EA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Quetzal",
+   "badges": []
+  }
+ }
+}

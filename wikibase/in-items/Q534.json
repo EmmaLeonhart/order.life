@@ -1,0 +1,259 @@
+{
+ "pageid": 14635,
+ "ns": 860,
+ "title": "Item:Q534",
+ "lastrevid": 293113,
+ "modified": "2026-12-22T16:22:50Z",
+ "type": "item",
+ "id": "Q534",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xander"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trilobon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "89a27c0c7790c8b66234c1a7ab8c7a8ae49c40fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$2B99AF0A-3144-473F-BC5D-A85D9571311E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d24782fad7f3a23599742cdef1cc7a7b0eb8ab1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 532,
+       "id": "Q532"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$AACBBB9A-9658-4FE7-9866-03773B532413",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6082bd1a4380da49c0e1123efb327aa8bac47d02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 533,
+       "id": "Q533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$3CAA827B-C46E-4833-BDAD-21D7A7A2061B",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5aaa8f34ebf81a455ba2cb003ed68c0e89bc2d2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 535,
+       "id": "Q535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$92A50E67-2251-4DC0-A22B-D6C3FBA6CFB3",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4dfe942f796b70e780f5fc19db4cd457911b1200",
+     "datavalue": {
+      "value": "7c8b38c1-592c-4a0f-92ed-944eeaf48196",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q534$3A4C9283-D524-478D-8EEB-89AC41EF7B95",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "962018ccd7b6be71e4526e8ee78ff1bab8979ca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$5741F0BE-762E-4A0B-8230-D0A31582EFBE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q534$1826552F-5FCC-49C1-812B-B09809816466",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "802636c551a11cddd7c5b12abfb630a364661153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2967,
+       "id": "Q2967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$3FCF7D1D-504D-4D72-AD6A-8E585B607F94",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7c9f918ada574c1efb9c92ea6130df4f2d929bf0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6875,
+       "id": "Q6875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q534$A89B303D-9BF3-423A-889D-94AA4EB5AC5C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Xander",
+   "badges": []
+  }
+ }
+}

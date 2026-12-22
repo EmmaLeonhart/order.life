@@ -1,0 +1,268 @@
+{
+ "pageid": 30340,
+ "ns": 860,
+ "title": "Item:Q1609",
+ "lastrevid": 281577,
+ "modified": "2026-12-15T13:14:53Z",
+ "type": "item",
+ "id": "Q1609",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dharmaratna"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Dharmaratna"
+  },
+  "es": {
+   "language": "es",
+   "value": "Dharmaratna"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "竺法蘭"
+  },
+  "te": {
+   "language": "te",
+   "value": "ధర్మరత్న"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Trúc Pháp Lan"
+  },
+  "wuu": {
+   "language": "wuu",
+   "value": "竺法蓝"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "竺法兰"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "monk brought to China, in the Gaiad (chapter 181)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7cd7092cd5c98b50ba69c67697091f1e07e1e3e1",
+     "datavalue": {
+      "value": "831121d6-8e12-46a8-aa9b-a07f71ed70ab",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$E093E250-D63E-42ED-9699-341FD00940CC",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1609$5F8C1924-2267-4E21-BE78-BAE210FD45A6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0cf43e805d54d6486e6bc9de242b8841d044f6dd",
+     "datavalue": {
+      "value": "Q15052124",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "01dca136bd0f9255b93d068942812f4704cb79aa",
+       "datavalue": {
+        "value": "Dharmaratna",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1609$0813EDC6-60D3-4577-8EF4-C343B7828483",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "fea02fec9af3ac9f4ed80086eea3e871b6a3dbc4",
+     "datavalue": {
+      "value": "/m/0y625f0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$4E800516-E536-4C00-A353-84C3E702F1A1",
+    "rank": "normal"
+   }
+  ],
+  "P10565": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10565",
+     "hash": "a287648c259714079996ceea558f6ed462f1eecd",
+     "datavalue": {
+      "value": "86368",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$87AD13FA-FA02-43F2-890A-D393499607B3",
+    "rank": "normal"
+   }
+  ],
+  "P7305": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7305",
+     "hash": "9e60daad67d7e2bace566ebfc9000f050a1f2f84",
+     "datavalue": {
+      "value": "4001311",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$285DC451-39B6-49A6-9469-04FD35441B43",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "b4da46dba663ae3a6175a8c79389992b39e13322",
+     "datavalue": {
+      "value": "258455830",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$F553DCAC-9E96-4805-849A-8DF8B484D044",
+    "rank": "normal"
+   }
+  ],
+  "P14541": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14541",
+     "hash": "0aa6573309cf3b0a0b289800f7d347de3fc69b44",
+     "datavalue": {
+      "value": "2Jgj3X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$C357FE55-6623-4828-B339-83C3A74390A5",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "7fe0fca66f38652d034d4c12fa49df6d2a7d011e",
+     "datavalue": {
+      "value": "1217211292",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1609$F7EB9B65-87A2-4AA8-962B-C6C0D5639C22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dharmaratna",
+   "badges": []
+  }
+ }
+}

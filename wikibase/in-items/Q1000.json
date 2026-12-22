@@ -1,0 +1,238 @@
+{
+ "pageid": 29731,
+ "ns": 860,
+ "title": "Item:Q1000",
+ "lastrevid": 294080,
+ "modified": "2026-12-22T17:59:43Z",
+ "type": "item",
+ "id": "Q1000",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vernus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hexapus' son, father of Tails and Collembo, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "04027631ad9f5cf9f78a0ab4fca062a4b676b691",
+     "datavalue": {
+      "value": "f4a116fa-1c50-4206-856b-150d3d366a3d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1000$0287D4B8-C8F9-4534-8B96-C216AC1BF862",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "85ad6581230123a01f1f91d308679b44ec85192d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 998,
+       "id": "Q998"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1000$57ED04C6-69C2-4B14-8A60-02CCE8012AC5",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "82e50ba17d164310fd3d2edd449622e4050888c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1001,
+       "id": "Q1001"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1000$AF5FE31D-AF2B-4552-AC70-4ECA51A93C45",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2beff626a9c1c7f858e54082d6a4078678157316",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7105,
+       "id": "Q7105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1000$AA8D3BF2-ACC2-4F63-ACDB-E73E17A5BDEF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1000$95EB62FC-86F4-418C-A4B3-018E1699A1D6",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f8b2d50cf956728159a669e956d6ea8751f7c651",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7103,
+       "id": "Q7103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1000$EECE3406-C6D2-4124-A38B-66556F85F10F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Vernus",
+   "badges": []
+  }
+ }
+}

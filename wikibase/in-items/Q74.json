@@ -1,0 +1,293 @@
+{
+ "pageid": 14175,
+ "ns": 860,
+ "title": "Item:Q74",
+ "lastrevid": 290820,
+ "modified": "2026-12-22T05:33:21Z",
+ "type": "item",
+ "id": "Q74",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Theia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "husband of Tsuchi, father of Gaia and Luna, in the Gaiad (chapter 14)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b21677e8744df6a562471e080b7b830c667b7104",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 75,
+       "id": "Q75"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q74$7EBA967D-B352-4FF5-A664-469C85799487",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3118cfaee0259ecb33a777bde2f3cd12b9c01bbe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 76,
+       "id": "Q76"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q74$1AF3641B-66ED-4025-93E2-458E543B3570",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5623fdd03700f3c03416265e5666edae82fa95cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 67,
+       "id": "Q67"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q74$F67B708A-B2A9-4821-AC3E-5C3345DDFFCD",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "45dafdbd37fb4aaf1cad027a83e314468c0365fa",
+     "datavalue": {
+      "value": "8ca12a77-d8eb-5805-8b66-a922478197ba",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q74$420A3764-903B-45A3-9193-CCF1BC65A1A5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q74$F053E9BD-92C3-4F1B-872E-598A11FB171E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ce7ac2a0280cf8ed86945b7db0c9520819a8adaa",
+     "datavalue": {
+      "value": "Q1053432",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6080b2afbed64cb7f9929703006e345e233d435a",
+       "datavalue": {
+        "value": "Theia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "d2cd90bdea70465fc6881c83f3c3e022d15c71d2",
+       "datavalue": {
+        "value": "Theia-hypothetical-planet",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "29558eff803d6fc125919dad0911471b23ba525a",
+       "datavalue": {
+        "value": "Theia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "f575af05b00fe5b80d577ec52a95c2150469178b",
+       "datavalue": {
+        "value": "planet:Theia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "bd7f8dd8cc6a3795fb52e33fd6415a13ef85d514",
+       "datavalue": {
+        "value": "space:Theia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "6d781a60efab22ef73cee0e9d3e010c0eff02af3",
+       "datavalue": {
+        "value": "thesolarsystem:Theia_(hypothetical_planet)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "08a6057d52840ae16b0f89b121ae81b4cc511daf",
+       "datavalue": {
+        "value": "/m/0z6v0rj",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "bce569fd1f5504d6143ca3f5434155d75166d31f",
+       "datavalue": {
+        "value": "테이아",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P3417",
+     "P6262",
+     "P646",
+     "P8885"
+    ],
+    "id": "Q74$9C403257-793B-4D7D-9A8B-797761E19124",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Theia",
+   "badges": []
+  }
+ }
+}

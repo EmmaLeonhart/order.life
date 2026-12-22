@@ -1,0 +1,138 @@
+{
+ "pageid": 38922,
+ "ns": 860,
+ "title": "Item:Q7060",
+ "lastrevid": 292738,
+ "modified": "2026-12-22T15:44:54Z",
+ "type": "item",
+ "id": "Q7060",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aranda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7060$364F38C5-A8D3-40B9-A5F7-A14D3C6C6B8D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1605f49859fba5d4ed6e3fcb7cfd93fcd2bfba4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 877,
+       "id": "Q877"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7060$579B3D80-5AB3-4C00-A850-7042A2FBE7A8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "054650cc725c5a4d7a79af7bd1f6d05a4f7b19fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 877,
+       "id": "Q877"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7060$6A4C6826-13EA-4B5E-AC91-778D8BFC82AF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a6eb536a595333637a8e87ecc5865eff86d35080",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 876,
+       "id": "Q876"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7060$8C1D0B60-F75C-4434-8799-E95EEA6A0EBD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c8da604a6ac226dac8c5a18304dc12729c176a3e",
+     "datavalue": {
+      "value": "Q762648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cb6b262f4ff798fd47cfff581fa83c8762514b20",
+       "datavalue": {
+        "value": "Arandaspis prionotolepis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7060$61493935-165B-4ECD-B79C-A3473ED6F501",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

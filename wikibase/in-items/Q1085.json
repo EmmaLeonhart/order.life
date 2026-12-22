@@ -1,0 +1,625 @@
+{
+ "pageid": 29816,
+ "ns": 860,
+ "title": "Item:Q1085",
+ "lastrevid": 294243,
+ "modified": "2026-12-22T18:16:10Z",
+ "type": "item",
+ "id": "Q1085",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bichiros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Actinus' eldest, the bichirs, in the Gaiad (chapter 68)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d4242b7898ee45f08461b51db3507162efa3466c",
+     "datavalue": {
+      "value": "ea1bfa76-20df-485f-a4dd-8dbc46ad06fa",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1085$2AC23FA3-12E7-4EF7-B36F-4A96CA340A11",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "74820c6b4493e688d53ddd46f3435281871ce861",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1086,
+       "id": "Q1086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1085$B8613E27-DDAA-4802-A4DC-873953611006",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8371349cda4a68844cd151a25821594b8a954caf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7145,
+       "id": "Q7145"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1085$C39D1682-7EA4-49A9-8B94-B6BD3F3A2307",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d1844691a926b3d94b43fc69a39bc8c9a3e75b85",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 960,
+       "id": "Q960"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1085$387729FB-4FC9-4552-B550-1097EA724B36",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1085$13ED0F9C-9C80-4B32-A621-47F435B13DF2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d9d21c8d414c1790e8d958f2252ea7bd10fe36fc",
+     "datavalue": {
+      "value": "Q271792",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1413641cd97bfc38735907d5da004569af78ed79",
+       "datavalue": {
+        "value": "bichir",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "171a2beb4d56c02bee0d4b4b4957ca3360382cd5",
+       "datavalue": {
+        "value": "161054",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "47a5c9b51a5a962eafa9e2ef49515cc116b508e7",
+       "datavalue": {
+        "value": "8289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "94c076e88de8f239303bffc7c49760a4b026e265",
+       "datavalue": {
+        "value": "/m/01j89n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "700457f7a696536087008e9f0380db924ff45a65",
+       "datavalue": {
+        "value": "154639",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "33e7c78bda315ffede40b5cd5fcb895ea1e8047f",
+       "datavalue": {
+        "value": "5165",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "2f449aeaa4665fca1d9d8587fd8351113981d1d2",
+       "datavalue": {
+        "value": "131419",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "b6c365a196cfe99259617c7217843acdd6568ca2",
+       "datavalue": {
+        "value": "5087",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "e45e17cdf0bc9a35631a1692afb0373d9abcdf7c",
+       "datavalue": {
+        "value": "animal/bichir",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "aebaac17a02abb6111c6e71091522923ae90ddf0",
+       "datavalue": {
+        "value": "Polypteridae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "c9c32c80199c9b00ad0d2c73bc919021e1de0bcc",
+       "datavalue": {
+        "value": "114321",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9fa7bab00023d81c908e5a6fcc59688129c73b9b",
+       "datavalue": {
+        "value": "114148",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "6085bb88923fa5f58ae8e5b392a6e34ead7bf830",
+       "datavalue": {
+        "value": "15457",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "1c790385e31b2e35d27c36aaaead4c0abfb3235c",
+       "datavalue": {
+        "value": "86003",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "f184abc06a4e98a7f1ca7652cb141d48200d7b1e",
+       "datavalue": {
+        "value": "0133274",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "035f34c5a6bd01d1f6c4fb8c04689f60ee900dcd",
+       "datavalue": {
+        "value": "2776898406",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "5f40b421a7412e6e467a89a11c96bdba451cbeee",
+       "datavalue": {
+        "value": "1307",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "3bd276d76a834e6d1ab855321f9a6a99c9aebca1",
+       "datavalue": {
+        "value": "204174",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "9f03ed71472637547ef13dc43af36b46bc1f6df4",
+       "datavalue": {
+        "value": "6B752745-FFC1-441A-FECA-07A6FD54FBC4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "1c6b5cc31bb83c92a4c2fa4fd0863ae68c824b67",
+       "datavalue": {
+        "value": "627LG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "337ff1fe653f32aa09b65f0c0fa5f65b86898189",
+       "datavalue": {
+        "value": "3995800",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c724ccdcf9c237fa1aaf34b72c212ea41e511f8a",
+       "datavalue": {
+        "value": "C0998982",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "8bb78959be7c2835bcead10f1c26d9cfb58e56a6",
+       "datavalue": {
+        "value": "polipteriformes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "32ab39673c838c022f42fc9639dd801f098beb8f",
+       "datavalue": {
+        "value": "458429",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3984": [
+      {
+       "snaktype": "value",
+       "property": "P3984",
+       "hash": "8efa45d17b1913dd40f7ec56619892cacdbd5aa3",
+       "datavalue": {
+        "value": "Bichirs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "dbe36aa37c7b065af5ff0d29c998d948f082227e",
+       "datavalue": {
+        "value": "concept/1a889e5c-14a0-4546-aa61-fc992e29d90f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P646",
+     "P850",
+     "P830",
+     "P842",
+     "P846",
+     "P1417",
+     "P4024",
+     "P4728",
+     "P5055",
+     "P838",
+     "P3151",
+     "P1296",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P10585",
+     "P7305",
+     "P2892",
+     "P12385",
+     "P9157",
+     "P3984",
+     "P13591"
+    ],
+    "id": "Q1085$713F383A-C9EC-464D-9CC6-041105AB4839",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "97bf9a34d34e9d0db4d1f41fa74bd0598e2d75f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7095,
+       "id": "Q7095"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1085$00BB67DC-E441-45BC-9347-54AB626291CB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1c1c8bdd5f61df6428a2b07e8afe3422756ee32c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7144,
+       "id": "Q7144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1085$B5252830-7AE8-413C-8080-9254B6D7F740",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "935f00c28e931b558f76cb8d97b2084d8344e5f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7144,
+       "id": "Q7144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1085$F1BB8D91-9E22-4368-8B5B-8170A60A668A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bichiros",
+   "badges": []
+  }
+ }
+}

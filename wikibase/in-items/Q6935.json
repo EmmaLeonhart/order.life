@@ -1,0 +1,201 @@
+{
+ "pageid": 38797,
+ "ns": 860,
+ "title": "Item:Q6935",
+ "lastrevid": 292613,
+ "modified": "2026-12-22T15:32:35Z",
+ "type": "item",
+ "id": "Q6935",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cilliofera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$43150AAB-9CD5-41CC-8D41-E3255E566DB0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a232f58914a0540d790286f1541c552ca1d77700",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 649,
+       "id": "Q649"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$9A454CDA-0ACA-43FB-897D-A3F5BBD4E684",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9bc2688fe5cf3d493466e0fe8e0bfb4953080616",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 649,
+       "id": "Q649"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$780483D2-8F19-4465-BFB8-E0C34184B2D1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f04698299ee2454b3c250c1eaf7a44a46a4a152c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 191,
+       "id": "Q191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$B6194030-9594-42FC-B418-107D5779A4CA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5a55691c1a6c7c3d1a6ee468f6fe6445b97e9052",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 219,
+       "id": "Q219"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$96F0F058-C0FF-410E-9EBE-1DECE40B005C",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9450741a2e18940a09e213ce250ba7be361bdca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2883,
+       "id": "Q2883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$AF3ADDB2-63AB-4D78-A93D-7ECCF1AF1842",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "30531f0d5df0fad812021726fe18dd76b8f5285d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 191,
+       "id": "Q191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6935$57F74123-1F29-459B-8F36-0BAD42FD12E6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d97de9b128001679dac6a5f29e7a9c29d4c6d1f6",
+     "datavalue": {
+      "value": "Q106345",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8eb9861adc4d4bb5b4ef2a2f2b5c134c830f9e06",
+       "datavalue": {
+        "value": "Ciliophora",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6935$56E0AE6A-0F59-48CA-823F-9E586A6ACDA0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36390,
+ "ns": 860,
+ "title": "Item:Q4601",
+ "lastrevid": 288517,
+ "modified": "2026-12-15T19:12:05Z",
+ "type": "item",
+ "id": "Q4601",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 101: The Feathered Ones"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4601$CEAFD5E4-006C-4B57-94E0-9616F62EB0DD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0362fdb4f683a61076b66d927bb23bb8ecccabfc",
+     "datavalue": {
+      "value": "101",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4601$AA3AF56A-E78B-4AA2-8D4B-C08C95D2B4C2",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "8ae1fa9f5c5bdeff346875dddba7e71ee7a9c090",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4600,
+       "id": "Q4600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4601$A6F38EA8-575C-49D6-AAC1-FD2E91E554C8",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "e3fbe645a436331efb640cc8374b9186adcf0a5f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4602,
+       "id": "Q4602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4601$65B8BEB4-5B28-488A-84D9-BD233FEA79C2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

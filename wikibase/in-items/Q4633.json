@@ -1,0 +1,100 @@
+{
+ "pageid": 36422,
+ "ns": 860,
+ "title": "Item:Q4633",
+ "lastrevid": 288549,
+ "modified": "2026-12-15T19:14:27Z",
+ "type": "item",
+ "id": "Q4633",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 133: The DE Split and the Toba Catastrophe"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4633$D8C72D17-255A-45D5-97A8-38E6C25BCF45",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4456d7ee1d4344f82e1bc061449ab34335770af1",
+     "datavalue": {
+      "value": "133",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4633$C82A08F9-F4CF-427E-BF55-8355504CFFD8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a531c20563b032a42d7c95771a790738548ca534",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4632,
+       "id": "Q4632"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4633$BE939840-3B51-4A6E-B3BB-5174B90DEF59",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "1eb4bfcff05391a6d2a0f14294de87738cf851f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4634,
+       "id": "Q4634"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4633$FAF5D993-076E-4125-9543-1C213D29BA96",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,400 @@
+{
+ "pageid": 29766,
+ "ns": 860,
+ "title": "Item:Q1035",
+ "lastrevid": 291847,
+ "modified": "2026-12-22T08:50:00Z",
+ "type": "item",
+ "id": "Q1035",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stega"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Pandericthus' wife, in the Gaiad (chapter 61)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d9d2b84bb0c40aa98be357daab58cd9100ce46a0",
+     "datavalue": {
+      "value": "87b33d0f-8893-4ae3-82e4-4384b4285588",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1035$43E2768E-9947-4154-8F7D-4063703B76B8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e3e92b45a46166194c63ea79f00b273b9f20a833",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1034,
+       "id": "Q1034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$7037EF62-D2A1-4F8E-80C9-723A0045635C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "05bc897772e90427ea87cf07b3bcf691dd6fdfc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1036,
+       "id": "Q1036"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$F8BAC6DF-F036-4FA1-A14B-23AB7BB58DAB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c168f56ec2dd3220c61dcf98966fddefea2c6365",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6805,
+       "id": "Q6805"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$11048694-7609-4E89-8F89-BDC189A3199C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1035$F48FF608-5169-4492-A28F-F4CFF530F3D2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0cfa0b5c3e029f1db473b155c51816bff69e5f37",
+     "datavalue": {
+      "value": "Q150821",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b6ec99a51607367e52cf9ba7226b12a5f0ffa9fd",
+       "datavalue": {
+        "value": "Elpistostegalia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6725e7aa6766a76db687fb1ab24aafb540f53f6e",
+       "datavalue": {
+        "value": "/m/04ljgpp",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "cec3b21c38e3f14b2c7ed04a784581eaa0b41564",
+       "datavalue": {
+        "value": "219423",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ab607d2fcb6f32ac969011dad3446eb91b9396a8",
+       "datavalue": {
+        "value": "2778437478",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "4802d1d64b6ef1429e4de7b7bfd85891c773f3cb",
+       "datavalue": {
+        "value": "16201",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2d165cff971415d24016e3a3219c6144fce2d2c5",
+       "datavalue": {
+        "value": "11907",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P6366",
+     "P838",
+     "P5055"
+    ],
+    "id": "Q1035$8DDC604B-F076-49F2-9D22-A3A2B78EEA15",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "71a6135784a900545980bdf42f65c8609484b482",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1033,
+       "id": "Q1033"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$598D66B7-DF4E-4A1B-8338-291ECF75A977",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8c1ade6d1d35543ca1dd9f77c7ac89b308f94365",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6804,
+       "id": "Q6804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$39CAB737-408C-4149-9ED1-BC8849F67B47",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2c26443fa969eb0b7a1d63e3e6b66daad1fbf908",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1034,
+       "id": "Q1034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$23DF760C-7D6E-481B-B169-CCB0A9ADAAD4",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3cf8d6833f3926bde9382139031ebba289359abb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3007,
+       "id": "Q3007"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1035$19DD0247-9C4A-45B4-AA5A-4F546931FCAE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Stega",
+   "badges": []
+  }
+ }
+}

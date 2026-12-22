@@ -1,0 +1,117 @@
+{
+ "pageid": 39048,
+ "ns": 860,
+ "title": "Item:Q7186",
+ "lastrevid": 292864,
+ "modified": "2026-12-22T15:57:42Z",
+ "type": "item",
+ "id": "Q7186",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quetzala"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7186$FA7FA102-BD45-485D-A1E2-3FBB4903F2D3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cefbccc9f6b12cc5d57055808c39c84e6dae7443",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1129,
+       "id": "Q1129"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7186$2618509E-2B24-46A4-AC73-8892B64021CB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "76392682e28dd29cddb5a6d6c7c61313f25fd132",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1129,
+       "id": "Q1129"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7186$8E8D65FF-C017-46A7-A8AB-E706EA199448",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "474e942a8ff774fd606f901af363d7e66bd2fbbe",
+     "datavalue": {
+      "value": "Q131205",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9f322fb16a283db1bb774d338f1a14647e67753c",
+       "datavalue": {
+        "value": "Quetzalcoatlus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7186$15EC02F9-FB41-46B6-9438-04D2B40A0CF1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

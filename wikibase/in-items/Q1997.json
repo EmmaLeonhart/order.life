@@ -1,0 +1,104 @@
+{
+ "pageid": 30728,
+ "ns": 860,
+ "title": "Item:Q1997",
+ "lastrevid": 274996,
+ "modified": "2026-12-14T09:55:20Z",
+ "type": "item",
+ "id": "Q1997",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quetzalcoatl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the Feathered Serpent, in the Gaiad (chapter 238)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3d2b9cfb022de96c5884bb8085c50719b97016ce",
+     "datavalue": {
+      "value": "58a7a16d-8a0e-4136-a952-ea54b60e36e4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1997$3CC5461B-9F97-4575-BCBF-48437CD8C9F7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1997$14E8AE8F-8C55-49E2-8109-B2C535F10576",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Quetzalcoatl",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "pageid": 38978,
+ "ns": 860,
+ "title": "Item:Q7116",
+ "lastrevid": 292794,
+ "modified": "2026-12-22T15:50:40Z",
+ "type": "item",
+ "id": "Q7116",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Crassigara"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7116$4A264A31-8423-4D67-8674-D4785CABB5AC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5e51f67838b43af141aa45b3fa9c442c59a25876",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1042,
+       "id": "Q1042"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7116$AF8AA731-E173-4A4E-AE0B-2467B5F9F113",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0525a5e38c26e9c142e8240e4139a57c02005eb1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1042,
+       "id": "Q1042"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7116$21CDAC25-2872-4CBC-8119-6760AB1FF665",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ff6a69cdc182002d3d2008dae3266eec6d3d6e46",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1041,
+       "id": "Q1041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7116$7631E2C5-4026-4849-96BC-0F57955F7E86",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7d0e8735fd688869052c97a4e17d9da310dbff37",
+     "datavalue": {
+      "value": "Q134235",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8fba27ece155d7eb201d10b294312a7cb10b4594",
+       "datavalue": {
+        "value": "Crassigyrinus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7116$D8AC38D8-C386-43B2-A217-03BEDF70A040",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

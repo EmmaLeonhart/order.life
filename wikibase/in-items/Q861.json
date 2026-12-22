@@ -1,0 +1,339 @@
+{
+ "pageid": 29592,
+ "ns": 860,
+ "title": "Item:Q861",
+ "lastrevid": 293862,
+ "modified": "2026-12-22T17:37:31Z",
+ "type": "item",
+ "id": "Q861",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ascos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Orthosceros' son, in the Gaiad (chapter 47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "26507cc902b5e7bbc5ef13f48c2c67afc97de92f",
+     "datavalue": {
+      "value": "185207dc-b62f-4372-a1c1-baa1fb590dae",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q861$4E710ADE-B2BA-4054-9760-C885415BF697",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "904b4242f7834461a1d694e137563dbb3cdc0d26",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 856,
+       "id": "Q856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q861$94C61E94-A7E6-4900-8DC5-BB28459D3DBD",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q861$2234A941-C4A1-4B51-8CE3-6DC480BD6AFA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "55c3969177ce53bf4d5021ae248cade332e76c01",
+     "datavalue": {
+      "value": "Q3624873",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a8bbb73527f3355dd003a7d3b30a88bfa41b4ba4",
+       "datavalue": {
+        "value": "Ascocerida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "bc9c25470a0b6f29ca8431941fd36b0a75f246a1",
+       "datavalue": {
+        "value": "12634",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b3520cb6022257b93b61c9dcad49ca3ade9e6f9f",
+       "datavalue": {
+        "value": "10223",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "b8bb6dc5ea87bd7eb7c12d23e5c94f20bb72b950",
+       "datavalue": {
+        "value": "601705",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "afb79efedebd76fc285c8d0421e71a3500520c9a",
+       "datavalue": {
+        "value": "2777114818",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "8fa2036082a77c5f4156427de3694949250b54e9",
+       "datavalue": {
+        "value": "573",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "4fc84ee22d60bf86b7b7be1de3bb6d721b13db5a",
+       "datavalue": {
+        "value": "Ascocerida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "de5f5ca09791d4f6611206fad1a14eac63514485",
+       "datavalue": {
+        "value": "/m/0gz2p0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P5055",
+     "P838",
+     "P6366",
+     "P7346",
+     "P8408",
+     "P646"
+    ],
+    "id": "Q861$DC6C2C9D-F168-48BC-88A5-C11A9F30BF73",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "acc74314df947a43855b33a73f0bf76930cc8bbb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7049,
+       "id": "Q7049"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q861$87D7C144-2599-41F6-B784-60F4E4919EFA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "96ceb58802bb0b67be23a4fdb5d7c2d0376fa3a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7053,
+       "id": "Q7053"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q861$C710F325-22BE-498B-84E3-F0D704B2BBFD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "08e055443d9dd2ec542f9347e4f144837500286d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7053,
+       "id": "Q7053"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q861$551F2CBB-ED18-499C-AF9F-2113C772D0CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ascos",
+   "badges": []
+  }
+ }
+}

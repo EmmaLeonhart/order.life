@@ -1,0 +1,138 @@
+{
+ "pageid": 38836,
+ "ns": 860,
+ "title": "Item:Q6974",
+ "lastrevid": 292652,
+ "modified": "2026-12-22T15:36:28Z",
+ "type": "item",
+ "id": "Q6974",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Echiuros"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6974$B588FF39-B500-47FD-8382-616928D5EE57",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c58b2811f55cd4d0ca984422306883ab09f0790b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 739,
+       "id": "Q739"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6974$72650FF2-F03E-42D1-B8AF-64BA80217817",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4a107b520387abf329cb7eb0c0551cec0d6d57e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 739,
+       "id": "Q739"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6974$CF3162E4-E854-4330-A775-2AF60BEA521D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "be1ea195e08f5883669734db11758a4f9a6bdead",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 738,
+       "id": "Q738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6974$B05F0EE5-C7F8-4193-AC5E-DA061393CCE9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "833eb08a8d46dd03a960b189d4a3b7b26c834849",
+     "datavalue": {
+      "value": "Q64119",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c9c847d8c43b8bf56ebc61513e097ca7dc394cbc",
+       "datavalue": {
+        "value": "Echiura",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6974$AC878603-1161-4BA2-A557-E50D0A931596",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

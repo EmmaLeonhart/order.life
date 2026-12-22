@@ -1,0 +1,387 @@
+{
+ "pageid": 14411,
+ "ns": 860,
+ "title": "Item:Q310",
+ "lastrevid": 290973,
+ "modified": "2026-12-22T06:02:37Z",
+ "type": "item",
+ "id": "Q310",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cloudina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Cloudi, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d293d1b0abda29a1458b4bf9c57df2f6af735e6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 305,
+       "id": "Q305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q310$3F955A4D-0D49-4709-B84B-262A01B28E64",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b7bf162486c1c70c406c14233cdf83e7af8b4a99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 311,
+       "id": "Q311"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q310$C7A421A4-1CE1-4B89-9E36-E56362A0F79D",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3289bcbfd25a6dc06777f68ae1a01252b000368f",
+     "datavalue": {
+      "value": "beb97d06-4137-45a7-8419-ec2e4d877e33",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q310$C627F5D1-0A81-47AE-9291-769B4A2389C9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "4eda18704bab8a3deff383dfcda8faf3ec3e2586",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 305,
+       "id": "Q305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q310$8D7B398D-ECB6-45E3-85EB-A2544EDEA170",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q310$12F8CCB0-55F2-4029-815D-BBF67A2BC253",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a0d990320bbbccdcd72a7fcbd64aa50fb2c1350d",
+     "datavalue": {
+      "value": "Q509074",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6de46ea5561388e196e69a3ed07b6a077598ee28",
+       "datavalue": {
+        "value": "Cloudina",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "5d3404fc6617e5528232e38c2cafb5e0b6924a37",
+       "datavalue": {
+        "value": "/m/0bv9j",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d4fa0ccac1e2bce722bd9cca0e6ca00d42c5f63b",
+       "datavalue": {
+        "value": "2319158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "25551c9dc931dce828a4a0a136f6b1c7a6539e79",
+       "datavalue": {
+        "value": "7338",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f4b362d98c1c83795f8d6aba992d180cacd1d391",
+       "datavalue": {
+        "value": "8322",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "86e8d57447c8fe66736dd4fb2adf113c2811a920",
+       "datavalue": {
+        "value": "1322560",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "85e512a87a16c16c0b03cf28da6a063fb1150428",
+       "datavalue": {
+        "value": "52308896",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "4c35b094f2170a02e5bcbbfa3be2f76079e0cd5a",
+       "datavalue": {
+        "value": "4987682",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "1ddb8c0ad8abdde4ed5028dc69f7bd13ac5be46c",
+       "datavalue": {
+        "value": "5924314",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "28a5e2c26438f2ba4c42c6147a908955becd4cd6",
+       "datavalue": {
+        "value": "7338",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P5055",
+     "P830",
+     "P9157",
+     "P10907"
+    ],
+    "id": "Q310$366425D9-655E-4AE1-A5F9-275F5B02C50E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8c9a5f159ccf69489b1067919d2d368ca59c8b0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 311,
+       "id": "Q311"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q310$633DC95F-A6DC-44BB-8907-29D9A7890845",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ee730cebb9b7cc439c36c6b1d421f7fe8b42ee83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 304,
+       "id": "Q304"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q310$F2BA0D20-D8A1-483D-AFD9-E79DC481BD4F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "590d0985c9ae675fdf381e8b76ba17d18e816e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2909,
+       "id": "Q2909"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q310$99FACC82-B3E8-4790-9D0C-A2B621025576",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cloudina",
+   "badges": []
+  }
+ }
+}

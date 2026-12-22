@@ -1,0 +1,159 @@
+{
+ "pageid": 39042,
+ "ns": 860,
+ "title": "Item:Q7180",
+ "lastrevid": 292858,
+ "modified": "2026-12-22T15:57:07Z",
+ "type": "item",
+ "id": "Q7180",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7180$7099514C-BF57-4779-ACE1-BDA3585022F6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d81e0e2f9a6fa26dbc903ec0122bce0dba3a997d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1122,
+       "id": "Q1122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7180$368D5DC6-7FC3-49E0-82FE-6C687ABCBBF3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1ec0e6b1f6523860d279cd89c4361ad1407c311d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1122,
+       "id": "Q1122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7180$C2F81E7A-7DFB-412C-9189-9BAD0983E6D5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "028c7e1abad68511aca3fd8b9993d8e14318a00b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1119,
+       "id": "Q1119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7180$82D1AB2C-F490-4E45-8CE5-177F3117ED24",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a41dc79f062d70746b3856794ec7d74b7ad0ca7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7177,
+       "id": "Q7177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7180$891B23C3-6C0B-4499-840F-2E241FB1F244",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9132430c0c82313ea6b9208700f54b2b9396f645",
+     "datavalue": {
+      "value": "Q188438",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "47cb5251baa959c9bc1e8918fc971a594f1b172a",
+       "datavalue": {
+        "value": "Тheropoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7180$82082831-7C77-4418-B689-76B90E6DB2B9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

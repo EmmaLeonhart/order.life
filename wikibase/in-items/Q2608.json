@@ -1,0 +1,174 @@
+{
+ "pageid": 31339,
+ "ns": 860,
+ "title": "Item:Q2608",
+ "lastrevid": 282527,
+ "modified": "2026-12-15T14:27:42Z",
+ "type": "item",
+ "id": "Q2608",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Satoshi Nakamoto"
+  },
+  "es": {
+   "language": "es",
+   "value": "Dorian Nakamoto"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ドリアン・ナカモト"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "도리언 나카모토"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who wrote Bitcoin, in the Gaiad (chapter 344)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bf3c406d720c28966084917557db4c1db01445e4",
+     "datavalue": {
+      "value": "808a15a5-2cce-4663-97fd-61dc5099dcd0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2608$59B2F912-8EAA-4B5F-9168-939FBF47D695",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2608$CEE60C3D-85D4-4CAA-B2AA-2D21DB39A55D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b843c28e18345e976ee51fac837486c96b501765",
+     "datavalue": {
+      "value": "Q140906910",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "35168e739c9d719d2726d9c114112b4a76677147",
+       "datavalue": {
+        "value": "Satoshi Nakamoto",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2608$90821B65-B8D0-45C7-B698-0F82E7C0CA5C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ff67e23ba18ca3d1a61acb5402c842ac489e4c65",
+     "datavalue": {
+      "value": {
+       "time": "+1949-07-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2608$04A52F67-0F13-46BA-B313-9D5F9CC0A8BB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Satoshi Nakamoto",
+   "badges": []
+  }
+ }
+}

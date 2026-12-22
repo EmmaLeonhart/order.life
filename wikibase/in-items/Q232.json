@@ -1,0 +1,368 @@
+{
+ "pageid": 14333,
+ "ns": 860,
+ "title": "Item:Q232",
+ "lastrevid": 292090,
+ "modified": "2026-12-22T09:15:55Z",
+ "type": "item",
+ "id": "Q232",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Myzo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Klepton and Okra, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0eb80d083b7ac98adb85c089229df3c993a83287",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 246,
+       "id": "Q246"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$06FA40E3-3584-46E0-8BE3-34A2F91948E0",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c71c0ebb216e7c0e15d4049bbfc7f4108a54ec9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 247,
+       "id": "Q247"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$E3A2F56E-2DAE-431A-A84C-BE1CF1DC4922",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3bf56dd6cccf01ed785e589c8a4de9e7f48c23b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 218,
+       "id": "Q218"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$58C81C26-B69C-4313-9A1B-57A54BC6ED3D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5a55691c1a6c7c3d1a6ee468f6fe6445b97e9052",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 219,
+       "id": "Q219"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$F862B42F-AF48-4537-8E6B-F8CA070C5626",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fa53932e25078311434e2562af7e9450db45d536",
+     "datavalue": {
+      "value": "Q1096964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "27463414bea7521c1baa9f981d06f96896e1d6fe",
+       "datavalue": {
+        "value": "Myzozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q232$41042A4A-425B-4E5E-A237-B70A71397E17",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6549e2844376f9fdd82d7ea8f5205c2ffa730b1e",
+     "datavalue": {
+      "value": "b8ead09b-6452-4abf-a804-a69eb2bea778",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q232$C6EF4E2A-3C35-46BF-AD32-49DF8F174F7F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "52180a3c221d5e96c36051c9ac14fda8269f023f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2887,
+       "id": "Q2887"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$31459B92-FE89-426B-B882-40B10167D269",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ac32bb8dbbdda1e3d218aff281b48a3817548350",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 218,
+       "id": "Q218"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$6B19DE9F-F325-4813-BD54-DFDBA7AC696D",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q232$DCAF2D4B-1AD5-4122-9845-0FC9BB875AD0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "68e4db1ad12ad270b1dc5ad799e258e8a442d8fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6734,
+       "id": "Q6734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$25DD53A7-403F-424A-8C07-1ADA96977EFB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fa7811add4f00ec101be6055cfbd613b4397af20",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6734,
+       "id": "Q6734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q232$5B118741-6E05-4503-A24E-F56D227CA56D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Myzo",
+   "badges": []
+  }
+ }
+}

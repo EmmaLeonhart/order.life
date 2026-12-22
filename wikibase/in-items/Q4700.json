@@ -1,0 +1,100 @@
+{
+ "pageid": 36489,
+ "ns": 860,
+ "title": "Item:Q4700",
+ "lastrevid": 288616,
+ "modified": "2026-12-15T19:19:19Z",
+ "type": "item",
+ "id": "Q4700",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 200: Ireland and Brian Boru"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4700$D878BBF4-694E-4FAD-8C54-D61033830C32",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "29b05a933f159cc0875d463e821873e4f5260e3e",
+     "datavalue": {
+      "value": "200",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4700$2FF9F6FC-39C1-43C4-86FD-F542FDA807D9",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "4b4d75caf8c3c5e8d64801730660354d884e474b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4699,
+       "id": "Q4699"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4700$372CAAEA-5C4E-4B57-8BE2-A25E6B147721",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "cd806b7a12f3d45124f04915d89a2fc144f5a288",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4701,
+       "id": "Q4701"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4700$1E93F1C3-D256-45E2-B402-F6EBF6F83338",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

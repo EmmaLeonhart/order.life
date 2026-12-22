@@ -1,0 +1,232 @@
+{
+ "pageid": 29863,
+ "ns": 860,
+ "title": "Item:Q1132",
+ "lastrevid": 294407,
+ "modified": "2026-12-22T18:32:40Z",
+ "type": "item",
+ "id": "Q1132",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thalattosuchus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cruros' sea-crocodile, in the Gaiad (chapter 99)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5a3e160aaf64714c61ad043573337ffabaf61344",
+     "datavalue": {
+      "value": "b013ce27-f72c-4835-8b05-88fd544b1f3a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1132$9370F2AA-DE3A-4E95-90CF-95E628F47788",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1132$AF786F1B-318F-40AD-BCA5-20A4B02E45B7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "89a875c2e76404cc57b894ea0cf947d9fc0f880d",
+     "datavalue": {
+      "value": "Q2300406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "53699de72955614bb2ee9a374b40b1932a8c4e3b",
+       "datavalue": {
+        "value": "Thalattosuchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "75ef242c92ce122d3879c112632054f481e41c88",
+       "datavalue": {
+        "value": "/m/0dq0ts",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "292b3055343a7f3953fd5a168905b173a4adf9bc",
+       "datavalue": {
+        "value": "92044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "98e0e134ff57ef3254715114cbce8d748c5d99ea",
+       "datavalue": {
+        "value": "10523687",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f4865da3acec6c0df16bfc4e87f386ba4762942d",
+       "datavalue": {
+        "value": "2780729551",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P6366"
+    ],
+    "id": "Q1132$72A2368F-EA7F-47D1-B582-97E10D423E0B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "acc988f5bc4e11be91108a30207bef9f7018950d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7189,
+       "id": "Q7189"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1132$EBD70D5C-44DF-4706-8E53-ED35C9817568",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0af813e95a3952843f5c3642e3a97a23677c3d0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7189,
+       "id": "Q7189"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1132$24A1DDC4-4DFF-4C67-873B-CC95094E67CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thalattosuchus",
+   "badges": []
+  }
+ }
+}

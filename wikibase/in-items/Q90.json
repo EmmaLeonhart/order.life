@@ -1,0 +1,433 @@
+{
+ "pageid": 14191,
+ "ns": 860,
+ "title": "Item:Q90",
+ "lastrevid": 292389,
+ "modified": "2026-12-22T09:47:48Z",
+ "type": "item",
+ "id": "Q90",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Methanius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "husband of Methana, in the Gaiad (chapter 16)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "16b83a51701104fd238b2a0bfc9b49052dce9080",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 89,
+       "id": "Q89"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q90$679F6E46-1C36-4B6C-8AB2-1FCC69948FB0",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2242a7a2e79967ac7e687b9f4a8f0d1f5704a04f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 89,
+       "id": "Q89"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q90$E72A327D-6977-4D11-AEDB-A67D808B73A6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1dc9d5642c85fdb75dc0d4155094b08b34c24256",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 91,
+       "id": "Q91"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q90$B79FE7DD-8BBE-423B-BB5C-4CF3D5126534",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f37e140bfcea52f404d5df3c1e8937bceb1b0d5d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 92,
+       "id": "Q92"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q90$F9DF5B35-6D7C-4A8E-823E-55DED3DA39F1",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1c69464d14e240fbeb79a778a9dafb807a6dfc17",
+     "datavalue": {
+      "value": "901a2215-87af-475d-977b-ea90a4c68464",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q90$66846767-90C0-4E88-B2B8-E20D04132457",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "60e9649061156dcc46e0b14b11d01d882e5819f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2853,
+       "id": "Q2853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q90$8BF43F68-A4D4-4073-AD51-85CAF3CCF93E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q90$ACBBC43F-C3E4-46F2-AA22-0C60ECE979FB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4f34e4c686f9efc6f94a2e5e904fdb79a6fb6044",
+     "datavalue": {
+      "value": "Q1136630",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f316bc44525dba2cc9a6fa69c2522ed980592234",
+       "datavalue": {
+        "value": "Methanobacteria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "000b5b25cbd53e0756d5b3087a51c0ab5e35d557",
+       "datavalue": {
+        "value": "183925",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4f1388a07d08bc6f3ab3227b841131abaaf0df7b",
+       "datavalue": {
+        "value": "/m/02p_1s8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e4da5a4a1d10c38140c602ac25023c157211e8ba",
+       "datavalue": {
+        "value": "7945",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "0575d6836572c15959cde4c0af53affa616f8664",
+       "datavalue": {
+        "value": "416246",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "efb8613cfd1504e560d31d64fef15748924d78d0",
+       "datavalue": {
+        "value": "293",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "19554a6fb0d1a2aed8fcdfaffcd558f7650178da",
+       "datavalue": {
+        "value": "951428",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "706bb6dacbe725aaac67d254e7f9abd41f698475",
+       "datavalue": {
+        "value": "1METBC",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "7ad74fb50bc4625fb6a08e4598abd441b1506790",
+       "datavalue": {
+        "value": "152090",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "a1b695e1aee9a26ab15f0f6eb0e41f8a22a280c3",
+       "datavalue": {
+        "value": "1408",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "23915a3188f4e18fea1b68a49b8e8917f0bfb03c",
+       "datavalue": {
+        "value": "2780575931",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "81d2e82ac420fb8c13faa66ed0a4b6623cf43f7e",
+       "datavalue": {
+        "value": "652",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "b4c9e6a224ecbe3774fb22c509286713bc38387b",
+       "datavalue": {
+        "value": "6225R",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "b50750aebbbb3ba614de814057da656a11221957",
+       "datavalue": {
+        "value": "C0025621",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "98f0f9731bb6668222a557ea81402ffe50f6bd6e",
+       "datavalue": {
+        "value": "820302",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P830",
+     "P850",
+     "P846",
+     "P815",
+     "P3031",
+     "P3151",
+     "P5055",
+     "P6366",
+     "P8707",
+     "P10585",
+     "P2892",
+     "P9157"
+    ],
+    "id": "Q90$A2613D8C-3880-4A78-8BA4-B5B39A816B4E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Methanius",
+   "badges": []
+  }
+ }
+}

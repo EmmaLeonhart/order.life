@@ -1,0 +1,100 @@
+{
+ "pageid": 36331,
+ "ns": 860,
+ "title": "Item:Q4542",
+ "lastrevid": 288458,
+ "modified": "2026-12-15T19:07:38Z",
+ "type": "item",
+ "id": "Q4542",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 42: The Rise of Vertebrates"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4542$72E0EA5D-BFE5-42A5-B0D3-FBCBF6F77B99",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f587682ccb4c1950e11e8e03da699e32fa71dc75",
+     "datavalue": {
+      "value": "42",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4542$E8A74EDE-8585-4B01-908F-DE0048F66047",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2cdb4ba3bbd2c2aef12bee9640ebee861a012596",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4541,
+       "id": "Q4541"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4542$E9B4F590-460D-4C54-AECA-D7B2B3BF648D",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d66978db7c667e9624b0964224231e11e8e67130",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4543,
+       "id": "Q4543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4542$90C49A18-586E-422A-812A-753251983792",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

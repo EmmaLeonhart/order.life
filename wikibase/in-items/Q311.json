@@ -1,0 +1,341 @@
+{
+ "pageid": 14412,
+ "ns": 860,
+ "title": "Item:Q311",
+ "lastrevid": 290974,
+ "modified": "2026-12-22T06:02:49Z",
+ "type": "item",
+ "id": "Q311",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Namacalathus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Cloudi, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d293d1b0abda29a1458b4bf9c57df2f6af735e6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 305,
+       "id": "Q305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q311$CDD7D4D6-529D-413F-A9E2-A74F239E5B2B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b7a8dcfe0cb21413e16862edaebdb21b321151b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 310,
+       "id": "Q310"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q311$D96D0FA5-5C2D-46BE-AF27-D7C5FE2FE2F7",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c1bb49dcd5179ced92bdc49ba136c2eb8306ab21",
+     "datavalue": {
+      "value": "ca514cfc-85cc-494b-b769-a19f07d05e66",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q311$E079E85A-BCBE-41DE-B98D-E70B5DE40869",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "4eda18704bab8a3deff383dfcda8faf3ec3e2586",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 305,
+       "id": "Q305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q311$7F28EA91-44BD-467D-92A6-FB1E01B471AB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q311$E0F45E78-341C-4962-966B-75855BC33C37",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a68a058276d306e09919ab7fe2054c09fcec9a0f",
+     "datavalue": {
+      "value": "Q15104445",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e43be7ede63628bda0c6752bed74d4434f0b20b7",
+       "datavalue": {
+        "value": "Namacalathus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "dbf2cefc6e10086c921e0a568d5946c4477ade34",
+       "datavalue": {
+        "value": "4579160",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b601865c751dc40c103bf7a90d24eb562fbce485",
+       "datavalue": {
+        "value": "1168752",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "96f7d2a606e860d57df598dfa6e225932e0bca64",
+       "datavalue": {
+        "value": "85940",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b76e384691ab433614767eb9c273410552d3197e",
+       "datavalue": {
+        "value": "53725403",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "127baa3c70d69edfaad339dacae5ad1c1cd6d08c",
+       "datavalue": {
+        "value": "4718731",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P5055",
+     "P842",
+     "P830",
+     "P9157"
+    ],
+    "id": "Q311$D7E097FA-EDAC-46A6-A2A9-E935626C16CB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2dfab6c733c92d44c75ea8f0d5f05f2d66f19abf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 310,
+       "id": "Q310"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q311$00E75884-479F-48A8-A35A-2E2805F7EB40",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ee730cebb9b7cc439c36c6b1d421f7fe8b42ee83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 304,
+       "id": "Q304"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q311$0D9B5CA9-4C1E-4053-A153-6A0AB2EB2EC3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "590d0985c9ae675fdf381e8b76ba17d18e816e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2909,
+       "id": "Q2909"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q311$75436257-21B3-4E34-A0CC-A59A9465C387",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Namacalathus",
+   "badges": []
+  }
+ }
+}

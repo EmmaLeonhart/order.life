@@ -1,0 +1,349 @@
+{
+ "pageid": 29490,
+ "ns": 860,
+ "title": "Item:Q759",
+ "lastrevid": 293587,
+ "modified": "2026-12-22T17:10:06Z",
+ "type": "item",
+ "id": "Q759",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Swima"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0857e665ca7a5b511da9c1a77226dcaa99f9dc5b",
+     "datavalue": {
+      "value": "7404f250-07bf-44b8-9396-f7f1441e42ea",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q759$9114B4FC-AE0F-4458-91CD-8A23592800AF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q759$3D5D755B-5A12-40A5-8AC1-E705FE0DA5E4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "805255e4d531113fe6580b9f159e15cb716c4e36",
+     "datavalue": {
+      "value": "Q146032",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ceba9a11898f9de12cedd61a217f82c3a4bd3c2",
+       "datavalue": {
+        "value": "Swima bombiviridis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "26e4aaff988fed8179589370dcce82996896cbf7",
+       "datavalue": {
+        "value": "413515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "6f3cbfeb491a41929837c1424993d3356fa8c513",
+       "datavalue": {
+        "value": "702660",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c7b19c056d0957f57abd31b9b6c89b59ff5686b4",
+       "datavalue": {
+        "value": "2326138",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e43e6bc549655cc8888acd53e724d4e8152dcb16",
+       "datavalue": {
+        "value": "10700136",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "4938ad32eb8bb11185d7c43e2420e79ecfdb5bf2",
+       "datavalue": {
+        "value": "11833235",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "b8dcbb1aa18d94c12a08eac462c42e41c56da9f1",
+       "datavalue": {
+        "value": "52871",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4e76d0ae983146dd745f6aa25e28944e150a2f61",
+       "datavalue": {
+        "value": "2778396320",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6eac26ce2e23bf5bbb92c1bade26182ef61d8827",
+       "datavalue": {
+        "value": "/m/09gqdn3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "27c3cfdc7dc962aa2c95d64f813f6f8f2237f8c3",
+       "datavalue": {
+        "value": "506618",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "48ffe79d7b0253e049d9ea8e5329e98f8b379d3f",
+       "datavalue": {
+        "value": "53K78",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "f4ed25fff136b43b17fd7683a74dbf4746e98f7e",
+       "datavalue": {
+        "value": "C2810023",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6754": [
+      {
+       "snaktype": "value",
+       "property": "P6754",
+       "hash": "bbb93d041b4211a44f82ef52ee705d97ab02af55",
+       "datavalue": {
+        "value": "413515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "6488a12dbd0bead26f1d96f7fb51cff55407dce2",
+       "datavalue": {
+        "value": "1096256",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P850",
+     "P685",
+     "P846",
+     "P830",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P646",
+     "P3606",
+     "P10585",
+     "P2892",
+     "P6754",
+     "P9157"
+    ],
+    "id": "Q759$D98D8D5A-ACE0-4E47-8C1F-9CC1B2235655",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3f227a88e5da4aeefa9619cf2b8115cfcdd8f77a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6989,
+       "id": "Q6989"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q759$0F384F6C-249E-47D6-BA69-2874F0DF7C9F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6e0a5b83b3035c9a743e577dadb5f78ea5d37f16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6989,
+       "id": "Q6989"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q759$61845D1A-D565-43A9-ABAA-339F1AA772FC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Swima",
+   "badges": []
+  }
+ }
+}

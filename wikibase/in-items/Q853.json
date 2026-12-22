@@ -1,0 +1,441 @@
+{
+ "pageid": 29584,
+ "ns": 860,
+ "title": "Item:Q853",
+ "lastrevid": 293822,
+ "modified": "2026-12-22T17:33:28Z",
+ "type": "item",
+ "id": "Q853",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cameromagne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cameroceras Magnus, who overthrew Leviathan's sons, in the Gaiad (chapter 47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2798316ffe19bcd0f3b7ea738d15bed1d733fb89",
+     "datavalue": {
+      "value": "99f3b6db-efe1-45cf-985b-65391799cd6a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q853$AE9A2B5F-71CE-472C-AF82-B97E908BED7E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "173e011882be7518051c081a7608371843f20726",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 854,
+       "id": "Q854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q853$34E441F5-2F97-45EA-8BA9-C8BB607F8FF7",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "56b3f1563d7db5b0ac1c1b5e6946e08caa881d7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7047,
+       "id": "Q7047"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q853$24427016-B8B7-4764-A96D-E286BBE70E31",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q853$E8B1B525-A31D-4C95-9B23-3BAB0038614E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ed1b35747f227d261e5cdb52b2e84ffdf2d40cac",
+     "datavalue": {
+      "value": "Q132963",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "996c878c4eddaede12724fe703180088f4d4b6f5",
+       "datavalue": {
+        "value": "Cameroceras",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "75b786a8b23c183a534f66b187bc0fef2c13b3a5",
+       "datavalue": {
+        "value": "/m/0fmn41",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "72b7c4e698b3949dfce04e5b08c42ace6e918ab0",
+       "datavalue": {
+        "value": "12713",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "9aace8879b19d500995f065a864043e98269ed5a",
+       "datavalue": {
+        "value": "4625100",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "844d3d8c37113edffd96fd9b1a32816ae861e460",
+       "datavalue": {
+        "value": "1305420",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "a7996d5840668d5eccb9a2ce3bee3718582168d9",
+       "datavalue": {
+        "value": "5627",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "7cf7b1f08d38fe38a994f234ebd387f6d7634d89",
+       "datavalue": {
+        "value": "2780399907",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "d37f3c1e7d792a78932ff55f6c7b377e85a4a9b0",
+       "datavalue": {
+        "value": "AD4D9054-CD61-6A60-F05C-44B1FB66F8B0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "20926d3e3dd042c217fcbbdbc56beb299b31423a",
+       "datavalue": {
+        "value": "AD4D9054-CD61-6A63-F02D-46C6FAE6FCC9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d438580770936681bcd9c5d322e5f12783281fee",
+       "datavalue": {
+        "value": "4955330",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "363b431f4816dfa8227d5444b3249efcf4fc7010",
+       "datavalue": {
+        "value": "concept/b40c941e-28ad-473f-a7b2-5e91c09e6c7f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P5055",
+     "P7346",
+     "P6366",
+     "P1992",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q853$4932053B-B653-42C7-8B5C-63257C27FA77",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9e80c8023c1c85ab5e73661d203060067c571f55",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 851,
+       "id": "Q851"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q853$1C495495-7D23-4CB4-8FA4-AD912B52D3EA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4bbab02b4b81849adc96866fac3ef2823a811f20",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7044,
+       "id": "Q7044"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q853$4F13873F-E55C-4007-908C-C148DAEE2DF8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e23633809b8cb6378cf7d661d28dc6166e920b50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7046,
+       "id": "Q7046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q853$1B7D26F1-279B-416D-8503-49F5E127DCAE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c94ff556022abb4ac71448226025a25bd934b9d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7046,
+       "id": "Q7046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q853$9A0BFA17-4DF5-4E11-9859-E68D458792AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cameromagne",
+   "badges": []
+  }
+ }
+}

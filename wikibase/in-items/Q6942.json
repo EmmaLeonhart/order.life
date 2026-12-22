@@ -1,0 +1,117 @@
+{
+ "pageid": 38804,
+ "ns": 860,
+ "title": "Item:Q6942",
+ "lastrevid": 292620,
+ "modified": "2026-12-22T15:33:14Z",
+ "type": "item",
+ "id": "Q6942",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Spongilla"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6942$C470BDBD-38C1-4CA7-A09E-862AD1EAAD9C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cc1ecef649718a71e03b59e5c2ff3c3cf556df88",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 673,
+       "id": "Q673"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6942$FAFA1F1B-A185-42E7-ADBD-447B09A9A50D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3ef6f2ef4a986cd6fc87857e6402e7543b36dc97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 673,
+       "id": "Q673"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6942$D3F49F9C-2DE9-4BA1-B9FF-D5387229F055",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ab682808a10f20fce19c6f192a44c4055e7d971c",
+     "datavalue": {
+      "value": "Q3466817",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5bccfd89f8b8c9cd6db70a2bcf537affd9511349",
+       "datavalue": {
+        "value": "Spongillidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6942$18589F77-FAB5-4DBF-97F8-92636D3DEC02",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

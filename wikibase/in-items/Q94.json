@@ -1,0 +1,273 @@
+{
+ "pageid": 14195,
+ "ns": 860,
+ "title": "Item:Q94",
+ "lastrevid": 292407,
+ "modified": "2026-12-22T09:49:46Z",
+ "type": "item",
+ "id": "Q94",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thermeus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Prometheus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "be95c511f26df6d1697f503d8d7486e1efeef401",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 84,
+       "id": "Q84"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q94$02B05D58-869D-48BE-A2D3-20B5B7BF35CE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "176fe951890cbfe433628061870a066e212755b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q94$51AAB56B-34F5-4860-8F3C-F59140C4BA99",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "41cf06033e9368e0c74e0cc4b3c31aa4c3556abb",
+     "datavalue": {
+      "value": "6d37069a-0b0c-51ed-8cfc-081958bfabf4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q94$E9A07B96-934A-4D5A-BD68-CCEAA68CE4AB",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "60e9649061156dcc46e0b14b11d01d882e5819f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2853,
+       "id": "Q2853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q94$DE2FA4D7-7267-451D-8B84-A19FBD45C86B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "f219d93f4d8766cd17f7dd4bff549636591ed9de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 84,
+       "id": "Q84"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q94$1CA87315-E9B1-4B72-95FF-E5CA03C3FDD7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q94$E8481DBA-BF30-4112-A864-7CCA04484B33",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8a4e19e6f3439c959e9afd770fb41a6bccca4f48",
+     "datavalue": {
+      "value": "Q21447237",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e88297a469807b80d5c0d15749b5abe3b49265c7",
+       "datavalue": {
+        "value": "Thermoproteota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "3fa9e7cea53e938265b1203512b7dd90d10c3285",
+       "datavalue": {
+        "value": "28889",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "a9f482380592b433fe0d53a28b9d77f1586bbce8",
+       "datavalue": {
+        "value": "10807497",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13490": [
+      {
+       "snaktype": "value",
+       "property": "P13490",
+       "hash": "c2b554850fc00c5c45f68e00343eb343088a457d",
+       "datavalue": {
+        "value": "34463",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P846",
+     "P13490"
+    ],
+    "id": "Q94$4B494B7F-2BF5-4534-B89F-ABEA44B60521",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thermeus",
+   "badges": []
+  }
+ }
+}

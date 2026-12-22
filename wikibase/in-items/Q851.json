@@ -1,0 +1,371 @@
+{
+ "pageid": 29582,
+ "ns": 860,
+ "title": "Item:Q851",
+ "lastrevid": 293816,
+ "modified": "2026-12-22T17:32:51Z",
+ "type": "item",
+ "id": "Q851",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Endos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ellesmer's son, in the Gaiad (chapter 47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b6f69c05d2a904042ddc0e699fe4763dea720cea",
+     "datavalue": {
+      "value": "08d3c9c2-f88b-4c00-b4d8-f41abe8eee3d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q851$A05BF50F-8C43-4D80-8C79-7EEAFE56E264",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "dfab4c1cccb655165785568d0e4967c95b18670e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 850,
+       "id": "Q850"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q851$92691A55-66AE-41E1-A0B6-41337C02FFC2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q851$785F9798-C348-4CB1-8C3E-01D8F1F0AAD0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "89ead6843a491616bdecae4122a349523f0745dd",
+     "datavalue": {
+      "value": "Q144946",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8dbf03f9cbd9256e87d9e5c5a88604583e4905d2",
+       "datavalue": {
+        "value": "Endocerida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "3b898a55b49b764eb9fb2f6db3ab20f1a878a794",
+       "datavalue": {
+        "value": "/m/0bmgp1k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "8cb1fb941609efe4852669d934e95eab98609c9e",
+       "datavalue": {
+        "value": "12704",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "782cd77593f65329de515170dbe926653196a290",
+       "datavalue": {
+        "value": "11082",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "897e1670843483c2da27c75b16a9eea82df467b4",
+       "datavalue": {
+        "value": "417143",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "53144066d30df7aa68515ddd7180ac94883bcfa1",
+       "datavalue": {
+        "value": "565",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1aae0a963225cb3670d0358b2ae889b87fd7914b",
+       "datavalue": {
+        "value": "2780888112",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P5055",
+     "P838",
+     "P7346",
+     "P6366"
+    ],
+    "id": "Q851$7E2D06F1-26E8-4B32-A218-2EA27A931D6D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a4c571e082a6f082ad7d3cb11c1c5a67badce048",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 853,
+       "id": "Q853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q851$1A7F9796-A5FC-485F-A17F-4B4C10B2C760",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ebbc8ed7fbf90c871c29035343d5c70115af1ddb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7046,
+       "id": "Q7046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q851$E4E27A12-D1B3-414A-9D3A-26BF4383709D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "17014a4a305c27501e228078e31ffaa7a9b82327",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7044,
+       "id": "Q7044"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q851$F83E5237-F21F-4B8F-BFF1-C42D49D7412F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dcb1cd948d186089c6c5f857e045d335e0a6d60a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7044,
+       "id": "Q7044"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q851$66B8B91B-233F-456B-BA17-0C85B882BDBE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Endos",
+   "badges": []
+  }
+ }
+}

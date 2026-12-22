@@ -1,0 +1,312 @@
+{
+ "pageid": 14220,
+ "ns": 860,
+ "title": "Item:Q119",
+ "lastrevid": 291993,
+ "modified": "2026-12-22T09:05:32Z",
+ "type": "item",
+ "id": "Q119",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Planka"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Splauron, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0c9734b8985775175d68a55da25d62e567056e6c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 109,
+       "id": "Q109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q119$18922D1E-EE98-4E85-8CAB-35844A9F3C66",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "21e3c58e2bc5f938ee8d237e5b62e1fdf2e837b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 120,
+       "id": "Q120"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q119$2D27B9C8-E8F2-488E-8E5C-D9CBE1919AE1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3515d05b1fe11d920e65ced1bce2f64df5b0187c",
+     "datavalue": {
+      "value": "eadd4bb9-9d4c-40d5-b9e8-1d0f7c79b2c8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q119$669B84D9-2583-474A-AD21-1341160E189A",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q119$D83A4CB3-8768-4726-9879-E1F0C309ED7D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d06b533cc99d46ca1e052e703409f2934636cb02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 109,
+       "id": "Q109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q119$C4D6F027-7B0F-4A82-8D7B-125B14DF3BBF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q119$F690AB9B-634A-4648-98C3-578949332BC2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1aac5b405dd7c6079afcb32d6d3d4428567a61ee",
+     "datavalue": {
+      "value": "Q18674593",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "415911d4fd62b51b50b3a4910382d01d50778d39",
+       "datavalue": {
+        "value": "Planctomycetota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "6d515064ff5e5cee4374c651de7635d947c0baba",
+       "datavalue": {
+        "value": "10815135",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "8461811425d7575d536ab84ce4f59413528fb8ff",
+       "datavalue": {
+        "value": "203682",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13490": [
+      {
+       "snaktype": "value",
+       "property": "P13490",
+       "hash": "d1c4fcdfb6589d8a10ec3d8c7a5dad10d27abded",
+       "datavalue": {
+        "value": "1966",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "dfb9ddebf2104ddc1d4b9e92854fc1af8df76c1a",
+       "datavalue": {
+        "value": "1330408837",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P685",
+     "P13490",
+     "P227"
+    ],
+    "id": "Q119$88077ED5-F947-4AE3-BEF6-B733B0C46911",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Planka",
+   "badges": []
+  }
+ }
+}

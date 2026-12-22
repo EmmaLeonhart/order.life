@@ -1,0 +1,315 @@
+{
+ "pageid": 31143,
+ "ns": 860,
+ "title": "Item:Q2412",
+ "lastrevid": 282339,
+ "modified": "2026-12-15T14:13:19Z",
+ "type": "item",
+ "id": "Q2412",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Seyyid Bey"
+  },
+  "de": {
+   "language": "de",
+   "value": "Seyyid Bey"
+  },
+  "es": {
+   "language": "es",
+   "value": "Seyyid Bey"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Seyyid Bey"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Seyyid Bey"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Mehmet Seyit Bey"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Mehmet Seyit Bey"
+  },
+  "pap": {
+   "language": "pap",
+   "value": "Seyyid Bey"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Mehmet Seyit Bey"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Seyyid Bey"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Seyyid Bey"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Seyyid Bey"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "minister of justice, in the Gaiad (chapter 313)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8caa3ba828e000c69f8a268ae97cfeea5316257a",
+     "datavalue": {
+      "value": "ffbdfff9-f74b-4c4a-9434-58b57825a65c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2412$3E1E4A23-E2FF-4BA4-B267-F04B59BADDEB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2412$4D2F31EF-39BF-4FD0-9E63-E9548FABCA94",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b2f443c5b3ecc5450fdddf3dc2e6226e34d8d554",
+     "datavalue": {
+      "value": "Q6089334",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0a4c78bfc8298fcdd7d8922f5632465f79098fd9",
+       "datavalue": {
+        "value": "Seyyid Bey",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2412$62ED28BE-F5D3-45ED-B2E6-5A95914170F9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "11830d205292eef586958b2be14302065e3a71bc",
+     "datavalue": {
+      "value": {
+       "time": "+1925-03-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2412$94FDEE99-0999-496F-B34C-B076E2657C00",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "96e377f60845048a25e463eafa648aa391c4aeeb",
+     "datavalue": {
+      "value": {
+       "time": "+1873-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2412$BC827999-46A5-423A-96F8-D8E155A057B8",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "ecabd2fe344d1b79d66877f24da178473cba1f60",
+     "datavalue": {
+      "value": "133078841",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2412$EB9BEA46-9D85-423D-8B28-94ECDBD877CD",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "55618c00fc26697be56b63cdcb7e561fafe9ce74",
+     "datavalue": {
+      "value": "78691311",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2412$CAD4F5C6-4D87-4901-85C4-BED46A55C3FB",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "70d6cd54bb42d6fe9c348415fa00bfe9843a74db",
+     "datavalue": {
+      "value": "/g/122227kz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2412$02F92D09-2784-451D-9826-C537387512F9",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "8a9d9c596fd35f553d1720b118ac720336d151d5",
+     "datavalue": {
+      "value": "E39PBJkD6qGdBRFcBJtwDjpQMP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2412$8B20CBB3-8BDE-4ACF-8151-B2968364CEED",
+    "rank": "normal"
+   }
+  ],
+  "P7314": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7314",
+     "hash": "b726cbd297b0a8a1c109a17b82dae85a1e0987da",
+     "datavalue": {
+      "value": "seyyid-bey",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2412$B341DD54-A1D3-4899-9B15-329AB67AB380",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Seyyid Bey",
+   "badges": []
+  }
+ }
+}

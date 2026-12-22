@@ -1,0 +1,201 @@
+{
+ "pageid": 38712,
+ "ns": 860,
+ "title": "Item:Q6850",
+ "lastrevid": 292528,
+ "modified": "2026-12-22T15:23:56Z",
+ "type": "item",
+ "id": "Q6850",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stolida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$DE834E48-5A90-4668-9D36-5F7B2DE0096E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "afd113687716380d04454a0aa58ad6bd6a6b421e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 439,
+       "id": "Q439"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$92CA0328-119C-49C7-B2D1-650ADE704019",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "67058a959301243e21d799905d9a27b34a204cf6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 439,
+       "id": "Q439"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$60FBC944-3133-4CCD-A71C-9216815B15E0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7d654c9c39f1d4ea4ae55b356678ee0b820496a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 429,
+       "id": "Q429"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$EB4FE54D-1E6B-4689-AB16-85D0CCA762EA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "21211de3668253eb89cb0c6317ada9dd160705f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6846,
+       "id": "Q6846"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$5C2931F8-002C-451F-9AB4-610876F64ECB",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6ed29cd3fdedf58b41dfd429e738c6e59d5c9638",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2945,
+       "id": "Q2945"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$B7FD7E14-99D0-44B0-8D03-C539A67993D1",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "84545e6c323788d1253bed4000830624b783c55a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 429,
+       "id": "Q429"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6850$556B33A3-7B19-4A80-B8A8-F4F0102C92C6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b33c370ac227fbee6fd3ecfa6296cf09bedc876c",
+     "datavalue": {
+      "value": "Q1587376",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0a5879f4f8c3669cd766a4202f8c17fce90a91a7",
+       "datavalue": {
+        "value": "Stolidobranchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6850$1AEE0976-678D-48B0-8724-02AD6A2E139D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,178 @@
+{
+ "pageid": 38813,
+ "ns": 860,
+ "title": "Item:Q6951",
+ "lastrevid": 293444,
+ "modified": "2026-12-22T16:55:46Z",
+ "type": "item",
+ "id": "Q6951",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rotiferina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6951$C6E5AA7E-08EB-4C2A-B6D4-8D276E4FE511",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4b1b77f3acfacea3c5768799a0a209bed463649f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 695,
+       "id": "Q695"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6951$315840A7-07BF-4FC9-A793-C635D8399CE2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "65b007dff506aacbd745b2a464df4a88891ea0e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 695,
+       "id": "Q695"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6951$18DDBA11-BFD8-4B44-AEB0-1486FB167DD2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c823cb3e86b4c142be49ab690edad7f862fb454b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 694,
+       "id": "Q694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6951$C0676690-9C18-489D-A398-E23A531C6A96",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "10da91c769f70e7c5b2fa4cbcf7a2e6319ed4b20",
+     "datavalue": {
+      "value": "Q180148",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4c4e6c29ddcdba5a9a94d70be8502dafffdc5b72",
+       "datavalue": {
+        "value": "Rotifera",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6951$A26EA660-B206-4F95-AF48-E42AD3589E84",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d5d762eaa690df844f04d603c61048f6edffa54d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6952,
+       "id": "Q6952"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6951$F85DDD29-0117-4112-878D-070D1C5EE3C0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "35da25fd2b5ea14fbd5c015c1264ae8e43920f5b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 691,
+       "id": "Q691"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6951$322104D8-573F-41D9-BBD3-CBB7CCE269B3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

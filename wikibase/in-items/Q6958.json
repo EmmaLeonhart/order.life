@@ -1,0 +1,117 @@
+{
+ "pageid": 38820,
+ "ns": 860,
+ "title": "Item:Q6958",
+ "lastrevid": 292636,
+ "modified": "2026-12-22T15:34:51Z",
+ "type": "item",
+ "id": "Q6958",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Onychodictyona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6958$CE031841-3145-4515-AAD1-781A239921B4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "34126519942f26d5a671a51dbe32554bace02661",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 714,
+       "id": "Q714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6958$69F1B18A-5B66-4E8F-8006-543E40F0EED6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a90fd33358737b0f990b3e8442bba5d868dc91ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 714,
+       "id": "Q714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6958$6C8BA5E9-579F-4987-91C1-DFB06553D6F0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9cebe496e7721d3c00f1a2335149871a95a5de24",
+     "datavalue": {
+      "value": "Q3882788",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b879b0d6f2665a869d9a12dd09d9a09aed426bf4",
+       "datavalue": {
+        "value": "Onychodictyon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6958$DFB143F8-4C8C-4ADF-B8A3-D22B5374B60E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

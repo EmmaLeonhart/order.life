@@ -1,0 +1,501 @@
+{
+ "pageid": 29898,
+ "ns": 860,
+ "title": "Item:Q1167",
+ "lastrevid": 291969,
+ "modified": "2026-12-22T09:02:56Z",
+ "type": "item",
+ "id": "Q1167",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Euarchos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Boreos' son, father of the primates and rodents, in the Gaiad (chapter 117)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "cd60866874ff23d2fa8be5fcdacf745f86b15cfb",
+     "datavalue": {
+      "value": "4eb8f4f5-8c7d-4411-9ab6-2cf4f559e89c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1167$95808158-3C29-4262-98A3-F15AC8DB0890",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "501b228e7daba7686a9bd69eafaf438133f98cb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1166,
+       "id": "Q1166"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$C9B69F28-1E9E-4714-B088-1B65F849AEA0",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1167$51A095AA-CA8A-4F74-B824-2668A355C83F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ce2089e334a7639dc037ceca88af8d8078722342",
+     "datavalue": {
+      "value": "Q471797",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ee94ff28304eac58a64925423eab75511f6e1f4",
+       "datavalue": {
+        "value": "Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "de305876ddf89065f6ca1e90ff401ffbafdbf83a",
+       "datavalue": {
+        "value": "314146",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "dc9458ea2c9e9a6b676e0a91f4e9fd09cc918534",
+       "datavalue": {
+        "value": "/m/02r7b_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "10b60f82da853c6643dd819830fe55bc88b6d28f",
+       "datavalue": {
+        "value": "40107874",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "6c8d213ba71a18d446783cc0e292dcf116f32b6f",
+       "datavalue": {
+        "value": "137728",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "ab0838754d60fde6eb780841454adc1d4f6610bc",
+       "datavalue": {
+        "value": "Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c46a67fc3b0da53836a95e5fec24644bbb5415ac",
+       "datavalue": {
+        "value": "2777304812",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "14bb605a3db634500625e5ceb97f441ac6935734",
+       "datavalue": {
+        "value": "Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "b36f958f3f9fec2285266f98c67b37e8c3539567",
+       "datavalue": {
+        "value": "848323",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "086f934d4aae2f8a74a612084c020b5968074e39",
+       "datavalue": {
+        "value": "C1670686",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "f9f3426e33df4d3e3e12c8c2d3512ba2547e3c13",
+       "datavalue": {
+        "value": "fr.animaux:Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "13c77fb3be996bcf3dd8b001f95ec0def09bcf66",
+       "datavalue": {
+        "value": "dinopedia:Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "b341afc49196cc8d611d01513c45fe49322c8708",
+       "datavalue": {
+        "value": "Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "3537c0db6953f9fa5bdc627985a1fc1b3c4de166",
+       "datavalue": {
+        "value": "392222",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "4331e099603c9c405ee753cf697db5ce774fb3b7",
+       "datavalue": {
+        "value": "137728",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "12236c06a953871d8b2c79d2e4137a561fc1d745",
+       "datavalue": {
+        "value": "Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P830",
+     "P842",
+     "P4024",
+     "P6366",
+     "P8408",
+     "P3151",
+     "P2892",
+     "P6262",
+     "P12086",
+     "P9157",
+     "P10907",
+     "P8313"
+    ],
+    "id": "Q1167$BC306F11-9525-4090-BEDC-B20104C40690",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3712ca5cb062d7ca21380231c24b3b12464f27d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6821,
+       "id": "Q6821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$FFA22E81-E176-4538-9A11-A7713FC03F4A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d9172462ecc561a425c2a6320ca4d2668ac9a9d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6822,
+       "id": "Q6822"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$7FC8EF7B-AFC9-4968-86F7-7F63DA709F3B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4ad87fe3b88e87d4546b1f91f1cbd5c8a6ebbdfd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6822,
+       "id": "Q6822"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$134C745E-3900-4CAB-B50C-C32A94377C94",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "ed199fe571cd984a197d7637e65b313a48517a0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3041,
+       "id": "Q3041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$CB2AF5F0-B226-464A-AE59-4F1C950F845A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "183a50eae2cb97bbfc08c8527b9ff703b98791fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6823,
+       "id": "Q6823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$FA84DB60-D008-4526-BCAB-26286E4B0BF6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "67cdcf851ef5ccf5d93d83a32ae1c2b1d4f88b45",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6824,
+       "id": "Q6824"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1167$6C9AA040-859E-49F2-9ED7-501FA470A927",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Euarchos",
+   "badges": []
+  }
+ }
+}

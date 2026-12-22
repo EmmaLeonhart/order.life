@@ -1,0 +1,323 @@
+{
+ "pageid": 29881,
+ "ns": 860,
+ "title": "Item:Q1150",
+ "lastrevid": 294447,
+ "modified": "2026-12-22T18:36:45Z",
+ "type": "item",
+ "id": "Q1150",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ankylos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the armored tank of the ornithischians, in the Gaiad (chapter 106)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "58ed52eacef11aafce608f198e9f9fdd85dcb881",
+     "datavalue": {
+      "value": "dfa69327-80f3-4890-bf05-267b68668718",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1150$1FCF9377-36D4-4AA8-B60D-163CC682B639",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1150$2C701C95-0629-46C6-BA0E-819594EA8408",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b8de5ee327126b16a946b88da579626262cd29b4",
+     "datavalue": {
+      "value": "Q273617",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "19829989f3b6337df0accc2f15994c777f68aa7f",
+       "datavalue": {
+        "value": "Ankylosauria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2b10f0f091e46506abcf8ef1d7139fc124114bf6",
+       "datavalue": {
+        "value": "/m/03j5yj",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "63a3fd48644a6cccb346fdcab58ffdf1d35f7d65",
+       "datavalue": {
+        "value": "3014674",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "c495bdbf45f0bc85a80c094476247cb96209d331",
+       "datavalue": {
+        "value": "147920",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "12b31304a23ef87f76fc5826e04c66373f54f94c",
+       "datavalue": {
+        "value": "animal/ankylosaur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "25c5389157f27d6b8449b9948e04db01fe6d9c29",
+       "datavalue": {
+        "value": "132546",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "65f243fe23f9fb2d57b23b85305e76ab8ca8f4a2",
+       "datavalue": {
+        "value": "694817",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "0c7f96416f971ea93414be12f222de6249c74a6c",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Infraorder:Ankylosauria\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1b639a7285d4002371c3ab9b38bbc4aa7072f4aa",
+       "datavalue": {
+        "value": "2779290237",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "d76d03d2c7b675938f2161c86f8881b480ec2245",
+       "datavalue": {
+        "value": "646657",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "aeb08e9523f5ede2ce5c411d842af2a05bc7627b",
+       "datavalue": {
+        "value": "38816",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "23475ab4c2f171f660bd588dad87ef4750d432b3",
+       "datavalue": {
+        "value": "pansardinosaurier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P1417",
+     "P4746",
+     "P2924",
+     "P4839",
+     "P6366",
+     "P7066",
+     "P10907",
+     "P3222"
+    ],
+    "id": "Q1150$CF12F259-F6FB-4224-AE71-34757EA3BED6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f7b7b76e40e3f96577b884a9d0b6edef6f9f091c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7207,
+       "id": "Q7207"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1150$5F2B91FF-007F-4DD4-8BCB-ACEA483E0953",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a5c56b568422a04e3abbbfd710e32152668eba09",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7207,
+       "id": "Q7207"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1150$6CD718C6-F581-4F54-9B9F-AAAB8C26D19E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ankylos",
+   "badges": []
+  }
+ }
+}

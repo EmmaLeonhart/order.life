@@ -1,0 +1,491 @@
+{
+ "pageid": 29942,
+ "ns": 860,
+ "title": "Item:Q1211",
+ "lastrevid": 292016,
+ "modified": "2026-12-22T09:08:00Z",
+ "type": "item",
+ "id": "Q1211",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ardipithos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 128)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "87a2ac684db0c1da149cc63df542490089234460",
+     "datavalue": {
+      "value": "dc15c2e0-c816-4c5f-b057-d3839d4563f0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1211$75416589-F628-490A-A006-DD27557BA778",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1211$AA45A88C-C829-4CDD-8678-6CC047C8BECB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8decba38fc1d3521aa6bb42c95b9be83807ea9ac",
+     "datavalue": {
+      "value": "Q106565",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "67473f457838c9c005e45ce64227dcef95db317a",
+       "datavalue": {
+        "value": "Ardipithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "08735a2a7e6323ca4aa2e974477823f529e91d9c",
+       "datavalue": {
+        "value": "/m/0mfl",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "90e4e1cbea7c3b961787a6287db4a5cf61b6c8b2",
+       "datavalue": {
+        "value": "83059",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "3ac9239f115fb72c4632215a3c80696b02954ed4",
+       "datavalue": {
+        "value": "4454216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "e54cb8e327f3a4e80167fc7000a6de3acebe250b",
+       "datavalue": {
+        "value": "4827629",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "073110ab001fb8e1cd2b32d08a22f1bb29581b3a",
+       "datavalue": {
+        "value": "sh2008000634",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "1edebe51807792f80d574d6fa83c98a77981bb4b",
+       "datavalue": {
+        "value": "Ardipithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "d5d91b23ee4e32acfc4e2d058bf9a6582e0fe68a",
+       "datavalue": {
+        "value": "1222967",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "0ae844720c4999c591c8d5c2ef77009053444fcf",
+       "datavalue": {
+        "value": "2777464158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "c008ddf185f0e762046a137e092e86a65ea53539",
+       "datavalue": {
+        "value": "Ardipithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "ee0f074315f7850f2f41bd16c15472fbf23b58a6",
+       "datavalue": {
+        "value": "198977",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "c4817d1d194f5689e7bfab3bcf500fcabe4ad149",
+       "datavalue": {
+        "value": "987007539917805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "42ed5cf2bdfcc210cc89438c7262095c879cc6e0",
+       "datavalue": {
+        "value": "Ardipithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "4afaa1bfbc4d40de9bf6101b75f9816c25c9faec",
+       "datavalue": {
+        "value": "Ardipithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "bbea2483bb7c4c30f2130cf9da76f7648496e85a",
+       "datavalue": {
+        "value": "32368",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "c002da992e98ec892e622c298ca405584b3a523b",
+       "datavalue": {
+        "value": "3607705",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "b82c45c18c298cf8a74a2f3ffecb6fb3a3d2635b",
+       "datavalue": {
+        "value": "83059",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P244",
+     "P3417",
+     "P5055",
+     "P6366",
+     "P8408",
+     "P9545",
+     "P8189",
+     "P8313",
+     "P4342",
+     "P838",
+     "P9157",
+     "P10907"
+    ],
+    "id": "Q1211$C61C667E-1C87-434B-B559-7D8B146EC1DA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fd510fc9d6f33d929a6d0081a983ffab79e528d4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1210,
+       "id": "Q1210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$71EEAA44-C1AF-4C02-BA7D-E863DEE6EF2C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ba9fbc1cba5f255df05bb979cf01855575534a2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6830,
+       "id": "Q6830"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$4495019E-1493-488D-9F9B-430DED626FA1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9023bf64b698a8ec9565862915b77a2b6681fc7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6831,
+       "id": "Q6831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$93B2F308-1D18-4885-B894-F56B8B55078F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7b334019d2f2b92953491d59b89c2b9d747ed1fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6831,
+       "id": "Q6831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$84F8FC90-6431-4207-BCC5-3462E8DAF3D6",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "bfec0ffc661c25c11ef302cde7518efc57e657f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3057,
+       "id": "Q3057"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$99B6DC45-8F28-4E88-8570-AC0058A62F1E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b32e9fe5f207c8080936a664ba113de813cbd4af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1212,
+       "id": "Q1212"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$325A611C-9F26-40CE-906A-2B2A5810FFA9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e4d61e9ce0a21890e66ea394a2dbc0b3c484b52b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6832,
+       "id": "Q6832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1211$BEC985FA-D1E9-4CB2-A80A-A839CA0FF54D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ardipithos",
+   "badges": []
+  }
+ }
+}

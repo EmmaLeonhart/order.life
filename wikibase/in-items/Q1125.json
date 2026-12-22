@@ -1,0 +1,557 @@
+{
+ "pageid": 29856,
+ "ns": 860,
+ "title": "Item:Q1125",
+ "lastrevid": 294395,
+ "modified": "2026-12-22T18:31:29Z",
+ "type": "item",
+ "id": "Q1125",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Plesios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Nothros' heirs, the plesiosaurs, in the Gaiad (chapter 90)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5727c718c4cc60b00179885556c8f888feba83c5",
+     "datavalue": {
+      "value": "071ec177-f071-4e2b-8f6d-b0693c779d09",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1125$0BF6D49E-7F74-49ED-BA4F-3E664BD4B00C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1125$5C92856A-61E0-4E3B-8ED9-624816C05D89",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6f4ee4139a753c9ed71a8ce6b177362d4309a140",
+     "datavalue": {
+      "value": "Q269195",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "223b856f203a15ddd4909635b5f35238bfebf778",
+       "datavalue": {
+        "value": "Plesiosauria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "3e4ff37165c3f75ce9177e0346f6c48cc44ef795",
+       "datavalue": {
+        "value": "30277",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "aa72fed9d615ca204bc7bf7823a4d8c62c4d53d9",
+       "datavalue": {
+        "value": "01215066",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "73c1d4e6a40578fbf908ab30d8f12f9591a3a4b9",
+       "datavalue": {
+        "value": "/m/04zdpw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "9ac4c8d0fac996ca86bf252d3c43739608956c97",
+       "datavalue": {
+        "value": "380398",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f21a0e2be3d8a6cbbaada248ac443d907c618aea",
+       "datavalue": {
+        "value": "246043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "76b45ddcb8687c0bfafa7b5d70afdc4a309c743d",
+       "datavalue": {
+        "value": "300310272",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "754ca7a85ebe2e91ff5cfa8aca5be10350e60fa1",
+       "datavalue": {
+        "value": "animal/plesiosaur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "60253dd94061da92be794663c3527e87cb7e05dd",
+       "datavalue": {
+        "value": "132601",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "33c521aa865720e4d19271b4ba83a2a5f2824cdf",
+       "datavalue": {
+        "value": "10509",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "a8cec06b0b26fb609cf02cdd381901bab29b82b5",
+       "datavalue": {
+        "value": "4592687-6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "3058d211c38aa158333ee4e545a75d4b782b55e6",
+       "datavalue": {
+        "value": "2777719566",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "07a02bd532fc68b9af9e2e75b95989cdec42b45f",
+       "datavalue": {
+        "value": "46559660",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "96c97ac15e84231b960c865a2d260e9d92b4c0a5",
+       "datavalue": {
+        "value": "12372321p",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "467a506dcdb4058722905231009cd303f38a507d",
+       "datavalue": {
+        "value": "sh85103481",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "dfb9e0d2601aeab57ad6302b06ff099ba5cbc9ce",
+       "datavalue": {
+        "value": "987007555700205171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "0cd1365b99e98d9adac4ccc19d26ca73a4933b09",
+       "datavalue": {
+        "value": "plesiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "d651ae9d954c0b80f56f0165d5db455681f669d6",
+       "datavalue": {
+        "value": "Plesiosàuri",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "792832eda29b2c15b02fd13d821b4b8e571a30c9",
+       "datavalue": {
+        "value": "svaneøgler",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "31cf2ce0785c48b1b657dab093a3ac18f769e0de",
+       "datavalue": {
+        "value": "ph150534",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7772": [
+      {
+       "snaktype": "value",
+       "property": "P7772",
+       "hash": "1d6b036b36671581478f671b430e471d7e939d80",
+       "datavalue": {
+        "value": "mary-annings-plesiosaur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "0a6a05da85a8a362aee42f5400ed34df2b9450b9",
+       "datavalue": {
+        "value": "68799",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "3f3d0c9f9460ec6915bd1875443a5e4bba4f447e",
+       "datavalue": {
+        "value": "36454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "03ca1130bf62cc6bd0a488e967802ac93ba876b4",
+       "datavalue": {
+        "value": "50479",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "5cf668cdcb9644616bf7161ede52a36a5936dfd2",
+       "datavalue": {
+        "value": "수장룡",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "3a9ff77a79314b8c35f72e224f1873add5c9d3d6",
+       "datavalue": {
+        "value": "18594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11408": [
+      {
+       "snaktype": "value",
+       "property": "P11408",
+       "hash": "63a2142ef3baf3f6b72258fa95ea7c96c3863774",
+       "datavalue": {
+        "value": "首長竜",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "7c66b2e2038c71ca4ec081fb18818508d4045c67",
+       "datavalue": {
+        "value": "concept/32c3721c-c32b-4bda-8126-4edf13acf2bc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "eb847ec01327cb71f51dff768a8ec88ea45250e8",
+       "datavalue": {
+        "value": "567.937",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "4f094febf4acfb3a5975f50deb8e79ee401e2f82",
+       "datavalue": {
+        "value": "afs5paqc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P349",
+     "P646",
+     "P850",
+     "P842",
+     "P1014",
+     "P1417",
+     "P4746",
+     "P5055",
+     "P227",
+     "P6366",
+     "P830",
+     "P268",
+     "P244",
+     "P8189",
+     "P8313",
+     "P6706",
+     "P4342",
+     "P691",
+     "P7772",
+     "P12596",
+     "P10907",
+     "P7066",
+     "P8885",
+     "P838",
+     "P11408",
+     "P13591",
+     "P1036",
+     "P13204"
+    ],
+    "id": "Q1125$2CD6AE82-5EDF-45D6-930A-656F0EF758FA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fd7962adbb516b31eed748fa27d980a97f2747d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7183,
+       "id": "Q7183"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1125$9DB606C6-9C82-4D94-BC00-9DAD8C6CFE5E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ae91dbb2adf268548e863797e0b3ca2c2578a613",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7183,
+       "id": "Q7183"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1125$82706F24-54C3-4AC6-87BA-FC1C79013495",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Plesios",
+   "badges": []
+  }
+ }
+}

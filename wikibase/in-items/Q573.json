@@ -1,0 +1,399 @@
+{
+ "pageid": 14674,
+ "ns": 860,
+ "title": "Item:Q573",
+ "lastrevid": 293231,
+ "modified": "2026-12-22T16:34:33Z",
+ "type": "item",
+ "id": "Q573",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Oligostracus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Pancer, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "81cad840e5b7a127216c2c5912c84ece57af9480",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 560,
+       "id": "Q560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$4F5281AB-5FE2-4AAA-A5F7-02382EE04366",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c246e18cde82dbc1bd59ed9d7531cd86d3f443e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 574,
+       "id": "Q574"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$C9298B8C-1BC1-4B56-AF58-DFC992E1E7B7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b441b212ed18f50c93fbe5def47925714c465b9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6898,
+       "id": "Q6898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$41587829-E505-4CE6-93C5-ABA705B0C085",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "dbb5e22e47cbf4341134ec4e351e42e93bfb3dc0",
+     "datavalue": {
+      "value": "f40a23c6-1e5b-412f-b7a0-fefc95a5f730",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q573$DCA6B5D9-2D56-42F7-9948-E1885E4FD214",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d9d45a8ebe0ce9519235991dcd6af3fddc443dd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 560,
+       "id": "Q560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$95D8AB3D-9454-4B56-A02B-1962EB0B2FA1",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q573$1B6C07D3-7A57-4012-BABA-B14ADEBA84D1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9bc2d36a22d4944fc76b9362a7735835e6beef0e",
+     "datavalue": {
+      "value": "Q11939321",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dfeaec2ed520be85d831e1c9516232597a436dc3",
+       "datavalue": {
+        "value": "Oligostraca",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "8b9dad7838f92370b5674df959966bb1e9ea140b",
+       "datavalue": {
+        "value": "845957",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "faf5e478820fd05efda2612e020e9ec0edae601d",
+       "datavalue": {
+        "value": "Oligostraca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "4a70ce59e02051d517a0083624ca7a45fca104e1",
+       "datavalue": {
+        "value": "2172819",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "42bb819757a4fda8185128da6bb9d06f9bd0eb55",
+       "datavalue": {
+        "value": "473792",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "048e896ce25fe5f6f6ebb13d6dead49eccff4e5e",
+       "datavalue": {
+        "value": "/g/121v238s",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "7c335bf8af5e705396d4819576120c1a34850f9c",
+       "datavalue": {
+        "value": "C4807900",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b22808c233e3e554b91357b635fe1e58c9914e97",
+       "datavalue": {
+        "value": "5680804",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "ba89d114fec26ed483e5644be64167b84e0666ff",
+       "datavalue": {
+        "value": "OLIGOSTRACA",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P850",
+     "P4024",
+     "P685",
+     "P3151",
+     "P2671",
+     "P2892",
+     "P9157",
+     "P6039"
+    ],
+    "id": "Q573$6EFA3925-A26C-4C73-9523-2D0D151CB7A5",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "24c707db496d1f16c98cefe9a292ee9ec66d4311",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2971,
+       "id": "Q2971"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$10846FAA-E835-4224-AE21-B094E6519D3A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a9987312aa950d4ac70e1c51914ec246c9bab368",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6892,
+       "id": "Q6892"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$84E094FD-472D-474B-A72D-643B0A23FF77",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e6f05232c3ce05036fec6db679b960b0cf82c4fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6898,
+       "id": "Q6898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q573$0E4DABE5-7A5F-4D62-802B-39CB42103050",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Oligostracus",
+   "badges": []
+  }
+ }
+}

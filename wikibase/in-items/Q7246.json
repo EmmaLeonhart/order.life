@@ -1,0 +1,117 @@
+{
+ "pageid": 39108,
+ "ns": 860,
+ "title": "Item:Q7246",
+ "lastrevid": 292924,
+ "modified": "2026-12-22T16:03:45Z",
+ "type": "item",
+ "id": "Q7246",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lemura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7246$ABB73C60-9177-409E-BE3C-D1AD51A64245",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e0c27a51515c2bfeecb48b20a8f6e116a41cdd25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1193,
+       "id": "Q1193"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7246$A7E95B00-AE58-463A-B138-CC1955083B42",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6a3965b44ed5cbda453514df8f75020f999abd41",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1193,
+       "id": "Q1193"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7246$30206EAA-3F27-47CA-BB61-122E390D0C12",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b3bc836dbaea0569f80a52260c4c2f0b02187208",
+     "datavalue": {
+      "value": "Q1192405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "29fe5bbf7263f9ba9fa96f6d21131df3ac4eeaed",
+       "datavalue": {
+        "value": "Lemuroidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7246$9D0DEC21-E636-42B6-8ACC-1877F85F9C3F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,313 @@
+{
+ "pageid": 14733,
+ "ns": 860,
+ "title": "Item:Q632",
+ "lastrevid": 293383,
+ "modified": "2026-12-22T16:49:35Z",
+ "type": "item",
+ "id": "Q632",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Repton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Pleos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ab9ca2b9d3793207d014c52890e7171961508b25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 634,
+       "id": "Q634"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$6274699C-98A6-455E-86F3-141A2DDE7824",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2bb4e401a8968da04e8966a8a5fa4c111eef3b67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 635,
+       "id": "Q635"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$F017F4B2-CC1B-4DCD-8265-ABE6A37B71A6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ec468b50d2778acf38345bd0c6b085211aea71d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 629,
+       "id": "Q629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$A57C59F3-35FF-4665-B7DD-41F9A69C72EC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "44432d1e48d04828d990b365b6d12fba8adc26f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 633,
+       "id": "Q633"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$115E52F5-8F51-4566-82E2-0C2594FB4F95",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5f3299a07907c97636cb346ccac881e36f63fd9e",
+     "datavalue": {
+      "value": "42992c30-6772-4fe0-93d9-933d70f60b4a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q632$93704D07-F3BB-4BB2-936D-2F6CB912B1DA",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "9ffb3840ca0a6303ca62f560b3aa1f088eade3a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 629,
+       "id": "Q629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$D253A895-61DA-46E7-912C-903D6D7694E4",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q632$B194A3A9-EA31-4F8C-BF85-9518E5987073",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a239d32a42e40a83ee7b186adbf00a11bcdc5ec3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2983,
+       "id": "Q2983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$645BCD3C-0C66-4493-99C5-DFCE6E6B2CBD",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7f9c92b49332a8516e2c06234621fe2a8904acd4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6931,
+       "id": "Q6931"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q632$4389331F-DC4E-4DB1-A6A2-36ABD6D14970",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Repton",
+   "badges": []
+  }
+ }
+}

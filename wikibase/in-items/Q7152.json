@@ -1,0 +1,159 @@
+{
+ "pageid": 39014,
+ "ns": 860,
+ "title": "Item:Q7152",
+ "lastrevid": 292830,
+ "modified": "2026-12-22T15:54:18Z",
+ "type": "item",
+ "id": "Q7152",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ginkgos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7152$F6C776C4-1DEF-4455-8F3D-1FCC797EB0C6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "eb0bc73ebc496f2a8e15f10e63aa18c12e7b903b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1093,
+       "id": "Q1093"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7152$42A3611D-8FE2-45D1-9A32-893FF198BBE4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "252d71997b88b9616f4b9ed8ab9816959904d707",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1093,
+       "id": "Q1093"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7152$4DF7060F-9DA8-47A3-A638-3F035D3484A7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ce7a779d32d7b3ae3d6138bb7c3c6e9fa8a312e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 944,
+       "id": "Q944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7152$C118714F-6147-47EF-B518-971F6B28DAF3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebf60952a07c4b7b115770efa8282884d37b9af9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7086,
+       "id": "Q7086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7152$D878ABA4-8B9A-4E3B-B61A-8005D9143BFD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "06d6bec30454517ad244b880f405c62b32b99e61",
+     "datavalue": {
+      "value": "Q43284",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9e47d5729bb7e5e7f7d889ce47e83c14e0f3890d",
+       "datavalue": {
+        "value": "Ginkgo biloba",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7152$9AAEE29D-4098-4A99-AC59-1F0A972F536E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

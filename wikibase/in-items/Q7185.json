@@ -1,0 +1,117 @@
+{
+ "pageid": 39047,
+ "ns": 860,
+ "title": "Item:Q7185",
+ "lastrevid": 292863,
+ "modified": "2026-12-22T15:57:37Z",
+ "type": "item",
+ "id": "Q7185",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ptera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7185$50952785-F8FB-48A4-89CF-464ECADA34E8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a69c96834bcd08c45641af7fe4974d81aa1ddf32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1128,
+       "id": "Q1128"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7185$650DCAD4-1778-415D-BC49-FB3C243229E2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "96ba2154096ad5b74b21cca02e6c4783d75a7008",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1128,
+       "id": "Q1128"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7185$8C039873-7EB6-4A33-A998-8B61E94358D8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0702910b8eb9e86c4614dc7f110068d7d7bf1f98",
+     "datavalue": {
+      "value": "Q179204",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e3ae0a98417b014f78ef0b9ced0ba0a456312761",
+       "datavalue": {
+        "value": "pterosaur",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7185$048DC6C7-DA52-414E-8B55-321377BEDB92",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,255 @@
+{
+ "pageid": 14218,
+ "ns": 860,
+ "title": "Item:Q117",
+ "lastrevid": 291972,
+ "modified": "2026-12-22T09:03:14Z",
+ "type": "item",
+ "id": "Q117",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rachel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Alif, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2d6c74e3a70042f41141a7be198a0ba2b2d5d145",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 105,
+       "id": "Q105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q117$11CFF19D-B4FB-49DB-8B5D-04B000C61371",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ebe597a85169b1ab7d918c1748bc6b47cda94b50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 130,
+       "id": "Q130"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q117$2AF18535-823A-4BD6-BEC3-9C63C9169CC4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "50d4a97494135e805116b42ad995d285ec30e124",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 118,
+       "id": "Q118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q117$D1C95481-1E92-4D3E-8D2F-D4105BAE2772",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9682919683d1fc8d833a20bb3402675db0abd9fd",
+     "datavalue": {
+      "value": "Q136644",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "65a4bb60ef25acc5430aa2113b96174031827e25",
+       "datavalue": {
+        "value": "Rickettsiales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q117$88D5F7AB-9B2A-481C-968B-886D8C3A9498",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e13390e5995eb46c4842f6baeb2b3c4f5a9789a8",
+     "datavalue": {
+      "value": "02a0ec8a-e026-48d7-9df9-aac4084baedb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q117$726475CE-5F30-4C64-8331-3F0298A888CD",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q117$6C60F8EB-6C13-471C-A960-0CDDF4C7C7A2",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e334d1e2dda74c9583fbdd74b945c18504d769f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 105,
+       "id": "Q105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q117$F398FA0D-82E5-4F70-917F-7CD4DA8CF450",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q117$9A86C627-4D12-4B06-8515-CF0C45DFC666",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rachel (Primordial)",
+   "badges": []
+  }
+ }
+}

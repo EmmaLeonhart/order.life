@@ -1,0 +1,1001 @@
+{
+ "pageid": 30964,
+ "ns": 860,
+ "title": "Item:Q2233",
+ "lastrevid": 282168,
+ "modified": "2026-12-15T14:00:00Z",
+ "type": "item",
+ "id": "Q2233",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Le Breton"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Constant Le Breton"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Constant Le Breton"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Constant Le Breton"
+  },
+  "da": {
+   "language": "da",
+   "value": "Constant Le Breton"
+  },
+  "de": {
+   "language": "de",
+   "value": "Constant Le Breton"
+  },
+  "es": {
+   "language": "es",
+   "value": "Constant Le Breton"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Constant Le Breton"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Constant Le Breton"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Constant Le Breton"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Constant Le Breton"
+  },
+  "it": {
+   "language": "it",
+   "value": "Constant Le Breton"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Constant Le Breton"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Constant Le Breton"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Constant Le Breton"
+  },
+  "pap": {
+   "language": "pap",
+   "value": "Constant Le Breton"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Constant Le Breton"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Constant Le Breton"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Constant Le Breton"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Constant Le Breton"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Constant Le Breton"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Constant Le Breton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the publisher of the Encyclopédie, in the Gaiad (chapter 286)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b292e79436528bcb477a1c8adccd276b5661c9db",
+     "datavalue": {
+      "value": "adc7a68f-8c1e-4f2d-a21c-c96870c58829",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$D598BE84-355A-4C0E-BB63-61CE3BD87504",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2233$C7BB8C5B-23CB-4BD1-BFFB-0A9DC6A292DB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ccc67f2ef43e8264c1b9634151971fe137885eda",
+     "datavalue": {
+      "value": "Q2994863",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d0129651fc176d892235f98d6175568592cb96ff",
+       "datavalue": {
+        "value": "Le Breton",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2233$D6799FC4-D76B-46CA-92A4-4CB60B213255",
+    "rank": "normal"
+   }
+  ],
+  "P650": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P650",
+     "hash": "bcdcea8f7e7593229c4d898cc8fb71322f7f5f88",
+     "datavalue": {
+      "value": "48498",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$D75E3C5D-4609-40CF-A247-A40E7B48ECE6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a777981d161b46ac9fc9ae3e7e2c984b4a6183b2",
+     "datavalue": {
+      "value": {
+       "time": "+1895-03-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2233$9DED2672-5B81-4125-BCF5-1AEEF82F4FAB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1cc2d69047209df65e390db21ee49f015c7a7a7e",
+     "datavalue": {
+      "value": {
+       "time": "+1985-02-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2233$F3648B75-D7DF-496D-8594-E09C5A3CB9A4",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "9c84168c8647596b6d7b64ce1790bc53020ee3e8",
+     "datavalue": {
+      "value": "76421682",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$86A1FD86-BD5F-493E-9959-9027E4D2040A",
+    "rank": "normal"
+   }
+  ],
+  "P2342": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2342",
+     "hash": "5dbd565e66255eb6629ae0daffc56b93f9bfe6f8",
+     "datavalue": {
+      "value": "134316",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$57DA971E-3F52-45BF-B349-E690C5D9AB2C",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "91e2fd3f7ca28bb5edf25a7cf86c6441e6ba2265",
+     "datavalue": {
+      "value": "35087",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$FD6B40BD-4B03-4FF4-BE9D-816AD8101536",
+    "rank": "normal"
+   }
+  ],
+  "P2843": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2843",
+     "hash": "91bc183ef2c14427ec1767e93d9f1907a5c8bb97",
+     "datavalue": {
+      "value": "B00105952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$425C94EA-4F78-4E13-94FC-457C06C0D15B",
+    "rank": "normal"
+   }
+  ],
+  "P3361": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3361",
+     "hash": "c1e025deac750672bba20219ef14d5ec76403880",
+     "datavalue": {
+      "value": "AD-06858",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$A7ECCD22-F3C2-497A-9BC3-C1FFE7672B2C",
+    "rank": "normal"
+   }
+  ],
+  "P3782": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3782",
+     "hash": "45485ed0b8d01445eaa2d819e4399dfe48e0e869",
+     "datavalue": {
+      "value": "constant-le-breton",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$D0A908FE-A3D2-4AAB-B3C1-D942DFA1304C",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "26ee572bfd1abe2d3a0fde3b7aca85808bea4d76",
+     "datavalue": {
+      "value": "0000000121402541",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$B42F3521-F70C-4BC3-A387-C82743416944",
+    "rank": "normal"
+   }
+  ],
+  "P4663": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4663",
+     "hash": "74a2141c386bcd07447976a5a65b0f156ef6c041",
+     "datavalue": {
+      "value": "006c6af2-c0de-4bef-8ea4-54cac3f47572",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$DE14C4B1-5A4D-4758-9D41-12A4292B9C05",
+    "rank": "normal"
+   }
+  ],
+  "P4927": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4927",
+     "hash": "18e0644e798d5f81c4591d6e34767e98ada33980",
+     "datavalue": {
+      "value": "r1fv8tllbf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$1FEBB128-701C-4497-A750-BDB391640DF5",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "19fbe7d7ef4f576a84e551653d7a0be498a23ab9",
+     "datavalue": {
+      "value": "067585140",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$76998473-AAC8-4501-B89B-1890E7FF03BA",
+    "rank": "normal"
+   }
+  ],
+  "P1988": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1988",
+     "hash": "654588ce5801ccf73cb620c96fab190a6a87ddfe",
+     "datavalue": {
+      "value": "9779_artiste_LE_BRETON_Constant",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$EBA4F9F6-7523-4B72-BB8C-1BC3E6979073",
+    "rank": "normal"
+   }
+  ],
+  "P1233": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1233",
+     "hash": "5245356c0321c423c493da90aee8ad89d1d67964",
+     "datavalue": {
+      "value": "213334",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$CC534EE7-5407-4183-A26A-6A312B5E6CE8",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "c51b92c4cd97cbadb744ba601c08fd6722aeae85",
+     "datavalue": {
+      "value": "12505093b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$ABCDFA0D-81A5-401A-8ADA-AE958E55D7E0",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "d9c66b7ed85388eceb271aafaa30bc9477c34df2",
+     "datavalue": {
+      "value": "034279326",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$D2F4D52E-3672-4B53-9455-6F91CEBEE807",
+    "rank": "normal"
+   }
+  ],
+  "P245": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P245",
+     "hash": "e3fb89b20f17bb1942c7655939b405df57f6192e",
+     "datavalue": {
+      "value": "500060684",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$B86B211D-5B3C-4176-84F4-BF926854C3AF",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "57c4a916d44575d3ab51444423474fbf6b5f0ca6",
+     "datavalue": {
+      "value": "1860797",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$CD04536F-80DA-463C-BEA4-61E23C25A7B8",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "38a5eccf9dce1a1ac61c29118774f95ec0c9918f",
+     "datavalue": {
+      "value": "no94031329",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$6EB4F587-722F-4CED-8938-B1F0DE133C15",
+    "rank": "normal"
+   }
+  ],
+  "P5489": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5489",
+     "hash": "20c7aa797ba3f941b27537a5d1ab327841c2c50b",
+     "datavalue": {
+      "value": "313683",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$13AC7904-ADF1-4517-B945-C017C0816FCF",
+    "rank": "normal"
+   }
+  ],
+  "P691": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P691",
+     "hash": "8d39ed5e6f6a92894a94d0eeb6c00d3b1a201f4c",
+     "datavalue": {
+      "value": "mub2015887972",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$3EAE110E-483B-4118-90B5-02781D9B7FBE",
+    "rank": "normal"
+   }
+  ],
+  "P2383": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2383",
+     "hash": "c8bde240f211658c05ac0f9649e3c1004418336e",
+     "datavalue": {
+      "value": "118976",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$9124E87C-BA4B-476B-8C7B-87C854C965BC",
+    "rank": "normal"
+   }
+  ],
+  "P5271": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5271",
+     "hash": "f9cbffed4ee697153aa6e46d2525681430c4572c",
+     "datavalue": {
+      "value": "483",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$EC5D8121-A941-4DDA-8E80-895FDEB7754A",
+    "rank": "normal"
+   }
+  ],
+  "P3901": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3901",
+     "hash": "19399330d5a97c90c7258fdb7520f893f0492401",
+     "datavalue": {
+      "value": "constant-le-breton-29202",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$C175FB9E-FCA3-4562-9074-60A34DB40A87",
+    "rank": "normal"
+   }
+  ],
+  "P1207": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1207",
+     "hash": "d806d3426373e91fab80f863c6bea983ea751310",
+     "datavalue": {
+      "value": "n2014061699",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$98ECB811-CBCE-49FB-BAD6-475D8FC83A0B",
+    "rank": "normal"
+   }
+  ],
+  "P8094": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8094",
+     "hash": "88b14c8da178030f2a77cd33a11d0c0a4f37376e",
+     "datavalue": {
+      "value": "lebretonc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$2ABBB955-58F8-425D-BF0D-E1B17C989606",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "d7b9c7cece2fe8cb6bfb3284b5c018fe5fc22213",
+     "datavalue": {
+      "value": "/g/12326796",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$3B0FA0CA-C15E-4F8F-B5EB-6BC336E8099B",
+    "rank": "normal"
+   }
+  ],
+  "P7444": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7444",
+     "hash": "53e04b8ba8127bd2482d93a1919e0fc40c124824",
+     "datavalue": {
+      "value": "66592",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$5409CB81-48EA-4E71-BE33-88C1E9B77B40",
+    "rank": "normal"
+   }
+  ],
+  "P9058": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9058",
+     "hash": "e6da5d2aff406a186a97add09cb8b8910ca5caf2",
+     "datavalue": {
+      "value": "rfzReao44IVD",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$6A520291-3D3F-484B-ACB6-6E31ADB1A9BC",
+    "rank": "normal"
+   }
+  ],
+  "P7848": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7848",
+     "hash": "421b1c222f3befb76514e691129903659f11a6ef",
+     "datavalue": {
+      "value": "991004690899707141",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$8A9E31C7-5478-4662-81A4-7DA5E6DB33E4",
+    "rank": "normal"
+   }
+  ],
+  "P11239": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11239",
+     "hash": "20fb89587f6b17518a63588447f8e01e0a355c0b",
+     "datavalue": {
+      "value": "0002929117",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$82D06E3F-41D3-4178-96E0-67979241C06B",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "06018321a2b2ba56b2c3078014092e9c187dfae9",
+     "datavalue": {
+      "value": "121810232",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$5B68A211-D7ED-495D-8B51-E853899CBB23",
+    "rank": "normal"
+   }
+  ],
+  "P11249": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11249",
+     "hash": "0a8de3cc60367c4011af16286c91fc0148893853",
+     "datavalue": {
+      "value": "14108080",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$6726DF82-DA07-4690-B5D2-90522228EFC8",
+    "rank": "normal"
+   }
+  ],
+  "P4432": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4432",
+     "hash": "4fa70201c7195433082f52223bd64e7722b05de6",
+     "datavalue": {
+      "value": "00051066",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$36128FB7-F2D6-4451-8D7C-5A46D701CBF9",
+    "rank": "normal"
+   }
+  ],
+  "P3965": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3965",
+     "hash": "871b4230fad7461a560ed025ec644dc153981eb0",
+     "datavalue": {
+      "value": "21047",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$610E0EDF-5B11-4BD9-B5AE-E9DCC33C0CC6",
+    "rank": "normal"
+   }
+  ],
+  "P10706": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10706",
+     "hash": "fcc5e6975a4c76beb0da0f39f4037ed2d9019fa9",
+     "datavalue": {
+      "value": "000608",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$4C9FFC8A-61BD-4953-98F5-44A84F67741E",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "f209d60ce32465ac324a76417a1b57e85b9593a9",
+     "datavalue": {
+      "value": "987012579470205171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$A15E836B-CBBC-402A-86DF-CBEDA650D5B0",
+    "rank": "normal"
+   }
+  ],
+  "P7545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7545",
+     "hash": "d8964a9d7d7720bf56c75fda3b407b1d14d383c9",
+     "datavalue": {
+      "value": "11146943",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$57A4EC6E-5CBA-4B4D-ADBE-5D44F1F2C6AC",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "4032ed65e8383f2d866eed1d38b57d2992bd968e",
+     "datavalue": {
+      "value": "E39PBJk8Vwjk6yKTPhY469mKh3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$64705087-6AE8-475F-BDAD-7FD9FE74E00F",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "73302a529ca8873351b9c8e1821128639f25e6ac",
+     "datavalue": {
+      "value": "person/bcc7912f-2950-47ec-90a7-d4542b6beace",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$BC6DDEA9-654E-4DAE-8833-AD602A626F5F",
+    "rank": "normal"
+   }
+  ],
+  "P396": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P396",
+     "hash": "2dffb51d5adca56c628fe195b295ff8fa4b9c769",
+     "datavalue": {
+      "value": "RAVV049674",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$C916118B-F291-4FC9-9E92-02E9C816D754",
+    "rank": "normal"
+   }
+  ],
+  "P13818": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13818",
+     "hash": "908ca9d262a1be3f5fb41f4b2767458ae670b56b",
+     "datavalue": {
+      "value": "bbef6266-8080-439e-85a4-bbbdec0bec33",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$6B683A03-ACF0-4AE4-A62E-B66BEE92B4DE",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "7a4bf9abf3b18249ba6ca6353d23ddad3eca95fc",
+     "datavalue": {
+      "value": "121810232",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$912DB943-802C-4814-B77C-C0EA5195F97F",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "9b6b583b813bde0bb6aa52c0dd68fe8e6cd95bcf",
+     "datavalue": {
+      "value": "690D-8DDD-A1E5-AA17-8C33",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2233$2BBEF045-174F-434E-97F4-E6E0150FCB77",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Le Breton",
+   "badges": []
+  }
+ }
+}

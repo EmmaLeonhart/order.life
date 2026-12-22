@@ -1,0 +1,1601 @@
+{
+ "pageid": 29504,
+ "ns": 860,
+ "title": "Item:Q773",
+ "lastrevid": 293626,
+ "modified": "2026-12-22T17:13:59Z",
+ "type": "item",
+ "id": "Q773",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Molluscus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 39)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7b7f752547bdd7ffe7f6af56463fb2ebad11798a",
+     "datavalue": {
+      "value": "ac6ff0ea-e750-47b9-98bd-08bd6412ae55",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q773$772928C1-2778-4AA3-B7A4-86A8592E4B12",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "03dab7d1c41b8b5da4167b52442f4d1e68c92565",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 776,
+       "id": "Q776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q773$5CD7B269-4A58-4E0B-82F2-43991DF839D1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ade29e02765c2517219bc25babb49017f2d312be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7002,
+       "id": "Q7002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q773$97E0A0AA-E930-4BA6-95DC-8AB4169395DB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "80a0727aca86be92698dadfa84ca41c37cd2fcb0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 777,
+       "id": "Q777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q773$7073DF9D-E777-4659-B5D8-A02F73F63F72",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q773$370791AB-4656-41A6-8B1A-EDE1A0479857",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "756d2d493cb53a0481ec9aaee05e1d498ffa03bb",
+     "datavalue": {
+      "value": "Q25326",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f4733c39c6e0bf5aa3f3c7dca99e1759e1561236",
+       "datavalue": {
+        "value": "Mollusca",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "5f92ca22009087c6024fffb3c3d9ecc904ca6cea",
+       "datavalue": {
+        "value": "2195",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "97e9c373f8d8a39f831f88d6b77cd45b7606151d",
+       "datavalue": {
+        "value": "496",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "f0274ca2012bfd6a3393278cb342680f9213a133",
+       "datavalue": {
+        "value": "00568039",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "5c596c07be020763a7e2b9996ed557dd0390a69c",
+       "datavalue": {
+        "value": "6447",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "87bdfbf89e54b51fb3be310cf0f7a2a62e030861",
+       "datavalue": {
+        "value": "69458",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "190bec155b9362ec067e6425e64c1981bb161643",
+       "datavalue": {
+        "value": "/m/0fbf8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "72773df0b21979bdfae0154d4ddf14d2697ff8c6",
+       "datavalue": {
+        "value": "51",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "89563b402ec15281d3714822d5ce9b7f81d334e3",
+       "datavalue": {
+        "value": "902",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "d0d8a7b52ecf3a088a78152875da76e68931cb58",
+       "datavalue": {
+        "value": "11368",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "653731230f677d13a63da93b0ba14eabf1d08fcb",
+       "datavalue": {
+        "value": "5000023",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "b766e0446e493a68f91c5325d0a6315f8735af10",
+       "datavalue": {
+        "value": "4189417-0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "66171e1a2e1f32cdbdce6c452c5f67b89e765773",
+       "datavalue": {
+        "value": "7805",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "30e838de19a428e6555fd3f4541ccd8ea296b791",
+       "datavalue": {
+        "value": "300266510",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "d3a56e2e476be6713101e2ddf99c2a87dc22f8f5",
+       "datavalue": {
+        "value": "2238c7b7-0848-4046-90a6-49c686652bff",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "5d76b1d0c93e59aad0268c1349a60c0e70ffb82e",
+       "datavalue": {
+        "value": "1MOLLP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "daa1d82aa168a5217571f2f0fb3eb08042ea104d",
+       "datavalue": {
+        "value": "137096",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3569": [
+      {
+       "snaktype": "value",
+       "property": "P3569",
+       "hash": "e3fdd9a90b94504d4bb42a71fbefb0461fc1fb82",
+       "datavalue": {
+        "value": "levenswetenschappen-en-geneeskunde/mollusken",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3569",
+       "hash": "6a41c535ac2a998f18a4cae29a2b011bd5d6b773",
+       "datavalue": {
+        "value": "levenswetenschappen-en-geneeskunde/weekdieren",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "41a3cd74619f44ace638de05d31ba9e583580686",
+       "datavalue": {
+        "value": "mollusks",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "eacb26e586449d0e371d13056a6f7f9618a7a9ec",
+       "datavalue": {
+        "value": "mollusk-venoms",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "780b1abd21626c8aac4b985f80730420ab6fbb39",
+       "datavalue": {
+        "value": "Mollusca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "0e8b6185c26d49e08973b52631efcc22a68ca2d8",
+       "datavalue": {
+        "value": "pcrt4jqSXocNLw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "624b62d94f302559b0572eec88b9b33b0e815a2d",
+       "datavalue": {
+        "value": "animal/mollusk",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1256": [
+      {
+       "snaktype": "value",
+       "property": "P1256",
+       "hash": "e5135d214848b0260a7be781c730a89430601334",
+       "datavalue": {
+        "value": "25F72",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "e20208afa4a7e482f9ca9c49825d653bd32d5a45",
+       "datavalue": {
+        "value": "D008974",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "62f6ad09fcfdee80b86149e5c81fef7c40139e7f",
+       "datavalue": {
+        "value": "mollusques",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "03a08b06db39c63a102460cbf7682b489bc34a92",
+       "datavalue": {
+        "value": "230454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "eed4a69dc1c416b797999ba0f9e9c4ee77dad081",
+       "datavalue": {
+        "value": "064ca66d-38c4-4454-8d16-64c5e8fa0292",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1821": [
+      {
+       "snaktype": "value",
+       "property": "P1821",
+       "hash": "272807c746f13cebfce5c431551387ccde0bed9e",
+       "datavalue": {
+        "value": "en:mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1821",
+       "hash": "07a592bb0c3e251fae6f1dcebeb1e08b38afbbc7",
+       "datavalue": {
+        "value": "mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "e20adea60d60412c6325a3422f9dab1c60a20598",
+       "datavalue": {
+        "value": "175",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5395": [
+      {
+       "snaktype": "value",
+       "property": "P5395",
+       "hash": "7947980be20b8ce67f4851cc8542e91d10a976ee",
+       "datavalue": {
+        "value": "mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "7a46274ddb558130246387172c54c76dbac4f420",
+       "datavalue": {
+        "value": "47115",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5748": [
+      {
+       "snaktype": "value",
+       "property": "P5748",
+       "hash": "2b43e01da82f081ac8a02e624bc51085015f1040",
+       "datavalue": {
+        "value": "42.73",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8ed5e4cebbb4538816b346323d5798233067e5f9",
+       "datavalue": {
+        "value": "52",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4729": [
+      {
+       "snaktype": "value",
+       "property": "P4729",
+       "hash": "2647760253c89640ac143cee9fb12735adfde5eb",
+       "datavalue": {
+        "value": "127000",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "e8fd5a2871a129048ce55e1edad2cd392590e903",
+       "datavalue": {
+        "value": "Weichtiere",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "b3c47b4ecd93dbcf620fc83c5305398a8fa22d98",
+       "datavalue": {
+        "value": "sh85086611",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "412164dc7585ad681f874da38bb90daa0a10e885",
+       "datavalue": {
+        "value": "B01.050.500.644",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "9507d07e7250e9824f5e40fb8c682f8e5999081f",
+       "datavalue": {
+        "value": "scot/7216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "87d387552f8db64449d633df4d08479580d0f6ce",
+       "datavalue": {
+        "value": "59162",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "f98c383c28515cc2b4ca665e6982e05edf946452",
+       "datavalue": {
+        "value": "0124397",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "cc9599a0a1a6ac919487216edaf0e1d9b213781e",
+       "datavalue": {
+        "value": "2776249982",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "e8f03b06adfd3397bc8d8d38dccfdd42bf7ca8ed",
+       "datavalue": {
+        "value": "2908990744",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "46ae3f89d546c7a0e591129c5f73131c9b6db975",
+       "datavalue": {
+        "value": "54",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "7e551a74453cd85a7b44872f7cc58d25ec926894",
+       "datavalue": {
+        "value": "Mollusk",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "e3167a6d794537dcda2b4de43f0f019c4def45d7",
+       "datavalue": {
+        "value": "2397",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5930": [
+      {
+       "snaktype": "value",
+       "property": "P5930",
+       "hash": "7a440081a98908300b69a022b6b64a428b5eb213",
+       "datavalue": {
+        "value": "en:mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8248": [
+      {
+       "snaktype": "value",
+       "property": "P8248",
+       "hash": "ef39af5df655189ea7241296db462303572646d6",
+       "datavalue": {
+        "value": "K7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "d872d37d82070fe1b740572769504f007f7039b3",
+       "datavalue": {
+        "value": "23",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "8de0fdd9daf009aa16ba1a5f26d3a9cfa474ea61",
+       "datavalue": {
+        "value": "455",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "9313a43277014239eb2e0dc81590cdc972022303",
+       "datavalue": {
+        "value": "8682",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "a61aed223afd8510971bcb88d1ca9031e8d4ee0d",
+       "datavalue": {
+        "value": "227224",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "b755e0cf9a805b3655137fb99c73145feb1d22b5",
+       "datavalue": {
+        "value": "227225",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "f6e2fde9cb0e3be545f2876d9b472c77d6c2db29",
+       "datavalue": {
+        "value": "11965364c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3553": [
+      {
+       "snaktype": "value",
+       "property": "P3553",
+       "hash": "df38fddc0584f4cc398b44b70839a52b4552a9b2",
+       "datavalue": {
+        "value": "20006536",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "2b11cf86a7bf5e5ebed5c7bcd91359460678b7f5",
+       "datavalue": {
+        "value": "594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "5e46360126e3b2c91b045301f1f190466c09652c",
+       "datavalue": {
+        "value": "1147",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "7734e27263f6e44e9323fe9e256083fc4981d131",
+       "datavalue": {
+        "value": "639",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "38f02739bbaec9c812ef84a4516a7ba4b81e4484",
+       "datavalue": {
+        "value": "53",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "8111f8304891153cd644dfdddce7a3e4b0df1973",
+       "datavalue": {
+        "value": "987007541013805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "47d9ebea3d8fe462b3f275463da95b1fca7d58a7",
+       "datavalue": {
+        "value": "Mollusca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "58abd4fe91dd3ba52ef6269130a986f238ec3661",
+       "datavalue": {
+        "value": "3940844",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "66b4fe9bdc3c6c54fb3f829ec30550faf1baa2f0",
+       "datavalue": {
+        "value": "bløtdyr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "bde521507613289acede25c563bf65575250084a",
+       "datavalue": {
+        "value": "C2776249982",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "5512ae891f58e884b041f4469e7ad20790fb1c7f",
+       "datavalue": {
+        "value": "bløddyr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "f8639a2c1a3a66a4179599175f35009c50e043f3",
+       "datavalue": {
+        "value": "01943377-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "4ccd9eadba078ec00cfa3b1716d84aa7cf4991c8",
+       "datavalue": {
+        "value": "ph115396",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "8d9a1d39b92de2ae089b4dfd987b1e4b1b50dc1d",
+       "datavalue": {
+        "value": "animals:Mollusca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "0f74f9c8a907ab4ffa881b37356dec3915367aa7",
+       "datavalue": {
+        "value": "blötdjur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8957": [
+      {
+       "snaktype": "value",
+       "property": "P8957",
+       "hash": "8a6e2fd0d41f8c4b433a01124ee3b5079c162928",
+       "datavalue": {
+        "value": "10005449",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "df00615e9bd13d80f2a01077e00c8fb72b51b612",
+       "datavalue": {
+        "value": "taxon/051EACAA-A9B9-44AD-A92B-28E68FF1C95F",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "112094b66fd592e9000f4a12992fb1b18429d47e",
+       "datavalue": {
+        "value": "molliuski-162c48",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "daae63c784e28f210a940a27cc4b89d440586195",
+       "datavalue": {
+        "value": "415095",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "00025ccf37b93780f505f0b9861a827b7196ceda",
+       "datavalue": {
+        "value": "medicine-and-dentistry/mollusca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "28247b5c839fb436339d593e5c733ff9aadee969",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/mollusca",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "cad930e8498ee1c02fefc3302867e527d82f2d61",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "0ab536a0d74b6af30a5a0fd733706ab55e079918",
+       "datavalue": {
+        "value": "immunology-and-microbiology/mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "643f697505416f355d3462c689b1961a8d9c3559",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/mollusc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "cc3ab569a0174f1cc1af64401905ced8ef5e5f9a",
+       "datavalue": {
+        "value": "C0026391",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10707": [
+      {
+       "snaktype": "value",
+       "property": "P10707",
+       "hash": "79213c96ce9a2cd9c35f3a97a795dafd605c6252",
+       "datavalue": {
+        "value": "431300",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "b62a3fcdaa9aef473705490869be149f143d29c0",
+       "datavalue": {
+        "value": "M2L",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6058": [
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "62c166bbaa5c5d4939ecea9007c98fa979785a7e",
+       "datavalue": {
+        "value": "divers/mollusque/70981",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "1aefa7c82cb6db4c93a98aaf4446136d8917afea",
+       "datavalue": {
+        "value": "Weekdieren",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "844b02618d046151e0c92f61e6c9040a9aa4a354",
+       "datavalue": {
+        "value": "molluscs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "9e47e657c5946ada37b9776e9ba7a125f1c08cee",
+       "datavalue": {
+        "value": "802117",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "6777cb74b26d5af9548db53f229d61ef9c15e9e4",
+       "datavalue": {
+        "value": "9927",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "4a7c3d48420f4ac264bb1b55d8e15f6c84e0d8bf",
+       "datavalue": {
+        "value": "5221",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "9deadef5c6b000cb4c541341322e41833c969cb8",
+       "datavalue": {
+        "value": "it:Molluschi",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "bebc935845a29ee760e493e593fe91c624cfe1f0",
+       "datavalue": {
+        "value": "fr:Mollusque",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5437": [
+      {
+       "snaktype": "value",
+       "property": "P5437",
+       "hash": "d6a0e7cad7ac8df1f998582d45e865fb06bf39a7",
+       "datavalue": {
+        "value": "1961",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "2f06603ac9c539fe79b89fbf96cac385a0f4280b",
+       "datavalue": {
+        "value": "concept/170eb416-d21a-4af1-93d9-8e1869334a58",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "c3313d4b5ccfd7d5f76bcbc2caceb980b202294d",
+       "datavalue": {
+        "value": "NBNSYS0000160443",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "85d0f9037e600b0ffa87094801bd9639c027978c",
+       "datavalue": {
+        "value": "nauka_i_tehnika/biologiya/MOLLYUSKI.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8373": [
+      {
+       "snaktype": "value",
+       "property": "P8373",
+       "hash": "dee65ceb2a3ac8d1fd833e5ebaeddef4e1496ff1",
+       "datavalue": {
+        "value": "razdely/priroda/zhivotnyj-mir/mollyusklar",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8377": [
+      {
+       "snaktype": "value",
+       "property": "P8377",
+       "hash": "6c5366aae2903f40303c37f1de4f47b27ddb5977",
+       "datavalue": {
+        "value": "razdely/priroda/zhivotnyj-mir/mollyuski",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "84c9fbb8b7fcee239b9491260fbdb1d6cb9810d7",
+       "datavalue": {
+        "value": "203804",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "df8d7fb0f678c38acbe0bd9edc7e3d22038b9f10",
+       "datavalue": {
+        "value": "h0003856-mekkysi",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "d209eae5509c5c5fc49a2813c8fbdb5badd473b3",
+       "datavalue": {
+        "value": "mollusks",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "77a88e1911a7e823ecdfc557686081cce1a67ace",
+       "datavalue": {
+        "value": "4KoPNM",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "5e0a6d44c0f422f44800d07bcd2738943e1ad94b",
+       "datavalue": {
+        "value": "44938",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1617": [
+      {
+       "snaktype": "value",
+       "property": "P1617",
+       "hash": "0a8784204ccff2d851ad21d42f36594430607fb4",
+       "datavalue": {
+        "value": "00bd1fae-7cad-4282-b8f8-f0ef17578510",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P508",
+     "P349",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1051",
+     "P1895",
+     "P1939",
+     "P227",
+     "P842",
+     "P1014",
+     "P2752",
+     "P3031",
+     "P3405",
+     "P3569",
+     "P3827",
+     "P4024",
+     "P4212",
+     "P1417",
+     "P1256",
+     "P486",
+     "P3219",
+     "P4728",
+     "P4807",
+     "P1821",
+     "P5055",
+     "P5395",
+     "P3151",
+     "P5748",
+     "P846",
+     "P4729",
+     "P6573",
+     "P244",
+     "P672",
+     "P7033",
+     "P7202",
+     "P1296",
+     "P6366",
+     "P7346",
+     "P8408",
+     "P1245",
+     "P5930",
+     "P8248",
+     "P3606",
+     "P8707",
+     "P2347",
+     "P9545",
+     "P268",
+     "P3553",
+     "P1036",
+     "P2004",
+     "P8189",
+     "P6039",
+     "P7305",
+     "P4342",
+     "P10283",
+     "P8313",
+     "P8814",
+     "P691",
+     "P6262",
+     "P3222",
+     "P8957",
+     "P9495",
+     "P11514",
+     "P10565",
+     "P10376",
+     "P2892",
+     "P10707",
+     "P10585",
+     "P6058",
+     "P12086",
+     "P12385",
+     "P9157",
+     "P12596",
+     "P12800",
+     "P5437",
+     "P13591",
+     "P3240",
+     "P6385",
+     "P8373",
+     "P8377",
+     "P13613",
+     "P9322",
+     "P13772",
+     "P14541",
+     "P4802",
+     "P1617"
+    ],
+    "id": "Q773$908CF16C-0B09-48AC-88C5-FD485DFFB8E7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "92fcf92cc65b3e1bca431dc9e6a17efb21429ad7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6997,
+       "id": "Q6997"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q773$0A4372B8-392F-44C9-B95C-B7A6EFE1C763",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "50a4f83c130f4b2c1dd342936b2bfccb2e2f54f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6999,
+       "id": "Q6999"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q773$A84F810A-A441-454B-8F61-98A4770A75AE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "af6caf3856eca514281aafe9a0a99f828768a8fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6999,
+       "id": "Q6999"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q773$85BD953C-7ED9-45CB-AA51-C3F1A6A0DC56",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Molluscus",
+   "badges": []
+  }
+ }
+}

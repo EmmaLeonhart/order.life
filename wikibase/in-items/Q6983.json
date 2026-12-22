@@ -1,0 +1,138 @@
+{
+ "pageid": 38845,
+ "ns": 860,
+ "title": "Item:Q6983",
+ "lastrevid": 292661,
+ "modified": "2026-12-22T15:37:25Z",
+ "type": "item",
+ "id": "Q6983",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sabellos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6983$4829C2A5-181F-4948-ACC5-AC854E0B6F56",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "359b24f5f5ecfc36ac7b565a2f7ecb89b6ce7e97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 752,
+       "id": "Q752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6983$7B6C09CE-CDCA-4DD6-AF09-6B344A087F29",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9afbe3ea8501e18fe9b2c4c04dcac644d93a41ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 752,
+       "id": "Q752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6983$CCC34E60-246C-4FA2-B121-F2F8E8E1EDE3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d790cca9a0c60ea9baab168cd40d25d0364ce0ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 753,
+       "id": "Q753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6983$80C63F28-6CF0-432F-9371-F5886A5B2656",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "70904987cc6bfe4e272d297f2ebba1c5f72e73b2",
+     "datavalue": {
+      "value": "Q3890014",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9e1cd8db0e8dc43761856c84d1d56cd406599cbb",
+       "datavalue": {
+        "value": "Sabella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6983$87E00958-F4C1-47C2-9331-B4834D93476F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

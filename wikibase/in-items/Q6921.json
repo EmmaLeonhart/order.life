@@ -1,0 +1,201 @@
+{
+ "pageid": 38783,
+ "ns": 860,
+ "title": "Item:Q6921",
+ "lastrevid": 292599,
+ "modified": "2026-12-22T15:31:12Z",
+ "type": "item",
+ "id": "Q6921",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tromba"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$A72C9873-0D02-4579-A45E-EC17B906E855",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f00f913e08a2b1e62746fa6909d1fb3e63ac88dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 617,
+       "id": "Q617"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$D4E7314B-6C11-49ED-98C0-7ECFCF473DC1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "32df5bb2ef42e42374d540f78b8de86d2a39ea1c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 617,
+       "id": "Q617"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$DB34DF6F-5E09-4BC9-A1C7-C5D387F2A09C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5f252652db97433c15ba35760ad5b6eac6dab826",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 605,
+       "id": "Q605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$B25A6B78-4A4A-4360-B9EB-2DDAEB1AD700",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0548ab03d31b2b2bf69c8cfbff9bce2125d11dae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6914,
+       "id": "Q6914"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$E9A820F5-3270-4F26-8C4A-5DE3CF2FFEB0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "378490b822924bb1a80837957dad37f3d9e9f880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2979,
+       "id": "Q2979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$23D089B3-7892-4BC8-8675-6ECDFE674205",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "1a27f2071195ee038eccea2a6f0d4a697f4116a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 605,
+       "id": "Q605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6921$96ABA4C1-CB61-488A-BE95-347EC701D577",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "023ba39743cceee05c2db7a9d85211df54b8747a",
+     "datavalue": {
+      "value": "Q686325",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ed77672b0f2c850e4d0f6e29cdb3cc38ffebfdae",
+       "datavalue": {
+        "value": "Trombidiformes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6921$7DF84FA2-DEDC-452E-A216-D6BE8D4022DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

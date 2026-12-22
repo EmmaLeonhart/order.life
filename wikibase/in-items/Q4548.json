@@ -1,0 +1,100 @@
+{
+ "pageid": 36337,
+ "ns": 860,
+ "title": "Item:Q4548",
+ "lastrevid": 288464,
+ "modified": "2026-12-15T19:08:06Z",
+ "type": "item",
+ "id": "Q4548",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 48: The Ordovician Extinction"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4548$83661216-45BF-48DA-BEA9-02926DDDF08C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d919c9391f9fea9a0d4cf9a8b4b986080be10a9a",
+     "datavalue": {
+      "value": "48",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4548$3E1140CF-DA19-4A65-9876-D36923638128",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "306218568a2319006df497001cf2c8e9b4e7f546",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4547,
+       "id": "Q4547"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4548$AA501A04-D807-4893-9432-D1D39E576BE8",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "9f07edfca5e85940485535956393cad72d98f0b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4549,
+       "id": "Q4549"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4548$DDCEE32B-DBDF-43D3-BF9B-5381D665C5BB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

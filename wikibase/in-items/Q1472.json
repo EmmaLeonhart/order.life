@@ -1,0 +1,203 @@
+{
+ "pageid": 30203,
+ "ns": 860,
+ "title": "Item:Q1472",
+ "lastrevid": 281457,
+ "modified": "2026-12-15T13:05:35Z",
+ "type": "item",
+ "id": "Q1472",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Plato"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Socrates' pupil, of the Academy, in the Gaiad (chapter 170)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e75183a805f9f6d31edeac670057eac09e385902",
+     "datavalue": {
+      "value": "a620a6ff-015d-4c21-9492-5eda1afdbfdd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1472$849FEFEC-CCDE-43B1-AA19-6B33919825AE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1472$15F39828-641A-46AE-875D-5A96424EBDFE",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "7a563686442f0f94580175b49a046148765178f1",
+     "datavalue": {
+      "value": "Q107240981",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7edf4cab58b3ec511df55d2dc35e1701b772cc12",
+       "datavalue": {
+        "value": "Plato",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "e9932baced81a0758f02dcf1d3bb318568673b94",
+       "datavalue": {
+        "value": "/g/11q247fzr3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11946": [
+      {
+       "snaktype": "value",
+       "property": "P11946",
+       "hash": "d8b7be5a224c0847c143755053776143f67596cf",
+       "datavalue": {
+        "value": "w1200",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8069": [
+      {
+       "snaktype": "value",
+       "property": "P8069",
+       "hash": "946c8bc10acd9f8bb4f495815047340700ed1e16",
+       "datavalue": {
+        "value": "19191",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14750": [
+      {
+       "snaktype": "value",
+       "property": "P14750",
+       "hash": "277ab9f096f58754d18cace1217d5aba79586e4f",
+       "datavalue": {
+        "value": "D81F-68BA-7DAA-E976-7B22",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8168": [
+      {
+       "snaktype": "value",
+       "property": "P8168",
+       "hash": "c9901bb9afbb9759e24ac42f33c8131428a82048",
+       "datavalue": {
+        "value": "Q2228352",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2671",
+     "P11946",
+     "P8069",
+     "P14750",
+     "P8168"
+    ],
+    "id": "Q1472$33C142BB-40B4-4C85-B8F9-5E06950A9B2F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Plato",
+   "badges": []
+  }
+ }
+}

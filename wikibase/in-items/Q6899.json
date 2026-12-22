@@ -1,0 +1,201 @@
+{
+ "pageid": 38761,
+ "ns": 860,
+ "title": "Item:Q6899",
+ "lastrevid": 292577,
+ "modified": "2026-12-22T15:28:57Z",
+ "type": "item",
+ "id": "Q6899",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stylonura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$123A607D-798C-4474-A22E-2C0FD431D84D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "949c206c07611d2f3803712bf456c33a535a2b04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 577,
+       "id": "Q577"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$5129C341-ACB4-47CF-94B7-2E14363E98D0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "97aa1bc43a5170f8012cf098564d541cef5de1b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 577,
+       "id": "Q577"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$EF125F52-02E0-4AF8-AF88-F2A0F57B51AF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8c705e17196553ec7d5d179533fe5ee346d8aa87",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 569,
+       "id": "Q569"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$8C434DDF-ADCE-4EB2-B59E-2A96526E0B1F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5992650be21d5ea39f141fd818c12291edf5857d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 568,
+       "id": "Q568"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$EE3D7CC6-EA04-425A-8A3F-E154AC5B0BDC",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "9da96f74649408c7f6d3fff73a0151ea942d4472",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2973,
+       "id": "Q2973"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$89F0067F-7797-4948-A89D-01648F5A388C",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "0e36b4b628bcf0408000630226476c5f469ff72e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 569,
+       "id": "Q569"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6899$1EA3F502-8187-40FC-8491-4EC7EE893B8E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "29989b7a227de0923b0fa8d59d5fcbf54d425588",
+     "datavalue": {
+      "value": "Q2494750",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1d34a13286922fa97f18874a573a5b9660582cbb",
+       "datavalue": {
+        "value": "Stylonurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6899$F963101A-0A3F-4E1A-8A53-6ACB286705B9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

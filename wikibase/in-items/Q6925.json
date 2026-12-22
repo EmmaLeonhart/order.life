@@ -1,0 +1,180 @@
+{
+ "pageid": 38787,
+ "ns": 860,
+ "title": "Item:Q6925",
+ "lastrevid": 292603,
+ "modified": "2026-12-22T15:31:37Z",
+ "type": "item",
+ "id": "Q6925",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Krillona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6925$E0A15294-5B14-4C06-B333-F4FDB29CA149",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b242e243a0db811805409ee0c52f52900756dc7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 621,
+       "id": "Q621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6925$72A429C3-A7D4-4212-91FC-21AD57A75034",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "57d764a5a63cd9e1d34284d242fcbb7c2dfd6041",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 621,
+       "id": "Q621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6925$25D090AA-09F6-4256-8780-E53456BC383B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "02f1d8d85aaa9061408e0a7f9e3a238c86c61a96",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 608,
+       "id": "Q608"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6925$DD9FE746-09A7-4F34-A5DA-DB66BF386B8F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "378490b822924bb1a80837957dad37f3d9e9f880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2979,
+       "id": "Q2979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6925$17AB02F3-DFF3-46C4-8330-21A877EA0FC0",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "96f12d7dc567368292f43a72f1b2475df46dd030",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 608,
+       "id": "Q608"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6925$0A12C697-3D85-4497-AAF1-01ED720B8E66",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "20d9411f40cd807822238c44417adfd0ffa7c573",
+     "datavalue": {
+      "value": "Q29498",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c2df7f4cd75dec7793fa67551cc67d4fc04f3923",
+       "datavalue": {
+        "value": "Euphausiacea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6925$ECB92633-50BE-4B6B-A066-1E6C56B0AA6A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

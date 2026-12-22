@@ -1,0 +1,814 @@
+{
+ "pageid": 29422,
+ "ns": 860,
+ "title": "Item:Q691",
+ "lastrevid": 293446,
+ "modified": "2026-12-22T16:55:57Z",
+ "type": "item",
+ "id": "Q691",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Acanthus (the red one)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "split off a shared tag on 2026-11-21, in the Gaiad (chapter 33)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "56257163f1825b892d89533ea6bc72fcc0170a35",
+     "datavalue": {
+      "value": "b6b17652-a8c7-443a-8b76-4abd91e452a6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q691$825084DD-F637-468B-8471-9BF75DB38F96",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d493b9f69714460acc307fdd9dca66afcc99c1e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 695,
+       "id": "Q695"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q691$B043770D-47B6-4D7E-B8B7-D225947272D4",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q691$72634F0C-8DF8-4DC0-ADFC-0CD844CB0B27",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "26be2abfcee51dfd6d94477dc9965516a9ef2731",
+     "datavalue": {
+      "value": "Q178235",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6c9c464ec1bd2cbc1a630c12bcf94cb0d1f11438",
+       "datavalue": {
+        "value": "Acanthocephala",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "57226e4076bc8147eb18b96e97e601e86ac61a62",
+       "datavalue": {
+        "value": "10232",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "7e595033cbdd12789baaef949e5c5d6a702f54d8",
+       "datavalue": {
+        "value": "00566813",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "f6d7d3c7af22a69fcb4a12c8d2222bcf69c61a1c",
+       "datavalue": {
+        "value": "/m/0bv4p",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "2d5a66fcace66431518205c202cdc4dfc45d6298",
+       "datavalue": {
+        "value": "64238",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "4069439fd47541e1702b1b09a5a81e0f26309210",
+       "datavalue": {
+        "value": "181232",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "1d4fba98b54c89f10460e8f916f7db37a62b9c09",
+       "datavalue": {
+        "value": "181231",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "a345ee8061008aa76037cb447612020e09a14f51",
+       "datavalue": {
+        "value": "2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "935e32a5294527d0eb254a3a46c885690fcfad24",
+       "datavalue": {
+        "value": "18814",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "600ef2337ea3fd856b64c1499923ca00a8a792bc",
+       "datavalue": {
+        "value": "15463",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "65352171a26483e4323d203d4bb956d15e14ca19",
+       "datavalue": {
+        "value": "67118",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "bab0181668928c6236f7adba7725ce2508ef91d7",
+       "datavalue": {
+        "value": "5000012",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "999a17226927e934aff145fb0eac0cf3cdbdc98c",
+       "datavalue": {
+        "value": "300310240",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "1f9acec1e9f2842f71509b069031c6c741e82550",
+       "datavalue": {
+        "value": "173242",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "10b741833fdf8426daaa9b4b9beb68299e466f19",
+       "datavalue": {
+        "value": "3624477",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "3859e264ba04b1b28e043408c13de8f8879868d2",
+       "datavalue": {
+        "value": "acanthocephales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "bcab7aa4ca030539e1e26cf5a34bef20de62523f",
+       "datavalue": {
+        "value": "4053880",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "93060207f7826f335b414a7d265e328367f527cd",
+       "datavalue": {
+        "value": "ac029666-9a7a-4946-baad-6f741b761215",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2ed8fd14a9d7afc4492d2ea6b6ba2e92c6b60d81",
+       "datavalue": {
+        "value": "121",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "b9cb7bec2fd21c92dab3cf6fbdf44e33df40ab44",
+       "datavalue": {
+        "value": "67",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "dd7bb16596ebd71f022d16017a8b75360ee5cd24",
+       "datavalue": {
+        "value": "animal/spiny-headed-worm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "884536257a7cf43d149829be28d4de89a9a16e96",
+       "datavalue": {
+        "value": "0074043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "fc9b995d95bdc776a86328dc51ae0bdd026fe4b4",
+       "datavalue": {
+        "value": "D000049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "8aad85bc3d6c9dca2db12cb1fd72a41661acb2cb",
+       "datavalue": {
+        "value": "2778311898",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "8566a8b3f05abf5eb9a503fabceea04fa4c21c41",
+       "datavalue": {
+        "value": "151826",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "96d36a3c4afa511ca8a665e1752cb265af3752e0",
+       "datavalue": {
+        "value": "Acantocèfali",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "ddb2f3db7840f9ff807a45a7530dba81ba468123",
+       "datavalue": {
+        "value": "11",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9272": [
+      {
+       "snaktype": "value",
+       "property": "P9272",
+       "hash": "d710674789767b404a51c66a83dcb7b0ec2802b9",
+       "datavalue": {
+        "value": "51",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "a83992537a98e6af83f51ed44b0b23adacc17b24",
+       "datavalue": {
+        "value": "Acanthocephala",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "deec7a9bd9c964a26355af6f66b6b0997ec90d28",
+       "datavalue": {
+        "value": "54",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "8b45a7a6eabee9d39b7fbb3ae123e6f93953f121",
+       "datavalue": {
+        "value": "krassere",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "21253d574758391be6a675d71bd1de4e15f2ed7d",
+       "datavalue": {
+        "value": "C2778311898",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "fd65500cb3e1eb650ecd5294a3756217429e96bb",
+       "datavalue": {
+        "value": "12218",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "d2ae187c9a53280a4c70114038477730d9b971c0",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/acanthocephala",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "58006b5c5806c0b5c41466dc7a3b02b035340ac7",
+       "datavalue": {
+        "value": "01926045-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "02074b98db92dfc2de97385cdb7e2e447625373d",
+       "datavalue": {
+        "value": "ph820615",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "356c2cd626ab84b96f1228d92a8e979a6f3580aa",
+       "datavalue": {
+        "value": "C0000881",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "2b9193a1ea4a9ffbc47ee2c189dcc2ecf4135969",
+       "datavalue": {
+        "value": "987007292822505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "00b4b44020567bb3ea54d10548275772b186dabe",
+       "datavalue": {
+        "value": "acantocefals",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "ebe0ff2a0860bb785066aaca2d87614c895033e5",
+       "datavalue": {
+        "value": "49622",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12789": [
+      {
+       "snaktype": "value",
+       "property": "P12789",
+       "hash": "2732750088db45ce581a99f8594b40ede400a1c2",
+       "datavalue": {
+        "value": "19",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "dd213bbd418049a115250fe3f86fc6381519e932",
+       "datavalue": {
+        "value": "B01.050.500.500.132",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "2eb5d242b1f96268264154f543e369be73359c56",
+       "datavalue": {
+        "value": "구두동물",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "79e650d57be91c387061aeaf3e70952ff98cc9cb",
+       "datavalue": {
+        "value": "concept/e3e7ec7d-312e-4529-8b73-6aacbff099e5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "17c0c293a5394d54e32ced5f8fbfcebb1f3f55a7",
+       "datavalue": {
+        "value": "zt2gvnph",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P349",
+     "P646",
+     "P815",
+     "P830",
+     "P850",
+     "P1895",
+     "P842",
+     "P1939",
+     "P1014",
+     "P3405",
+     "P2924",
+     "P3219",
+     "P4728",
+     "P4807",
+     "P5055",
+     "P846",
+     "P1417",
+     "P1296",
+     "P486",
+     "P6366",
+     "P3151",
+     "P6706",
+     "P3606",
+     "P9272",
+     "P6039",
+     "P2004",
+     "P4342",
+     "P10283",
+     "P2347",
+     "P10376",
+     "P8814",
+     "P691",
+     "P2892",
+     "P8189",
+     "P12385",
+     "P9157",
+     "P12789",
+     "P672",
+     "P8885",
+     "P13591",
+     "P13204"
+    ],
+    "id": "Q691$7A3CC6FA-3596-4CD7-9033-D465EF6656B3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4a310e5dd388ab2fe17edb3b4f3634de824b8a2a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6951,
+       "id": "Q6951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q691$70D189AE-2D90-474C-86A6-A4D1A088B0BC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8fa6644829946f5f8873afc037023d9becc1a328",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6952,
+       "id": "Q6952"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q691$C79ACE55-6BD4-4ABC-A982-1B7E5D36A854",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "df817840db8c11e617ed86561b33394d5eafa969",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6952,
+       "id": "Q6952"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q691$8B3904E0-A27F-48A4-89E4-1BC5F278C2D6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Acanthus (the red one)",
+   "badges": []
+  }
+ }
+}

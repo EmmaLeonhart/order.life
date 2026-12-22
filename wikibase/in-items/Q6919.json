@@ -1,0 +1,180 @@
+{
+ "pageid": 38781,
+ "ns": 860,
+ "title": "Item:Q6919",
+ "lastrevid": 292597,
+ "modified": "2026-12-22T15:30:59Z",
+ "type": "item",
+ "id": "Q6919",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Solifugona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6919$BEC752B7-0DF4-40F2-94B3-2E88603B9031",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e57a71144abcccbb8ec531c250cccecdc87ed6df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 615,
+       "id": "Q615"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6919$CB570295-BFC1-4566-9CD1-61B438071FCD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b27e4d110206556744b6ed787f7b85ad751f5e4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 615,
+       "id": "Q615"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6919$0FEBA311-6ED0-4BC8-996A-EE98D7F4F459",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "27b2c6a26d92310355bea5ba385c1be3d4338a71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 604,
+       "id": "Q604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6919$32CDB8EC-116E-43F7-967B-0C16D815657F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "378490b822924bb1a80837957dad37f3d9e9f880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2979,
+       "id": "Q2979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6919$26A75E0E-0398-451A-B0B9-8520D96302B9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ac2a1b33ba2c0994b2b7ff56f848319eb2940bb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 604,
+       "id": "Q604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6919$C23BCCF3-DA15-4D32-961C-3685A2084B3C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8b2cdadd9e3be26ec93995c20b384b1aba72afe7",
+     "datavalue": {
+      "value": "Q19126",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9e3ea35ccadf52c9073cc801543ebce68be98b5a",
+       "datavalue": {
+        "value": "Solifugae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6919$84A990AA-BC6C-4059-B4AE-2365CA6DE79F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

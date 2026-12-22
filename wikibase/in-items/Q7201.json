@@ -1,0 +1,117 @@
+{
+ "pageid": 39063,
+ "ns": 860,
+ "title": "Item:Q7201",
+ "lastrevid": 292879,
+ "modified": "2026-12-22T15:59:16Z",
+ "type": "item",
+ "id": "Q7201",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ceratopsa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7201$FF35C0CF-2E5B-4FAC-B602-D1BA5054C1E9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "643e8aab484b45a4fa84fecf20e850676183d1b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1144,
+       "id": "Q1144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7201$83EC31E2-DCFC-433C-AA4A-E9C3FD0EE19D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "22971538eb1013d98b6ae1a64bd95d01326721aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1144,
+       "id": "Q1144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7201$2F615C3C-3C94-47C7-BD50-1F7270F090CC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ee7a5e0c1cace8564670a33c388383cf3c2a5f5e",
+     "datavalue": {
+      "value": "Q131381",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "951522c126393f9ab4eb009efad99af6ca7fed03",
+       "datavalue": {
+        "value": "Ceratopsia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7201$EB88602D-33CB-4078-A9BD-1552F8FF14BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

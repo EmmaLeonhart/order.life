@@ -1,0 +1,100 @@
+{
+ "pageid": 36363,
+ "ns": 860,
+ "title": "Item:Q4574",
+ "lastrevid": 288490,
+ "modified": "2026-12-15T19:10:05Z",
+ "type": "item",
+ "id": "Q4574",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 74: The Therapsid Law"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4574$2D25A3C3-C1D7-496E-9355-E0AEC32FC5FF",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e3374b77c45d9019f2aeb7ab2af5ae8ed8288000",
+     "datavalue": {
+      "value": "74",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4574$4882BD80-113B-4890-9971-DBDCF9D34A30",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "68eda5884b87fa036ffd0bb91532fc30bcf7bd08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4573,
+       "id": "Q4573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4574$A025E2D3-474F-4258-9FED-F1F917AE6C97",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "285dc7acb1d1ace38c700e118ec3ece31c0332d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4575,
+       "id": "Q4575"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4574$4DBD5006-5C6E-484D-A7F7-BF6EFF54F404",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

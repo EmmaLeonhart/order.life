@@ -1,0 +1,459 @@
+{
+ "pageid": 14554,
+ "ns": 860,
+ "title": "Item:Q453",
+ "lastrevid": 293002,
+ "modified": "2026-12-22T16:11:42Z",
+ "type": "item",
+ "id": "Q453",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Helicoplacus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Soluton, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2443794ac162863ee65e59d0e7077a4a8d941534",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 452,
+       "id": "Q452"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$20FF8351-C05D-4152-BF3C-E06DDB6501CA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a42fa8185e79708f0de8f0ac6769172ec5074140",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 460,
+       "id": "Q460"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$CCC1D0D8-1475-4E42-9C6C-B67C07AD6547",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f04e67a58cb3b1967adabb9da2a3e22920356623",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6855,
+       "id": "Q6855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$733AB7CF-B7EB-4961-9A3B-FEC6E4F7E5A0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "11b780a573ffcfc037863664563d0a83caf7c5e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 446,
+       "id": "Q446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$6326067D-3CFD-4F78-B2A4-A439CF16B35F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a3401c299add7b6b3a63e3e2577ce027864c1666",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 452,
+       "id": "Q452"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$32DFB138-2E74-4D54-8F80-0B9C94BD140C",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1a7fee2f05f17da3e1d2765cbbb72e843b43c2d5",
+     "datavalue": {
+      "value": "99f44acc-0cf7-469c-8ff6-e7b63c67d133",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q453$C7C727AB-8287-4A5A-9F43-BB45056C13C2",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "bd17af90b2ab6d6df83ffa4f486bcd21bb76fd45",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 446,
+       "id": "Q446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$8E99EED0-C96B-464C-BE52-C97FC66ACD43",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q453$F663C036-EC45-4574-9338-7BD3CE3624D0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bf593f7f9b6a85e4d0e34c4a73354370203cc370",
+     "datavalue": {
+      "value": "Q143851",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "eec957b3f830a9ea9b5929b819f6d8fcbc151dbd",
+       "datavalue": {
+        "value": "Helicoplacus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b2b1a090bb83d2a345e3f42602c3a720a1bce736",
+       "datavalue": {
+        "value": "/m/01g7x_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "881a9a3521538786cd8f206ef31c610a8c3bb778",
+       "datavalue": {
+        "value": "30817",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9bdd5ba14e15cabd8984f951f196228deede43e0",
+       "datavalue": {
+        "value": "1009221",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "9e353cc93dadf0753ff3ac0b7809e93dec511a5f",
+       "datavalue": {
+        "value": "1139281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "b2906277895e1d3fc294a1da5c3af6b3588b205b",
+       "datavalue": {
+        "value": "2776003926",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "42acdcadd898fd8cb07fece119181e22d741e42c",
+       "datavalue": {
+        "value": "Helicoplacus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "0d43e41f2857c7859f0a643f97142872b5253464",
+       "datavalue": {
+        "value": "/g/1pxxn_4q0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P5055",
+     "P838",
+     "P6366",
+     "P8408",
+     "P2671"
+    ],
+    "id": "Q453$D4CA8B21-2085-4EFD-B188-BDBC20DDEE61",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "c818476fb4f64d93ef2242e5f4b01e566aa6b438",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2949,
+       "id": "Q2949"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$6524C02A-A982-40B3-808A-169D7EC124D0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "23666fbf482441cfde3b128e1c0cd49ae265c690",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6852,
+       "id": "Q6852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q453$6DDD2BB3-3E9F-4F65-9D09-421136836841",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Helicoplacus",
+   "badges": []
+  }
+ }
+}

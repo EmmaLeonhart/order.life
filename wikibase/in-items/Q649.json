@@ -1,0 +1,906 @@
+{
+ "pageid": 29380,
+ "ns": 860,
+ "title": "Item:Q649",
+ "lastrevid": 293403,
+ "modified": "2026-12-22T16:51:34Z",
+ "type": "item",
+ "id": "Q649",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cilliofer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 22)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "54ba2da85b9b4d2ed55bd3d789f921d1fe18ed39",
+     "datavalue": {
+      "value": "c18de9f2-a1f4-4b08-a759-7cde37ecae1e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q649$CB319890-0B26-47E8-8515-06011F04C72F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5a55691c1a6c7c3d1a6ee468f6fe6445b97e9052",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 219,
+       "id": "Q219"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$F35173A9-752D-40F7-A6AD-7FCDB21C1107",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f04698299ee2454b3c250c1eaf7a44a46a4a152c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 191,
+       "id": "Q191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$8943283E-826C-4453-BDF5-619B9C882E76",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "30531f0d5df0fad812021726fe18dd76b8f5285d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 191,
+       "id": "Q191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$D697CAEB-8A50-4931-A4BE-78C3EB1E2488",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q649$A2189D82-DCB8-46E3-ABF5-85BEE1CC84A9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d97de9b128001679dac6a5f29e7a9c29d4c6d1f6",
+     "datavalue": {
+      "value": "Q106345",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8eb9861adc4d4bb5b4ef2a2f2b5c134c830f9e06",
+       "datavalue": {
+        "value": "Ciliophora",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "75334d03f76026e5549da96dd9340d51b45c7527",
+       "datavalue": {
+        "value": "00570710",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "834ebc36c34af54e88c5a2eab97e5cf4f0540ca9",
+       "datavalue": {
+        "value": "/m/01x12",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "b9284db452c73e710e89a5c53ae2286f924b6d7b",
+       "datavalue": {
+        "value": "46211",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "019cc5e627588e023b2b7d481839ab02bba33f92",
+       "datavalue": {
+        "value": "5878",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "671e2bcc920a4826b353036ba39f23cbe51ced01",
+       "datavalue": {
+        "value": "4666",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "781587d913dedb6684c21312dddbac022fb0ae48",
+       "datavalue": {
+        "value": "11",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "27e20f7afb5ce919d8d113ac236d12dba75972ef",
+       "datavalue": {
+        "value": "935",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "3ee7370bf477e8076b0b912f475e4b0bbe40ecbf",
+       "datavalue": {
+        "value": "1CILIP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "58a7e8a9ffc049fe969e292333529417cda33e1b",
+       "datavalue": {
+        "value": "0adc33b5-1e89-4272-8992-969fd7f6dd64",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "3384df723ce91ae93c7e9351db288fa636b60ea7",
+       "datavalue": {
+        "value": "4907719",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "c31647bf4ebbed66294badb2b5f878cc30ff7796",
+       "datavalue": {
+        "value": "720",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "95a0850d21561c22622859e905acbbbfe0fd0cb9",
+       "datavalue": {
+        "value": "cilies-infusoires",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "1461abd1f8377b1674e5b68cee81ac6c7b3cc53f",
+       "datavalue": {
+        "value": "239",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "b29956e9fe15e20140b4aadb955e9f9b7f96f5ea",
+       "datavalue": {
+        "value": "176356",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "65f8676d4e4fc77b1a15384ac372ee0a2af335eb",
+       "datavalue": {
+        "value": "118996",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "e43ee5fad244973c1277033b17368c6dc84d9301",
+       "datavalue": {
+        "value": "4189928-3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "393e6471bad703b15455e9ce845278b82724762d",
+       "datavalue": {
+        "value": "2016376",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "4f4a17ba5a36ebfbc85f108a8205cad5ead744b4",
+       "datavalue": {
+        "value": "science/ciliate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "629f8c6f33f981fbca0e951893243862bab867d4",
+       "datavalue": {
+        "value": "0521748",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "5650215078d8195923d04ee7d3b2ca359f214572",
+       "datavalue": {
+        "value": "ciliophora",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "638b09dc4a618c65989487d5935c92274e96b4ad",
+       "datavalue": {
+        "value": "Ciliophora-organism",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "29bce8e69e50bf2b911de6c89c0dbd20f0fb1391",
+       "datavalue": {
+        "value": "D016798",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "5e6afa27ed5503ab2133138952591a8a8f1327ea",
+       "datavalue": {
+        "value": "scot/12956",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6771": [
+      {
+       "snaktype": "value",
+       "property": "P6771",
+       "hash": "222a1851c041d22fa67e6d1df2195b1f57f7d080",
+       "datavalue": {
+        "value": "293369",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1a832f8e615542bb650e65e5f5d51a0f7592a264",
+       "datavalue": {
+        "value": "2777334866",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "5685c36fa356ed622fe752b9f4f8fe9dcf4cf927",
+       "datavalue": {
+        "value": "Ciliate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "94d9e40a8378b9d6bd795c18ad69699e3049f62c",
+       "datavalue": {
+        "value": "1454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "9015808a556a2ac7fdab78bdf360275e3cc0d811",
+       "datavalue": {
+        "value": "5000054",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "a6ed312109169dd2a4960c3e9522b175635444ab",
+       "datavalue": {
+        "value": "sh85066336",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "1d276e05c85afc0008511bbd45d61a7fcaa33193",
+       "datavalue": {
+        "value": "7765738",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "93187304dd3abf9e42b87712c90dad8135066d7d",
+       "datavalue": {
+        "value": "infusjonsdyr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "68b94978dead8ac8caa183cf7570d15ed6b4e466",
+       "datavalue": {
+        "value": "Ciliophora",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "38d1ab6b0dd44fb92149be554f92ac77f268bbbb",
+       "datavalue": {
+        "value": "C2777334866",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "0eaf0f4b0ce1e3b551e51cc81faddbdc89f3516b",
+       "datavalue": {
+        "value": "ciliater",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "ece9ae1548ebd6c168ab47cb37807c45ae253abb",
+       "datavalue": {
+        "value": "ph781161",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "8f6d4667987cbb0dfc2f7646747632e86869e2a8",
+       "datavalue": {
+        "value": "01397895-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "0777ad65befa947d49415adc2ae12a139c6b3b0a",
+       "datavalue": {
+        "value": "987007550606705171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "c3da2050d18c30877c51e48121537d009a1f0d61",
+       "datavalue": {
+        "value": "3H",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6058": [
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "31920b1d5ff5ffc50d7ce3670139deaa4a0c1e64",
+       "datavalue": {
+        "value": "divers/cilié/33963",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "6710d9aaf11ac151cc2f8e33eecbc40ac4ddeeb9",
+       "datavalue": {
+        "value": "ciliofors",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "bc5bc9ed893633a073676db5cffca52d878417e0",
+       "datavalue": {
+        "value": "302424",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "762979a1fff7fc8e3a00aa908e4b11c928e32173",
+       "datavalue": {
+        "value": "ru.naturalpedia:Инфузории",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "e442461e415d83dec50c46acda2015ee59f0f651",
+       "datavalue": {
+        "value": "B01.043.185",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "385bbc7225a94e94c2c57d9676ca500636d89ee2",
+       "datavalue": {
+        "value": "concept/edda3d1f-7bd6-4076-bbde-08a63da70028",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "98a8b50e20ed9111ee551d7b7aa7866138fec14d",
+       "datavalue": {
+        "value": "100895",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P349",
+     "P646",
+     "P815",
+     "P685",
+     "P830",
+     "P850",
+     "P1051",
+     "P3031",
+     "P2752",
+     "P4728",
+     "P842",
+     "P3219",
+     "P5055",
+     "P838",
+     "P3151",
+     "P227",
+     "P2924",
+     "P1417",
+     "P1296",
+     "P3222",
+     "P3417",
+     "P486",
+     "P7033",
+     "P6771",
+     "P6366",
+     "P8408",
+     "P8707",
+     "P1939",
+     "P244",
+     "P846",
+     "P4342",
+     "P6039",
+     "P10283",
+     "P8313",
+     "P691",
+     "P8814",
+     "P8189",
+     "P10585",
+     "P6058",
+     "P12385",
+     "P9157",
+     "P6262",
+     "P672",
+     "P13591",
+     "P4802"
+    ],
+    "id": "Q649$71BE1564-64A7-4029-B809-490FA921476F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "04c4509205b8cc11ad2d588e6a068627ca8c5a40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6720,
+       "id": "Q6720"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$FDC6902F-DBD5-4ACB-B1C5-2151E68E503D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5f44c0c9874d8b8eed0e493498b4623c68d49e6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6935,
+       "id": "Q6935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$937923AC-0C59-4FD5-A5CF-9F3881BE900A",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9450741a2e18940a09e213ce250ba7be361bdca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2883,
+       "id": "Q2883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$7B2F60EE-2A35-4502-AD22-B47DDD423DFE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4304e295bd2857afc8de3051ae34b8d173237a9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6935,
+       "id": "Q6935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q649$921BC857-2932-490B-B3F0-D2A1A356329A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cilliofer",
+   "badges": []
+  }
+ }
+}

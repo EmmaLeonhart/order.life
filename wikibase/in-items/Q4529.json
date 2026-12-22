@@ -1,0 +1,100 @@
+{
+ "pageid": 36318,
+ "ns": 860,
+ "title": "Item:Q4529",
+ "lastrevid": 288445,
+ "modified": "2026-12-15T19:06:39Z",
+ "type": "item",
+ "id": "Q4529",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 29: First Ice Age Begins"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4529$D37B41F2-CA27-47EF-9EA1-35347BE8C31E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c3b34bb14b43f829f3d70dff79603de63c2074be",
+     "datavalue": {
+      "value": "29",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4529$E980D5A4-E772-47E1-BF53-2F9353F5DC91",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "def80240752f0f39e2073f5a37e5e36d80096fe0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4528,
+       "id": "Q4528"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4529$C20DD0FA-6DDF-4BD3-BE5D-2B8928D0F2BD",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "df6ccd1837d5bfccdd196b752938a4947745a05b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4530,
+       "id": "Q4530"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4529$76DAA46A-0827-4BB1-8E28-0416FFF4BE5D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,540 @@
+{
+ "pageid": 29661,
+ "ns": 860,
+ "title": "Item:Q930",
+ "lastrevid": 293937,
+ "modified": "2026-12-22T17:45:01Z",
+ "type": "item",
+ "id": "Q930",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anomuron"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Meiuron's son, father of Paguros, in the Gaiad (chapter 55)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e883005f9dd2bb4ba3c068517023b434c3d9d3e9",
+     "datavalue": {
+      "value": "237be3e8-6a1d-4c5b-b5fc-72ae70f9f359",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q930$C7AAE625-BA0C-4789-B981-D7F4DC3E6F00",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ca4ee36a470a5ea612a9b05abd21c8ad6cf286a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 932,
+       "id": "Q932"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q930$B6C4BAEF-DD73-49A8-9CD8-6D57E5C6BCD4",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "39aee180cfe6fd707e0816b9882c9cd66bf86e77",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7077,
+       "id": "Q7077"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q930$CB2340F4-232A-4131-B7C1-359A81C90C1B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8575548e4679786a44c752de6fc88caa8951f873",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 929,
+       "id": "Q929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q930$8E3ADB93-F8B1-43BC-B5A1-8143DE29368C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q930$2AC2E0B5-EE8D-40BF-A0DC-1C65974DEE22",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d298937b418b22a931aa399e6047b774fb836848",
+     "datavalue": {
+      "value": "Q526867",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e41452549dcca58e343567c88b7bf5ad924d4529",
+       "datavalue": {
+        "value": "Anomura",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "e97e4a93d1f155d572333c1fbc34ae648a962ae1",
+       "datavalue": {
+        "value": "6738",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "5b124efdb5393d6d4c715c3d0c0adf4e6cd98696",
+       "datavalue": {
+        "value": "97698",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "88738c1351f1c1ceef6e8a9e328e682f1b1b6975",
+       "datavalue": {
+        "value": "/m/054xy9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "b101ccace60e59dc46ee24c11080e6d45cdd8da7",
+       "datavalue": {
+        "value": "106671",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "369e17eb87abc99517eeb174d02179a007921e5e",
+       "datavalue": {
+        "value": "2003066",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "ceb5b565e6114d7b4e6c568bdd7b9a5304981bc6",
+       "datavalue": {
+        "value": "123825",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2464": [
+      {
+       "snaktype": "value",
+       "property": "P2464",
+       "hash": "4dfd662bc4de34b5b235d27983988d06b392c7f6",
+       "datavalue": {
+        "value": "354370",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "8bfb3085709e49b7bfdd4d8bcd29a1213dc5c87f",
+       "datavalue": {
+        "value": "776df717-813b-490b-9b7f-11612dcca9ee",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "eb16e1c12f5dcaf0003da61224bf1533f74ca1ae",
+       "datavalue": {
+        "value": "NHMSYS0021049559",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "bf4f24dab1b7bb01c91eb68242a817303f93ec9e",
+       "datavalue": {
+        "value": "63274",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "55f531e81536ed7cb80aa57aa3cdf78d1ca6e0ac",
+       "datavalue": {
+        "value": "D033381",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "0c71b9a8c8d0950cc83bd45d945b421f3a27ff14",
+       "datavalue": {
+        "value": "2780759469",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "a3fe09f0912b699fa901ff0e565061d5d6f3de05",
+       "datavalue": {
+        "value": "16550",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "8278d352b160b60e956e3a4263c1b0ea5ad74b19",
+       "datavalue": {
+        "value": "Anomura",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "d12c33468bb007dc45b2f386607d7f9414d188c8",
+       "datavalue": {
+        "value": "C2780759469",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9272": [
+      {
+       "snaktype": "value",
+       "property": "P9272",
+       "hash": "7c291e499d11b2f4647fb33b43e4e9366c5ec134",
+       "datavalue": {
+        "value": "36548",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4a671cd18170f1bf6a7b53c22718a11c85dd63c4",
+       "datavalue": {
+        "value": "46502496",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "c15be300965ee9435cbbe7e05b5d72c11792cdd8",
+       "datavalue": {
+        "value": "fr:Anomoures",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "f3dd8bffb4697a8b3b5034d88272474f134bacf8",
+       "datavalue": {
+        "value": "B01.050.500.131.365.190.050",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P3151",
+     "P2464",
+     "P2752",
+     "P3240",
+     "P842",
+     "P486",
+     "P6366",
+     "P8707",
+     "P6039",
+     "P10283",
+     "P9272",
+     "P830",
+     "P12800",
+     "P672"
+    ],
+    "id": "Q930$629E9A1D-35FE-4345-B65E-B6114480E50A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f8bd90d661f10e27e512df8be2b9209f9ee04652",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7076,
+       "id": "Q7076"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q930$6FA74628-E15A-4847-B187-0A1166B22180",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3b49d08dc41301e5bcdd0cd52d6537c2e0e2eb59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7076,
+       "id": "Q7076"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q930$4766FEF9-BDE7-49C4-9407-BFACC64BDF64",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Anomuron",
+   "badges": []
+  }
+ }
+}

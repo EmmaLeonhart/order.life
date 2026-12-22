@@ -1,0 +1,957 @@
+{
+ "pageid": 31202,
+ "ns": 860,
+ "title": "Item:Q2471",
+ "lastrevid": 282397,
+ "modified": "2026-12-15T14:17:44Z",
+ "type": "item",
+ "id": "Q2471",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Larraona"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "اركاديو لاراونا ساراليجوى"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Arcadio María Larraona y Saralegui"
+  },
+  "da": {
+   "language": "da",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "de": {
+   "language": "de",
+   "value": "Arcadio María Larraona"
+  },
+  "es": {
+   "language": "es",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Arcadio María Larraona Saralegi"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Arcadio Larraona"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "id": {
+   "language": "id",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "it": {
+   "language": "it",
+   "value": "Arcadio María Larraona Saralegui"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Arcadio María Larraona"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Arcadio María Larraona"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Arcadio María Larraona Saralegui"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Arcadio María Larraona Saralegui"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Аркадио Мария Ларраона Саралеги"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Arcadio María Larraona Saralegui"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Arcadio Larraona Saralegui"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Аркадіо Марія Ларраона"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "prefect of the Congregation of Rites, in the Gaiad (chapter 323)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d11e2cdc6dc9cde925d80db95e6b6104f19dc85c",
+     "datavalue": {
+      "value": "850cf8d4-2b73-41c4-af07-77e2528a2bf6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$F466603C-FF82-48BE-B48C-924F36CD9806",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2471$CE859B5B-5A8A-4FE3-9B7F-7CDD6DF481E0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f5780a8ab8b243b3713543fcf45fb1c3f85db3d1",
+     "datavalue": {
+      "value": "Q631496",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9959ad9a8a6da0db634b026edd2dfb41ccfb472b",
+       "datavalue": {
+        "value": "Larraona",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2471$12F7DF4D-CF66-46A3-A965-A9C2B7257057",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "569d043bdf07833a48bb0b88c7549bbde9f603db",
+     "datavalue": {
+      "value": {
+       "time": "+1887-11-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2471$FE2EC1B9-9818-452F-8991-D89266A20DCB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7d72f4372c0a96e03ba4c7aa0601a2e0585a69a4",
+     "datavalue": {
+      "value": {
+       "time": "+1887-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2471$1490F37E-4099-46F8-ACDA-ED3DB34D1E9C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "967492dd52fb130d5ae8fec5f9740110f25c199a",
+     "datavalue": {
+      "value": {
+       "time": "+1973-05-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2471$7AB98E27-E119-4011-89A6-C8729EB00E36",
+    "rank": "normal"
+   }
+  ],
+  "P1047": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1047",
+     "hash": "6a4ecdd6b8b3f035136b82fe5f0a90313514a84e",
+     "datavalue": {
+      "value": "larraona",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$B24392A7-D7EF-4BBC-AEDC-EAFEF2F3AD7D",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "95301e976c14254ed9cc9d68e1b453847e715d85",
+     "datavalue": {
+      "value": "/m/02r7r3h",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$50174FC5-A1AA-421F-A157-F7A7D8329D5A",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "ba1d0a7f4c88fa510169c1bb3c0a74639e643117",
+     "datavalue": {
+      "value": "166399428",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$27A5D57A-D8AF-4B77-AAEE-24D5F0B8CD12",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "6d090ffbb53ed9ab40ff9d6c0c1824ea5214e467",
+     "datavalue": {
+      "value": "079471498",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$AD595B84-C7E4-4741-A408-BB1B5C7F3687",
+    "rank": "normal"
+   }
+  ],
+  "P1207": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1207",
+     "hash": "886abc9a95f78c8287cd6c04bcfe539180536dbf",
+     "datavalue": {
+      "value": "n2002037197",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$46B9181C-3DF5-4158-9074-9B26C3258A11",
+    "rank": "normal"
+   }
+  ],
+  "P950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P950",
+     "hash": "0601dbbb4a1c68638703bc28afd88716233eca7b",
+     "datavalue": {
+      "value": "XX1724272",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$B6ED40A4-87DC-4E38-A86E-AF8E2120B7BC",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "2d8e0e2cc25b1b70f5f5c817ce44ad9fcac9b77a",
+     "datavalue": {
+      "value": "0000000113825384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$45462209-198E-4AE9-8AD9-83AF15B5C750",
+    "rank": "normal"
+   }
+  ],
+  "P4459": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4459",
+     "hash": "68c2239ce9b4d124ae656da52a2cc4ab90074d1c",
+     "datavalue": {
+      "value": "11745/arcadio-maria-larraona-saralegui",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$87DBC6D1-91B2-41E8-8449-A4222F3315E1",
+    "rank": "normal"
+   }
+  ],
+  "P1607": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1607",
+     "hash": "35f49736de09d691f093f61ba6f7246056cf81c8",
+     "datavalue": {
+      "value": "3398376",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$1B7430FB-F786-4E83-97BF-69B7C424E9BA",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "ea1e963c7ef1cfb41c9492febd8f41763ee15b4c",
+     "datavalue": {
+      "value": "1148032118",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$4D9E1337-8947-44A2-A853-3918FD1E562C",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "5ffb4478f7889a3c52b08e1d4bc5ce4a86e8f175",
+     "datavalue": {
+      "value": "113220419",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$F7B7CC38-5EF6-4C38-9D22-EC8812EEB100",
+    "rank": "normal"
+   }
+  ],
+  "P5731": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5731",
+     "hash": "d91d7bc943fb702452097584ace34f2bfa2b38a0",
+     "datavalue": {
+      "value": "3019",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$CFE563A8-E575-4C44-B74E-D6A66F7C3135",
+    "rank": "normal"
+   }
+  ],
+  "P5739": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5739",
+     "hash": "331c4a9540fa33e0b6a8a76466d0b4bb7566c9d2",
+     "datavalue": {
+      "value": "45426",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$E1A8404E-C9D9-401E-9FBE-8F07BBB43BBB",
+    "rank": "normal"
+   }
+  ],
+  "P1280": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1280",
+     "hash": "e67d1f2d831c131a423400ecb16f1d47a276e614",
+     "datavalue": {
+      "value": "39624547",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$B303E72E-4F44-4EE3-A3DC-DBD243CF9D65",
+    "rank": "normal"
+   }
+  ],
+  "P3218": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3218",
+     "hash": "056f9d8c953d616a23f4c929452166b03e17dd40",
+     "datavalue": {
+      "value": "86085",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$A49316DD-95AE-49F4-B241-680FAD39C96D",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "55fd439ce16261e7022fd3ed73b55070e757a097",
+     "datavalue": {
+      "value": "126652288",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$9C38791C-5591-4925-AA44-8668CFC96BB7",
+    "rank": "normal"
+   }
+  ],
+  "P9231": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9231",
+     "hash": "ef5aa896003fdbbf8a7b0fa38d237aa090a60bae",
+     "datavalue": {
+      "value": "78393",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$1068FE2F-C5B5-4266-9F79-0FB94DF2E1A1",
+    "rank": "normal"
+   }
+  ],
+  "P7619": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7619",
+     "hash": "a904ef418447a449544c2afc69dc038800b34955",
+     "datavalue": {
+      "value": "1959:Larraona",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$CD5CBF8E-4CA0-4F4C-854A-D377D1B6BBF5",
+    "rank": "normal"
+   }
+  ],
+  "P9179": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9179",
+     "hash": "bc3536a2868519d503a8ad80f034bb54e655e054",
+     "datavalue": {
+      "value": "15674",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$C5297BEF-8BC1-4E3D-A63B-93DC170B35A1",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "1766d26b4646d6746626b5cd70eceda83eab7051",
+     "datavalue": {
+      "value": "6000000180249359830",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$0878BF1D-90D1-4B46-81AF-2F8DA91EA9D9",
+    "rank": "normal"
+   }
+  ],
+  "P396": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P396",
+     "hash": "860d69e4096428a27eddca4572c516a525d96113",
+     "datavalue": {
+      "value": "PUVV359493",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$FA4FBEAA-320D-4985-9693-D50486641D5A",
+    "rank": "normal"
+   }
+  ],
+  "P8034": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8034",
+     "hash": "a8c81809ec63fdf5f8be95a7eaee390f7fd96081",
+     "datavalue": {
+      "value": "495/76518",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$E1A58450-EC87-4CC7-8031-C3C97FBB4700",
+    "rank": "normal"
+   }
+  ],
+  "P9247": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9247",
+     "hash": "f149ce96b31fa56f19d9b48d6281d40f76151677",
+     "datavalue": {
+      "value": "264716",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$07E4BD44-74D0-40FD-AADE-D76F89A0924D",
+    "rank": "normal"
+   }
+  ],
+  "P10553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10553",
+     "hash": "6e6769cb9e6eade81acc3679637c25d901c9caa7",
+     "datavalue": {
+      "value": "1514504006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$71B64F0F-37CB-4CA1-938D-50DFA3F1659D",
+    "rank": "normal"
+   }
+  ],
+  "P10844": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10844",
+     "hash": "d18b87762e06d3b8e1c76bea461afc99580332c6",
+     "datavalue": {
+      "value": "69667",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$BB97EE6C-2D82-4E51-9413-4D0D1D9A35DC",
+    "rank": "normal"
+   }
+  ],
+  "P3280": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3280",
+     "hash": "77d8203b5f6cfec4ae8d5ba373db485dfe82ce14",
+     "datavalue": {
+      "value": "0000387891",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$DB09D5E7-BB3A-407A-93C1-69FA2B795504",
+    "rank": "normal"
+   }
+  ],
+  "P8179": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8179",
+     "hash": "8bc49f66ac44c3917c5e698f2725e2bc2ef53ef6",
+     "datavalue": {
+      "value": "ncf10879526",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$CF0F0434-C379-4EA2-9AD2-54EDF8BE658F",
+    "rank": "normal"
+   }
+  ],
+  "P3065": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3065",
+     "hash": "3174de4c5e56ad0a4636d70bf59dd4ccbe917c82",
+     "datavalue": {
+      "value": "A022597625",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$9949890C-E25D-467B-AFF4-06A29E88EDD1",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "74424c4bb8f49e1f4026900a57266a216a0c2f9e",
+     "datavalue": {
+      "value": "251540758",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$0BEA29C0-EA01-4BEB-B253-F12F21FF99DF",
+    "rank": "normal"
+   }
+  ],
+  "P7388": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7388",
+     "hash": "1c73240c19ec6494be66b58242c9382f518cf97a",
+     "datavalue": {
+      "value": "12794",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$ECCF35CD-8D35-4DEC-B4FC-D2E5DA06BC7F",
+    "rank": "normal"
+   }
+  ],
+  "P12458": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12458",
+     "hash": "df7640e7a0e83ab60de48ba785d1aa4ec9cb5965",
+     "datavalue": {
+      "value": "35872",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$A6C607E5-5A81-4792-81BF-6DCDBAECCCEB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12458",
+     "hash": "2ff27184fe9bec00d49ce5372c7ad7e04cd66ca9",
+     "datavalue": {
+      "value": "302007",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$8C686903-CDE8-4B9C-98AE-C14EFA1AEA61",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "57fe096d811c006bd836788fe57eec6d69131c49",
+     "datavalue": {
+      "value": "E39PBJhMjPCDYtqG76BggWwV4q",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$2D124A7E-A14A-444E-AD6B-33DBA06E24AA",
+    "rank": "normal"
+   }
+  ],
+  "P13019": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13019",
+     "hash": "63ba163880f1b6d25ac6431b3c9755e808347d43",
+     "datavalue": {
+      "value": "103156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$A7E64A2F-1EBB-44F2-B5FF-625845DB70F9",
+    "rank": "normal"
+   }
+  ],
+  "P3365": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3365",
+     "hash": "f8cfd65220c68f28e8f1df08a9fd8a06d8a43685",
+     "datavalue": {
+      "value": "arcadio-larraona",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$8281DCA4-3881-455C-B374-BA677467DF74",
+    "rank": "normal"
+   }
+  ],
+  "P13166": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13166",
+     "hash": "c68fa67e1ac5e9eb831b9dfb0fcf811a13b19df0",
+     "datavalue": {
+      "value": "25490",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$B28CE967-F403-4A69-A3E7-6317F24D3E7E",
+    "rank": "normal"
+   }
+  ],
+  "P13371": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13371",
+     "hash": "5721449f72bcfd24e4255624395679c5bc791c20",
+     "datavalue": {
+      "value": "biografias/24234",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$41D240E7-6C81-425E-94AF-6C18DE0947E8",
+    "rank": "normal"
+   }
+  ],
+  "P8366": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8366",
+     "hash": "88577205955b3828775936ea1a1fe10ea65b3e1e",
+     "datavalue": {
+      "value": "424",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$C816A900-9068-499A-8072-CD08849EC088",
+    "rank": "normal"
+   }
+  ],
+  "P14611": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14611",
+     "hash": "68a9153f8775b82bc2b2129dd1a0d671d6600e92",
+     "datavalue": {
+      "value": "20691",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2471$2FE2B285-F630-4A53-8005-0B18B8557790",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Larraona",
+   "badges": []
+  }
+ }
+}

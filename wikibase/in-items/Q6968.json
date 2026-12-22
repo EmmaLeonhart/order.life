@@ -1,0 +1,159 @@
+{
+ "pageid": 38830,
+ "ns": 860,
+ "title": "Item:Q6968",
+ "lastrevid": 292646,
+ "modified": "2026-12-22T15:35:52Z",
+ "type": "item",
+ "id": "Q6968",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Proeta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6968$314F9C40-821F-4283-82BB-DE8B58C8FEAA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "10aabbde6def7532598a867b6d24fedbeeff0ca8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 727,
+       "id": "Q727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6968$74D1CDCA-1864-4861-9FA3-7825986D9CD3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2b9d9ff323b333a431314d5d26dff1d7a66a859d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 727,
+       "id": "Q727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6968$4C6C5AF8-B161-44AD-8A03-E2939EA66D4C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "12e7022a46dfbd93f30caf3a9911b3c5bc9eff54",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 728,
+       "id": "Q728"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6968$2C2C49EE-1E71-4485-9419-CAF55C3AF842",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3305555d40a53fc09b64e8b945c85d1c973c3d16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6962,
+       "id": "Q6962"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6968$D2A8AC71-8EDF-4EB8-A52E-83C335F67678",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8a4c0b5cdd793cd04f32532491cac5b43a1e7c36",
+     "datavalue": {
+      "value": "Q1934211",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "23f72162622cfaf90f89c29a525842375dc785f2",
+       "datavalue": {
+        "value": "Proetida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6968$5DE81984-225F-41FB-8E96-6A4400ED3D27",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

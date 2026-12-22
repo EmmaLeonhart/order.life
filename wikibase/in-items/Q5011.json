@@ -1,0 +1,106 @@
+{
+ "pageid": 36800,
+ "ns": 860,
+ "title": "Item:Q5011",
+ "lastrevid": 288791,
+ "modified": "2026-12-15T19:32:18Z",
+ "type": "item",
+ "id": "Q5011",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "12010 GE"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "8629a0e0a3377cef5d6dcde2172962fe8262eaba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6703,
+       "id": "Q6703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5011$689B7B01-7EF2-4926-9FFE-8E63920E8DB3",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4188fb57c5da028ce18f8a0788d9efa9d57111d9",
+     "datavalue": {
+      "value": "12010",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q5011$8194F536-85C2-4139-9978-99B35C62761D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "08e0aeb040102b1baecd6d0b00beac08e096fba2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 5010,
+       "id": "Q5010"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5011$54AEAFE6-C87F-4523-8BE9-12F2244B2730",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d7250be007fa59bdb07c2966cf244f3c9e6ed933",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 5012,
+       "id": "Q5012"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5011$C06BF206-40BD-4513-AFC2-A76C4B94E4F8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "12010 GE",
+   "badges": []
+  }
+ }
+}

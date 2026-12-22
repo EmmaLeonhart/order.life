@@ -1,0 +1,100 @@
+{
+ "pageid": 36389,
+ "ns": 860,
+ "title": "Item:Q4600",
+ "lastrevid": 288516,
+ "modified": "2026-12-15T19:12:01Z",
+ "type": "item",
+ "id": "Q4600",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 100: The Thunder Lizards"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4600$F2C877F9-AAFF-401A-BD56-876B989F4017",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "571a677f281afb6084a3f8a18816fa786c20cdc9",
+     "datavalue": {
+      "value": "100",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4600$F99D0F60-47B6-410A-B6A8-24193B32F026",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b4bfcbf8526ad15d7174e24e930ba85cad3fd935",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4599,
+       "id": "Q4599"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4600$600880FF-BA36-4400-9273-EE0E0B4CF0EB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "608bc91203c3224f1acfbf03169cc6baf7ebdd4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4601,
+       "id": "Q4601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4600$87E0A63D-A67E-4859-ABA5-89ACE8736102",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

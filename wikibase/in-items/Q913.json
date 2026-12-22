@@ -1,0 +1,304 @@
+{
+ "pageid": 29644,
+ "ns": 860,
+ "title": "Item:Q913",
+ "lastrevid": 293924,
+ "modified": "2026-12-22T17:43:49Z",
+ "type": "item",
+ "id": "Q913",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Antiarchon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Tudwal's son, the rebel against the Archons, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4eb9a81d665f4f3b0a19f197076cfbf8f7f881d7",
+     "datavalue": {
+      "value": "07c63dea-8202-42db-81df-0c585a09b105",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q913$9E89ED42-3B35-472B-9303-886D1B67DEB7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "26ef06cf59e50feb422fa0977ca2845600537a89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 912,
+       "id": "Q912"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q913$8E090A4D-CEDC-4BE4-9094-67A06E35F051",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q913$BAFB5036-2E86-428E-92EB-0470303D9F73",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c3e8aa3b8cb1a2aec884b18a0aa3e2c801056133",
+     "datavalue": {
+      "value": "Q150593",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "740989f64eae204786072007fa72da8e5ba008e2",
+       "datavalue": {
+        "value": "Antiarchi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "f22b0260328bc39948e48b988c23f2a38bf5a5ce",
+       "datavalue": {
+        "value": "4655997",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "7bae785ce1df475e5674d692d50c007522c7f335",
+       "datavalue": {
+        "value": "/m/0fr51n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "4756b28cd93515a32acb573f31c4608fd9ab8ef5",
+       "datavalue": {
+        "value": "149968",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "5f31022dc6bfa16f35c37b5a4a2c1556a79c5060",
+       "datavalue": {
+        "value": "696055",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "eee23fd7ea07ddd32b149136c6bb0f3fc8eeff87",
+       "datavalue": {
+        "value": "275",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "aa6d7ff091a95604fbf178c4ef681bfffb6ac7ef",
+       "datavalue": {
+        "value": "2777790066",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "537c7469d1dc7fc71dda481a049d2f87186f3156",
+       "datavalue": {
+        "value": "Antiarchi",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P646",
+     "P842",
+     "P2924",
+     "P7346",
+     "P6366",
+     "P4342"
+    ],
+    "id": "Q913$B2976890-99D2-43D7-A306-86D2915D3642",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "802a9bc2ffd9fc3e0989f06bd1fd6ba8fb18442e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7072,
+       "id": "Q7072"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q913$92259D17-7E9E-4268-878B-05222EAD2208",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "53c4878d590604c4992a0042b5b928a7a7706608",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7072,
+       "id": "Q7072"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q913$622ED436-BC2C-4FFE-8171-49EBF8E4E66B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Antiarchon",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "pageid": 31142,
+ "ns": 860,
+ "title": "Item:Q2411",
+ "lastrevid": 275179,
+ "modified": "2026-12-14T10:05:42Z",
+ "type": "item",
+ "id": "Q2411",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saffet Efendi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who brought the bill, in the Gaiad (chapter 313)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "03d44f73512032e14626e936618bf1b8e2d7719e",
+     "datavalue": {
+      "value": "d839511d-31ab-49fd-b1ad-b3a944fc7749",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2411$0EF9F9D4-34C6-4112-AE73-C7BE00D93E47",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2411$6F8D57D1-EB8D-4682-9689-0D1FAEB85858",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Saffet Efendi",
+   "badges": []
+  }
+ }
+}

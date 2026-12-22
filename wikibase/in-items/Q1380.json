@@ -1,0 +1,315 @@
+{
+ "pageid": 30111,
+ "ns": 860,
+ "title": "Item:Q1380",
+ "lastrevid": 281367,
+ "modified": "2026-12-15T12:58:33Z",
+ "type": "item",
+ "id": "Q1380",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "King Vishtaspa"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "جوشتاسب"
+  },
+  "arc": {
+   "language": "arc",
+   "value": "ࡂࡅࡔࡈࡀࡎࡐ"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Histaspes (oracle)"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Vištáspa"
+  },
+  "de": {
+   "language": "de",
+   "value": "Goschtasp"
+  },
+  "es": {
+   "language": "es",
+   "value": "Vishtaspa"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "کَی‌گُشتاسپ"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Vishtaspa"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "गुश्तास्प"
+  },
+  "it": {
+   "language": "it",
+   "value": "Vištāspa"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "グシュタースプ"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "비슈타스파"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Goshtasp"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Histaspes"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Виштаспа"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Vishtaspa"
+  },
+  "tg": {
+   "language": "tg",
+   "value": "Гуштосп"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Güştâsb"
+  },
+  "tt": {
+   "language": "tt",
+   "value": "Виштаспа"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Віштаспа"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "گشتاسپ"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Goʻshtasp"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "黑斯塔斯普"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the king who received Zarathustra, in the Gaiad (chapter 163)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "596eadc3644cad215c7c3ef577f1370eb119c213",
+     "datavalue": {
+      "value": "e32b53c7-47c7-49ba-99d7-8f9875b21e7f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1380$22CF3094-2EB0-4DA9-8315-A1B9BE730EB5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1380$F118A4DB-2AB9-4A87-98B1-80CC23125776",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f6d691ba28af5fe4ada56cd55aea0e09eb81bae",
+     "datavalue": {
+      "value": "Q1147021",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "241767304618d817d4d80ddd3ac395ba015ab3c0",
+       "datavalue": {
+        "value": "King Vishtaspa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1380$E91AF59D-10DA-4BC7-ACE8-6B247F0DAB19",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "940ae004690fcc5d017a59f43d6edfa24474bb6f",
+     "datavalue": {
+      "value": "/m/056hlh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1380$AFFB8AA9-286E-4F96-A425-508B542E4493",
+    "rank": "normal"
+   }
+  ],
+  "P3365": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3365",
+     "hash": "a92612b5712403e236e7618355f612a0f212a7f9",
+     "datavalue": {
+      "value": "vistaspa",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1380$E290C035-2CD7-4129-A31D-9F51125F6DC0",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "e90b293af27fccb55143e3a0633848554258d252",
+     "datavalue": {
+      "value": "141287",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1380$503660ED-2265-4142-B265-9065B5CD7880",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "0997ce145ad0c16cae9d747bafe0c465ff1b3427",
+     "datavalue": {
+      "value": "FA34-0252-3F4E-D473-C35E",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1380$E08D4313-55B6-4841-A6F8-1B7205657A9D",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "8b5d4c654cf0badf9343423d483b4505deb8cd37",
+     "datavalue": {
+      "value": "1236955153",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1380$7245FEAA-9CB1-4EB4-AB85-1EFB312EEB74",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "King Vishtaspa",
+   "badges": []
+  }
+ }
+}

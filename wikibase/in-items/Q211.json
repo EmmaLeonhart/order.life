@@ -1,0 +1,442 @@
+{
+ "pageid": 14312,
+ "ns": 860,
+ "title": "Item:Q211",
+ "lastrevid": 292074,
+ "modified": "2026-12-22T09:14:12Z",
+ "type": "item",
+ "id": "Q211",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vampyrellida"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Nephillus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e56ce801bea3440019d3b55f2f6bb321c28b9701",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 197,
+       "id": "Q197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q211$DC3604CE-00C0-417B-A059-DC8623058B6D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "24463bbd2547c468f309c8703f852491f9dd9794",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 210,
+       "id": "Q210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q211$D945EE25-6F82-4BCD-800F-F3EEE4614207",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d62975c8d15f582b7b5828e15e23a7a5b89afb8b",
+     "datavalue": {
+      "value": "acdaffb6-7f46-4b58-9c1b-e5d7633e0575",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q211$F0D00D6E-EBCD-4BE1-A30D-12361F0253F9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "59239a8b02debfe30f4b636b2fbb14779f8e4698",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2885,
+       "id": "Q2885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q211$E47F3A35-DD13-4EDD-BA00-C22404664F62",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "8786e1daf2a3b354a2a2d94c16bb293103b49794",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 197,
+       "id": "Q197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q211$B02E9A10-EB07-4A85-89CF-A03299AF4CCD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q211$B9458DDB-791F-4831-B79C-79C68EAA6767",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "028c92a2b421e7aec085ab049c3ed6f2ec7a875a",
+     "datavalue": {
+      "value": "Q4674492",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a579acf605aaaf413c366287bebc0459d86b215a",
+       "datavalue": {
+        "value": "Aconchulinida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "90d1bb9e12d01a7b7b5d69fe8d0412a3514955c6",
+       "datavalue": {
+        "value": "178849",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "7c2715060659a804905c2177a446af32b5342800",
+       "datavalue": {
+        "value": "5957ed51-a955-4302-ab4a-30248d0b4f29",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "ba87443c9731febf576ede9f7c3413a865eaa3ea",
+       "datavalue": {
+        "value": "12157",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c54aaf201f94c4f6a90f59302cc990b80252da06",
+       "datavalue": {
+        "value": "362014",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "30d444199a0dab3bd723f368656670c2f7698013",
+       "datavalue": {
+        "value": "927",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "9d8f69957d86a04da497e4fd62bf9d9b9b8bda61",
+       "datavalue": {
+        "value": "147218",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "01a6236eb24b7cc58b2fc2f5bf3031f99917528c",
+       "datavalue": {
+        "value": "/m/0jzsm37",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "1a2fc3531f89a99508304923854d8c9c39c5e08b",
+       "datavalue": {
+        "value": "3000825",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1391": [
+      {
+       "snaktype": "value",
+       "property": "P1391",
+       "hash": "badac1eeb373902a469e87a91b1863df1e397d28",
+       "datavalue": {
+        "value": "99034",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "231f214ae79070ca36b5e5b874932f1e166c635f",
+       "datavalue": {
+        "value": "43994",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "3df9bf1eab2a475fef293b8d82c49b61f4e391ef",
+       "datavalue": {
+        "value": "4796811",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "acb06dc67340430729ee912833ed25fd1797de83",
+       "datavalue": {
+        "value": "6384363",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "1f33b0b1231dcfdb8f4cad23a8f503d1e8be2cd5",
+       "datavalue": {
+        "value": "NHMSYS0021814286",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P850",
+     "P2752",
+     "P5055",
+     "P3151",
+     "P846",
+     "P8707",
+     "P646",
+     "P1939",
+     "P1391",
+     "P815",
+     "P9157",
+     "P3240"
+    ],
+    "id": "Q211$FB5C462C-51E0-427A-95C7-7EF68191E45D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "810b0a4832a5b011a51e17413efe872b82eccbb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 210,
+       "id": "Q210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q211$9FCD9EC5-CE94-42B6-A133-5A739933A073",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8395fb95b91b136e9e9f2e1699f72b4f9d5e1ae8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6726,
+       "id": "Q6726"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q211$CA49461D-2F7B-4C30-81B5-D5865A7EBF94",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Vampyrellida",
+   "badges": []
+  }
+ }
+}

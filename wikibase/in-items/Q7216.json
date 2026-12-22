@@ -1,0 +1,117 @@
+{
+ "pageid": 39078,
+ "ns": 860,
+ "title": "Item:Q7216",
+ "lastrevid": 292894,
+ "modified": "2026-12-22T16:00:46Z",
+ "type": "item",
+ "id": "Q7216",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Macropa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7216$A1A587AC-6793-478F-9ED2-ED7E63C2CDAB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0d6071099ed97a299b1da7f663f9fd288e84c119",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1160,
+       "id": "Q1160"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7216$DD1E6364-1A57-415C-B27D-0D60DB4BEC5A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f6e5cb9fae18c7e35afc4ba58241b1a5667dd581",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1160,
+       "id": "Q1160"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7216$DAC731A1-966C-47E0-8F54-9330D44EF61E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "668cc9c9ab515af76a82f48dac4fb89a2d9555ce",
+     "datavalue": {
+      "value": "Q23193",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8dd591db5a7908e6dfa350cdebcc3dc3057f041f",
+       "datavalue": {
+        "value": "Macropodidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7216$6D1F4CC7-6AB0-4D16-A0AB-F3BE67BBBFA5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

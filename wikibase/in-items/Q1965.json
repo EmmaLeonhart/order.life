@@ -1,0 +1,481 @@
+{
+ "pageid": 30696,
+ "ns": 860,
+ "title": "Item:Q1965",
+ "lastrevid": 281911,
+ "modified": "2026-12-15T13:40:44Z",
+ "type": "item",
+ "id": "Q1965",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dekanawida"
+  },
+  "bar": {
+   "language": "bar",
+   "value": "Dekanawida"
+  },
+  "be": {
+   "language": "be",
+   "value": "Дэганавайда"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Миротворецът"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Deganawida"
+  },
+  "de": {
+   "language": "de",
+   "value": "Deganawidah"
+  },
+  "es": {
+   "language": "es",
+   "value": "El Gran Pacificador"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Bakegile Handi"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "یواس‌اس دکانویدا"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Grand Pacificateur"
+  },
+  "it": {
+   "language": "it",
+   "value": "Grande Pacificatore"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "デガナウィダ"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "테카나위타"
+  },
+  "mk": {
+   "language": "mk",
+   "value": "Миротворецот"
+  },
+  "ms": {
+   "language": "ms",
+   "value": "Deganawidah"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Deganawida"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Dekanawida"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Deganawida"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Deganawida"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Veliki mirovnik"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Great Peacemaker"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Büyük Barışçı"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "大媾合家"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "大媾合家"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "大媾合家"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "大媾閤家"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who joined the Haudenosaunee, in the Gaiad (chapter 220)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6f70ec3d55ece93e0c64b6b3b1a0b3983f84dab7",
+     "datavalue": {
+      "value": "ba1f4ae7-926b-4ae0-a6da-f00888cb4a43",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$901DD0F2-278D-4FE7-B0B7-9FE56A16C2E9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1965$28103376-53C8-4732-9475-03C0EC69E909",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fe1d0f879d8c92fbef86c198951e96b3bb976395",
+     "datavalue": {
+      "value": "Q258011",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "23113612ead737cd768788f1a38cf39b7c3fd3ad",
+       "datavalue": {
+        "value": "Dekanawida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1965$B62DBF06-9331-4354-BE24-7ADF19CC4DD5",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "3cbf7801d2a8e871e02f2c5d721be29ccb1379a0",
+     "datavalue": {
+      "value": "/m/061y0w",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$7C6E1555-94D3-45C1-9AEE-5CEF47F02AFC",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "8a6b05cb61d79d84fc9522ab7500f7ea708b3d68",
+     "datavalue": {
+      "value": "biography/Dekanawida",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$949DF597-22AD-4D40-BEB7-6A6309865402",
+    "rank": "normal"
+   }
+  ],
+  "P4823": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4823",
+     "hash": "d22e40d555c7f7876ad3c82ce5b754c90a973403",
+     "datavalue": {
+      "value": "2001695",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$D1219D5D-7889-426D-A734-C19B32077562",
+    "rank": "normal"
+   }
+  ],
+  "P5395": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5395",
+     "hash": "28dff14cced98f368a057be55f6473b78b9c8e25",
+     "datavalue": {
+      "value": "dekanahwideh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$63E91508-38EF-4909-A135-58F2189A7580",
+    "rank": "normal"
+   }
+  ],
+  "P2753": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2753",
+     "hash": "226089979721043be16289cdf1cff87b27d4700a",
+     "datavalue": {
+      "value": "dekanahwideh_1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$248385D0-50A8-4D07-B0FC-E24EAEF7C4E5",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "85480731a6a99a09c5d7523f124b565bd3d2f4cf",
+     "datavalue": {
+      "value": "9148631404830412034",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$FFEDDBB4-3CBC-4A9C-95E5-8A936F901F9D",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "66695930e990063749738563e32c4dbabdba7596",
+     "datavalue": {
+      "value": "no2017011648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$46A216B5-3DEF-41CF-9474-0DE8F4E725B7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "453716dd2a7c62dd75fd6791272fd9eb86864c4d",
+     "datavalue": {
+      "value": {
+       "time": "+1500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1965$AEC78679-F6DF-4E12-9662-08C5172AA29D",
+    "rank": "normal"
+   }
+  ],
+  "P4342": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4342",
+     "hash": "c729ad96a55d0bfa8adbfb4933aaf48f4ab873b0",
+     "datavalue": {
+      "value": "Deganawideh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$B45B64E5-D645-4429-82A5-04F465E5982B",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "e6710e47e787dbaa559b1ac524d2a3a8e65263d6",
+     "datavalue": {
+      "value": "E39PBJtmpfPbDgxPQJcywYkCcP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$1CC842A9-5A7C-42F4-97D7-3CD9D77E50DB",
+    "rank": "normal"
+   }
+  ],
+  "P5337": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5337",
+     "hash": "e254d4d563a75f03dfba1264d548c6eb1bbfc038",
+     "datavalue": {
+      "value": "CAAqIggKIhxDQkFTRHdvSkwyMHZNRFl4ZVRCM0VnSmxiaWdBUAE",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$F83D1592-B978-4E54-A917-8AECB64EF7A4",
+    "rank": "normal"
+   }
+  ],
+  "P2963": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2963",
+     "hash": "c024dfb5cf58f93b94fe070895594b8305bb511d",
+     "datavalue": {
+      "value": "7566708",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$5A1EB2DA-6872-418E-A0A1-9E32F261453B",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2963",
+     "hash": "d3777c7cb852e0d0890f70b9404b68d7c54554a3",
+     "datavalue": {
+      "value": "7541008",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$97872DCE-62EF-4229-AF97-BC4714AACC96",
+    "rank": "normal"
+   }
+  ],
+  "P5421": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5421",
+     "hash": "ab0eca936835da8edace33fa40e72869c6130541",
+     "datavalue": {
+      "value": "123253",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1965$7D0700E5-5F5A-419E-9909-F16B8CF4EA8B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dekanawida",
+   "badges": []
+  }
+ }
+}

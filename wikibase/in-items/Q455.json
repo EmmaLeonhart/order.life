@@ -1,0 +1,200 @@
+{
+ "pageid": 14556,
+ "ns": 860,
+ "title": "Item:Q455",
+ "lastrevid": 291057,
+ "modified": "2026-12-22T06:20:48Z",
+ "type": "item",
+ "id": "Q455",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lampris"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Haikus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8a0e1666de3fc272531f96d345a6d520087ae439",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 447,
+       "id": "Q447"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q455$B1EC4EE9-41DB-4B2A-8426-D488015C3691",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "10877507470f57ec085fe11633470458ad1c00b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 454,
+       "id": "Q454"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q455$79E524A9-B3ED-47A2-AACE-3C998E7CB81F",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7cb9d2da5af9d0a99645aa1b5547cf05ddf434ab",
+     "datavalue": {
+      "value": "531dd525-f5ed-4501-a627-eb68081898a8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q455$1F57D0A2-0801-44BF-B28A-803F5B9C3DD1",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "555d04845142c5137e8bb90aa91ddd40e58357b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 447,
+       "id": "Q447"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q455$ED0CC9DA-17D1-4B78-8981-B8CA6D7F57DF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q455$16843E54-4C16-4E9D-95A4-FD53F8CEFCAC",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "c818476fb4f64d93ef2242e5f4b01e566aa6b438",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2949,
+       "id": "Q2949"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q455$333934AA-D24C-4246-AA66-FAA2D75EF151",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lampris",
+   "badges": []
+  }
+ }
+}

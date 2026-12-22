@@ -1,0 +1,245 @@
+{
+ "pageid": 14546,
+ "ns": 860,
+ "title": "Item:Q445",
+ "lastrevid": 292992,
+ "modified": "2026-12-22T16:10:39Z",
+ "type": "item",
+ "id": "Q445",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gille"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Ferreus Ironfoot, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "85a97b0ad650271779352e136d6f10922128e9b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 451,
+       "id": "Q451"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q445$50249D41-813D-414B-AFC8-FD8D37D80ECD",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ff3b147fcc2766629fb458356c121b8375dd7690",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6853,
+       "id": "Q6853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q445$D220A85E-AF22-48F5-B75E-FE23D5423F8C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "89a9e75073020e90282d9f05318c7e74fc207370",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 436,
+       "id": "Q436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q445$9C120B64-4664-44C1-8088-0C1E3CB71B71",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "16ad33eef38e852c0e03c6828ea75e23eb9b2110",
+     "datavalue": {
+      "value": "c79cc3de-c960-4c8a-abe1-01a86ba58ef9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q445$69F424E2-3B07-4D89-998A-99D908D19922",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "7ee63010db61925b9ac04b801ff0fbf7a31b09df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 436,
+       "id": "Q436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q445$DD416F4B-1F2C-4D59-BA07-309EE102110A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q445$AEAFD09E-664F-493E-882F-1ADEB3A7EA3E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "b8c370595af1fbef63ff6fca691cd482dab966ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2947,
+       "id": "Q2947"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q445$87AC627B-9545-4FF8-996B-00BD404730E3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Gille",
+   "badges": []
+  }
+ }
+}

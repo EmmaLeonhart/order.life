@@ -1,0 +1,104 @@
+{
+ "pageid": 30490,
+ "ns": 860,
+ "title": "Item:Q1759",
+ "lastrevid": 271421,
+ "modified": "2026-12-14T06:30:29Z",
+ "type": "item",
+ "id": "Q1759",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abul Hamza"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Qarin's grandson, of the Artsruni, in the Gaiad (chapter 194)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "fa8c72fd88ae4543cf96acadd83a3e316dc6f5c6",
+     "datavalue": {
+      "value": "c4475679-5121-4665-ae40-fc71c51f242b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1759$0B3219A8-ACA7-4863-8C72-A3DE21873B81",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1759$2ACF083D-163F-4133-B35A-1F1DCC607E31",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Abul Hamza",
+   "badges": []
+  }
+ }
+}

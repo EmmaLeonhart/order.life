@@ -1,0 +1,117 @@
+{
+ "pageid": 39028,
+ "ns": 860,
+ "title": "Item:Q7166",
+ "lastrevid": 292844,
+ "modified": "2026-12-22T15:55:44Z",
+ "type": "item",
+ "id": "Q7166",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dicyna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7166$25B3D639-2DE5-4600-AA43-1B51A2BC0EA2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9a9b0253a06590f281cbfaea3d9b5067b2815ac2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1108,
+       "id": "Q1108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7166$DB2A384D-4684-4BF2-A434-48D322C45159",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6500e6b716041fb816bf4a20d670b8c8c6b3c0e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1108,
+       "id": "Q1108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7166$184E8DC1-373F-4B2A-A598-57FAE3119ACA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e824abd466d7c2fe11d05cbde1f37d37f7567d9b",
+     "datavalue": {
+      "value": "Q131682",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4857af457ecbb4dbcc7b5f75fa622b8c9de6eb38",
+       "datavalue": {
+        "value": "Dicynodont",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7166$92FFEDEB-657B-4F3D-9F88-0E609DDF84E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,424 @@
+{
+ "pageid": 14621,
+ "ns": 860,
+ "title": "Item:Q520",
+ "lastrevid": 293106,
+ "modified": "2026-12-22T16:22:08Z",
+ "type": "item",
+ "id": "Q520",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marrella"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trilos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f89cf059e15197e3b176b45f42870d121b8daeb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 505,
+       "id": "Q505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$1BF6887F-1E7C-4BAB-A8CE-CE931FD5DD5A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8ec6337af758fdec4049bb658238a94817c9981c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 518,
+       "id": "Q518"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$7108B101-16AA-4B46-8265-943198DE1426",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9661d8b401a41f06663fcad352520a087368b5e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 519,
+       "id": "Q519"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$5FC8B0D2-D2CA-40B0-8ECF-0D607ABD3AAF",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1823ce84be986364d78ad829670c5871aba1672a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$2E914B53-3AD4-493F-85D8-9A1BAFC7E355",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b19eae4d1a56e8d21ddac70c977e9ab093b5a185",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6874,
+       "id": "Q6874"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$69C7EA6A-C9AD-4B6E-B8B8-0AAC221591D5",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d55065d2332adae5e8a0246960372d5ac79c1257",
+     "datavalue": {
+      "value": "8ab922dc-4c4a-4627-9049-d15f43c06a97",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q520$0C7603EA-AE8A-4F58-95D7-C5B55DCFDFDF",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "abe3ba2e25cd8eb5ff7a72b02c2a27eb5d1a232b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 505,
+       "id": "Q505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$F9391F58-8420-43A7-B257-AC6799BF90FB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q520$D6A999AD-C6B5-4220-82FB-73A9427438B6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ee149287c0644034dd539f941fab9bfe06cbab46",
+     "datavalue": {
+      "value": "Q12015622",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bd0d287e50d4dd64d76bd8ac8729fe2de1d24aaa",
+       "datavalue": {
+        "value": "Marrella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "48143ec74483a7fd465d07307d8f7f41b22d78c5",
+       "datavalue": {
+        "value": "/m/01365_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "9d67c5a314a3694cae0c27603ecc57d3516c9844",
+       "datavalue": {
+        "value": "4327523",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f73c69e8fddf2436def103d12e8ba646f7e3be42",
+       "datavalue": {
+        "value": "19043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c0c018b2ba2978d287794c300651ecf2e0213778",
+       "datavalue": {
+        "value": "4806028",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "0bda1a9e5f541bad89fcaacd3b14abbb069cadd1",
+       "datavalue": {
+        "value": "1097360",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "a2c14ac22d1aaec670701e1591aa5a64e2cfae1b",
+       "datavalue": {
+        "value": "2779635963",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "300f72d97ff9b3260df160a6524db87f2b51935c",
+       "datavalue": {
+        "value": "마렐라",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P846",
+     "P5055",
+     "P6366",
+     "P8885"
+    ],
+    "id": "Q520$F4711883-C609-4F08-84D0-5C621671F551",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "ed499b7685325b4da0912e06fcc38d8a4930d75d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2965,
+       "id": "Q2965"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$0DB97439-03E5-4F9C-BD5E-806E12715292",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f7ec15767effba8639ded17ca7248c3d3a45d155",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6867,
+       "id": "Q6867"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$DEEF5278-0A0B-4C9C-B40E-5FA3727EB7BF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ca4f5196d858118deddd06adf21429496029cf11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6874,
+       "id": "Q6874"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q520$3007276E-0211-4BE9-899E-7216DED63147",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Marrella",
+   "badges": []
+  }
+ }
+}

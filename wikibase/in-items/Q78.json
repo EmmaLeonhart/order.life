@@ -1,0 +1,393 @@
+{
+ "pageid": 14179,
+ "ns": 860,
+ "title": "Item:Q78",
+ "lastrevid": 292314,
+ "modified": "2026-12-22T09:39:53Z",
+ "type": "item",
+ "id": "Q78",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gaius Virus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Nemla and Gaia, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0a14572f1dc576d2b5db4b486fba5982813ac1ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 49,
+       "id": "Q49"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q78$6D7FA947-5435-42F4-AA96-F618FE1215A9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f8ee7e172534eac55347b4e31e18ed2e61c9d736",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 75,
+       "id": "Q75"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q78$2AA4A078-E5EA-410C-837D-58D3A4BA0541",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3cdafec93a7f170601c69c461c79489298aa0e87",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 81,
+       "id": "Q81"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q78$2E053057-E6E1-4105-828A-B7BFF9CE88D8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P42": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P42",
+     "hash": "37c49a35b0ce3947f563cebb17b0e33de24b0b3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 77,
+       "id": "Q77"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q78$2DB5B15E-1982-4722-8C9C-3F678E17885F",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6b5f4465828ca66456b805c5bae61e5e51ab6fe7",
+     "datavalue": {
+      "value": "dceaa8e7-ffd2-5794-8fca-778e4489997c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q78$CE23E6CA-3BB7-46B5-A1BA-C4C0DDA511A4",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "922423b8bac3bbd5526afeb5f9b921f202fdeaee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2847,
+       "id": "Q2847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q78$7B16AE74-A10C-4F68-B2AE-78C6EDBF41EE",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "217914fe1a1b3f58a2c773bf7b5d9123e80d3975",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 49,
+       "id": "Q49"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q78$7766223B-2466-4F09-9C4D-B2D5F2BEF603",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q78$DECD9F1A-7108-416D-95B6-5CAEECD3FF0D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "723ec18e67a7c2a8e57eb93f1ce3173deeecb695",
+     "datavalue": {
+      "value": "Q92194946",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f49db8eb1f0eb6bc5ac75e90754835c6d0052d97",
+       "datavalue": {
+        "value": "Nucleocytoviricota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "71f9ca27bf8b08f07870397e2b1d3aff4e8680e9",
+       "datavalue": {
+        "value": "2732007",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "99eeff8b389f46d5c62ebf72b1bdd33cf55747cc",
+       "datavalue": {
+        "value": "/g/12nvpb008",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "1493d99e8f914355a81f4b36f90356bd4cb7afee",
+       "datavalue": {
+        "value": "10873822",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "9e699c4f87560d58d07cf4382ef4c52a2d13e9a1",
+       "datavalue": {
+        "value": "58766242",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "1be5961a48bdade6d084f46a7bc2dce0d004f82d",
+       "datavalue": {
+        "value": "C5374467",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P2671",
+     "P846",
+     "P830",
+     "P2892"
+    ],
+    "id": "Q78$5F370446-55A2-476B-972B-740CEC63E7A6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Gaius Virus",
+   "badges": []
+  }
+ }
+}

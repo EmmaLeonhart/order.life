@@ -1,0 +1,458 @@
+{
+ "pageid": 31291,
+ "ns": 860,
+ "title": "Item:Q2560",
+ "lastrevid": 282479,
+ "modified": "2026-12-15T14:24:04Z",
+ "type": "item",
+ "id": "Q2560",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Robert Waterston"
+  },
+  "ace": {
+   "language": "ace",
+   "value": "Bob Waterston"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Bob Waterston"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Bob Waterston"
+  },
+  "da": {
+   "language": "da",
+   "value": "Bob Waterston"
+  },
+  "dag": {
+   "language": "dag",
+   "value": "Bob Waterston"
+  },
+  "de": {
+   "language": "de",
+   "value": "Robert H. Waterston"
+  },
+  "es": {
+   "language": "es",
+   "value": "Bob Waterston"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Bob Waterston"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Bob Waterston"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Bob Waterston"
+  },
+  "he": {
+   "language": "he",
+   "value": "רוברט ווטרסון"
+  },
+  "id": {
+   "language": "id",
+   "value": "Bob Waterston"
+  },
+  "it": {
+   "language": "it",
+   "value": "Bob Waterston"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Bob Waterston"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Bob Waterston"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Bob Waterston"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Bob Waterston"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Robert Hugh Waterston"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Robert Hugh Waterston"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Bob Waterston"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Bob Waterston"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Bob Waterston"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "罗伯特·H·沃特斯顿"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "before us, the set of instructions, in the Gaiad (chapter 339)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9457f8aff99c762ce72c406794f22e13f70ba4f8",
+     "datavalue": {
+      "value": "9bb4376b-9674-4ceb-92b9-5b548d18df9b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$4D602398-3E98-4F11-9FE4-72531B6F98CE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2560$EE7B87B8-BED9-484A-85DA-94D7B922B107",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6ebee947cc1663eee2941b350ddfe8abfe0b2039",
+     "datavalue": {
+      "value": "Q1111128",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bc395802ea32ef9828439b59b2bab99ec1483b1e",
+       "datavalue": {
+        "value": "Robert Waterston",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2560$E470D66D-3D7E-4BF1-A900-A097BD0037A0",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "986c566ea6b368bc12949d03fe15a29e2a5df9c3",
+     "datavalue": {
+      "value": "n85807730",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$1B65359F-F555-44EC-BD07-C89A739ADEBD",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "4a893836f1a35a541ccb9c6371789c2e8147f028",
+     "datavalue": {
+      "value": "43307941",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$CB15CE16-C735-4CD4-8E06-6F680D392ACA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "591934585c2c82b06e269406128d57ff0f969373",
+     "datavalue": {
+      "value": {
+       "time": "+1943-09-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2560$84FE1EF0-827D-4237-A5E1-38C67940D8CC",
+    "rank": "normal"
+   }
+  ],
+  "P3987": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3987",
+     "hash": "2d302aca9efbd3630443791a12f1ec7e9a513813",
+     "datavalue": {
+      "value": "92238",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$AE52D937-69C5-4A83-A542-DF7B320981E2",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "3c19446e7e46f9afd37855a1a36aba5d27cf1e58",
+     "datavalue": {
+      "value": "0000000137443129",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$8F7D5F94-17FB-48D8-A47B-3C881D67E2B0",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "f7283bab35fd12644d4ce028aca52dd656c93a1e",
+     "datavalue": {
+      "value": "OL698161A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$0F614BED-361E-48DE-B4C2-D0FFB4A785A7",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "57ce8d975a92709797f4f04d720764c77d9e26d2",
+     "datavalue": {
+      "value": "/m/0jws3nl",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$D885236B-88AD-4D4F-AB29-2B5C96F1D49D",
+    "rank": "normal"
+   }
+  ],
+  "P6594": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6594",
+     "hash": "b849786938efed3a98a20ada8f0a17801049e402",
+     "datavalue": {
+      "value": "robert-h-waterston",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$6348E854-5B19-4FAA-9880-8782F4FB8DC2",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "1f6fdba10ff6228caaaefd48525c4c597b932d9e",
+     "datavalue": {
+      "value": "1236375289",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$52650E6A-BB31-4B4B-AA59-B1547C209C43",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "6ea867a3e05e94ac63a4aaf5d414a1c970d97a36",
+     "datavalue": {
+      "value": "E39PBJbM8jfYvBwvvKWBJcJv73",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$0C7A1E3C-3B69-43DE-9BFC-1DEEBE1005DF",
+    "rank": "normal"
+   }
+  ],
+  "P7184": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7184",
+     "hash": "8d19eda62d2f37fe4f02b8416b64a44d7d302142",
+     "datavalue": {
+      "value": "0jws3nl",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$69C7D613-31BE-4525-A0F2-843214BF227A",
+    "rank": "normal"
+   }
+  ],
+  "P496": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P496",
+     "hash": "6692cb3cb52281d5150861f61d4d675bc7da8edb",
+     "datavalue": {
+      "value": "0000-0001-5956-5215",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$3A156CB1-6525-4EC1-8CD7-DD7151F246ED",
+    "rank": "normal"
+   }
+  ],
+  "P13204": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13204",
+     "hash": "5b7001e45067eb703ff0c2a21a5f39bd52d0ab82",
+     "datavalue": {
+      "value": "a3fcvuq4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2560$E8B66624-C86A-4DD3-88C8-FA5357F6AA36",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Robert Waterston",
+   "badges": []
+  }
+ }
+}

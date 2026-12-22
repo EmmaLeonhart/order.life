@@ -1,0 +1,329 @@
+{
+ "pageid": 30826,
+ "ns": 860,
+ "title": "Item:Q2095",
+ "lastrevid": 282035,
+ "modified": "2026-12-15T13:49:59Z",
+ "type": "item",
+ "id": "Q2095",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mardana"
+  },
+  "de": {
+   "language": "de",
+   "value": "Bhai Mardana"
+  },
+  "es": {
+   "language": "es",
+   "value": "Bhai Mardana"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Mardana"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Bhai Mardana"
+  },
+  "pa": {
+   "language": "pa",
+   "value": "ਭਾਈ ਮਰਦਾਨਾ"
+  },
+  "pnb": {
+   "language": "pnb",
+   "value": "پعائی مردانہ"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who journeyed with Nanak, in the Gaiad (chapter 255)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5859ac66ff7d289e63da5664e5a6a40140470b02",
+     "datavalue": {
+      "value": "2aafde57-4d43-40a8-96a3-6c0f30a04485",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$C121D4E6-A492-4A91-B25F-D85E8C1BD66D",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2095$108B7F73-321B-4E2C-9DEA-CBB9DC017B3D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a173fd250fc8c550cec7c27cbc4ffd7d11e560fd",
+     "datavalue": {
+      "value": "Q3696391",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "619cf78cb2490f544f1d56c8df41c6734ba75745",
+       "datavalue": {
+        "value": "Mardana",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2095$3B64B595-9B92-4468-938F-9913BC2EF632",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "eae8508d5a966b395e5d03ad6ecf42eed0891662",
+     "datavalue": {
+      "value": {
+       "time": "+1459-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2095$D13BF663-8C65-4D3A-8A07-C68D9B14C80D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "98ca5de3d0efa1187797b7c103862db320d555f8",
+     "datavalue": {
+      "value": {
+       "time": "+1534-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2095$C23017ED-BD4A-4284-A896-F3413C750522",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "d89eacbc08f7fa70ace345b4c21a2dfcf4dfea45",
+     "datavalue": {
+      "value": "14398150",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$BBD60483-B852-4280-A6EA-6EF40A542D1B",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "b9555cef23e0eb8ae94fc4c05d742694c00831fa",
+     "datavalue": {
+      "value": "no99002029",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$596A4183-4127-4D60-9210-0321B906A548",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "2717ae3ec3635822431cd2ed3d4d98b9a868ede5",
+     "datavalue": {
+      "value": "427862",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$B494D370-47FE-401C-B0EF-DE4190919F3C",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "898f47cd2b944f61047c8265106eebd299f481e0",
+     "datavalue": {
+      "value": "/m/0f21yz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$1FA0A919-BC76-495E-9030-E28EB4A5A8C1",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "912bc46b9e35ef8bebf01671c06d97be450ac2dd",
+     "datavalue": {
+      "value": "2467899",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$06CA1352-DD37-4461-8839-0F205B550A16",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "2f11922d9c4f90a5e6272b4e548dcc04851c85a8",
+     "datavalue": {
+      "value": "E39PBJxcYqHKcDrWrwhy74HQv3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$F206E630-3F03-4B4E-B2A0-96CC0DFD39FF",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "f26cc2ad239d2a2cb924e1c20c9ceac42fcdcee3",
+     "datavalue": {
+      "value": "person/853b62e3-3972-4226-a85b-400dd7cf1072",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2095$BBE02737-89A3-465D-85AF-B266151ED52D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mardana",
+   "badges": []
+  }
+ }
+}

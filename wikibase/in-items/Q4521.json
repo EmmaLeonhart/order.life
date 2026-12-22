@@ -1,0 +1,100 @@
+{
+ "pageid": 36310,
+ "ns": 860,
+ "title": "Item:Q4521",
+ "lastrevid": 288437,
+ "modified": "2026-12-15T19:06:03Z",
+ "type": "item",
+ "id": "Q4521",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 21: The Eukaryotic Wedding"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4521$D2D99F8C-27E0-47AE-8888-497DFE20A5AA",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "9d22b928e2a536181e7576da40198990b72f9197",
+     "datavalue": {
+      "value": "21",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4521$EE64D9DD-EC2C-416D-84B0-D045B70FDBED",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "294a7ff6f87b22c12740b5da9e7a8beaf748e914",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4520,
+       "id": "Q4520"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4521$CD6E3117-A4DC-4A3A-A859-969F07A4FBFF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "bb0a7769745b4f5c25333f9385b7a6169e4c4cfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4522,
+       "id": "Q4522"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4521$4FC2FA44-797E-4F82-B6C1-A33E30102AC1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,384 @@
+{
+ "pageid": 31076,
+ "ns": 860,
+ "title": "Item:Q2345",
+ "lastrevid": 282274,
+ "modified": "2026-12-15T14:08:18Z",
+ "type": "item",
+ "id": "Q2345",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Constantin Naumann"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Constantin Naumann"
+  },
+  "de": {
+   "language": "de",
+   "value": "Constantin Naumann"
+  },
+  "es": {
+   "language": "es",
+   "value": "Constantin Naumann"
+  },
+  "he": {
+   "language": "he",
+   "value": "קונסטנטין נאומן"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Constantin Naumann"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Constantin Naumann"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Constantin Naumann"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Constantin Naumann"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Nietzsche's printer, in the Gaiad (chapter 306)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f62ca34e14361e961d6dedd8a92e956a8f0d44c2",
+     "datavalue": {
+      "value": "d3b7dfff-73a4-4c3f-93fd-4d9730b4eaa9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$81AD266A-1AFE-4F72-B241-40C765F298E2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2345$F49C915D-F48F-4790-92AB-F2955B8B9416",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d2b522bc49f4694de18221b3bba833df622a5b8e",
+     "datavalue": {
+      "value": "Q33262523",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "159dca58812c110122775ebd0cd04a9e10bc6ea9",
+       "datavalue": {
+        "value": "Constantin Naumann",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2345$DD2264F4-1AFA-49CD-A7DC-BDAC02ADCCCE",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "0ec4a8dfa5ec53003d9c0f0d8cd7a854672e15e1",
+     "datavalue": {
+      "value": "117548421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$44DDF12D-CE2F-4D7D-916C-C71E1EB59E43",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "a5447ffe89df38222592e8ead364030407234a9f",
+     "datavalue": {
+      "value": "1043846212",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$B79AE842-118B-4599-8A7F-2931C8B91B2F",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "b227487cfa8cf7ce0ceae741c986981af272b3f0",
+     "datavalue": {
+      "value": "305340925",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$BBE2C3D1-56B3-4882-8751-DCB637DCD6EE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "e35bfdd68f91fdfe38683a51a0d3bc43bc6feab3",
+     "datavalue": {
+      "value": "20460517",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$271D9D9C-4658-42B0-8A5A-531C3B560DD4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0d552cea2bb2ae8f20d55c46b292c7c42f6f3f23",
+     "datavalue": {
+      "value": {
+       "time": "+1800-03-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2345$BBE3E6F9-0DB4-4117-A865-886643E4CEAD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "af22b034508a2b35bbf6d0dbe59a1cef708c62e4",
+     "datavalue": {
+      "value": {
+       "time": "+1852-11-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2345$54EA17D2-011B-4A78-8EB8-064649D63557",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "86f4f91d9e893ef015356ca6aa1194fd81acc11f",
+     "datavalue": {
+      "value": "cnp01088184",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$7F2FEF2B-F4CE-451F-AC5E-4ECBBE067AF3",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "798331cd873898c1877a6c766a847b7253ac343f",
+     "datavalue": {
+      "value": "117548421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$FAB8470A-9D82-41A1-BAB8-0D9DF17C9C71",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "027739200783e636a47980d8aaeacfba23f34fb2",
+     "datavalue": {
+      "value": "/g/11d_vp0rzh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$8B0916D0-E489-4AC6-B312-B86EE14F07A2",
+    "rank": "normal"
+   }
+  ],
+  "P10480": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10480",
+     "hash": "4bf8ba64f6540755f1b2eb957a0b3736a64abe1f",
+     "datavalue": {
+      "value": "Actr55555",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$5A282AB6-882F-4B15-801A-92D253EBF9A3",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "dc8d106e0573ec5b49ee54d7c5c8bfc70a9d84f7",
+     "datavalue": {
+      "value": "E39PBJw8RGF8gHfdyJ8rrXCqQq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$F5A266C5-5557-4E59-A08A-32C734F773D4",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "4d2b2b69f0d63c32dfe08a2dcd33024278ac825b",
+     "datavalue": {
+      "value": "117548421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2345$5E443C00-2883-44B7-9F49-6C99D15EEEDF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Constantin Naumann",
+   "badges": []
+  }
+ }
+}

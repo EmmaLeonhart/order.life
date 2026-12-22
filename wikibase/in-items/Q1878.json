@@ -1,0 +1,666 @@
+{
+ "pageid": 30609,
+ "ns": 860,
+ "title": "Item:Q1878",
+ "lastrevid": 289890,
+ "modified": "2026-12-20T10:33:14Z",
+ "type": "item",
+ "id": "Q1878",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hulagu Khan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who razed Alamut and sacked Baghdad, in the Gaiad (chapter 206)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "35541f1fabe56b9d27438b9a2595b043e674f256",
+     "datavalue": {
+      "value": "17b093fe-573c-4886-88a1-3bbff99c5f62",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1878$75D24753-E219-45EC-9C4A-3E0B2129F1D2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1878$410BC943-F913-45BF-A491-4FA73AE9378E",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "55a4aaf8acd7275004042b146554350042f21b4d",
+     "datavalue": {
+      "value": "Q177320",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "157229cce676839bd5581f404961dd1968b119c6",
+       "datavalue": {
+        "value": "Hulagu Khan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "77977eacb50a402cc547801be38f48785af5e01a",
+       "datavalue": {
+        "value": "243240472",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "3cf32b36eccb9ce81cc3e11dceaf88595772a779",
+       "datavalue": {
+        "value": "no2012054977",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "855b5ef50da411cac0bdfde04013fff91246916c",
+       "datavalue": {
+        "value": "/m/01zpbd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "4e482c253bc8a5ed63d5c4a961f78e9b6767f2a5",
+       "datavalue": {
+        "value": "95041",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2950": [
+      {
+       "snaktype": "value",
+       "property": "P2950",
+       "hash": "20e5b36906b73f00e26c4c9ddd5ba69d0321aa43",
+       "datavalue": {
+        "value": "hulequ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1006": [
+      {
+       "snaktype": "value",
+       "property": "P1006",
+       "hash": "87c25f44e7fe4b8978ad6b64e3a8ea80ec18fa3a",
+       "datavalue": {
+        "value": "188616284",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P213": [
+      {
+       "snaktype": "value",
+       "property": "P213",
+       "hash": "38bd825caa75b23cf3309ffb6aa0ace9a87b9629",
+       "datavalue": {
+        "value": "0000000369480180",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "eb748c897382baaa2b0ac34eb25ce717b5a5da8b",
+       "datavalue": {
+        "value": "Hulagu-Khan",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "36d12099d22e7da79e1728b0b3da1790783f650d",
+       "datavalue": {
+        "value": "biography/Hulegu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "b604521bcfb4feeaec69b0d97eddd8be2766a492",
+       "datavalue": {
+        "value": "4672240",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "ceaa6c721bb38bfa2cdfaf51dce0b34c351fdd38",
+       "datavalue": {
+        "value": "0033196",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P269": [
+      {
+       "snaktype": "value",
+       "property": "P269",
+       "hash": "4d3229de67693944ab26fc85cd9bc3b57bdfec25",
+       "datavalue": {
+        "value": "185094481",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P497": [
+      {
+       "snaktype": "value",
+       "property": "P497",
+       "hash": "9b1d08baa88b96e510215d305c52c2497a2353a5",
+       "datavalue": {
+        "value": "0029245",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6404": [
+      {
+       "snaktype": "value",
+       "property": "P6404",
+       "hash": "dc83b823c53569d273cd9113d4b1b8e2a518e437",
+       "datavalue": {
+        "value": "hulagu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7314": [
+      {
+       "snaktype": "value",
+       "property": "P7314",
+       "hash": "51341d067f5b368885d8749f54c2c73e648eeb46",
+       "datavalue": {
+        "value": "hulagu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2600": [
+      {
+       "snaktype": "value",
+       "property": "P2600",
+       "hash": "0304963c90221c225ea9255d0848e83eb95bfa83",
+       "datavalue": {
+        "value": "6000000074791906833",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "1613e5e3293c304901cdff5fdd1072da0c62e7f8",
+       "datavalue": {
+        "value": "1926085",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7986": [
+      {
+       "snaktype": "value",
+       "property": "P7986",
+       "hash": "c32de45b03e38fea9a4d41547ee58c35014f7ec8",
+       "datavalue": {
+        "value": "21407",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1819": [
+      {
+       "snaktype": "value",
+       "property": "P1819",
+       "hash": "56f58c74cbe6ba84bb0acc8ab5830988ead16ffe",
+       "datavalue": {
+        "value": "I00298855",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3365": [
+      {
+       "snaktype": "value",
+       "property": "P3365",
+       "hash": "32149932f9de77dacaf716c2379c2c4ab787e9ba",
+       "datavalue": {
+        "value": "hulagu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "2ef58a5017ff2e09026fe03eecaed2a817bc6b54",
+       "datavalue": {
+        "value": "hulegu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "6bacdddf0c611fd6f6bee03243fe682f39510203",
+       "datavalue": {
+        "value": "987007457724305171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "f7ca004a058015983d5f368c3c09f4714dae9175",
+       "datavalue": {
+        "value": "1146241801",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6870": [
+      {
+       "snaktype": "value",
+       "property": "P6870",
+       "hash": "83cc3d89a389b534e32a56a49c5eef162f7acb67",
+       "datavalue": {
+        "value": "33900",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "8855aa209f2877568c91b7f31a9ee161cecfaace",
+       "datavalue": {
+        "value": "3913166",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10757": [
+      {
+       "snaktype": "value",
+       "property": "P10757",
+       "hash": "0bc70b61667ed591b9f7169097206b3fb6050e77",
+       "datavalue": {
+        "value": "109015",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "43a665b0897a64938b3ced43e601ab8863f8ca9a",
+       "datavalue": {
+        "value": "Hulagu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6702": [
+      {
+       "snaktype": "value",
+       "property": "P6702",
+       "hash": "f65016404de0141fd8a3e63723d78aaa62ddd2fc",
+       "datavalue": {
+        "value": "691q6s28z89g8ril",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11835": [
+      {
+       "snaktype": "value",
+       "property": "P11835",
+       "hash": "5b9aa73f41797c512fabb9731b0f769a1e968859",
+       "datavalue": {
+        "value": "3300",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "13e5c323515029028f2ac5d063d943da1a9129cf",
+       "datavalue": {
+        "value": "hulegu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10832": [
+      {
+       "snaktype": "value",
+       "property": "P10832",
+       "hash": "48a563c29b4322f4830c0dd8da3bcc9f40a76050",
+       "datavalue": {
+        "value": "E39PBJvt8WhCYTrJq9PFxrKTpP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2949": [
+      {
+       "snaktype": "value",
+       "property": "P2949",
+       "hash": "6e76dd8a57a26be0fc03b9efc07e1753d4489315",
+       "datavalue": {
+        "value": "Tolui-3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "9699ae827748bf75a6ebbb70fafe2639b319f3fc",
+       "datavalue": {
+        "value": "136109",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7982": [
+      {
+       "snaktype": "value",
+       "property": "P7982",
+       "hash": "c5e46813f673b4dc02da5f6b6a930d8ae823bed1",
+       "datavalue": {
+        "value": "26642",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13906": [
+      {
+       "snaktype": "value",
+       "property": "P13906",
+       "hash": "d688f944c90736418c47a22219ca4f1ee94a89d8",
+       "datavalue": {
+        "value": "1581209",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "ac95bbffac6d30af0e6ebba43e8522ae19b00804",
+       "datavalue": {
+        "value": "cnp02204197",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14536": [
+      {
+       "snaktype": "value",
+       "property": "P14536",
+       "hash": "c9e440cfe2624a4c332c81e55553e8d8c2c38a2b",
+       "datavalue": {
+        "value": "391994",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "bb43ded9c7a64ca45e369d28b6b53a8a29a8c4b6",
+       "datavalue": {
+        "value": "Q231645",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P15033": [
+      {
+       "snaktype": "value",
+       "property": "P15033",
+       "hash": "8825789985baef4ce1e79de8d64c5bd9179a4c6e",
+       "datavalue": {
+        "value": "ed_xf4_1l5_1yb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P214",
+     "P244",
+     "P646",
+     "P1185",
+     "P2950",
+     "P1006",
+     "P213",
+     "P3417",
+     "P1417",
+     "P2924",
+     "P1296",
+     "P269",
+     "P497",
+     "P6404",
+     "P7314",
+     "P2600",
+     "P2163",
+     "P7986",
+     "P1819",
+     "P3365",
+     "P3222",
+     "P8189",
+     "P227",
+     "P6870",
+     "P7305",
+     "P10757",
+     "P4342",
+     "P6702",
+     "P11835",
+     "P12385",
+     "P10832",
+     "P2949",
+     "P13613",
+     "P7982",
+     "P13906",
+     "P1871",
+     "P14536",
+     "P11493",
+     "P15033"
+    ],
+    "id": "Q1878$2D9E6314-CE42-4860-8568-D0C7FFCB31AB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f9f242ed09e8413d41b57e02ff5792890bb98c91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1873,
+       "id": "Q1873"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1878$691277AA-3B56-4574-BD2E-7927679C0DEF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hulagu Khan",
+   "badges": []
+  }
+ }
+}

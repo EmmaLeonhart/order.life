@@ -1,0 +1,359 @@
+{
+ "pageid": 30995,
+ "ns": 860,
+ "title": "Item:Q2264",
+ "lastrevid": 282198,
+ "modified": "2026-12-15T14:02:21Z",
+ "type": "item",
+ "id": "Q2264",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Priestley"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Henry Priestley"
+  },
+  "de": {
+   "language": "de",
+   "value": "Henry Priestley"
+  },
+  "es": {
+   "language": "es",
+   "value": "Henry Priestley"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Henry Priestley"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Henry Priestley"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who found the air we breathe, in the Gaiad (chapter 289)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "344cd11d2bd959a6ed0c0651bc9a27570c3f4d2c",
+     "datavalue": {
+      "value": "4fd8b1ce-cde5-47fc-8611-03ddfcdece15",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$294A9C9D-B03A-43A5-84F2-6B196F1B609C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2264$B8A090BF-4333-4474-A064-E7AAD0834CAD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "94ae3862366ba85705dee9c1a94670b2a5dded0b",
+     "datavalue": {
+      "value": "Q5727229",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c67c5b6f3a8475630c49c668f4556dd45a23385e",
+       "datavalue": {
+        "value": "Priestley",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2264$1BF5CBAF-192C-4B22-9C97-965C5A8B01B3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6bddc6b5537abedff5b52adfe1dbd04933b9ba6b",
+     "datavalue": {
+      "value": {
+       "time": "+1961-02-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2264$1F5D8BFF-99CD-4BCF-92A7-692B76DC1602",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b48c1156863a31a727303c89a1959571aab52acc",
+     "datavalue": {
+      "value": {
+       "time": "+1884-06-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2264$57A42862-3355-4E3B-9159-68811FDCE522",
+    "rank": "normal"
+   }
+  ],
+  "P1907": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1907",
+     "hash": "e27b25d0fed915332649247eb1b75788af73eb7f",
+     "datavalue": {
+      "value": "priestley-henry-8114",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$BE14B884-EB27-4AD7-A7F3-4F646D44C232",
+    "rank": "normal"
+   }
+  ],
+  "P1315": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1315",
+     "hash": "2d0286fce554e28b5e2654f3aef82165432fbc90",
+     "datavalue": {
+      "value": "1467293",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$B1CA2353-C96B-4A06-9637-41D4813ACEE4",
+    "rank": "normal"
+   }
+  ],
+  "P4228": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4228",
+     "hash": "4869edbad24d2008d49b571d99f78d036f4ded60",
+     "datavalue": {
+      "value": "P000724b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$92589112-5866-4B75-B5E7-71EC09F82B5C",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "c09d789d6a606195bbe8624f858dcec214bc35cb",
+     "datavalue": {
+      "value": "/m/0j7n3mv",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$D48FD390-2A04-4048-87A1-563FBF35B72E",
+    "rank": "normal"
+   }
+  ],
+  "P9159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9159",
+     "hash": "b4a6b6b901c51a3eaa0bf7da7f1ce72fd68d43a0",
+     "datavalue": {
+      "value": "8114",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$7AAB22DF-DE1A-4CFD-9647-496FAA9CF061",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "07f38ea0cbda5bd6dc51bf410c90d6879ce1396f",
+     "datavalue": {
+      "value": "2345370",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$72B3CE7A-1E84-45FE-AF5D-184EC2B2F1A7",
+    "rank": "normal"
+   }
+  ],
+  "P428": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P428",
+     "hash": "62cd873e713cb1cae417c4632b38744956727aad",
+     "datavalue": {
+      "value": "Priestley",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$94558B86-D0C7-4404-A65F-9EF7548B465E",
+    "rank": "normal"
+   }
+  ],
+  "P586": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P586",
+     "hash": "6ef89a3c91cf704fb349679d3c14cb5615d3d3a8",
+     "datavalue": {
+      "value": "34207-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$42B96848-1C1B-478A-B4D0-096A0C90A4D1",
+    "rank": "normal"
+   }
+  ],
+  "P6264": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6264",
+     "hash": "d10496156cab105ac7595185fb2521ec96fd804b",
+     "datavalue": {
+      "value": "65746",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2264$240EEBCA-CBD1-4B9D-A78C-138312591BA3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Priestley",
+   "badges": []
+  }
+ }
+}

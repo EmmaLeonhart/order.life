@@ -1,0 +1,100 @@
+{
+ "pageid": 36350,
+ "ns": 860,
+ "title": "Item:Q4561",
+ "lastrevid": 288477,
+ "modified": "2026-12-15T19:09:06Z",
+ "type": "item",
+ "id": "Q4561",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 61: The {{c|1161|Land}} {{c|90836|Bridge}}"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4561$02432233-FF32-4706-9F0D-7C8CD0C86326",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6e212476050f555e0ae2b80d121c6e425093c612",
+     "datavalue": {
+      "value": "61",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4561$3EE39904-8AE0-49B5-842B-8BD79C53AD47",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "f4afd1056ab78e360e3bd9c0110308c7a885d595",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4560,
+       "id": "Q4560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4561$25DD1FBF-296B-442A-AE9A-C0FA69A6656B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0d3daaa10769925bfd9040b3d65d2e599dc5d6b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4562,
+       "id": "Q4562"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4561$2912305C-9231-439B-BEA6-5180D51DB7D4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

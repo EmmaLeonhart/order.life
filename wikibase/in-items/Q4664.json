@@ -1,0 +1,100 @@
+{
+ "pageid": 36453,
+ "ns": 860,
+ "title": "Item:Q4664",
+ "lastrevid": 288580,
+ "modified": "2026-12-15T19:16:41Z",
+ "type": "item",
+ "id": "Q4664",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 164: David"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4664$F9903857-A081-4845-9DBB-471F2690BBD9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0a7f9aaa60ec295fd9b3ab23834e6619404b7d58",
+     "datavalue": {
+      "value": "164",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4664$94FC6863-06FA-425C-A336-DBE8606F83EB",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "ae33f4e5cff419fcb1b564752ee1912a02e39092",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4663,
+       "id": "Q4663"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4664$35B2BD3C-8459-480C-A42B-8DED211EA285",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "6d2d117562a3b523d1941fd39180760e1c023c99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4665,
+       "id": "Q4665"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4664$7F27064B-7215-4D2A-9C82-EC887A91E139",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

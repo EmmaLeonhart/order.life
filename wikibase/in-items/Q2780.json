@@ -1,0 +1,187 @@
+{
+ "pageid": 33728,
+ "ns": 860,
+ "title": "Item:Q2780",
+ "lastrevid": 270596,
+ "modified": "2026-12-14T03:37:54Z",
+ "type": "item",
+ "id": "Q2780",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Generation X"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "generation born 1965–1980"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Gen X"
+   }
+  ]
+ },
+ "claims": {
+  "P580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P580",
+     "hash": "cee730e714ae7b0e822f4c633c2b2a6d86ac286a",
+     "datavalue": {
+      "value": {
+       "time": "+1965-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2780$E196FFB5-592F-4138-BAC4-54D075C4C5EA",
+    "rank": "normal"
+   }
+  ],
+  "P582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P582",
+     "hash": "6e789dc72bebb08e15a17a2affdde95435c43c65",
+     "datavalue": {
+      "value": {
+       "time": "+1980-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2780$96B2AC75-FE9C-491C-A6CB-C1D4AF215713",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "58bb2484ce6d588c02ce758c854ef05b6a1860c0",
+     "datavalue": {
+      "value": "Q379689",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2780$2E95E3BB-CE2B-4E5E-ACD0-0E4AABE4269A",
+    "rank": "normal"
+   }
+  ],
+  "P82": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P82",
+     "hash": "e6e70c4c3ce814a12fced4fca5a0b496b63d62fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2778,
+       "id": "Q2778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2780$977B5277-D53E-4936-8BBC-B61141A2EA38",
+    "rank": "normal"
+   }
+  ],
+  "P79": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P79",
+     "hash": "bb110a7a10617b24d14420b8ff50a799a0febe1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2782,
+       "id": "Q2782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2780$1D7B95E7-0E15-4041-92E3-7C45A5C99E46",
+    "rank": "normal"
+   }
+  ],
+  "P83": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P83",
+     "hash": "220eb009fce667e1403ca9f69316bbf692600043",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2779,
+       "id": "Q2779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2780$CDE98EAC-5E1D-43B1-AD6A-AE1C52E62CA2",
+    "rank": "normal"
+   }
+  ],
+  "P80": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P80",
+     "hash": "12c1957c6a7f58be7f3890d39fa4ef62ad398b6e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2781,
+       "id": "Q2781"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2780$B5477B8B-4FE5-4A58-9279-3332B1E5C163",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Generation X",
+   "badges": []
+  }
+ }
+}

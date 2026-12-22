@@ -1,0 +1,106 @@
+{
+ "pageid": 36197,
+ "ns": 860,
+ "title": "Item:Q4408",
+ "lastrevid": 288403,
+ "modified": "2026-12-15T19:03:29Z",
+ "type": "item",
+ "id": "Q4408",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cancer"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "71e71894b3bb4371905a97d8ec3ec37e02d0eed6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6700,
+       "id": "Q6700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4408$BD24673B-3CFE-4C9E-BEBF-4F691C3AF39F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "94d4f77373c2051829a238495246b458b7737ef9",
+     "datavalue": {
+      "value": "8",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4408$65D437FD-8967-4316-BD60-C16F98D75086",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "533f00c98c2ce99965a14f8beb4ce44a8dc3535c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4407,
+       "id": "Q4407"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4408$C7589403-3F27-4A13-A29D-232A3DB442FF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "c069dd546c1d22060d78ffe0f937b1cf85abb4fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4409,
+       "id": "Q4409"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4408$4DF668A8-5759-4191-AAA5-E832F2EFCF6A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cancer",
+   "badges": []
+  }
+ }
+}

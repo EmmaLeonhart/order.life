@@ -1,0 +1,159 @@
+{
+ "pageid": 38873,
+ "ns": 860,
+ "title": "Item:Q7011",
+ "lastrevid": 292689,
+ "modified": "2026-12-22T15:40:10Z",
+ "type": "item",
+ "id": "Q7011",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Conodona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7011$423F66FB-B17F-47C4-92D3-ECEB1EC685AC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9575d8b5c0fa502f9bcb36b8a7b48a24419ab4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 793,
+       "id": "Q793"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7011$D1C808A1-CDD1-4497-88D3-F942DF4F87E1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "01d7ad7a0e0e4073fcd41b30e1b07dc4384f982e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 793,
+       "id": "Q793"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7011$17876CD9-2D39-4BA4-A694-1E6530C5634B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c1add70236b34d43d5ba95d277a2b5bbd1935fef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 792,
+       "id": "Q792"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7011$B226A4EE-CF17-4D3C-A0DB-285C6EB7A6D2",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "eacae24adb980530fdecfffb0fcdfa16c95477b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7010,
+       "id": "Q7010"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7011$AC21A79B-8C7E-4DD7-BEF9-4490897F2AC0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4432690e373db448d0bc89ce67ff995ed3b78168",
+     "datavalue": {
+      "value": "Q586245",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "991d18eebddabdf67525542e291dddea5c8b5709",
+       "datavalue": {
+        "value": "Conodonta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7011$E4983392-5243-4C10-A888-E9CDB8C25F64",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

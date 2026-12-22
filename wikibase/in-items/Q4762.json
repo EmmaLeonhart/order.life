@@ -1,0 +1,100 @@
+{
+ "pageid": 36551,
+ "ns": 860,
+ "title": "Item:Q4762",
+ "lastrevid": 288678,
+ "modified": "2026-12-15T19:23:56Z",
+ "type": "item",
+ "id": "Q4762",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 262: The Great Sun and the Dead"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4762$A5D44A89-FFC3-4C59-8270-580C5BAB5B25",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "803769838ecc87f778831f2c0a6c17f4085c8186",
+     "datavalue": {
+      "value": "262",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4762$E15543A0-6D60-4981-91E6-C2900D278857",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "7f3c145bf6156773188e7f791012c6ebd23e07c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4761,
+       "id": "Q4761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4762$83874103-65C5-4891-98DC-3E2EAB8C7904",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "58252fb29c174ab87e01015c32758a43f021e318",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4763,
+       "id": "Q4763"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4762$BE72C05E-F5CB-4427-AE99-383AEC3EF2BA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

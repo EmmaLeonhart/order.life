@@ -1,0 +1,347 @@
+{
+ "pageid": 30100,
+ "ns": 860,
+ "title": "Item:Q1369",
+ "lastrevid": 281358,
+ "modified": "2026-12-15T12:57:51Z",
+ "type": "item",
+ "id": "Q1369",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Daji"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "داجي"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Daji"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Daji"
+  },
+  "de": {
+   "language": "de",
+   "value": "Daji"
+  },
+  "es": {
+   "language": "es",
+   "value": "Daji"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Daji"
+  },
+  "id": {
+   "language": "id",
+   "value": "Daji"
+  },
+  "it": {
+   "language": "it",
+   "value": "Daji"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "妲己"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "달기"
+  },
+  "la": {
+   "language": "la",
+   "value": "Taquia"
+  },
+  "lzh": {
+   "language": "lzh",
+   "value": "妲己"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Daji"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Daji"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Daji"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Daji"
+  },
+  "th": {
+   "language": "th",
+   "value": "ต๋าจี่"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Дацзі"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Đát Kỷ"
+  },
+  "wuu": {
+   "language": "wuu",
+   "value": "妲己"
+  },
+  "yue": {
+   "language": "yue",
+   "value": "妲己"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "妲己"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "妲己"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "妲己"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "妲己"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the fox-spirit who led Di Xin to ruin, in the Gaiad (chapter 161)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "38540dffdd3abe1da02ce4777a1736535d91de36",
+     "datavalue": {
+      "value": "c90a66c9-f96d-4d03-9032-1f9eb7b55b86",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1369$76EDCB7B-C35B-4075-ABFF-E97542B4D8FD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1369$CAA5CE1D-6D47-4902-93F8-E25BC38D9AC2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "14eb6611c151bdf4b1d6da283c7d0e66a51789c3",
+     "datavalue": {
+      "value": "Q1377681",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "72fd89d32d12e5585ddba0776c131a555145f45f",
+       "datavalue": {
+        "value": "Daji",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1369$08D5D54E-56F4-4EA6-8782-3EF7403D9589",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "9eab8e001a629a7d2ffc0298bf82979f67a321ba",
+     "datavalue": {
+      "value": "/m/027vbrt",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1369$2E851E62-0620-4D0B-AA90-1C0607FB38DB",
+    "rank": "normal"
+   }
+  ],
+  "P6698": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6698",
+     "hash": "25b261933f39996f50279511f621fa421c383067",
+     "datavalue": {
+      "value": "妲己",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1369$A0CBF42E-A3C5-4347-B0F9-2B21622C1229",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "25e21e87bd5351243ebd5f978581b666e2ef046d",
+     "datavalue": {
+      "value": {
+       "time": "+1046-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1369$C1DF8A88-2C47-4408-9DC0-9E2B2E0EAD34",
+    "rank": "normal"
+   }
+  ],
+  "P6900": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6900",
+     "hash": "1fdd3ef9257b243aefc5b0ed0e81b429ec216206",
+     "datavalue": {
+      "value": "妲己",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1369$17F3F3B9-83C5-4A1B-A553-E5A19AEFA152",
+    "rank": "normal"
+   }
+  ],
+  "P5737": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5737",
+     "hash": "e59c3bf88abff3a07c354a2d9b7dcc836dbc3ff7",
+     "datavalue": {
+      "value": "妲己",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1369$8860B06D-75B2-4C0F-8DCD-0F99437C063F",
+    "rank": "normal"
+   }
+  ],
+  "P14983": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14983",
+     "hash": "a30eada4e886795850e4a3c09a906fc290f4ef60",
+     "datavalue": {
+      "value": "5032565",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1369$6E3EDEF5-689B-461D-851E-1ED94DFD7D38",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Daji",
+   "badges": []
+  }
+ }
+}

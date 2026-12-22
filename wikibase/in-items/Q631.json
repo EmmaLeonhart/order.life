@@ -1,0 +1,200 @@
+{
+ "pageid": 14732,
+ "ns": 860,
+ "title": "Item:Q631",
+ "lastrevid": 293370,
+ "modified": "2026-12-22T16:48:21Z",
+ "type": "item",
+ "id": "Q631",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Scorpio"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Pterygo, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "05ab00aa360a878375d26317c0734017351b0004",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 626,
+       "id": "Q626"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q631$F40CB99A-C78D-4115-8E8C-A6C49C0869C4",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4163317856be5ae368f5367b120c7b433fcfac96",
+     "datavalue": {
+      "value": "73787ed9-a0b3-430f-ba17-6fa4cf547555",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q631$36035847-522C-481F-8565-7106C7995824",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "c17a5b003f471d4aa769716e1e238164d08ca053",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 626,
+       "id": "Q626"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q631$DA43CAA9-6EDB-4009-B2FC-06E0A2B2D8EB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q631$305B18BD-F998-4C24-BF4C-A1204E15D03F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a239d32a42e40a83ee7b186adbf00a11bcdc5ec3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2983,
+       "id": "Q2983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q631$1760DC6F-1A2B-4407-A476-C59D17B6FA42",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "28026f76b1d19c810cdd831c27739d3165763584",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6929,
+       "id": "Q6929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q631$886FEF2E-B9FE-45CF-8178-39A42CBDA7A7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Scorpio (Gaiad)",
+   "badges": []
+  }
+ }
+}

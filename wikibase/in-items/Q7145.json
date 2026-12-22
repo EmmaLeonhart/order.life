@@ -1,0 +1,159 @@
+{
+ "pageid": 39007,
+ "ns": 860,
+ "title": "Item:Q7145",
+ "lastrevid": 292823,
+ "modified": "2026-12-22T15:53:34Z",
+ "type": "item",
+ "id": "Q7145",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chondrostea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7145$864ACA4A-F9FC-470F-841D-048D112348A5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0a76dd19bfd26ad976d47293b694e7e9cb51ea2a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1086,
+       "id": "Q1086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7145$5D2CBDB9-C475-430F-B5BD-BC2324CA8F59",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ec1bee97ec9fbe86d7a058994da82d3cb5c0af84",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1086,
+       "id": "Q1086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7145$CFFDC3E7-8711-4F86-A083-4C8FD492DEAA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b646cf9aba61b6eed5940c6a97e3e14a0f61b81c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1085,
+       "id": "Q1085"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7145$7DF9240C-A1F6-405E-95BB-4DDE12857907",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c5b14551a7d048e36905fb69c2df578bc8e39503",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7144,
+       "id": "Q7144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7145$48AD30A3-F5CE-4ACB-B18A-AFB062F10529",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e51d898b56d32b735e63773f4e6f446034505114",
+     "datavalue": {
+      "value": "Q275646",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5284a68e12000f75b51d192dd05601625aee0505",
+       "datavalue": {
+        "value": "Chondrostei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7145$F2727D05-8C24-4881-BFE4-356216CD3570",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,279 @@
+{
+ "pageid": 38731,
+ "ns": 860,
+ "title": "Item:Q6869",
+ "lastrevid": 293138,
+ "modified": "2026-12-22T16:25:22Z",
+ "type": "item",
+ "id": "Q6869",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mandibula"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$81512B67-5355-4EB1-917C-6EE9AEA25CF9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "54ab5f13e24a96bcf85b363b803e6acf7f171e6b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 509,
+       "id": "Q509"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$50780A14-3F30-47A3-9509-5D525C90B3BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "882f33304689d06fbf055c7add149d8fbd1abe02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 509,
+       "id": "Q509"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$7F176666-CB69-4FAC-A227-F5423A4B35E7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ec245f69cb7aa1761109b8b95b2b670d589417a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 496,
+       "id": "Q496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$3CB9B1BB-5B7A-4176-A8AE-BBAAFE5D2581",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a301201e9655c8509c51ef3ac1cf0d21527707e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6862,
+       "id": "Q6862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$F6A62326-16DF-4D76-8130-9E43D8B2EF4B",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1c37beae0d76b3d94183410c04d43b0094a045d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2963,
+       "id": "Q2963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$64D7C3DE-DBC5-497C-9D82-B3C4614964BF",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "da7dc2257b3f38481755843e4fc6db0700f45cad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 496,
+       "id": "Q496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$70F31B3F-7020-4489-B3D0-F5D1C599AAEF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "61f5e340b77c7a78e8640d8ef31ffd171083ebee",
+     "datavalue": {
+      "value": "Q1633496",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c7bb4e2604fdf0923cde9dc03291b61eaed53315",
+       "datavalue": {
+        "value": "Mandibulata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6869$B2D19C82-3014-46DA-9E5C-D2EBB6B7B49D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f7e4fe618c2bb7b3436405e12e3e152f7448b51e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6879,
+       "id": "Q6879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$5F7E9FD0-8566-4673-81DA-4E304429833A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d0d7bbbe643c778f82a3900eb21a21cd4393211b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 526,
+       "id": "Q526"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$49F3A270-14B2-44BC-B4F6-F777692331B7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "09e4e789dbc6eb9eb36e66cae2679bb824947c3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6880,
+       "id": "Q6880"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$ACB31E54-E787-45FC-9956-B2BF8A24B458",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1f33d6713e5b95d2a7004fcd0721989ed82b4301",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 527,
+       "id": "Q527"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6869$DD190C7D-4F3B-460A-BA23-8FC62DC66E3C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

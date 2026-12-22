@@ -1,0 +1,100 @@
+{
+ "pageid": 36639,
+ "ns": 860,
+ "title": "Item:Q4850",
+ "lastrevid": 288766,
+ "modified": "2026-12-15T19:30:29Z",
+ "type": "item",
+ "id": "Q4850",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 350: The Borrowed Robe"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4850$977C7E14-AE5E-4260-933D-CA6C98052C34",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "bd308a93d675eb7f72bf13f255fe0a97d0471255",
+     "datavalue": {
+      "value": "350",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4850$2146D8BF-BB0B-4955-AB7F-3FCACBD439FC",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e53587d6f4c761016aa737f6f22a53cb1d6e3db1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4849,
+       "id": "Q4849"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4850$E21D48C4-9476-437E-9F03-76CEBF6EB0A9",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "4ab3e7ceed83bae9d8a62b117159903a08ad0517",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4851,
+       "id": "Q4851"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4850$9ED829C4-8ED7-4E9B-9DAA-C7E033837196",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

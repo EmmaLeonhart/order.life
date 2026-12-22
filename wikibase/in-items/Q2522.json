@@ -1,0 +1,346 @@
+{
+ "pageid": 31253,
+ "ns": 860,
+ "title": "Item:Q2522",
+ "lastrevid": 291825,
+ "modified": "2026-12-22T08:47:24Z",
+ "type": "item",
+ "id": "Q2522",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Satoko Sakamoto"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Satoko Sakamoto"
+  },
+  "es": {
+   "language": "es",
+   "value": "Satoko Sakamoto"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Satoko Sakamoto"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "坂本都子"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Satoko Sakamoto"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Сатоко Сакамото"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Satoko Sakamoto"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Satoko Sakamoto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "one of the Sakamoto three, in the Gaiad (chapter 333)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f501f1b20b7fbcda567c1be990ba44d2ef3749d4",
+     "datavalue": {
+      "value": "836d69f2-63ac-4eb1-a77c-fb3a22531356",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2522$15A18F23-8E78-488B-A6A9-EF3315ADC025",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9e4528b735ce58a30760e08313d88d74edddb9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2521,
+       "id": "Q2521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2522$7CB0D31E-D4A0-466E-9AAC-8844A8BC28C2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "66422a98656c416013804ac2d4028e16af7cdd4f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2523,
+       "id": "Q2523"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2522$F9E41D5E-E05A-46D7-8F67-8DF735EC97DE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2522$182A0483-C87E-4260-8CE5-8A99AE6BE9D9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "deb288557bcd2cb04edf6ec976618f43b12a005f",
+     "datavalue": {
+      "value": "Q21172263",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c8859ba9250c066006937eb825fe1aa77584a9b7",
+       "datavalue": {
+        "value": "Satoko Sakamoto",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2522$E3957F03-8353-43E3-8F57-1C4075A33FD8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c2307d21f6e5804e4fc7c7a475cdaadfd31be332",
+     "datavalue": {
+      "value": {
+       "time": "+1989-11-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2522$8F55B867-85E7-48C1-8748-353DC7B67072",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "5904aabe4f20919594228cee94e44f87b0ad7e39",
+     "datavalue": {
+      "value": "260845554",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2522$B98CB286-B230-40C2-884F-A64571409C68",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "49030779c826b26e8cde9f5f70d71fc587d8629f",
+     "datavalue": {
+      "value": {
+       "time": "+1960-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2522$77F3676E-69E7-46D7-B9E6-E0945F88D9A5",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "d8a178424225462d324e03dacc85ebaf4757d837",
+     "datavalue": {
+      "value": "Unknown-369068",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2522$DA1FE4FA-D2F4-4A08-9DFC-63F7DDFCBEB4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Satoko Sakamoto",
+   "badges": []
+  }
+ }
+}

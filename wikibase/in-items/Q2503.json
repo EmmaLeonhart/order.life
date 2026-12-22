@@ -1,0 +1,725 @@
+{
+ "pageid": 31234,
+ "ns": 860,
+ "title": "Item:Q2503",
+ "lastrevid": 282428,
+ "modified": "2026-12-15T14:20:12Z",
+ "type": "item",
+ "id": "Q2503",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Robert Sinsheimer"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Robert L. Sinsheimer"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Robert L. Sinsheimer"
+  },
+  "da": {
+   "language": "da",
+   "value": "Robert L. Sinsheimer"
+  },
+  "de": {
+   "language": "de",
+   "value": "Robert L. Sinsheimer"
+  },
+  "es": {
+   "language": "es",
+   "value": "Robert Sinsheimer"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Robert L. Sinsheimer"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Robert L. Sinsheimer"
+  },
+  "it": {
+   "language": "it",
+   "value": "Robert L. Sinsheimer"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Robert L. Sinsheimer"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Robert L. Sinsheimer"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Robert Sinsheimer"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Robert Sinsheimer"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Robert Sinsheimer"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Robert L. Sinsheimer"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "罗伯特·辛舍梅"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who planned the genome workshop, in the Gaiad (chapter 330)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4b0dfc80374d94e93025c5b83eb7092a0d9e3a49",
+     "datavalue": {
+      "value": "838c2524-b674-4edf-8cff-eac5f0d0327f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$A9D89842-188A-49FF-994F-94DFA1594D81",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2503$58749D77-FF69-43DC-B867-7013A4712B20",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "46272cd0453f00229489d9f91e27ca29118cf928",
+     "datavalue": {
+      "value": "Q58019248",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5fe33397ae70187b76e4e5ee5b4eed4b9c3fda8d",
+       "datavalue": {
+        "value": "Robert Sinsheimer",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2503$D4BDDB4F-829C-4EE4-84B3-55EB13585DA6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a2815254fe7dae0c4f505884a8c52efa1b84e02d",
+     "datavalue": {
+      "value": {
+       "time": "+1920-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2503$16A77B60-26B3-42A6-9C83-5F25081D49D3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2d63a630b28e4c52b396f7e52f1c356bc8d8d58f",
+     "datavalue": {
+      "value": {
+       "time": "+1920-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2503$5237EF80-7931-4498-96EA-4CE15305F0BC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "db380621cee3b9e138a076a169a207bc115e5f07",
+     "datavalue": {
+      "value": {
+       "time": "+2017-04-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2503$D6F6E81E-79CF-48FD-AF20-0C6C1AB14594",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "297a5fd7ad1e926e7d6814b35f7e703b692e546a",
+     "datavalue": {
+      "value": "14863751",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$25C58C7E-4DCE-4361-B4DB-F47A2E6B40B9",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "9dacbeb0bafaa5f7c8f2bc510348e92508febbf1",
+     "datavalue": {
+      "value": "000000008359115X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$3C1B4F4B-AAA8-4DDA-9829-A23CECCB9646",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "e0a5b6c6805aaebd734e22eac6723382e71ff9e0",
+     "datavalue": {
+      "value": "n84007958",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$47BA45E6-F958-4341-B6C9-7F8E1EF39421",
+    "rank": "normal"
+   }
+  ],
+  "P5380": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5380",
+     "hash": "ff1dce1daa3b20f6bb831bbe86611c8464cc91ae",
+     "datavalue": {
+      "value": "50408",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$BD5EB0F7-0F2C-440D-B090-61E4F801BC18",
+    "rank": "normal"
+   }
+  ],
+  "P1153": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1153",
+     "hash": "df71fa0d1c6e981498ba085d95ceb61fb85724b4",
+     "datavalue": {
+      "value": "7007032461",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$E90DB3CC-EF2B-496E-88C6-7D13A3423159",
+    "rank": "normal"
+   }
+  ],
+  "P2381": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2381",
+     "hash": "6f093f2f31f34f65219cbbc3cd4e57bdc8180393",
+     "datavalue": {
+      "value": "71754",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$812FDD63-54FC-4424-97E0-3FB7E6F01966",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "b6cc756c86285081a334b074f70ee2ad1dd3c74f",
+     "datavalue": {
+      "value": "137405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$9C7DC9C8-54D0-41FE-A8AE-CD776B51C4DC",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "60e434f2483788941cf8915536bb1f2b663469de",
+     "datavalue": {
+      "value": "122088247",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$35D5DC54-FD1D-4326-86F6-8D4835880663",
+    "rank": "normal"
+   }
+  ],
+  "P4012": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4012",
+     "hash": "03f1a3fd5bbc6c7fdf6a5a9a089e96e9d7961dc7",
+     "datavalue": {
+      "value": "6125304",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$ED596B7D-205B-42F3-8A4A-1B08576A4C17",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "cfe41979b986def60aa64b7a4501b152b187c535",
+     "datavalue": {
+      "value": "/m/0c48cgy",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$610CB35A-A234-4CE5-91B5-E2EBA09A664F",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "0b68226785fe14fdc6d70734ca848619b38b9f30",
+     "datavalue": {
+      "value": "122088247",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$D95AD337-50AF-4F20-B3C4-F3B7A8A45FF1",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "7a610f7aa7c3e78ba49880e1db8915ba91334dc1",
+     "datavalue": {
+      "value": "987007432826005171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$0FDEC634-58BB-4649-B0A8-AAF118E7C686",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "fafc9d50856ea9afc2f2628da58dbf0ec7c85504",
+     "datavalue": {
+      "value": "272725",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$FBC1A875-722A-49A9-B67D-E71119BFA929",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "c6d0be1c7b6c9a65717e4d1a48f6f2bfdac8eded",
+     "datavalue": {
+      "value": "033492409",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$E47750AB-CD6C-4C30-85DD-CD115152D2E1",
+    "rank": "normal"
+   }
+  ],
+  "P3430": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3430",
+     "hash": "d027b11464d3ef35e946a00741028dced698c07c",
+     "datavalue": {
+      "value": "w6gm9hpz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$58B2C3C7-3556-4EAA-B0B5-0D5CEFEA966E",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "75550891c98dbccc7a81126742509e248633b023",
+     "datavalue": {
+      "value": "E39PBJht9yXvF8C4Xy7hJkTfv3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$067C56DF-AFC3-4021-80FF-6A627F09C9C0",
+    "rank": "normal"
+   }
+  ],
+  "P271": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P271",
+     "hash": "43cf394a85d39b7d37267ae287a40bebcb5fb261",
+     "datavalue": {
+      "value": "DA08850869",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$5D46D8CB-61BE-4423-8E2D-565D06E625B8",
+    "rank": "normal"
+   }
+  ],
+  "P2734": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2734",
+     "hash": "ebf52da62cb05bf936726d537fa6516c0553136e",
+     "datavalue": {
+      "value": "SinsheimerRobertL",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$EBB5D32E-7E27-4022-A7EA-0F0AFAB5936E",
+    "rank": "normal"
+   }
+  ],
+  "P4629": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4629",
+     "hash": "21659ea21c09afb5c76ed3cf1326b4fa892073a8",
+     "datavalue": {
+      "value": "Sinsheimer, Robert",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$10C9211D-4189-4E4B-97EF-C26E500C651F",
+    "rank": "normal"
+   }
+  ],
+  "P3388": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3388",
+     "hash": "6f74d2c074aee8f97ad526ddd340adbb396b6678",
+     "datavalue": {
+      "value": "142485",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$4C3EF7BC-F04F-474C-89D5-3E65DF3A5524",
+    "rank": "normal"
+   }
+  ],
+  "P6178": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6178",
+     "hash": "94a12232adc9b6cbdf2f4657f5408d4374afaf5b",
+     "datavalue": {
+      "value": "0112177624.43",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$CD82120C-348F-4085-B915-59F7401E2450",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6178",
+     "hash": "d3fea6dcf58ca41766af21f03d3e7aaf791d85a8",
+     "datavalue": {
+      "value": "01046477477.59",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$AA327374-61D3-410B-BD6D-C5410E036D2D",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "f351a434900f69d48267b8ac50f2dec6243791e5",
+     "datavalue": {
+      "value": "6000000016182509154",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$A7454612-8F73-4555-B044-BECDA1CA1DC4",
+    "rank": "normal"
+   }
+  ],
+  "P9964": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9964",
+     "hash": "5e84a1ea914ef11742b77a8490df3f79f3845776",
+     "datavalue": {
+      "value": "122088247",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$4954F0AB-4A1A-4F40-9BEC-62608FCB329B",
+    "rank": "normal"
+   }
+  ],
+  "P11496": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11496",
+     "hash": "5c1683adebdcdae221eb3893deaac113271e5f98",
+     "datavalue": {
+      "value": "1140563741626108032",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$00C03BDA-DFE9-461D-A3FC-AB1BBE30FFD6",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "308315c95b4e8b3a40265fb1e6708f6d20f4e99d",
+     "datavalue": {
+      "value": "person/3ea46eb9-bf0f-40f5-8992-bd3f6de7f5d2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$6CD08EEE-228F-4EBE-A2D2-33DBE41224AB",
+    "rank": "normal"
+   }
+  ],
+  "P13204": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13204",
+     "hash": "69a12a1152ff8663c14cb4206be81211efb3dba9",
+     "datavalue": {
+      "value": "dh6rzphc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2503$5DA62ED9-86B6-4EAE-BD57-F7768325502C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Robert Sinsheimer",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36373,
+ "ns": 860,
+ "title": "Item:Q4584",
+ "lastrevid": 288500,
+ "modified": "2026-12-15T19:10:49Z",
+ "type": "item",
+ "id": "Q4584",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 84: A New Beginning"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4584$461E588F-4131-44B8-A9DE-4D571731BDB2",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "34587ec936de04910130a22b86f54788517aa942",
+     "datavalue": {
+      "value": "84",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4584$50EBE9DC-3CE1-479E-BEC9-58193175B129",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "ba80e4d4130d078a8e062254d1d9106830379689",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4583,
+       "id": "Q4583"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4584$BF7CE2F5-C04B-4949-89FC-EEDEEE12D5EA",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "9d94310ae5ae9e69a439d485f7c4dfcd9ccffd31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4585,
+       "id": "Q4585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4584$F227B68F-5DDF-4AC6-9E1B-561AE7A3A0AC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,276 @@
+{
+ "pageid": 14331,
+ "ns": 860,
+ "title": "Item:Q230",
+ "lastrevid": 292089,
+ "modified": "2026-12-22T09:15:47Z",
+ "type": "item",
+ "id": "Q230",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gromius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Testatus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "980ac089e361c430ea1406cbc5b9742082197199",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 210,
+       "id": "Q210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q230$720C4216-48D4-4777-803D-B4B6B84BC227",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1103849dcd2270b0f34f4205a2a2dedca8201425",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 229,
+       "id": "Q229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q230$0C6D7E8E-6C13-4DF7-9D1A-C88089BC057E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cdd5c71412945794606cb7de73391155f5418be4",
+     "datavalue": {
+      "value": "Q288010",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "609b03af63c2d7bc2359614030787750440b5972",
+       "datavalue": {
+        "value": "Gromia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q230$E78009E3-6E19-4A78-A5FF-6C0DB0B40519",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "248a0c140567b5971ef07457414e199628d3795e",
+     "datavalue": {
+      "value": "9d975d5c-b579-4e1f-a682-0922f435538e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q230$E0EB09A9-273D-48A0-834B-32B9FFF278C9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "52180a3c221d5e96c36051c9ac14fda8269f023f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2887,
+       "id": "Q2887"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q230$693B1EA7-56CC-4B90-BF1A-D1E7E8918C6B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "be24d61337e2db6f50684765a01d90c181ee3d5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 210,
+       "id": "Q210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q230$1D06A433-56C3-401E-8CED-D91C2FE62863",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q230$D36C3163-ECF2-4995-8C78-11CE1FB49A4D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6f32b3fed0dde017113b3e9aacee7da18b971263",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 229,
+       "id": "Q229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q230$B2550A8C-C887-409F-BDB9-E5CB98EE3015",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7bb0adff68210ab5b4e0a970c6d59b461c95070e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 211,
+       "id": "Q211"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q230$0EBFE93A-6F05-4255-AF11-6D07E7C299D1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Gromius",
+   "badges": []
+  }
+ }
+}

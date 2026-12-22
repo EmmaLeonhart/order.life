@@ -1,0 +1,780 @@
+{
+ "pageid": 31235,
+ "ns": 860,
+ "title": "Item:Q2504",
+ "lastrevid": 282429,
+ "modified": "2026-12-15T14:20:16Z",
+ "type": "item",
+ "id": "Q2504",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "James Wyngaarden"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "جيمس وينجاردين"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "James Wyngaarden"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "James Wyngaarden"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "James Wyngaarden"
+  },
+  "da": {
+   "language": "da",
+   "value": "James Wyngaarden"
+  },
+  "de": {
+   "language": "de",
+   "value": "James Wyngaarden"
+  },
+  "es": {
+   "language": "es",
+   "value": "James Wyngaarden"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "James Wyngaarden"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "James Wyngaarden"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "James Wyngaarden"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "James Wyngaarden"
+  },
+  "it": {
+   "language": "it",
+   "value": "James Wyngaarden"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "James Wyngaarden"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "James Wyngaarden"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "James Wyngaarden"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "James Wyngaarden"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "James Wyngaarden"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "James Wyngaarden"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "James Wyngaarden"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "James Wyngaarden"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "詹姆斯·温家登"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who signed for the genome, in the Gaiad (chapter 330)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3090d36abc91ee965ccf3b184e4267a921da327b",
+     "datavalue": {
+      "value": "953f63c7-a9b8-4c1e-8a9a-8593d63fc160",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$674DFFDB-53CF-4802-BB1D-A630BE2FCE0C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2504$8544395B-3B36-4DE1-9B22-2970BDF1AAA5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "36dcfeb562dbb3bc6db11b27fa6e0c9fc1b82083",
+     "datavalue": {
+      "value": "Q6145879",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6897111169fd61275fffd1a77205f0259af74864",
+       "datavalue": {
+        "value": "James Wyngaarden",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2504$1FF7A766-1D4E-455E-939F-FA53914C6C8F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2ebbdd0df1b384224e44916053b8d587f526f520",
+     "datavalue": {
+      "value": {
+       "time": "+1924-10-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2504$E19F00E3-450D-4F64-8513-60449D2A73F2",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "0b0bcd0e8eb7949ae0b0f61af4290b6ef80bf55e",
+     "datavalue": {
+      "value": "1442574",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$B73B9D67-F792-4C13-B395-0FD23AA1758C",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "0d18518502e661285444b481f088528c522c563f",
+     "datavalue": {
+      "value": "n79141018",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$F448AD7A-4E3F-48D6-A2EA-960EBD38C533",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "efdfc9b147a15f7644c840d4fa5f4ff537dea7e1",
+     "datavalue": {
+      "value": "108969251",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$30565394-C560-4B5B-90A3-2863217B1E2C",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "e997cef6adaf3d88dec7d17c832deebcaf385dff",
+     "datavalue": {
+      "value": "0000000109323437",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$F1FDE1C4-74D9-4817-9B69-8291BF9DFBA3",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "30fc2dd538b5aef01805e7f265e917dd2f8d0f49",
+     "datavalue": {
+      "value": "067823882",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$20B0311A-4F1B-4E54-9755-8F090D9FB232",
+    "rank": "normal"
+   }
+  ],
+  "P950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P950",
+     "hash": "21149bfe4c9fb2c422b44d5c70b755e2b9e0ae4d",
+     "datavalue": {
+      "value": "XX968078",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$26177A40-A376-45E5-9BAF-776DDF9DF632",
+    "rank": "normal"
+   }
+  ],
+  "P691": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P691",
+     "hash": "58506d7837a249fd868e0fb67579df30b893fd30",
+     "datavalue": {
+      "value": "skuk0001507",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$71198B45-2277-492D-AA42-9B9EE1BF2392",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "53a38a6ae192ec9ef2595bb1ea9b237be2aefcf5",
+     "datavalue": {
+      "value": {
+       "time": "+2019-06-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2504$EB4BA324-B00A-4EB6-8A77-B7F7E0E3C898",
+    "rank": "normal"
+   }
+  ],
+  "P2941": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2941",
+     "hash": "536275c2a12a25249ec5068facd6a3d8d250a044",
+     "datavalue": {
+      "value": "james-barnes-wyngaarden",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$D6D0ADCA-9ADE-4B60-B5C7-7EAEE2FC173A",
+    "rank": "normal"
+   }
+  ],
+  "P1580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1580",
+     "hash": "70d65aa2964100022890b2542352a2976ef28cae",
+     "datavalue": {
+      "value": "a1266021",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$2ECA8B60-E36F-46A1-A234-74262492665B",
+    "rank": "normal"
+   }
+  ],
+  "P5380": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5380",
+     "hash": "180d4fca5de777b318fd4f8ca6e3f8d574cb0b35",
+     "datavalue": {
+      "value": "48901",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$042FBC17-E65D-41BA-A4CE-8155948C53CE",
+    "rank": "normal"
+   }
+  ],
+  "P1207": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1207",
+     "hash": "6cd547e23332ccb7016cb5aec5da65e66d5a8d7e",
+     "datavalue": {
+      "value": "n2009076050",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$ECB51679-352A-4D65-BA7F-5AABFE2DD7C6",
+    "rank": "normal"
+   }
+  ],
+  "P8179": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8179",
+     "hash": "11c40f4ecb6364d896a7a0c8eb50ef2d1554f658",
+     "datavalue": {
+      "value": "ncf11277877",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$B82E86F8-C8BE-4207-B8FA-423E6C314A22",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "43fbb741e40de204abc060d778ee16f2bc3fb143",
+     "datavalue": {
+      "value": "/m/0385hh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$C6A70B17-428B-4BEB-B64B-5DF4EF2847AF",
+    "rank": "normal"
+   }
+  ],
+  "P3987": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3987",
+     "hash": "6ffb96590a83b91a785b9aa41ec6268d5be06d44",
+     "datavalue": {
+      "value": "101450",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$4C640BD9-FB67-468D-B346-1DDF24F5FD18",
+    "rank": "normal"
+   }
+  ],
+  "P2190": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2190",
+     "hash": "efc6f08234b550a3844fc230b1345ce042d92c35",
+     "datavalue": {
+      "value": "7357",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$E78403E7-AB25-450D-AA72-0BE2D36B9BAB",
+    "rank": "normal"
+   }
+  ],
+  "P10660": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10660",
+     "hash": "7e70d3e39e2fd596067c73576e65b63070cce5c8",
+     "datavalue": {
+      "value": "7357",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$11994300-D338-4968-9B53-35B9C771E98D",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "62053e7bd3cafc544a9287d635118c9946215986",
+     "datavalue": {
+      "value": "987007277124605171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$7BC5B83B-82D8-4317-855F-CB4974840C6B",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "6232ab8713212f42fa579527c42b35e1708cb15a",
+     "datavalue": {
+      "value": "789724",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$4F4201ED-19AF-42ED-89DE-E7220F077898",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "cc6b5a3c9baae1de01401a519688deabbd71a834",
+     "datavalue": {
+      "value": "031850170",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$441D5033-B140-4C96-A769-360164C32F65",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "e8a261b0876436b664622270e17e2916660a816b",
+     "datavalue": {
+      "value": "17245932X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$0188AE5D-47F1-433B-BD0F-E6981FA0140E",
+    "rank": "normal"
+   }
+  ],
+  "P11249": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11249",
+     "hash": "c44a02acdd92264bce16e84d4757e7d0f0629884",
+     "datavalue": {
+      "value": "14062831",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$F1302B69-CFC4-42A0-93BF-8FEE2EA2650D",
+    "rank": "normal"
+   }
+  ],
+  "P11496": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11496",
+     "hash": "07a638a63c46bf4da3ee4b5b7a95f55af8417c26",
+     "datavalue": {
+      "value": "1140563741741820800",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$1CB94BBC-4438-4139-81CB-9CA1ECD711F3",
+    "rank": "normal"
+   }
+  ],
+  "P271": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P271",
+     "hash": "92097b5d5fe5303900f6f88d36a2e78a1935865b",
+     "datavalue": {
+      "value": "DA01399197",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$F444E340-B8B8-441B-8DB6-33DAA3A8C746",
+    "rank": "normal"
+   }
+  ],
+  "P9984": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9984",
+     "hash": "82b3c19beea64141eb3ec2e07e876c2f97758b0f",
+     "datavalue": {
+      "value": "981058515058906706",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$02BAF529-3F1C-4416-AEF9-B3A7596AA33B",
+    "rank": "normal"
+   }
+  ],
+  "P11686": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11686",
+     "hash": "da58fd11cecd93a9da97858d886294e8a6fcaba9",
+     "datavalue": {
+      "value": "981058515058906706",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$8680A3A5-7DDE-4D0E-AAA0-777AC3494FE6",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "a5fcf6a473bbc6e1c72b6256d1c1471d93566908",
+     "datavalue": {
+      "value": "E39PBJqKft9Q79wVqTgp8WPbBP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$26B85A99-C361-4D85-A472-E15C5CCC033E",
+    "rank": "normal"
+   }
+  ],
+  "P8445": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8445",
+     "hash": "e87d792709f50553be3a9db1178b3afffd199484",
+     "datavalue": {
+      "value": "237928",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$02E27B16-4217-4C40-9E9C-81FBA93A6722",
+    "rank": "normal"
+   }
+  ],
+  "P14177": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14177",
+     "hash": "9bbbc2bda40a4fb64063504bd9ea431dd0a2e727",
+     "datavalue": {
+      "value": "skuk0001507",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$5424E33C-C1DA-4EEC-9C51-683380CE6608",
+    "rank": "normal"
+   }
+  ],
+  "P13204": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13204",
+     "hash": "88b9110d51a915bc604fb6386fff87450675769e",
+     "datavalue": {
+      "value": "bnsbpakk",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$51111FE9-AC89-4511-89AD-E053FFA8E9B4",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "442827b8c227c1bab7fb4e3420a9d8b74aeb13d9",
+     "datavalue": {
+      "value": "17245932X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2504$41F2CEC1-5DAB-4DCE-86CD-830405733711",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "James Wyngaarden",
+   "badges": []
+  }
+ }
+}

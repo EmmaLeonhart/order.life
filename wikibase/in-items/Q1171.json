@@ -1,0 +1,876 @@
+{
+ "pageid": 29902,
+ "ns": 860,
+ "title": "Item:Q1171",
+ "lastrevid": 294492,
+ "modified": "2026-12-22T18:41:23Z",
+ "type": "item",
+ "id": "Q1171",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sirenios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the sea cows, of Afrotheros, in the Gaiad (chapter 118)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2f6979af649b72db659b7cbf89c731b3942ff309",
+     "datavalue": {
+      "value": "89585271-b67d-491d-9a22-7b19837d9fe5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1171$58B5892F-7DB7-4C45-9014-0E86CD508837",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1171$B7D6B6E5-537B-453F-AF58-A21DA7E0FBCF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4d16fc7a33c7d294860ef4aa7e01b71034e24d6b",
+     "datavalue": {
+      "value": "Q25431",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bbebf49cd3297d548db57d59e96f33a572c7578c",
+       "datavalue": {
+        "value": "Sirenia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "0b2c353a73bbd15177377f6639291f72aa77acce",
+       "datavalue": {
+        "value": "180676",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "7e00fb54c229f44d79b60c303b166ba31774425f",
+       "datavalue": {
+        "value": "00564551",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6e30fad13d2336fabea28a43207794114c8f964d",
+       "datavalue": {
+        "value": "/m/06n3f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "9405a1dcfd9895e88e20a38950f8cc0d74618df4",
+       "datavalue": {
+        "value": "9774",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "dc28a347fc5a28879435c979374c811cf4c2de29",
+       "datavalue": {
+        "value": "11600001",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "4c7534e5006c5d5133917019d713f45d6c20a7b7",
+       "datavalue": {
+        "value": "159502",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "f7dcac194e389a42dffd1a8a8490a10358ada0ec",
+       "datavalue": {
+        "value": "8708",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "792523e21e0e7c5f818b321fdbf0ce1e972ecc2a",
+       "datavalue": {
+        "value": "802",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "f5a9774f1fb58434cd89fe568cd9d87fd88a98f8",
+       "datavalue": {
+        "value": "animal/sirenian",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "962f882a0f2a37734afc1478bf492baed40f478a",
+       "datavalue": {
+        "value": "300310325",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "59fb17535c3ba07e6a6860806b41f72fc0c2b841",
+       "datavalue": {
+        "value": "86537",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "0192b513f25700d55d176571335924dae41a425d",
+       "datavalue": {
+        "value": "1SIRNO",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "6cfc3a1bbf8162c26bb803b7f86afff81385c954",
+       "datavalue": {
+        "value": "4180650-5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "978140585fef8369abd5a8242be39eec72557f25",
+       "datavalue": {
+        "value": "NHMSYS0000377213",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "7857bd3cc3a0917b170f3210f90ed679d6d4d915",
+       "datavalue": {
+        "value": "Sirenia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "e36547af8292bee0fef73d66e30b77b585367b67",
+       "datavalue": {
+        "value": "sh85122967",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "971deaf9ba3175f0f50a5585199bb1f456765820",
+       "datavalue": {
+        "value": "122513764",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "8d82e0182f3b058bea274e8904d2ba2f75b1e1ce",
+       "datavalue": {
+        "value": "sea-cows",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "0d6b64f81048bb3a36eb671e59b358c088159bcc",
+       "datavalue": {
+        "value": "3665738",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "85cf501960a77cff8aaf7415f73b96e062e22a4e",
+       "datavalue": {
+        "value": "030756",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "6196cfac2113db3f6fb263c950e5c442736739f2",
+       "datavalue": {
+        "value": "sireniens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "21aeb6bc7e99fb0e7045f2d6845dcf02ca0f729c",
+       "datavalue": {
+        "value": "10878",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "9493e6edd0237a8a542549e191c9f583f4d9bfa2",
+       "datavalue": {
+        "value": "46306",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "35d734b038580c853e627ad74c025dc449e77945",
+       "datavalue": {
+        "value": "32470",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "8647140f837a83919849eef2acdcac475e8b4158",
+       "datavalue": {
+        "value": "0142940",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "d9479c71a9eec58172ec19e17a4e5f4fd355ca6b",
+       "datavalue": {
+        "value": "D020453",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f649b4bfbff58c0ccbc3fde816e5a88c4845c07d",
+       "datavalue": {
+        "value": "2781100061",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "a0248faabd08140bb49fbfcf85ff35b714b79f17",
+       "datavalue": {
+        "value": "2909235542",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "b9e4c28425480079703a72658e832dd60be1279c",
+       "datavalue": {
+        "value": "scot/15200",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "3772b7e197f4ae247cac20f1a66d8fc234f243a6",
+       "datavalue": {
+        "value": "8386",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8519": [
+      {
+       "snaktype": "value",
+       "property": "P8519",
+       "hash": "d8f63597cf1381f19af055cb212a53b0795c37f2",
+       "datavalue": {
+        "value": "64604",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3984": [
+      {
+       "snaktype": "value",
+       "property": "P3984",
+       "hash": "fc042c70b40a7503132431768487dccd07177fb8",
+       "datavalue": {
+        "value": "Seacows",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "baf272b16199784ebc8fbcbcc3daab5acc890283",
+       "datavalue": {
+        "value": "350",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "22a414bdcf421441590082706050c92375ae8961",
+       "datavalue": {
+        "value": "320",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "a4315238c80ad7d992222a7f89901eff07ef3211",
+       "datavalue": {
+        "value": "3982163",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "c4ac46faa194db1eba00a9c820677b168735f5b6",
+       "datavalue": {
+        "value": "557",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "27b221def5d46b5101780839d653268fe2680a77",
+       "datavalue": {
+        "value": "987007546238805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "a02122e935328a80da51ffb75ec2cf2708ecf1e5",
+       "datavalue": {
+        "value": "Sirenia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "76fe56a827d26ad267cb7a6456f499adc3262e01",
+       "datavalue": {
+        "value": "sjøkuer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "1d94fe0925bcc47ccad7df90561226d6855040f0",
+       "datavalue": {
+        "value": "søkøer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "6bf0b6ce3d8f087b13f5ab734822a2570dd7f61d",
+       "datavalue": {
+        "value": "søkøer_-_arter",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "60d64ed2f51b70e74e4a8f17cf2ae99ab00c7b31",
+       "datavalue": {
+        "value": "/g/11bc68hg60",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "09bf3228441407948f1354d4294a374a123d323f",
+       "datavalue": {
+        "value": "02076483-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "4821b7530b8f9894c94bf7ea8aaa9b6b2f5ce043",
+       "datavalue": {
+        "value": "ph217733",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "21de3906bcf51ffcb3293854a4fd976496ffa673",
+       "datavalue": {
+        "value": "kultura_i_obrazovanie/religiya/SIRENI.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "471c1a37bc875bce70804ea99ba5a3fd778a47ce",
+       "datavalue": {
+        "value": "B6L7M",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "11439fd719e40bac29db14bf936178621126cf04",
+       "datavalue": {
+        "value": "C0325146",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "5c78b8cd1cd45c67503bed6fae744d1a5b2fbc90",
+       "datavalue": {
+        "value": "sirenis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "fe557c93add99697243a8cf8d16c5f50e5db62e4",
+       "datavalue": {
+        "value": "226183",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "3bf36520867014c51f1a2c46d16ea68b5d17835a",
+       "datavalue": {
+        "value": "23871",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "c70a4e9812e1f6accce9b8eb16d05c3b7dde751a",
+       "datavalue": {
+        "value": "86537",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "4180023b256de730a92e8501f7e1f0fa73c9b6f3",
+       "datavalue": {
+        "value": "fr:Sirénien",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "a5990bd3495f04107a14e694cce2dfe00c4131e3",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.250.750",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "897f09abf126c286053584fe88ac4efde12f29d7",
+       "datavalue": {
+        "value": "concept/e7eb01a6-6828-47d9-9bf6-5e24df4d32b2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P349",
+     "P646",
+     "P685",
+     "P959",
+     "P850",
+     "P830",
+     "P846",
+     "P1417",
+     "P1014",
+     "P842",
+     "P3031",
+     "P227",
+     "P3240",
+     "P3417",
+     "P244",
+     "P268",
+     "P3827",
+     "P2924",
+     "P4746",
+     "P3219",
+     "P5055",
+     "P3151",
+     "P838",
+     "P1296",
+     "P486",
+     "P6366",
+     "P7033",
+     "P2347",
+     "P8519",
+     "P3984",
+     "P3606",
+     "P8707",
+     "P7305",
+     "P2004",
+     "P8189",
+     "P6039",
+     "P4342",
+     "P8313",
+     "P2671",
+     "P8814",
+     "P691",
+     "P6385",
+     "P10585",
+     "P2892",
+     "P12385",
+     "P9157",
+     "P12596",
+     "P10907",
+     "P12800",
+     "P672",
+     "P13591"
+    ],
+    "id": "Q1171$3B570274-1924-4247-81CC-9F42E1199F39",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "51d93d006c612b4ca848d23cbb98dd0041c67e40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7225,
+       "id": "Q7225"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1171$759743FE-D035-4A3F-9BC2-0D765F67CA22",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d9dd82d686cc3b5876db07c539a7c65396ad5e21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7225,
+       "id": "Q7225"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1171$DFA88A68-ABCB-4D9B-8F03-8E71C1950B75",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sirenios",
+   "badges": []
+  }
+ }
+}

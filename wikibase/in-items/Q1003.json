@@ -1,0 +1,303 @@
+{
+ "pageid": 29734,
+ "ns": 860,
+ "title": "Item:Q1003",
+ "lastrevid": 294088,
+ "modified": "2026-12-22T18:00:30Z",
+ "type": "item",
+ "id": "Q1003",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ectognus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Tails' son, father of Archegnos and Zerygos (parent link to Tails to add), in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8e049740ec0a6b0ef799702695fe1ee93cb88292",
+     "datavalue": {
+      "value": "1e7505b7-99f9-418a-a03e-cdb1e0f81c0f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1003$515D8C33-6FED-4587-BACB-94D24E8F17CE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ccb991583e90634eb7b6f7b060077514726eebf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1004,
+       "id": "Q1004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1003$C38CB08F-BED0-408D-BABC-980BC3E8B892",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c3d38ab5a27cc2fa814cfe60bd4b9fbe8e4b599d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1005,
+       "id": "Q1005"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1003$58FF2C1A-407D-43F6-B9E0-D7310FFB504E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f5095694cc6907c5cc491b6606b4b71254a1cf84",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7108,
+       "id": "Q7108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1003$823E89B3-055E-489B-A4A2-A39F220365DB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1003$C2FD7949-D8D3-49A9-AA85-7AF364760174",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1a5d049e2337641b710d1d586bd71bb6fcdb1074",
+     "datavalue": {
+      "value": "Q15712859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a24d76d73c5daf8d6629bffc78be3e4e8747cb0d",
+       "datavalue": {
+        "value": "Ectognatha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "98d3ca18d15b15cfded4fa61755b796f158705ef",
+       "datavalue": {
+        "value": "4928073",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ed765b5ab2177fae3cb7d22593807d9c39fee673",
+       "datavalue": {
+        "value": "/m/0wxxqfn",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2924",
+     "P646"
+    ],
+    "id": "Q1003$D0A330A2-E7DE-48BA-96E7-2FD79B6E428E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b484f0cc61a68adaae91883b356cf4da274adaaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7107,
+       "id": "Q7107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1003$72D7ECCD-1C96-40C7-A331-3E81894438FD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f8d740cd5d5c5226736438f0e897cec788b2f9c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7107,
+       "id": "Q7107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1003$8EAE19E1-71EA-458E-A077-F96FA3B73E2A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ectognus",
+   "badges": []
+  }
+ }
+}

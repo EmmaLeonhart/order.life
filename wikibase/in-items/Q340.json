@@ -1,0 +1,297 @@
+{
+ "pageid": 14441,
+ "ns": 860,
+ "title": "Item:Q340",
+ "lastrevid": 292128,
+ "modified": "2026-12-22T09:19:57Z",
+ "type": "item",
+ "id": "Q340",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Homos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Anu, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "eb146bfe5dcb9f13cbbf8d23124d6a9a9d1b39dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 334,
+       "id": "Q334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$B8316F3C-13CD-42E5-B8FD-246FBC95F4BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "925133a09f85f1143d3e1a846940f1e9a955fe98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 339,
+       "id": "Q339"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$BEAE1F85-6235-4C76-BB52-D87A3DACEC97",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3979fc041e0bc61cf58be740126616cb9e4a10a7",
+     "datavalue": {
+      "value": "Q139079",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "89182cbc77b35d8d82d0ec69ee999aedddd9002d",
+       "datavalue": {
+        "value": "Homoscleromorpha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q340$FCBFA92A-BF72-4641-B9A8-87E22E71B486",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "17e64f6371c174e67a880e0b6527c3410d562d97",
+     "datavalue": {
+      "value": "7a183321-6334-450e-8c4f-2af34a00a922",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q340$AC97E5C8-9DC2-456F-AC42-C0800183647F",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "a848443881ec808575037606e4ff1ae97a5e9f00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 334,
+       "id": "Q334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$84707B2D-DC6F-4016-BE87-D4BA74A9C64B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q340$EF2BFFE1-9C46-4063-8C9D-E3348869D5DB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "df366767e2e483bfb72cbc8aa3fbd9496aa44854",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 339,
+       "id": "Q339"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$CDA42991-8C5C-4CBA-9FFF-E494804789B1",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2b1dec2eb9575a68c2a82065bd604789da12ba39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 335,
+       "id": "Q335"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$2C80C83D-DF9A-4BC3-9681-E6720B98D7D2",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e6afc3e151695c83795506232cd4938685519149",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2921,
+       "id": "Q2921"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$F8687371-140B-4056-98DF-B2CB170AD1C1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3591bfd55dae647cbf8da3bdac2ca6d16725e2bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6749,
+       "id": "Q6749"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q340$E7A9986A-9CFD-4B5B-867E-DBE1DEDA4D69",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Homos",
+   "badges": []
+  }
+ }
+}

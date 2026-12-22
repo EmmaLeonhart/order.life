@@ -1,0 +1,100 @@
+{
+ "pageid": 36308,
+ "ns": 860,
+ "title": "Item:Q4519",
+ "lastrevid": 288435,
+ "modified": "2026-12-15T19:05:55Z",
+ "type": "item",
+ "id": "Q4519",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 19: Euka, Lilith and Eve"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4519$12A45C23-41BD-4B9B-ABE8-CDEFA968ADCC",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a37679c5dba91ad0c4813c3c62af8ac5d2a1e00d",
+     "datavalue": {
+      "value": "19",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4519$9822F750-7096-4C50-B5E6-7AA571A9DCF0",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "9f005ac2d6bb73c0f9a743e34b57efb95ab0729d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4518,
+       "id": "Q4518"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4519$E80A08B4-1B21-4571-B8D5-F81F5ACC16F2",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3cbdcffc6f69e19a8e93684e693f9026b025d89c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4520,
+       "id": "Q4520"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4519$0A71034C-CF7D-45D5-8096-3F455027429A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

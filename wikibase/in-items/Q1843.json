@@ -1,0 +1,405 @@
+{
+ "pageid": 30574,
+ "ns": 860,
+ "title": "Item:Q1843",
+ "lastrevid": 291751,
+ "modified": "2026-12-22T08:33:07Z",
+ "type": "item",
+ "id": "Q1843",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "George"
+  },
+  "be": {
+   "language": "be",
+   "value": "Дзьёрдзь"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Jordi"
+  },
+  "de": {
+   "language": "de",
+   "value": "Georg, Sohn von Andreas I. von Ungarn"
+  },
+  "el": {
+   "language": "el",
+   "value": "Γεώργιος, γιος του Ανδρέα Α΄ της Ουγγαρίας"
+  },
+  "en-ca": {
+   "language": "en-ca",
+   "value": "George, son of Andrew I of Hungary"
+  },
+  "en-gb": {
+   "language": "en-gb",
+   "value": "George, son of Andrew I of Hungary"
+  },
+  "es": {
+   "language": "es",
+   "value": "George, son of Andrew I of Hungary"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "György"
+  },
+  "it": {
+   "language": "it",
+   "value": "Giorgio d'Ungheria"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ジェルジュ"
+  },
+  "ml": {
+   "language": "ml",
+   "value": "ജോർജ്"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "György"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "George, son of Andrew I of Hungary"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "George de Ungaria"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Дьёрдь"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Георгій"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "George the First of Georgia, in the Gaiad (chapter 202)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "72bdb8fe0c58a5be5d923a53cfad0db66f7b85c9",
+     "datavalue": {
+      "value": "7b715d42-5dbe-4f44-87b1-1ce5531b2b76",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$8271D326-7077-475D-B79D-0ABFF5A7B3C7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8c88ee331822418cece774ad4d75ba4db5ad4687",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1842,
+       "id": "Q1842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1843$CEBC84F1-D1E2-41BE-9E38-0DBE683F6429",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2700dee691fea3200fcec2e395c3044a93f182a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1844,
+       "id": "Q1844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1843$82526FBE-04D5-4D54-8135-4C4B0A0E7607",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1843$52CF33C6-2D47-4126-B2C3-D70B9FCA9B18",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f8ec6dbd9992d6306a545284b5c2b3aaa702cd6c",
+     "datavalue": {
+      "value": "Q4171758",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "15b281ad816cb78d0a84aa70f3a4d6c0c6cfebe8",
+       "datavalue": {
+        "value": "George",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1843$1A87DE8D-D72D-4501-BD7F-279DC8AD6366",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "1531fb8dc129ec7ccf8361396f58e21aa3215907",
+     "datavalue": {
+      "value": "/m/0cnz4nq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$AC76CA0C-1964-4A57-841A-94C4E670167E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1b64c16d488008b9110211e3bc1ac2eaada9ffa6",
+     "datavalue": {
+      "value": {
+       "time": "+1035-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1843$71D9B9BF-455C-4A92-A57F-CF63E79AF82D",
+    "rank": "normal"
+   }
+  ],
+  "P2889": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "a297a96294e6bf4ebbbc4f674eb87f54083363db",
+     "datavalue": {
+      "value": "LD91-95X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$634C81ED-8F9D-4F45-980C-C4D489CD4ABD",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "2615c0f4b574678b9b907cdaf6076f23aa86a47d",
+     "datavalue": {
+      "value": "Arpadhazi-88",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$D3989828-834A-4FC7-A68D-3CE0BECB0CEB",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "0432740b2d42ac7baa33f896a22a9dcb3fb7799c",
+     "datavalue": {
+      "value": "116956",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$FE7AEF5E-6C22-4A48-A6C8-0EB29CAACA81",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "0df122202b4811b87eff1b2e53e9a851fe5b5897",
+     "datavalue": {
+      "value": "Georgyu_Arpad_(1)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1843$04AA5A71-E082-4185-9F02-D6DD40BB46D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "George",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "pageid": 30726,
+ "ns": 860,
+ "title": "Item:Q1995",
+ "lastrevid": 275733,
+ "modified": "2026-12-14T10:37:41Z",
+ "type": "item",
+ "id": "Q1995",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thorvald"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who killed the Skraelings, in the Gaiad (chapter 236)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c9af7be4e91ef1a1373670dde4212cb1e5058973",
+     "datavalue": {
+      "value": "a173ef52-9724-4b44-acc6-998a868249e7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1995$A2E8F7FB-424E-4462-907C-1E5D801B582F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1995$924D2912-0973-481A-A0C1-2F0A45F6FEC5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thorvald",
+   "badges": []
+  }
+ }
+}

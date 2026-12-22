@@ -1,0 +1,117 @@
+{
+ "pageid": 39107,
+ "ns": 860,
+ "title": "Item:Q7245",
+ "lastrevid": 292923,
+ "modified": "2026-12-22T16:03:40Z",
+ "type": "item",
+ "id": "Q7245",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ratta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7245$6631FBB4-2EF2-420D-A2F9-38A8AF307527",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "54bbc39aa20151a4d07388a3b841bc71d345d21e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1191,
+       "id": "Q1191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7245$F8D18E2B-23F6-4763-932A-8FB1A26A7325",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fd6c48786bd3ddc80a41d0ce12d3cc488df47a7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1191,
+       "id": "Q1191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7245$C062BF04-F014-41D2-991D-8EA76F7EB154",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6251168921b62e7906966ba126a42cf72fc1d8bc",
+     "datavalue": {
+      "value": "Q36396",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4f887c696ccb1ae0996bfb2f21d041250e5ca556",
+       "datavalue": {
+        "value": "Rattus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7245$F565EA0B-8E3F-4B89-891D-DA9DCA22449F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,375 @@
+{
+ "pageid": 29390,
+ "ns": 860,
+ "title": "Item:Q659",
+ "lastrevid": 293409,
+ "modified": "2026-12-22T16:52:09Z",
+ "type": "item",
+ "id": "Q659",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paulinellus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 23)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "270be8f46cd60e3b184b31ae263ffe04d23e00e2",
+     "datavalue": {
+      "value": "00ac5ac0-94aa-472b-bd98-75d664ab006a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q659$76F1F4E7-A11D-4998-ADB3-759784FD21C7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q659$F28581CB-6813-4BF7-8019-F6F689141CE4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e7edd23d1ae3e6fdf5c46b9d5671fcc2a7470e57",
+     "datavalue": {
+      "value": "Q3815918",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2b5338be62cada3ed4f59b6533b898ffe7912ecf",
+       "datavalue": {
+        "value": "Paulinella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "c8d9bb6cef181677d0ac92d73c6c7e144302a171",
+       "datavalue": {
+        "value": "30414",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "a183af7b99c485106b85d1f93db4d391a18c02c0",
+       "datavalue": {
+        "value": "136779",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "8dab8bfd589e4c091d624d3d2b80d6f99bf5dc73",
+       "datavalue": {
+        "value": "39716",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "b9c0d29405bac07cae9fedb05187c03222a3ab17",
+       "datavalue": {
+        "value": "44014",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "4b4a6d8830746329d25f6c4c0f763cc35f96d9ab",
+       "datavalue": {
+        "value": "3212296",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "dfb8bc93d6405bc141b4f42c581d5d55fb192c2b",
+       "datavalue": {
+        "value": "1267643",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7743": [
+      {
+       "snaktype": "value",
+       "property": "P7743",
+       "hash": "43a0e0d5461a04dba12980b499b9ec42c76fd0b8",
+       "datavalue": {
+        "value": "genus-paulinella",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "2b3c3d2f8729b200042a19a0ffd69376e402183c",
+       "datavalue": {
+        "value": "2780543898",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b77b076ba9c14917537e00eead25bcfa5f613fb1",
+       "datavalue": {
+        "value": "/m/03mbl_p",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "1d6143093080401de948ab611823faa88ca12d32",
+       "datavalue": {
+        "value": "147715",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "5a1288a50ed28f2da9bdfa9b79ef81e9d89fddc3",
+       "datavalue": {
+        "value": "1010674",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "dd9129a6449819cd7bec9588d0c72ff5be0d4677",
+       "datavalue": {
+        "value": "6JP3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c84b445d88ece970b8f12763372004fd48fa4147",
+       "datavalue": {
+        "value": "1284695",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "de7c0d2ea7f8c877353ebb65f9fc54a667c244ea",
+       "datavalue": {
+        "value": "C1008391",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "2ff237ea9ac705d61e05e876f4b095f454b027b8",
+       "datavalue": {
+        "value": "247677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P850",
+     "P685",
+     "P815",
+     "P846",
+     "P5055",
+     "P7743",
+     "P6366",
+     "P646",
+     "P8707",
+     "P1939",
+     "P10585",
+     "P3151",
+     "P2892",
+     "P9157"
+    ],
+    "id": "Q659$7A752152-0255-4B4E-8BBF-DDAC958F01AC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e506359c6b90eccfe837881486e0fe010283680f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6937,
+       "id": "Q6937"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q659$36D360D9-9853-44E9-BA35-8AB6BA4867BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "67d879ed02991ae1afc3d077884eae8a8108698b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6937,
+       "id": "Q6937"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q659$F16B655B-4323-423E-8922-CEFB2B3FE97F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Paulinellus",
+   "badges": []
+  }
+ }
+}

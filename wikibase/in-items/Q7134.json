@@ -1,0 +1,117 @@
+{
+ "pageid": 38996,
+ "ns": 860,
+ "title": "Item:Q7134",
+ "lastrevid": 292812,
+ "modified": "2026-12-22T15:52:30Z",
+ "type": "item",
+ "id": "Q7134",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hylonoma"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7134$5075DF4F-B909-4909-BC31-52798C814C57",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5db3f8f4468667f6d2e7335e84def529fb8fae36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1069,
+       "id": "Q1069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7134$627763FD-812D-435B-AD4E-1A01E5FEE5CD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b87f92e2bd9874ec82fc5a202eda6531183e10b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1069,
+       "id": "Q1069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7134$0C39087E-1727-4548-82C0-3EA1350C4E2E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "db13d71baada5b064e80b2d616b40f0cbd0e72be",
+     "datavalue": {
+      "value": "Q132458",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "08ae83a5b92e11ca7bbb633e589d6ddc22c890e1",
+       "datavalue": {
+        "value": "Hylonomus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7134$CD594CB8-6088-485F-8898-69DA99CE2447",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

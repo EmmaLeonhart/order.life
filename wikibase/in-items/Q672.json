@@ -1,0 +1,652 @@
+{
+ "pageid": 29403,
+ "ns": 860,
+ "title": "Item:Q672",
+ "lastrevid": 293419,
+ "modified": "2026-12-22T16:53:11Z",
+ "type": "item",
+ "id": "Q672",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Myxo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 26)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d613c85b05f7506b4d85fa4e0ee24b4d579287a6",
+     "datavalue": {
+      "value": "a8f68384-ce64-4821-9ef1-377d30493a6b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q672$3AF4C30C-EE50-4FA9-AB33-786F336B2330",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q672$90ECAF80-357F-4D41-B92B-7D14FF50CDFB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "15de5332c318ee930c375b46c726d53310c8d94a",
+     "datavalue": {
+      "value": "Q134882",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "319a5c75f7a0208d4a0b3b6ff650024d6f2dfe59",
+       "datavalue": {
+        "value": "Myxozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "6e3b638fe6b5d6e9779bde046891c4a628f43f7a",
+       "datavalue": {
+        "value": "35581",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "47a5417acd3a51802779d630678500cd32d2c7bc",
+       "datavalue": {
+        "value": "202430",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "0c0f5e94c2cff61674e601f09460015a2acfccfc",
+       "datavalue": {
+        "value": "914164",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4f38d3dbbbc41d13178ec7dc78c6e31578a1b93a",
+       "datavalue": {
+        "value": "/m/01tq90",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "db723e74b435cf06deb62333636edf7c7f3540eb",
+       "datavalue": {
+        "value": "146271",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "f55c1a6d164e2bff5a51ba8a7a2653efa24a27a5",
+       "datavalue": {
+        "value": "934",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "d25a1ca785e2efe5af526201c240d5a9c8a16922",
+       "datavalue": {
+        "value": "67101",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "e1aaa39dc5499f550e2ec4ecb58953465c5a576e",
+       "datavalue": {
+        "value": "3000016",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "173b16d7399a11eadfc85b1434590b57d2f70d1d",
+       "datavalue": {
+        "value": "151835",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "2a54fc4b85b4ac644f65b4362cb353a4892fb56d",
+       "datavalue": {
+        "value": "science/Myxosporidia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "4ddf225a177b767d8f23abff08edf86b09188c69",
+       "datavalue": {
+        "value": "Myxozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "fbf27c88e001c736de9e8238285f38027a751b64",
+       "datavalue": {
+        "value": "246",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "70e01334f2c422eadd91d62f4eaecfba9dc21843",
+       "datavalue": {
+        "value": "66",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "fce433ce8e95939e0c5986a306220710063969f9",
+       "datavalue": {
+        "value": "0282200",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "6ccc501aa69c13dde164f490eb97cb63225125ee",
+       "datavalue": {
+        "value": "D055764",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "126ec4f07c14bf9c81965a42936523e5293f17b1",
+       "datavalue": {
+        "value": "2213350",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4b8212eb709635bfe01844ecb6d911a85b9e60e1",
+       "datavalue": {
+        "value": "2776824641",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "e80b36718509b5544a62f07a2063cd38e6cb559a",
+       "datavalue": {
+        "value": "scot/12355",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "6705b87ff2e33cb06680708a628605a5cb079eea",
+       "datavalue": {
+        "value": "511",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "4c21a551609c6ea5413c33082ff4e11e79c5b676",
+       "datavalue": {
+        "value": "Myxozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "aef2e250186dbaa18345558d3f2a0909435e57c0",
+       "datavalue": {
+        "value": "C2776824641",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "8b5fcdc5dee71980d50115e0ebecc509d03d7294",
+       "datavalue": {
+        "value": "59",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "e2ca00e16c53bfdae5f49d65c36bc96c3d08c8b3",
+       "datavalue": {
+        "value": "14932",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "dfa68cc8529b2f3303b61efdb806ffd0fb1981dd",
+       "datavalue": {
+        "value": "285103",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e7f9d3a021ff6c55676821480609780f9abf5536",
+       "datavalue": {
+        "value": "46554397",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b2c5593990568e2e8ce3f1c7dccec5eb85cde6c5",
+       "datavalue": {
+        "value": "987007541501005171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "ac8c71d7580b60b2693316534157c98e1b44071b",
+       "datavalue": {
+        "value": "ph1185236",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "53fa4fec9c6bafea0ef65d43420fac91886106ab",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/myxozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "4e7d5e14ec9755bf41091273ddb1bb70b9b666aa",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/myxozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "840812fa6753bf913a567d91ba05eabf9ce5cdf3",
+       "datavalue": {
+        "value": "immunology-and-microbiology/myxozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9272": [
+      {
+       "snaktype": "value",
+       "property": "P9272",
+       "hash": "ebea0308aeb9540f5f15a7f6f180d778ca924c8a",
+       "datavalue": {
+        "value": "52996",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "31b86b39e64510b2be422862c1677efc4972973c",
+       "datavalue": {
+        "value": "23917",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "af67a880c11ce9db6c6cf6dde4928a250cf137fb",
+       "datavalue": {
+        "value": "mixozous",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b93539935a9e61dd3fd0a8bdb22dae4c29610ae7",
+       "datavalue": {
+        "value": "412087",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "4347ff926c017850155c33783293d46b12615ce4",
+       "datavalue": {
+        "value": "ru.naturalpedia:Myxozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "91681a3644499337f2b38821099087305e6c7aec",
+       "datavalue": {
+        "value": "B01.050.500.308.550",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "eda8d2b6f28d45b2fb783d6036ff317386a67d0c",
+       "datavalue": {
+        "value": "38fwBD",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1051",
+     "P842",
+     "P1939",
+     "P3151",
+     "P1417",
+     "P4024",
+     "P5055",
+     "P846",
+     "P1296",
+     "P486",
+     "P2924",
+     "P6366",
+     "P7033",
+     "P8707",
+     "P6039",
+     "P10283",
+     "P10585",
+     "P838",
+     "P10565",
+     "P830",
+     "P8189",
+     "P691",
+     "P10376",
+     "P9272",
+     "P2004",
+     "P12385",
+     "P9157",
+     "P6262",
+     "P672",
+     "P14541"
+    ],
+    "id": "Q672$71C42C12-4783-4C66-9C2A-5CCE03D8D6CC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "73dcd9c5cda1104ab9ab9174d92250068f9a08e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6941,
+       "id": "Q6941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q672$E82BBDDE-01B8-40CA-B881-B456148438A6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "33c92c14143bd0bbf2cf09cdb1e08e5522975523",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6941,
+       "id": "Q6941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q672$08DE3CD2-0761-4ACB-81F6-C81CCA444099",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Myxo",
+   "badges": []
+  }
+ }
+}

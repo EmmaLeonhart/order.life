@@ -1,0 +1,495 @@
+{
+ "pageid": 14243,
+ "ns": 860,
+ "title": "Item:Q142",
+ "lastrevid": 292942,
+ "modified": "2026-12-22T16:05:31Z",
+ "type": "item",
+ "id": "Q142",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dolios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Thallasus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "704d68bbef8f385021ddc44a8ee9e0f080d2addc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q142$7C0AB79F-410E-49BA-8AA0-53CF8631500F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8c87c37fc18a9b5b5d1b6dd587ea097ff3f1ce21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 143,
+       "id": "Q143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q142$9BE42FBE-3BDC-45B2-9CA6-1622DD77953A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8839ccfb537285232b82d40b05aa20e69caf0a61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6841,
+       "id": "Q6841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q142$E66C8789-5E1E-4F1F-98B6-9C5F14286965",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "35ab681eab13bf8ffa0a33030dd23f6729795b93",
+     "datavalue": {
+      "value": "db2a480d-26bb-4bdb-b0a9-65c8d295466a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q142$78B49FEF-9F3E-410A-831F-2FAE6D7A1A71",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2de9098762a78049e161544a1e98f6b964a22545",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q142$BBABE8B0-E4F0-4AC9-ADEF-5E602A3E88D6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q142$32AE438B-91E6-4E6B-87BD-ACAB4B13FB4D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2a29a57225c27f719822e06f7704887a4539811c",
+     "datavalue": {
+      "value": "Q1138058",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6d8ff750a0e9720d8844baa9c16f20ffe3d9989c",
+       "datavalue": {
+        "value": "Doliolida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "64541f38bc20f208268e0c6ca1af79d38a12df8e",
+       "datavalue": {
+        "value": "76838",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1005504a0c7b4a3af7d9fde65d86a34a986dda53",
+       "datavalue": {
+        "value": "/m/03ykxn",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "e699663162825b68a292f6e46e4cd0eeeeb1feed",
+       "datavalue": {
+        "value": "159637",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "32c910931765be75735f1bb7990b335257e966de",
+       "datavalue": {
+        "value": "137212",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "2e957de5a40a19bab77e2c2bee1d005dac6e1967",
+       "datavalue": {
+        "value": "717",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c19e58556343d18c6645fcaddd4bdae12c0a8002",
+       "datavalue": {
+        "value": "152877",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "0e5d37f3986bdc9fe55070a3e5135e6b3c3f181e",
+       "datavalue": {
+        "value": "1c7e227f-57f5-4de1-8e7c-9da8bbd03d6d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "41a947b7ff2eda9dcde7c0f5c4df1bae7d4f5fbd",
+       "datavalue": {
+        "value": "NHMSYS0021053263",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "54ed6a60537fd1b0ddfd4bb582a74a0a895de15c",
+       "datavalue": {
+        "value": "593053",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "fadc4438ef16bb4fb5d2911d850577ed297249c4",
+       "datavalue": {
+        "value": "animal/Doliolida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "11160cd86afe582c1d985756b83a4191ef21f8a2",
+       "datavalue": {
+        "value": "10065",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "41641a6b1637cd562b3f43f579fa2351c8c35fec",
+       "datavalue": {
+        "value": "2779484176",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "5bee2ee60b5c815c1ff08a248e597c691f028d75",
+       "datavalue": {
+        "value": "335",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "0bc6a243a6b79ca028d61b3698bd9a5d1bf2298b",
+       "datavalue": {
+        "value": "7NF9V",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "97e214fa20f3ba28d8e352a680159d4ff19925a1",
+       "datavalue": {
+        "value": "1052615",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6f53dffc4c6bd86be5708d359222d33f82d60685",
+       "datavalue": {
+        "value": "46585484",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "7dad500d453b1e9eaa5fddc5856dd6d909613e0e",
+       "datavalue": {
+        "value": "concept/a4b96f66-741c-4d91-a8f1-d7af00b079bd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P815",
+     "P850",
+     "P846",
+     "P3151",
+     "P2752",
+     "P3240",
+     "P4728",
+     "P1417",
+     "P5055",
+     "P6366",
+     "P8707",
+     "P10585",
+     "P9157",
+     "P830",
+     "P13591"
+    ],
+    "id": "Q142$A2C1DCF7-FF61-402B-BC2F-78C6EAAEB3CB",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q142$C7163BDE-D579-4860-B394-6B947AC1E4F2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "40211c435fa88540f8d7aca3e9fb2dee3a78ebb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6841,
+       "id": "Q6841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q142$3D8D0A04-F3CB-41C5-9170-89CAB0669072",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dolios",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "pageid": 14700,
+ "ns": 860,
+ "title": "Item:Q599",
+ "lastrevid": 293297,
+ "modified": "2026-12-22T16:41:10Z",
+ "type": "item",
+ "id": "Q599",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Drepan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Mycter, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "aab43ac23fc4a214ae7e38cb910e480a8230f0fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 588,
+       "id": "Q588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$ACEC5B00-A142-414F-85B8-66C9D9DE20C5",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2c58e5280d0f64c6b7d08176c52b0f53beb4c0ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 600,
+       "id": "Q600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$CDDD2B7A-1CF8-4642-80F7-3BBDE9DEA46A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "21b2e8ae3bd8668a181981e46bb09dc0792fcdf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6912,
+       "id": "Q6912"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$31178DE4-02A4-4241-9F30-F3C5AE8469F4",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9066e7898e1ab073e7de09dcb2a0df6f6ac79458",
+     "datavalue": {
+      "value": "5fde7e31-f732-4a25-800a-159783daa407",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q599$3B587D7F-77EB-4753-BEF7-967658B36586",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "a063e89dc0d0f04b0f3dd583fc9de13467b35aaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 588,
+       "id": "Q588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$EB5CC40A-96AE-41C2-BAD4-5C1A3C02969A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q599$B08C09D5-52DE-4C98-A08B-CF7C6F816426",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e3a06f61aba919d0c36f60ac611618178d408e7f",
+     "datavalue": {
+      "value": "Q5306970",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a26b50f77b2ed4940bbb98193bd7b9014a46310e",
+       "datavalue": {
+        "value": "Drepanopterus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "71f9bcad988f78222b2cdbf5e6291205cf926c6b",
+       "datavalue": {
+        "value": "18962",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "cc9f6a69c53a585c87cb1af98515ba5165af47a0",
+       "datavalue": {
+        "value": "4650043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "786c6ea117ec710d9b85cc2b56a9c5cc5475782c",
+       "datavalue": {
+        "value": "1340495",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c323d26d9805f5a8a6111b896964c260e19935b6",
+       "datavalue": {
+        "value": "2776639927",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "91f361a047b909ecdf3404bd47e6b00f65685973",
+       "datavalue": {
+        "value": "/m/03hlx6z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "e0353d2cb48632a4ae02a98bd55aac6901188a7c",
+       "datavalue": {
+        "value": "3581765",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P846",
+     "P5055",
+     "P6366",
+     "P646",
+     "P9157"
+    ],
+    "id": "Q599$92193867-E8BD-404B-BC8D-C94AFFD08F21",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "eed9775c5dbfdeee08f5c9ce04447ce09b526ea4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2977,
+       "id": "Q2977"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$DCD3AF72-94D2-4B19-8302-BC9795C4919C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c99bb80677cce5b2eb03ecb1a4ff5a21ddeb557e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6904,
+       "id": "Q6904"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$D00BFECE-9778-497D-AC1B-252582AC3B9A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7aa28b2986c6481e0dc6bad3eaccb8b637c4f21a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6912,
+       "id": "Q6912"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q599$2E366117-D636-451F-9E16-519E185D1EEB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Drepan",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,592 @@
+{
+ "pageid": 30384,
+ "ns": 860,
+ "title": "Item:Q1653",
+ "lastrevid": 281618,
+ "modified": "2026-12-15T13:18:03Z",
+ "type": "item",
+ "id": "Q1653",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bahram"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Bahram Nouraei"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Bahram Nouraei"
+  },
+  "de": {
+   "language": "de",
+   "value": "Bahram Nouraei"
+  },
+  "es": {
+   "language": "es",
+   "value": "Bahram Nouraei"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "بهرام"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Bahram Nouraei"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Bahram Nouraei"
+  },
+  "it": {
+   "language": "it",
+   "value": "Bahram Nouraei"
+  },
+  "mzn": {
+   "language": "mzn",
+   "value": "بهرام نورایی"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Bahram Nouraei"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Bahram Nouraei"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Bahram Nouraei"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Бахрам Нуреи"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Bahram Nouraei"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Bahram Nouraei"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "at whose behest Mani was chained, in the Gaiad (chapter 186)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f933b30107db5c891d418db2eb70fe9808fb3aca",
+     "datavalue": {
+      "value": "0e768a39-009c-4417-a714-16f5d66b3e06",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$347C0D6C-F469-4AF4-86EB-0C0C1A0B906A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1653$7D8F6C64-E99A-4F1E-BD46-96EE7D89B6C2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e5d120fc6e2af9c8dd0debdfec1c0abf3069aec3",
+     "datavalue": {
+      "value": "Q4842856",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ef7a9bfa763d47f6ac48c46cabe26cf83c9c213",
+       "datavalue": {
+        "value": "Bahram",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1653$4B6E1340-1A3B-46C2-968E-C8C7E4918A7C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9648b42c3757a6e61236defd19d16e2f4a74ec0d",
+     "datavalue": {
+      "value": {
+       "time": "+1988-04-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1653$2777497D-FAAA-4624-BAC1-8F1DD209B6E6",
+    "rank": "normal"
+   }
+  ],
+  "P2013": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2013",
+     "hash": "e7b5ec5d995756ef46e2df6b6c5653d2fabdd90d",
+     "datavalue": {
+      "value": "BahramOfficial",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$158B9875-22EE-47B4-AF9B-5325A30BC82D",
+    "rank": "normal"
+   }
+  ],
+  "P2002": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2002",
+     "hash": "52e3406838b60d7e3ed0acd491b3ada751f5a06f",
+     "datavalue": {
+      "value": "Bahramnouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$5CD1AE5C-0685-4757-9B8F-A0DE732150C9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2002",
+     "hash": "7a3488714c3ef440db5c1a169ecd837daa4fa8df",
+     "datavalue": {
+      "value": "BahramNouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$8F03B409-6F71-425C-9E42-C9A4B08FAA8C",
+    "rank": "normal"
+   }
+  ],
+  "P2003": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "804724017befb4ebb278c52e52e2cc9b95860273",
+     "datavalue": {
+      "value": "bahramnouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$DAFD3B7C-C120-4113-8ED1-6BBB5C4AFD19",
+    "rank": "normal"
+   }
+  ],
+  "P2397": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2397",
+     "hash": "8d1181f29a0ae770651050277ab2e9fcd57614ca",
+     "datavalue": {
+      "value": "UCeYaiksAjKAQ0xhEwVME2nA",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$6B49C67B-A73C-4B1F-8D7D-C647D318F9A6",
+    "rank": "normal"
+   }
+  ],
+  "P1902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1902",
+     "hash": "fe9f51a11eb6f9ce0a3a2f8ba45c59b89bff94c9",
+     "datavalue": {
+      "value": "3NMQEyYaKVKd0ZBVJwyAwS",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$61D5C500-A242-482F-A152-9A76247B5A70",
+    "rank": "normal"
+   }
+  ],
+  "P3040": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3040",
+     "hash": "044580069b193d32dc4eeae202a5ba2b16b4a4f2",
+     "datavalue": {
+      "value": "Bahramnouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$E7622076-7796-4A98-8BD3-1415C7C35AFC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3040",
+     "hash": "325195b8839e997eae699b8f25fc959cae67338c",
+     "datavalue": {
+      "value": "BahramNouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$6BDF2FD7-7811-41C2-AFDC-5B887008E8B8",
+    "rank": "normal"
+   }
+  ],
+  "P2722": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2722",
+     "hash": "1fce1e6c76be9ca206212e9f1be6ba91075c38b0",
+     "datavalue": {
+      "value": "8199406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$91F10B2E-D4DA-4B9C-B7E6-A056BF9AC5F1",
+    "rank": "normal"
+   }
+  ],
+  "P2850": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2850",
+     "hash": "96d7f14ef6cb7895636a3056011c5491ee767c4c",
+     "datavalue": {
+      "value": "1006865595",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$2FEBDE8B-FE6A-4B74-9CA9-8EDA239C4593",
+    "rank": "normal"
+   }
+  ],
+  "P434": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P434",
+     "hash": "a1b432363ad207ddd4525e16b41c88f62ea66cf5",
+     "datavalue": {
+      "value": "77c1bf0b-cbe4-49e3-8bdd-b2591daa35fc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$1C2A008C-B9D4-42FC-9BDD-E79668344469",
+    "rank": "normal"
+   }
+  ],
+  "P4015": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4015",
+     "hash": "5e27a23bc78ba5d3e9de1ae8ff715be1c7832309",
+     "datavalue": {
+      "value": "bahramnouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$9C83E013-EA13-4E87-AF3E-AFADEB6DD708",
+    "rank": "normal"
+   }
+  ],
+  "P4208": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4208",
+     "hash": "bef4ed5622a62eae1b87fff1782656fdaf4f9337",
+     "datavalue": {
+      "value": "bahram-nouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$9729A5A0-5A89-4752-A875-798A33A95F79",
+    "rank": "normal"
+   }
+  ],
+  "P4198": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4198",
+     "hash": "ed246c577471f7a061893ea39df9c6899d41b959",
+     "datavalue": {
+      "value": "Auac7jjee73vgroaci6yqcs3syy",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$9D04008D-061C-444A-9D22-64E7CF756400",
+    "rank": "normal"
+   }
+  ],
+  "P1728": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1728",
+     "hash": "6674ffe2906aadb3646d537191b24cac6d8c4a02",
+     "datavalue": {
+      "value": "mn0003453587",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$1015A7BC-C8D4-4D53-B853-CABD20E1ABB1",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "1cdd3d7e547010816170202820805034ffdedae3",
+     "datavalue": {
+      "value": "0000000466116014",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$B8FBC954-1F53-4DF3-90BA-092502F582CB",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "5532cb7690a0fa89398034246f853f479e8fc3fe",
+     "datavalue": {
+      "value": "/g/11c2lccsvg",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$D3E31D08-9A31-4A8C-B7FB-42AAD01856A8",
+    "rank": "normal"
+   }
+  ],
+  "P1953": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1953",
+     "hash": "bf8d3154262a4ad8058756b758a04b0c7a487a9f",
+     "datavalue": {
+      "value": "8762710",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$53DDBF3D-F36B-4CB4-8F05-1F1363F2E73B",
+    "rank": "normal"
+   }
+  ],
+  "P7212": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7212",
+     "hash": "4e8def38f241c183d9de10ec770e3bc696b95523",
+     "datavalue": {
+      "value": "bahram-lyrics.html",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$8D6765BC-4B4E-48EA-8259-3EE00950F7A0",
+    "rank": "normal"
+   }
+  ],
+  "P7085": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7085",
+     "hash": "d72d6b842a6eb1946b9ea4fa535a76b70c4b2a42",
+     "datavalue": {
+      "value": "BahramNouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$3FC6DDBD-8B7B-427C-95BB-AD7A5DDB9EB6",
+    "rank": "normal"
+   }
+  ],
+  "P4576": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4576",
+     "hash": "66402725e625d2150bb8cb8d765204f10c8881d8",
+     "datavalue": {
+      "value": "4720362",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$3C0B6873-D8CA-4D72-8751-8BD9F7C97D50",
+    "rank": "normal"
+   }
+  ],
+  "P11892": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11892",
+     "hash": "87259e0bea073c677859c9c4f2afcad2f07802eb",
+     "datavalue": {
+      "value": "bahramnouraei",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1653$E2FEE70D-4C7F-40B9-9DBF-C1BD11A20D5B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bahram",
+   "badges": []
+  }
+ }
+}

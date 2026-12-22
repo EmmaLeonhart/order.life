@@ -1,0 +1,100 @@
+{
+ "pageid": 36323,
+ "ns": 860,
+ "title": "Item:Q4534",
+ "lastrevid": 288450,
+ "modified": "2026-12-15T19:07:02Z",
+ "type": "item",
+ "id": "Q4534",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 34: Laurentia Emerges"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4534$E4C337F3-2E8B-466A-A851-E0E22D1E4E27",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d4e2a1e088501cb475a92057a47018ffbfbc6ac6",
+     "datavalue": {
+      "value": "34",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4534$F1BF3AB1-E49E-4E61-8C53-09EC3FF966CD",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b1d87cc46d40a603237a3bb0d13aea4ccd200818",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4533,
+       "id": "Q4533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4534$A8643DA3-3DAC-4BA2-AF2C-189C04810DB7",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7991016ad68a07140087dfbe097ee472f327c976",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4535,
+       "id": "Q4535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4534$5371E3BE-18EC-4864-93D5-FB4FEEC58FE1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

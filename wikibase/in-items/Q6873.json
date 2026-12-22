@@ -1,0 +1,201 @@
+{
+ "pageid": 38735,
+ "ns": 860,
+ "title": "Item:Q6873",
+ "lastrevid": 292551,
+ "modified": "2026-12-22T15:26:17Z",
+ "type": "item",
+ "id": "Q6873",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Retifacios"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$AE7DFC9F-84F6-43CF-941B-9953AD206661",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a082db90e83d9f0cabe456677cf120b4ea4bd924",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 518,
+       "id": "Q518"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$080A45DA-06DC-42F4-BFDF-54CE46F30D51",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8ec6337af758fdec4049bb658238a94817c9981c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 518,
+       "id": "Q518"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$CED59D72-8381-4268-8AFA-AF4D82A5EEB2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f89cf059e15197e3b176b45f42870d121b8daeb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 505,
+       "id": "Q505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$F82C1486-8712-46EF-811A-C4356F4A4943",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f7ec15767effba8639ded17ca7248c3d3a45d155",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6867,
+       "id": "Q6867"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$3A477B80-9A49-4B90-9EFF-3E49118017B3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "ed499b7685325b4da0912e06fcc38d8a4930d75d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2965,
+       "id": "Q2965"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$9A2814E7-13F4-475E-8E55-EC3BD2280D72",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "abe3ba2e25cd8eb5ff7a72b02c2a27eb5d1a232b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 505,
+       "id": "Q505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6873$7DA4168B-9DA9-4B52-9238-0772EF72CCE9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9e21a9c952add033edbd55e977db65ef1ff95252",
+     "datavalue": {
+      "value": "Q21368835",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "67acea9656f4147afaf77110f6f97c58684513d1",
+       "datavalue": {
+        "value": "Retifacies",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6873$6176181D-8A9F-4954-87B6-70ABD1758037",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

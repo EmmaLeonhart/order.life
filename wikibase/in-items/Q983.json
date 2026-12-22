@@ -1,0 +1,172 @@
+{
+ "pageid": 29714,
+ "ns": 860,
+ "title": "Item:Q983",
+ "lastrevid": 294062,
+ "modified": "2026-12-22T17:57:52Z",
+ "type": "item",
+ "id": "Q983",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jello"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Agaricus' son, of the jelly fungi, in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "359b82a80cade2b771d9ee6b3a41a7f385942f9e",
+     "datavalue": {
+      "value": "0fd81351-5ca7-4379-992b-9863e1944e78",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q983$A8909085-8CE7-493D-BF6F-46024F91B24B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8b40a0fa97ee7e59e0dda13be6b24c4dc9db12d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 982,
+       "id": "Q982"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q983$D988B16E-8706-4B6A-9224-0D9BD679145E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q983$699C316F-A9A4-4682-8CA3-7CDA5A7561E4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7731a8e417c8e6142ceeba160fe6c14a6701de5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7101,
+       "id": "Q7101"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q983$BA351B4D-54D3-4FBE-A98B-4FC8144B4C08",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jello",
+   "badges": []
+  }
+ }
+}

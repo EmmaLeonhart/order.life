@@ -1,0 +1,625 @@
+{
+ "pageid": 29539,
+ "ns": 860,
+ "title": "Item:Q808",
+ "lastrevid": 293699,
+ "modified": "2026-12-22T17:21:16Z",
+ "type": "item",
+ "id": "Q808",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neritus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Escargon's son, father of the nerites, in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "13c58deebc2fee45fcc61d454741e8a3456c5930",
+     "datavalue": {
+      "value": "3e83e050-158f-461a-b6d2-b586cd54f8a8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q808$1B2DC5D4-2B76-4939-A80F-A9C598EE3D0C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "57ce49758af1988a7013c71953e32c74b33235e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 807,
+       "id": "Q807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q808$9C3341EB-3675-428A-ADB5-4BDCE64FA9A2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q808$70E1FA95-F5E8-4469-8D9B-1BAA04BE663F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ea0f73758e4d2c1818a8b6ebc5d410b1544e9f01",
+     "datavalue": {
+      "value": "Q1721241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6a0dac064ba18d07433e25c8c630106bfc3ce4f8",
+       "datavalue": {
+        "value": "Neritidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "db8c1c297f35c85c2a87232996cc507737394ec9",
+       "datavalue": {
+        "value": "70159",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "a919c091c83d512388a31308b3827352399b801c",
+       "datavalue": {
+        "value": "/m/02qxbjw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "c65e37b42b9c1582ba1a9736eb849df9f296fa70",
+       "datavalue": {
+        "value": "52926",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "a0006d5b254a46a451cea01c10135b5b62d2bf73",
+       "datavalue": {
+        "value": "13588",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "87a82d2f1770a56b624b614b7373311bdc041459",
+       "datavalue": {
+        "value": "2532",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "fcfd5d13508151e4c72174bfedc9439430b3b409",
+       "datavalue": {
+        "value": "61374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "0d44ec7bd986eca872611486c3de74e3eb94a629",
+       "datavalue": {
+        "value": "11374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "7aa87705331ecda48b5c29d28e62b22c341d4511",
+       "datavalue": {
+        "value": "2000577",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "0e0321d663cea39cc73b4dd6d1a6944deac88f0e",
+       "datavalue": {
+        "value": "2658",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "900a3ff4c43e106ffcdfc2be4f4e963d981a7151",
+       "datavalue": {
+        "value": "7d40f368-7307-4818-84a7-2fbe888fb1a1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "cf06f8345a286fd000e779e3ac676df92e17455d",
+       "datavalue": {
+        "value": "137934",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "7103598066bfe23b127f11d1cffeefe1af3ee58e",
+       "datavalue": {
+        "value": "NHMSYS0020528231",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "1b3435f31626786eb0d5e79aa0d586d8399e2bf9",
+       "datavalue": {
+        "value": "animal/Neritidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "5958471ab571eade8ba29274ff23a420c9bbf6c0",
+       "datavalue": {
+        "value": "7207128",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "6a94f895ce7b0c6320f5e56fdf127776794a4449",
+       "datavalue": {
+        "value": "cb9d5cd4-a7e2-468d-88d0-b84bb6fd0632",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9aaaac68142a2ac82d3481c669e36e0ca093a945",
+       "datavalue": {
+        "value": "114371",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "ce2043fa77a63f15fc5acf9663b25f362e02e43c",
+       "datavalue": {
+        "value": "50760",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "cc62141979d6188cc2ebf6f08422aaf81cf8360e",
+       "datavalue": {
+        "value": "58328",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "68abcf50d83340f82bd40aa38a34d869d22b57c9",
+       "datavalue": {
+        "value": "2776591893",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "8d380b5e960e9b727ab95f06de5184fdfa704b50",
+       "datavalue": {
+        "value": "464",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2a838562e6681c4d71cf076f07c470ef0b583f43",
+       "datavalue": {
+        "value": "120948",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "2b80dbd0cda3345c926dc26e8a85169c697eb604",
+       "datavalue": {
+        "value": "Neritidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "d555780f56bb12ed73932b999f7a6bbe653c5cd8",
+       "datavalue": {
+        "value": "7NK24",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "0b04a3ad83c73997b0b22fe68d8618e1e44c871f",
+       "datavalue": {
+        "value": "C1017009",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "c716d1eb4da0a8f57b57aafaa270101be85c6a83",
+       "datavalue": {
+        "value": "829980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "b1911310194bd029f65f5c141647005903a4f913",
+       "datavalue": {
+        "value": "5921",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "eeeef710135e2c6848ef9d4d53b66219859d5a0c",
+       "datavalue": {
+        "value": "i45563",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "d0936ca2b733eb4b348498199a51c02298834fff",
+       "datavalue": {
+        "value": "concept/8a82015c-6765-4a26-9951-3c2e1a37577e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "46398e8fdc0943e21b3042212e99fe02e516c10f",
+       "datavalue": {
+        "value": "1124947817",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P646",
+     "P685",
+     "P850",
+     "P830",
+     "P842",
+     "P1895",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P1417",
+     "P4728",
+     "P4807",
+     "P5055",
+     "P3151",
+     "P7202",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P10585",
+     "P2892",
+     "P9157",
+     "P12596",
+     "P5063",
+     "P13591",
+     "P227"
+    ],
+    "id": "Q808$0E86DB17-0388-42B2-9607-4C0E6D227E12",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "df47111953c8ae1408fc25b19c25479a2e176642",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7019,
+       "id": "Q7019"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q808$80033088-FD14-485F-B4DA-8C046C4302C7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b8cc3f7e30673212c84af1cd980e8f5a5f5ce0a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7020,
+       "id": "Q7020"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q808$448C702F-2E14-42A8-BD8B-02B2A2860673",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9afb834a9cf6bed953eb2a6643894e49b12af108",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7020,
+       "id": "Q7020"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q808$BEBEF455-0A65-42A6-868A-4D85BE099334",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Neritus",
+   "badges": []
+  }
+ }
+}

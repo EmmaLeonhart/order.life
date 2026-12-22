@@ -1,0 +1,216 @@
+{
+ "pageid": 30444,
+ "ns": 860,
+ "title": "Item:Q1713",
+ "lastrevid": 281676,
+ "modified": "2026-12-15T13:22:28Z",
+ "type": "item",
+ "id": "Q1713",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ilyas"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "إلياس بن مضر"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Ilyàs ibn Múdar"
+  },
+  "ckb": {
+   "language": "ckb",
+   "value": "ئیلیاس کوڕی موزەر"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Ilyas"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ilyas"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "الیاس بن مضر"
+  },
+  "id": {
+   "language": "id",
+   "value": "Ilyas bin Mudhar"
+  },
+  "pnb": {
+   "language": "pnb",
+   "value": "الیاس بن مضر"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ильяс ибн Мудар"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "الیاس بن مضر"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Ilyos ibn Mudar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Adnan's line, in the Gaiad (chapter 191)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "95f066f9ce7847561fe8ff736d6bbb91cd33ec43",
+     "datavalue": {
+      "value": "5c8d508d-6d59-455c-b3d5-148cb19d393c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1713$4A4EE310-4A39-4D09-9B8A-725FD8478AB0",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1713$A9B0C76B-E262-4DAD-9ED1-C2D925006ABE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4ebda155e4e2a79f8606420a2f1f39100e3f0951",
+     "datavalue": {
+      "value": "Q12182485",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d667a2398763cda72208c0c6f79d5738922de989",
+       "datavalue": {
+        "value": "Ilyas",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1713$88FE955A-CE8E-4D76-A137-80EE1A03FF3D",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "88a93db793f4432d655ee5ede11427ed309c95f2",
+     "datavalue": {
+      "value": "Ibn_Mudar-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1713$0CEC83FA-49D3-4797-95D2-C4FB857C9ABE",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "de276dfdfea0fffac928a5d72dc6b2f4d0129aac",
+     "datavalue": {
+      "value": "/g/122x_zk9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1713$37EFF757-8FBA-461D-8822-0C4BA2B73083",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ilyas",
+   "badges": []
+  }
+ }
+}

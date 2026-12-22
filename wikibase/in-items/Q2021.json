@@ -1,0 +1,555 @@
+{
+ "pageid": 30752,
+ "ns": 860,
+ "title": "Item:Q2021",
+ "lastrevid": 281962,
+ "modified": "2026-12-15T13:44:31Z",
+ "type": "item",
+ "id": "Q2021",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Diego de Vargas"
+  },
+  "es": {
+   "language": "es",
+   "value": "Diego de Vargas Zapata y Luján Ponce de León y Contreras"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ディエゴ・デ・バルガス"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Диего де Варгас"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who returned in 1692, in the Gaiad (chapter 244)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f9a2760ff34e7f52ae254a11f909aa6911a47ada",
+     "datavalue": {
+      "value": "0a35e5a9-59a7-41b8-ae28-d115ea1b1e14",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$E9E4597A-DF9B-4E3E-BF1D-88F964742930",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2021$C60BE370-9CF8-4C6F-B1CE-954B0A682DB9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "440dfc9f80a9af01e27085fef99c1f14393c0168",
+     "datavalue": {
+      "value": "Q972422",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "51c00cdd472ee9fcd25341a70ad2ca15db478abe",
+       "datavalue": {
+        "value": "Diego de Vargas",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2021$9B7E12D8-F603-434C-B62E-762FB1BB72C0",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "5ff5851e17793169b9c85dd408176468da89082d",
+     "datavalue": {
+      "value": "29774690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$DF281823-67CE-46AE-8FE7-945D92F71108",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "035e684207da518ba00e168b730fa68fdf2918a9",
+     "datavalue": {
+      "value": "0000000083683206",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$3FD737DF-7BEA-4807-A8BF-06609180B20E",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "6c81ed5ae3ac6540dafb15c9c20618836b8bc853",
+     "datavalue": {
+      "value": "/m/0ktdxc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$90AE61BB-8B5B-485A-B507-6CB2D68D705C",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "6bd98de2d7a87893f3619df68933fc9a7953bc3f",
+     "datavalue": {
+      "value": "14565251g",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$F3465640-33E6-476D-81D7-FC1B98E58E2A",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "48cdec49ad5390be757d9fd83bb860874cee88e6",
+     "datavalue": {
+      "value": "074705636",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$1B427B52-B399-4A3F-B7E3-B087962CB274",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "6ad03a73d79501ddb935f52edbc019f44627994f",
+     "datavalue": {
+      "value": "234749",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$BE890547-0301-4F51-8517-ED5623F39573",
+    "rank": "normal"
+   }
+  ],
+  "P950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P950",
+     "hash": "f9b88ec5480eb4565c0a1ffa34594df2459736eb",
+     "datavalue": {
+      "value": "XX980596",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$63EC05EA-E108-4CE8-9332-4C1ED64E48E0",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "08b5d3d3f75b879ca406445e66c59c6d12826592",
+     "datavalue": {
+      "value": "OL31923A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$E1D8DA3B-95F2-4C89-BB6D-1892F44315BA",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "b65a6ee123cba5fc35ccdbf5f640691b1d9d57b7",
+     "datavalue": {
+      "value": "n88092651",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$8EF95B0C-0754-4D97-8461-9487C4738CCC",
+    "rank": "normal"
+   }
+  ],
+  "P3430": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3430",
+     "hash": "558b85970a98702de87e28cd2972600d42baca3a",
+     "datavalue": {
+      "value": "w6g450w3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$F6EF3DEE-16C7-429D-9DC0-5F5365D01EBD",
+    "rank": "normal"
+   }
+  ],
+  "P4823": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4823",
+     "hash": "ec0a6c7a0e6bca6dd4104aa52049f4f54ae630a3",
+     "datavalue": {
+      "value": "2001717",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$C0CF6AD9-8673-400A-B2A2-152747829589",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "2258f7bab89ac6b6f5d20c8dfa2dcaa04c669aef",
+     "datavalue": {
+      "value": "078787084",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$7B039B61-F073-4DC4-9BF9-BB227D69B344",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "43cbc24baa7b71960e869df3673a1851cc7d4394",
+     "datavalue": {
+      "value": {
+       "time": "+1643-11-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2021$E6BA9A04-65F1-4A61-9FE8-3C4E45DA5476",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b0c38f1bc9d56e20d1d36cd121c12e333411de84",
+     "datavalue": {
+      "value": {
+       "time": "+1704-04-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2021$269725B9-5DD9-41F4-85CD-35B6EBA80D44",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "ef687da1dd75c742e0e4a7f6d5805f65e6111f21",
+     "datavalue": {
+      "value": "104235829",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$7AC47AC2-F92B-4AAD-8BAF-E620EB6E67C7",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "4120e7202b4fac251ad31c122f72443d9f775159",
+     "datavalue": {
+      "value": "cnp01380406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$67F67A5C-F1DB-4AD6-8617-E1F6C62C424B",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "dd047414438e6d1ba2f792107710cb2a37b2f893",
+     "datavalue": {
+      "value": "De_Vargas-119",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$1E514213-0651-4E52-9DC8-A7BE2592AA98",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "738073ac39de6fcc672ae7471def9949e08ca5ea",
+     "datavalue": {
+      "value": "2387767",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$03062DF7-F290-4238-A5BD-C62F362F70FA",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "8fd3145d482f258c1bd3b3345070492b8bb0958b",
+     "datavalue": {
+      "value": "987007454736605171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$75DBE10C-08A1-4372-A539-2A8F61D94C24",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "e6650e8f264ea7b39838b0dd821fb36043be67aa",
+     "datavalue": {
+      "value": "E39PBJjHjcrxvvjkCFDYtghmBP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$9BBF526A-F4F0-4B90-939D-9727DE934EDF",
+    "rank": "normal"
+   }
+  ],
+  "P4459": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4459",
+     "hash": "05c1a08c817b9ca90b376b17b72b2982c0411e57",
+     "datavalue": {
+      "value": "4973/diego-de-vargas-zapata-y-lujan-ponce-de-leon",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$B12A36FF-70A6-4252-98E2-D17C90294D9A",
+    "rank": "normal"
+   }
+  ],
+  "P13371": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13371",
+     "hash": "137c8ef0d5b4e7655fffde49d8db93d6a5954eff",
+     "datavalue": {
+      "value": "biografias/45270",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$2D6AB230-CA0D-42F2-9BBB-222672A3C758",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "e7a1a9ce9c3e7e38c5f40eb9c89c93c2dd9a5f11",
+     "datavalue": {
+      "value": "person/a8bc534f-7dfa-44fe-a119-8dcd6ff97810",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2021$2FE2CC29-F67B-4967-BFC2-2BE04A2B52D9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Diego de Vargas",
+   "badges": []
+  }
+ }
+}

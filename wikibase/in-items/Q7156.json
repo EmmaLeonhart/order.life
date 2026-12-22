@@ -1,0 +1,117 @@
+{
+ "pageid": 39018,
+ "ns": 860,
+ "title": "Item:Q7156",
+ "lastrevid": 292834,
+ "modified": "2026-12-22T15:54:42Z",
+ "type": "item",
+ "id": "Q7156",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Architeutha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7156$48952583-C666-4CCE-BDA0-B675AB500882",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "524609c1ea716894645a7ddfe5d29feccc0a6b52",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1097,
+       "id": "Q1097"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7156$6ED44D86-0A62-4784-AA77-67B93F79CC67",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "20a57ef54fa677c2f55420710f9a90cf959238be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1097,
+       "id": "Q1097"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7156$D0F286E8-A822-4E10-9293-50CEE5BC3867",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4f62f335230d7079b42ca6648266d0eb3615e53b",
+     "datavalue": {
+      "value": "Q13537131",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "769a25541cc50d1feff635497091e19180e9a6f5",
+       "datavalue": {
+        "value": "giant squid",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7156$43BE5602-3FBA-458F-9566-1A7F8C3323AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

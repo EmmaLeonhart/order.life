@@ -1,0 +1,311 @@
+{
+ "pageid": 30748,
+ "ns": 860,
+ "title": "Item:Q2017",
+ "lastrevid": 281958,
+ "modified": "2026-12-15T13:44:13Z",
+ "type": "item",
+ "id": "Q2017",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wamsutta"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Wamsutta"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Wamsutta"
+  },
+  "de": {
+   "language": "de",
+   "value": "Wamsutta"
+  },
+  "es": {
+   "language": "es",
+   "value": "Wamsutta"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Wamsutta"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Wamsutta"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ワムスッタ"
+  },
+  "lv": {
+   "language": "lv",
+   "value": "Vamsuta"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Wamsutta"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Вамсутта"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Metacom's brother, in the Gaiad (chapter 243)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0fee5942c2da2176240d2d65728124da1208862d",
+     "datavalue": {
+      "value": "3b67c504-fd4f-4102-a860-d133ef8ef356",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2017$DFEDA6D6-B6A5-4953-B905-D78222E9790F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2017$CD3ED2ED-6366-4CA5-8AA9-B1259867A359",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5f46be009ed56deb0d647a9fba1046c37f96257f",
+     "datavalue": {
+      "value": "Q739904",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e006fdca766f2edb4af79e7cf0b68223955c07b3",
+       "datavalue": {
+        "value": "Wamsutta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2017$244A353C-6C8D-4A8D-92D5-E672D84CEAAB",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "116d47855561a3f8a5dd4ffbccbcf18f5fa4c712",
+     "datavalue": {
+      "value": "/m/06zs4h",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2017$C72CDBAE-0D96-4EC9-8F58-6ADB56333F9E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "855824a9513429222bce3ab1d54a0cae8b06e774",
+     "datavalue": {
+      "value": {
+       "time": "+1662-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2017$4C87038B-D665-489C-AE16-4B54A7933F98",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "081536d70009a06844e3ff99e82d2d809020103e",
+     "datavalue": {
+      "value": {
+       "time": "+1634-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2017$BA2B66F9-0708-4C7C-9908-0A855575F675",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "d6fdea4586ef974d86339f3a4bebd6e54a8cc9d1",
+     "datavalue": {
+      "value": "1153213729",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2017$F4E160EC-3A51-4872-975C-66517F772D28",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "6eb4f8a2c4a02082e6df1d2bae683e0ffa8e009c",
+     "datavalue": {
+      "value": "265151965355200470007",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2017$0776C8F7-866C-4625-814A-4D86FAA9DDA6",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "ffe8db77a24041048285ad310831e49a33761de8",
+     "datavalue": {
+      "value": "E39PBJj4vfwx9Pc37W7TmxBXVC",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2017$F4E2501D-D38D-4937-BA9E-1D47FCB78447",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "3f54b8722ebed33f6aa144df92e9b42a9f3fb9be",
+     "datavalue": {
+      "value": "cnp02207749",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2017$4B317446-235F-4CDC-8082-EC20A13CF6FE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Wamsutta",
+   "badges": []
+  }
+ }
+}

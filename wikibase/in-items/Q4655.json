@@ -1,0 +1,100 @@
+{
+ "pageid": 36444,
+ "ns": 860,
+ "title": "Item:Q4655",
+ "lastrevid": 288571,
+ "modified": "2026-12-15T19:16:02Z",
+ "type": "item",
+ "id": "Q4655",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 155: The Aryan Migration"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4655$530694C8-F6E1-4267-ACF3-E3540A313630",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "38cf0139400701fb3534beed7ebcde3832bc5eb9",
+     "datavalue": {
+      "value": "155",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4655$0100108C-1D8F-4D56-848E-EA9FD240F2AD",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3c4a0ce72a544cd9f17cef82e57175bfc1d399aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4654,
+       "id": "Q4654"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4655$AB697C24-EBFF-4169-A0A7-53EE9E656E74",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "10cc85552aa91e1ae308fbeed9ca27872b02aef0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4656,
+       "id": "Q4656"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4655$BE7A0937-A104-4FFE-95BB-F89284BCCA85",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

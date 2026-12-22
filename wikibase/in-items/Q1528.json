@@ -1,0 +1,380 @@
+{
+ "pageid": 30259,
+ "ns": 860,
+ "title": "Item:Q1528",
+ "lastrevid": 281501,
+ "modified": "2026-12-15T13:08:59Z",
+ "type": "item",
+ "id": "Q1528",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Antiochus"
+  },
+  "be": {
+   "language": "be",
+   "value": "Антыёх з Арэстыі"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Антиох (баща на Селевк I)"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Antíoc de Macedònia"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Antiochos"
+  },
+  "de": {
+   "language": "de",
+   "value": "Antiochos"
+  },
+  "el": {
+   "language": "el",
+   "value": "Αντίοχος (πατέρας Σέλευκου Α΄)"
+  },
+  "es": {
+   "language": "es",
+   "value": "Antíoco"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Antioko"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Antiochos"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Aintíochas"
+  },
+  "grc": {
+   "language": "grc",
+   "value": "Αντίοχος"
+  },
+  "he": {
+   "language": "he",
+   "value": "אנטיוכוס"
+  },
+  "it": {
+   "language": "it",
+   "value": "Antioco"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アンティオコス"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Antiochus"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Antiochus"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Antíoco (pai de Seleuco I Nicator)"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Антиох  из Орестии"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Antiochus"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Antiochus"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Антіох з Орестії"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "安條克 (塞琉古一世之父)"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "安條克 (塞琉古一世之父)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the Seleucid king Bindusara wrote to, in the Gaiad (chapter 175)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a7abab0d02db9ae60dd678e19c1e744a3c1f9571",
+     "datavalue": {
+      "value": "8920c789-1f28-49ab-9e35-8b0ac5d0f7db",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$6CA97627-02B5-4C9A-8D26-67AD2970BF3C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1528$FE3A3786-8621-4BDF-BEA1-00B14793EB60",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "69eca020efbf0c3c7b591db4e6af61797dfae163",
+     "datavalue": {
+      "value": "Q579596",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6f2c82bf34352ff9884ad7d95894974c7977630f",
+       "datavalue": {
+        "value": "Antiochus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1528$D9E9CA76-C007-447A-91E9-010BF114A11E",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "206d7a81837faef3349903a917b3146bfee8beb8",
+     "datavalue": {
+      "value": "/m/0479gz3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$82BFEAC0-3B5B-4887-976F-910525662075",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6a4227dbb7d7df880efc8af6c8c4a8c637cb799d",
+     "datavalue": {
+      "value": {
+       "time": "-0400-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1528$99855AA6-F0C5-4FEE-A4FF-169DEE6A609B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "566ce3437ee9808f9d4b56ea4d8cd746c1921151",
+     "datavalue": {
+      "value": {
+       "time": "-0400-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1528$F0080F32-9DE8-45B1-9D07-CA6C28108C49",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "a1118cf067eb899732fb2fd6e2c8ffaa24dfbc10",
+     "datavalue": {
+      "value": "I00738580",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$A822E50A-004F-4E33-B304-B85761A34C82",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "d57cfb8abf7c22ffa3dfae6558fd0eabde9d0dfc",
+     "datavalue": {
+      "value": "12274",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$3B5A04E8-8A75-436B-8F91-D24686BD70E5",
+    "rank": "normal"
+   }
+  ],
+  "P12402": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12402",
+     "hash": "4ca7b8ea4e7952b0257e73b063858a55b1be2a7a",
+     "datavalue": {
+      "value": "ANTO1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$1CF48063-CDFA-453F-BBB4-DDB0568AB67D",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "93982a66860e52abadbb171f80b2a4b774dcad37",
+     "datavalue": {
+      "value": "6000000006018596002",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$0F591440-58A0-4D68-986A-21362BD21D62",
+    "rank": "normal"
+   }
+  ],
+  "P11493": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11493",
+     "hash": "944b61702baf803ab366cbe63accd95a7922b382",
+     "datavalue": {
+      "value": "Q230863",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1528$1F8DDA24-ADC6-44A0-9C34-C83C28727AFF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Antiochus",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,701 @@
+{
+ "pageid": 29627,
+ "ns": 860,
+ "title": "Item:Q896",
+ "lastrevid": 293913,
+ "modified": "2026-12-22T17:42:48Z",
+ "type": "item",
+ "id": "Q896",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pholon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Knoxy and Xylon's son, who made the phloem; later called Cookson, in the Gaiad (chapter 53)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a74565676a20c0b0bc25f6cd5cc9e8831d30a884",
+     "datavalue": {
+      "value": "a354f0ac-1688-47e9-8cbb-92d25310f4dd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q896$B1E04424-ADFC-4F81-A47F-871658173D10",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bf34af8abbb45f38440c74bbda4ff563b8e611db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 894,
+       "id": "Q894"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q896$94C8AFCD-0C9E-42D0-B21C-EEDC08ED167C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "56065afb0d62b936c8ebfee961757180e0a82b17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 895,
+       "id": "Q895"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q896$E3714E88-B22E-411A-92C9-373CC847C3E1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q896$CC8DB154-0FAE-4877-A8F2-47E20E7815B0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "aea82e07923266e44389c842b226da2c028c2182",
+     "datavalue": {
+      "value": "Q185138",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "69c2438cee3d5ee5989e35cf356342f27790e6a4",
+       "datavalue": {
+        "value": "phloem",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "984fed2c3856e232172c3ad502746543162041a3",
+       "datavalue": {
+        "value": "34521",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "f3619fe886e74e767442becedd476c6deb786a2c",
+       "datavalue": {
+        "value": "00570884",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "9179181ce2487c2e989b6ac10ee8f853b3554d1b",
+       "datavalue": {
+        "value": "/m/0grjl",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "534aaea45ff29d37dc8fc6c9338a11712969b82d",
+       "datavalue": {
+        "value": "4174299-0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "9319165f9f88773f5752c8b8a09232148656c7cb",
+       "datavalue": {
+        "value": "Phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "be99021a14f897c96ae97275634889c59e91d2d7",
+       "datavalue": {
+        "value": "secondary-phloemsecondary",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "bcc5be844c595c43b05d6e68ec47c8a550b17ba8",
+       "datavalue": {
+        "value": "phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "35a1d38b60de07a80b604917b675d2ab4ed638d4",
+       "datavalue": {
+        "value": "science/phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "b3a20c51341a91291c9b359e25401c19222e1196",
+       "datavalue": {
+        "value": "D052585",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "29574173b89976029c71f718907c39a2073ecc07",
+       "datavalue": {
+        "value": "0109460",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "c13c710f47354501464abee8a11a8758a3f59eaf",
+       "datavalue": {
+        "value": "scot/8379",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6771": [
+      {
+       "snaktype": "value",
+       "property": "P6771",
+       "hash": "0267a24b29b5edbd6826f74e58dc368666666420",
+       "datavalue": {
+        "value": "293408",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "b1ab1c941c97634b20a34f065459a338f5aa52f0",
+       "datavalue": {
+        "value": "35496372",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "a4d57f8a85ee0db0779ea3a894664580c81e23ad",
+       "datavalue": {
+        "value": "PhloemNetwork",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "91c6f919a53012ce3521e3b904927d47f2a9e889",
+       "datavalue": {
+        "value": "sh85101014",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "d8a4989f074f4741a061da7593d3ef9011e90f7e",
+       "datavalue": {
+        "value": "12254759c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "e2742d4942d12d5fc3a17e8489095017af92d295",
+       "datavalue": {
+        "value": "57815",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "d82e423eb4fe02094d4fbfe13226126f81759495",
+       "datavalue": {
+        "value": "987007543507905171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "e054aa435ce84a319d3bd5e2ac4e419a0f1a16fb",
+       "datavalue": {
+        "value": "C35496372",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "bb140d2588660ae846443e715361488fcc3809d0",
+       "datavalue": {
+        "value": "phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "ed4afa4259910ed5fe1df4196f7596861a5ed6f1",
+       "datavalue": {
+        "value": "29401",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "eed6e2987cd3820c53d5ad94a7eb12843e74e982",
+       "datavalue": {
+        "value": "13119721-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "1bfe47de73ca9a5eddd13b62415d8bcebabc6726",
+       "datavalue": {
+        "value": "13590867-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "64c18df9b203942a9b487c7eff494238b3cfe59a",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "171de6072db429bb15aa5390c0dfc90177a8ae01",
+       "datavalue": {
+        "value": "immunology-and-microbiology/phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "1ccdad25d6f5266baaeaa93e338b7c8689ddf4e9",
+       "datavalue": {
+        "value": "earth-and-planetary-sciences/phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "e9c52c45146680a804ec4cbeaaa13b97114d981b",
+       "datavalue": {
+        "value": "medicine-and-dentistry/phloem",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c223cd4c39f9747435d6a245adeda3750af96497",
+       "datavalue": {
+        "value": "C1720878",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "88cbfcdb3cc598d196363bd0da35f10781650b29",
+       "datavalue": {
+        "value": "floema",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "c7b179bfe542bbc6600a8116c3455bf92696e787",
+       "datavalue": {
+        "value": "A18.450.250",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "ac50dcdcf75d5e773d9a2474e1226858264ff65e",
+       "datavalue": {
+        "value": "concept/e460e369-8a25-4517-9210-db6dee4a6fa2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "3d7aed3eb5062f192ff132be962832089dfe8b7f",
+       "datavalue": {
+        "value": "575.452",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "939cbb397a99f01b280b392847b90fbb47e78757",
+       "datavalue": {
+        "value": "201889",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8669": [
+      {
+       "snaktype": "value",
+       "property": "P8669",
+       "hash": "3d3c4a3840e81d7da0c2d06a949b53ff86709e38",
+       "datavalue": {
+        "value": "lyko",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P349",
+     "P646",
+     "P227",
+     "P3417",
+     "P3827",
+     "P1417",
+     "P486",
+     "P1296",
+     "P7033",
+     "P6771",
+     "P6366",
+     "P8408",
+     "P244",
+     "P268",
+     "P2004",
+     "P8189",
+     "P10283",
+     "P8313",
+     "P2347",
+     "P8814",
+     "P10376",
+     "P2892",
+     "P12385",
+     "P672",
+     "P13591",
+     "P1036",
+     "P13613",
+     "P8669"
+    ],
+    "id": "Q896$C2D3522B-B429-4AB3-A913-83574BBDA3F7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "51d8affa22ae1646f4de466e6a3f0515ebae2585",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7068,
+       "id": "Q7068"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q896$A7EC96C8-3BFF-4C7F-B01C-C8D236CFDB5E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d97e92ac8badc7e2115df51498431491258eb08f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7068,
+       "id": "Q7068"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q896$406F02E4-5D2B-48A0-B6A3-0313E486F80F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Pholon",
+   "badges": []
+  }
+ }
+}

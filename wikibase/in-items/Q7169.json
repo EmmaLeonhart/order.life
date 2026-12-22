@@ -1,0 +1,117 @@
+{
+ "pageid": 39031,
+ "ns": 860,
+ "title": "Item:Q7169",
+ "lastrevid": 292847,
+ "modified": "2026-12-22T15:56:01Z",
+ "type": "item",
+ "id": "Q7169",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ichthya"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$3F59E5C6-6A93-445D-8555-605B256DBD7B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "15af55236fa8a7ba050aef8fd0ecabee957599ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1111,
+       "id": "Q1111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$91028E81-7BC0-439F-844A-6F56D98D6649",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "addff34fabda3ba000b8bffe3287c8a1a58a064a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1111,
+       "id": "Q1111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$4EFF1C25-3B70-40F9-8EF4-91F862ED2601",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e32fb8426e870be9b50e54f55242099ee23d8713",
+     "datavalue": {
+      "value": "Q131475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "caeb2fcc44562713fff597d7dbeec488a50ffb42",
+       "datavalue": {
+        "value": "Ichthyostega",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7169$6AA932FE-D60E-4A5E-ABD3-C27ED3FB0AA6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

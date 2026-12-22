@@ -1,0 +1,104 @@
+{
+ "pageid": 31402,
+ "ns": 860,
+ "title": "Item:Q2671",
+ "lastrevid": 274448,
+ "modified": "2026-12-14T09:23:48Z",
+ "type": "item",
+ "id": "Q2671",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nathan Cirillo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the guard shot at Ottawa, in the Gaiad (chapter 350)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e63b32f170846334049d712c26b519b3bb8b7c02",
+     "datavalue": {
+      "value": "441fb817-4c24-4baf-b08f-c731b9a6f56b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2671$F19598C1-B90A-420F-A157-F671A90C6EFD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2671$430E7D7A-C151-4CC4-8238-DF8261AACF73",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nathan Cirillo",
+   "badges": []
+  }
+ }
+}

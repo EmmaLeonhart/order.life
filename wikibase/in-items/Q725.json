@@ -1,0 +1,378 @@
+{
+ "pageid": 29456,
+ "ns": 860,
+ "title": "Item:Q725",
+ "lastrevid": 293495,
+ "modified": "2026-12-22T17:00:52Z",
+ "type": "item",
+ "id": "Q725",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odontos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 36)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8cbd4020ed63dbf78b37ce53218df766d82d943c",
+     "datavalue": {
+      "value": "5a629bc2-50c5-4dc4-a74d-8d75dad6259f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q725$0CB176F7-4858-43D8-8023-BCBD6A9A2083",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9207863cfc92ffb9243983eac72d15c6fe904ccb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 724,
+       "id": "Q724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q725$20217370-D0B7-465A-9E64-D622DF9DBBD5",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q725$F74D3E96-8AC8-4AE9-A716-45DDDDF16C0D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "14d46611d256b716fccdd381feadb2b129a22a44",
+     "datavalue": {
+      "value": "Q7078006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "64f7f77429ecc54702dd5ea8b2ae313d749dd88a",
+       "datavalue": {
+        "value": "Odontopleurida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "47d51f40cf4e51a369c44afccd594b6453441c79",
+       "datavalue": {
+        "value": "4319527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "54f82ab2953e6ad5fe7056e7e3025cc079dcd2cf",
+       "datavalue": {
+        "value": "19772",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "14d7b9f03cc1de4aad404b0775e1ba34390a64df",
+       "datavalue": {
+        "value": "11706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "5f35576176e130f69970d08ee0c3f9cdc41e3ec9",
+       "datavalue": {
+        "value": "2781187686",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "dfc3d6f20619991e91bb0e441adba3666e4be1f4",
+       "datavalue": {
+        "value": "/m/05f5k7_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "538c756bd64ab20b15e4878922f2da423e13dd06",
+       "datavalue": {
+        "value": "9281515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "e1b7bbda586d1a875642d4939f12b764d3c3e958",
+       "datavalue": {
+        "value": "Odontopleurida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "9382cd102c9dac884a02c17d77ffaef4e58d6046",
+       "datavalue": {
+        "value": "3P8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "675d59d53de9bc0c9f00b73f8096a6f501693c30",
+       "datavalue": {
+        "value": "5302068",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "e89e77643c84cb3ade2d05fd09876e5eb3a42120",
+       "datavalue": {
+        "value": "concept/e1664d71-2f45-470a-bdad-59c276dc1afd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P842",
+     "P5055",
+     "P6366",
+     "P646",
+     "P846",
+     "P4342",
+     "P10585",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q725$8987D806-3C02-416B-B939-66FF2E2D3220",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "df8ccdd6beeb01bb92ccd7a8855244661b714860",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6965,
+       "id": "Q6965"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q725$3FF3738A-2D73-4592-9221-53BAC9D42873",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "97cf6656900f1200d6d0f83e8e6df190919fa699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6966,
+       "id": "Q6966"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q725$77F8EF77-F7FD-4E74-9DCF-CA1D535B631F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2ede082fea33c51a9ba8363fe80cf16fa5e82805",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6966,
+       "id": "Q6966"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q725$44B21B1E-139E-46A5-B9BC-40BACACF05B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Odontos",
+   "badges": []
+  }
+ }
+}

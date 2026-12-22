@@ -1,0 +1,299 @@
+{
+ "pageid": 30947,
+ "ns": 860,
+ "title": "Item:Q2216",
+ "lastrevid": 291801,
+ "modified": "2026-12-22T08:42:48Z",
+ "type": "item",
+ "id": "Q2216",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nils"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Nils, pare de Henrik Nilsson"
+  },
+  "da": {
+   "language": "da",
+   "value": "Nils, far til Henrik Nilsson"
+  },
+  "de": {
+   "language": "de",
+   "value": "Nils, Vater von Henrik Nilsson"
+  },
+  "es": {
+   "language": "es",
+   "value": "Nils, padre de Henrik Nilsson"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Nils, père de Henrik Nilsson"
+  },
+  "it": {
+   "language": "it",
+   "value": "Nils, padre di Henrik Nilsson"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ニルス"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "닐스"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Nils, far til Henrik Nilsson"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Nils, vader van Henrik Nilsson"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Nils, pai de Henrik Nilsson"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Nils, far till Henrik Nilsson"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "尼尔斯"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Nils Ingemarsson, Linnaeus' father, in the Gaiad (chapter 282)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c55375b06db68e16255465845488bd097ef3bdba",
+     "datavalue": {
+      "value": "5790a447-47c4-4938-98c9-2fb7776fc4d8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$4EE76E12-D1D7-4352-AD47-BBB9DE1B3C04",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3e2b962a12385264ad048991bc9f86c596d450aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2217,
+       "id": "Q2217"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2216$0EAFF7D0-BDAC-496D-A6A6-74C21A0DF26F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2dff480ab2112df954152b06bd8fad59f8994cc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2215,
+       "id": "Q2215"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2216$2A67DCF2-80D2-486F-817A-C82FCC2554CB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2216$3B487BAA-2A11-4E0A-941E-7DF1F330AC54",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a6736ba29b7bae76f0dc2101ba0e47f8ac2afd3f",
+     "datavalue": {
+      "value": "Q141562802",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e227a41fd1d7d2dc996bb27316893d3b82f77152",
+       "datavalue": {
+        "value": "Nils",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2216$D6442D92-E883-4C1D-B701-353419E57B19",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "53411a75a3fde9a66045d6a3315075bf0d4e655e",
+     "datavalue": {
+      "value": "6000000016956755092",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2216$02322BFC-0BAE-4220-810D-1AAD98CF6FB3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9cf6336399e4d16a4e2840dc40b019220fe3d710",
+     "datavalue": {
+      "value": {
+       "time": "+1535-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2216$511E2BF4-19E4-4B07-B666-CFA52AAA6B13",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nils",
+   "badges": []
+  }
+ }
+}

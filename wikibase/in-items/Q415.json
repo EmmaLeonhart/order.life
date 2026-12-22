@@ -1,0 +1,242 @@
+{
+ "pageid": 14516,
+ "ns": 860,
+ "title": "Item:Q415",
+ "lastrevid": 291029,
+ "modified": "2026-12-22T06:13:08Z",
+ "type": "item",
+ "id": "Q415",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nematus the Second"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Nematus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7e13d6f2ed4369e9ceaead587a41117c50f22688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 404,
+       "id": "Q404"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q415$7BE87415-A94E-4842-B5B0-151436FBB597",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "595d7611722c26a1df80983aa25ee7cee1a83752",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 414,
+       "id": "Q414"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q415$0A7CA876-7FD8-4F9A-85B0-72C0E5A5B2EA",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "64e75f933d5a1f0a3e908def0778e7ae817da39a",
+     "datavalue": {
+      "value": "92811994-926f-4aee-a42c-470dc10e4005",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q415$947C0B9A-CBEB-40C6-B29E-E9024DCD3B22",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "3431e56bd7e8fb6efffdb29272bd1c54fc8dea31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 404,
+       "id": "Q404"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q415$7FA71049-AE7E-4F28-A224-ED620A2D8155",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q415$315C6D67-9894-4C48-AEFD-CF08F28F7F75",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9c370d5baf419ac5ed80f366b3453b78382becb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 414,
+       "id": "Q414"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q415$9A03D656-A1FE-408D-8B4D-DBB350909CA9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3279026ae2f3fbca42ed071bcbca66e61a20d15c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6766,
+       "id": "Q6766"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q415$B3478DC4-6D7F-4E82-BD50-47AD49789F10",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "800044dea19395dadcbe1514bd5db7e4b0d05ac8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2941,
+       "id": "Q2941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q415$100AAFAF-888E-4FD8-9BD1-B25B50241D45",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nematus the Second",
+   "badges": []
+  }
+ }
+}

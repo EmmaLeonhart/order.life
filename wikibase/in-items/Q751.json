@@ -1,0 +1,388 @@
+{
+ "pageid": 29482,
+ "ns": 860,
+ "title": "Item:Q751",
+ "lastrevid": 293563,
+ "modified": "2026-12-22T17:07:43Z",
+ "type": "item",
+ "id": "Q751",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Riftia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "659f9bceb42a74f60b8376cfdac4e48ffa13e907",
+     "datavalue": {
+      "value": "9e02a980-b803-491c-b881-5a4511692c9a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q751$C710D0D4-21FE-415E-83EB-8B34A49527CB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q751$673CC9B5-E631-431C-B3ED-1ECE10126021",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2bb4a03edfec5701c0408c35c371c1c0603b7097",
+     "datavalue": {
+      "value": "Q133020",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ad9aded215ca846f7fb46992a37d451e34292fd9",
+       "datavalue": {
+        "value": "Giant tube worm",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "81bf08b8440750648e3ecd338fea47c8f7f2034c",
+       "datavalue": {
+        "value": "6426",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "ff7d7270d81cb4df038bff0b25684f582b44d973",
+       "datavalue": {
+        "value": "563979",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6294ab9efe3d925a9d33589369466b4ed68873f6",
+       "datavalue": {
+        "value": "/m/02p289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "0f525f27c0456a7d90a3a29e3eb7f2e4ed4d76ba",
+       "datavalue": {
+        "value": "266010",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "43d8b0cf61d884231469ff0afec97dcac05c414f",
+       "datavalue": {
+        "value": "393274",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "9e1c3e8c363a2ce589d2386544aadabdebf25e73",
+       "datavalue": {
+        "value": "2329590",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "053568e62536eadf79b97b4eef08c46e7f4ac4a6",
+       "datavalue": {
+        "value": "Riftia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "7b9e1364f976aa88c7c9533e2f5b865a668a8764",
+       "datavalue": {
+        "value": "11680920",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "9543966aa52d61180d45ba5ef99715c6ed79a39d",
+       "datavalue": {
+        "value": "58405",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6018": [
+      {
+       "snaktype": "value",
+       "property": "P6018",
+       "hash": "a2f25edc101793d774e1f6ba3c5553105cf12c35",
+       "datavalue": {
+        "value": "41731",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "03135e15a16222371592a1ebce79897fd5647279",
+       "datavalue": {
+        "value": "2776451211",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "67fb2ccc95e8f1d9177a1de531a69c4a11f03b7e",
+       "datavalue": {
+        "value": "181204",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "9137abcedf921b2723aa6434fb02162afd5492b5",
+       "datavalue": {
+        "value": "7992B",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "8dc852e065a23e9b32a9ed51c2871674bba5bf1c",
+       "datavalue": {
+        "value": "C0998045",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6754": [
+      {
+       "snaktype": "value",
+       "property": "P6754",
+       "hash": "d23ae65cafe893e4fd284ff91bb154b8152fe416",
+       "datavalue": {
+        "value": "266010",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14166": [
+      {
+       "snaktype": "value",
+       "property": "P14166",
+       "hash": "eeaee85927907e0365ea01dc0229a4e30d645f53",
+       "datavalue": {
+        "value": "9000140",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P830",
+     "P846",
+     "P4024",
+     "P5055",
+     "P3151",
+     "P6018",
+     "P6366",
+     "P3606",
+     "P10585",
+     "P2892",
+     "P6754",
+     "P14166"
+    ],
+    "id": "Q751$E99B4054-B53D-44A2-8961-2431C0EE53A0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4bfc502b3ed9ea8f70bd75656eb46725cbba8860",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6982,
+       "id": "Q6982"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q751$0D79A194-DBD7-41BB-AF11-86F3117E4541",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "005146ca52a93eaad00d066c7ba70debc19371c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6982,
+       "id": "Q6982"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q751$2D9B8625-5E65-4F6C-8093-B5B02E8AAC70",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Riftia",
+   "badges": []
+  }
+ }
+}

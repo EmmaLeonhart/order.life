@@ -1,0 +1,297 @@
+{
+ "pageid": 29800,
+ "ns": 860,
+ "title": "Item:Q1069",
+ "lastrevid": 294193,
+ "modified": "2026-12-22T18:11:06Z",
+ "type": "item",
+ "id": "Q1069",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hylonomus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who laid his eggs in the hollow log, in the Gaiad (chapter 64)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "45409a3cb713d74707ea87cba68dee1198856317",
+     "datavalue": {
+      "value": "739e375e-76f6-4cfd-a8a0-375958246491",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1069$2A4874F9-6144-4AC6-94E5-2065015A08AA",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1069$7B857C7D-FC8F-4513-893B-EB1E4B21BBD4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "db13d71baada5b064e80b2d616b40f0cbd0e72be",
+     "datavalue": {
+      "value": "Q132458",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "08ae83a5b92e11ca7bbb633e589d6ddc22c890e1",
+       "datavalue": {
+        "value": "Hylonomus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "8836806b7a5166784d37f59a5f458da042ee3ddb",
+       "datavalue": {
+        "value": "/m/07xq1d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "cd453efd13f2d8b78ff6af85b143c87ab707ca00",
+       "datavalue": {
+        "value": "37492",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "409dfc840c51b0513d4acf676ef62ee3cc8b523b",
+       "datavalue": {
+        "value": "topic/Hylonomus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "bca0db127502a46664b1234d4ddcab59b7ca7eb0",
+       "datavalue": {
+        "value": "1094819",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "b2c17fce955e89a23132831661ca4543e48fbd95",
+       "datavalue": {
+        "value": "2780453423",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "3b04368d1aa8d9ed5bb75c20522e0db621a8bbd7",
+       "datavalue": {
+        "value": "52572053",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c0c652581304fa4fd89cf18fe52debf83a608d95",
+       "datavalue": {
+        "value": "3239042",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "58cdd273f50d38afd0faa2433b049b2f5aaa78ca",
+       "datavalue": {
+        "value": "concept/600a0eba-422e-4dcd-a011-dbbaf86852e6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "72991fcf3c2b64cbb15819329360adc001c2e845",
+       "datavalue": {
+        "value": "PYTSM",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P1417",
+     "P815",
+     "P6366",
+     "P830",
+     "P846",
+     "P13591",
+     "P10585"
+    ],
+    "id": "Q1069$CC14D6C2-25AA-42E4-94D7-5DF0F61C58E8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "213d31abbf905b41a4244f0390603a49ddcf5c9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7134,
+       "id": "Q7134"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1069$2884A1C9-701A-4570-9EEE-8DEC2AE915EB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3f00b5086fec34fe1182236880d815979c7d4567",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7134,
+       "id": "Q7134"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1069$E813E0D2-13A5-4CA4-AE6D-C30D3CF00222",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hylonomus",
+   "badges": []
+  }
+ }
+}

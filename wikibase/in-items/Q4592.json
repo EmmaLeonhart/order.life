@@ -1,0 +1,100 @@
+{
+ "pageid": 36381,
+ "ns": 860,
+ "title": "Item:Q4592",
+ "lastrevid": 288508,
+ "modified": "2026-12-15T19:11:25Z",
+ "type": "item",
+ "id": "Q4592",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 92: The Cynodont's Vigil"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4592$6A1886C0-9C18-4A8C-A6D3-49FD7BAD9F36",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "5239e11def9de4ff403671ef1ea73747b9fe96ac",
+     "datavalue": {
+      "value": "92",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4592$01EC4B4D-E683-444E-BB94-C47C8F83BABA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "25c540dfdda113264929c10a3581b0d2cb74fc2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4591,
+       "id": "Q4591"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4592$B680137A-3D53-42CA-8020-DC67D9DA44A2",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3d894fe49233a967a77b2246e35619d705a31939",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4593,
+       "id": "Q4593"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4592$02CC0C7A-396D-4A4D-AC28-0CC1437516ED",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

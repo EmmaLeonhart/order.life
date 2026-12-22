@@ -1,0 +1,735 @@
+{
+ "pageid": 29874,
+ "ns": 860,
+ "title": "Item:Q1143",
+ "lastrevid": 294433,
+ "modified": "2026-12-22T18:35:20Z",
+ "type": "item",
+ "id": "Q1143",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tyrannos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of the tyrant lizards, in the Gaiad (chapter 105)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1dd23177aca51e0603c46b4829714d95f05757a3",
+     "datavalue": {
+      "value": "7e5a6036-db1c-4225-8409-63dc2302a1a0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1143$37F2877E-FEB4-41EF-97C1-E5134637C02F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1143$AC6963F5-ADEF-4620-82B5-F9D9E50EE179",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cac2203fe751a64fe195a84de0426d6e82d7a47d",
+     "datavalue": {
+      "value": "Q14332",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a66935f88ea828b875a6ab7c567411b4ce10161e",
+       "datavalue": {
+        "value": "Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "b69e6f37e0e7ec8d8356c1004192a6e06c611554",
+       "datavalue": {
+        "value": "436494",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b53915d90f407e12018c7839715ef74116dafaff",
+       "datavalue": {
+        "value": "4433634",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e9ca2f348d8e7abb66b80c9b5c0901e1311dcd5a",
+       "datavalue": {
+        "value": "/m/07hjh",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "572f4453d7c43fd4a2e8c47b29cac9cbdca6a4c2",
+       "datavalue": {
+        "value": "38613",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "4db4a49318813c01958ad51e1284018b830333cf",
+       "datavalue": {
+        "value": "4822631",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "3327bd58e5e01007b730ed65294c298708f04589",
+       "datavalue": {
+        "value": "Tyrannosaurus-rex",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "80592efa179a9644930c61ab757b1fbfde53251b",
+       "datavalue": {
+        "value": "001210415",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d24dc1f37761dfbc86534941af84a483cfd121f4",
+       "datavalue": {
+        "value": "animal/Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "16b9b7b16fe2129b8c938d6d85679cb8b44a744f",
+       "datavalue": {
+        "value": "4192847",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "0ad4fa18e3240bc67d1a499e4e9642e0cb420947",
+       "datavalue": {
+        "value": "tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "84e9b2b9b90eecc51d61868b68834eea0b5bddad",
+       "datavalue": {
+        "value": "sh2002008936",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "f9c0a6ac408f21e7f80b0c6b901c80027b4a3e58",
+       "datavalue": {
+        "value": "4311309-6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "1e1bc9bd4182f88333247f6cf38d09546246ee9a",
+       "datavalue": {
+        "value": "339942",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "a070a4e115d8b65b915c629dcf92458bc02ce71c",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Tyrannosaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "e1b347c767661008dd2c6119a363ad001d89fa71",
+       "datavalue": {
+        "value": "Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "a49a4e818a3facd935e815a58653fa8d1a2a2d67",
+       "datavalue": {
+        "value": "0146506",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "38ccd8e968cb3c962a15706f5fae8ebd7e038d46",
+       "datavalue": {
+        "value": "03FC8783-FFFA-FFA6-FF42-7AC5E3DA0BDC",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "a87f06758a0c0dd0085676cf556b7649698ce3ba",
+       "datavalue": {
+        "value": "03E78790-FFD4-FF8C-10B1-FECCFC3DFE60",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "399c28605d01c84e8ce3617b72a4e66cf66b0c2f",
+       "datavalue": {
+        "value": "9C2F87CB-D538-FFCB-1DC6-FD00F5DAF90A",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "6971f46079d194e6442e79419d87fbc32e82da17",
+       "datavalue": {
+        "value": "90598799-FF0F-FFA1-FE9E-A56456D3F8A5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "f6a270d05a741fe9f6c58f30d0b1a7d2375aec19",
+       "datavalue": {
+        "value": "03EF8836-3631-FFE2-FE22-9BB6557AFD09",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "9439bae23ca775dff53a37cc179cf16712587517",
+       "datavalue": {
+        "value": "03E3C818-5449-532F-FF6C-C96E354EFADF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "b98959cbe528e9ab143d923dd2f4103ee2a9b7da",
+       "datavalue": {
+        "value": "03EB9567-FFF3-5F23-FCB9-7EB0D1AAF6CE",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "5504728e876e2db3679c015cc248f82ef1cb1030",
+       "datavalue": {
+        "value": "C3598789-457E-FFFE-3E0B-3D220A6B4F46",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "de6cb1a60ea25ebc2b50225e8f96e39a75570460",
+       "datavalue": {
+        "value": "03B9306B-F077-ED06-A1F5-34A34459E577",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "9fa8ab2712c05543c9b37442dd041170cbde7eaa",
+       "datavalue": {
+        "value": "03B9306B-F075-ED04-A1C7-34AF456BE7DF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "b2b780b68bfb668d8d2e964820746172d3023c11",
+       "datavalue": {
+        "value": "0F0287A7-FFAA-FFD8-7323-FDA7F9F4FC1B",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "370b8f20b9df9258a10c4bfa9b7da91c44ff8fdb",
+       "datavalue": {
+        "value": "Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "c38dcf6da63d856428a6b20794619fc214ff32a4",
+       "datavalue": {
+        "value": "987007558898505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10242": [
+      {
+       "snaktype": "value",
+       "property": "P10242",
+       "hash": "0ffe1d6dec8fccd7192a1976171c6ae41ea54057",
+       "datavalue": {
+        "value": "05639/eu_t_1097/t1097",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "72d91f4028de6c5ccc421e05e340a4c35aef6fda",
+       "datavalue": {
+        "value": "125792",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "9b5ae1d86598e35fb7f272fd6a620bb27dfadf0b",
+       "datavalue": {
+        "value": "01716405-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "1901369c1f028fbf1219a95821498614535739ca",
+       "datavalue": {
+        "value": "1206683",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "e58e2f81532ff406dbc0a662fdf1883eec2dd746",
+       "datavalue": {
+        "value": "50841",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "a4a96ee10b8277c5ddc5849246836966cc7769f9",
+       "datavalue": {
+        "value": "Tyrannosaurus-MN9Z8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1617": [
+      {
+       "snaktype": "value",
+       "property": "P1617",
+       "hash": "42943c1a4588553db9112f1daa615f421c79b921",
+       "datavalue": {
+        "value": "91431285-43ad-4e2e-a068-326131cc3be2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "b8ee1422ac2c85c27fee9092f4cab5910e90c3c4",
+       "datavalue": {
+        "value": "C1910436",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "af6b3a38a95fdafb077fe95b400bfdf2ad080fe1",
+       "datavalue": {
+        "value": "tiranosaure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "96b400fb5e288ed30d8bcf7763fa452e9d26a59c",
+       "datavalue": {
+        "value": "prehistoric-wiki:Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "1ea376617a49b14800dc106ce4367eeca20c7595",
+       "datavalue": {
+        "value": "38613",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "243c8ae56e5b2fa5bfbdc215b0bb7fe141347c08",
+       "datavalue": {
+        "value": "664348",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12721": [
+      {
+       "snaktype": "value",
+       "property": "P12721",
+       "hash": "446971baba9f28a7ee844d9a46be84b0b4fd2d78",
+       "datavalue": {
+        "value": "Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "ee65aaaf0ceedcdc6af416a859448bcf785c0eec",
+       "datavalue": {
+        "value": "FBBAFFFB-40AB-4429-AD28-C9DCC0FE6BEC",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "e458adf1f63e42d51fe56734cf87088c4f980c26",
+       "datavalue": {
+        "value": "concept/86c670c0-4827-456c-9e5e-3d9319de72f9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "8579d462e79c3e5b2384ed9a1d4dffad56aabf36",
+       "datavalue": {
+        "value": "192507",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P830",
+     "P646",
+     "P842",
+     "P846",
+     "P3417",
+     "P349",
+     "P1417",
+     "P2924",
+     "P3219",
+     "P244",
+     "P227",
+     "P3151",
+     "P4839",
+     "P6573",
+     "P1296",
+     "P1992",
+     "P4342",
+     "P8189",
+     "P10242",
+     "P838",
+     "P8814",
+     "P5055",
+     "P7066",
+     "P7502",
+     "P1617",
+     "P2892",
+     "P12385",
+     "P6262",
+     "P10907",
+     "P9157",
+     "P12721",
+     "P1746",
+     "P13591",
+     "P13613"
+    ],
+    "id": "Q1143$14941859-FCA0-4D2A-BFEC-8D820CC9E085",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4b45b7103bd465f0fee5a0931fc0d7d5e0452549",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7200,
+       "id": "Q7200"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1143$5B4DA798-AD16-4898-81B4-AEFDB983C827",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4bba1057d848fdae084c2b75670e8cc92ef95911",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7200,
+       "id": "Q7200"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1143$A7B741B5-2854-448D-A932-8629FEFA77A2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tyrannos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 29831,
+ "ns": 860,
+ "title": "Item:Q1100",
+ "lastrevid": 293252,
+ "modified": "2026-12-22T16:36:40Z",
+ "type": "item",
+ "id": "Q1100",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isops"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Malacus' son, the pill bug who walked onto land, in the Gaiad (chapter 71)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "fcbd3de527b563e7859fc0376195cd321ac69456",
+     "datavalue": {
+      "value": "bbf4ec7e-796f-4215-80b9-53c573e37b6b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1100$8C370676-2F2A-40E7-B91D-2E46812B5AA9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e91b060b36c04cc5d4e1e5f7ea89ef994d50f318",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 584,
+       "id": "Q584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1100$0141282C-AC43-4F46-89C4-281EA7CB2222",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "fd1ddba416246ad9890814630d4b970785ecd51f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 584,
+       "id": "Q584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1100$ACD8BD8F-3F81-4CDD-9833-47CE828899B7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1100$AEBE0F5D-32E8-4E30-A7D8-8AC815465213",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1100$5747D3BC-2B56-42B7-8DE4-42811B7F7F1E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5c9490d4e07fe9e55625492f7fe9b21ab6061fa1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6903,
+       "id": "Q6903"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1100$7AD5375B-712D-46CA-8C44-01F3FB4A94A7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Isops",
+   "badges": []
+  }
+ }
+}

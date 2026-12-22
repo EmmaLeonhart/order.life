@@ -1,0 +1,151 @@
+{
+ "pageid": 29562,
+ "ns": 860,
+ "title": "Item:Q831",
+ "lastrevid": 280955,
+ "modified": "2026-12-15T12:27:50Z",
+ "type": "item",
+ "id": "Q831",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Baskette"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Britta's line, mother of the basket stars, in the Gaiad (chapter 45)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "68d3f26a02ef66c9250e0ac8a76ca3cb531fcbd0",
+     "datavalue": {
+      "value": "07416d53-6730-41fa-9969-e9fb7766c837",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q831$3CB9D791-77CA-428B-AE46-A137450A0C56",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q831$98107067-E71E-4F0A-8CCB-E35AB2C6600E",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "421014bc0e3b2793079f47e5e4858f0d8dd6ffab",
+     "datavalue": {
+      "value": "Q100942098",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "709cea0e633dee96c4fed20c96cd253551ffa20a",
+       "datavalue": {
+        "value": "Baskette",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P3696": [
+      {
+       "snaktype": "value",
+       "property": "P3696",
+       "hash": "327ae45a0a50e9027131ed6d0e595fac637cd706",
+       "datavalue": {
+        "value": "thomas-vincent-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P3696"
+    ],
+    "id": "Q831$30C7B423-0281-45FC-A029-ED40D37F13DE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Baskette",
+   "badges": []
+  }
+ }
+}

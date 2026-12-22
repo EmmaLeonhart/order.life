@@ -1,0 +1,100 @@
+{
+ "pageid": 36292,
+ "ns": 860,
+ "title": "Item:Q4503",
+ "lastrevid": 288419,
+ "modified": "2026-12-15T19:04:41Z",
+ "type": "item",
+ "id": "Q4503",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 3: Andromeda's Answer"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4503$99082C8D-2B0A-4E05-A9ED-1A0D5ECA540E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0e979f28bf306fefdcd352b4eb8dee5da2153a6d",
+     "datavalue": {
+      "value": "3",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4503$25F27797-26EB-4B47-B947-703E58B7C529",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "57dbe0dc1ebfee8168fd773d5d213dc7e4426b65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4502,
+       "id": "Q4502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4503$9674BC2E-6990-420B-A2F7-4D2A41A4830A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "493d86bc8ca3355428eb284dd63ad09a75ab72a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4504,
+       "id": "Q4504"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4503$89E5B3DC-317D-416B-A595-22F998FEED14",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

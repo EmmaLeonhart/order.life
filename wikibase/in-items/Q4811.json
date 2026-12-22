@@ -1,0 +1,100 @@
+{
+ "pageid": 36600,
+ "ns": 860,
+ "title": "Item:Q4811",
+ "lastrevid": 288727,
+ "modified": "2026-12-15T19:27:31Z",
+ "type": "item",
+ "id": "Q4811",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 311: The Appointed Hour"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4811$88A8A466-A72A-4B4D-9F99-2FC39A99BAD4",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "9273fd77bc34a293999c3856ba0f7480e94801e0",
+     "datavalue": {
+      "value": "311",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4811$B2813AD7-D5A5-4667-903E-3CAB443CE39C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3f98ce4b8312269535a338b9e083be327aeb48a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4810,
+       "id": "Q4810"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4811$8AB310A1-8AB3-4249-B68E-C11F82F1B26F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "79292b13ffc764136d6bf742b3c36bfd68d734ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4812,
+       "id": "Q4812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4811$9A23D9BE-52BD-4B50-AE74-ACE559518447",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

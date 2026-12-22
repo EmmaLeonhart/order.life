@@ -1,0 +1,230 @@
+{
+ "pageid": 30851,
+ "ns": 860,
+ "title": "Item:Q2120",
+ "lastrevid": 282060,
+ "modified": "2026-12-15T13:51:52Z",
+ "type": "item",
+ "id": "Q2120",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Per Olofsson"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Per Olofsson"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Per Olofsson"
+  },
+  "es": {
+   "language": "es",
+   "value": "Per Olofsson"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Per Olofsson"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Per Olofsson"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Per Olofsson"
+  },
+  "it": {
+   "language": "it",
+   "value": "Per Olofsson"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Pehr Olofsson i Dillne"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Per Olofsson"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Per Olofsson"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Per Olofsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "born 4 April 1696, in the Gaiad (chapter 259)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "08e3956831bd5e33c22be45a8beb2e1c42d88e51",
+     "datavalue": {
+      "value": "74ca360c-f878-465e-90f0-8ba65d0efbf7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2120$D0D6BCC0-0AF8-4E52-8AA4-B635689FE1DF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2120$39320A64-B722-4EF0-A54F-8B112DFC4416",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "326f444f896fc2237d8a98f9827d2a2b40895f19",
+     "datavalue": {
+      "value": "Q6025759",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "66ffc108bbe38c260cd7648ec0a2a55582a9aa63",
+       "datavalue": {
+        "value": "Per Olofsson",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2120$CC048C03-816B-4786-8901-C92A33273B48",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "04c02998db78b3d471274a2af8528b1044b7000e",
+     "datavalue": {
+      "value": {
+       "time": "+1716-01-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2120$2A066225-8036-4A98-B75C-94DD62E38AFF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a87aad7e87196f5e38eaa76940d6333391f53da3",
+     "datavalue": {
+      "value": {
+       "time": "+1782-05-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2120$88CE7F53-D982-4045-B3F4-4DC78959BF88",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Per Olofsson",
+   "badges": []
+  }
+ }
+}

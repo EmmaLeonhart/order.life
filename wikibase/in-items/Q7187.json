@@ -1,0 +1,117 @@
+{
+ "pageid": 39049,
+ "ns": 860,
+ "title": "Item:Q7187",
+ "lastrevid": 292865,
+ "modified": "2026-12-22T15:57:49Z",
+ "type": "item",
+ "id": "Q7187",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elasmosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7187$1F8371D7-5690-45B0-8C7D-7F499740A1BB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "09bfa602ed8edb018d1a75618681c1a1da02a948",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1130,
+       "id": "Q1130"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7187$9821EF4D-FEE6-4838-8147-5BD6EA9ACB6E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d39d9b4e8ebf1c229dd8d3d0dd215233c2b6ebdd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1130,
+       "id": "Q1130"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7187$6604E3C1-786B-4341-BBBC-E2CA590E0476",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "10f18675fe77ab9d00d0df5e6d1d7641665eabe6",
+     "datavalue": {
+      "value": "Q131106",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d014898a85509f2150d5ee548b3b67217ad37906",
+       "datavalue": {
+        "value": "Elasmosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7187$E9F3DC84-93A4-4C3C-A24D-472C7D7BC222",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

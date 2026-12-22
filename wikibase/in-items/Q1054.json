@@ -1,0 +1,370 @@
+{
+ "pageid": 29785,
+ "ns": 860,
+ "title": "Item:Q1054",
+ "lastrevid": 294137,
+ "modified": "2026-12-22T18:05:32Z",
+ "type": "item",
+ "id": "Q1054",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hygros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Aeroger's son, of the torrents, in the Gaiad (chapter 62)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e8e2fd21af66ba58bd64d38c701787a732f1638e",
+     "datavalue": {
+      "value": "c0ddef83-1462-4218-b2f4-113556e29df2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1054$20D430E2-3FEB-4DF2-A102-9CA119FE058D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9dd488286f8d3fd6d63ac50349d954e5120a182a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1053,
+       "id": "Q1053"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1054$896E3979-962E-4950-9288-3C5194C67D2D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1054$E9EF49FD-F7E7-4976-9820-02DBC406008C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "43c4e51082b0f9b431ab51b6ff4b0509729f5168",
+     "datavalue": {
+      "value": "Q872645",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "251d29bc5ffa56837f96194f5cb95dc6ebca29c6",
+       "datavalue": {
+        "value": "Hygrophila",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b792880b7b4ae8f0b2a520579aa299fe646eaa02",
+       "datavalue": {
+        "value": "/m/07khr1y",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "7f6052db278ab1c32e2784490cc0e567fd20beff",
+       "datavalue": {
+        "value": "3000130",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1df5983da0525abd9be6ddf4d0dc50ccaaa8c6b5",
+       "datavalue": {
+        "value": "312821",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "cc13e042b72ad66977ccc101be522de4f728ec48",
+       "datavalue": {
+        "value": "Hygrophila",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "068de03f2290e93562dfc3adb624e6e4b45d9634",
+       "datavalue": {
+        "value": "382243",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "3d1d292ac1c1b5e6abc0e994df32fe569560ce8f",
+       "datavalue": {
+        "value": "177469",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "53807ec70b63a663d9b87ee75f4679dbe0f02208",
+       "datavalue": {
+        "value": "NHMSYS0021056354",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "bf5c22cdecc26242c96bd077413e7cca97fa1eb9",
+       "datavalue": {
+        "value": "Hygrophila",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "2c9ba75b76fdcb330907f35346e1a1b76f62ed02",
+       "datavalue": {
+        "value": "46447568",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "524208d25ea394979fe85bb2394d4334347341dd",
+       "datavalue": {
+        "value": "933375",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "40a6573660f5bf57b204104918a5bd6f20c65009",
+       "datavalue": {
+        "value": "551438",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P1939",
+     "P842",
+     "P4024",
+     "P850",
+     "P3405",
+     "P3240",
+     "P6039",
+     "P830",
+     "P9157",
+     "P3151"
+    ],
+    "id": "Q1054$42147357-7855-44DA-B3E9-42F59CCA9812",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "80325c296ef3999a956746215ac85015b122b92f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7122,
+       "id": "Q7122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1054$F97B6D2F-13DD-407A-90E7-8DDB76AC4227",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1d6cb8d7c6703c96f83b687178fce11c8369cb59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7122,
+       "id": "Q7122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1054$2C38C805-8E37-4218-8B61-7EA8742950C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hygros",
+   "badges": []
+  }
+ }
+}

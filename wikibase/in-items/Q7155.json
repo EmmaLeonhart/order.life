@@ -1,0 +1,159 @@
+{
+ "pageid": 39017,
+ "ns": 860,
+ "title": "Item:Q7155",
+ "lastrevid": 292833,
+ "modified": "2026-12-22T15:54:36Z",
+ "type": "item",
+ "id": "Q7155",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Teutha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7155$D44701ED-7DE9-49D3-8548-6FEE59CBD0BE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "06a7595fbc0c23ee839c5d1f31275803745a4b4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1096,
+       "id": "Q1096"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7155$EC1143FB-EF40-4438-AE00-6DC8244DDD20",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c2a71e99de5aa92f2a02416561b0c6115b6c6be8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1096,
+       "id": "Q1096"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7155$EB062568-7EF9-451B-A92C-86706ACC4A21",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f6c06a142b979e301fa46bbc668052791e6df26b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 928,
+       "id": "Q928"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7155$20EE5B10-4064-48B4-A575-AEA3F48A43F9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "78177d668af207356976aa31ae66d34182657a0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7075,
+       "id": "Q7075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7155$BB96D206-C0C9-472C-AE06-46EE7E0C00E9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a8500af02b7aa965b8d6141813616bfa411450b9",
+     "datavalue": {
+      "value": "Q81900",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ef1b51dfe24ebe8362446bcc3665b9cfaa039d0",
+       "datavalue": {
+        "value": "Teuthida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7155$25E85B27-D1C1-4017-83D5-444DEA74E8ED",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

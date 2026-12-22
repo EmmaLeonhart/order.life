@@ -1,0 +1,260 @@
+{
+ "pageid": 31426,
+ "ns": 860,
+ "title": "Item:Q2695",
+ "lastrevid": 282612,
+ "modified": "2026-12-15T14:34:20Z",
+ "type": "item",
+ "id": "Q2695",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Philando Castile"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Philando Castile"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Philando Castile"
+  },
+  "es": {
+   "language": "es",
+   "value": "Philando Castile"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Philando Castile"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Philando Castile"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Philando Castile"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Philando Castile"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Philando Castile"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Филандо Кастиль"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Kuuawa kwa Philando Castile"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "shot at a stop, in the Gaiad (chapter 352)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "41319204c0b18a015bbb3ea384d15d85c5cc7b57",
+     "datavalue": {
+      "value": "5e46ea40-439c-4d64-81fa-b569d9ba6575",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2695$B49AB49B-C7E7-4FFF-A1E5-469B353DB189",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2695$CE17BED1-9699-4B84-BD01-F0B7D48B4457",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7f840edad04d2a3c35706e5bb81058b30ccfc0f5",
+     "datavalue": {
+      "value": "Q25630793",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8f5373922b615c04c9ff19c8c07f646d839545db",
+       "datavalue": {
+        "value": "Philando Castile",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2695$224CEE89-0116-4260-BD49-2C9577034996",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "44ef6092ee60383deda53b1afab130f0e10cbb78",
+     "datavalue": {
+      "value": {
+       "time": "+2016-07-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2695$9ECD409C-D903-4A8B-B1D5-54515C850C92",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f4bc31efe4a4dbe52bbf49ec19b2a8f9f400f613",
+     "datavalue": {
+      "value": {
+       "time": "+1983-07-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2695$B4A69DC2-FAAF-42B5-A443-090FA07BC69A",
+    "rank": "normal"
+   }
+  ],
+  "P6723": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6723",
+     "hash": "d23c4f879f7804830cb4eebe70428069ce59bf59",
+     "datavalue": {
+      "value": "african-american-history/castile-philando-divall-1983-2016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2695$29166082-3DAA-46CF-8485-83D5C19BD657",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "ed53ad4a2b25703156503a6e597bbb35905d2965",
+     "datavalue": {
+      "value": "Castile-227",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2695$D710DAE2-1F59-49D0-A4E8-40A17924A126",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Philando Castile",
+   "badges": []
+  }
+ }
+}

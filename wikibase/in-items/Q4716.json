@@ -1,0 +1,100 @@
+{
+ "pageid": 36505,
+ "ns": 860,
+ "title": "Item:Q4716",
+ "lastrevid": 288632,
+ "modified": "2026-12-15T19:20:28Z",
+ "type": "item",
+ "id": "Q4716",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 216: Zheng He"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4716$A39545CD-A72E-4363-AB99-21B042CB851D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6365b47a478368f37863afe65384e91ab2faf5a4",
+     "datavalue": {
+      "value": "216",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4716$A3BAC616-1687-4695-B0D3-2E227034D00D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "f4f76eeb3abce1f426a08c365387263d9946f282",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4715,
+       "id": "Q4715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4716$3FEAAAF9-5399-4E34-9789-A65F53986103",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "03c0ec02b64ffdf52433c9dedb6daa1b98971aa0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4717,
+       "id": "Q4717"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4716$20B88614-0B85-4E78-B8AB-14264F9908E3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

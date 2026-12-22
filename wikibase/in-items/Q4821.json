@@ -1,0 +1,100 @@
+{
+ "pageid": 36610,
+ "ns": 860,
+ "title": "Item:Q4821",
+ "lastrevid": 288737,
+ "modified": "2026-12-15T19:28:15Z",
+ "type": "item",
+ "id": "Q4821",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 321: The Suggested Copy"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4821$652DF287-6189-469C-A4DA-5A7873622680",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "01d8003c05e9e90e99165e10e910928780088e86",
+     "datavalue": {
+      "value": "321",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4821$C94E9A9C-2392-440B-B563-FC54B1722A82",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "9edf65922778e662836fc1c2ba4f3b3db0d7e863",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4820,
+       "id": "Q4820"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4821$D39FAF2D-AD1F-4153-9033-289438AA206C",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "59276f52f97b5f33ad3fd71617aba2e56321b715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4822,
+       "id": "Q4822"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4821$B21B3D65-FC4F-43C6-9187-AEBA09C7910D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,104 @@
+{
+ "pageid": 30005,
+ "ns": 860,
+ "title": "Item:Q1274",
+ "lastrevid": 272989,
+ "modified": "2026-12-14T08:01:19Z",
+ "type": "item",
+ "id": "Q1274",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "George Gobeklius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the priest-king of Göbekli Tepe's line, in the Gaiad (chapter 151)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d9ae5fcc295d77c9e18dd9bab80511020633742c",
+     "datavalue": {
+      "value": "a1d4274e-fcb8-4b92-864c-b7487653b578",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1274$A46BC6BD-CCC6-4D62-993C-63D256F47AFF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1274$C83F6863-0BDF-4D26-8515-496FECA49177",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "George Gobeklius",
+   "badges": []
+  }
+ }
+}

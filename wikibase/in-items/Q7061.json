@@ -1,0 +1,138 @@
+{
+ "pageid": 38923,
+ "ns": 860,
+ "title": "Item:Q7061",
+ "lastrevid": 292739,
+ "modified": "2026-12-22T15:45:01Z",
+ "type": "item",
+ "id": "Q7061",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Astropsa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7061$F4FA5760-BA96-4F84-B88F-0F7B21A96565",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "278ca367ed0a700f6d75f4db4c8a74b985bf37ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 879,
+       "id": "Q879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7061$8D1551DD-4E6B-4C14-B358-EE148BFBE69B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ed0670a35ec6e0347d72c3a3b005db3014ffd605",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 879,
+       "id": "Q879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7061$00668AC1-BCF3-405A-B112-6A0D5D15D0D1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "33c98812be55348b08557d4cd6e62b9bef2e5d3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 878,
+       "id": "Q878"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7061$F6FDF7C3-F70F-441D-82A6-A618CDB896FA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0b8200b2c9a36aa4a0d769b86ca8bfa7952897f7",
+     "datavalue": {
+      "value": "Q3014818",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "836861c9526ef2af0bb4053f38ee924c38159c5b",
+       "datavalue": {
+        "value": "Astraspis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7061$4CD00C62-6129-4195-8F1A-4FB822110F70",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

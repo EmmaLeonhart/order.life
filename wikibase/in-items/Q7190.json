@@ -1,0 +1,117 @@
+{
+ "pageid": 39052,
+ "ns": 860,
+ "title": "Item:Q7190",
+ "lastrevid": 292868,
+ "modified": "2026-12-22T15:58:09Z",
+ "type": "item",
+ "id": "Q7190",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Metriona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7190$A2E75205-AD89-4B78-83C7-FAEEB541EE3B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ef89864bf0982346ecd9c8e3335e310b9768aa32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1133,
+       "id": "Q1133"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7190$DC414FC5-CE2C-465B-A873-27638E44AF26",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a033e284553a18537d53b21e58b46dc524409954",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1133,
+       "id": "Q1133"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7190$F0AA9C86-E76A-4ACB-A2A8-B87594F9462F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8a7fcac6164fde42d40e4a84038eea0bf4b02738",
+     "datavalue": {
+      "value": "Q134271",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "43d1afad3bb74e583cfa0e9170b2a4b381298132",
+       "datavalue": {
+        "value": "Metriorhynchidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7190$B6828DE7-27A7-499C-9F4B-006AA0C1B90C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36638,
+ "ns": 860,
+ "title": "Item:Q4849",
+ "lastrevid": 288765,
+ "modified": "2026-12-15T19:30:24Z",
+ "type": "item",
+ "id": "Q4849",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 349: Not Wittingly"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4849$BA60E21C-86FC-4056-B426-5291A8935989",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "894354b4869ae05af89434b9ddf658febdc697fb",
+     "datavalue": {
+      "value": "349",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4849$5D82D17D-64FB-4152-BB3D-C425E4B458AD",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "20504c8bfad405d46f3556800f5a48919f8b69d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4848,
+       "id": "Q4848"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4849$8EA2C4B4-033C-4F85-9893-E2B6A39A8FC6",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "58f9aef9d36d97c85c860cf8eec25aec42333ac1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4850,
+       "id": "Q4850"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4849$1D57202B-170B-4210-B9E7-BF07FC0317D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

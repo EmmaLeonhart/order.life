@@ -1,0 +1,100 @@
+{
+ "pageid": 36642,
+ "ns": 860,
+ "title": "Item:Q4853",
+ "lastrevid": 288769,
+ "modified": "2026-12-15T19:30:42Z",
+ "type": "item",
+ "id": "Q4853",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 353: All You Need"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4853$48483CFB-F8C0-42B6-9E46-454E3B2EC986",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "2f047a8849448600cb6d7f9ee3cfacaac9f684e0",
+     "datavalue": {
+      "value": "353",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4853$911BDFE6-1AA6-4C8A-8D39-DA9150CACC96",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "8d7530fbebc009d1636cb68757bf4c520cbd63df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4852,
+       "id": "Q4852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4853$FA075A44-F69A-4680-B68C-74C60E3ECEC3",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "5697231a947e34b6c575062812634664c0c1583a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4854,
+       "id": "Q4854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4853$E8E1413F-023E-4B92-82C6-55280089785C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

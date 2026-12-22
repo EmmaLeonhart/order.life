@@ -1,0 +1,174 @@
+{
+ "pageid": 14240,
+ "ns": 860,
+ "title": "Item:Q139",
+ "lastrevid": 272278,
+ "modified": "2026-12-14T07:20:31Z",
+ "type": "item",
+ "id": "Q139",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chlora's 6th great-grandmother"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Chlora's 7th great-grandmother, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "655b8a89237855d7d94db350773ee8b983cd737e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 135,
+       "id": "Q135"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q139$15BF7CDB-8637-44F9-8661-3CFE2ED63C5B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "567ba2c8484490af6fa82d1a096301285d96681e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 157,
+       "id": "Q157"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q139$183827AA-13D3-4B20-9E3E-FA0C57A61EE1",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e953656ceac3ce1d43474c90f46accfdbff8165a",
+     "datavalue": {
+      "value": "2e4c220d-e53e-4d7f-ad05-5fb86892c11f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q139$5EA10DC3-EEC0-4DB6-B32B-92DA0A412A3F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "b00c5b1987be3e17380cda6411d4773d77b98d61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2861,
+       "id": "Q2861"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q139$89BD4B05-214C-473B-9385-173E86BDB983",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "65d8106f4547209fc0f055d7f2bef3eaba1636f7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 135,
+       "id": "Q135"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q139$E7D8674C-6ABE-46C0-9588-B07ACC9CDD8C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q139$B8965D83-6501-48B4-9C95-349C5BE943B6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chlora's 6th great-grandmother",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39010,
+ "ns": 860,
+ "title": "Item:Q7148",
+ "lastrevid": 292826,
+ "modified": "2026-12-22T15:53:52Z",
+ "type": "item",
+ "id": "Q7148",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Teleostea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7148$E6583AF5-4031-4CDD-964D-7A43299B8608",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "445ef4887e2fa7e19c832034829201ff3f1bd85f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1089,
+       "id": "Q1089"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7148$950ACDF4-707B-4360-96E2-53B80653AC0C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "80520e15c5b08c1e72e63d6cd98c18adf711ae77",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1089,
+       "id": "Q1089"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7148$27E41B3E-B402-4586-AA2B-76DC0ACFC433",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ae8e4331218f06bc027f0bb6754dea2d1be104bc",
+     "datavalue": {
+      "value": "Q204861",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d42f245c79c92734ad905aebb33a5b29f947bd66",
+       "datavalue": {
+        "value": "Teleostei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7148$BD18EAC6-C363-41D1-8607-C560D6681771",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

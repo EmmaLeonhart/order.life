@@ -1,0 +1,508 @@
+{
+ "pageid": 30771,
+ "ns": 860,
+ "title": "Item:Q2040",
+ "lastrevid": 281980,
+ "modified": "2026-12-15T13:45:51Z",
+ "type": "item",
+ "id": "Q2040",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Blue Jacket"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Синята куртка"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Blue Jacket"
+  },
+  "de": {
+   "language": "de",
+   "value": "Blue Jacket"
+  },
+  "es": {
+   "language": "es",
+   "value": "Blue Jacket"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Blue Jacket"
+  },
+  "it": {
+   "language": "it",
+   "value": "Giubba Blu"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "블루 재킷"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Blue Jacket"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Blue Jacket"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Błękitna Kurtka"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Blue Jacket"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Синяя Куртка"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "布盧·傑基特"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "酋长布卢杰基特"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "酋长布卢杰基特"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "酋長布盧傑基特"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Weyapiersenwah of the Shawnee, in the Gaiad (chapter 249)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e9c38b34a3fcebe563eb3322211373473adc11d3",
+     "datavalue": {
+      "value": "760a06d7-b5fd-43fe-9e7f-7208aa26e18b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$DA383765-CBEE-4609-8D9C-DD63CEAF3816",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2040$38B914CC-E55E-450D-AA59-7DCB9AD63489",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fee74b3dcf9f19eb6da32e11ee7da4b6977d04cf",
+     "datavalue": {
+      "value": "Q885741",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e967623fdeab847359b2c3ff35bc965dd6dcc2bc",
+       "datavalue": {
+        "value": "Blue Jacket",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2040$F66EB3D6-4950-4D71-8435-E28450216CC9",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "37e7a7e977b8ef25f434c0bc03ab988e91203e58",
+     "datavalue": {
+      "value": "48791004",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$55C63FD5-1E26-4CB4-9D2E-386697E94399",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "ce3bf5f2f3620c6e68ed4f6d0b1437af4665ec1c",
+     "datavalue": {
+      "value": "25497318",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$937FE77A-BD87-4C11-A9EB-F05431CE67A4",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "3b81183a7a421463b19050d0d3a9fd34bce3a5f7",
+     "datavalue": {
+      "value": "122933443",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$4C941F87-9229-4628-BBBA-53E241F43B23",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "42c5df78535beb6da61ed88cebb9ce6e063bfee8",
+     "datavalue": {
+      "value": "no91022289",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$D4860F31-DCBF-4A2B-9A4C-85399947CA66",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "d381f01954952c20f3e86f7903b1ca693a8e79e0",
+     "datavalue": {
+      "value": "/m/0kfvs",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$43CEBBF4-68D1-428C-AB1B-F65936212309",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "878c016d1a67cafb2c1b97454551da509362abfa",
+     "datavalue": {
+      "value": {
+       "time": "+1743-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2040$9D261904-8062-4259-BE06-D7738ABB88A6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9ebb7d2aad84ad27c038c1bfae781f2cb2aa2ca9",
+     "datavalue": {
+      "value": {
+       "time": "+1810-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2040$338D1F23-4A28-4B41-BCF1-B97F0CEC8CE8",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2b0b7d960bc6da0c8df0a6dd6334bc46cd56f396",
+     "datavalue": {
+      "value": {
+       "time": "+1808-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2040$3B45430B-905F-4109-9C6B-8765E3925E8E",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "43d217b30b10cad880906bccb6f277c2aeae18b9",
+     "datavalue": {
+      "value": "13577337r",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$6F38C315-C17A-4C7E-A4FE-DD7052D4D3FB",
+    "rank": "normal"
+   }
+  ],
+  "P3417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3417",
+     "hash": "e723528de14621e5d8b63499459c43449bcf510e",
+     "datavalue": {
+      "value": "Blue-Jacket",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$4A696E95-CD95-4BE0-8E51-942B13C1C162",
+    "rank": "normal"
+   }
+  ],
+  "P2753": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2753",
+     "hash": "116df2d09e43fd1325501b1a607522c7a72c7a63",
+     "datavalue": {
+      "value": "weyapiersenwah_5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$E712D08C-4990-4EBE-A8D0-7FD591DEE397",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "2e689444e49b8eaaabb974e68a55f4ca4c083926",
+     "datavalue": {
+      "value": "Weyapiersenwah_Bluejacket_(1)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$ED419353-A1F4-41CF-8461-2283842E8649",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "6a18f1f940fc15aca69e81b79af59d9f11cc3305",
+     "datavalue": {
+      "value": "1808602",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$ABCBF0E4-EA6F-4096-8408-9367AE6AF3FB",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "916b3307365fe6e34b772ec90c2c2a69e965ceb3",
+     "datavalue": {
+      "value": "cnp00572477",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$093C0AF3-5AE3-44D3-B0C8-67F13D8E560C",
+    "rank": "normal"
+   }
+  ],
+  "P7695": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7695",
+     "hash": "e1e29ba75acdfc2cc6243378180a01c631a70863",
+     "datavalue": {
+      "value": "557",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$A1D99103-31A4-40A4-859C-8BF7F746302D",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "0c0b000b2f23891f312548d845f0cc2c75c5c66d",
+     "datavalue": {
+      "value": "987007379040705171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$6399D4C5-752B-4FA1-91C5-65EBA014C633",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "3f1ad345a1b00d0fed85bc0fa49448c7a8c20e71",
+     "datavalue": {
+      "value": "E39PBJw4GqBqT8HpQmJVmDBHG3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2040$5CF449DE-EF13-4D3A-B130-B9496C2C4A39",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Blue Jacket",
+   "badges": []
+  }
+ }
+}

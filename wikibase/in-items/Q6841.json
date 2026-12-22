@@ -1,0 +1,180 @@
+{
+ "pageid": 38703,
+ "ns": 860,
+ "title": "Item:Q6841",
+ "lastrevid": 292519,
+ "modified": "2026-12-22T15:22:40Z",
+ "type": "item",
+ "id": "Q6841",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dolia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6841$0A9F5E2C-D217-4045-8861-363C1E20E806",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b540797c6dbc7ff9515579458df65b0ff37e7b77",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 142,
+       "id": "Q142"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6841$70C7A7D4-683F-4CDE-B504-491418442F97",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8cdc8e3f3b06b14dc913f8dfcd5cecd5c012e08d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 142,
+       "id": "Q142"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6841$3EFAF71D-32B8-4D3B-9EA9-C8A2D6F380E3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "704d68bbef8f385021ddc44a8ee9e0f080d2addc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6841$451148FA-3A6F-48B1-B2BC-0A1C0F4289F0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6841$1289CA09-1A4D-48F0-80E2-74E6947B32C6",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2de9098762a78049e161544a1e98f6b964a22545",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6841$622C5EC5-10B1-4B95-BB71-7D0CBBB44FD9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2a29a57225c27f719822e06f7704887a4539811c",
+     "datavalue": {
+      "value": "Q1138058",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6d8ff750a0e9720d8844baa9c16f20ffe3d9989c",
+       "datavalue": {
+        "value": "Doliolida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6841$DBC3C6DD-1D8E-40B9-B782-28CE3D332013",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

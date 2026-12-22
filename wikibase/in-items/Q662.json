@@ -1,0 +1,247 @@
+{
+ "pageid": 29393,
+ "ns": 860,
+ "title": "Item:Q662",
+ "lastrevid": 294566,
+ "modified": "2026-12-22T18:50:12Z",
+ "type": "item",
+ "id": "Q662",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Diana the Augmented"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 24)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "eaf841a79022ea15945f1074103f39f786ebb4cc",
+     "datavalue": {
+      "value": "0e1d508a-1984-4a41-ad5f-a4a974a69a32",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q662$A0BEA090-4E6E-4BCB-86BD-4357C2D97511",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "aff3b3e724d7edf0efb1cf295daca7df1c787564",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 664,
+       "id": "Q664"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q662$47DDE02D-15D2-4635-86CB-D8AA0163308A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f87fa86c928731132d5cf3d0bc29a6444f3efc0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 248,
+       "id": "Q248"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q662$B1C3791D-5B49-4D69-84EB-F1AE31A57214",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a12cd6e09182c6eecafee4e22c7ca5251f9a8810",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 233,
+       "id": "Q233"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q662$77F35335-4FBE-43FF-A430-0D121B09D436",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "abe3c0a60c0bba419198dd0c1a947c71b3b7d1a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 233,
+       "id": "Q233"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q662$DA3EF236-2BF4-48C1-A175-7E5017B61372",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q662$F62088EB-38F2-481B-ACAE-497D8F38E695",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q662$1C8909DE-A894-4112-8644-DF93F5670CC0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Diana the Augmented",
+   "badges": []
+  }
+ }
+}

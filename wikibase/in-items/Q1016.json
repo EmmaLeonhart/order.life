@@ -1,0 +1,203 @@
+{
+ "pageid": 29747,
+ "ns": 860,
+ "title": "Item:Q1016",
+ "lastrevid": 293085,
+ "modified": "2026-12-22T16:20:05Z",
+ "type": "item",
+ "id": "Q1016",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hexapter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Octapter's son, of six, who left the water; father of Insectus, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5099587c7ca2a61c3a6e1140627768957d15a027",
+     "datavalue": {
+      "value": "e6dde7cb-ac23-4916-96f8-3483fb5d30e4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1016$FF556173-25EE-4B17-B4BA-BA1516BB103D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "faa66045e9ed2841619dd8c3af8cea1356e1dd33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1017,
+       "id": "Q1017"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1016$4BD3E846-5AA9-4672-92DC-F2BCEACFB984",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9f01d051f713a3a0b50af8184e59973923c6a2cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6871,
+       "id": "Q6871"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1016$E88F45DA-B5CA-43A4-90F9-69A95A90B7B4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1f301344f82334a6ecfe48508547a6e5dd7b65b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1015,
+       "id": "Q1015"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1016$324463AA-DD8E-43F2-86B6-44AB9D780113",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1016$EC09DAB2-BD94-456A-A009-D327B91BC79E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hexapter",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36334,
+ "ns": 860,
+ "title": "Item:Q4545",
+ "lastrevid": 288461,
+ "modified": "2026-12-15T19:07:52Z",
+ "type": "item",
+ "id": "Q4545",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 45: Gondwana Assembles"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4545$3551FE59-5D24-4FAD-A5B6-FE2EB9056507",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "442fb5b818c7ca7b341437b1131a6e2b6eb8f722",
+     "datavalue": {
+      "value": "45",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4545$B94AC93E-3F8A-4CB0-93A8-58F8833ADC61",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "bf9eb38e1fd949c1c3cbf6329c19f234b4db4e0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4544,
+       "id": "Q4544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4545$B3BC419C-4552-464B-9C0F-8294500CDCB3",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "fdf865b326c547e32211c5b6de19c86e7f75309e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4546,
+       "id": "Q4546"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4545$B79FA5BA-A1CA-4057-BDB9-6C54ACCBA02F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

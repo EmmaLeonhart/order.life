@@ -1,0 +1,117 @@
+{
+ "pageid": 39073,
+ "ns": 860,
+ "title": "Item:Q7211",
+ "lastrevid": 292889,
+ "modified": "2026-12-22T16:00:16Z",
+ "type": "item",
+ "id": "Q7211",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aquila"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7211$940DDAAA-EF3A-4A64-960D-2A2AB5C824AE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8851f65dfe76e875f5c2eb6c09a3e819f15bee7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1154,
+       "id": "Q1154"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7211$30438A7E-B0CE-4AC3-AE2C-B6CE63C3BA89",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b64be8cee63b58531057dfad49b4cceb855f5bfd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1154,
+       "id": "Q1154"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7211$B31AA227-5E33-4D47-976F-9F4861C69887",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "60628b6dbd039673422e4e5d5c2e017964fcc830",
+     "datavalue": {
+      "value": "Q25510",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3f2bca125ac08365e06b2f37fc0fdf64f470e442",
+       "datavalue": {
+        "value": "Accipitridae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7211$0956CD6C-CC83-4489-96DD-0F3E898C18A3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

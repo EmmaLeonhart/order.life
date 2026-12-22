@@ -1,0 +1,104 @@
+{
+ "pageid": 31248,
+ "ns": 860,
+ "title": "Item:Q2517",
+ "lastrevid": 275655,
+ "modified": "2026-12-14T10:33:14Z",
+ "type": "item",
+ "id": "Q2517",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Terry Hung"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the first web server outside Europe, in the Gaiad (chapter 332)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c845b7f79e38f7b667939383ee86c43f1716a8bd",
+     "datavalue": {
+      "value": "0e452f61-9802-4918-99a0-08fd16348ad0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2517$76284CCE-17E5-4807-8EF2-AEE10D8C8537",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2517$04204C3F-1FBE-48FA-844F-27B9E614F6EE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Terry Hung",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "pageid": 29398,
+ "ns": 860,
+ "title": "Item:Q667",
+ "lastrevid": 293415,
+ "modified": "2026-12-22T16:52:48Z",
+ "type": "item",
+ "id": "Q667",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Volvox"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 24)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8020a25da82d9e55b36fa0cb8cf514b0363f9f38",
+     "datavalue": {
+      "value": "3650204f-63e0-48eb-918c-d6fa7b47a7e5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q667$F08014CF-C43A-4E5C-8540-729F935B53E7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q667$5049ECD6-F97C-4EAA-B4DE-4500D5819849",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a99f436106db82ba822aad190feac64ae6a41e73",
+     "datavalue": {
+      "value": "Q310495",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "341c477e335af7030c21e3e7e134b54f6e9bf21c",
+       "datavalue": {
+        "value": "Volvox",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "33eefaca7e4763f15b6508e8e0f20017542a9928",
+       "datavalue": {
+        "value": "3066",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "6ca804743f8308e1d6c08ac1f2b916a90b4a1d7c",
+       "datavalue": {
+        "value": "5582",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "49a47e82e8c3cf5ba013cb6a8f1a8772869e0d11",
+       "datavalue": {
+        "value": "/m/07z_y",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "de30b99cf5c5e2a08eeef529f8e81366e202f47a",
+       "datavalue": {
+        "value": "11637",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "f679a7b415de58c5cd6048228441e8e4af8038b5",
+       "datavalue": {
+        "value": "576718",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "7d2b45cf7b004f4315fb9ee75c03c08858a7acb1",
+       "datavalue": {
+        "value": "1010792",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "b7807087bdad688d84da740fcbb28d08bcf7b435",
+       "datavalue": {
+        "value": "2639376",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "1c402cd5115eea5876cbdf941572c5a65a66d773",
+       "datavalue": {
+        "value": "8f3babf4-582c-43f0-8af7-7236b52ccb2c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "77ff8404b70c87bc44f49fff8902ce7898cdbaae",
+       "datavalue": {
+        "value": "121588",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "2094fa4a32fa46cd8c0a4e10ca8254aa871bc97b",
+       "datavalue": {
+        "value": "1VLXG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "1cfc3edb137258206a25ef50f8e7bd64770817e8",
+       "datavalue": {
+        "value": "NHMSYS0000607480",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "99eee3b3f80d582078a37bc08007d7dc61b444f4",
+       "datavalue": {
+        "value": "Volvox",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "c6ac9d7cbf054ebb193c509fedbda1067d16b2df",
+       "datavalue": {
+        "value": "1032842",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "0c3e4f016d315eb478fcbdfbd012bab08592cb42",
+       "datavalue": {
+        "value": "science/Volvox",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "82c38337ab35049fd19e9b7573e0eb5fc7831cc5",
+       "datavalue": {
+        "value": "D044446",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "54a3ca48e5ca8e954e039edf7df9969175e7d88c",
+       "datavalue": {
+        "value": "0151216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "672f044a746c102d0ace66586c3ee7ac3c432d07",
+       "datavalue": {
+        "value": "2777483104",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "af07cd2e5657eb1e3a67438bc7cb6b9a668198ca",
+       "datavalue": {
+        "value": "391126",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "c7e935e7db7e70c63c6def388aba97f996765cd8",
+       "datavalue": {
+        "value": "118043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "a67d7427ba449912137af57d43badaeb20e0e945",
+       "datavalue": {
+        "value": "043033C7-9BEE-1DA8-D4A3-1A9F7D011088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "a2fabf5d40b3f24eba52f084359f182b6f2b9327",
+       "datavalue": {
+        "value": "B01.875.150.950",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "d927fd07ddaea50f6dcef66494c4f2b9347cc56f",
+       "datavalue": {
+        "value": "4485737-8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "f1e1fe4716e122a57ccd074f3431dd2fbdba7f91",
+       "datavalue": {
+        "value": "Volvox",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "e9fdb62a5e5ac240f0b6e44260f4924b999d12c2",
+       "datavalue": {
+        "value": "878T",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "76e9d4610e24ba3e393cb272bd79d4bbcec4cc37",
+       "datavalue": {
+        "value": "C0524482",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "87d46340300873ad8935b892e9b3d190df57949c",
+       "datavalue": {
+        "value": "118983",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "f6352ceaa82fea574610078aae5a4bea395a04ce",
+       "datavalue": {
+        "value": "volvox",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5019": [
+      {
+       "snaktype": "value",
+       "property": "P5019",
+       "hash": "2c327302fc391a116ab1283bff9e32571518bed3",
+       "datavalue": {
+        "value": "volvox",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "796aeb3eaf679df5e42ba6af88ac035215390053",
+       "datavalue": {
+        "value": "concept/352dff00-1b13-4c05-b436-8030116dc7b3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "3e5d8d01326607ae96837ce8eb9ce20d9843f7ca",
+       "datavalue": {
+        "value": "FB118891",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "f2e5065962add47ae0f3d031ceeb6092191989a1",
+       "datavalue": {
+        "value": "826c1be2-a92c-428c-9582-dc8045a49078",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "6652f11bb52785a59cbc1b1c6ee9f86bc4366b94",
+       "datavalue": {
+        "value": "rw42a93w",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "9aeb54451f79762e082b4e97b6fc7fb7618c7920",
+       "datavalue": {
+        "value": "1OuL5r",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "6054fbd25b2eefcf05d1b83af64368bb74ed5bce",
+       "datavalue": {
+        "value": "i42732",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "409c7e737bb74be56e3fdac9231fc0640b0a42c7",
+       "datavalue": {
+        "value": "01411885-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "ecbe6b43ea09c54fc0a418a9bf1a9bcdac2d4092",
+       "datavalue": {
+        "value": "199583",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P850",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3151",
+     "P3031",
+     "P3240",
+     "P3417",
+     "P5055",
+     "P1417",
+     "P486",
+     "P1296",
+     "P6366",
+     "P9157",
+     "P8707",
+     "P1992",
+     "P672",
+     "P227",
+     "P4342",
+     "P10585",
+     "P2892",
+     "P10565",
+     "P12385",
+     "P5019",
+     "P13591",
+     "P10701",
+     "P12292",
+     "P13204",
+     "P14541",
+     "P5063",
+     "P8814",
+     "P13613"
+    ],
+    "id": "Q667$DF4A9C61-CEE7-445A-A083-FE179954667E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f6b353f3bfdb967888ab0cb213df07dcd724c171",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6939,
+       "id": "Q6939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q667$F6155AE5-447F-4558-B1B4-2D39E054FC1D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "67dd5f05d02d5230c269716cf60f2f02034a3eda",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6939,
+       "id": "Q6939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q667$9456AE90-9DCA-45AC-AAC8-C85186604059",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Volvox",
+   "badges": []
+  }
+ }
+}

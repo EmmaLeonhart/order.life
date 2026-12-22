@@ -1,0 +1,441 @@
+{
+ "pageid": 30635,
+ "ns": 860,
+ "title": "Item:Q1904",
+ "lastrevid": 281851,
+ "modified": "2026-12-15T13:36:03Z",
+ "type": "item",
+ "id": "Q1904",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Otto"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Otto"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Otto"
+  },
+  "da": {
+   "language": "da",
+   "value": "Otto"
+  },
+  "de": {
+   "language": "de",
+   "value": "Otto"
+  },
+  "es": {
+   "language": "es",
+   "value": "Otto"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Otto"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Otto"
+  },
+  "it": {
+   "language": "it",
+   "value": "Otto"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Otto"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Otto"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Otto"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Otto"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Otto"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Отто"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Otto"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Otto"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Otto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose side charged John XII, in the Gaiad (chapter 209)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "82b432d4d2691312365918fce85d03ad378a84c3",
+     "datavalue": {
+      "value": "27ced3a9-3b1d-4dfe-b902-abbf33857e8c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$B0A65C76-9529-4AC6-A882-DE8A5049403A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1904$5104E3EE-E96A-437E-A459-10EF490812BF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "135cb09789c8cb3b93edd8df044fa3a6f7387ea7",
+     "datavalue": {
+      "value": "Q1386998",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "507975e9da35d4e92c379e803039789cd6127a6d",
+       "datavalue": {
+        "value": "Otto",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1904$E3E99D86-7100-402E-9F57-62526CA2E5E6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9d2b4ae2e86294a2d98a964c22d564922d89a9b8",
+     "datavalue": {
+      "value": {
+       "time": "+1200-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1904$F7FE19AE-43E4-4686-B509-9D9A967AF8E2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f1d52f2fe74f462de84b8b49e239bf5620a6bba9",
+     "datavalue": {
+      "value": {
+       "time": "+1196-03-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1904$BDD19572-3AC7-4FAE-A704-2497F28466B4",
+    "rank": "normal"
+   }
+  ],
+  "P1047": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1047",
+     "hash": "5a22cb4e540acd66786e7aa3cbf05fe1939d6b29",
+     "datavalue": {
+      "value": "ottoe",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$0B4EB502-4F5D-4751-8754-92A1E80FAD3D",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "98978d08ff030d8619e672479a73707d9148e604",
+     "datavalue": {
+      "value": "/g/1217ccxx",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$B61B906D-DCED-4949-9FDA-69A35790961E",
+    "rank": "normal"
+   }
+  ],
+  "P8440": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8440",
+     "hash": "2bb6f7dd0fcf37e2aaeb84cc7bb8774423f7b793",
+     "datavalue": {
+      "value": "059-01234-001",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$2B0404E8-8BBD-4D62-8BF9-22DA8F26A5B7",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "536f5c41c1fecce94fe404921450897f7b7c5c03",
+     "datavalue": {
+      "value": "32725609",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$8A02A79E-3796-42D8-A82C-4AAA7930CD65",
+    "rank": "normal"
+   }
+  ],
+  "P9441": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9441",
+     "hash": "8256d468e72afb0e7fe40bea441805d4ff6672fc",
+     "datavalue": {
+      "value": "WIAG-Pers-EPISCGatz-04063-001",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$4A169380-CD0C-4E57-85AA-2FBAAE619EFE",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "9c4f911914b77dda9ea8119f496efc39de37f2c2",
+     "datavalue": {
+      "value": "115399879",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$02850E77-B599-47B8-97EC-04325173C7A7",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "d41ab3fe081a0caaf5badf45f51ae495f87aa213",
+     "datavalue": {
+      "value": "cnp00374144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$0CFFFDD8-D0F1-42C8-AE86-D10617B8F83D",
+    "rank": "normal"
+   }
+  ],
+  "P8168": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8168",
+     "hash": "c8b6d3533f0e43eee8c04fad1f3b03919361f187",
+     "datavalue": {
+      "value": "Q653217",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$D1638BBC-C3F4-475B-89A8-639EF7E8ECD1",
+    "rank": "normal"
+   }
+  ],
+  "P12597": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12597",
+     "hash": "7b9acd1e0a3cf40c7d8309e901004e164b3d7fda",
+     "datavalue": {
+      "value": "127865",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$1395C801-2C0B-4DB0-807A-C1CF7A1D727F",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "df619df6820d453effe27bf0dc1a4642991eb43b",
+     "datavalue": {
+      "value": "115399879",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$9ACE93C4-678D-4537-8915-B2B023A573AD",
+    "rank": "normal"
+   }
+  ],
+  "P8366": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8366",
+     "hash": "143686e2064462e067f93e118cb439b7da2e239e",
+     "datavalue": {
+      "value": "53295",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1904$09E0F355-4A55-4675-B396-771891566E54",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Otto",
+   "badges": []
+  }
+ }
+}

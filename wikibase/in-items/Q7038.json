@@ -1,0 +1,159 @@
+{
+ "pageid": 38900,
+ "ns": 860,
+ "title": "Item:Q7038",
+ "lastrevid": 292716,
+ "modified": "2026-12-22T15:42:43Z",
+ "type": "item",
+ "id": "Q7038",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Softshella"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7038$40B33941-73F1-4AC9-AB42-D61D0BAE7BF1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5979a19168b2004b681213298ba50f3bdf80e291",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 842,
+       "id": "Q842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7038$0FCBFE72-7EC3-413B-B606-C5C5C83ABEE8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "53133d7a9cd0282559a0495bb626ef740fbbce2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 842,
+       "id": "Q842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7038$781A0E5C-F8DA-47EB-A27A-721838627463",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6f3cfcbe5f05b65ded18d00f2bb4b2f86ed660a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 840,
+       "id": "Q840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7038$6964F67A-1785-44F9-A790-58AA1992E636",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "db843b7ab003d90ec8d5430a6bf6253dc6994bfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7036,
+       "id": "Q7036"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7038$97E65FCB-844E-40D8-BE94-A15E8FD16708",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "af213f70983b0c480722aa9f6e9ffc9d65f3e96f",
+     "datavalue": {
+      "value": "Q20958",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6d8910ccca8664ef70ea0bcb37a1880b216d251d",
+       "datavalue": {
+        "value": "Mya arenaria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7038$A8694CF2-BF22-4DB0-BE5B-A28BBE8C5007",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

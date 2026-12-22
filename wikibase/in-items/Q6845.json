@@ -1,0 +1,201 @@
+{
+ "pageid": 38707,
+ "ns": 860,
+ "title": "Item:Q6845",
+ "lastrevid": 292523,
+ "modified": "2026-12-22T15:23:27Z",
+ "type": "item",
+ "id": "Q6845",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pterobronka"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$DF57051D-7C44-4102-920A-ABF6889E89D6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e4ef0f707c6c099cf27640cd33dde459906e8a00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 427,
+       "id": "Q427"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$514BD3B9-55A2-4AB0-8D97-4644D84B8F5E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b22f206eecb94d0e2f0556d3e5c80d01a239afe4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 427,
+       "id": "Q427"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$C9DD7527-D3DA-4892-AB15-6D09E1133047",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "37031d711560c5ae7480a27b1f9d528049dc971a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 420,
+       "id": "Q420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$C52C9485-4F9F-40C0-AA00-7F659765A4C3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c694d86c85861d205f2a73c082bbf107e4c2d3ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 419,
+       "id": "Q419"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$F62C3971-37C2-44B2-A66A-06595985E9E9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e27b3cebd200f8013561c7a8d05e8e39e9e6cff0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2943,
+       "id": "Q2943"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$2DBB1494-276B-4F48-BC32-5B38CB2A0030",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ac1e05f5b33ca29ebe475db86e04649b2bf5af49",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 420,
+       "id": "Q420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6845$8F13AD27-B54D-4B19-A91E-0CA894F5AA0D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f92093342e01613ed3a48dd40afa7692e9a1289b",
+     "datavalue": {
+      "value": "Q874843",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6ba15589959d8ce6754f276444f46ae57cb99073",
+       "datavalue": {
+        "value": "Pterobranchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6845$CF5253D3-B62F-41EF-A197-9FE57A3E8A0D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

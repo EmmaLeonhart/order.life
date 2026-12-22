@@ -1,0 +1,179 @@
+{
+ "pageid": 30766,
+ "ns": 860,
+ "title": "Item:Q2035",
+ "lastrevid": 281976,
+ "modified": "2026-12-15T13:45:33Z",
+ "type": "item",
+ "id": "Q2035",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arriaga"
+  },
+  "de": {
+   "language": "de",
+   "value": "Arriaga"
+  },
+  "es": {
+   "language": "es",
+   "value": "Arriaga"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Arriaga"
+  },
+  "it": {
+   "language": "it",
+   "value": "Arriaga"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Arriaga"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Arriaga"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the corregidor hanged, in the Gaiad (chapter 248)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d2275154466ebf60194bcbdc8ec932e9de64bcfe",
+     "datavalue": {
+      "value": "c54dd05b-6e5d-49d2-a89d-5d4096018e39",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2035$02C8F83B-25B5-49D1-9462-3076CD237741",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2035$B9BE470B-8D50-4960-9118-A73A40C265DD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c340956ae7d9525d90d2ecae52364260098fdaae",
+     "datavalue": {
+      "value": "Q102281634",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8f3b7e5ab5e05d00254af3f2b68369ef23897b43",
+       "datavalue": {
+        "value": "Arriaga",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2035$9475D3AA-DB5D-4EF3-A1BF-85ACB3148ABA",
+    "rank": "normal"
+   }
+  ],
+  "P8290": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8290",
+     "hash": "b33ded7b10a26ee09c8503eea7daf88bd7fa1ab2",
+     "datavalue": {
+      "value": "2343",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2035$7E12DE90-E668-4184-8154-D2E1735E5FC4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Arriaga",
+   "badges": []
+  }
+ }
+}

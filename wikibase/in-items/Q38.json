@@ -1,0 +1,407 @@
+{
+ "pageid": 14139,
+ "ns": 860,
+ "title": "Item:Q38",
+ "lastrevid": 290798,
+ "modified": "2026-12-22T05:28:59Z",
+ "type": "item",
+ "id": "Q38",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Irad"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "إراد"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Irad"
+  },
+  "de": {
+   "language": "de",
+   "value": "Irad"
+  },
+  "el": {
+   "language": "el",
+   "value": "Ιράντ"
+  },
+  "es": {
+   "language": "es",
+   "value": "Irad"
+  },
+  "et": {
+   "language": "et",
+   "value": "Iirad"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Irad"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Íorád"
+  },
+  "he": {
+   "language": "he",
+   "value": "עירד"
+  },
+  "hr": {
+   "language": "hr",
+   "value": "Irad"
+  },
+  "it": {
+   "language": "it",
+   "value": "Irad"
+  },
+  "la": {
+   "language": "la",
+   "value": "Yrach"
+  },
+  "mk": {
+   "language": "mk",
+   "value": "Ирад"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Irad"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Irad"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Irad"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Irad"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Irad"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ирад"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Ирад (Библија)"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "İrat"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Ірад"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "عیراد"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "以拿"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Mehuthen in the line of Viros, in the Gaiad (chapter 12)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ed657ef29ff5623c8744eb10aebb9c1ac8258f50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 37,
+       "id": "Q37"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q38$FA992B2B-2C64-4005-A863-405C9188A7DB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5fc19cf2f8128e12a57a195d4f97c1681d51150a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 39,
+       "id": "Q39"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q38$6F387EC4-E3F2-4238-835B-49B429F28258",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b1ec85768dd34c576021b2feae0438e19547b1e9",
+     "datavalue": {
+      "value": "17f25cb6-96dc-4a21-bab0-b01114617da7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q38$68D4F17B-2B0C-495B-ACC3-6E18FF00243F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "f99d636bebb0bced66a19e5d118103229b3326f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2823,
+       "id": "Q2823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q38$5348DD80-BA99-4E1F-8F52-F5834CC712F7",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "864d8a3da3fe6ba1dc9cec24ebb9ae5d009a394e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 37,
+       "id": "Q37"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q38$696CB3F0-7065-41C4-A19E-04602DA5729E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q38$CBAB2C97-1B11-4B3C-AEB4-362117DAB337",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "77b86c1b308a5a49b46c9aa4507a7365c97fc5b6",
+     "datavalue": {
+      "value": "Q3364264",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a404326a747f2e38e32461072528b29bfa12aa56",
+       "datavalue": {
+        "value": "Irad",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q38$AD656A9D-93D0-4058-BCEE-CF94CCBA62CC",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "533345d05708462e99ed0c0e96389a0496ef735e",
+     "datavalue": {
+      "value": "/m/06w9xsv",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q38$410E3F99-E5F7-4F64-B31E-2D22FFDB2D31",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "af489ec5a01bdbc5f3f5fa6ad70ef06867c55368",
+     "datavalue": {
+      "value": "32393",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q38$DAE1A6F1-F2F4-4856-89D5-2FDCB500408B",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "4d67e239687f3248d2aa167fb24b07a3507c3710",
+     "datavalue": {
+      "value": "FA40-1554-4AB7-578F-C208",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q38$DF3011E1-11B9-48BC-B5E4-8D6A09DDA90B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Irad",
+   "badges": []
+  }
+ }
+}

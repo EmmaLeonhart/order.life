@@ -1,0 +1,159 @@
+{
+ "pageid": 39001,
+ "ns": 860,
+ "title": "Item:Q7139",
+ "lastrevid": 292817,
+ "modified": "2026-12-22T15:52:58Z",
+ "type": "item",
+ "id": "Q7139",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Turtla"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7139$6CB251AC-A41F-4374-A076-7C8080EB8813",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a9dbb0d5f25c076f05a72ac53e193b14a24f02f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1078,
+       "id": "Q1078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7139$CD0A90FB-2805-4162-A19E-09F7A316759B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a10eb6b3431b742b0c285501e97b01c1358fbe00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1078,
+       "id": "Q1078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7139$20B41ACF-8007-48B2-8994-3CEC9F508D2F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8a715f10e9a452f30fd60537cf4e36bf8ca001c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1077,
+       "id": "Q1077"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7139$DC5ED502-5E3F-4C0C-9310-1DF89777D9B5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8dcffd56d4f7cf3ea4abdc26f4689e8f4abc9be3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7138,
+       "id": "Q7138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7139$CACEC4BB-F82B-49B3-8075-783D0AC8CB56",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f9264478b4c9e64a351c02e3ffd789ff12e41d85",
+     "datavalue": {
+      "value": "Q223044",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "629a75b1a04a3dfc3daed20e524ea2d85feb52da",
+       "datavalue": {
+        "value": "Testudines",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7139$B841519F-5602-47D6-9830-479EAA29E420",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

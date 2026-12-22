@@ -1,0 +1,117 @@
+{
+ "pageid": 38921,
+ "ns": 860,
+ "title": "Item:Q7059",
+ "lastrevid": 292737,
+ "modified": "2026-12-22T15:44:49Z",
+ "type": "item",
+ "id": "Q7059",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Myriapa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7059$51AA7EB4-C8D3-4273-9FCC-2CCE79A96B7C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0d0fca1b9c435e5e1a1ac1e1dba933de1b511167",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 871,
+       "id": "Q871"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7059$94F1574A-4AB2-42A6-8B34-5BCC08FA49BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1405c996ede290970a46e23db0d570c893fc9f6e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 871,
+       "id": "Q871"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7059$15A1AAFA-A50F-4FA4-A0A0-15217C290C9A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bf4b20b59ed3d15a500306db994e52e2183b9fa3",
+     "datavalue": {
+      "value": "Q25823",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5604f88bc3ad9413446c0e9166bd16cb7c7e5c28",
+       "datavalue": {
+        "value": "Myriapoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7059$0B664C0E-45E1-4B9D-B743-9DAE68583CAA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

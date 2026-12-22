@@ -1,0 +1,495 @@
+{
+ "pageid": 30739,
+ "ns": 860,
+ "title": "Item:Q2008",
+ "lastrevid": 281949,
+ "modified": "2026-12-15T13:43:34Z",
+ "type": "item",
+ "id": "Q2008",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Valverde"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "فينسنتى دى فالفيردى"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Vicente Valverde"
+  },
+  "da": {
+   "language": "da",
+   "value": "Vincente de Valverde"
+  },
+  "de": {
+   "language": "de",
+   "value": "Vincente de Valverde"
+  },
+  "es": {
+   "language": "es",
+   "value": "Vicente de Valverde"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Vincente de Valverde"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Vicente Valverde"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Vincente de Valverde"
+  },
+  "it": {
+   "language": "it",
+   "value": "Vicente de Valverde"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ビセンテ・デ・バルベルデ"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Vincente de Valverde"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Vincente de Valverde"
+  },
+  "pap": {
+   "language": "pap",
+   "value": "Vicente Valverde"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Vicente de Valverde"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Vincente de Valverde"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Vincente de Valverde"
+  },
+  "qu": {
+   "language": "qu",
+   "value": "Vicente de Valverde"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Vicente de Valverde"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Vincente de Valverde"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Vincente de Valverde"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "文森特·德·巴爾韋德"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "文森特·德·巴爾韋德"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the friar, in the Gaiad (chapter 240)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b0d7d4d530150504eb7087fd736f69db4bce46bc",
+     "datavalue": {
+      "value": "2dd57478-5b14-4ade-b2cf-b1c9ab723e18",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$BB28AFDF-4F47-4B51-BB4D-58575D70B24F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2008$269D2F5B-A073-4C5C-838C-BAEEB4A2748F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "01361d9dfe72dedde533ced3e6fc8cde79eed467",
+     "datavalue": {
+      "value": "Q2248170",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d8da7df5c9c75e80e18ed37ef272125d9fea4541",
+       "datavalue": {
+        "value": "Valverde",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2008$1C61F3D9-784B-453B-9EEC-D7C254FF7CBA",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "3a4b2d016c2c8125618c0330a70e1d1a06f18198",
+     "datavalue": {
+      "value": "/m/05hr5m",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$545EA5C5-3CB4-4971-9C67-86BAC022B88A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5810b7413b87ad6898bf308a4b7015e020779054",
+     "datavalue": {
+      "value": {
+       "time": "+1498-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2008$E275711E-8C1B-4359-A106-9123629C8D86",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "097865d277cc98e158cea2773e8d99b813630144",
+     "datavalue": {
+      "value": {
+       "time": "+1541-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2008$768A1C4E-09D0-4229-9121-6C141773737F",
+    "rank": "normal"
+   }
+  ],
+  "P1047": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1047",
+     "hash": "a1e0358bb793124beb6a9858cdd6fdfc0e0588b6",
+     "datavalue": {
+      "value": "valal",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$DEE354AB-EA85-4DEB-82D1-D71C03C71521",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "cec7d555bf4ccc9a8e02c9a9f5d1b99159f5aafc",
+     "datavalue": {
+      "value": "9306322",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$CDE3FBBA-8B7D-43CE-9AC8-DAF8FDC633E0",
+    "rank": "normal"
+   }
+  ],
+  "P4459": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4459",
+     "hash": "0f01217ac03e357ae8e91313f656c021f9cc7188",
+     "datavalue": {
+      "value": "4944/vicente-de-valverde",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$036A26B6-0CA2-4BEC-B3AF-51B9BCA6B5C6",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "0fd8e43dbacd65502cecb60587323aa6ee6353f7",
+     "datavalue": {
+      "value": "0000000039935816",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$317B858B-1609-48A0-A7A6-E40C671C48D1",
+    "rank": "normal"
+   }
+  ],
+  "P3241": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3241",
+     "hash": "32b68575c8a4225efaf91a084efeb380c0d9ca34",
+     "datavalue": {
+      "value": "15265a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$C0D631EA-1A31-4A44-82B6-062A6AD131AC",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "10ff2e243fad26da182ebc725c57a616b9da09e4",
+     "datavalue": {
+      "value": "n2007161963",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$A69C399D-1342-4AC1-86CB-2D32EBC6FC05",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "6875340c7a5f6347dfafcf53ee0685c9803b9da1",
+     "datavalue": {
+      "value": "biography/Vicente-de-Valverde",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$EDFBB174-87DF-4088-9CC7-C4DFCCAEF9E1",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "ac330a7c137a7e01d749d2998a73f3d9ef155ce6",
+     "datavalue": {
+      "value": "1948184",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$9D502E94-BE39-48F8-B56E-AE705E466DCB",
+    "rank": "normal"
+   }
+  ],
+  "P9522": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9522",
+     "hash": "7b4596251a3d07ecbd48cb37843ba3ab5a98bf9c",
+     "datavalue": {
+      "value": "10449",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$4DBA655C-7052-41AB-905A-4C57A9ADE723",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "f2c01cf23fdb8c23440a78440362dd523df24bbe",
+     "datavalue": {
+      "value": "E39PBJkmYP6tDqVFtFBjbXpHG3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$69BCD590-53FB-4169-B8CF-2FB0F9ECB5EF",
+    "rank": "normal"
+   }
+  ],
+  "P13371": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13371",
+     "hash": "037afa0c20ee956de6bd0cbec2299ea24632dd62",
+     "datavalue": {
+      "value": "biografias/45238",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$23AA911D-5283-459C-A096-393A7A50FF5E",
+    "rank": "normal"
+   }
+  ],
+  "P13204": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13204",
+     "hash": "a53e1ce41f3accd7abc054b675bcd30c928aec1e",
+     "datavalue": {
+      "value": "ukmmbgse",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2008$E2D64988-5AC8-4007-A42C-C2EBEC01A747",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Valverde",
+   "badges": []
+  }
+ }
+}

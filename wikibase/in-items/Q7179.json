@@ -1,0 +1,117 @@
+{
+ "pageid": 39041,
+ "ns": 860,
+ "title": "Item:Q7179",
+ "lastrevid": 292857,
+ "modified": "2026-12-22T15:57:01Z",
+ "type": "item",
+ "id": "Q7179",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Herrerasaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7179$E488B86C-1815-46C9-AEF6-5A9DF7602A9B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "21a6a9dcbc3d9e631aedbf0039afc0db1af0d460",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1121,
+       "id": "Q1121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7179$21B23F7E-F976-4A24-AB61-CCFAF4C3A94D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "469a0b9d08c57fe4e05d62eb098ce2545f2315aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1121,
+       "id": "Q1121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7179$3FF6295A-135A-455D-940C-8B4563CE0B80",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f46f2007f69b72f2286eb5a132c5f93241ff376b",
+     "datavalue": {
+      "value": "Q131014",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a50b0c64ea994861a4d750be5028c524f81b304a",
+       "datavalue": {
+        "value": "Herrerasaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7179$496332FB-D9F1-4588-85E7-112F33489D9F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

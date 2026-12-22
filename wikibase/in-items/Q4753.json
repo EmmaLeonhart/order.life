@@ -1,0 +1,100 @@
+{
+ "pageid": 36542,
+ "ns": 860,
+ "title": "Item:Q4753",
+ "lastrevid": 288669,
+ "modified": "2026-12-15T19:23:14Z",
+ "type": "item",
+ "id": "Q4753",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 253: The Chronicle of the Popes"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4753$3CBFDE8D-CFC4-431D-8092-444501245257",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "8effc5f9145d7ee5203eed01bab3d65910e87e1f",
+     "datavalue": {
+      "value": "253",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4753$471CA413-5D7B-458D-881B-90333CC76E8D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "daa46f029496609223a89d5843acb875cc853ed5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4752,
+       "id": "Q4752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4753$FA7C53E0-0988-45DE-BFF9-148528033E67",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "352a1553a88dcf34b74f15dba6256cecdf874c15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4754,
+       "id": "Q4754"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4753$0CD7C1B3-09CE-4489-94AB-1339788A7167",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

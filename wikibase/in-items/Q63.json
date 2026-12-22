@@ -1,0 +1,174 @@
+{
+ "pageid": 14164,
+ "ns": 860,
+ "title": "Item:Q63",
+ "lastrevid": 271629,
+ "modified": "2026-12-14T06:42:54Z",
+ "type": "item",
+ "id": "Q63",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amaterasu's mother"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "1st generation ancestor of Amaterasu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "abed7041d32f8b521628b965252b33d445be0c25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 62,
+       "id": "Q62"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q63$F74124BF-B349-43F0-9C3E-FAEF923E0139",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dafea97831e43fdf931f5aff063e40a4ac363029",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 64,
+       "id": "Q64"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q63$5247625D-0D29-41A3-B86A-D4BB8914485B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8dd2ff74d06a9f9e3e2bc0d2cbd8847ba1793817",
+     "datavalue": {
+      "value": "fea38f28-a8a1-47ac-8a6a-3c2a6a65dc4d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q63$93B7219A-D7DB-4A44-9338-11BBFEFA3DC1",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "2b830fb4fb9b9ce9f601fab1b544d67b646c978f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2839,
+       "id": "Q2839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q63$BD9A6270-6212-4210-A2EE-1CB5693558FB",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "94397e745ff2caea0f1ebed2e9a18bdbf4429a7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 62,
+       "id": "Q62"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q63$A65FCD1D-C882-43AD-B2FF-4B9C6B3FC191",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q63$1F48D8D4-3566-4BC4-AB37-3242E09F09EF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Amaterasu's mother",
+   "badges": []
+  }
+ }
+}

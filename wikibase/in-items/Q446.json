@@ -1,0 +1,381 @@
+{
+ "pageid": 14547,
+ "ns": 860,
+ "title": "Item:Q446",
+ "lastrevid": 292991,
+ "modified": "2026-12-22T16:10:34Z",
+ "type": "item",
+ "id": "Q446",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Soluton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Cincton, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4db3cc3f809aae6ca60aba7bb369a8c4272d3d4f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 452,
+       "id": "Q452"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$8A1E7550-8F45-4EDE-92DC-125FE29B6054",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "819f76140e2a24553c4abff2391d7ae2c0755868",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 453,
+       "id": "Q453"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$B12A54CA-57FE-4BBA-9465-12B215738CC2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "459496ca0b9e50f7d97dfded0632dff9e18801e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 437,
+       "id": "Q437"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$27B3F504-8E58-433E-81A5-1C33F18580D3",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "76c7193a83606fb180d1eecbb4695ce43826e9c6",
+     "datavalue": {
+      "value": "93caa914-6185-4b36-8dd2-374a62e25e76",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q446$560E55E7-B910-4778-9056-D5E38FB7AA8E",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2aa39d6acb6289a50254e772782cc59ef2d0762e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 437,
+       "id": "Q437"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$81E48848-1DA9-4494-A9ED-79295DFB68F8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q446$1929E15F-3CEC-49F8-9D5F-C26AF052DC62",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8a3d17aa9541f562474f7a5f943286c93bfd56d2",
+     "datavalue": {
+      "value": "Q56317646",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d6c6516f599d506b35d48076b44c413921fcde7b",
+       "datavalue": {
+        "value": "Soluta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "651a36a7ec4bb76a0188a712db899463487f3b93",
+       "datavalue": {
+        "value": "Soluta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "bbc728a9a257c4941492e348eb108ed906689699",
+       "datavalue": {
+        "value": "1049899",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "dc86c0f5b89aaf9a5d4ee0fe3766ac96c8aa2624",
+       "datavalue": {
+        "value": "/g/11gfddgzc7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P4024",
+     "P838",
+     "P2671"
+    ],
+    "id": "Q446$6EE7353E-CDA3-42E6-BAA5-2C3734F74AF1",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "b8c370595af1fbef63ff6fca691cd482dab966ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2947,
+       "id": "Q2947"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$77296D1A-4F1D-47D6-A6BD-EB9398FDF968",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "372540d84c273522bd6bac27ce282a5a34a6bc22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6848,
+       "id": "Q6848"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$D0AEC287-E4F8-425A-A038-6C7976828DD3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "16033bb83ce0b0c06fc20bdb88fd853ff9cc0350",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6852,
+       "id": "Q6852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$09CC7CC4-3431-46D0-8D64-FA929E221B5D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ab98ede0de7e2b3ddc479d75752186cfad003b96",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6852,
+       "id": "Q6852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q446$96B5C090-50BB-449B-ABC4-8A974F7D0E31",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Soluton",
+   "badges": []
+  }
+ }
+}

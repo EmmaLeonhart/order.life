@@ -1,0 +1,506 @@
+{
+ "pageid": 31049,
+ "ns": 860,
+ "title": "Item:Q2318",
+ "lastrevid": 282248,
+ "modified": "2026-12-15T14:06:17Z",
+ "type": "item",
+ "id": "Q2318",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Liang Fa"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Liang Fa"
+  },
+  "de": {
+   "language": "de",
+   "value": "Liang Fa"
+  },
+  "es": {
+   "language": "es",
+   "value": "Liang Fa"
+  },
+  "id": {
+   "language": "id",
+   "value": "Liang Fa"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "梁発"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Liang Fa"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Liang Fa"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Liang Fa"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "梁发"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "梁发"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "梁發"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "梁發"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the convert whose tract reached Hong, in the Gaiad (chapter 300)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2b56f986bc427087f51ff8091696cdbbb90734f3",
+     "datavalue": {
+      "value": "dfd38bda-a3b6-4d18-bcee-dc9cafb97b16",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$31B81FA0-6A27-45F0-BFEE-4EC91597B3CD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2318$A9B01FE7-B9C4-43FF-946E-E9B5D11E5F5F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "163309cb8e6abbc2058ecc1a025777bfefcae097",
+     "datavalue": {
+      "value": "Q6144390",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fb13c2b25d73d8e63c1a8941b619bf0bf9c79408",
+       "datavalue": {
+        "value": "Liang Fa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2318$8668E875-F63B-4959-BBCC-1B02898BEC58",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "754ba97f201f9b5625a2ae6c0ab39f36bc3f89ed",
+     "datavalue": {
+      "value": {
+       "time": "+1789-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2318$8A10C81E-BB22-4FFD-8AD3-4BBF3E0CD7BA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "62d55caddb8bc9cd1b1fd8515920e01d21b511d4",
+     "datavalue": {
+      "value": {
+       "time": "+1855-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2318$F1314926-104C-46D5-8CAE-A8071F1182ED",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "6676b860be4a3be9626f79380baa2d0239d62876",
+     "datavalue": {
+      "value": "68567882",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$7DC7201D-D120-4671-83E7-8D6491C646DE",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "de1517e69de401c5e6340eb8400f67de2dbc51a3",
+     "datavalue": {
+      "value": "OL4288343A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$54A8A92B-D8F2-4A2E-AA63-99D868F7A8E6",
+    "rank": "normal"
+   }
+  ],
+  "P1315": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1315",
+     "hash": "4d6ccfdf9ec06b575de1eda9bbe55360d1f541a5",
+     "datavalue": {
+      "value": "1391429",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$C30D6088-A5A9-4FC2-BBAE-40F4AE018D0D",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "05e17cee497c1ee70d615aa43f6e9d45d992dc92",
+     "datavalue": {
+      "value": "436412",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$009D8ED9-BC47-43B2-8B93-68DA18FC66F0",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "a7cda46f996bc64aaaa4f7c01fad472658bf4a20",
+     "datavalue": {
+      "value": "no99053142",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$2721B721-99D8-446F-A0C9-5B63F570103E",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "53087a7d1badf4efc4c3fa0853d36fb20e7f3acf",
+     "datavalue": {
+      "value": "1077630360",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$59865F64-75DE-4600-816D-4F8C57D5D3E5",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "79a69edd245feb71af7f0804265473b46847250a",
+     "datavalue": {
+      "value": "0000000453026693",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$A04F7651-72B9-4269-976B-3703502A5A4D",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "d249789c2ad2c3ef5e68650a2cd58122e07fb1e6",
+     "datavalue": {
+      "value": "378134604",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$4D3FDEDD-83BF-4698-9B0B-2F245DE5D7ED",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "5ea1a45ef16b1e9e4184fb2996c8b5d3ae8670fb",
+     "datavalue": {
+      "value": "cnp02131998",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$0256C156-A7D1-4E95-BBB0-28FE9F06B5C0",
+    "rank": "normal"
+   }
+  ],
+  "P5909": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5909",
+     "hash": "39f713926f1d5469b3ab98a2580115c38685d77f",
+     "datavalue": {
+      "value": "9811111765403406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$3B26E312-6E3A-43B8-B031-009985AAB4FF",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "74940dd22c6d45fe97b73c1459745323eefd4e95",
+     "datavalue": {
+      "value": "/m/01hwn8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$1EC0D33E-6481-4183-8CE5-CE5827AAB1D4",
+    "rank": "normal"
+   }
+  ],
+  "P9564": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9564",
+     "hash": "554f43913ce7ba85491a07fc3e6aa12b4c484f88",
+     "datavalue": {
+      "value": "liang-fa",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$D3CBF1A5-AA8A-40D9-B931-1C5CD7EB7AFF",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "c157a4c5f6eca6b01b64691bc58529294cad2f94",
+     "datavalue": {
+      "value": "987007400146305171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$C09D035A-D02C-4069-818A-12AA6854FF4A",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "a3253e540e0f85483977bc047d0bd2d12a941f11",
+     "datavalue": {
+      "value": "E39PBJxxgWwk7mfVw3jRTgJhpP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$5F0CF0A6-641B-417C-93EC-63B044132002",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "071060f58d847540f2aa074202ef3f5997e76045",
+     "datavalue": {
+      "value": "person/dd9b5302-56d9-4009-908d-1f3f1ac03a8d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$41C6ADEB-F58D-48F3-B7E4-D80A2336A4B1",
+    "rank": "normal"
+   }
+  ],
+  "P13951": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13951",
+     "hash": "a8e48d13f33aced3faf96759a5f7ace1f9e00ab4",
+     "datavalue": {
+      "value": "173586",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2318$81113F51-7F7C-414B-90F8-BF8290F91755",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Liang Fa",
+   "badges": []
+  }
+ }
+}

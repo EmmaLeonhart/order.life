@@ -1,0 +1,365 @@
+{
+ "pageid": 29854,
+ "ns": 860,
+ "title": "Item:Q1123",
+ "lastrevid": 294387,
+ "modified": "2026-12-22T18:30:38Z",
+ "type": "item",
+ "id": "Q1123",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sauropos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Deinos, the long-necked giants (parent link to Deinos to add), in the Gaiad (chapter 88)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "db55bac2fc870c745b77be739557ad704beee387",
+     "datavalue": {
+      "value": "80ecc702-06aa-4aae-989b-528489042288",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1123$7FD33A79-BF60-4457-8EA2-79466D08595B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "028c7e1abad68511aca3fd8b9993d8e14318a00b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1119,
+       "id": "Q1119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1123$CF85757E-778D-4DFE-8525-00DA3F090E19",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1123$EA1C12E3-BDC0-4B69-AAC4-63F2CAC92DA9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9a99aa6b48904b7970902cfaa0c5f12f7f82d317",
+     "datavalue": {
+      "value": "Q133012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "15cc30c35ca882b88c7680d3a5ecc443af97e82b",
+       "datavalue": {
+        "value": "Sauropodomorpha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "70e606f41b43a1b3457746beaae86579c4a41812",
+       "datavalue": {
+        "value": "/m/02_qmf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "23dd85561f0b7559a158e5cad9834abe7bbaaf97",
+       "datavalue": {
+        "value": "42333648",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "528043e19033238f4ed54c5d1c8eef520345676c",
+       "datavalue": {
+        "value": "animal/Sauropodomorpha",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "0ed20204fb124b4b284b9174541e7934de48e01d",
+       "datavalue": {
+        "value": "132612",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "bdc9bf3d1a00af456af631595eb83b6ed88b250d",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Suborder:Sauropodomorpha\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "bc60dc3b097f9ef298cbd542b6da1b1a5ef2b455",
+       "datavalue": {
+        "value": "2780268350",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "9f3990af4503447e3510eaf7e1e9c46d87e772ad",
+       "datavalue": {
+        "value": "91972",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "16bc137d2afb7051b09b715c8a9aece5bb895e25",
+       "datavalue": {
+        "value": "4939170",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "cb4894139e28e733d66a210fb21e17811e4cdbae",
+       "datavalue": {
+        "value": "i44289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P1417",
+     "P4746",
+     "P4839",
+     "P6366",
+     "P10907",
+     "P7066",
+     "P5063"
+    ],
+    "id": "Q1123$A055EBB7-3284-4F7E-9EFE-D9A5267F30FC",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a41dc79f062d70746b3856794ec7d74b7ad0ca7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7177,
+       "id": "Q7177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1123$C51224C8-7C73-4B9A-B2F6-6573CBCA89CD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d46c2a706701afa603eb63c8f828337cf3a9614f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7181,
+       "id": "Q7181"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1123$4442C432-7D44-41DD-B003-323D995CB7C2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d40486a948f3dda86b3b1e44902e1ab5800cd386",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7181,
+       "id": "Q7181"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1123$1EB32F16-D798-4A3A-9A8A-DF006D79E037",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sauropos",
+   "badges": []
+  }
+ }
+}

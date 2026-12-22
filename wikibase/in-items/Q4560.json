@@ -1,0 +1,100 @@
+{
+ "pageid": 36349,
+ "ns": 860,
+ "title": "Item:Q4560",
+ "lastrevid": 288476,
+ "modified": "2026-12-15T19:09:01Z",
+ "type": "item",
+ "id": "Q4560",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 60: The {{c|1568|Carboniferous}} {{c|90835|Dawn}}"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4560$A88F6F58-18E7-42B6-B3C7-5DD727EB0700",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d496abd0328b80b08a99b042ca4526af5d20374a",
+     "datavalue": {
+      "value": "60",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4560$310DDCAA-79A6-45C1-A552-0AFACB6C443D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "0566ce91dd31a7d6d6f53c45f8741eba3759f335",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4559,
+       "id": "Q4559"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4560$518C9E68-4269-4133-B14D-087723EF702D",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3adbc71ade46d79cb7af6846dbdba47841e9f5e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4561,
+       "id": "Q4561"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4560$95ADE39F-D050-4FB2-AC96-A8CFB2D41608",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

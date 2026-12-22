@@ -1,0 +1,278 @@
+{
+ "pageid": 29446,
+ "ns": 860,
+ "title": "Item:Q715",
+ "lastrevid": 293465,
+ "modified": "2026-12-22T16:57:47Z",
+ "type": "item",
+ "id": "Q715",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paucipodes"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0ad39fc6daac30607cf025c280c8df8ae88d94e5",
+     "datavalue": {
+      "value": "ca006c52-5358-438e-bfb1-3a914a7d7863",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q715$AFA64413-EDB0-45FA-8034-414C8317273C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8ccac262b4355694db134cc3b25ce0e4e3478e2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 709,
+       "id": "Q709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q715$38791F85-E5CB-4466-9037-06DBB5DF38EA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q715$369B3E0E-FB2A-4F41-BE2A-92E3C584008B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "52f46c8e94360bc39dd3b44c6ea91012559abea7",
+     "datavalue": {
+      "value": "Q3897991",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "47ef6f3cc56e0703ff9fe2d0559233cd7df9e1b0",
+       "datavalue": {
+        "value": "Paucipodia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "eefdb8e07e918098bf26016461ccea686a0c9098",
+       "datavalue": {
+        "value": "4884715",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "4451e792110ebd21baffd92ad781344c8a9fb05a",
+       "datavalue": {
+        "value": "1197121",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "ad513629bf1976683e40f754780ac4b538b42ef7",
+       "datavalue": {
+        "value": "18889",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "a53fe46fe77dfa9d530337ebbb55c0fecfd41ca3",
+       "datavalue": {
+        "value": "2781135593",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "11ce80c1d8e489ec89e401c935001ba75c167bb1",
+       "datavalue": {
+        "value": "/m/05bzqzj",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P5055",
+     "P842",
+     "P6366",
+     "P646"
+    ],
+    "id": "Q715$2C69BEAD-0FA5-4C75-95C6-E0F7E58F4C2B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f38717cf9b001ee3fde828cd6f1b102e4b90c2f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6959,
+       "id": "Q6959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q715$5C431D0C-B219-4B62-A789-62BC05D8C43C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dd510e230c9ad6478c7a1f4722f74ae973f3736d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6959,
+       "id": "Q6959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q715$81DB70F4-B110-4FB1-A761-409B8106875A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Paucipodes",
+   "badges": []
+  }
+ }
+}

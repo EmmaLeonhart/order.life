@@ -1,0 +1,104 @@
+{
+ "pageid": 31240,
+ "ns": 860,
+ "title": "Item:Q2509",
+ "lastrevid": 273820,
+ "modified": "2026-12-14T08:48:41Z",
+ "type": "item",
+ "id": "Q2509",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Krichevsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "killed in the tunnel, in the Gaiad (chapter 331)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c751e2be3f945e348bda98d538e6fcb014432594",
+     "datavalue": {
+      "value": "f99af216-77ea-4d4c-bae8-f4b1f4ab6f2a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2509$9036D2C6-31D9-48A0-B09A-893347495B74",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2509$EA31B7C6-9E36-45A5-B22C-F5FAD7E5F398",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Krichevsky",
+   "badges": []
+  }
+ }
+}

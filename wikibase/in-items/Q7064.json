@@ -1,0 +1,138 @@
+{
+ "pageid": 38926,
+ "ns": 860,
+ "title": "Item:Q7064",
+ "lastrevid": 292742,
+ "modified": "2026-12-22T15:45:21Z",
+ "type": "item",
+ "id": "Q7064",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Galea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7064$6F16EFEF-DFAF-4EA7-BFD5-C34AD2BD6F05",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5dbf0538d2c1cf43df23843ced54d45273f27572",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 884,
+       "id": "Q884"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7064$63D9F853-1D37-4555-A36E-7A07B3CF4FFC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e0a2d52635e32faccdc6f14fecfb030fa93302ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 884,
+       "id": "Q884"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7064$9CA4C7B6-5D3F-443C-98E3-7AEABB3E4A73",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "97192f5e77d3c6330d0b8f0bdc29a3c9cafd7560",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 875,
+       "id": "Q875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7064$C1AD7587-3F9F-4230-AB48-34F3326B95C9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7eec697a6757196661e04ec40ff78a54fa2d0b10",
+     "datavalue": {
+      "value": "Q134311",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e7a9dfa8b80ac7fbb0667c5a449b31178454c0fe",
+       "datavalue": {
+        "value": "Galeaspida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7064$C9B6DAD8-9970-4EF2-A4C4-1BF262534262",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

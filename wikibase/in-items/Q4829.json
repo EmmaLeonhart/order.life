@@ -1,0 +1,100 @@
+{
+ "pageid": 36618,
+ "ns": 860,
+ "title": "Item:Q4829",
+ "lastrevid": 288745,
+ "modified": "2026-12-15T19:28:52Z",
+ "type": "item",
+ "id": "Q4829",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 329: The Covenant of Peace"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4829$F1E9CF7B-0B10-4302-8E99-A9AC7213E5BD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "55d9dbaa1e8d7e28123ac16dbc7b92bfad17e269",
+     "datavalue": {
+      "value": "329",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4829$FB0FFE62-4685-4C04-95BE-0174C888A1CF",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e4ba455caf87f0ad82372bd43978b2890ebab8ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4828,
+       "id": "Q4828"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4829$966A3C42-E9B0-4A60-BF8C-C7C09A4E3E72",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "c7a92622d3c6009a34c6ea291a05c68c14c7521e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4830,
+       "id": "Q4830"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4829$21997972-07B3-4FAC-AC02-48DEA295F4ED",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

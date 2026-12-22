@@ -1,0 +1,100 @@
+{
+ "pageid": 36300,
+ "ns": 860,
+ "title": "Item:Q4511",
+ "lastrevid": 288427,
+ "modified": "2026-12-15T19:05:18Z",
+ "type": "item",
+ "id": "Q4511",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 11: Kolob and the Anti-Alpha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4511$0F5E2625-A29B-4743-8E18-1CC9657CC052",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4fda4e2a606f90da339710b3368ca24eb2d05ec1",
+     "datavalue": {
+      "value": "11",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4511$F9A16516-412E-4926-90C6-92DF20E14134",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3dcf531c96f3d3e5a0fb0889b1e0938a5578b2cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4510,
+       "id": "Q4510"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4511$3339DB7F-8B14-43C1-B22A-58E51740F755",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a72833d6256755162791e49ab5a244937f174e77",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4512,
+       "id": "Q4512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4511$A174AC95-E742-466F-B44A-43F5DA5D2845",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

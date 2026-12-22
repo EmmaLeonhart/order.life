@@ -1,0 +1,117 @@
+{
+ "pageid": 39111,
+ "ns": 860,
+ "title": "Item:Q7249",
+ "lastrevid": 292927,
+ "modified": "2026-12-22T16:04:02Z",
+ "type": "item",
+ "id": "Q7249",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alouattina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7249$C411D41F-4F76-4E25-B95E-55A416B22CBF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "761127b364be74abce80eeb0d245a1e934dce49c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1197,
+       "id": "Q1197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7249$8CE687DE-8857-45E9-87C8-7F6EE33F2A1F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c510ece3541bd57e8b0156e6660394e725e94fb3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1197,
+       "id": "Q1197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7249$63E2C12B-253C-46E0-B7C9-BCF92E2DB5E1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7151d3bcf23571958eb2a76d8723d73fa9efaa77",
+     "datavalue": {
+      "value": "Q504247",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b9db5c4343f67db08d637d425b6c9fb31e27b09d",
+       "datavalue": {
+        "value": "Alouatta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7249$1AF642DA-F83F-4A43-B032-4E279F1D66BC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

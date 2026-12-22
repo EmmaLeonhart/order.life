@@ -1,0 +1,117 @@
+{
+ "pageid": 39102,
+ "ns": 860,
+ "title": "Item:Q7240",
+ "lastrevid": 292918,
+ "modified": "2026-12-22T16:03:10Z",
+ "type": "item",
+ "id": "Q7240",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odontoceta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7240$E9A67E26-1FEA-4024-933C-35E5D02E83CA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7be12183eacafe4855f0b76abdccb54cf5125410",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1186,
+       "id": "Q1186"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7240$FECAE95C-8FE3-4FB3-AEB6-BF2B0ACCE1ED",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cfc528066d0caa6c32dcd795418242a042a2f54c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1186,
+       "id": "Q1186"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7240$DCBFAA61-3558-4510-967A-6123197D5871",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b07551ac9535b7b8823795d11be97014e0d4cf52",
+     "datavalue": {
+      "value": "Q144144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c9006ea53a8b83134d73772477084972460e304b",
+       "datavalue": {
+        "value": "Odontoceti",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7240$3F08CBEC-36FC-461B-86EE-56E3CC32F845",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

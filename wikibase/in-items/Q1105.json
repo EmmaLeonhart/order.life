@@ -1,0 +1,297 @@
+{
+ "pageid": 29836,
+ "ns": 860,
+ "title": "Item:Q1105",
+ "lastrevid": 294330,
+ "modified": "2026-12-22T18:24:56Z",
+ "type": "item",
+ "id": "Q1105",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stethacanthos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the anvil fin, in the Gaiad (chapter 72)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6951b809a321ed064279b3e5004556a4a396115d",
+     "datavalue": {
+      "value": "b63286f7-c7b9-41a2-baff-97ec10651083",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1105$35B6B5DC-02C3-401F-989E-B9CCFAB594CB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1105$A7274938-F37E-4886-ABB2-37D8A9C605A5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3482e8976c80e88fd97bd8d7a4cf2bc9d0ac3443",
+     "datavalue": {
+      "value": "Q133370",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3c7738716c554e09364a9779d2d0de222d8dd1ce",
+       "datavalue": {
+        "value": "Stethacanthus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "649d3de48324163a203cf41ccb303f55175caff8",
+       "datavalue": {
+        "value": "/m/09qz7m",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "2dc954a3c41f9046fecb5962ba9e9f264103d35e",
+       "datavalue": {
+        "value": "34442",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "94991e1af086a63ea7af4f22f1928ad7afa031db",
+       "datavalue": {
+        "value": "10573507",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "0458d75fca0fcdc4529bbd4838a526e5a09ce27e",
+       "datavalue": {
+        "value": "4824088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "0bcf3ae703aa7a9985339ed2ed335ead6e4abef0",
+       "datavalue": {
+        "value": "1022173",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "97b00e3ce49aa0d64d132e71014205ec04f1fdf8",
+       "datavalue": {
+        "value": "2779561228",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "d65700f963be81058a775cb6fa876958aeb26de8",
+       "datavalue": {
+        "value": "prehistoric-wiki:Stethacanthus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "06ebdfeccfa6bae2ffec26223a655bb34c1c0816",
+       "datavalue": {
+        "value": "4142624",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "6eed650d290a32cdd72a306c57981557b7f4cd7d",
+       "datavalue": {
+        "value": "concept/d3057ac5-a98a-4709-9ef3-33494cbef1a8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P5055",
+     "P6366",
+     "P6262",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q1105$A1D11C38-095D-4B66-8CA3-5B6149511FFC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4b157c9f7a4dbd1296dcc212baf558d4781ec3cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7163,
+       "id": "Q7163"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1105$1A614AED-8D7C-4CB9-B300-60F5DB3084BE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8dbea4171f8928a4a754f508d7f592a14f5ed78e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7163,
+       "id": "Q7163"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1105$8A299EEE-0F39-4558-B924-2042A45E39F5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Stethacanthos",
+   "badges": []
+  }
+ }
+}

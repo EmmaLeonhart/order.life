@@ -1,0 +1,117 @@
+{
+ "pageid": 39110,
+ "ns": 860,
+ "title": "Item:Q7248",
+ "lastrevid": 292926,
+ "modified": "2026-12-22T16:03:56Z",
+ "type": "item",
+ "id": "Q7248",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Platyrrhina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7248$EA3891C4-E768-4D44-B397-C8864057F88C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7d309490b3b5e72490d1ae799118188faf35ecc8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1196,
+       "id": "Q1196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7248$E06D65E2-A82F-4D52-A689-9EDF98B2FC10",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6f7cce2e0ce8552c0135aa1c979891c9dd2eb489",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1196,
+       "id": "Q1196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7248$85A846AA-02F7-4464-995A-2D7E40DCE2AA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e8eedc8f76e8fbd463b966baef5e6c4052ec63f0",
+     "datavalue": {
+      "value": "Q237157",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "05b0fdf17ad57f6cf453a3212fe2256c3acf780f",
+       "datavalue": {
+        "value": "New World monkey",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7248$4A5BCCE9-3BA0-462D-B4A2-B1A87C213ED9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

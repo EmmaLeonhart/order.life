@@ -1,0 +1,269 @@
+{
+ "pageid": 30663,
+ "ns": 860,
+ "title": "Item:Q1932",
+ "lastrevid": 281879,
+ "modified": "2026-12-15T13:38:15Z",
+ "type": "item",
+ "id": "Q1932",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dievas"
+  },
+  "be": {
+   "language": "be",
+   "value": "Дзіевас"
+  },
+  "be-tarask": {
+   "language": "be-tarask",
+   "value": "Дзевас"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Dēivas"
+  },
+  "de": {
+   "language": "de",
+   "value": "Dievs"
+  },
+  "es": {
+   "language": "es",
+   "value": "Puki"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "دیواس"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Dievs"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Ūsiņš"
+  },
+  "it": {
+   "language": "it",
+   "value": "Dievas"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ディエヴァス"
+  },
+  "lt": {
+   "language": "lt",
+   "value": "Dievas"
+  },
+  "lv": {
+   "language": "lv",
+   "value": "Dievs"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Dievs"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Диевас"
+  },
+  "sgs": {
+   "language": "sgs",
+   "value": "Baltu Dievs"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Dievas"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Dievas"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Діевас"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Dievas"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "狄厄瓦斯"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "a god of the Lithuanians, in the Gaiad (chapter 214)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1b0d6f4fcdad779f34b5c37a36c736a8acea4cb4",
+     "datavalue": {
+      "value": "ab5a8cc1-5aa0-4dd4-8f97-0164fe41e8bf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1932$AAE4C1D7-F5D6-4D43-8EE5-523EBFDBECFA",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1932$A6664B43-CFAD-416B-91EB-31E5647831B3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9b29dd8a2549e9bac587019fa495785c3ac2c35f",
+     "datavalue": {
+      "value": "Q667840",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "27c428d9842fe1690c3075950b03d3a35248f6a9",
+       "datavalue": {
+        "value": "Dievas",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1932$3A30811E-C54D-4CF7-855F-3F2751E2D7B4",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "2835ab4485c7e6ef9264de7b18a764f5203ed964",
+     "datavalue": {
+      "value": "/m/027t27h",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1932$0FEFA3D4-CAE7-4F50-A292-A04A83D1C426",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "e763409a30ddef18e14cc23fd916254f26d05d91",
+     "datavalue": {
+      "value": "topic/Dievs",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1932$B12F6B91-9185-4D8E-A4A5-95270C314F3E",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "1064e655353a1d4011f5bf158a05b9747d68237d",
+     "datavalue": {
+      "value": "CDD8-A06C-61E0-19B7-2DA8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1932$76B8B01A-91E4-480B-86AF-044662D928A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dievas",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38940,
+ "ns": 860,
+ "title": "Item:Q7078",
+ "lastrevid": 292756,
+ "modified": "2026-12-22T15:46:45Z",
+ "type": "item",
+ "id": "Q7078",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thallasintepa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7078$9B25F2BE-CFDA-4925-8F28-95149EFCC039",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "df86a24d1834cd06cae295bc42a1ab7b7e1f1d01",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 934,
+       "id": "Q934"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7078$9E07CF42-DF6E-4686-BE38-3C811B7C9DA1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c71ac3b04fd10c8b14906ad65e7d3d29a74f4b34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 934,
+       "id": "Q934"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7078$74277D26-6AF1-4ED2-A28C-78309FF2ECDD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b5c7c3da6dea47cff19cfe82fc80c7bcc3be28fa",
+     "datavalue": {
+      "value": "Q1377469",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "56129a5b5b0f3a53e67b017770679cd493ca5600",
+       "datavalue": {
+        "value": "Thalassinidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7078$F045966B-BF68-4073-986E-6E6283CF259C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

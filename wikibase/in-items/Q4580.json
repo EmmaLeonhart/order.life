@@ -1,0 +1,100 @@
+{
+ "pageid": 36369,
+ "ns": 860,
+ "title": "Item:Q4580",
+ "lastrevid": 288496,
+ "modified": "2026-12-15T19:10:30Z",
+ "type": "item",
+ "id": "Q4580",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 80: The Dicynodont Bread"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4580$438FAD76-2BBA-44BA-ADEC-59F492A7D763",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "b0333a3b2781249d4230610439a9cfd4f69b069a",
+     "datavalue": {
+      "value": "80",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4580$5FE2C9A7-E529-4DA0-A376-311BD23FC462",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "6bd654546088e9b5ba1d8efa8017ab31bcdd4678",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4579,
+       "id": "Q4579"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4580$B3AFA354-0716-4DD1-9949-4447A8C0A30F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a66c346a1557ff67017e90cc22c2f76d0559f63b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4581,
+       "id": "Q4581"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4580$5E496AC6-533C-4C9A-AF71-774968624322",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

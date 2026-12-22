@@ -1,0 +1,201 @@
+{
+ "pageid": 38719,
+ "ns": 860,
+ "title": "Item:Q6857",
+ "lastrevid": 292535,
+ "modified": "2026-12-22T15:24:40Z",
+ "type": "item",
+ "id": "Q6857",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Opabinios"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$18F6C1AE-B618-4435-A2DF-13FF7D2F0562",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "56c185812bf25050420027f95a3b7a5a08fc71e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 466,
+       "id": "Q466"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$89E08EB3-2E3C-4EE9-B85F-817E0139CC08",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "74d778324d06c49cff66f01e0b46ec844e4a3317",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 466,
+       "id": "Q466"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$E11094B9-F9DF-4677-9D2D-A7E4DFD02EB6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "151e7a611866b95d9dadad02f96d4f09a67d0688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$8A776A0D-5EAD-44BA-A9DE-09ADB17F7A4B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "602287c9762eccb227f63181bd98ad503c8f8f6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6854,
+       "id": "Q6854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$897B94F6-9DA4-4774-B023-A054ADC16002",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "0ecce96d2928477a50ba732e5a0b0160fa271582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2953,
+       "id": "Q2953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$8F42F650-ECBB-4E79-9F11-37BA450B2D3C",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e3028214931d109c965a00abbe864b0d84ec787c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6857$79FE0E3A-5AAA-43A3-893F-B2C7BB85E3B4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "235dc0c1bf61138c1e7b427cb28e4429250049b5",
+     "datavalue": {
+      "value": "Q16894648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5866a07e7158f4e11c439a1d826cf91693e2c019",
+       "datavalue": {
+        "value": "Opabinia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6857$E5A2213F-2DBC-4DAB-844C-DBEECCE5E66C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

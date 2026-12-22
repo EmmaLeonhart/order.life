@@ -1,0 +1,100 @@
+{
+ "pageid": 36298,
+ "ns": 860,
+ "title": "Item:Q4509",
+ "lastrevid": 288425,
+ "modified": "2026-12-15T19:05:09Z",
+ "type": "item",
+ "id": "Q4509",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 9: Aster's Many Names on Phaestia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4509$44F4CA63-4003-43F9-B11D-0A1D017CAD52",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a9a9c98c803f52f2debc2c74270b3bd0c1f753d9",
+     "datavalue": {
+      "value": "9",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4509$8F72B4A1-77BD-422B-8515-5237F01CFD1C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c37b9a22a1405555f6532e5d1d607e506249a057",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4508,
+       "id": "Q4508"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4509$FE9721BC-0DD9-481D-841C-7E28C8DF29FA",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d89eab809129c3525e33a265c3451992fedf1168",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4510,
+       "id": "Q4510"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4509$1282112F-B061-437C-823D-0571A1855A48",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

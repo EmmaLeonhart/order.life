@@ -1,0 +1,482 @@
+{
+ "pageid": 31484,
+ "ns": 860,
+ "title": "Item:Q2753",
+ "lastrevid": 282670,
+ "modified": "2026-12-15T14:38:47Z",
+ "type": "item",
+ "id": "Q2753",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sarutahiko"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "ساروتاهيكو"
+  },
+  "az": {
+   "language": "az",
+   "value": "Sarutahiko"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "ساروتاهیکو اوکامی"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Saruta-hiko"
+  },
+  "id": {
+   "language": "id",
+   "value": "Sarutahiko Ōkami"
+  },
+  "it": {
+   "language": "it",
+   "value": "Sarutahiko Ōkami"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "猿田彦"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "사루타히코 오카미"
+  },
+  "mni": {
+   "language": "mni",
+   "value": "ꯁꯔꯨꯇꯍꯤꯀꯣ ꯑꯣꯀꯃꯤ"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Sarutahiko"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Сарутахико"
+  },
+  "ta": {
+   "language": "ta",
+   "value": "சருதாகிகோ அகாமி"
+  },
+  "tok": {
+   "language": "tok",
+   "value": "jan sewi suli mije Saluta"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Sarutahiko Ōkami"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "猨田彥神"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "猨田彦神"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "猨田彥神"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "猨田彥神"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the shrine at Stockton, in the Gaiad (chapter 359)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0b7e143ac7600edabe032dc61474f1d0daeb0c53",
+     "datavalue": {
+      "value": "b2edf768-9b1d-412f-ab9c-2dd0e68c91d8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$D01A5C06-4A32-48B7-AA1E-DD82DF16A9FE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2753$5DC51ABB-275B-4880-9557-B91F4CDDE298",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3298891727a892bf1a53aa507332030a1323dab5",
+     "datavalue": {
+      "value": "Q3090037",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7882f42edc672c38c752ddf23536691a5542b1d7",
+       "datavalue": {
+        "value": "Sarutahiko",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2753$C69B4A82-96AB-4973-BE05-D9BA62718892",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "e7b6d62ceb778e63ade72b0a3d23057b05eeb27f",
+     "datavalue": {
+      "value": "/m/07h_np",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$9A2674CB-9D8D-45CE-8D53-B95D9F5F877E",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "1919b0a70b3fbb4620cc0da29a6f998e481d40c5",
+     "datavalue": {
+      "value": "sh98005916",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$E3E5D7A5-B811-43A5-AF10-81EDABD5A61A",
+    "rank": "normal"
+   }
+  ],
+  "P6698": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6698",
+     "hash": "e7e6964cfe19a1479658dd6f1b2ad87d2d5c0473",
+     "datavalue": {
+      "value": "猿田彦神",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$9E3A176E-E7F3-409C-8072-CFB7480EEE06",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "d4d8e66f4911aa57ebc66626567a8c031cdbe20b",
+     "datavalue": {
+      "value": "topic/Sarudahiko",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$A7DA1D50-27A3-4E4F-A023-2D6C7ECEF3CB",
+    "rank": "normal"
+   }
+  ],
+  "P349": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P349",
+     "hash": "39af928291b70d2c8a2c80acfe36b1205db9f210",
+     "datavalue": {
+      "value": "00956515",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$48CD63E3-FEE0-4247-89AE-5FCBA4A747E2",
+    "rank": "normal"
+   }
+  ],
+  "P6900": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6900",
+     "hash": "ffa4e968fbaf4fafe9b5d989271807f339a3bb35",
+     "datavalue": {
+      "value": "猿田彦",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$08AA0861-684E-4147-9B05-99E7F3063714",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "d494fef0b290c4eb16a6ab9f69e197d03caa4f21",
+     "datavalue": {
+      "value": "987007546941805171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$063D72FF-A6CE-4031-A220-242D023A340E",
+    "rank": "normal"
+   }
+  ],
+  "P1368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1368",
+     "hash": "bae7210bd3ac2ead1afa183a74cb68cf14ba66ed",
+     "datavalue": {
+      "value": "000342822",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$81CC1F63-79F2-4848-8714-04C555AD55A7",
+    "rank": "normal"
+   }
+  ],
+  "P11408": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11408",
+     "hash": "6f75c9e35449e42c647e9222984e58a5028b6250",
+     "datavalue": {
+      "value": "サルタヒコ",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$7BCC7AC3-81F2-4050-BC43-DD343A1E6DF1",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "598b6d55a655ccbc6c7715dacc195a6dd367a4c6",
+     "datavalue": {
+      "value": "concept/a9b11ce5-0b8f-4209-ae66-f2de9e5d138e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$73D55C58-3BDB-49B8-A964-EF1927A30309",
+    "rank": "normal"
+   }
+  ],
+  "P11250": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11250",
+     "hash": "61930d20b26c93ef22511a29b371f84fca6c1c75",
+     "datavalue": {
+      "value": "shinto:Sarutahiko Ōkami",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$71E1C26F-F558-467F-8D53-97B0930ADB45",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "7b358e0033c4006b7f5c6c7a513b4c51539ffa63",
+     "datavalue": {
+      "value": "93D4-2AF5-6F6F-A419-9E82",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$B81E9210-FE78-436E-87F1-ED863665A4CF",
+    "rank": "normal"
+   }
+  ],
+  "P6262": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6262",
+     "hash": "dac5795be8b04cca0532a113bf1280984e8f8602",
+     "datavalue": {
+      "value": "shinto:Sarutahiko Ōkami",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$AC45E3EA-A2A0-49A1-89E0-B30D103C08D0",
+    "rank": "normal"
+   }
+  ],
+  "P14391": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14391",
+     "hash": "6a01dfd030fb4f93c3e95536786145b31452ee59",
+     "datavalue": {
+      "value": "13440",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$32BC3671-F316-417A-B5D5-5DE305BFC8A3",
+    "rank": "normal"
+   }
+  ],
+  "P15129": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P15129",
+     "hash": "6d0b4287842d57b2da089d71cfeaa7bb88307e2d",
+     "datavalue": {
+      "value": "CUL/猿田彦",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$7119D1A1-5148-428A-9309-BDA114ECD45D",
+    "rank": "normal"
+   }
+  ],
+  "P14983": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14983",
+     "hash": "bbc2493054cb5c650c6f08dc116d7563c8671070",
+     "datavalue": {
+      "value": "2647046",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2753$B1F20C6F-2EDC-4FE7-BA42-B4B88D1283E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sarutahiko",
+   "badges": []
+  }
+ }
+}

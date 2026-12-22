@@ -1,0 +1,117 @@
+{
+ "pageid": 39118,
+ "ns": 860,
+ "title": "Item:Q7256",
+ "lastrevid": 292934,
+ "modified": "2026-12-22T16:04:45Z",
+ "type": "item",
+ "id": "Q7256",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hylobata"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7256$78C9A31D-34D8-4F18-A9BD-2DCF6669A567",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7f9f7a0ef541e4ca7119142fa827b753c950882e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1206,
+       "id": "Q1206"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7256$E8B37BCF-FC3B-4215-B7FF-567146E3E511",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c27e2b1275c3bfa2d9874db50f88b4f4bc1fdbc5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1206,
+       "id": "Q1206"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7256$C7A10C3D-ACC5-494B-8CB1-E766D3BD08BB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "42a91b3c4bc6b795a06f7d06a15d539b8199ab00",
+     "datavalue": {
+      "value": "Q185939",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5fce621b7e5654a4f31edd97cea765ae16568eaa",
+       "datavalue": {
+        "value": "gibbon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7256$F989FB90-AF4E-4026-B266-4005A5C4F30A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

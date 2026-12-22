@@ -1,0 +1,405 @@
+{
+ "pageid": 14567,
+ "ns": 860,
+ "title": "Item:Q466",
+ "lastrevid": 293018,
+ "modified": "2026-12-22T16:13:17Z",
+ "type": "item",
+ "id": "Q466",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Opabinia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Pambdelurion, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "151e7a611866b95d9dadad02f96d4f09a67d0688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$8B52CD5E-AE72-4592-AC75-1259F2B51D61",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ca16d6ec45c46bec7348880bd4b938d3a7ddf88d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 464,
+       "id": "Q464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$F1041502-7B28-41C9-9914-892F50D96704",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "168ef74c816a55728c921e765a2b0b83055cf88f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 465,
+       "id": "Q465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$178BD1E1-A088-4299-87AE-938CA8702097",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "576aa9a1d68c3a9e1dcbca54e22f90c02a41e868",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6857,
+       "id": "Q6857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$63389B3D-83D2-47CB-A367-8B9894828F0A",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8cc21f00f980f3f7beb724f4056d61eaea9b688e",
+     "datavalue": {
+      "value": "e54aa997-e0d2-4ee3-8fab-185622cdc8f7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q466$0AD64F57-E318-42B6-9D30-36BF9D6E3542",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e3028214931d109c965a00abbe864b0d84ec787c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$3D0E5D41-4B77-4DD4-A2B9-E286C378F260",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q466$C13D2617-61BD-43E1-B567-0170E431B230",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "235dc0c1bf61138c1e7b427cb28e4429250049b5",
+     "datavalue": {
+      "value": "Q16894648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5866a07e7158f4e11c439a1d826cf91693e2c019",
+       "datavalue": {
+        "value": "Opabinia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "60d35610e26b292eb179d809a63948280be293c2",
+       "datavalue": {
+        "value": "10510337",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "e84de9f8f65fbdce6fc52ddd3fa8707416f80cbb",
+       "datavalue": {
+        "value": "4666707",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "7fdc8b9052b80f80ce7ac8a1ec9b34b34a5d49b0",
+       "datavalue": {
+        "value": "1019627",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "e429d0630e422d986bc7dbb93d31f0c3d0c30a20",
+       "datavalue": {
+        "value": "topic/Opabinia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1afe939776e72dadba76e1d8c8cbf2d31bcb8bde",
+       "datavalue": {
+        "value": "7377",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "d13f7446b77031c2fc37604653e4e34a3985c3bb",
+       "datavalue": {
+        "value": "426233",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "dbe70a6f40350dfedd8af7e38efeb07b772258c7",
+       "datavalue": {
+        "value": "4708901",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P846",
+     "P5055",
+     "P1417",
+     "P842",
+     "P838",
+     "P9157"
+    ],
+    "id": "Q466$4FA59D8E-AC9A-4F79-AAAC-2F4F3A5DFA1E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "0ecce96d2928477a50ba732e5a0b0160fa271582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2953,
+       "id": "Q2953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$8C9135FF-C422-4CCE-A1C8-3E9F3A40D852",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "602287c9762eccb227f63181bd98ad503c8f8f6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6854,
+       "id": "Q6854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$CB1D6FDB-EE36-4F82-90D5-1DE61E6663A5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bef45637c90c3583d2afeb41d4fceb606bfe848b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6857,
+       "id": "Q6857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q466$5F734F45-A7F0-4E19-8421-C2E483C993FD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Opabinia",
+   "badges": []
+  }
+ }
+}

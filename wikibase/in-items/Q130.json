@@ -1,0 +1,246 @@
+{
+ "pageid": 14231,
+ "ns": 860,
+ "title": "Item:Q130",
+ "lastrevid": 292024,
+ "modified": "2026-12-22T09:08:49Z",
+ "type": "item",
+ "id": "Q130",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rika"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Rachel, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1b1818fdad0144f0332ff69764356a9877a2d257",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 117,
+       "id": "Q117"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q130$0816CFF6-2084-4A5B-B197-135FB020DABC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d7637dc770956fb81a615cd2c565cbdeb2e1831b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 137,
+       "id": "Q137"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q130$E95D7A7F-B403-477F-A734-4CE968FD3693",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "106f756b692c16830208b30e92ebd4dad355d1f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 138,
+       "id": "Q138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q130$5A94D883-388E-4B71-A829-14A22C2FE9BF",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "63078414a278c82896441642778b7f7217b5fec4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6704,
+       "id": "Q6704"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q130$53E3FDA6-8811-40CF-8874-F1081B470460",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9682919683d1fc8d833a20bb3402675db0abd9fd",
+     "datavalue": {
+      "value": "Q136644",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "65a4bb60ef25acc5430aa2113b96174031827e25",
+       "datavalue": {
+        "value": "Rickettsiales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q130$3DB0570B-2D7B-4108-B848-7EFCB1CBCBFB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7f1b0affba0ed03f511272ce490968382fe2f3d3",
+     "datavalue": {
+      "value": "f671acc8-8009-4604-85c2-6b95b1e4909c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q130$6C86E73E-E6B4-49CD-9961-6079D62C28C7",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a2136b6fc10d03adfc2225b662dacb4176f337ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2859,
+       "id": "Q2859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q130$8BD4D07A-86B4-4945-8C7D-D641CBCBAA59",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "0d7ddf11c9732a7ad42cda54e2fee1517edfc5b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 117,
+       "id": "Q117"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q130$DB295F57-8673-47FF-A3AC-941D49AF380A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q130$528091AD-E363-44DC-8EA0-AD8C1D45FD1A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rika",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "pageid": 38916,
+ "ns": 860,
+ "title": "Item:Q7054",
+ "lastrevid": 292732,
+ "modified": "2026-12-22T15:44:20Z",
+ "type": "item",
+ "id": "Q7054",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Polyspora"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7054$6456EC02-5398-4760-B86B-DD980A4E4B01",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2bd5bc75075b1d1181743110103d6e7227a463e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 866,
+       "id": "Q866"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7054$46E12627-C0A4-42E7-B4F3-61CB5F90A6E7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ce2b8e9e92e2f11037b48041bc30c3e25505cde5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 866,
+       "id": "Q866"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7054$A768FC4B-5339-4F38-AFB3-1EEBCB0D74CD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "825eba26c630f6db3ec914a9c027af297c722daf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 865,
+       "id": "Q865"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7054$4FB3C1AD-BC72-4F63-9EB7-B3D977FA9BA1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "625a7df604acf401d3b9f57feabcd7bc4e19c23b",
+     "datavalue": {
+      "value": "Q3395822",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "90890be5fb4aed21ea61677a18b4dff0aaf52732",
+       "datavalue": {
+        "value": "Polysporangiophytes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7054$F07BC191-3233-4117-85BD-5FD0D33B3107",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

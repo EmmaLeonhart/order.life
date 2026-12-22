@@ -1,0 +1,138 @@
+{
+ "pageid": 38846,
+ "ns": 860,
+ "title": "Item:Q6984",
+ "lastrevid": 292662,
+ "modified": "2026-12-22T15:37:30Z",
+ "type": "item",
+ "id": "Q6984",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sipunculos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6984$843F2E44-F05F-45B8-98E8-D9FE1CC449F5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6a0b6310315c3ae59fa5aeee02f01e3bdcee01d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 755,
+       "id": "Q755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6984$ACFF70C8-D894-4593-B8A1-FEA85C0AAAD3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "efb57f0980c7f05602cef111af65f9be59eb0993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 755,
+       "id": "Q755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6984$3FB86293-113C-49D6-98C9-B21310F30B45",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d1a2814ec4cbfbac03b6b07bc848a3836654eb9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 733,
+       "id": "Q733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6984$41373925-1DC6-45ED-83EF-836273226EB4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "163b4456f66507e3b805dac074ca5d79c8013172",
+     "datavalue": {
+      "value": "Q205712",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bd1fc3480aa353bbc80fe5988edc97ee9c1b9243",
+       "datavalue": {
+        "value": "Sipuncula",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6984$F560C6A3-6070-4A18-BB28-34C8D9426C44",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

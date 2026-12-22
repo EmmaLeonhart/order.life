@@ -1,0 +1,100 @@
+{
+ "pageid": 36594,
+ "ns": 860,
+ "title": "Item:Q4805",
+ "lastrevid": 288721,
+ "modified": "2026-12-15T19:27:06Z",
+ "type": "item",
+ "id": "Q4805",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 305: By Physical Processes"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4805$3A9A15EF-532D-43D1-B160-71C0E21BEA4D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "bb9d67c0fdfca3b0ea246ee8a5613604670e2af7",
+     "datavalue": {
+      "value": "305",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4805$903A6BA3-461C-464C-933D-E97BB4F41016",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a70d8e3824ab7f1928441b9e50764f0dd0d7e08a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4804,
+       "id": "Q4804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4805$FE61C128-F41A-48B6-AF64-277319982252",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "fe8fb71a5dfd971e41a6f7129e8e62366a0268b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4806,
+       "id": "Q4806"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4805$06E53D9F-D0A0-4631-8E03-AB16D55EBC32",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

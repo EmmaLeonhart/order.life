@@ -1,0 +1,138 @@
+{
+ "pageid": 38977,
+ "ns": 860,
+ "title": "Item:Q7115",
+ "lastrevid": 292793,
+ "modified": "2026-12-22T15:50:33Z",
+ "type": "item",
+ "id": "Q7115",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tristicha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7115$4EADE293-C178-4804-B016-680418EFF0FF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7f7771ac70a0c6121a24d2e20a1fc6b3de85f9b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1028,
+       "id": "Q1028"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7115$3B8E13E5-E638-43D0-B9B1-0D666837522A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "df7976dd55bafb63915b5bca1aec2864df6ba293",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1028,
+       "id": "Q1028"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7115$331601A7-D7CA-47F5-89FB-E76251624A79",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c99a6407ddc5681dd0e4ab93fbacd77d94b89434",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1027,
+       "id": "Q1027"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7115$F661465A-69D5-45F4-A485-5BAA1A5DAB9C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e0153431457ab7a89ef2dc223d7994ac8e2b1cc4",
+     "datavalue": {
+      "value": "Q2454260",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6670ab087cb9b8a35a5211063ac4e1318d018df5",
+       "datavalue": {
+        "value": "Tristichopteridae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7115$9DC493DC-8E69-4582-A076-5725EDAB0405",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

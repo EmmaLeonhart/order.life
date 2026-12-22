@@ -1,0 +1,573 @@
+{
+ "pageid": 29685,
+ "ns": 860,
+ "title": "Item:Q954",
+ "lastrevid": 294021,
+ "modified": "2026-12-22T17:53:33Z",
+ "type": "item",
+ "id": "Q954",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maratidus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Maratton's son, in the Gaiad (chapter 56)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1b53f1524af8629e6aa2906b7e2ad7226bf2282b",
+     "datavalue": {
+      "value": "98916610-965d-478a-b2f3-c8138aa91202",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q954$66F2D9A0-F1FE-43E5-8D6B-A9F9CD39C18A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fbabe9a5039fa67abb6fa5a31880c1f81981abc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 953,
+       "id": "Q953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q954$F7CB846D-AE09-417D-A10F-66BE651DA391",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q954$98BA3AF3-FFC3-404E-9A9D-8E6521D0AF04",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2bc31da6763de061ce77ab639b3b34f8a1dd0b45",
+     "datavalue": {
+      "value": "Q15708883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2eb52260ee7c4ab4f584021f13d2adac58357b46",
+       "datavalue": {
+        "value": "Marattiales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4e787c9cc3a46e186f6fead97b51e41f77b852a8",
+       "datavalue": {
+        "value": "4500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "ec6a7865561640161e7b3a5da1330fd1075b87b2",
+       "datavalue": {
+        "value": "394",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "93d1788ab111cd39be41ac041b8f9909ba60a02e",
+       "datavalue": {
+        "value": "17210",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "d8ac330c125ad9cca64f8e40c7801f63efcc3c18",
+       "datavalue": {
+        "value": "3264",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "9ef85012262971e2909ae0d1942890ea3745211d",
+       "datavalue": {
+        "value": "f2238550-7034-4978-bcf0-1a9138afcdc8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "b63c0f33c8fcac435455a92b081979598dcab6a1",
+       "datavalue": {
+        "value": "1MATO",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "1b236885678a6ff7d86ba9a19834e39851335ea8",
+       "datavalue": {
+        "value": "446608",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "0166b0f9da6c67e960152d84fcbd2dc86c8772c5",
+       "datavalue": {
+        "value": "10113",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "c39c0a48d744f1733a2b7e196cc3d82ba3b5c564",
+       "datavalue": {
+        "value": "192120",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "dd36739e17f1c08ae597acb4affeecdb61a7a3cb",
+       "datavalue": {
+        "value": "100000980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "287b50f85a5ad136003b10b1d65148977f800cd7",
+       "datavalue": {
+        "value": "51829",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "270a8c5c311419a9b6cb64ac21a447bdb6b31356",
+       "datavalue": {
+        "value": "886378",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5984": [
+      {
+       "snaktype": "value",
+       "property": "P5984",
+       "hash": "c9d75daa3f22e2a28622b373ec0abde36d78cb24",
+       "datavalue": {
+        "value": "223059",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "a4517e96adbc6dfd155d5c3856099d913ce4a605",
+       "datavalue": {
+        "value": "Marattiales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7715": [
+      {
+       "snaktype": "value",
+       "property": "P7715",
+       "hash": "1453decba7750ae0822ea73cfbbab388eeeea354",
+       "datavalue": {
+        "value": "wfo-9000000314",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "f30a98824c06ade540ff8d593bea2bbfc566e715",
+       "datavalue": {
+        "value": "/m/07thh_d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "acb7852cf3e50b11ff8164541a63eeea06441991",
+       "datavalue": {
+        "value": "93167",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "537b9febbb14434c5f935266e85f08a5b6ca5a47",
+       "datavalue": {
+        "value": "152819",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "3581752e1efaf6f48944923d9814e7682fb961b7",
+       "datavalue": {
+        "value": "sh2003006311",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "d89519fb9b2fde091d4a3e2d9a877c2970cfa5ea",
+       "datavalue": {
+        "value": "987007559189105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c41490cefdb53cfbb78a961e2e2f29e36e53ea20",
+       "datavalue": {
+        "value": "C1080839",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "52a4d6405d953dd64fb925634cc8c1f6d0b8d52d",
+       "datavalue": {
+        "value": "404550",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "e7dd02774b429bda1efc17ecd58db825dd7b5fe1",
+       "datavalue": {
+        "value": "concept/1a60dcc5-2472-453a-9c9e-c1cbaf032e05",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "dec6db1093dd1b5a7b41d861f0f9affc44c209bc",
+       "datavalue": {
+        "value": "i106089",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "fef63de597c4a918764b8c0b3b3a654e57654570",
+       "datavalue": {
+        "value": "13235543-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P846",
+     "P815",
+     "P685",
+     "P2752",
+     "P3031",
+     "P4728",
+     "P5055",
+     "P838",
+     "P960",
+     "P3151",
+     "P850",
+     "P5984",
+     "P8408",
+     "P7715",
+     "P646",
+     "P9157",
+     "P8707",
+     "P244",
+     "P8189",
+     "P2892",
+     "P10907",
+     "P13591",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q954$1A648A63-C318-4458-AB75-0DB496CCCB25",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4c1c041dc9b26fa32d6ecc9f2720af8aeaa72e21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7091,
+       "id": "Q7091"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q954$419C5F10-FF09-4A3B-9A6A-FF2CD8A27084",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f58a75a54b3376ae9576eff617af4201ff090ac0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7092,
+       "id": "Q7092"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q954$EF0FDA58-10AD-4028-838D-9F8FCDB81F61",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "549b5fd22ae3f5dde40da0c0e8af47b1c5baa980",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7092,
+       "id": "Q7092"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q954$CD6467CA-A457-4540-9913-9FF804F684F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Maratidus",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "pageid": 38701,
+ "ns": 860,
+ "title": "Item:Q6839",
+ "lastrevid": 290752,
+ "modified": "2026-12-22T05:13:06Z",
+ "type": "item",
+ "id": "Q6839",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Therion Velvetclaw"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Gracilis, father of Hallucigena and Cardios, in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6839$A56ADBF2-A325-435F-99E3-432577C45C04",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8ccac262b4355694db134cc3b25ce0e4e3478e2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 709,
+       "id": "Q709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6839$BAA4E42D-D8B2-4F70-959A-86781BF523F4",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "c91a85af8cf815b838c5a62186436de016ff5d81",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 709,
+       "id": "Q709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6839$7AFE8248-D763-4BDC-85AD-2D90032BE9A7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "05d55e4fb2efcf169045e7dda5f97d978724ef69",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 705,
+       "id": "Q705"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6839$E304A209-BF6F-402B-965F-0A95D87BEDC4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "708efeed75d1da2a5b695c751a785ce2e16be375",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 710,
+       "id": "Q710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6839$9E72A0A0-8AA1-4598-B8C2-1746778F0301",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

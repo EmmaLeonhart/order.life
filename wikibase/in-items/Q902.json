@@ -1,0 +1,137 @@
+{
+ "pageid": 29633,
+ "ns": 860,
+ "title": "Item:Q902",
+ "lastrevid": 291409,
+ "modified": "2026-12-22T07:28:17Z",
+ "type": "item",
+ "id": "Q902",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stennisio"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Devon's son, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4335629c583c4e85c625f919e06bb27bfa23d57d",
+     "datavalue": {
+      "value": "69645bb2-9b79-4a0b-968f-498bf011c28e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q902$73BA8CD0-78BF-4FEA-AA86-79CB6649AC98",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "98552c7cd924c921969b4522fcf8477eb2669be7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 900,
+       "id": "Q900"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q902$600B274C-FB7C-4C68-B3E7-6019DB60892B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q902$D7519E72-4CEA-49F4-8A1B-8BF92F8E3A96",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Stennisio",
+   "badges": []
+  }
+ }
+}

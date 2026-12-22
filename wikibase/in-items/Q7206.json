@@ -1,0 +1,117 @@
+{
+ "pageid": 39068,
+ "ns": 860,
+ "title": "Item:Q7206",
+ "lastrevid": 292884,
+ "modified": "2026-12-22T15:59:46Z",
+ "type": "item",
+ "id": "Q7206",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Parasaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7206$62055DF6-DD86-4033-8B23-E39EB055B69D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5b1689fd1d095bde46e565f24f584ec518730c42",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1149,
+       "id": "Q1149"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7206$5961BD9A-9736-44A1-8BF1-0FFCE36F2F43",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dfc332117be5ff2da328b6a81d968ef41ea25440",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1149,
+       "id": "Q1149"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7206$158665F9-4F2C-418C-88A7-3CA036927BFD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "615e87e5308eb56a7db99a8cb88a11e0db4dbbe6",
+     "datavalue": {
+      "value": "Q203583",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3f8593cd20f95f019670b9a9bfe7942b13c2a3b2",
+       "datavalue": {
+        "value": "Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7206$D9D4E487-9AFF-4526-A94B-AC8AC7764766",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

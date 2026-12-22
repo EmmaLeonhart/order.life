@@ -1,0 +1,117 @@
+{
+ "pageid": 39095,
+ "ns": 860,
+ "title": "Item:Q7233",
+ "lastrevid": 292911,
+ "modified": "2026-12-22T16:02:26Z",
+ "type": "item",
+ "id": "Q7233",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Artiodactylina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7233$BD8B4717-FEA3-4762-862F-51B9637AA3A5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "36b479b2e062c3f0d1dc09b7c9593d328e611bc4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1179,
+       "id": "Q1179"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7233$FA0F1FED-B8E7-40D8-8916-523DB4BF9133",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1a6c31ad5bdd296c992aa3eaf1c31af4ca8a3a78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1179,
+       "id": "Q1179"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7233$80F12E65-A24F-4B15-8D00-310E61FE53F9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5a08e7f50823a0b7df4ddc887f1841f5646f927a",
+     "datavalue": {
+      "value": "Q25329",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "eb43006a7d0a61a5b3fbc5177c3da6b579342bfe",
+       "datavalue": {
+        "value": "Artiodactyla",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7233$B337470A-F855-44AB-A079-97B2E138309A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

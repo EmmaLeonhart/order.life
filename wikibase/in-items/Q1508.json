@@ -1,0 +1,104 @@
+{
+ "pageid": 30239,
+ "ns": 860,
+ "title": "Item:Q1508",
+ "lastrevid": 275936,
+ "modified": "2026-12-14T10:49:53Z",
+ "type": "item",
+ "id": "Q1508",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vamana"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Vishnu as the dwarf, in the Gaiad (chapter 173)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "457b9b02f84634bbebc42b2e4ef35c816bc00ba6",
+     "datavalue": {
+      "value": "aa8d1c7d-948e-42c8-8918-b9253b41472f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1508$27F43F67-4A79-41FA-995E-0B1E5CF5F4E9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1508$08EC1C4D-C380-4834-99D5-BF8F97DD0D7C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Vamana",
+   "badges": []
+  }
+ }
+}

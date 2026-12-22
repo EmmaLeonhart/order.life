@@ -1,0 +1,117 @@
+{
+ "pageid": 38801,
+ "ns": 860,
+ "title": "Item:Q6939",
+ "lastrevid": 292617,
+ "modified": "2026-12-22T15:32:57Z",
+ "type": "item",
+ "id": "Q6939",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Volvoxa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6939$53467BE3-12CD-414A-837B-45E27DAD9961",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b6657108be6ab2fac8804a37e615f9580ea19d46",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 667,
+       "id": "Q667"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6939$EAEC2C1E-AFC0-4BBF-A920-6EC097E8DDDE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7a49c1873970f0ea9e936beabad909c02fc16b2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 667,
+       "id": "Q667"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6939$9053A047-85AB-4BD1-A532-909BF59252B1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a99f436106db82ba822aad190feac64ae6a41e73",
+     "datavalue": {
+      "value": "Q310495",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "341c477e335af7030c21e3e7e134b54f6e9bf21c",
+       "datavalue": {
+        "value": "Volvox",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6939$9A13C557-3755-4AD0-B327-E58AFFCB2C1F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,172 @@
+{
+ "pageid": 29716,
+ "ns": 860,
+ "title": "Item:Q985",
+ "lastrevid": 294064,
+ "modified": "2026-12-22T17:58:05Z",
+ "type": "item",
+ "id": "Q985",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William (ch 58)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Agaricus' son, in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "dd0a8aa68bd7e3fad3eefd1298984e32aa886960",
+     "datavalue": {
+      "value": "a8aacf0e-8a83-4a39-8bba-b8cd123c1e74",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q985$B97578E4-74C2-45D7-A80A-001E1C79C252",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8b40a0fa97ee7e59e0dda13be6b24c4dc9db12d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 982,
+       "id": "Q982"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q985$5BE172E7-1A96-4B49-826C-6C908B2878CA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q985$8F025C68-7B01-4684-BC1F-24F28C9D6862",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7731a8e417c8e6142ceeba160fe6c14a6701de5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7101,
+       "id": "Q7101"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q985$C951CA1C-392A-4097-909F-E56EDE5D1716",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "William (ch 58)",
+   "badges": []
+  }
+ }
+}

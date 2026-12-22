@@ -1,0 +1,159 @@
+{
+ "pageid": 33725,
+ "ns": 860,
+ "title": "Item:Q2777",
+ "lastrevid": 270593,
+ "modified": "2026-12-14T03:37:42Z",
+ "type": "item",
+ "id": "Q2777",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Greatest Generation"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "generation born 1901–1927"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P580",
+     "hash": "963e83f6767b00a7ddcfd1c6df9a7332812adc01",
+     "datavalue": {
+      "value": {
+       "time": "+1901-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2777$96367B57-E46C-4557-A653-F27050347910",
+    "rank": "normal"
+   }
+  ],
+  "P582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P582",
+     "hash": "acc4a00072567683e6801f21fe5b89e5d574fceb",
+     "datavalue": {
+      "value": {
+       "time": "+1927-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2777$854D584D-F9DD-4EEF-8D7D-5E49226F0D3B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f6cfc2cad26fa7465de3985d6f57b6990fc344e9",
+     "datavalue": {
+      "value": "Q27995878",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2777$521F741A-7860-40BC-A041-EF454A6EBDB9",
+    "rank": "normal"
+   }
+  ],
+  "P82": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P82",
+     "hash": "b04f3712c5c7796e6c8fd6067a63d36164c26ce1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2776,
+       "id": "Q2776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2777$A7675926-B24E-4005-9D85-7CDC187E86B4",
+    "rank": "normal"
+   }
+  ],
+  "P79": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P79",
+     "hash": "92ad77badeb39d391d5dd5239d97a9ebcb566e55",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2779,
+       "id": "Q2779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2777$1B924C45-C1C3-41E1-AFB8-D7C32DAF527C",
+    "rank": "normal"
+   }
+  ],
+  "P80": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P80",
+     "hash": "2f54ddaca9b9a56296af75beda2b0f7d42f66597",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2778,
+       "id": "Q2778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2777$B14085C7-9303-4901-83D3-9CF20C858595",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Greatest Generation",
+   "badges": []
+  }
+ }
+}

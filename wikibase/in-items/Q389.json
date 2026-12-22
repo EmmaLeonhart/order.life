@@ -1,0 +1,631 @@
+{
+ "pageid": 14490,
+ "ns": 860,
+ "title": "Item:Q389",
+ "lastrevid": 292141,
+ "modified": "2026-12-22T09:21:21Z",
+ "type": "item",
+ "id": "Q389",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ectus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Protos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8539f5984c6e41ddc9dd92feb426764a92775c2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 396,
+       "id": "Q396"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$CEC6BF7A-E4E9-4069-8B7B-6E8251172987",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1bbde45e273aa13524dd83275169e5c40000bc0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 397,
+       "id": "Q397"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$63982066-0F0C-45EB-A4E2-60C585309035",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "43f098fdcd92a90b7ae48347e0fc5329a26cdc1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 384,
+       "id": "Q384"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$ED965F5F-8C53-4AC6-8B83-261FB1133F85",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3d9a246bec1cd53daa4ffce069ca150ab9dbe67b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 390,
+       "id": "Q390"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$E06A4F7F-1C58-4AD5-82A7-01000E5D0B37",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5322cc7f1a41ece62c270afc6a2d6ce087f64eb9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6760,
+       "id": "Q6760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$8F561EDD-9F06-4A15-BC13-570FE8481303",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "276784a33ebe98ec1ee0f68af3249d87fc05260e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6761,
+       "id": "Q6761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$93406BBE-94E9-4E62-92FE-A8AF9998FA93",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c94f25a30979a2055443598f1aa5918cc7603c04",
+     "datavalue": {
+      "value": "0b1c90b8-4e1f-4876-9826-128123139a7b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q389$D68C833A-DA08-4BA2-B58B-A71604BBD90E",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "93cdb084b74661d963b3df1ffe6f15affd0fc538",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 384,
+       "id": "Q384"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$7EAEEC07-55DD-4328-9A17-FCCA58E06F76",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q389$0635E91B-58D2-4AFF-BFE3-8DB684308FD0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5b70e24102a9ae51af847f005460707aa2b78f42",
+     "datavalue": {
+      "value": "Q5176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "62a96c66623144c1899091ca82e9be0502c025b5",
+       "datavalue": {
+        "value": "Ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "2502cfcc399ac8827665489d254cae0b83e4adff",
+       "datavalue": {
+        "value": "1206794",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "5fb43cb8f21f8a5bf9cbd4778550e6083dcb1108",
+       "datavalue": {
+        "value": "914158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "7ba41c657ec40a8450e554d210a3c21698b477f6",
+       "datavalue": {
+        "value": "/m/01cbfv",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "8fd92354b2ee5c399783ae4179a9dd453207ab1a",
+       "datavalue": {
+        "value": "8880788",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "36d75d0c50557ed5c05b73710990f36e24c9f115",
+       "datavalue": {
+        "value": "67124",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "a163fdbd5df33792a90044522e122e236398bc4b",
+       "datavalue": {
+        "value": "Ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "4fd311990848847a92a44e12a73a0bbbe360789c",
+       "datavalue": {
+        "value": "topic/Ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "1e2e44c224a76fc38fea06b889118e11037906b5",
+       "datavalue": {
+        "value": "0281894",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "070afcd18a07144700fd7abcf15a19e419545261",
+       "datavalue": {
+        "value": "2776652190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "577868b08c3273ebb5219a31e89fa07ddc0d7056",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "20c60230f0cc54b7561e501515d35e4a82bf1e3c",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "fae2aa69ef6fb5a042e7754b610c5d207022cc34",
+       "datavalue": {
+        "value": "immunology-and-microbiology/ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "37c10813a307c9b49241dac736362866e7aec2f0",
+       "datavalue": {
+        "value": "neuroscience/ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c9083ebad93fc2f329fc4d755e2b9c3b328dd0b1",
+       "datavalue": {
+        "value": "C3578917",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "642706f2ee615557c818d646f55a6984608bf3c9",
+       "datavalue": {
+        "value": "ecdisozous",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "4201fd247202819b8239affe1c301d9beb8a9b27",
+       "datavalue": {
+        "value": "23971",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "0820d132daa82a70cf77ff878f7567a5c52779b8",
+       "datavalue": {
+        "value": "611099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "0ff88d80daeb4c255526afff2b63776d4f94bda5",
+       "datavalue": {
+        "value": "Ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P842",
+     "P4024",
+     "P1417",
+     "P1296",
+     "P6366",
+     "P10376",
+     "P2892",
+     "P12385",
+     "P12596",
+     "P9157",
+     "P8313"
+    ],
+    "id": "Q389$56CD9FA2-9CCF-4477-8EAF-C368912B4000",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1c3832019e7fc3e2f3f110e07f1427914112fb7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6760,
+       "id": "Q6760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$D2529CB4-51EA-4BAA-A75D-E5B205688393",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "55c61a54ff23acc2cc4a98668d9c578857190618",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6759,
+       "id": "Q6759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$EEDC3BF9-CC95-4BD3-8117-835241DF74FA",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "f7fa9bdae7d7e76ba0715f0eaa20d3a9271daf9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2935,
+       "id": "Q2935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q389$08D8CC11-E971-4E31-BDE9-E69C6463F5D4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ectus",
+   "badges": []
+  }
+ }
+}

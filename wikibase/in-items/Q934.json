@@ -1,0 +1,336 @@
+{
+ "pageid": 29665,
+ "ns": 860,
+ "title": "Item:Q934",
+ "lastrevid": 293944,
+ "modified": "2026-12-22T17:45:44Z",
+ "type": "item",
+ "id": "Q934",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thallasintep"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "enthroned in stone, in the Gaiad (chapter 55)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5c148e27162b748f9fac64d92b45ed7200ef0d4e",
+     "datavalue": {
+      "value": "5912fa9b-2536-40c6-b693-f568cc8e291e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q934$AC805F90-10A5-4AF6-B9B1-FB23C8AAC19B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q934$988B99BB-46CE-4BA4-BBD0-4BB681FF70C8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b5c7c3da6dea47cff19cfe82fc80c7bcc3be28fa",
+     "datavalue": {
+      "value": "Q1377469",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "56129a5b5b0f3a53e67b017770679cd493ca5600",
+       "datavalue": {
+        "value": "Thalassinidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "4b41cc9b09b80056870c050e3de12154054b3bab",
+       "datavalue": {
+        "value": "116702",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "1c37ae1d9d666c43867df2bd125e76a41ad4f0f6",
+       "datavalue": {
+        "value": "206934",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "cbe0cdc529ca799b9d1d9b9ad16c60258d7097bd",
+       "datavalue": {
+        "value": "/m/05tmz_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "107e7db9eca855a8cdf936e088f0e82dbdea104a",
+       "datavalue": {
+        "value": "106677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "9e920e27e3a9f91de57d51ccdaea7debae67cadb",
+       "datavalue": {
+        "value": "2003375",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "da4cbade11a161f9d79f2eef2dfb6e0c932be6a7",
+       "datavalue": {
+        "value": "NHMSYS0021060439",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "2f7749d66476ff724384004a6f60b720ef4b5ff0",
+       "datavalue": {
+        "value": "63278",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "46951662f8cebf408d80ecff667d641ce1e34d98",
+       "datavalue": {
+        "value": "2776096738",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "49bdbb4b9d949fae350eb1a99f048c909cdccf0b",
+       "datavalue": {
+        "value": "206546",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "8dd5dae8210a1d4e5e0051752b3767575530cd3c",
+       "datavalue": {
+        "value": "16529",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "c40d9273223ab46e19f02ba77b4da45500b1e2ac",
+       "datavalue": {
+        "value": "63738719",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "9e960b66fc06b75a6dbf8344ef0d03611bee2b69",
+       "datavalue": {
+        "value": "7116141",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P3240",
+     "P842",
+     "P6366",
+     "P9545",
+     "P8707",
+     "P830",
+     "P9157"
+    ],
+    "id": "Q934$F4B103E3-E2E4-420F-9C9B-F77FF93C9AA6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4de44771399e58100ec33a67aa39afb2c4f9e346",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7078,
+       "id": "Q7078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q934$68C687D3-DF13-426B-8CA7-554310C5AB5F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "92723e55e2b60719f2e3c3d6ea9c74e5a1eb8d2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7078,
+       "id": "Q7078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q934$3DA51833-BDD7-44C1-A1D8-7A00A366EE26",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thallasintep",
+   "badges": []
+  }
+ }
+}

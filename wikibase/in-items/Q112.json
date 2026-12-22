@@ -1,0 +1,200 @@
+{
+ "pageid": 14213,
+ "ns": 860,
+ "title": "Item:Q112",
+ "lastrevid": 290855,
+ "modified": "2026-12-22T05:40:01Z",
+ "type": "item",
+ "id": "Q112",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Conan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Fermus, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2746b27a2cd5574f1f7f5299dc803ce9cab429c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 97,
+       "id": "Q97"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q112$433BD7E1-CB9D-44AB-B2D0-107112BAE080",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ffe02a75376aa5633a10e735d1da36196be45ad4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 111,
+       "id": "Q111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q112$C92F802C-5DF6-446B-BEF2-C1371E4F7827",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1681775e13a4ae77a5ab29f39e38f53e5963468f",
+     "datavalue": {
+      "value": "277790be-68d7-4b9f-9a2a-84d2671cb018",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q112$C91E0399-07C3-4507-8E74-523AECD90880",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q112$65C0673E-9816-4DA5-8015-D59FDC55AA28",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "376068b53932390f355411fc3aef14affe852767",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 97,
+       "id": "Q97"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q112$0F2BD9AC-2BA8-4ABD-A9D0-F0CE55FED189",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q112$2514DA41-8994-47ED-8080-7AE42903D66B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Conan",
+   "badges": []
+  }
+ }
+}

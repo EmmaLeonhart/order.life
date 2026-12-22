@@ -1,0 +1,100 @@
+{
+ "pageid": 36652,
+ "ns": 860,
+ "title": "Item:Q4863",
+ "lastrevid": 288779,
+ "modified": "2026-12-15T19:31:25Z",
+ "type": "item",
+ "id": "Q4863",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 363: The Waking"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4863$D67CB881-235A-4D22-985A-92D54348D6C8",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e3759b53031a77a7d96ec6ed81a7a9c7a801fe5c",
+     "datavalue": {
+      "value": "363",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4863$EAA34377-87D7-408B-A121-A643110BE075",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "6e21df8fa046c8a7dce65883859fe258e495bc0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4862,
+       "id": "Q4862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4863$C5BA8BFE-8EB2-4336-AB64-9602196185AD",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "caf27d38e26fed10dd1fb887af551f65c815cef7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4864,
+       "id": "Q4864"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4863$CEC7E138-6A02-44BF-AE00-D679B121775A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

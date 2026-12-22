@@ -1,0 +1,100 @@
+{
+ "pageid": 36500,
+ "ns": 860,
+ "title": "Item:Q4711",
+ "lastrevid": 288627,
+ "modified": "2026-12-15T19:20:08Z",
+ "type": "item",
+ "id": "Q4711",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 211: The Black Death"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4711$DB473B9E-5893-460D-ACFE-60B464BD92AE",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ef08b84e993243b25b1c29243622a9f80c8c3af9",
+     "datavalue": {
+      "value": "211",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4711$A8BAE3C9-0349-483E-9367-974D44F1513C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "331308234fd0497208576d5c51cfa94ce7b49225",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4710,
+       "id": "Q4710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4711$1F743A6E-4F76-4046-A8D2-85DF33DAE25F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3452ebc3e8954e0b5cb563f1586f8d67bcb3d871",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4712,
+       "id": "Q4712"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4711$4B91DAC5-E130-4BC3-B1D2-1703755A2DE3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

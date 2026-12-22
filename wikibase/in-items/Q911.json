@@ -1,0 +1,137 @@
+{
+ "pageid": 29642,
+ "ns": 860,
+ "title": "Item:Q911",
+ "lastrevid": 291418,
+ "modified": "2026-12-22T07:29:58Z",
+ "type": "item",
+ "id": "Q911",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rhineheart (ch 54)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Morfawr's son, who lived on the Rhine, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "de09294679c03403852b256634418cd8ec75fbfe",
+     "datavalue": {
+      "value": "f7d81096-0a28-4ead-9a7e-0a45b823dc97",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q911$AA4A97C7-FE2C-4C7C-906A-2C1699E7BD4C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2b4c4ca6c55eb501cde973ddca7efe7370f14f7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 910,
+       "id": "Q910"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q911$9051E85A-3195-4F6A-BB34-419EB2311550",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q911$3BA2A8B7-9E3A-4649-A041-3C6A1D7CB0B7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rhineheart (ch 54)",
+   "badges": []
+  }
+ }
+}

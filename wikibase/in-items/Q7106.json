@@ -1,0 +1,117 @@
+{
+ "pageid": 38968,
+ "ns": 860,
+ "title": "Item:Q7106",
+ "lastrevid": 292784,
+ "modified": "2026-12-22T15:49:40Z",
+ "type": "item",
+ "id": "Q7106",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Diplurona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7106$D80412F0-17BD-4154-9A32-8D38A0CA5AA0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bd1f8076a5aa1eba1fa882c8463fde8a7af4c7cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1002,
+       "id": "Q1002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7106$20177595-BA47-4146-A3E9-533A468A0159",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6ade8818fbcebce9943ef3739441829ce81be96a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1002,
+       "id": "Q1002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7106$A9D0EEB5-6A69-4EA0-9758-254150AD7BEA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f6ff662402c09a00222ec664df7c768e65a1ba72",
+     "datavalue": {
+      "value": "Q221563",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d53a169ae322350030504b8ca29c4731df955e0c",
+       "datavalue": {
+        "value": "Diplura",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7106$2F511488-7E03-4A30-9F96-3F4DAAE38815",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39009,
+ "ns": 860,
+ "title": "Item:Q7147",
+ "lastrevid": 292825,
+ "modified": "2026-12-22T15:53:46Z",
+ "type": "item",
+ "id": "Q7147",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Holostea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7147$0FCD74EB-A075-4A49-A074-0C2821B1B3F1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "196145140dc05d7a68789cde76afe3338b51ddcc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1088,
+       "id": "Q1088"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7147$CFD003A4-47A3-4FBA-B512-BA8E7F1F508F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2a7d00534ae79db12b50bb688c20480192643969",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1088,
+       "id": "Q1088"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7147$AAE964C3-D002-456B-820C-A3DC39A4C56D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e9e07e5099818f3ccd23ea5328fa2d094bbbd5dc",
+     "datavalue": {
+      "value": "Q846164",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ebfbbaae2d37b76a4bea6acc5a451130793e1555",
+       "datavalue": {
+        "value": "Holostei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7147$861F7EEF-38A9-4589-9C3F-71B5CCE4783F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

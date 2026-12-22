@@ -1,0 +1,261 @@
+{
+ "pageid": 30999,
+ "ns": 860,
+ "title": "Item:Q2268",
+ "lastrevid": 282202,
+ "modified": "2026-12-15T14:02:42Z",
+ "type": "item",
+ "id": "Q2268",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dyēus"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "ديوس"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Dyeus"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Djéus"
+  },
+  "es": {
+   "language": "es",
+   "value": "Dieus"
+  },
+  "ext": {
+   "language": "ext",
+   "value": "Dyeus"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Dyeus"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Dyēus"
+  },
+  "he": {
+   "language": "he",
+   "value": "דיאוס"
+  },
+  "id": {
+   "language": "id",
+   "value": "Dyeus"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "디에우스"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Dyeus"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Dyḗus"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Dyeus"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Dyēus"
+  },
+  "tl": {
+   "language": "tl",
+   "value": "Dyeus"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Деувс"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Dyēus"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "帝烏斯"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the sky-father, in the Gaiad (chapter 291)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2b7c0c2c901d47ef7a723ac753c59881f6487df4",
+     "datavalue": {
+      "value": "0a6a4e1f-12d2-48db-a603-43c61648ba0f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2268$85FA0ADD-18F5-499D-AE5B-8DBFDC0B6DE9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2268$EDE041B3-34AB-4F7F-BD66-700CAA989A36",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1e7bd7f26f1ed93eefbecf273053e4a1f96b5ec6",
+     "datavalue": {
+      "value": "Q796807",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a65ccc60c6ca15b71f437665e62effbd923dfad4",
+       "datavalue": {
+        "value": "Dyēus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2268$3D80F79C-7A3F-411D-B2D1-1756905F4016",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "8a2d5870213a7b2d848912cbf359b45fee7b8aad",
+     "datavalue": {
+      "value": "/m/046y0m",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2268$D0898BE2-0278-4F5D-9F84-F8891B9A10B6",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "a1bbb1c75297173093228fc4a289beb6c4e517b1",
+     "datavalue": {
+      "value": "topic/Dievaitis",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2268$8D039B1F-2067-42E6-955F-EB24E6FAA756",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "ce232384b14aa638b553e04bceb5d879ed21315d",
+     "datavalue": {
+      "value": "DB36-D23D-0AF4-5511-6EC9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2268$F81423B2-8448-4A82-B4CF-305A86B6D9C2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dyēus",
+   "badges": []
+  }
+ }
+}

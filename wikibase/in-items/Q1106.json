@@ -1,0 +1,310 @@
+{
+ "pageid": 29837,
+ "ns": 860,
+ "title": "Item:Q1106",
+ "lastrevid": 294332,
+ "modified": "2026-12-22T18:25:08Z",
+ "type": "item",
+ "id": "Q1106",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xenacanthos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the freshwater shark, in the Gaiad (chapter 72)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8ecc20cba5af49094e9e618868d3043d637e7046",
+     "datavalue": {
+      "value": "27887b56-ce2b-49f7-bb3a-cfbf4c76bc39",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1106$0C74B9DE-372A-4306-B430-793F5AB9BD7E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1106$A22A841D-6199-4067-A482-BEB2CBA687EC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "db6521fe4c64eef40163871151cab6c47bad358f",
+     "datavalue": {
+      "value": "Q647507",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d981fbdfc0db93007fbfe901127d10cdf29d8a24",
+       "datavalue": {
+        "value": "Xenacanthus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2a6f6c3a9def6df3b6ded2b241a322f5e71afbff",
+       "datavalue": {
+        "value": "/m/06ft7k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "fc7726cba1cec23ac8fd93b1c1c73adf2cc8dab8",
+       "datavalue": {
+        "value": "4655406",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e530c4b44408241609a155bb9d023fa08c094362",
+       "datavalue": {
+        "value": "80813",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c44369773447e60bc189be63df96b665cc581724",
+       "datavalue": {
+        "value": "3239170",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "f191c04f361990a015a9d31aea9b1c2a32a9a1f6",
+       "datavalue": {
+        "value": "animal/Xenacanthus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "195b8d650e389f23b63e7b90ffa4faa91b5992e5",
+       "datavalue": {
+        "value": "1240007",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "3cf59fd5ff4809b892f718f1e6dc5d3ba97685a9",
+       "datavalue": {
+        "value": "450804",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "eb3bfc396b1e2a611825a741f08e6a233c070dc8",
+       "datavalue": {
+        "value": "2779495311",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "adb90d60768d47377601d84425f35c0be4f58f23",
+       "datavalue": {
+        "value": "4949928",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "e6a535f64eab5add45c6ee0e7b62bad71ad51610",
+       "datavalue": {
+        "value": "concept/82ce6b1a-8607-431a-82aa-ca89a1c7fcb3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P846",
+     "P1417",
+     "P5055",
+     "P838",
+     "P6366",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q1106$E41F113F-C932-4316-9B05-2023A3AB877E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "57a4c8fe8f6828c030921a320befc5ff9fd2bb8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7164,
+       "id": "Q7164"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1106$CCC129B7-D5CF-4FCD-8B81-2508BCC7A392",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c9ee029c31c5f3c717475d08bdf2506567b4d95c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7164,
+       "id": "Q7164"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1106$3F840670-18E9-437B-AB18-C423618DE68A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Xenacanthos",
+   "badges": []
+  }
+ }
+}

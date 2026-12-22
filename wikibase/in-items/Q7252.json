@@ -1,0 +1,117 @@
+{
+ "pageid": 39114,
+ "ns": 860,
+ "title": "Item:Q7252",
+ "lastrevid": 292930,
+ "modified": "2026-12-22T16:04:20Z",
+ "type": "item",
+ "id": "Q7252",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cercopitheca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7252$C6417252-DA93-4E1F-AD92-863AEF29D7AE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "37d2690471358f4f45becfbd380425ac86191266",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1201,
+       "id": "Q1201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7252$9DD3B163-C175-4092-8319-5868CC65576A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7fa2a1381d8fb8afe68ed3cd0d4ca9623e5a993e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1201,
+       "id": "Q1201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7252$4A5DCBDC-74F8-4010-819F-DA43D9B680DB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "00700bce287b641e7a96bde538d9c63b6ce8d315",
+     "datavalue": {
+      "value": "Q182968",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "855a9fbfa17d8fb3fabfddf4329ba55c0be1192e",
+       "datavalue": {
+        "value": "Cercopithecidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7252$561C15D4-F1C1-4AAA-A4C6-10C1C31193CC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

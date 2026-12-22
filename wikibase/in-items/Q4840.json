@@ -1,0 +1,100 @@
+{
+ "pageid": 36629,
+ "ns": 860,
+ "title": "Item:Q4840",
+ "lastrevid": 288756,
+ "modified": "2026-12-15T19:29:42Z",
+ "type": "item",
+ "id": "Q4840",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 340: A Friend of a Friend"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4840$BB7094D8-E238-46ED-8AB5-7E92FCEFE3B5",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "2be1ab2ee50ce16f068a94daa78f5c2e3f2bd89a",
+     "datavalue": {
+      "value": "340",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4840$593A996B-E3D1-4E6A-838E-F8D0168FB66E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3139c26788c3e3fed13729c271db46be913ff281",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4839,
+       "id": "Q4839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4840$113A7CDD-2F43-4314-AB17-0A2CEF0079FF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b4a2d9c3efbb9cb9a2bb3e490bc2ee2483471cc0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4841,
+       "id": "Q4841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4840$AC6DF0C9-3CC6-4BA4-8456-7A3A2CC540B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

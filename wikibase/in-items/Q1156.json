@@ -1,0 +1,957 @@
+{
+ "pageid": 29887,
+ "ns": 860,
+ "title": "Item:Q1156",
+ "lastrevid": 294464,
+ "modified": "2026-12-22T18:38:29Z",
+ "type": "item",
+ "id": "Q1156",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ornithorhyncos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the platypus, in the Gaiad (chapter 115)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "26477f09714505d5702028a11c5a28b5a3af6036",
+     "datavalue": {
+      "value": "996c51c0-f10c-4f8a-bcfa-c15f7df1f039",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1156$667DCE42-191E-4A89-8C89-E755117189AF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1156$3DEA24F0-1BFB-4D16-BA3C-F4E03E6F9E70",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f3a0d7dc3b5423c8aa6fd64179ae7f2b38ea0b66",
+     "datavalue": {
+      "value": "Q15343",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4a87ea4e9741595868823ae5dd97bc0eb7a1a25a",
+       "datavalue": {
+        "value": "platypus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "d9dfa818d972b04cf6da978948e5a8d1636e6d27",
+       "datavalue": {
+        "value": "552524",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "d3383c72638bf0794b6c52d4a34f5325f9ce8f5f",
+       "datavalue": {
+        "value": "9258",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c295599f9ec1d86d8639c9bb4054e037b8eac422",
+       "datavalue": {
+        "value": "/m/05xyb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "5190a8ee10aef01e1ffaac209859c7b8b9174ad1",
+       "datavalue": {
+        "value": "10300020",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "8cfef8e62949506197707c58f82587a627e96d52",
+       "datavalue": {
+        "value": "166835",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4c530dbf8ef8463e1e0835a6e806a3fe6e4fabc0",
+       "datavalue": {
+        "value": "323858",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "dcb9e760a6c2c556e92718ef802bc83c5b34074c",
+       "datavalue": {
+        "value": "2433376",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P627": [
+      {
+       "snaktype": "value",
+       "property": "P627",
+       "hash": "2c1b0de20d46fc2ed4e05b1bd4037c61a5b6ca53",
+       "datavalue": {
+        "value": "40488",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c587ddad3e54dfdcbfcb796b5c4fd88490ae6cf0",
+       "datavalue": {
+        "value": "43236",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "ed40dd76ed5385d1f5d7573145dfb0a85060582a",
+       "datavalue": {
+        "value": "animal/platypus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "443acea197e6b244a782a30419804ccceada62f8",
+       "datavalue": {
+        "value": "platypus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "3458b18be83cc69dd076e839673bffe0f59bdfe7",
+       "datavalue": {
+        "value": "Ornithorhynchus_anatinus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "d616a36b266160b2f68572734d40bfa561150fed",
+       "datavalue": {
+        "value": "00029015n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "72c56ca490f2445a1c637ad2e81049c5c2784e06",
+       "datavalue": {
+        "value": "029010",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "166c20e8364af3466f5d3e2b2701be4997ed4af3",
+       "datavalue": {
+        "value": "10218352",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "5eaf7ea2d3cb50fcfac1086f17e767bb682cd714",
+       "datavalue": {
+        "value": "D010987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6433": [
+      {
+       "snaktype": "value",
+       "property": "P6433",
+       "hash": "0fbd58a9216aea6a14cc2b3856de4dc809c56be2",
+       "datavalue": {
+        "value": "901592",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "5cee93bf3b59e47e51a4777125a011deeb7e0f61",
+       "datavalue": {
+        "value": "Schnabeltier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "fb2095c061601e811fde434fac15fd297d754a88",
+       "datavalue": {
+        "value": "0128262",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "b3ceac948456cdc93355ae61cb5ebfec5a5fb391",
+       "datavalue": {
+        "value": "scot/7948",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "7bb2d1d8c48b4c1e135a816e8fb00ffe5159a176",
+       "datavalue": {
+        "value": "1411527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1e543ffbd89b80b0a0a0ae39fcc8875a72453655",
+       "datavalue": {
+        "value": "2777322942",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6105": [
+      {
+       "snaktype": "value",
+       "property": "P6105",
+       "hash": "7cd7ae1c93cd907c363640eaf536358ebac1a62f",
+       "datavalue": {
+        "value": "86112",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6864": [
+      {
+       "snaktype": "value",
+       "property": "P6864",
+       "hash": "d6522df8a307d5275886d1baef9f58e78033b322",
+       "datavalue": {
+        "value": "83079",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "8ec7eb18167783d9341955c41a4ac843bac4ce05",
+       "datavalue": {
+        "value": "Platypus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3984": [
+      {
+       "snaktype": "value",
+       "property": "P3984",
+       "hash": "179c1097fa27c5d88559acaecc6f0757719d444f",
+       "datavalue": {
+        "value": "Platypus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8724": [
+      {
+       "snaktype": "value",
+       "property": "P8724",
+       "hash": "f36ae9d1b3cf90173f1be3b0b60188940aa2aa67",
+       "datavalue": {
+        "value": "Ornithorhynchus_anatinus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8724",
+       "hash": "cbfef4aeba3d92fd06052b0f0398f7efa2505966",
+       "datavalue": {
+        "value": "Ornithorhynchus_anatinus_(Shaw,_1799)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "6a33ae08e0964d7beb5bd42ba7a7ddf90a8cb9e9",
+       "datavalue": {
+        "value": "27252",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "29f3461b1e5fd7d41c210c9ba18a6805d09e3d85",
+       "datavalue": {
+        "value": "01875951-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8468": [
+      {
+       "snaktype": "value",
+       "property": "P8468",
+       "hash": "89a7949167711f285e76f7ff0bad961f42badd3a",
+       "datavalue": {
+        "value": "836",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "7d25648d33a1e8ee7d5560c2f24fdaf5f79a59d9",
+       "datavalue": {
+        "value": "näbbdjur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "bf5dd3a7909cc6e8f6f82595d7a44b23c3d2afd2",
+       "datavalue": {
+        "value": "nebbdyr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7982": [
+      {
+       "snaktype": "value",
+       "property": "P7982",
+       "hash": "ebcf12edd1784f513d9084243f0d863ce9e9171b",
+       "datavalue": {
+        "value": "13505",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8061": [
+      {
+       "snaktype": "value",
+       "property": "P8061",
+       "hash": "451952fec0a9c03b9fe3d9974ddffecaa86ec639",
+       "datavalue": {
+        "value": "c_331499",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8072": [
+      {
+       "snaktype": "value",
+       "property": "P8072",
+       "hash": "f5a16b7269bb56d591203844733129ea55fc376a",
+       "datavalue": {
+        "value": "139359",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "de2d188b8c7492b69a468cadadf49d329d316d29",
+       "datavalue": {
+        "value": "285500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "7cc557cfc30181789ba47a32fd379670ab60b28b",
+       "datavalue": {
+        "value": "Ornithorhynchus_anatinus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "1f2f6d1b92ab6b3df67304b6bd90365c77da82e9",
+       "datavalue": {
+        "value": "C2777322942",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "fecda6f332ab3d85d3b00703c98a1ca4fa1cdb61",
+       "datavalue": {
+        "value": "næbdyr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "5e54f2ea303fe5a243ffae4aa80f8d251faab066",
+       "datavalue": {
+        "value": "nauka_i_tehnika/biologiya/UTKONOS.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "f9facfb63cbfa2e49264121fd35b502672e810ef",
+       "datavalue": {
+        "value": "74WBV",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "5f02c17bb3f9e39cfed050d810d3665603aeda6a",
+       "datavalue": {
+        "value": "Platypus-W446X",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "9c866a8c50edcf1b34902e7d8175e6c03efe8e14",
+       "datavalue": {
+        "value": "utkonos-dc1769",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "d5c8738715ac535a6179ff98b7c15a6521e00c34",
+       "datavalue": {
+        "value": "C0032212",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2833": [
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "a829b18c9135bd69d3c704e917b9752d12956e96",
+       "datavalue": {
+        "value": "platypus/ornithorhynchus-anatinus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "cabdabb8adcc7af5f5ca95632439efdce7a63119",
+       "datavalue": {
+        "value": "Vogelbekdier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "a094fe6250a6b98e20879f734f7c8b00e8f7212f",
+       "datavalue": {
+        "value": "ornitorrinc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "674f3a7e3e7cba7b8bfd8b2e8c17bca1c7b6ca3c",
+       "datavalue": {
+        "value": "962377",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12560": [
+      {
+       "snaktype": "value",
+       "property": "P12560",
+       "hash": "0a6c2e97a7923b9aa28e189b0d51125b52e95171",
+       "datavalue": {
+        "value": "1000001",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "c66f480dbeac474580de6c4f1a49b3f02609be87",
+       "datavalue": {
+        "value": "5380",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "84272468245b7d4633b4c547c6349fd73df6f2c0",
+       "datavalue": {
+        "value": "166835",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "7be91b5962eca3418475312198958177bfd22f80",
+       "datavalue": {
+        "value": "fr:Ornithorynque",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12554": [
+      {
+       "snaktype": "value",
+       "property": "P12554",
+       "hash": "e4d2c22cf3e93d784cc8b04d6481410e9cec4059",
+       "datavalue": {
+        "value": "Ornithorhynchus+anatinus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "41d149ba4a5c93a3a4f0ca808a38727bdfcd7073",
+       "datavalue": {
+        "value": "B01.050.150.900.649.627.600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "7345b3e7d179a8f5fe67a9184dc52f0f789d8e27",
+       "datavalue": {
+        "value": "platypus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2426": [
+      {
+       "snaktype": "value",
+       "property": "P2426",
+       "hash": "febd2ab19feb2c7ad806d9c0a5d9ba55a2b9a8c5",
+       "datavalue": {
+        "value": "Ornithorhynchus-anatinus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "fee6ea808434b9ee834be098a8bb4ac55978277e",
+       "datavalue": {
+        "value": "concept/63781eaf-22ef-4b94-8cb0-2b83b6343386",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "bf9c378eeb0e4ea06e44eddf3e2255625ce713bc",
+       "datavalue": {
+        "value": "platypus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "72275b48b8fe95f0324a7ccce95ad79d5ee6a527",
+       "datavalue": {
+        "value": "160644",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P646",
+     "P959",
+     "P842",
+     "P830",
+     "P846",
+     "P627",
+     "P3151",
+     "P1417",
+     "P3827",
+     "P4024",
+     "P2581",
+     "P4746",
+     "P5055",
+     "P486",
+     "P6433",
+     "P6573",
+     "P1296",
+     "P7033",
+     "P1245",
+     "P6366",
+     "P6105",
+     "P6864",
+     "P8408",
+     "P3984",
+     "P8724",
+     "P3606",
+     "P8814",
+     "P8468",
+     "P3222",
+     "P4342",
+     "P7982",
+     "P8061",
+     "P8072",
+     "P2004",
+     "P6039",
+     "P10283",
+     "P8313",
+     "P6385",
+     "P10585",
+     "P7502",
+     "P11514",
+     "P2892",
+     "P2833",
+     "P12086",
+     "P12385",
+     "P9157",
+     "P12560",
+     "P12596",
+     "P10907",
+     "P12800",
+     "P12554",
+     "P672",
+     "P11137",
+     "P2426",
+     "P13591",
+     "P13772",
+     "P13613"
+    ],
+    "id": "Q1156$DBA8B483-3006-4804-B381-A24CF3EC414A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0de506c016767571c4c2fc696a8be62a55465d02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7213,
+       "id": "Q7213"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1156$EBA78AE8-6AC0-4A7C-BD40-02189041103B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a08219e1dd651a71b5439f68515759dfa907dc3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7213,
+       "id": "Q7213"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1156$2CAD398A-6066-4EFB-96E8-2B9D6A9EBE7D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ornithorhyncos",
+   "badges": []
+  }
+ }
+}

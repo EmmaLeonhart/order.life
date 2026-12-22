@@ -1,0 +1,611 @@
+{
+ "pageid": 29835,
+ "ns": 860,
+ "title": "Item:Q1104",
+ "lastrevid": 294328,
+ "modified": "2026-12-22T18:24:44Z",
+ "type": "item",
+ "id": "Q1104",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Batos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Selachios, the rays and skates (parent link to add), in the Gaiad (chapter 72)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "90a0b8394407d01e15c2b6df24534b55ffbecf12",
+     "datavalue": {
+      "value": "6fb14815-d44f-474f-9185-79c5baa83a98",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1104$C92188D6-62E6-4A84-9F8D-ECD021A99D04",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "200b93a7003f352e69ce78de3b355701e00d88ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1103,
+       "id": "Q1103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1104$02A8AA74-03A2-4AC4-827F-4ACE699B62F8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1104$0CCCBE4F-DC85-4657-B6C6-6A7E1A38B236",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2e65995cd436e3a2e28f9a2e52e5e52f48ef108d",
+     "datavalue": {
+      "value": "Q6495741",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "933532f5eddf63c45f8441a700e56ace6103de02",
+       "datavalue": {
+        "value": "Batomorphi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "cfbc7aa689fb2072f317984a9e75a03cf95410f8",
+       "datavalue": {
+        "value": "00561770",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "46f1b0f66e141042a3af16b7798d6a49d39e722d",
+       "datavalue": {
+        "value": "/m/0m53l",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "1e5c3d12a6b6ef1c59776193be065fa6f8040589",
+       "datavalue": {
+        "value": "563992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "d5fe87e0bf83f7edae3e865afa50a39ace0fd47c",
+       "datavalue": {
+        "value": "117893",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "2eb4a36bb2199fcd6150b19c3fa86f02c99ab71f",
+       "datavalue": {
+        "value": "368409",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "c33dad856b41b5e5e3acc89b2d02def51b9bc1d3",
+       "datavalue": {
+        "value": "4613930-8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "9b36bcc5bebcf0bb487689bb344ef933422dd0f7",
+       "datavalue": {
+        "value": "Batoidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "3bfd61b414bebc536d63c223335eb62481c7c6e0",
+       "datavalue": {
+        "value": "3667851",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "8306156acf55114cf4ca6f5e053d24e2b3d29442",
+       "datavalue": {
+        "value": "218955",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "bb9502e5c1f9b7b0ba3ccaf1c4864bc7479f46c9",
+       "datavalue": {
+        "value": "448201",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "413e3b22b2101500ad24d2812033eaa2ea520d1b",
+       "datavalue": {
+        "value": "topic/Batoidei",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "789a50028a40388442349e624a31f01d1f50da27",
+       "datavalue": {
+        "value": "scot/9974",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "f6dc55e8c08db0d3f3cecda1f82f4f7ebb60551b",
+       "datavalue": {
+        "value": "421030",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f01647c32cb6365733db945bdf960f3495476e74",
+       "datavalue": {
+        "value": "2780112126",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "2434fb4cb5f83803de8eae28a921524dc8525030",
+       "datavalue": {
+        "value": "Ray-Fish",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "eac1853688dd5cfb97664dd7d4998bdb38d99e7b",
+       "datavalue": {
+        "value": "sh85111253",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "ac0da99878ffedb394671c63fda0871a93a81240",
+       "datavalue": {
+        "value": "rokker",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "5335bb2f86060d72e1fa6046058a73ef675c9688",
+       "datavalue": {
+        "value": "01498342-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "38ad0bf77402912cd29437abae206e634433c1a7",
+       "datavalue": {
+        "value": "taxon/70982F54-4D0C-4842-9939-8E5864CED1FF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "6e995773b25a9426da3be57600eb85ba0e2b95be",
+       "datavalue": {
+        "value": "183686",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "37f73dd731e7cf82fbe318228bc80347dd0411f8",
+       "datavalue": {
+        "value": "987007563127805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "319b8560a2ffd7be599dcbcdf0401073ae815f59",
+       "datavalue": {
+        "value": "C1056318",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "bde39c9cb16fb1647ed5135b19d1d68f5c1972ce",
+       "datavalue": {
+        "value": "195928",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "590a3dc9756613dc6b9e4d20f7d207be6bc6b3a8",
+       "datavalue": {
+        "value": "29812",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "d764b41793d85572f88e75bb7708e0d2f321c41b",
+       "datavalue": {
+        "value": "fr:Raie",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "8e319b0b9deb7e6d2413bfe4aa328b2541c5d1d6",
+       "datavalue": {
+        "value": "concept/b94582b5-93df-4906-bd18-b91670505da8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "64820ebe03a448204c5fcbd1b510a0ab5f1bce9a",
+       "datavalue": {
+        "value": "4ADJWu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "1d1054abf8621021c59da8370937ca6803f1a803",
+       "datavalue": {
+        "value": "Q292478",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "5b7f36291dd658c9bd05351cd7ddcd180c611715",
+       "datavalue": {
+        "value": "109210",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P349",
+     "P646",
+     "P815",
+     "P685",
+     "P850",
+     "P227",
+     "P4024",
+     "P2924",
+     "P842",
+     "P3151",
+     "P1417",
+     "P7033",
+     "P1245",
+     "P6366",
+     "P8408",
+     "P244",
+     "P8313",
+     "P8814",
+     "P9495",
+     "P10565",
+     "P8189",
+     "P2892",
+     "P9157",
+     "P12596",
+     "P12800",
+     "P13591",
+     "P14541",
+     "P11493",
+     "P4802"
+    ],
+    "id": "Q1104$31FACA68-CE5F-434D-8ACA-1A830B7278CF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "56f382bfac5bbbe693fbceb46c8819dbd0a0ec6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7161,
+       "id": "Q7161"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1104$CD612334-1DAA-42DF-91B6-603833B37E85",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d44e38d19c6f0f310127278bc36d743038320625",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7162,
+       "id": "Q7162"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1104$EE51A66D-23EF-406D-B8E4-CD7FBAB44FAF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e94c5e9289c9ad5e2aaa2ba8919b92855c2a8186",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7162,
+       "id": "Q7162"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1104$025AA3FE-E864-4198-BE88-7F1B187E19FD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Batos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "pageid": 14228,
+ "ns": 860,
+ "title": "Item:Q127",
+ "lastrevid": 292021,
+ "modified": "2026-12-22T09:08:31Z",
+ "redirects": {
+  "from": "Q144",
+  "to": "Q127"
+ },
+ "type": "item",
+ "id": "Q127",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chloroflexa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Prasina, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "58b4b501ed0c3f51fae9ae2e233efc666251ce21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 114,
+       "id": "Q114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q127$A96E3158-CD79-4831-9E66-4FA2F6EB77F9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "885896bf3146e4fda6d625c67a098acc889a2255",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 126,
+       "id": "Q126"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q127$7336A34F-CCCA-4DA8-AB34-485D59E5A813",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5b037897910dd5ff501135e6181f526f0cdb8f7a",
+     "datavalue": {
+      "value": "Q21442539",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0da9352161ecb1eb3a182ff9afbcae00458f7634",
+       "datavalue": {
+        "value": "Chloroflexota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q127$5C3399E0-ED2B-4942-945F-7D38888FAA2B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0581bc52b271b7b0b85d013e73686661a0174906",
+     "datavalue": {
+      "value": "b33dbb5c-ef3b-4568-a6d5-1221627e9ca6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q127$1D20AA1F-B9D5-4CCA-AD60-EF5A5A62C083",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q127$FA0EF9D8-A58A-48AA-BA3E-27A4AED77287",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "51c1914b339d3536b3ab85b72757d31b73770d57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 114,
+       "id": "Q114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q127$FB4728A8-3686-44C2-819B-47B06EA80534",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q127$CE69E23A-5062-40CE-A637-884C2A16C505",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chloroflexa",
+   "badges": []
+  }
+ }
+}

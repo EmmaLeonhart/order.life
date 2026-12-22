@@ -1,0 +1,180 @@
+{
+ "pageid": 38772,
+ "ns": 860,
+ "title": "Item:Q6910",
+ "lastrevid": 292588,
+ "modified": "2026-12-22T15:30:05Z",
+ "type": "item",
+ "id": "Q6910",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Craniida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6910$94A7B115-F008-4F56-84BA-CB2251DA5B58",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0b145f07e1c90988dc2c55799fd136333d69ef73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 597,
+       "id": "Q597"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6910$2D0D7DBD-9746-480D-BB18-990345F77DFE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "485ec7523ebb682f72900b5a1904026836f1848b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 597,
+       "id": "Q597"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6910$18E83520-6558-4075-8A38-995FE58FBD88",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "720312bf300e3cc76ae6845e7747b4868117eda5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 585,
+       "id": "Q585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6910$26FAC1E4-0ABE-44AD-A3E7-09411746F914",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6910$824639BB-A48F-4025-B3BA-84A68FA07092",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "b8de9676c5e094202d8a24c8a76a9baf6cf1bd05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 585,
+       "id": "Q585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6910$092066C9-6F0A-437E-9E02-13FCB27F6B48",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ad4c5a2c739275a0236927bb145beba5e0103224",
+     "datavalue": {
+      "value": "Q3272679",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bacf791cdd2e30af0db7b0a02ba71538eabeb57c",
+       "datavalue": {
+        "value": "Craniidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6910$FA8DECB9-EDE4-4501-A8B6-CB633C792FF3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

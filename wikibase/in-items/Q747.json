@@ -1,0 +1,572 @@
+{
+ "pageid": 29478,
+ "ns": 860,
+ "title": "Item:Q747",
+ "lastrevid": 293555,
+ "modified": "2026-12-22T17:06:56Z",
+ "type": "item",
+ "id": "Q747",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Phyllos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3a05eb2f0d0599bd3fd30bd35c73ae6779ac6171",
+     "datavalue": {
+      "value": "bfac540c-79f4-490e-8762-ce4cebd4d003",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q747$4ABDD064-F1D7-4644-A90D-5A2B439F32CA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e5cb3fa0a27ec1340898bd20b354b4daf2fa053c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 742,
+       "id": "Q742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q747$FCE11E94-CA71-40E0-B3AD-0D94FF391EC6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q747$6958D0FE-9614-4913-B0A9-1586017CBC56",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0f7d6fa568d2af04450fa9346b6da78238753c8e",
+     "datavalue": {
+      "value": "Q733080",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6b20bf19d4bbb347874376e507668eaaa0c0d496",
+       "datavalue": {
+        "value": "Phyllodocida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "41e221d842e251931a03bbfa2fb6e13561eaa3ce",
+       "datavalue": {
+        "value": "6348",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "605c3c37d39dca7e5c5beab80949ba45e46a27bf",
+       "datavalue": {
+        "value": "555674",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "bd1a19df0ecb655666e263339d8ed73cf98d2875",
+       "datavalue": {
+        "value": "914225",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "9effb8d657848f12774fe38db09742e008260c3d",
+       "datavalue": {
+        "value": "/m/0gx_gwq",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "8d1ef578f1d1d16a4669b6768da1745a454ebb94",
+       "datavalue": {
+        "value": "892",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "641a7b4155d022bb7741c048977bb8a96e789170",
+       "datavalue": {
+        "value": "3000099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "928c48e6ec161c2a850760fa18a4df32881824cc",
+       "datavalue": {
+        "value": "1079",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "e6c2024b5855ce4820eaabdaeeba91ca1b968fa8",
+       "datavalue": {
+        "value": "c4aaa0e1-7e56-4113-9e02-6f0ddc34e0ec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "34feeca7e828a94025e2f42c737b5414f464c277",
+       "datavalue": {
+        "value": "1PYLDO",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "ee1cee81f9e6669b95d4fe9e1ddb48c33268a71f",
+       "datavalue": {
+        "value": "138041",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "7c573c768507918a24862a6d63397b6557c3b144",
+       "datavalue": {
+        "value": "NHMSYS0021048831",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "619bb4e2cf372c30e22cda31457714afeb7e0594",
+       "datavalue": {
+        "value": "354930",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d8614d58fceb9f3bc3eefd17df5629ce8434a3ef",
+       "datavalue": {
+        "value": "animal/Phyllodocida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "c2ce02f9851164cc2c6ad9ee60529cca6ac4bfc4",
+       "datavalue": {
+        "value": "12234",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "97d60aa92c59e59b681cb5796cbc443b1b713ba2",
+       "datavalue": {
+        "value": "67314",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "570b5ee11e7522928274d0eeefb16368b3feb59c",
+       "datavalue": {
+        "value": "2776570834",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "de421f14658382e48e116e71827c1b39f55a2fff",
+       "datavalue": {
+        "value": "25265",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "a56bfa1e80e5854499da185bd7db5705073baa12",
+       "datavalue": {
+        "value": "36",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "ae57632f79bf8356b884b4c9ef90891b5c24e6aa",
+       "datavalue": {
+        "value": "2D1987E4-FFF0-733F-FF23-FF14F6DF6049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "8320db1eb6803db8e318fb8a5de34c9e2c4d111b",
+       "datavalue": {
+        "value": "039487A1-B453-FFCD-F6F4-FAFCFE8DFBC6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "f749b6d1a9bff5317fdd25efea18abf1a040407b",
+       "datavalue": {
+        "value": "Phyllodocida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "3a1f7f38a44b288fb99da9dbc8dfa5a650514f01",
+       "datavalue": {
+        "value": "BMH5H",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "d88e5058b7e87840553fd1d586685f210cefedc7",
+       "datavalue": {
+        "value": "987007545893505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e56f93cf9b81fbfad83db2f1fa4b5509a7e1bee5",
+       "datavalue": {
+        "value": "2561579",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "1d495c9c7b076b78db08c67e62ae4b3025d413ac",
+       "datavalue": {
+        "value": "C0997996",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "5907ba795692af5d0e738f96c060dc97c758374d",
+       "datavalue": {
+        "value": "153423",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "97eecfe6a86019547463e63b4ee9259d72169d96",
+       "datavalue": {
+        "value": "concept/8af474ba-3b23-44bc-867d-7d8988f9d12b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3031",
+     "P3405",
+     "P3240",
+     "P842",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P6039",
+     "P10585",
+     "P8189",
+     "P830",
+     "P2892",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q747$31BF17FC-F00E-43A3-9987-85A6BE53A626",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "62b9cd2a467dec26796a29cd42ef3bd503e21c46",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6980,
+       "id": "Q6980"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q747$0236A9DA-68DF-45BC-A6E2-08F3EF26C631",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9b6e62c2482a59afaec7586423d78eb1eb80f16e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6980,
+       "id": "Q6980"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q747$6AD4CCC7-C7BA-4252-A82D-079B32FCDB6B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Phyllos",
+   "badges": []
+  }
+ }
+}

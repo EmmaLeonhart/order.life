@@ -1,0 +1,349 @@
+{
+ "pageid": 29851,
+ "ns": 860,
+ "title": "Item:Q1120",
+ "lastrevid": 294373,
+ "modified": "2026-12-22T18:29:12Z",
+ "type": "item",
+ "id": "Q1120",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eoraptoros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 88)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5462c4b75c0bd00de8ba27844906c13847c01191",
+     "datavalue": {
+      "value": "02f9cb4a-a426-42af-bb9e-04b6e844f675",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1120$2623D5D6-595A-420B-8E5C-6EC2D532B606",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1120$F39BFEA4-6532-4305-9044-0BCEB4E7151C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ac139346bd6b2a96818b39d682bf90766192c96a",
+     "datavalue": {
+      "value": "Q130988",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1d39021a8482b17a1b6535cd90378a0544b598c1",
+       "datavalue": {
+        "value": "Eoraptor",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "5c3c1398002643db0579630d9e2c84e1237ff203",
+       "datavalue": {
+        "value": "/m/02xg60",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "b5623a967273119a224b3b2021a6b01a6af50d7f",
+       "datavalue": {
+        "value": "4818374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a1f21d8007b12d8268c72c90881c57742b7b7ff1",
+       "datavalue": {
+        "value": "57453",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "57005d8ad8dcbe3ec56f17af244434dce35ad673",
+       "datavalue": {
+        "value": "animal/Eoraptor",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "d678d07dc4c4a58ac0aece57a534acb9fd136d99",
+       "datavalue": {
+        "value": "1012803",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "a67ae025ff8b3f85a80ede84bf10908d77470cf4",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Eoraptor\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "8f8d2602e364a2845967b9c08147e3e329bc83b6",
+       "datavalue": {
+        "value": "2780299942",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "8db988b861a288a8f6700b7b19a0833d85422d75",
+       "datavalue": {
+        "value": "01717775-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "629b495b298d29d4280c19b09786ed4f2868056c",
+       "datavalue": {
+        "value": "47459582",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "caa8c211f1df6cd01f0ddedc02cfa8af08b005d2",
+       "datavalue": {
+        "value": "4128616",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "6677a38a1f0362fddbae138b01e0039911b41ad9",
+       "datavalue": {
+        "value": "fr:Éoraptor",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "fb4f4d93e1c716b6d5473c2b05d0623dbe93f0a5",
+       "datavalue": {
+        "value": "i44324",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "892ba79575c001eaaf692a42018eed598cb087ff",
+       "datavalue": {
+        "value": "concept/4c45020c-d38b-4216-9db4-8feeab1b0361",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P1417",
+     "P5055",
+     "P4839",
+     "P6366",
+     "P8814",
+     "P830",
+     "P9157",
+     "P12800",
+     "P5063",
+     "P13591"
+    ],
+    "id": "Q1120$DAAF4246-65DB-45C9-BAAB-D3DEFA1E85F7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f51264ccb1b6fcf615086b513f6c52e660fe50bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7178,
+       "id": "Q7178"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1120$5529C860-F78B-44B1-A51B-1F1E36DA1D0E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f3ba510aac14753e8cf309ef6182d250e46102af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7178,
+       "id": "Q7178"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1120$096FED75-5AB7-4710-9F0B-3C51A4F6AC81",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Eoraptoros",
+   "badges": []
+  }
+ }
+}

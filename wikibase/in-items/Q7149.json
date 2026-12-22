@@ -1,0 +1,159 @@
+{
+ "pageid": 39011,
+ "ns": 860,
+ "title": "Item:Q7149",
+ "lastrevid": 292827,
+ "modified": "2026-12-22T15:53:58Z",
+ "type": "item",
+ "id": "Q7149",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cordaia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7149$7E6D6BAE-2408-4AD6-AEED-05137D09D206",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "95540ff47e40c7b83ed1d407fbacf0eead4081db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1090,
+       "id": "Q1090"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7149$A50386E5-8760-43E6-AB48-FA266927AE77",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e97068874766847b94fe8fbb79db5696841a5c91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1090,
+       "id": "Q1090"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7149$17A57742-2146-48A9-BD3D-B22E3127FD16",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ce7a779d32d7b3ae3d6138bb7c3c6e9fa8a312e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 944,
+       "id": "Q944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7149$5EEFF071-0789-4E9F-B1F0-8EE0EB800828",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebf60952a07c4b7b115770efa8282884d37b9af9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7086,
+       "id": "Q7086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7149$BDBA7848-6699-4AF9-A112-7A3790C83739",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f5e12446fd73cef5952e3ae46aedbcb9ca92a6b5",
+     "datavalue": {
+      "value": "Q422417",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b11018efcf9e7a4f98f95962087892f84ab9531c",
+       "datavalue": {
+        "value": "Cordaitales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7149$32446CC5-4699-42BF-BB59-60EC82344229",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

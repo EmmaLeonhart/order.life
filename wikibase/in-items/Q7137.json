@@ -1,0 +1,117 @@
+{
+ "pageid": 38999,
+ "ns": 860,
+ "title": "Item:Q7137",
+ "lastrevid": 292815,
+ "modified": "2026-12-22T15:52:48Z",
+ "type": "item",
+ "id": "Q7137",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dimetrona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7137$E2F8FA16-3793-44E0-A3CF-383D34F3840B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "956894b9acef06e97f2f2b8a4957b3ed925f37b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1074,
+       "id": "Q1074"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7137$342DE548-DBE8-4090-AD4F-F43758FDA5E1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1111fc09a9686602e07f745363f9f42103288db8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1074,
+       "id": "Q1074"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7137$F1F2AF26-5A8F-4024-A32F-FF8993576D86",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6deb3a65de469bcf324b52e4e7ff3e2389282fce",
+     "datavalue": {
+      "value": "Q130869",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0088cd8b6b0de8fb0006ee110bae57038dd0727d",
+       "datavalue": {
+        "value": "Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7137$23D928B4-39E4-485A-B86D-A31A70FB40F4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

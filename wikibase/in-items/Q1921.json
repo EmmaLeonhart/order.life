@@ -1,0 +1,612 @@
+{
+ "pageid": 30652,
+ "ns": 860,
+ "title": "Item:Q1921",
+ "lastrevid": 281868,
+ "modified": "2026-12-15T13:37:26Z",
+ "type": "item",
+ "id": "Q1921",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chen Youliang"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Chen Youliang"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Čchen Jou-liang"
+  },
+  "de": {
+   "language": "de",
+   "value": "Chen Youliang"
+  },
+  "es": {
+   "language": "es",
+   "value": "Chen Youliang"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Chen Youliang"
+  },
+  "id": {
+   "language": "id",
+   "value": "Chen Youliang"
+  },
+  "it": {
+   "language": "it",
+   "value": "Chen Youliang"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "陳友諒"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "진우량"
+  },
+  "lzh": {
+   "language": "lzh",
+   "value": "陳友諒"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Chen Youliang"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Chen Youliang"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Чэнь Юлян"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Chen Youliang"
+  },
+  "th": {
+   "language": "th",
+   "value": "เฉิน โหย่วเลี่ยง"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Trần Hữu Lượng"
+  },
+  "wuu": {
+   "language": "wuu",
+   "value": "陈友谅"
+  },
+  "yue": {
+   "language": "yue",
+   "value": "陳友諒"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "陈友谅"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "陈友谅"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "陳友諒"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "陳友諒"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose fleet broke at Lake Poyang, in the Gaiad (chapter 212)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "07ff5681942ad8fc37f8a8933adc9b1c1596b01a",
+     "datavalue": {
+      "value": "a46137de-b572-4d8b-9728-9ff9ae45717e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$67188C0F-CB4E-4496-8107-1B35781DD488",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1921$18A1B6C7-5530-49C8-8C70-B8D40AEA612B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "01495134ecdc443dc557e83da7025004c1d8d445",
+     "datavalue": {
+      "value": "Q1336609",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b8c72ef5eeca1522f3ce8f92c4a83c627f45ca2f",
+       "datavalue": {
+        "value": "Chen Youliang",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1921$3E9C1C0A-0AAD-4F35-B3CE-A83F063DBE2F",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "413efd35cd422c7ea9f25dcb85e84b69bcbf99e5",
+     "datavalue": {
+      "value": "/m/024_27",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$E5CAB79F-6EA2-4F02-B307-C55EE9919814",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9f40d6efea99635e0236e503c70829d6fa533928",
+     "datavalue": {
+      "value": {
+       "time": "+1363-08-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1921$03D99C3B-6C73-4796-AD5D-5CE9172D4EEF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bc8be4d987e7d88ca54106008d8bdfacbe0f37bd",
+     "datavalue": {
+      "value": {
+       "time": "+1320-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1921$3F21E360-7F50-48C5-9316-8375F94F3585",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "4936893542dc9d7974b9d3233a7abcc5f4798f7b",
+     "datavalue": {
+      "value": "21061397",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$644BA131-AB19-4838-B3B2-64C1FBE0D4ED",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "231eec7ec925026f262c80d5a97af03f0d9e66c0",
+     "datavalue": {
+      "value": "117563",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$051E8B7B-89D2-4240-941A-25D2551083A2",
+    "rank": "normal"
+   }
+  ],
+  "P497": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P497",
+     "hash": "1ff033a2f29adf166b0399c306b5ee356f91c55e",
+     "datavalue": {
+      "value": "0066246",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$F3BA77EC-5633-40E9-B04B-2AEB1012817B",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "65a1f6d8796275cae54573e3f6f5ebf4797bdc0c",
+     "datavalue": {
+      "value": "n83171128",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$5020CD49-B97A-4D0B-9BCC-7BA968F94EB5",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "5f9cd852631734631874d57e6dc225d6ef64fd3d",
+     "datavalue": {
+      "value": "biography/Chen-Youliang",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$6099DEFB-F112-427B-B7A0-5BD579C4B449",
+    "rank": "normal"
+   }
+  ],
+  "P1187": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1187",
+     "hash": "04ab73e5797267c05daf3505a21d86fd88fbbbbf",
+     "datavalue": {
+      "value": "A011750",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$1E8041AE-482C-4484-8902-039C76DB42F2",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "bd1fcc0abe918d6a4aaf9aa21cad17b6bc00ed9e",
+     "datavalue": {
+      "value": "0000000063474829",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$772169B9-DFC3-4E74-BA30-191E5DAD5420",
+    "rank": "normal"
+   }
+  ],
+  "P6705": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6705",
+     "hash": "23ec5748bd35aee25fb6860c70d3ae0c47abe9bf",
+     "datavalue": {
+      "value": "009792",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$523830B5-9A6D-4D49-BA18-B4D3B8EF14F1",
+    "rank": "normal"
+   }
+  ],
+  "P1315": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1315",
+     "hash": "d6015850c3803ad761bbdf3f08d7bd69aafc08ea",
+     "datavalue": {
+      "value": "1337425",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$D36522EB-5963-4854-BF78-3ABD92AC98BE",
+    "rank": "normal"
+   }
+  ],
+  "P5909": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5909",
+     "hash": "941abeabf12892de3f38f94cd50fb08a3ff026cd",
+     "datavalue": {
+      "value": "9811105920403406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$6D989BF0-A9BF-472D-B714-98D855484CD3",
+    "rank": "normal"
+   }
+  ],
+  "P9613": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9613",
+     "hash": "267099de6cf880a3011d4ffbf408c376c85898ef",
+     "datavalue": {
+      "value": "123073",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$504A1F2D-F076-4C11-BA60-E5D03673E6ED",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9613",
+     "hash": "09c0c571217b3fca8735451c0f89a7acbbfb51ee",
+     "datavalue": {
+      "value": "206644",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$B109B955-6E40-4C28-B0B7-591DB0A21057",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "d3f5c0fd5e2e7def550974079851fdaecc845109",
+     "datavalue": {
+      "value": "2503008",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$5CF524EE-4516-40A8-8FDF-E4F8B538DF91",
+    "rank": "normal"
+   }
+  ],
+  "P10565": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10565",
+     "hash": "3a8487ffacfd0a27d64171259b72d99873953033",
+     "datavalue": {
+      "value": "88510",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$B3FD671E-8B5A-4770-AC2C-28AE3C77FFC6",
+    "rank": "normal"
+   }
+  ],
+  "P11835": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11835",
+     "hash": "2a4dd89609aad52fd9f9e4c29435be39f07a3f54",
+     "datavalue": {
+      "value": "4729",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$13140114-A07B-4755-ADCF-915ED08318F1",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "6547e2641bbc3d22387676a3ebf37ad5e530ba3e",
+     "datavalue": {
+      "value": "E39PBJgmJQFMDthWDDV3KPm68C",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$91FA2668-0F8C-4DF9-8831-F4B71D5D73D3",
+    "rank": "normal"
+   }
+  ],
+  "P13030": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13030",
+     "hash": "81dfeb32374b4bbd4485ace6668a3eeab8e25de6",
+     "datavalue": {
+      "value": "person/14613",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$341383C8-D4D8-45FB-8FEE-C442E938085F",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "6f6930adfaa92110493c5f9f66c8207be5a06761",
+     "datavalue": {
+      "value": "person/6026ffd5-89e6-4355-93bc-4382ebfb8c91",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$46DCE6EA-87C9-4395-8F77-E8C38B4A38A4",
+    "rank": "normal"
+   }
+  ],
+  "P14541": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14541",
+     "hash": "96e13dada704a04e6318e930422b9fd9b543522a",
+     "datavalue": {
+      "value": "2xwG5s",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1921$F88D40DD-E266-43DB-B6B9-25FE9477A948",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chen Youliang",
+   "badges": []
+  }
+ }
+}

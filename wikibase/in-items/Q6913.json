@@ -1,0 +1,180 @@
+{
+ "pageid": 38775,
+ "ns": 860,
+ "title": "Item:Q6913",
+ "lastrevid": 292591,
+ "modified": "2026-12-22T15:30:22Z",
+ "type": "item",
+ "id": "Q6913",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Adelopsa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6913$81DC1B16-1796-4B4D-BEBC-BFBAB52866E7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "218065bd0e4596e9e4b96a2abbaa28ad8585d8bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 603,
+       "id": "Q603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6913$5B70314E-2D4C-4C24-ADFF-A4AD9F21336D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e1cf580a22cd1492177e1a8e3b37183389224bf0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 603,
+       "id": "Q603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6913$F2C58A90-1524-41F5-B589-64FD1760B01B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4346a0c857ef05c2bbb27baefb13ad74e7404060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 590,
+       "id": "Q590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6913$EC6D3E6F-7DCB-43A4-98D7-A0E9242700E8",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "eed9775c5dbfdeee08f5c9ce04447ce09b526ea4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2977,
+       "id": "Q2977"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6913$2BBC08B5-0D55-46DD-8A50-73C8AD27A696",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "1fce4c1f5218791ab20eeed58a421b89db9eeb4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 590,
+       "id": "Q590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6913$8AC8D0AC-A612-4EAD-A17C-B96ACEB9466F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b85468fa4083cb04a38326c29d50e00c017dfa7f",
+     "datavalue": {
+      "value": "Q4682031",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "82169f2dc4118174e6db3d3482380b347c7f03c6",
+       "datavalue": {
+        "value": "Adelophthalmus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6913$EB75ACA0-C87F-4E75-8013-831837B7C9BB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

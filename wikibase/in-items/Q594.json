@@ -1,0 +1,464 @@
+{
+ "pageid": 14695,
+ "ns": 860,
+ "title": "Item:Q594",
+ "lastrevid": 293273,
+ "modified": "2026-12-22T16:38:49Z",
+ "type": "item",
+ "id": "Q594",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hoplos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Malacus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e91b060b36c04cc5d4e1e5f7ea89ef994d50f318",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 584,
+       "id": "Q584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$741EFB5A-158F-432E-8F77-D6F831BDD898",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "89b79b1e3d646245cc83d518d23864525415d5c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 595,
+       "id": "Q595"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$D37A5F82-8A93-49CA-961F-64D7101E9628",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a03f525087dbcc7ea5ecb914e3b15c9c5a2485b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6907,
+       "id": "Q6907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$B4D6821A-6131-41FC-8D09-BE2B8095A7A3",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "98557f4931690443c95c7025b52f14574613bbea",
+     "datavalue": {
+      "value": "894bd7ef-9de8-4685-96f2-98fa1e5df287",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q594$34C55199-456B-48C0-BDD1-A43956D4E459",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "fd1ddba416246ad9890814630d4b970785ecd51f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 584,
+       "id": "Q584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$5EA006BB-9EC8-4FD6-9C4A-73AD7F82CEDB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q594$EEF058E4-6FA5-4B84-B064-850A0B28ED6B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1c85880036c08f239115c6048f7b9ac0a3d6fb57",
+     "datavalue": {
+      "value": "Q625077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e085bef4f511736b773b8c065a7ed54b95165470",
+       "datavalue": {
+        "value": "Hoplocarida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "97670407764931ab140a0d82815fffe240b360a1",
+       "datavalue": {
+        "value": "75389",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "2517c217ec05ec16e4fa2f22646a064a10c3133d",
+       "datavalue": {
+        "value": "99139",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "06db693f16a5bb49214fe005e3d9452e9bd8ae06",
+       "datavalue": {
+        "value": "/m/09v4y4g",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "c07afb479a128be8b6a9797073d7570a9e142969",
+       "datavalue": {
+        "value": "2624868",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "430fcac7cf893e781142dad8a5b2b42445560250",
+       "datavalue": {
+        "value": "1087",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "e9ad655a92f8a3687e8793507ff267416b224f8d",
+       "datavalue": {
+        "value": "1HOPLL",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "9d4d44e39c168ed264e2087919938f26f447495a",
+       "datavalue": {
+        "value": "133262",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "328c3924e73241763941515a82cb94718e56048c",
+       "datavalue": {
+        "value": "288ea518-f102-4d9a-9c76-5969e6566e81",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "c0e27ca6f810daff4271617510dc76521b0b63a2",
+       "datavalue": {
+        "value": "animal/Hoplocarida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "78b4e985fc00a2da353ce263bb4996b271dc8334",
+       "datavalue": {
+        "value": "2776117663",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "95454c55e806d5497895d40b867bc78b9152150c",
+       "datavalue": {
+        "value": "Hoplocarida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "418dca8d2e4bbe1d7cc2dab79d27389353ac6790",
+       "datavalue": {
+        "value": "C1031237",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "0371ea9bfc29c38f8aa96c6ab83b350507d5671a",
+       "datavalue": {
+        "value": "NHMSYS0021050822",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P850",
+     "P3031",
+     "P842",
+     "P2752",
+     "P1417",
+     "P6366",
+     "P6039",
+     "P2892",
+     "P3240"
+    ],
+    "id": "Q594$85D8D561-9C62-410C-AC1A-0BC55CC4A412",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$F91E6F2A-0327-4245-B0EE-083BE3B80C4F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5c9490d4e07fe9e55625492f7fe9b21ab6061fa1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6903,
+       "id": "Q6903"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$ED758A3A-EB7D-4C48-9D20-22D026E257B6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ee62df3fa3f5a9cef170affe13af24aecb1de5b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6907,
+       "id": "Q6907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q594$17A3DE30-047E-4BB5-AA3E-AB2F082190E6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hoplos",
+   "badges": []
+  }
+ }
+}

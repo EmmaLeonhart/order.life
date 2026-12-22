@@ -1,0 +1,788 @@
+{
+ "pageid": 29892,
+ "ns": 860,
+ "title": "Item:Q1161",
+ "lastrevid": 294473,
+ "modified": "2026-12-22T18:39:25Z",
+ "type": "item",
+ "id": "Q1161",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thylacos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the thylacine, in the Gaiad (chapter 116)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a88d75079f25b49c570f273af78daf0862461d5c",
+     "datavalue": {
+      "value": "deceb299-84c8-43d0-b9f3-0c3f9c50ed72",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1161$FDA01A83-9E86-49F7-ACF2-79736C61BA6D",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1161$80F8DBB0-53F3-4F17-9A88-DF329EEDAF48",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bd2ec936f42284be1148f3e8dce4bf00496f7ca9",
+     "datavalue": {
+      "value": "Q123102",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e2b5d3b9b8cde3ef1101a3b47dea09cc5d93ce0f",
+       "datavalue": {
+        "value": "Thylacine",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "0f128ed81ac033ff9fd3762a94d19a6bc655dc68",
+       "datavalue": {
+        "value": "552591",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "43aecdfb2d248eb62cb47332b053417763463ea5",
+       "datavalue": {
+        "value": "/m/07h0r",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "15ebd4d1398adbe593910551688f3bd0e2fa7751",
+       "datavalue": {
+        "value": "4490550-6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "37d49cdcfb3ee3b67155a3b63be08604cfcab4b4",
+       "datavalue": {
+        "value": "9275",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "b96e1631d02db0f9a48d08777fabc9c228019dac",
+       "datavalue": {
+        "value": "10800004",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "9ae8d4fa20b20ee97c29d3b070a575c293f242a4",
+       "datavalue": {
+        "value": "234414",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "c0265046a2bd95080db295bad86c041b6c3196a5",
+       "datavalue": {
+        "value": "126716",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "fd4d651ecd81161921c5a86d1a6eedff07121bea",
+       "datavalue": {
+        "value": "2435474",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2455": [
+      {
+       "snaktype": "value",
+       "property": "P2455",
+       "hash": "67de6e9c16778183f0601db9eb9d22b9ac4c5787",
+       "datavalue": {
+        "value": "342",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P627": [
+      {
+       "snaktype": "value",
+       "property": "P627",
+       "hash": "93def6195fe67a8e69704ebf95f1c806b96e96cb",
+       "datavalue": {
+        "value": "21866",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2833": [
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "c06730b984e9d5e2335400b50910e5e20184ab8b",
+       "datavalue": {
+        "value": "thylacinus-cynocephalus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "2c4171896cf58c8dcefffe49c34db70807657910",
+       "datavalue": {
+        "value": "thylacine/thylacinus-cynocephalus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "4315dd0b114b2ebd49a2440d2ae9f5e3632e76d8",
+       "datavalue": {
+        "value": "animal/thylacine",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "ee5c0c6bbcfa931814166443f7fc3547383840e7",
+       "datavalue": {
+        "value": "4173436",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "29f18048746b9253647d07eebb903dd17d13ff56",
+       "datavalue": {
+        "value": "10597424",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "718126954e3ad563263fa363e3614f608c05da1e",
+       "datavalue": {
+        "value": "40267",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6030": [
+      {
+       "snaktype": "value",
+       "property": "P6030",
+       "hash": "ef4685fc3969d4e87649df2da8f2bba0565625b7",
+       "datavalue": {
+        "value": "158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6128": [
+      {
+       "snaktype": "value",
+       "property": "P6128",
+       "hash": "ae65b629fd6bd637ebfd42639633d3b0eb95086e",
+       "datavalue": {
+        "value": "Thylacine",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "ff78a6499c5e8b7476cbade28c56b22cb78b0c9e",
+       "datavalue": {
+        "value": "Thylacine-marsupial",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "fe24ae08f99d5de9440dbb2ea61f33d2e744aa94",
+       "datavalue": {
+        "value": "0191784",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "61b9db5a2b329bf0f8044bae06f5a63c7d1c2a1c",
+       "datavalue": {
+        "value": "scot/12670",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5019": [
+      {
+       "snaktype": "value",
+       "property": "P5019",
+       "hash": "c8a4cb8708ef283eece752d4f5d054398c4fc6a2",
+       "datavalue": {
+        "value": "beutelwölfe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6105": [
+      {
+       "snaktype": "value",
+       "property": "P6105",
+       "hash": "bbb2d9e710ea5004ec535a1725f07625cd5a5942",
+       "datavalue": {
+        "value": "88080",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4e23360a197f296f83c68f68a51b2dabb0256d61",
+       "datavalue": {
+        "value": "2779564030",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6864": [
+      {
+       "snaktype": "value",
+       "property": "P6864",
+       "hash": "eabff45be53105c6433773f94052dda5dc1eb05d",
+       "datavalue": {
+        "value": "105174",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "b65513b12aad32a368d0802128b9ec9ff5d8ac7a",
+       "datavalue": {
+        "value": "01887117-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "53defeaa80e06fcc0630e75c1166a0f73b823273",
+       "datavalue": {
+        "value": "198774",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9294": [
+      {
+       "snaktype": "value",
+       "property": "P9294",
+       "hash": "4f3bae4dcece5493c0f8a62c1f03a1a153601c5e",
+       "datavalue": {
+        "value": "221",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "463e2bab501ff1f254d96b7df0b15c6be072c0aa",
+       "datavalue": {
+        "value": "sh92002353",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "b3e875b412dc48a9b0b335bf68e5054447257f7c",
+       "datavalue": {
+        "value": "Thylacinus_cynocephalus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "8d96ff88d97c4577214c574e1d3c0483e781afb7",
+       "datavalue": {
+        "value": "987007556102705171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "9613d9663d4b0cf6aa91f9e99ebafac704d2b3fc",
+       "datavalue": {
+        "value": "pungulv",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "94846e979f0521ad20bd05b8eca12dd914070092",
+       "datavalue": {
+        "value": "56PRR",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c68b56812da4e98082bfc8a467933cab83c1e0fe",
+       "datavalue": {
+        "value": "C0324681",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4333": [
+      {
+       "snaktype": "value",
+       "property": "P4333",
+       "hash": "7e29bd26218ce23a24bd0349e2f06918fd4e4117",
+       "datavalue": {
+        "value": "GCA_007646695.3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "e039d498f075fb355426df8f231b60c993b72f4b",
+       "datavalue": {
+        "value": "llop-marsupial",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b78a9d5956368259a04a64b92126362b0214aa88",
+       "datavalue": {
+        "value": "408120",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12560": [
+      {
+       "snaktype": "value",
+       "property": "P12560",
+       "hash": "35de97cc4e43707e2fb88fa4f32d398961ebda00",
+       "datavalue": {
+        "value": "1000220",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "8ab738a9c0e3e870dd30eeb4b01a2edb02e0e007",
+       "datavalue": {
+        "value": "10148",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5247": [
+      {
+       "snaktype": "value",
+       "property": "P5247",
+       "hash": "1498db4912b0055b7a7593758efc529eb560d0c9",
+       "datavalue": {
+        "value": "3015-8975",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "4083642ac7ac7ac5d9ecd66640382b8504562216",
+       "datavalue": {
+        "value": "234414",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "2291101c7b4988e6e9dcfd2521ae53f94021340a",
+       "datavalue": {
+        "value": "fr:Thylacine",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "eb9b0ea05926a3df7f1c14b1de6ebd8562253e44",
+       "datavalue": {
+        "value": "태즈메이니아주머니늑대",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "c838da3400c154b4ca3e16568c8fcc67f776e513",
+       "datavalue": {
+        "value": "i45219",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "523edab3ed0cf84e2ece84bea2b985ebbb438513",
+       "datavalue": {
+        "value": "concept/b9f16dfd-16d9-4862-be13-d1e0aefa43c7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14470": [
+      {
+       "snaktype": "value",
+       "property": "P14470",
+       "hash": "7f6d49953ef086229ef88eeda1747c587cd7f161",
+       "datavalue": {
+        "value": "Concepts/Tasmanian_Wolf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7666": [
+      {
+       "snaktype": "value",
+       "property": "P7666",
+       "hash": "91169610521a79dd04ec44f83ea6dd6ef91d08d2",
+       "datavalue": {
+        "value": "sterblinis-vilkas",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P646",
+     "P227",
+     "P685",
+     "P959",
+     "P842",
+     "P830",
+     "P846",
+     "P2455",
+     "P627",
+     "P2833",
+     "P1417",
+     "P2924",
+     "P5055",
+     "P3151",
+     "P6030",
+     "P6128",
+     "P3417",
+     "P1296",
+     "P7033",
+     "P5019",
+     "P6105",
+     "P6366",
+     "P6864",
+     "P8814",
+     "P3606",
+     "P9294",
+     "P244",
+     "P6039",
+     "P8189",
+     "P4342",
+     "P10585",
+     "P2892",
+     "P4333",
+     "P12385",
+     "P9157",
+     "P12560",
+     "P12596",
+     "P5247",
+     "P10907",
+     "P12800",
+     "P8885",
+     "P5063",
+     "P13591",
+     "P14470",
+     "P7666"
+    ],
+    "id": "Q1161$456A07E9-B114-4B37-AD97-26D6F2956C3E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "33b5da7b0ade71bf1bfd894d06000727006ba212",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7217,
+       "id": "Q7217"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1161$BDCBD6B8-D466-4A5C-900B-3F4999DE6C08",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "eeccf161e702e7f9fc77486112bdc28679fcebf5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7217,
+       "id": "Q7217"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1161$3E2000BD-6851-46FC-B84D-B703437B5104",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thylacos",
+   "badges": []
+  }
+ }
+}

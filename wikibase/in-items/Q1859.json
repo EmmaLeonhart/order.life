@@ -1,0 +1,518 @@
+{
+ "pageid": 30590,
+ "ns": 860,
+ "title": "Item:Q1859",
+ "lastrevid": 281806,
+ "modified": "2026-12-15T13:32:32Z",
+ "type": "item",
+ "id": "Q1859",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hōjō Yasutoki"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Jasutoki Hódžó"
+  },
+  "de": {
+   "language": "de",
+   "value": "Hōjō Yasutoki"
+  },
+  "es": {
+   "language": "es",
+   "value": "Hōjō Yasutoki"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "هوجو یاسوتوکی"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Hōjō Yasutoki"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "होजो यासुतोकी"
+  },
+  "it": {
+   "language": "it",
+   "value": "Hōjō Yasutoki"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "北条泰時"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "호조 야스토키"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Hojo Yasutoki"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Yasutoki Hōjō"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Hōjō Yasutoki"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Hōjō Yasutoki"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ходзё Ясутоки"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Hojo Yasutoki"
+  },
+  "th": {
+   "language": "th",
+   "value": "โฮโจ ยาซูโตกิ"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Hōjō Yasutoki"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Ходзьо Ясутокі"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Hōjō Yasutoki"
+  },
+  "yue": {
+   "language": "yue",
+   "value": "北條泰時"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "北條泰時"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "北条泰时"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "北條泰時"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "北條泰時"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who wrote the warriors' law, in the Gaiad (chapter 203)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4ad04ab401578327903b6e11a53862afa6012fcb",
+     "datavalue": {
+      "value": "ee17c551-0c7d-4e05-9dec-e544b03e95b1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$82407458-0AB4-4AD2-B1F4-F1333B8008E7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1859$9462598D-E15F-4DC1-8FCF-C4D0867C9EF3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "61f61f68cf7408e516a909d94e6ed939dfb330c9",
+     "datavalue": {
+      "value": "Q1188359",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1d1cc00a0a0aea936cd75da33630f387d0d08013",
+       "datavalue": {
+        "value": "Hōjō Yasutoki",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1859$3492649C-7AE5-4B36-9F86-35FB59A967C8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ac8ac98e1fb9e280c60b3a81a717aac7cd7e3d17",
+     "datavalue": {
+      "value": {
+       "time": "+1183-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1859$54DAFA22-F33C-44B5-9743-F7161B5B43E8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e13e9b74318770727177e2d3f112134ac43e08da",
+     "datavalue": {
+      "value": {
+       "time": "+1242-07-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1859$EDB7C289-1487-4B03-BF45-C62DC9C3F10B",
+    "rank": "normal"
+   }
+  ],
+  "P349": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P349",
+     "hash": "c4055ac791617081d476f8f2f3d55f9c30aecf0d",
+     "datavalue": {
+      "value": "00269766",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$934A7970-D8B3-4197-9B85-8C58EF3FA152",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "3eb8af1db3ec5263638b8d26c89622edc6115df5",
+     "datavalue": {
+      "value": "/m/02328p",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$6416600D-565D-47C0-9B50-24F9E117DE56",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "6b758a52df027f987e489de780afd70650ce65dd",
+     "datavalue": {
+      "value": "98498818",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$D9601767-F9BD-4E24-85C6-9911A9151E83",
+    "rank": "normal"
+   }
+  ],
+  "P271": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P271",
+     "hash": "4d6eab8cd1fe09e267b06107662280eb2c2f497e",
+     "datavalue": {
+      "value": "DA04420631",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$5FAD0820-29D1-486E-91B7-075F33E5C897",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "bd4acf212524c9ada00b52008299ec1dac8b6af4",
+     "datavalue": {
+      "value": "0000000070292978",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$2728F652-3F9E-41A1-B9D3-134917B26207",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "20d70428464d4c958785fb0a29eb9e10ed2dd8f3",
+     "datavalue": {
+      "value": "1045771511",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$23703FF9-B18D-45DE-A7E1-F9CD16DCAEF5",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "103a94e3bb04b333f50a8ffea2d42fe5cbd62822",
+     "datavalue": {
+      "value": "biography/Hojo-Yasutoki",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$7F1384CF-CF06-4F23-A9C7-889E955C1270",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "b76cf0e89d3d400979f89ea95f8811ab3a37694d",
+     "datavalue": {
+      "value": "cnp02094025",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$F8620CD9-3294-4436-AA9A-62DBECDEF8B7",
+    "rank": "normal"
+   }
+  ],
+  "P6698": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6698",
+     "hash": "053170fea386dd00c222eed96113bcb71a8e4176",
+     "datavalue": {
+      "value": "北条泰時",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$31AF756A-36A8-4F24-9A8C-3820CD367B31",
+    "rank": "normal"
+   }
+  ],
+  "P6404": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6404",
+     "hash": "506dabf14a5616d2aa0a6458a4a6ef7593d3b884",
+     "datavalue": {
+      "value": "yasutoki-terzo-reggente-hojo",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$E3263318-A98F-4F47-96F0-6BD50B7CB80F",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "c01fcb5b2e291115067dfb8857ea228b179ac208",
+     "datavalue": {
+      "value": "2357944",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$2EEDBF29-A053-4030-8169-612E3A3F79E3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "087c926fe8ae5ed11630c1749361650396a6db30",
+     "datavalue": {
+      "value": "1716947",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$539BD2EB-03D4-4909-BAB1-C6F08366C903",
+    "rank": "normal"
+   }
+  ],
+  "P11496": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11496",
+     "hash": "0ba468d2d812eca597dde6c7b516f5c242fbde9d",
+     "datavalue": {
+      "value": "1140282266724411904",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$2B1EE677-379C-4762-A004-DF106BFE9C12",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "d67d80d930e70edeac13ccf5cfcc226afb044aab",
+     "datavalue": {
+      "value": "E39PBJbM3cBw4VYj6qXBgVcF8C",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1859$EFAD2E60-9981-4C62-ACF3-CC2A1C734152",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hōjō Yasutoki",
+   "badges": []
+  }
+ }
+}

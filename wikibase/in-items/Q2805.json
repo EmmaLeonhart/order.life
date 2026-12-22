@@ -1,0 +1,149 @@
+{
+ "pageid": 33753,
+ "ns": 860,
+ "title": "Item:Q2805",
+ "lastrevid": 270621,
+ "modified": "2026-12-14T03:39:28Z",
+ "type": "item",
+ "id": "Q2805",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Generation Psi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "generation born 2340–2354"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Gen Psi"
+   }
+  ]
+ },
+ "claims": {
+  "P580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P580",
+     "hash": "efe2c471277e9bfd82dea819af1599376d76079d",
+     "datavalue": {
+      "value": {
+       "time": "+2340-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2805$5D7A3112-A7D3-4009-B0C9-22452513C2E9",
+    "rank": "normal"
+   }
+  ],
+  "P582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P582",
+     "hash": "18abfda66d05ab2337f1c527aaf3382c113cd851",
+     "datavalue": {
+      "value": {
+       "time": "+2354-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2805$F3FE587E-DAC1-45DF-A6C8-DC9AE012F53F",
+    "rank": "normal"
+   }
+  ],
+  "P82": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P82",
+     "hash": "e0f341ce0c520135f7922c8e92423a8f3514b0c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2803,
+       "id": "Q2803"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2805$80FBCABF-3D71-447D-8500-F0E89109EF76",
+    "rank": "normal"
+   }
+  ],
+  "P83": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P83",
+     "hash": "697e55b9ae3b7a254593c6b0846f77c794b5150f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2804,
+       "id": "Q2804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2805$D0AA37A3-A273-4185-984E-F21D8A554DDE",
+    "rank": "normal"
+   }
+  ],
+  "P80": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P80",
+     "hash": "5f8c2260298c2e08846ff1f1ae28603a88f92db3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2806,
+       "id": "Q2806"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2805$55C389E6-B801-4506-8CDF-3A36B15EA4AF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Generation Psi",
+   "badges": []
+  }
+ }
+}

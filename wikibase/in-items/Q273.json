@@ -1,0 +1,323 @@
+{
+ "pageid": 14374,
+ "ns": 860,
+ "title": "Item:Q273",
+ "lastrevid": 292114,
+ "modified": "2026-12-22T09:18:28Z",
+ "type": "item",
+ "id": "Q273",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eudorinus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Hexadex, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bada3e1bb49acdf15d45b89679015bafbb0dc76c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 272,
+       "id": "Q272"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$83C2D082-EC04-4D11-A38C-63E020A163BC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b05acc0e4368bcc82c6f1d1064aac3da1fbe1fd8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 278,
+       "id": "Q278"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$BB05049C-F3BC-4490-8E5C-698BBBBC605F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fa7f17107ef7b65e6ff217d5f43e4c0d9f86b2ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 268,
+       "id": "Q268"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$F4EA35CD-3763-4BF1-8A4C-8307C21D5B6C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a1b6fac20dabd2b1738f81156e22d21e0bd9da73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 274,
+       "id": "Q274"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$588B41CC-7C50-45F4-A47C-56604BDD62A5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c78060b194d06788c6855a083e56cadfcc0e6c63",
+     "datavalue": {
+      "value": "Q1205126",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e761f6beb891c52be629bb6e38c61f38bee65f82",
+       "datavalue": {
+        "value": "Choanozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q273$87502566-17D1-461A-9F8B-5DD940DE167B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b77961273c126df8397399f1f03b04bef9caf630",
+     "datavalue": {
+      "value": "e89b9101-2915-4a55-9127-84b903f32340",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q273$8C23F53C-6BD4-4440-AAA9-1C28E52834D4",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "c0362995eb24c290d193469e7e5fcfe0834f832c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 268,
+       "id": "Q268"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$2237E7BA-8066-4DEF-81D3-8C07AB345F4E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q273$AA5CDA55-04CF-462A-B14D-BDB653C78E6B",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "08b13c0fd6854de32a1b356f4e0d3e765fe879b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2895,
+       "id": "Q2895"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$58F69794-BB73-4E46-9B95-92C85115F057",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "dd5cc53eca178e76ea94b08943e27e7656f4c786",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6838,
+       "id": "Q6838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q273$F255FF1C-AE51-4749-B038-EFE15D3D758C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Eudorinus",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "pageid": 39084,
+ "ns": 860,
+ "title": "Item:Q7222",
+ "lastrevid": 292900,
+ "modified": "2026-12-22T16:01:21Z",
+ "type": "item",
+ "id": "Q7222",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laurasia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7222$A2AABD74-0DAF-4B1C-8740-868708CA9F7C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8333f646bd15e055f3656ddae065555c33f063a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1168,
+       "id": "Q1168"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7222$62263DE9-BDED-44AA-BC02-416E9CF4581B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ad5cb20214d42ac76f82630c4aecba3b37988e4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1168,
+       "id": "Q1168"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7222$C1B859D3-CF42-46B5-A672-2CE5D1ABE271",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "501b228e7daba7686a9bd69eafaf438133f98cb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1166,
+       "id": "Q1166"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7222$4764E5F9-31EF-49EA-93F0-FA333A92F689",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a19fda82b40420c2e145ba9497d71ecf606629cd",
+     "datavalue": {
+      "value": "Q27379",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f965bcd18a391c69c0692d7f35477fd797719df1",
+       "datavalue": {
+        "value": "Laurasiatheria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7222$94527731-8567-450C-A315-3437A9B5B4E1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

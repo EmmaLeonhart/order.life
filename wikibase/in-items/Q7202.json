@@ -1,0 +1,117 @@
+{
+ "pageid": 39064,
+ "ns": 860,
+ "title": "Item:Q7202",
+ "lastrevid": 292880,
+ "modified": "2026-12-22T15:59:21Z",
+ "type": "item",
+ "id": "Q7202",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Triceratopsa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7202$36ABFA34-1FEF-47F7-B2B7-258C5F04E53A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fefba0222bd418b692760922456d9d7b2b673b0b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1145,
+       "id": "Q1145"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7202$9DE0927E-2744-4693-BFFB-1D5D8B3069F0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9e04ab74fc5149861b180e24fc4d22f4ef294389",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1145,
+       "id": "Q1145"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7202$DF67146C-4FED-4799-979D-3A950703A38B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5a7a06e55d1c553ceb84ab57ddc29676524213e6",
+     "datavalue": {
+      "value": "Q14384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "445fa8a9bab61d55b7c2d1baa14bd6e77e53148d",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7202$2AB4272E-13D8-49F7-824A-A8D9523F08FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

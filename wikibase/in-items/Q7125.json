@@ -1,0 +1,237 @@
+{
+ "pageid": 38987,
+ "ns": 860,
+ "title": "Item:Q7125",
+ "lastrevid": 294160,
+ "modified": "2026-12-22T18:07:46Z",
+ "type": "item",
+ "id": "Q7125",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Temnos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$75E6D043-F133-4078-8420-02689ADBF23D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1e1ae94a54b62adfdde8fd5a9ad5e5ab4f1a4b1c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1059,
+       "id": "Q1059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$BDF54A5D-0602-42EC-A235-864F97E9CA4E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3d8eb00cd3e7c096ca89a824b7ae4ed8d972e113",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1059,
+       "id": "Q1059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$DF72AB24-7C70-429A-8E64-CFD09D6EA3B1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "27711884c729f073b05284ce91dcdd965f36e77a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1058,
+       "id": "Q1058"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$654E085D-0F28-43D6-B79F-B7AD037FB76B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d68ca1f9a4b411ed64c17e3b645aa1dc349f5ab1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7124,
+       "id": "Q7124"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$7476DDFA-7DFE-44E8-9D2A-A61A73DCCFD7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2da070a0e54557ec1ac574fab5bc6f3501e1e1fd",
+     "datavalue": {
+      "value": "Q131447",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "399fb23af8ba87bd83657f1533c2f9b00bea4131",
+       "datavalue": {
+        "value": "Temnospondyli",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7125$00E67CD2-4E91-469F-A193-DECA34E51F15",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5d30db55be6b622cfb18c5b53b66e4f51d5b38a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7126,
+       "id": "Q7126"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$94149B82-619A-4084-9849-5AA5BDDD8B2F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a2034a5cdf9358a025bb8b5479319ad90e682036",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1060,
+       "id": "Q1060"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$9917AC20-97D3-483B-BE08-5A6AFB74D074",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1f3a6c9ab47a52c7cabccfcb078f5cb3b57f2c21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7127,
+       "id": "Q7127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$B1EC2686-05AC-4BC6-84AF-673E9A496856",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7fa3d94f5e3411772cfad581b8ff78cc95d21182",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1061,
+       "id": "Q1061"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$8834C86C-F161-4447-8573-0C45F55F5E79",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

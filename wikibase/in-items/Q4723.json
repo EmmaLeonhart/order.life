@@ -1,0 +1,100 @@
+{
+ "pageid": 36512,
+ "ns": 860,
+ "title": "Item:Q4723",
+ "lastrevid": 288639,
+ "modified": "2026-12-15T19:21:00Z",
+ "type": "item",
+ "id": "Q4723",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 223: The Standing on the Ugra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4723$C925EF1E-DDCB-43EB-94CB-80B386AFF9CF",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4b9ccb08bbb42438128485e35674ed4b254efd7c",
+     "datavalue": {
+      "value": "223",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4723$2CA6D46F-5561-47F8-A514-981DE293BA70",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "572e409ff369a02043ad7cd02bfeb0dc9b042935",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4722,
+       "id": "Q4722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4723$F53E3B3A-DCD4-46F4-B22C-CF859B6E70EE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "399b32bafebed47f8d22b09221d1818d0dc66211",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4724,
+       "id": "Q4724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4723$BDE0AF7C-A422-4784-9175-C2EAAA4CE6CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

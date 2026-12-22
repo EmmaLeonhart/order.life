@@ -1,0 +1,138 @@
+{
+ "pageid": 38821,
+ "ns": 860,
+ "title": "Item:Q6959",
+ "lastrevid": 292637,
+ "modified": "2026-12-22T15:34:56Z",
+ "type": "item",
+ "id": "Q6959",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paucipoda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6959$B4DC2E61-DF5C-4B22-9397-AB33D5470180",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4faf9fe4bf88d51c6ddc9bb8d5ada53d8128d029",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 715,
+       "id": "Q715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6959$72BA3EAD-107B-415C-BDC5-AB015965D229",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2870d995dca9b3962c13447dd54a553e8d4d0745",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 715,
+       "id": "Q715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6959$DEC4F14B-64BC-4C00-B272-47DF62C8F682",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8ccac262b4355694db134cc3b25ce0e4e3478e2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 709,
+       "id": "Q709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6959$93605A49-5184-4D34-A315-7C37DAC1AA7A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "52f46c8e94360bc39dd3b44c6ea91012559abea7",
+     "datavalue": {
+      "value": "Q3897991",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "47ef6f3cc56e0703ff9fe2d0559233cd7df9e1b0",
+       "datavalue": {
+        "value": "Paucipodia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6959$CF2B87B8-B25C-4EA7-B0B9-1C681C73FFC7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

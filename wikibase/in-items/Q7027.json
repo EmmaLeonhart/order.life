@@ -1,0 +1,159 @@
+{
+ "pageid": 38889,
+ "ns": 860,
+ "title": "Item:Q7027",
+ "lastrevid": 292705,
+ "modified": "2026-12-22T15:41:41Z",
+ "type": "item",
+ "id": "Q7027",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Crinosus"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7027$6C4BD38F-C4A5-4D25-B88A-AE867D810435",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3454711bc1bfab4050b39f924bcf61ccd05125d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 821,
+       "id": "Q821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7027$ED4E4EAF-CC0F-45D1-B7DB-AC7A037A9DEB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "49b9071f59af0ac0e504c58bacd08bce837b01c1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 821,
+       "id": "Q821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7027$53B58AD5-465F-4ECC-BB65-29136EB05EBD",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f9050d02f392018972ce793fbfa0da92267bec62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 820,
+       "id": "Q820"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7027$88095E93-87B9-480B-B85C-906245E3BFE2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "36a3b8e4b5f5c7d3547a1682d8ce566001dcddbc",
+     "datavalue": {
+      "value": "Q33666",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "27d5194f35ddcaae360c6a4f3c806716ef3a0c2a",
+       "datavalue": {
+        "value": "Crinoidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7027$8CD3E594-27D7-4A79-AA72-F58055A320BC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "51168e4be7451822167e691b4e9ce253f1b00914",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 823,
+       "id": "Q823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7027$978BAA89-347D-4FCF-97CD-D504B4E1E032",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

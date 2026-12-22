@@ -1,0 +1,546 @@
+{
+ "pageid": 29817,
+ "ns": 860,
+ "title": "Item:Q1086",
+ "lastrevid": 294248,
+ "modified": "2026-12-22T18:16:40Z",
+ "type": "item",
+ "id": "Q1086",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chondrosteos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Bichiros' son, the sturgeons, in the Gaiad (chapter 68)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "298c4337752927a8e4b1105b8f4704e806c1299d",
+     "datavalue": {
+      "value": "365d1d88-da10-4ee7-8640-662e02a0c90c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1086$0C1C8491-5947-4608-B399-85E6B5D3B065",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b646cf9aba61b6eed5940c6a97e3e14a0f61b81c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1085,
+       "id": "Q1085"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1086$219F5F29-1BE4-457A-B61D-31EFD3AECBD7",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1086$B6C441AE-4B98-4AA9-8732-197D9D417E40",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e51d898b56d32b735e63773f4e6f446034505114",
+     "datavalue": {
+      "value": "Q275646",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5284a68e12000f75b51d192dd05601625aee0505",
+       "datavalue": {
+        "value": "Chondrostei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "644469e976fdcabf106a56946159078f8b950011",
+       "datavalue": {
+        "value": "32440",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "7129f326a0cb709405e3eb31eb2d8d5decc42a80",
+       "datavalue": {
+        "value": "161062",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "831e8feb046472ed4306061dc1c59507a5bc150b",
+       "datavalue": {
+        "value": "/m/01w7hg",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "ea5bb6d77985c9a43fce8fffb634f2ba8bdb0a27",
+       "datavalue": {
+        "value": "2775729",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "0a9e668739c39e1303db6fdd16627f8e6302aa12",
+       "datavalue": {
+        "value": "12009",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "274efb2e90969b14a4999b6f88206d76aa9c625b",
+       "datavalue": {
+        "value": "6000046",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "142730caaceb4601988c194c4b1fd183ad479aa6",
+       "datavalue": {
+        "value": "92049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "39fbf1acf72b4e65a33690a24e32d9aa6b926f42",
+       "datavalue": {
+        "value": "animal/chondrostean",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "99162b5e5a75834bac70479028da585821dac79b",
+       "datavalue": {
+        "value": "Chondrostei",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "a495d60d2836fedb3bc0ecd7e44a655883288c8e",
+       "datavalue": {
+        "value": "chondrosteens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "8a776655450ce159b615484b0385367c663e984f",
+       "datavalue": {
+        "value": "91f2ecc6-7e0e-481a-8730-5845ac1fa9c2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "c2c13a8e83255add54604c103476da5c0bfba090",
+       "datavalue": {
+        "value": "2344241",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "4f52b41a344565cbcbae310dc72476eb821f00f6",
+       "datavalue": {
+        "value": "0270778",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "e4dc95692c0404388621b7d444d92ec07182fde6",
+       "datavalue": {
+        "value": "2778090916",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "df387a3db9d65ca41303d9e683b990971f326244",
+       "datavalue": {
+        "value": "227195",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "30bc38f7e976547ef2981db9e070dd130c613a81",
+       "datavalue": {
+        "value": "ph249406",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "1c3edbc96c6d85fa2e4c2348eac21c1ec45be42f",
+       "datavalue": {
+        "value": "62099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "ddfb0ec234bc4a6b2f5b2f7b52c44543c6b4d359",
+       "datavalue": {
+        "value": "C1081772",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "0690a6e431dbe6d421d7e2f83ef90e4f5929432c",
+       "datavalue": {
+        "value": "condrostis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "2b9f373b5aece0f1fec08b46521687d0925ff70b",
+       "datavalue": {
+        "value": "279011",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "7b96ee1a4727763430883d2f116aadd988f5ecbe",
+       "datavalue": {
+        "value": "fr:Chondrostéens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "125ed0660bb2ae709aef476bc2e4e2d934e67010",
+       "datavalue": {
+        "value": "NBNSYS0000159677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "47c822697a63a1f10afc886f8097656409ae1e1e",
+       "datavalue": {
+        "value": "0278371-chrupavciti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "68d7db98ebb498991dfdda52c6e9c474dec4ae83",
+       "datavalue": {
+        "value": "1PNkqr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P1895",
+     "P1939",
+     "P842",
+     "P1417",
+     "P4024",
+     "P3219",
+     "P4807",
+     "P2924",
+     "P1296",
+     "P6366",
+     "P9545",
+     "P691",
+     "P10565",
+     "P2892",
+     "P12385",
+     "P9157",
+     "P12800",
+     "P3240",
+     "P9322",
+     "P14541"
+    ],
+    "id": "Q1086$D747BE88-C9D0-4FCA-98A8-0CF639DF3597",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c5b14551a7d048e36905fb69c2df578bc8e39503",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7144,
+       "id": "Q7144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1086$6226F724-BFEE-4364-9367-3516977ADB51",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5a1e51c9503a53d409cdb03e3de6ed47bc4fc4be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7145,
+       "id": "Q7145"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1086$46E571F1-270F-4868-954E-11C327405087",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "846b88c9d4f7cc8037c5107d3c4fc0829340ab38",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7145,
+       "id": "Q7145"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1086$0132371E-4C12-4659-9D8D-1BEFCA76A46C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chondrosteos",
+   "badges": []
+  }
+ }
+}

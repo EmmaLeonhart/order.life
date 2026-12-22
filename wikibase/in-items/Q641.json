@@ -1,0 +1,179 @@
+{
+ "pageid": 29372,
+ "ns": 860,
+ "title": "Item:Q641",
+ "lastrevid": 291222,
+ "modified": "2026-12-22T06:51:59Z",
+ "type": "item",
+ "id": "Q641",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ontario"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 14)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f9b68e149a5a68944baa244bffd2af4e3a931c60",
+     "datavalue": {
+      "value": "4f7e091b-e4a8-4dae-9029-1798453155e4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q641$C7A42EE6-64C1-417C-A805-7B50F79B9B7E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f671dddf9741f9f07a0968e0bea9c5754daa5715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q641$86077349-BB9F-4874-A433-5B78DA250758",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "922423b8bac3bbd5526afeb5f9b921f202fdeaee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2847,
+       "id": "Q2847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q641$6B8F7453-3529-4F7A-86B4-E786834549C9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d087b6a297c1c064a5feed8a5c023b1aee989abf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q641$A1FE0967-9FB2-4E48-9709-13636C4DE017",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q641$EC1340B3-4996-43BA-BABA-CC25163162C5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ontario",
+   "badges": []
+  }
+ }
+}

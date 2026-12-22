@@ -1,0 +1,215 @@
+{
+ "pageid": 30377,
+ "ns": 860,
+ "title": "Item:Q1646",
+ "lastrevid": 281611,
+ "modified": "2026-12-15T13:17:31Z",
+ "type": "item",
+ "id": "Q1646",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ardashir"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "أردشير"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Ardashir"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ardashir"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "اردشیر (شاه مرو)"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Ardashir"
+  },
+  "he": {
+   "language": "he",
+   "value": "ארדשיר"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Արտաշիր"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アルダシール"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ардашир (правитель Мерва)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "founder of the Sassanid house, in the Gaiad (chapter 186)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e34910c321527dc435411b10cec29e3740599451",
+     "datavalue": {
+      "value": "c6622745-f0d4-4f91-b09f-e07f609e9371",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1646$25253A12-69B8-4A20-9C92-6D940693B10F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1646$30C6CC8F-28E5-4045-B214-5468EA3651E8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "219b584db742cdd32b09106c8edbc3c87feb139a",
+     "datavalue": {
+      "value": "Q23640774",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8ba6940166254831dd129150b72d7914589db1c7",
+       "datavalue": {
+        "value": "Ardashir",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1646$8756FA2E-B42B-4AB1-9E06-9CD71633ECE6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f3c7ca465ed5fd77c9848ec047da49d2eb4e91e7",
+     "datavalue": {
+      "value": {
+       "time": "+0201-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1646$9D0C1F3C-C6A0-4EE8-BF77-56188209B84E",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "ea340e7527014b1c8a9bfb5fe2def1406c7c43c5",
+     "datavalue": {
+      "value": "/g/11cmcymvxt",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1646$7E2344EC-26DF-4044-A5BF-900A50D79654",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ardashir",
+   "badges": []
+  }
+ }
+}

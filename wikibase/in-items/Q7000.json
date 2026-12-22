@@ -1,0 +1,117 @@
+{
+ "pageid": 38862,
+ "ns": 860,
+ "title": "Item:Q7000",
+ "lastrevid": 292678,
+ "modified": "2026-12-22T15:39:05Z",
+ "type": "item",
+ "id": "Q7000",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7000$ED9EE847-1178-4545-8C42-88CE7EABA13B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "23c58faeddedeb19a5346bb9d9989760fadad495",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 774,
+       "id": "Q774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7000$579FBFEC-6385-475D-B9FF-F089B7BFC5B1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7c51d0720bfab6973cb13960ae8139606e496dc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 774,
+       "id": "Q774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7000$4853D3BB-09F6-4B84-AB2C-E2814C12CF3D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c847efd94ac5c35885769b6c4e1c21a349616690",
+     "datavalue": {
+      "value": "Q194308",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e5fa40d5493243b750b0d795601b54b10464a3fb",
+       "datavalue": {
+        "value": "Monoplacophora",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7000$C09F1030-E158-4E80-9E6F-FB76C67A38E9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

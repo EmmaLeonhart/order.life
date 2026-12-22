@@ -1,0 +1,117 @@
+{
+ "pageid": 39046,
+ "ns": 860,
+ "title": "Item:Q7184",
+ "lastrevid": 292862,
+ "modified": "2026-12-22T15:57:32Z",
+ "type": "item",
+ "id": "Q7184",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Coela"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7184$7E2D8C5F-19C4-43EA-BD6F-13D720C528E1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5eb89efffa48123a80acbf5aee7573a046be0f1c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1127,
+       "id": "Q1127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7184$B3197F77-EC3E-47FC-A1FA-1A596FEF3296",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b9fe30c9bf71095e6eafc61bd1e74baa72bcca2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1127,
+       "id": "Q1127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7184$4D74378B-79A3-43EE-AB52-564252F486B1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "37015fe859a4d4aedbbaaf328609b15030d9b143",
+     "datavalue": {
+      "value": "Q309392",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c5cfde13aaa37a26aa02a4d3fd05dc54c6bae623",
+       "datavalue": {
+        "value": "Coelophysis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7184$092125F7-444A-491C-817B-41C4676571D5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

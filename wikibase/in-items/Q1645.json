@@ -1,0 +1,435 @@
+{
+ "pageid": 30376,
+ "ns": 860,
+ "title": "Item:Q1645",
+ "lastrevid": 281610,
+ "modified": "2026-12-15T13:17:28Z",
+ "type": "item",
+ "id": "Q1645",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhang Fei"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Zhang Fei"
+  },
+  "es": {
+   "language": "es",
+   "value": "Zhang Fei"
+  },
+  "lzh": {
+   "language": "lzh",
+   "value": "張芾"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Zhang Fei"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "張芾"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "张芾"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "張芾"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sworn brother of the peach grove, in the Gaiad (chapter 185)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "970862183d94083a99f7537c4dd514b5ba387318",
+     "datavalue": {
+      "value": "657f6cbc-669f-487e-9744-0b56a0ace944",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$EA7893EB-070F-4FA1-AAFA-069C23FA3584",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1645$8ED5E6D7-A979-45E9-A2C0-2E58DD6492E6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9e2766d35fa3d3b1cc901d84c9371211b5e25884",
+     "datavalue": {
+      "value": "Q15908542",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "21a3dc31af5863362ec059e2b77c6450df72ff53",
+       "datavalue": {
+        "value": "Zhang Fei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1645$33C3D0D7-B7C2-4706-84DC-A0C985129E80",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6072e095abea6c17a74897847b57e20b2faac481",
+     "datavalue": {
+      "value": {
+       "time": "+1814-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1645$61C9A451-4117-4F03-A638-8A29BCD11AA0",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "c2672b335e71a9d590d2eabe193be712efb85ccc",
+     "datavalue": {
+      "value": "/g/12tb7qjfp",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$F8F7E323-1EB7-4C74-905D-483E05786F83",
+    "rank": "normal"
+   }
+  ],
+  "P497": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P497",
+     "hash": "eae0cda8f9b7f34f3d5209834c39e59145a3b24c",
+     "datavalue": {
+      "value": "0059866",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$D910663A-59F0-4F54-A37F-1B8EB8CD0168",
+    "rank": "normal"
+   }
+  ],
+  "P6705": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6705",
+     "hash": "83b85d430fac2f1142acf967e938146d02fc791b",
+     "datavalue": {
+      "value": "003171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$8B777F4F-C563-46FA-BD68-2536ABC94354",
+    "rank": "normal"
+   }
+  ],
+  "P9613": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9613",
+     "hash": "17159de5983f1310b79983a8794893db239acaa5",
+     "datavalue": {
+      "value": "673543",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$3F47AE0F-6924-478C-A8BA-536D47C30E57",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c46ef5ba819cd6f19bcb3c085546aa6593f5986d",
+     "datavalue": {
+      "value": {
+       "time": "+1862-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1645$7874327B-256D-439B-ACEB-4B990D7F0958",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "8387be6d34c19107f396b9123bf3c70150d0d38b",
+     "datavalue": {
+      "value": "cnp02094921",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$DE9949BA-C3E6-410F-9CAD-2639E9A2BFC0",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "8f8dc4d7852277ecd71399038669ef5ebc0ca1e0",
+     "datavalue": {
+      "value": "1046373285",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$EC6ACE82-C92C-4077-BC31-8C5938468D58",
+    "rank": "normal"
+   }
+  ],
+  "P6702": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6702",
+     "hash": "2f824bf98a4b36143c7c5c59851318f196b0b0bb",
+     "datavalue": {
+      "value": "ugqxvshrudpl9urz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$F17E1BA9-F6C4-4F32-A3D7-1E7C7027E49C",
+    "rank": "normal"
+   }
+  ],
+  "P5909": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5909",
+     "hash": "18a249fba64b4aaadfb4b669c0fe91c95286a308",
+     "datavalue": {
+      "value": "9811118108103406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$014CD989-551E-4FA9-A802-064F18B008A7",
+    "rank": "normal"
+   }
+  ],
+  "P270": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P270",
+     "hash": "bdfeb94839aac02ca17a9589f8ed7e3094776911",
+     "datavalue": {
+      "value": "n2004064267",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$CA920C6E-1939-41CB-9334-93B49C855C3D",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "019a5dcf7f0627c603b329e9e1afc6e7afa02fd6",
+     "datavalue": {
+      "value": "283122678",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$5B30F7DA-EF6A-4F7B-8A6C-FEE9F4BECC09",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "0e514b6f5c383f6219398e1d334d30ca6fb8bd7c",
+     "datavalue": {
+      "value": "OL5256593A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$20886815-E982-4B48-B30C-DF5E78A5C8EA",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "97dcad8d069451d7f45e1b886f2360e9d7f45624",
+     "datavalue": {
+      "value": "6000000142194409070",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$18A3A132-B62B-478E-A9C5-734107B7195E",
+    "rank": "normal"
+   }
+  ],
+  "P11818": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11818",
+     "hash": "a1f8ecb54158eeb9924016bedf9ff49633efcbb5",
+     "datavalue": {
+      "value": "esrvrijljdtdlej",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1645$DC20D0F1-4973-49AC-80E2-48CB982C9666",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Zhang Fei",
+   "badges": []
+  }
+ }
+}

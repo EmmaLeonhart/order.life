@@ -1,0 +1,280 @@
+{
+ "pageid": 14405,
+ "ns": 860,
+ "title": "Item:Q304",
+ "lastrevid": 290970,
+ "modified": "2026-12-22T06:02:05Z",
+ "type": "item",
+ "id": "Q304",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thallus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Therion, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "875fd9ebbbea92af2abbd3cf3374fdbb65971bf6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 299,
+       "id": "Q299"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$37FA79C5-1840-4680-8B8D-6F5ED7900B69",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0ff2e1c78df895f332f97164ff9d67842e8bc7d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 303,
+       "id": "Q303"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$4B10E6A2-9641-42FF-BA5A-5587BE90C318",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7c9b1205a6e3f26e73c6c7dd7f440635a2ec6a14",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 305,
+       "id": "Q305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$66EBA329-C741-4E0D-9683-12183192C805",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ed3891e4a854a03270f467a9d9c838cd08d8a95b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6745,
+       "id": "Q6745"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$4CA88CAB-5020-43F2-9472-D786033C4971",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3da9047fe36a9d4371e5c54415eb9f50d93dc810",
+     "datavalue": {
+      "value": "4ec21691-8db7-4774-9124-89f0e450341f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q304$95E6FE32-FBC0-404F-AC0F-349560A3C821",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "7d779e242902a3e348084eeae4fc0544d896afa2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 299,
+       "id": "Q299"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$1ECDA465-F600-47EE-A274-D94CC5B7A4F7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q304$66A67D1B-2209-4D2F-AD50-0CE22B8B00BE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "534fb397fadc3f7bf978d5958c9febd89ad66efc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 305,
+       "id": "Q305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$2ABB59AC-81F6-4254-BE53-B8114FADE272",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "31601674ba9c5c1c6ec2bcd7c91af602f60a96af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6744,
+       "id": "Q6744"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$57050A5C-86DD-4D07-BB89-448BB6194CE3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "14df13e9f738bd5ed7c6f856030e5849c1c25d4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2907,
+       "id": "Q2907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q304$44182980-AC5B-420C-BF04-BA06F7314EAF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thallus",
+   "badges": []
+  }
+ }
+}

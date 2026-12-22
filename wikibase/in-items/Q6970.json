@@ -1,0 +1,138 @@
+{
+ "pageid": 38832,
+ "ns": 860,
+ "title": "Item:Q6970",
+ "lastrevid": 292648,
+ "modified": "2026-12-22T15:36:04Z",
+ "type": "item",
+ "id": "Q6970",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amphina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6970$E01932AA-C906-4690-A653-74ADAEF70C2E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1df92a4cd0bc5b1c5ba4156a58c07e12d00030b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 732,
+       "id": "Q732"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6970$BB045E3A-F17A-404A-83A5-2640BD879E9C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b6c8c6625b0b1be0aaf6398e3b96168d0800f79e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 732,
+       "id": "Q732"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6970$33DC0E6D-6F42-4FB0-973D-70B8253AFFDD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d1a2814ec4cbfbac03b6b07bc848a3836654eb9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 733,
+       "id": "Q733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6970$9FEBE266-CDD1-43A1-AB80-C601A10A2257",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4368f9883e099d1e5d332b551fbac17a4f9675db",
+     "datavalue": {
+      "value": "Q696598",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8e8b01f12477f8f0c3a4efc24ff843a1b41c7571",
+       "datavalue": {
+        "value": "Amphinomidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6970$F07408D2-1581-4FDB-BCB3-76B4D162321E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

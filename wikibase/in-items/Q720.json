@@ -1,0 +1,291 @@
+{
+ "pageid": 29451,
+ "ns": 860,
+ "title": "Item:Q720",
+ "lastrevid": 293470,
+ "modified": "2026-12-22T16:58:19Z",
+ "type": "item",
+ "id": "Q720",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xenusia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "248dc5e170c0fe59888d697ffda02441dcd85892",
+     "datavalue": {
+      "value": "53638313-e7df-4957-95e8-cda726b32de8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q720$0EA815E9-2C64-4DE1-A5D7-7448E5274E3E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "35ad195bd92fb414466752a6765b4304714b5908",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 718,
+       "id": "Q718"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q720$D1212096-693A-4BAF-B7FC-372E8ABBB4BA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q720$76737847-8739-4D53-B85A-7189FE0425BD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "460ac7025365704346129e78a7baf07995f86a12",
+     "datavalue": {
+      "value": "Q136421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3bca20decb7c0753212ed0824fa66ca85fccd9fa",
+       "datavalue": {
+        "value": "Xenusion",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4255355e2fa61f66ac78d190edc454b96dbb90bf",
+       "datavalue": {
+        "value": "/m/0174rf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "412a655a8bd19c1f140730d46095de75ecd05cd5",
+       "datavalue": {
+        "value": "4884714",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "dc905beebe7f0a02637cbe5c6035a1afa3e9e67d",
+       "datavalue": {
+        "value": "18890",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "e957f785ed740af670c295ff6ce2e8dc06551f29",
+       "datavalue": {
+        "value": "1024363",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "cce123237371b5f989dbe44c352d066210404082",
+       "datavalue": {
+        "value": "2776417848",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "edd11ca16a9a306a68d3534a564a556324f28d40",
+       "datavalue": {
+        "value": "4720501",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P5055",
+     "P6366",
+     "P9157"
+    ],
+    "id": "Q720$45A2D071-A98A-4EBF-AF0E-C9A3AB68B85C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6ecff0f7f2738abf41556408ef69e53c38b23b11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6961,
+       "id": "Q6961"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q720$FD6F1FEB-25AF-414C-B848-8BFAED91420B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "da82a98e8d6fecfde8ed746a21dc93e2661d1d9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6961,
+       "id": "Q6961"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q720$E127E3C8-E8CC-4EF3-8B25-2973040D0987",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Xenusia",
+   "badges": []
+  }
+ }
+}

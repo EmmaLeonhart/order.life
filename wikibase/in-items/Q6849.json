@@ -1,0 +1,180 @@
+{
+ "pageid": 38711,
+ "ns": 860,
+ "title": "Item:Q6849",
+ "lastrevid": 292527,
+ "modified": "2026-12-22T15:23:49Z",
+ "type": "item",
+ "id": "Q6849",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ctenocystona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6849$59737EBC-0AFE-4155-BEDA-C69AACEE5949",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "80e27bd27d19ae0b90b4601b1fbde19eea04dd32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 438,
+       "id": "Q438"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6849$24C5CB7C-F472-481D-95FC-7780D738DAF3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "16bcd5b3858e4628a8048a57259e15cee6d3ec9d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 438,
+       "id": "Q438"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6849$CB8DC32F-9B43-424D-8E78-237AAB15DE6E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "60febcdc594f9274db7af9db8e70a3529da8fe78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 428,
+       "id": "Q428"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6849$B8310A83-15E5-41DC-A872-2F4EC4197175",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6ed29cd3fdedf58b41dfd429e738c6e59d5c9638",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2945,
+       "id": "Q2945"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6849$CD9006A2-9DB5-4AD5-8A74-A3881D1D6AEC",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "8969e07b0ae3ccd37ba81906822fea385bed66e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 428,
+       "id": "Q428"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6849$AE1A72C8-DBD5-47B1-94B1-49D8678BA49F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "73d6ce33ba3fd271826aae225bed99c91260007c",
+     "datavalue": {
+      "value": "Q5792856",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "142f9f70a72cf35f2d66574cc13fcb3112dcbfed",
+       "datavalue": {
+        "value": "Ctenocystoidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6849$E1CB9517-1896-4E35-AFDB-A07283DCD5D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

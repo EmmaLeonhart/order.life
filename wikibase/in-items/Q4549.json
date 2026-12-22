@@ -1,0 +1,100 @@
+{
+ "pageid": 36338,
+ "ns": 860,
+ "title": "Item:Q4549",
+ "lastrevid": 288465,
+ "modified": "2026-12-15T19:08:11Z",
+ "type": "item",
+ "id": "Q4549",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 49: The Terrestrial Colonization"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4549$7F6B0FA6-9759-4BFD-AC26-23769EA6F7A0",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6a242b4087b8b06192a0f5e85cf8fba5d9e1b275",
+     "datavalue": {
+      "value": "49",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4549$F62C57C7-EF8A-407F-94DA-7F66ED1438CA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b652f416e9b50935e73c492b022ceb91ec19d89f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4548,
+       "id": "Q4548"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4549$3A7FAAE3-B283-4F46-88B5-C1CB1C637B60",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b264949d7a80fc5680f8f24efb7bcdf1099399f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4550,
+       "id": "Q4550"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4549$E88081D1-5650-4E6D-AE1E-310073060824",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,427 @@
+{
+ "pageid": 14493,
+ "ns": 860,
+ "title": "Item:Q392",
+ "lastrevid": 291015,
+ "modified": "2026-12-22T06:10:31Z",
+ "type": "item",
+ "id": "Q392",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saccorhytus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Dutrus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "055e37994eb872a191ca4fd3a20d2af80390647b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 385,
+       "id": "Q385"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$18B5BDA5-5C8E-4202-945D-55B7EC5DF370",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "83c3bff403893fe1609542ef4653ce3e1152e263",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 391,
+       "id": "Q391"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$646AB023-5401-4F42-96CD-B33381785F5E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "299c3fa3c975b23175635370bab60e555ebd6943",
+     "datavalue": {
+      "value": "5633b462-0f18-4335-8d7d-af265494ce6c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q392$34290589-03A1-4472-9F2B-3549B2015C86",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "5787c4db5a779348e766267cd385ddc821a569da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 385,
+       "id": "Q385"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$F930EB4B-D95B-49EF-BD74-A885B61B2D44",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q392$1271E707-A9B9-46C9-8F15-99CF26D1AC99",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fac76352d741e39dabaecd6cc5c37477673e8e44",
+     "datavalue": {
+      "value": "Q28555688",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5db01e6efead9ac7b18bebd060fd584f38a25dd5",
+       "datavalue": {
+        "value": "Saccorhytus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "2d3c754037e624f6ea806fe48541fd88a62df1ce",
+       "datavalue": {
+        "value": "349932",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "a29bdef4db468adad5071a56543368767b47ddd2",
+       "datavalue": {
+        "value": "1213369",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "0de3f967f861b9ceee71ebf1d3ab16e826f84c8f",
+       "datavalue": {
+        "value": "11913006",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "283c3951ca72fe14160364fd419e121dda2a8427",
+       "datavalue": {
+        "value": "/g/11c32cdlz7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "6bc8fd6a10c08d9724e528f671922d0a9f271d46",
+       "datavalue": {
+        "value": "E11D5052-9B47-FFE5-F5FA-F9545AACF96B",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "fa6cdf603d85b512d582ea34960be9351622e507",
+       "datavalue": {
+        "value": "8829975",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "5b91b3a690a202cd6483c82f52e9e667bb430d93",
+       "datavalue": {
+        "value": "prehistoric-wiki:Saccorhytus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "ce5efe045475a46e006aa05fa7650a23e5cc7ee7",
+       "datavalue": {
+        "value": "8001726",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P838",
+     "P5055",
+     "P2671",
+     "P1992",
+     "P846",
+     "P6262",
+     "P9157"
+    ],
+    "id": "Q392$9720129F-386E-49D8-919C-F072EFF37BDB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5e39408cec6e24a319759ed2055ee9e9609398cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 391,
+       "id": "Q391"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$FF0E8125-56D5-4886-B97F-1437DBABFF87",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "fd95a054456f5f5eae857d8e37a417b897794674",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6758,
+       "id": "Q6758"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$D03889FA-8C6F-4043-B702-F517234DF123",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "f7fa9bdae7d7e76ba0715f0eaa20d3a9271daf9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2935,
+       "id": "Q2935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$F6F8CB14-12F7-4768-BF74-62E5A41EE255",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "87b4bdaae996466878424a98f0e61b1d0f8cd5d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6763,
+       "id": "Q6763"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q392$3015C4D1-E22E-414A-A852-1655D1BC8A01",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Saccorhytus",
+   "badges": []
+  }
+ }
+}

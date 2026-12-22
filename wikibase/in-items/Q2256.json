@@ -1,0 +1,346 @@
+{
+ "pageid": 30987,
+ "ns": 860,
+ "title": "Item:Q2256",
+ "lastrevid": 282190,
+ "modified": "2026-12-15T14:01:45Z",
+ "type": "item",
+ "id": "Q2256",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lono"
+  },
+  "af": {
+   "language": "af",
+   "value": "Lono"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "لونو"
+  },
+  "bs": {
+   "language": "bs",
+   "value": "Lono"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Lono"
+  },
+  "es": {
+   "language": "es",
+   "value": "Lono"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "لونو"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Lono"
+  },
+  "haw": {
+   "language": "haw",
+   "value": "Lono"
+  },
+  "hr": {
+   "language": "hr",
+   "value": "Lono"
+  },
+  "it": {
+   "language": "it",
+   "value": "Lono"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ロノ"
+  },
+  "la": {
+   "language": "la",
+   "value": "Lono"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Lono"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Lono"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Lono"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Лоно"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Lono"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "龍諾"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose season Cook came in, in the Gaiad (chapter 288)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bcab84bd257a5a10188af5b467f2176e0ddc33e0",
+     "datavalue": {
+      "value": "2d27a66e-4075-4acd-91d7-a142ad4d88e9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$BA25E221-7377-4686-9707-E453D19C7C0C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2256$12C7EF4A-16CD-4BAA-89CF-A9340623480D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3aadbc71012f37a6cad4399b68598a7e74ba87cf",
+     "datavalue": {
+      "value": "Q650821",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "78df19a09b32115438b314e2c6e286f62f6db1bb",
+       "datavalue": {
+        "value": "Lono",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2256$CE3C306D-C300-482B-B138-B743D4EDE6A3",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "8cdc2632fcb360883396b11904acd2198dba3e44",
+     "datavalue": {
+      "value": "118813110",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$12C93211-F4F9-41EC-AA57-A9E361B86762",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "7f4bbda60fe4e4f38dcb005d37b75f26ac581c43",
+     "datavalue": {
+      "value": "/m/0nw0_",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$96751A08-3338-4F5A-981D-F0E1DD4BEE5D",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "e674ebe1b777107d81d2663a1006fc2f6ff761f5",
+     "datavalue": {
+      "value": "4537492",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$9D1DCAAE-AB3E-4D70-973E-7D27EC30A446",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "3db68c6c523ad9d39e1eb07ead1c178a59a7c0a4",
+     "datavalue": {
+      "value": "topic/Lono",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$ABCA6A7B-D2B4-4AF1-9FDA-93DE94599F51",
+    "rank": "normal"
+   }
+  ],
+  "P5986": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5986",
+     "hash": "4665df17b10865a8595a130d831a8521d88e2b7b",
+     "datavalue": {
+      "value": "901002522",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$A5D8242E-0605-429A-9E76-4F89BE309366",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "eb31afb47ca1c316b16032f4f76ae5b29fd4173e",
+     "datavalue": {
+      "value": "no97052620",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$96F3AAFA-9CBA-4309-A03B-494E8C57CF5C",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "693f3e0afad39286cfc54c74deada7be7eb7f6d8",
+     "datavalue": {
+      "value": "118813110",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$7BF0D8C8-2CA9-4030-BFC9-8919C9C3C56C",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "38054f52882de8598d7bc55202d364f86d014387",
+     "datavalue": {
+      "value": "4099-0AA0-3CA6-BD02-337C",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2256$63DA11B3-61BA-48D7-B59D-32235BD05447",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lono",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,762 @@
+{
+ "pageid": 29570,
+ "ns": 860,
+ "title": "Item:Q839",
+ "lastrevid": 293770,
+ "modified": "2026-12-22T17:28:18Z",
+ "type": "item",
+ "id": "Q839",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cockle"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Clammon's son, ancestor of the giant clams, in the Gaiad (chapter 46)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "64a63444a1d81493bab707bed63db091794846ed",
+     "datavalue": {
+      "value": "c532a403-9770-4259-90a8-047061cb0903",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q839$9B8957F4-411A-4D68-BE8F-27F778F6D29A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09ae88e834b77a8d8844ec78472ae57266aa0621",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 838,
+       "id": "Q838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q839$BA15DE08-FE76-4CC6-94A7-7698C059D304",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q839$7CE96DB3-470C-422D-8BD3-DA36A3498224",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e62ace307da6228abf312b4ee790afee9238c8bf",
+     "datavalue": {
+      "value": "Q860002",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9281f736eb24f0da13137830a8172905dd5a1b0e",
+       "datavalue": {
+        "value": "Cardiidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "9f4eaed697baf1813ba82b0127be3e46b0a46c58",
+       "datavalue": {
+        "value": "55708",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "b7a78ebde239281f45e65d59f5f4fae0374cc93c",
+       "datavalue": {
+        "value": "80865",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "dd3f32fe5b41f2f7ec57020c2bd5e267be4348f2",
+       "datavalue": {
+        "value": "/m/027rgy",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "121687292dfdf90d880dfb5510cced0d186d570c",
+       "datavalue": {
+        "value": "229",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "9786d75be738b65e9d03a039a774da689a5c44d0",
+       "datavalue": {
+        "value": "59532",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "a950caee94d60a1e340fc7121821667cad232fb2",
+       "datavalue": {
+        "value": "2000716",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P652": [
+      {
+       "snaktype": "value",
+       "property": "P652",
+       "hash": "4b4713c2efab653dbe14f82928568311839bec63",
+       "datavalue": {
+        "value": "8M92MS3M3B",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d4523f02199aea80836b5950b606e76c96614e3a",
+       "datavalue": {
+        "value": "6858",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "1ba07efc740802b58c4bb2224ec8e00be1bc08bf",
+       "datavalue": {
+        "value": "485bdb39-7964-4f84-abe0-89eea93e7f1d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "05a2a83d75985a80c559c507e53a77acf1fc66d0",
+       "datavalue": {
+        "value": "137268",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "3268b3089a775d80561981e55e95cbfa84418261",
+       "datavalue": {
+        "value": "NBNSYS0000159594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "b349f672873039151d642a49faa182c24bf5012f",
+       "datavalue": {
+        "value": "Cardiidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "4be60b2d8422d331d4a59c76494d35397357df02",
+       "datavalue": {
+        "value": "3658270",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "bd36bae2c56d4a5e5305fd1549293e9fbaf3b533",
+       "datavalue": {
+        "value": "animal/cockle",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "333085b4680241f4d94054abaedbfabaa33dc1c0",
+       "datavalue": {
+        "value": "D049873",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "a554af490397024a0201f47bd07a816e3f88ffc5",
+       "datavalue": {
+        "value": "511469",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "7c2a7bb651f913540103b63c9d9d848ba6d95612",
+       "datavalue": {
+        "value": "104750",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "5f296911f593c1de36ceaac9c11fb7f9c32203f1",
+       "datavalue": {
+        "value": "50597",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "cc91372f2e86a87e427645ae189e7d11ceca2fa6",
+       "datavalue": {
+        "value": "sh88021178",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "be5117123e5a92559ffd022146fa42aa4f057cfe",
+       "datavalue": {
+        "value": "2779878498",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "9b971a284cd48471d9e8fe14767fb51f78d6b9c2",
+       "datavalue": {
+        "value": "640",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "3905a588a1473b382338d0a3822ea2aa33713232",
+       "datavalue": {
+        "value": "108281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "3925c892ff4b20e973cd4662d1dc8aa066d13455",
+       "datavalue": {
+        "value": "E0706F03-1228-FFA4-FF54-FB3CFEFCFEA1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "373044f10ba9e6da206b4439ffc7053048c54218",
+       "datavalue": {
+        "value": "17697",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "7326ab835f8d1dec0ad820424463f8238bad31f4",
+       "datavalue": {
+        "value": "Cardiidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10242": [
+      {
+       "snaktype": "value",
+       "property": "P10242",
+       "hash": "b75cedbc6b016ec15a8e0d13582136bfdf1c0a7e",
+       "datavalue": {
+        "value": "00923/eu_b_2312/b2312",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "ef988619e960de03994ad824e16a0a6caffd0990",
+       "datavalue": {
+        "value": "C2779878498",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "db7a74c5b69fadd23d5950cc8afff659ec5cf4a3",
+       "datavalue": {
+        "value": "hjerteskjell",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "e51242cd6a486529a39f265cb66924c50fae0251",
+       "datavalue": {
+        "value": "01962626-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "e37aa2fcbf91baf5e927376cd808ab1375101e2a",
+       "datavalue": {
+        "value": "987007546399305171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "bf8cdb1fded686ce15d78b5c494f009a51266301",
+       "datavalue": {
+        "value": "7NGCJ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "7727938ef3aed19c43ea747db5b82bff7cd68ac2",
+       "datavalue": {
+        "value": "taxon/4E592152-CF86-4154-B9C7-5DB484050804",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "df2817911c0a59bd46da8720fb785de98b751aaf",
+       "datavalue": {
+        "value": "C1018925",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "835cb1be1c3f70492f4783a1e762714defe9f5b1",
+       "datavalue": {
+        "value": "C0453050",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6e0b1839ff30523c3608fe25f64ba0c9243efd5f",
+       "datavalue": {
+        "value": "46473459",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "4b2ff4fa0643696b648849867b425b005b8f503e",
+       "datavalue": {
+        "value": "255552",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "786b32418e2bd5e8616dbb2c90a6b0702293f4d3",
+       "datavalue": {
+        "value": "28759",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "3ea108b84c9f3b348d8fa51a95402e22ccd9aec9",
+       "datavalue": {
+        "value": "28760",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "6be9a11699058a43eb2b0da271baa77571ccf046",
+       "datavalue": {
+        "value": "B01.050.500.644.080.150",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "75499212652089d5eb7c948182699dffcd0c4c2c",
+       "datavalue": {
+        "value": "concept/83803a56-e218-4e14-90a2-18d003d41044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P842",
+     "P1939",
+     "P652",
+     "P846",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P4024",
+     "P2924",
+     "P1417",
+     "P486",
+     "P4728",
+     "P5055",
+     "P3151",
+     "P244",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P2004",
+     "P6039",
+     "P10242",
+     "P10283",
+     "P4342",
+     "P8814",
+     "P8189",
+     "P10585",
+     "P9495",
+     "P2892",
+     "P830",
+     "P9157",
+     "P12596",
+     "P672",
+     "P13591"
+    ],
+    "id": "Q839$2DCA45CC-2761-4AF9-85F9-219CE02986B3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d2f0d59b41f3b21696fee0c98c8095f15e8f2541",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7034,
+       "id": "Q7034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q839$1AB7D2BD-DD0E-4815-BE74-B555638E172C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7fc1629f9342ab5a2983579c2825cd7202fd14fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7035,
+       "id": "Q7035"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q839$840A3735-FC73-4EB2-B5CC-8260018E7013",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d960e16c2918025cd4ac792d2317fd6331dee74f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7035,
+       "id": "Q7035"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q839$BB7E2804-4346-4834-BC9A-8F15F4020589",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cockle",
+   "badges": []
+  }
+ }
+}

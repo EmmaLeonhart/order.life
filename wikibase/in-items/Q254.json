@@ -1,0 +1,250 @@
+{
+ "pageid": 14355,
+ "ns": 860,
+ "title": "Item:Q254",
+ "lastrevid": 292105,
+ "modified": "2026-12-22T09:17:30Z",
+ "type": "item",
+ "id": "Q254",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Microsporidia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Rozella, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0f77295aadd2dee64c6976d43aa566b99e805634",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 238,
+       "id": "Q238"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q254$7EA54691-E92A-48FE-AF53-82A2872585CE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1279afd4ca6cd647951887cd837e33ecb2274adc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 253,
+       "id": "Q253"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q254$30BC6356-80DC-49CE-B949-0AA495462D53",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4bcb3dcfd9a862dcee0aea24e329c20a263f3d44",
+     "datavalue": {
+      "value": "Q132652",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "21c4a8c4d8e83a3b7a9fea23d74debc019371885",
+       "datavalue": {
+        "value": "Microsporidia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q254$F49DCA52-938C-4E76-AA38-AFCEE4DFED3E",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "02b472996662727a734710255df550de2e74c0e7",
+     "datavalue": {
+      "value": "5163ff92-7fc2-4ad4-92ba-077b7dd562c7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q254$FD89A808-B9BF-47AF-9E61-4496496E2F09",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q254$E3628EA0-B4A7-465B-8F24-F10648A144C4",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "bdcb8a0139d55bb9c36952ff0a75591fbfc4952e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 238,
+       "id": "Q238"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q254$66D6A54C-4F0F-4BEC-891D-3D93D8547157",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q254$C4BFB515-6F93-4874-9E83-E145E4EDAF13",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c3ad42a0c0f0dd0fb530dc849ac4367340c4ae91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 253,
+       "id": "Q253"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q254$098386FB-C898-48D0-905E-FA7C50D78970",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "76fe89c0eb24bd6be4ec988d3b47967c8d1628a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6736,
+       "id": "Q6736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q254$11CBBC4C-D951-4EA0-A4B8-1F160F404170",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Microsporidia",
+   "badges": []
+  }
+ }
+}

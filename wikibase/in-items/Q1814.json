@@ -1,0 +1,193 @@
+{
+ "pageid": 30545,
+ "ns": 860,
+ "title": "Item:Q1814",
+ "lastrevid": 281765,
+ "modified": "2026-12-15T13:29:26Z",
+ "type": "item",
+ "id": "Q1814",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wang Wei"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "王伟"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the Four Greats, in the Gaiad (chapter 199)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "610e772d048691d3bb9e9dbe015d7b9220c3e4c3",
+     "datavalue": {
+      "value": "ab608b56-132b-4b05-826e-04cfc025d9c9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1814$85025BB4-490F-4478-BD02-E43891C475FB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1814$9AF76C93-DF50-400D-966E-F196F06C9573",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a8afd225ff55fab3db16492ed1aa557787b167d6",
+     "datavalue": {
+      "value": "Q15951539",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c7243a8ecc58ad26671be0376be9b470c3d70f5c",
+       "datavalue": {
+        "value": "Wang Wei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1814$172245B5-3614-437A-B751-1BD140D4DD3B",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "f870e67083f399c0ee246c40bc6d10f82fff7181",
+     "datavalue": {
+      "value": "王-58",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1814$A8CCC22A-E8EF-4949-8994-FD55523E2FF9",
+    "rank": "normal"
+   }
+  ],
+  "P6705": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6705",
+     "hash": "85b61988890444598bbd5568c4426a5b30c6011f",
+     "datavalue": {
+      "value": "025602",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1814$F279F277-0760-41CF-B2C4-116BA762DD7B",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "7cadd3bd53ac38bb9204d7de72a2a2050be5fca5",
+     "datavalue": {
+      "value": "/g/155plhgt",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1814$64E6C706-F017-456C-A0A0-4F74BD105F24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Wang Wei",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "pageid": 38931,
+ "ns": 860,
+ "title": "Item:Q7069",
+ "lastrevid": 292747,
+ "modified": "2026-12-22T15:45:53Z",
+ "type": "item",
+ "id": "Q7069",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trachea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7069$19394936-ADB9-45A0-997E-65945D876DFA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9e6a5b292b8ed678e29c700c973ee6a7be42da83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 897,
+       "id": "Q897"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7069$4A193A25-A410-4BD0-9384-6520AC76235C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0d411967fbb651d2ea35aa4dd288180200f0b2a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 897,
+       "id": "Q897"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7069$0C55F892-32AD-4E2D-82C3-BFC8C1902282",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1e93feba5d7c4f52a044e4a3022881a010716744",
+     "datavalue": {
+      "value": "Q27133",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "69105df7df733dbf57a8a4a349777b50eafa5b52",
+       "datavalue": {
+        "value": "tracheophyte",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7069$507F2BA0-C5EE-45AC-BCD4-A97F5D5CBEC9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f4757ca93cf6f00d57141ec19d8b880a082fb71d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 935,
+       "id": "Q935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7069$3766C820-EB14-49E4-AC2F-96AED6DA1241",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

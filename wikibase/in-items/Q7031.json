@@ -1,0 +1,159 @@
+{
+ "pageid": 38893,
+ "ns": 860,
+ "title": "Item:Q7031",
+ "lastrevid": 292709,
+ "modified": "2026-12-22T15:42:05Z",
+ "type": "item",
+ "id": "Q7031",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cuca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7031$0582E589-2C7F-4268-8308-8661F4ECE7F5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6cd06aad272e1c755d8c565c28ae8212c5de01ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 829,
+       "id": "Q829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7031$6A258145-53B6-413F-9188-B5EB326611EE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5c99ac49e8466661e3761371099eada0241ae2e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 829,
+       "id": "Q829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7031$6D23DFA8-2F5C-4B4D-BF94-C77C6F8A18BA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "67d186c5479a29ea2f45e5df1e91938d7411713c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 825,
+       "id": "Q825"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7031$1609F09D-6B43-44DA-B97F-8C02BF27A844",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1f62c0c6a9b48f8bec3572fa0c558374c66559bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7030,
+       "id": "Q7030"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7031$2AD9D874-6717-42C1-B031-DBD141375AA1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d72fe6848240b41b59e6245b2c13ea0ddb024b05",
+     "datavalue": {
+      "value": "Q127470",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a43a98d3a3caafe4dcf74e11b58e84f42c5568ff",
+       "datavalue": {
+        "value": "Holothuroidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7031$3AE22234-5A4D-4CF7-ACB7-D2C0AA51AACB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

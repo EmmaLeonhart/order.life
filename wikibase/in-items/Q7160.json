@@ -1,0 +1,138 @@
+{
+ "pageid": 39022,
+ "ns": 860,
+ "title": "Item:Q7160",
+ "lastrevid": 292838,
+ "modified": "2026-12-22T15:55:07Z",
+ "type": "item",
+ "id": "Q7160",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chimaeros"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7160$1B9363CF-05BC-4656-A2C2-C9A0A3B0E8C8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "66dd215fa69bc04f37d7902d7b846941917be213",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1102,
+       "id": "Q1102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7160$EC513EB9-0764-4B46-9E5F-11D050E381FD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5c85d7104155d7018f5c0ef6b58112b980c3afa5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1102,
+       "id": "Q1102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7160$BC0AEC7E-548E-4829-8349-5369F0B4DA1A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "367419f3058f77922005316cfe6de989e3046282",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 959,
+       "id": "Q959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7160$ADDA80B9-880B-4B4A-B3C5-876D5706328A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cc42714f0911b35ead0680c61693d4cbb373c7c6",
+     "datavalue": {
+      "value": "Q5290058",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cbd9cb04ce258186e03461529e599ba22406db8c",
+       "datavalue": {
+        "value": "Chimaeriformes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7160$E845E633-CFCF-42A4-A730-A1B0B1D36CD6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,353 @@
+{
+ "pageid": 14609,
+ "ns": 860,
+ "title": "Item:Q508",
+ "lastrevid": 293072,
+ "modified": "2026-12-22T16:18:44Z",
+ "type": "item",
+ "id": "Q508",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aquilonifer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Insectus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ec245f69cb7aa1761109b8b95b2b670d589417a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 496,
+       "id": "Q496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$58D759BE-3C7B-4B87-9196-715510C88FAF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "882f33304689d06fbf055c7add149d8fbd1abe02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 509,
+       "id": "Q509"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$0E3ED096-36A2-42B4-A84C-198232F1FBFB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "57034280074b118c0bc2aa8a75f3a62df770550e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 510,
+       "id": "Q510"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$F01DFC29-94D1-4F9B-947E-EDBA962A4C3F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f9caef2f6df83b8f705fc3d2743bb3b064be0c68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6868,
+       "id": "Q6868"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$6640419F-2FD2-4F38-ADB9-4946E3794368",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ce75c0c73e226181afbfa2973069dea9667cde5a",
+     "datavalue": {
+      "value": "2c7716a9-c90d-4f7b-9f5a-83ee97ee53bf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q508$413517F0-713E-4A54-A755-D06E38ED91CA",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "da7dc2257b3f38481755843e4fc6db0700f45cad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 496,
+       "id": "Q496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$4BFB7F68-7426-4CA5-8F81-F8026C88FD88",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q508$40D6E728-1F94-488D-90B3-EAC13F3B635F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "15d50cb79d561e739b2b30c3714a9f07093cdc20",
+     "datavalue": {
+      "value": "Q23724205",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3303162c41507c47b37eb005fa19ff6c6f23932d",
+       "datavalue": {
+        "value": "Aquilonifer",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "6c6e1317a70c2b6ce9e58f93d9f1ef1317ad1308",
+       "datavalue": {
+        "value": "/g/11c208t6nc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "06e72763c76f2275620f07454eee4d7d84d7034c",
+       "datavalue": {
+        "value": "prehistoric-wiki:Aquilonifer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "417fe190f59ec2f6e9d44107efd85067a18a2c8c",
+       "datavalue": {
+        "value": "474583",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2671",
+     "P6262",
+     "P10907"
+    ],
+    "id": "Q508$1F529D8F-8A93-4531-816F-440BE56DA50A",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1c37beae0d76b3d94183410c04d43b0094a045d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2963,
+       "id": "Q2963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$C0CFB974-FA71-4281-A6EB-49BB37E67A57",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a301201e9655c8509c51ef3ac1cf0d21527707e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6862,
+       "id": "Q6862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$8A18720D-9C45-4626-A00E-6FD1D35806E8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "72b53e672d393ed7f26a128b8d61a9cb5d412375",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6868,
+       "id": "Q6868"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q508$FD47EE03-9696-4950-8D0C-1B1CC8C79CDE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Aquilonifer",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "pageid": 29634,
+ "ns": 860,
+ "title": "Item:Q903",
+ "lastrevid": 291410,
+ "modified": "2026-12-22T07:28:30Z",
+ "type": "item",
+ "id": "Q903",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bran"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Llŷr's son, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c324a1440f25da90735a3718d52b148e779146cb",
+     "datavalue": {
+      "value": "b5b8fec2-53ed-49e8-8be8-4cbb4a93dcb5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q903$9B5D58BA-6133-4CA2-AA49-3058E737471C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b36fee65949d2ad7e89587f15732df7676743d95",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 901,
+       "id": "Q901"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$8F175279-B3CA-4D7F-9C84-C0A49DEF10C1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "23e6248e271d9f558fcf7f4f948d64b3bb7237a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 904,
+       "id": "Q904"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$81FC2A48-98F0-4971-AAF8-29008E2C42EB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c3a04df614754a9322707d937c9c8faac7e2ab31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6780,
+       "id": "Q6780"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$A99C3484-EC52-4A44-97CA-61628C5148EB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q903$15A6E055-0356-491B-A40F-FA31563640B7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ae8d7d82014333a49808f23eab2888c2a4e61567",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6778,
+       "id": "Q6778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$72577831-91F6-4F7B-AC59-1C92707F1456",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9ddd1958595e7a3dfc60feb0c0c4d7d2a7ee710e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6779,
+       "id": "Q6779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$95058B57-8B90-4D1A-8927-6F4C2157E7AB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5d345178440e905f3aa1b9bdcf175b74d2276200",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6779,
+       "id": "Q6779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$54D3F05F-0ABD-4442-A3A0-B99F6F46E4B0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "d318702138a394b58464754ef161708df7b38c08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2955,
+       "id": "Q2955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q903$D7E3C34B-57C5-438F-B373-26319D200844",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bran",
+   "badges": []
+  }
+ }
+}

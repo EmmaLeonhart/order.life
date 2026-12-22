@@ -1,0 +1,176 @@
+{
+ "pageid": 31243,
+ "ns": 860,
+ "title": "Item:Q2512",
+ "lastrevid": 282436,
+ "modified": "2026-12-15T14:20:50Z",
+ "type": "item",
+ "id": "Q2512",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stanislav Shushkevich"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Stanislav Shushkevich"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who signed the union's end, in the Gaiad (chapter 331)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "da0bdd8ccc796330f3aebc251561d2982c31d48d",
+     "datavalue": {
+      "value": "d38e91b7-007c-4b81-9d6e-f92974a71602",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2512$C3CC103C-5753-4659-ACAC-765AE37AB7E8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2512$98001755-0783-4623-9F39-2249743D7EF8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b503a4c617bd84299ae4e52d28356e29b1ecf14d",
+     "datavalue": {
+      "value": "Q113846587",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ae6b0ca32a5a488986719cdc59eac10b96edbf7",
+       "datavalue": {
+        "value": "Stanislav Shushkevich",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2512$F4FB95A0-97A3-469D-908F-07EFF3528732",
+    "rank": "normal"
+   }
+  ],
+  "P2930": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2930",
+     "hash": "fa380c4563c3920ebaf6b7efd293e2902c62cc35",
+     "datavalue": {
+      "value": "S.Shushkevich.1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2512$C34E3D9A-6CFD-45FD-92AC-3F340ADF7EB8",
+    "rank": "normal"
+   }
+  ],
+  "P1153": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1153",
+     "hash": "8b2d0f9d3067f1923759133beb623cc57fac25f0",
+     "datavalue": {
+      "value": "24399768700",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2512$F425A1E5-E679-4527-9259-F1FBD5BCE411",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Stanislav Shushkevich",
+   "badges": []
+  }
+ }
+}

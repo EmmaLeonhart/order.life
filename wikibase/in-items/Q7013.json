@@ -1,0 +1,138 @@
+{
+ "pageid": 38875,
+ "ns": 860,
+ "title": "Item:Q7013",
+ "lastrevid": 292691,
+ "modified": "2026-12-22T15:40:22Z",
+ "type": "item",
+ "id": "Q7013",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Coralinos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7013$28AEED06-9E2B-4176-8E4D-33F61A44A142",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3d109e6b057736bfbc6cec2257be1d587a40d2d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 798,
+       "id": "Q798"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7013$D3241002-9E40-4C73-916D-D65665DF01B2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1be85172b1f2a51e1d3d7a0966fce4530aa6a7c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 798,
+       "id": "Q798"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7013$DDBEDA4C-2A93-4159-AD3B-AED1D95FD52F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b842c1f93af09e047d1b2dd11d57e8378b21d9dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 797,
+       "id": "Q797"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7013$AF9C5CEE-554D-4E15-B9AB-DDABB204C7C5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "503c87d4928675431fa30d0083718d7dafadf0a8",
+     "datavalue": {
+      "value": "Q2524330",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a8512bd2304a5b56cbfb3b6e8d9539412b167e6d",
+       "datavalue": {
+        "value": "coralline algae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7013$64FEE92C-EA02-44D6-88DF-C9CB315F9FD6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

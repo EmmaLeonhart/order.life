@@ -1,0 +1,104 @@
+{
+ "pageid": 30440,
+ "ns": 860,
+ "title": "Item:Q1709",
+ "lastrevid": 274978,
+ "modified": "2026-12-14T09:54:16Z",
+ "type": "item",
+ "id": "Q1709",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Qahtan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the line of the south, in the Gaiad (chapter 191)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "acb34a6a6d678b3876400d1e246d5c741426e152",
+     "datavalue": {
+      "value": "ab77362f-be2d-4964-9e2a-edcb36ed9206",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1709$EDEA18BC-C188-4B10-8834-0BA75505106D",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1709$0195C432-A1C9-423E-A400-932CCCF6992C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Qahtan",
+   "badges": []
+  }
+ }
+}

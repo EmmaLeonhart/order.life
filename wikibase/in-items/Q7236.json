@@ -1,0 +1,117 @@
+{
+ "pageid": 39098,
+ "ns": 860,
+ "title": "Item:Q7236",
+ "lastrevid": 292914,
+ "modified": "2026-12-22T16:02:46Z",
+ "type": "item",
+ "id": "Q7236",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pakiceta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7236$0C705049-9082-4CAC-A3D0-E5C1F5144844",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ad6b07c5758513e5ccaf6362535b79f64d3952e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1182,
+       "id": "Q1182"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7236$35F6FE53-11BD-4C08-AE8D-C0F9572B8609",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a392a28487dfdd006c200afd6fdb4ffff3d2b620",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1182,
+       "id": "Q1182"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7236$3C8E473B-721C-44D4-A360-1E60D9651391",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fc63508e37ad71976c6c9fc0746ec561b1f126da",
+     "datavalue": {
+      "value": "Q310503",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fb6f26d08c139c220364771cbeea309c409ddfc0",
+       "datavalue": {
+        "value": "Pakicetus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7236$5A574530-DC64-4E16-B11F-9BBF071F4423",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

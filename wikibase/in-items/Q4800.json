@@ -1,0 +1,100 @@
+{
+ "pageid": 36589,
+ "ns": 860,
+ "title": "Item:Q4800",
+ "lastrevid": 288716,
+ "modified": "2026-12-15T19:26:44Z",
+ "type": "item",
+ "id": "Q4800",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 300: The Heavenly Kingdom"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4800$8123F59B-288F-45E9-A0C9-293CD9B237B1",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0f9584f8212fd845d976174101e12dff60d41b7c",
+     "datavalue": {
+      "value": "300",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4800$86B94737-4CEA-460E-A6AA-5A9B386C27B1",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "d9108efba69f9f1d185d90c54d9fd2b836dd2d98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4799,
+       "id": "Q4799"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4800$D105D400-3064-4590-94F2-C298A5A45A70",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0eefad41dfea9e2baf3b947a398a39619635e0b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4801,
+       "id": "Q4801"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4800$45088CA6-2389-4EF4-A7A3-3099F98E32BD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

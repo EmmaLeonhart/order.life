@@ -1,0 +1,474 @@
+{
+ "pageid": 29412,
+ "ns": 860,
+ "title": "Item:Q681",
+ "lastrevid": 292504,
+ "modified": "2026-12-22T13:00:12Z",
+ "type": "item",
+ "id": "Q681",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tetraselma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 28)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e1decbddb0be4118ef1e309f5c77a586017e354a",
+     "datavalue": {
+      "value": "51923c36-f051-4297-902a-9380145af2d1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q681$AC767938-B017-4031-871E-6DB41AFE8F1A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "045b97821754495cdb87ac209d437f4ea7d2f601",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 680,
+       "id": "Q680"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q681$5C390AF2-947F-4FA3-9D67-A49BB0CBBD25",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q681$367F4B97-9DAE-4B9C-9FC8-EFE343C5EF5A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "137d03fc7906456fc9eab700a3a5245e015624dc",
+     "datavalue": {
+      "value": "Q7706731",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "17bc3f1431ada95d42a02f35184f6c53b9057fa3",
+       "datavalue": {
+        "value": "Tetraselmis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e0a1457b9e42cf47b424c10bd4bbf87e3448ffa8",
+       "datavalue": {
+        "value": "89647",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "533982d1d760443935238f960f51ac099a915717",
+       "datavalue": {
+        "value": "1016309",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "3783c4e99a7d3764046c1e55b4747221e24fb48c",
+       "datavalue": {
+        "value": "134526",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8d9ed5f2413774b640c59fa2ba5991541a4a0b0b",
+       "datavalue": {
+        "value": "2688033",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "13283e6b098841dd17d786b78e8e1e49b5cded9d",
+       "datavalue": {
+        "value": "9560",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "b4dd8599a95f2d780cb3200d5bf32b71086edebb",
+       "datavalue": {
+        "value": "3164",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "3bd0e50c053582662b3ad73cf4eb61f91dc26631",
+       "datavalue": {
+        "value": "1TTYG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "512e8c5607a4dda0b04da33a93f136d4334db51c",
+       "datavalue": {
+        "value": "c861e046-8ba3-4c7f-9035-5b53bc3c6723",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "ab20a9b99110ac4070cf750f682cbf0f7daf937e",
+       "datavalue": {
+        "value": "NHMSYS0021059123",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "8e3db55580b60d82d1501a0151dfdc45da1c8589",
+       "datavalue": {
+        "value": "science/Tetraselmis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2551b748f92c5764dae9eab9cf550b88ac0ad048",
+       "datavalue": {
+        "value": "1084309",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ba06f174ba2a943f40ba20e40299f93e2a3a94fb",
+       "datavalue": {
+        "value": "2779064894",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b7506a50240d33c50da96e59174339a2871568a3",
+       "datavalue": {
+        "value": "/m/0fyg8r",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "0f49be94239878c910239d9990166b500d78a7d6",
+       "datavalue": {
+        "value": "275991",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "fa597a42131f0cd2683675567a7863ef957ebd15",
+       "datavalue": {
+        "value": "118075",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "5cfca1fe5d5c07f52b7e5fffd2f08fce6e5054ce",
+       "datavalue": {
+        "value": "C2779064894",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "45fb213a9aa66cefcc069ca6c7ce8be116adf3d3",
+       "datavalue": {
+        "value": "646TX",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "abce51a815ddf90f458394ec66bc13fe6a35694c",
+       "datavalue": {
+        "value": "C0996494",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "a6ce8c70c9e4ac2bdb916a85c496d2bc09d22e1c",
+       "datavalue": {
+        "value": "FB582371",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P1939",
+     "P850",
+     "P846",
+     "P815",
+     "P685",
+     "P3031",
+     "P2752",
+     "P3240",
+     "P1417",
+     "P5055",
+     "P6366",
+     "P646",
+     "P9157",
+     "P8707",
+     "P10283",
+     "P10585",
+     "P2892",
+     "P10701"
+    ],
+    "id": "Q681$5C067714-A5E3-4F70-BB4B-91CAF1D284CE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d0cbc6e1945ca68f8f55b6b5296554842d4d32f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 360,
+       "id": "Q360"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q681$5765896F-3B38-4059-A4C8-F209D1A59DB0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "01649d19eae11349b98852807a3b4a812ac77cc1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 680,
+       "id": "Q680"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q681$CDC9DB9B-B197-41B2-B7D6-BE1F7E64DAF1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tetraselma",
+   "badges": []
+  }
+ }
+}

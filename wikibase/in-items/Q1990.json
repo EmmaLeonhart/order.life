@@ -1,0 +1,187 @@
+{
+ "pageid": 30721,
+ "ns": 860,
+ "title": "Item:Q1990",
+ "lastrevid": 281935,
+ "modified": "2026-12-15T13:42:33Z",
+ "type": "item",
+ "id": "Q1990",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arlington Springs Woman"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Home d'Arlington Springs"
+  },
+  "de": {
+   "language": "de",
+   "value": "Arlington Springs Man"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "homo de Arlington-Fontoj"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アーリントンスプリングスマン"
+  },
+  "nds": {
+   "language": "nds",
+   "value": "Fro vun Arlington Springs"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Arlington Springs Man"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Homem de Arlington Springs"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Homem de Arlington Springs"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose bones lie on the Channel Islands, in the Gaiad (chapter 225)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f2df0ad34aeeed29a58e42ee3b06827a70530fb2",
+     "datavalue": {
+      "value": "8f4e1cb8-a5a8-4286-bd78-bd484dc4f4d3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1990$D9AC0A40-3831-4970-81AE-2679BD7C1DD2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1990$E65D7515-5109-48A4-A079-9E074FAFBD19",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09689da6f613a0c4c8c7b56de5c09b2265ffb552",
+     "datavalue": {
+      "value": "Q675738",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1dd5be99604b7d292a967e56fcaa3040baddae06",
+       "datavalue": {
+        "value": "Arlington Springs Woman",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1990$315F1D27-895A-4BA9-960B-6EDFF8877FEC",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "7eeb4137215128545ea6cbbafcc732d20d8c11b6",
+     "datavalue": {
+      "value": "/m/02_8lq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1990$FAD84919-F949-49B1-B4E2-E19BDC5262CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Arlington Springs Woman",
+   "badges": []
+  }
+ }
+}

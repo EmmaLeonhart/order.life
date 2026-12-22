@@ -1,0 +1,100 @@
+{
+ "pageid": 36632,
+ "ns": 860,
+ "title": "Item:Q4843",
+ "lastrevid": 288759,
+ "modified": "2026-12-15T19:29:57Z",
+ "type": "item",
+ "id": "Q4843",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 343: One Device"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4843$52A7DF59-E7DD-4293-B436-4A29054F3BAE",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "214df9a5580d7748acfdb0fee3ec99973dbd184e",
+     "datavalue": {
+      "value": "343",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4843$598A4C8B-7C62-49DE-BFB3-E47C988D15F0",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "aa5e12cc8170c8be5f35ba479cc63e80d681e9b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4842,
+       "id": "Q4842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4843$4A8D94E2-AE6B-4684-A560-EEF84AE935CB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "882c22e7fda1f40107248dca0dee0454084d5da8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4844,
+       "id": "Q4844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4843$8A6B5F2E-132E-4297-BC8F-27B90D82625D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

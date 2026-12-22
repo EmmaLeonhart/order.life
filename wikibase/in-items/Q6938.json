@@ -1,0 +1,201 @@
+{
+ "pageid": 38800,
+ "ns": 860,
+ "title": "Item:Q6938",
+ "lastrevid": 292616,
+ "modified": "2026-12-22T15:32:51Z",
+ "type": "item",
+ "id": "Q6938",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tetros"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$A9394528-6A43-4FF9-8E9D-0B3A9202D42A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c08f0c9600637b94c2ad3001f845b38d0e080df6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 665,
+       "id": "Q665"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$E41CAEEA-4F0A-425B-8D97-AB54C94239AE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b5c17418367e5b86dbc0c58780ff599a249e0891",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 665,
+       "id": "Q665"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$2AE3E349-ACEE-4B6A-ABC0-945AC16CC3AB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b9c92790723522b256586bddd6f3fd67754b1952",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 261,
+       "id": "Q261"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$A6C4D184-07D8-42DA-9F34-3EF1FE6871C4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a9b53bfec321fc8cb7f563bcfaa1bcf1f9b9d4b7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 663,
+       "id": "Q663"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$046FBAF3-CBE2-4D91-8C73-5EFF1814FE27",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "04e00921e990a10e4f9bc7e9f3bdc25faa3bd060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2893,
+       "id": "Q2893"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$B1AF4213-D200-4E90-BFF9-90310CAA8D8D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "caaa8e6fde65de8788d760f415759f30af689d04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 261,
+       "id": "Q261"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6938$4F275766-3C8D-41BC-9475-300D10AD0CEC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b0dc6986067574b097cbabb2ef1c74d863dc9907",
+     "datavalue": {
+      "value": "Q7706204",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8e28f36b2ca1cfb2ef620f72094597dfec643b95",
+       "datavalue": {
+        "value": "Tetrabaena",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6938$E3FBA3DA-6636-44E5-B5BE-077969342EB5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

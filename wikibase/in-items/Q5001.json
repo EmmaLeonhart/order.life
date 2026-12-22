@@ -1,0 +1,85 @@
+{
+ "pageid": 36790,
+ "ns": 860,
+ "title": "Item:Q5001",
+ "lastrevid": 288781,
+ "modified": "2026-12-15T19:31:33Z",
+ "type": "item",
+ "id": "Q5001",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "12000 GE"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "8629a0e0a3377cef5d6dcde2172962fe8262eaba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6703,
+       "id": "Q6703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5001$20E9DE19-2920-4AC7-B56C-EF29D55948A7",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4010cbecb6c70d4324766d50de6d6e7bea0c9242",
+     "datavalue": {
+      "value": "12000",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q5001$C7455A81-17F3-4917-9296-B92619C95D20",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0df2b43533c664692d9e7e56fda324c0e1e54194",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 5002,
+       "id": "Q5002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5001$C9A12C44-817A-41D0-A7C8-63B84786B3B7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "12000 GE",
+   "badges": []
+  }
+ }
+}

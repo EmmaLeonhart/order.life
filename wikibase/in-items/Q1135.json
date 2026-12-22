@@ -1,0 +1,541 @@
+{
+ "pageid": 29866,
+ "ns": 860,
+ "title": "Item:Q1135",
+ "lastrevid": 294413,
+ "modified": "2026-12-22T18:33:16Z",
+ "type": "item",
+ "id": "Q1135",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Diplodos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the longest sauropod, of the whip-tail, in the Gaiad (chapter 100)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "404df8eeeb17cc6f1d974341ac86452f1f7a8742",
+     "datavalue": {
+      "value": "22423aef-0597-4bd5-899e-80ec569b8a60",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1135$1854A9BB-D5E1-457E-9D44-4AC3727BAFF3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1135$B8DF6A60-E079-4D03-AA02-3287499240DB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "62d20120bd32961bb7765b720b610d7403998533",
+     "datavalue": {
+      "value": "Q14330",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "71ab666d1390e05d8dd1f6cef37fa076d1413d9a",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "a8333bf1f14d53623306dc681b9eabcec506d116",
+       "datavalue": {
+        "value": "/m/029ng",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "b940b4b300b2b32bfbe061c5e767809d9a5e8290",
+       "datavalue": {
+        "value": "38669",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "26c6fe929947ff7015841efe7e2a67d297ba42cb",
+       "datavalue": {
+        "value": "4822550",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "fb1c92d95d9fd75bc39baa8031a3cc98742f88d3",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d37cb79a1b1966e58e9548039df507e2e6983b68",
+       "datavalue": {
+        "value": "animal/Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "b2c5b0c757b5a1bd3e0855c003e67130efdf1ea2",
+       "datavalue": {
+        "value": "diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "f5a5b90b5d21b9734f9e672a1bd357399a232b44",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Diplodocus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "12789c4328972c02dfcaef41a1c4b061eddbd3b2",
+       "datavalue": {
+        "value": "542612",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "9415faee6e7794ae153a0b60fe6777148c500a74",
+       "datavalue": {
+        "value": "0099202",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c77ec8c1a8986760fa04660096ec435b0b0bda76",
+       "datavalue": {
+        "value": "2775843134",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "5f1a2beefa5d87f562254bb19ec99940d38cbd1f",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "1faa373ab0b3bad647d3bfbbeababb2b3eb08e1a",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "ae13d5c3dbaf5d2cc00ac6e8bcb9948f8ab48fb2",
+       "datavalue": {
+        "value": "01712818-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "42271eeb32953bf60d5b06eb1182433d91668e50",
+       "datavalue": {
+        "value": "ph1148785",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "7cc0f43c60ba57425cf829461b16048f416bc588",
+       "datavalue": {
+        "value": "animals:Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "afbbd4b46778fd80d6f9d8a89e1898c0edef601c",
+       "datavalue": {
+        "value": "prehistoric-wiki:Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "d06bd5877221be3e8caca4d6b36fc133008a3f71",
+       "datavalue": {
+        "value": "diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "c21e182b8e743a339daf32f51825672d6ab917dc",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "dea467827b6bf19d40154351f63c72b6ae577a9d",
+       "datavalue": {
+        "value": "diplodoc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "0f8f28b58cd746327f67fd4945ff89dcedc1b0b6",
+       "datavalue": {
+        "value": "4946869",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12721": [
+      {
+       "snaktype": "value",
+       "property": "P12721",
+       "hash": "05aaae73fb7c33734c9e4587afe93d13638637d6",
+       "datavalue": {
+        "value": "Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "5f7e03923639a08fb13284f70b44d50213d5e41b",
+       "datavalue": {
+        "value": "fr:Diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "8a139fbdeb6065a21cb3080fceadf89d89998bad",
+       "datavalue": {
+        "value": "diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "1acb49750be2b8ff14511dcc550f9a758fc2d4aa",
+       "datavalue": {
+        "value": "concept/84bc12ff-af4e-4047-b3ed-1973d07f44af",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6f6861c4b2ece0d251ab01622f39ca6a4a16f67f",
+       "datavalue": {
+        "value": "47459352",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "433765fe1180699725ee80e056c45e4175dfddd3",
+       "datavalue": {
+        "value": "50891",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "2f8e2d14cf83e19b662afdfd2bd69045938f6ee7",
+       "datavalue": {
+        "value": "38669",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8669": [
+      {
+       "snaktype": "value",
+       "property": "P8669",
+       "hash": "ff684f297ca2f8424aa7fe2cdcd159d52e0b2082",
+       "datavalue": {
+        "value": "diplodocus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P3417",
+     "P1417",
+     "P3219",
+     "P4839",
+     "P3151",
+     "P1296",
+     "P6366",
+     "P4342",
+     "P8313",
+     "P8814",
+     "P691",
+     "P6262",
+     "P3222",
+     "P12086",
+     "P12385",
+     "P9157",
+     "P12721",
+     "P12800",
+     "P11137",
+     "P13591",
+     "P830",
+     "P7066",
+     "P10907",
+     "P8669"
+    ],
+    "id": "Q1135$A99242CF-0482-4402-AE88-3D417198497E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6205d6956d38c212711482f616ff38ee01df8acb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7192,
+       "id": "Q7192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1135$10269110-533F-4516-96A8-075E42A1872B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4f7c41a8c348ed36f03a6d5ca64f16e4c1890144",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7192,
+       "id": "Q7192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1135$E81A9084-35A6-47A6-B4C6-A2784E96081C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Diplodos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38877,
+ "ns": 860,
+ "title": "Item:Q7015",
+ "lastrevid": 292693,
+ "modified": "2026-12-22T15:40:32Z",
+ "type": "item",
+ "id": "Q7015",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hexaplexa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7015$5F5EA760-9840-4CB5-A562-2E05849241A4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "be1cb84100269c9272b060b7983e351a39dbc15e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 801,
+       "id": "Q801"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7015$CA734DA4-C181-435C-9BB8-C2CE9C39A086",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2300ee8ac544411764eb7ee2187e83832ba29ce1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 801,
+       "id": "Q801"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7015$E4767B71-ACC0-4A2F-95FC-CA36F5F760A7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "05b33eaa02920e03900aae6636f9caf9665e71d1",
+     "datavalue": {
+      "value": "Q927389",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "88dde60ce9c04b3164039b0073738019df1ca7e1",
+       "datavalue": {
+        "value": "Muricidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7015$C2FAECAB-32FD-4F0F-A091-1EFD4685EC7D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

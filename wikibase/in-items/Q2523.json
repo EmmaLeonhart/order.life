@@ -1,0 +1,379 @@
+{
+ "pageid": 31254,
+ "ns": 860,
+ "title": "Item:Q2523",
+ "lastrevid": 291826,
+ "modified": "2026-12-22T08:47:35Z",
+ "type": "item",
+ "id": "Q2523",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tatsuhiko Sakamoto"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Tatsuhiko Sakamoto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "one of the Sakamoto three, in the Gaiad (chapter 333)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1a8ec25020439c59a5ed5881fb9b06bcca16f5a2",
+     "datavalue": {
+      "value": "6e4e684e-ae6d-448c-8625-8bc27ef543f8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$6A6AAF3E-3E83-4DD2-A5CE-0551C9B13188",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6ba9185cff16d79590f85caca5bc17096539adfd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2521,
+       "id": "Q2521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2523$F67E6BD3-C947-40BC-B80D-4EC96B1C4824",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "62ba590b2a7daae91ff18e799a596f09cb136131",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2522,
+       "id": "Q2522"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2523$14C6E379-3C37-418C-9BF6-AFEA4C70A2D1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2523$95E539AE-4C8B-4837-91E3-E0B05E0E9691",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3bc1920d5ffcfa6d87d8d4de0cfac876d467b3af",
+     "datavalue": {
+      "value": "Q94535135",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "701ffd057e3aff96656d5c12c55f5808e4f1cecb",
+       "datavalue": {
+        "value": "Tatsuhiko Sakamoto",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2523$B437CFDD-93A0-4BED-94A1-8E1D9A809840",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f47662be297a0195232c178ef66e0b29518c1437",
+     "datavalue": {
+      "value": {
+       "time": "+1933-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2523$D2ACD82A-705D-4D79-A29C-3656F30B0217",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "13154365c89a1c2eab54cd21d1fba4418bccd323",
+     "datavalue": {
+      "value": "70455778",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$B333D5E1-D81E-43A8-AE73-3C68C7E94326",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "cbf16f880c1eff33f5c14874144938c44f7ac47b",
+     "datavalue": {
+      "value": "n87868051",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$E8F09473-6915-4A6F-88FA-D872A03D9AEE",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "87f9e75d2053990563634bc0f6e8cb38cc3c501e",
+     "datavalue": {
+      "value": "0000000080555284",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$66BDF912-523F-4E7B-9EC8-0497C6C8EC7D",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "0b7d4f3f66b63ab925d17043f3c1454b97e466fb",
+     "datavalue": {
+      "value": "221598",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$B5EF0002-2270-4265-BE90-1910625293E4",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "9a54acc23a0243379c6e5a680890d9434c06d283",
+     "datavalue": {
+      "value": "172894123",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$07DA2A17-4B76-46DD-8D87-A723972701F4",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "c42f543ac41e522cd54f4cafcf8e6168077db93d",
+     "datavalue": {
+      "value": "E39PBJpYBKfHjMp8yMcPXM3PcP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$0174A770-8F4C-48E7-A301-87B4053FEAB3",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "78c893f9cc13f203af36fcb106de81a0a36e62ed",
+     "datavalue": {
+      "value": "person/784e9084-5814-4ba4-b631-80c55de39627",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2523$456B5B24-FCE6-4D12-8401-73171C881AC6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tatsuhiko Sakamoto",
+   "badges": []
+  }
+ }
+}

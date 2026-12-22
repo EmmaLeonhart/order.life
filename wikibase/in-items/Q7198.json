@@ -1,0 +1,117 @@
+{
+ "pageid": 39060,
+ "ns": 860,
+ "title": "Item:Q7198",
+ "lastrevid": 292876,
+ "modified": "2026-12-22T15:58:58Z",
+ "type": "item",
+ "id": "Q7198",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Angia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7198$407D2930-DB05-4334-88DA-0983407B90FC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "00c3db68efd90ff61d1ae9929580ceb543e786d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1141,
+       "id": "Q1141"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7198$87F100CD-9A82-463A-A625-23FD01D332E4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bdf569b28e3e2e0b69028daacae7b4e6eab849f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1141,
+       "id": "Q1141"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7198$820B2353-37BB-4A32-9C97-0A09991BEFCE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "97a3fa325cd3562128e1c190592744549b9a5787",
+     "datavalue": {
+      "value": "Q25314",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5bad0b209d2631e4e7157e8ab7e7a0847c3b05c0",
+       "datavalue": {
+        "value": "Angiosperms",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7198$4B60C394-EBDF-4448-8F9E-5A8BDD092092",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

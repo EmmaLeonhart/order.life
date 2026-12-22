@@ -1,0 +1,100 @@
+{
+ "pageid": 36504,
+ "ns": 860,
+ "title": "Item:Q4715",
+ "lastrevid": 288631,
+ "modified": "2026-12-15T19:20:25Z",
+ "type": "item",
+ "id": "Q4715",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 215: The Renaissance"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4715$B0C74449-9E71-4BB8-9C58-72E7B1097C8F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d81532e67f72e639a5454568bd183b739258543a",
+     "datavalue": {
+      "value": "215",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4715$2FB732E8-2BB1-4794-878A-285A4F07ABEF",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "fd36e12a42defb1d97a3d4aa4b1f5fdcb5b4fa09",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4714,
+       "id": "Q4714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4715$DE0D91F3-A581-4A09-9BFA-93281AA1D807",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "20822da5868f6efdccdee354bcf9b24d6a633112",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4716,
+       "id": "Q4716"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4715$EA6E124E-59E2-4549-99A6-63740A1D66F7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

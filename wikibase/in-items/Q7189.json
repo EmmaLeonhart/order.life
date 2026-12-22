@@ -1,0 +1,117 @@
+{
+ "pageid": 39051,
+ "ns": 860,
+ "title": "Item:Q7189",
+ "lastrevid": 292867,
+ "modified": "2026-12-22T15:58:02Z",
+ "type": "item",
+ "id": "Q7189",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thalattosucha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7189$369FABC0-0BF0-478C-B472-CE4EFC065D0D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d021364be87729c115f8a1ce0cfdfed504412b97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1132,
+       "id": "Q1132"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7189$E6F5E7A4-8B86-4970-A492-7BE7BBC12902",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e9ce148a32fe3e10d10c0b86fa15c0279708d9f7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1132,
+       "id": "Q1132"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7189$6FCA15E8-25CA-4E31-823A-D7A0EB48C914",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "89a875c2e76404cc57b894ea0cf947d9fc0f880d",
+     "datavalue": {
+      "value": "Q2300406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "53699de72955614bb2ee9a374b40b1932a8c4e3b",
+       "datavalue": {
+        "value": "Thalattosuchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7189$CF3605F2-E6CB-473F-A0DC-86B318A7CC2C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

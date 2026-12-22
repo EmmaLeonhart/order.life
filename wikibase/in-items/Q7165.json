@@ -1,0 +1,138 @@
+{
+ "pageid": 39027,
+ "ns": 860,
+ "title": "Item:Q7165",
+ "lastrevid": 292843,
+ "modified": "2026-12-22T15:55:38Z",
+ "type": "item",
+ "id": "Q7165",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gorgos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7165$C42BD444-5B8D-41A9-8887-09A2B8282E30",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "748dbe8990ec806d2db45a1a3bcddff72790bdc4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1107,
+       "id": "Q1107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7165$23437653-0526-44FC-A2AE-D6A7C139BEF1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7ba7fa0d7fd30a630e75ff2aa3747879bd4b336c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1107,
+       "id": "Q1107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7165$661ADE10-074D-4904-B2BB-4890D3D6E66B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63bdfded0482dc3afad964293bde6e8818a20f30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1075,
+       "id": "Q1075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7165$2AFC42A4-A290-47FF-85B2-C07500B81249",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "43c962b441dc64a780a483cf8eba53b1ab317a1a",
+     "datavalue": {
+      "value": "Q131806",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "972ed8b8edb695c5491a94cc19ea2be04c35a1a5",
+       "datavalue": {
+        "value": "Gorgonopsia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7165$41E03CAD-DE96-4447-974B-F450C94DD711",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

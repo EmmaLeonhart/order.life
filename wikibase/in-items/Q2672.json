@@ -1,0 +1,286 @@
+{
+ "pageid": 31403,
+ "ns": 860,
+ "title": "Item:Q2672",
+ "lastrevid": 282589,
+ "modified": "2026-12-15T14:32:33Z",
+ "type": "item",
+ "id": "Q2672",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kevin Vickers"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "كيفن فيكرز"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "كيفن فيكرز"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Kevin Vickers"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Kevin Vickers"
+  },
+  "de": {
+   "language": "de",
+   "value": "Kevin Vickers"
+  },
+  "es": {
+   "language": "es",
+   "value": "Kevin Vickers"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Kevin Vickers"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Kevin Vickers"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ケビン・ビッカース"
+  },
+  "mk": {
+   "language": "mk",
+   "value": "Кевин Викерс"
+  },
+  "new": {
+   "language": "new",
+   "value": "केभिन भिकर्स"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Kevin Vickers"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Kevin Vickers"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Kevin Vickers"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who stopped the gunman, in the Gaiad (chapter 350)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "29127a9f232f1221eac7559e995683122fbf68bb",
+     "datavalue": {
+      "value": "4001c38a-3950-4cee-8963-e5db11119e41",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2672$7ACF24CE-C826-4B58-BED1-DAFFBF9729D3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2672$BD4F673F-383C-4443-8A62-E1F6C6C8A7E3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "763b25b9b2f5280debf30936646f8efb6e5f1738",
+     "datavalue": {
+      "value": "Q18339964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "771d2e0c5945e43163629d5d1e6bf9e3aaeeb57a",
+       "datavalue": {
+        "value": "Kevin Vickers",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2672$1BB82B15-6D41-4ECA-8E58-67FB1ECA81BB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c3c07fe138c37840013e9c2b77d67072b69de92b",
+     "datavalue": {
+      "value": {
+       "time": "+1956-09-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2672$1FC24D49-E5B1-488D-B693-6E253E2C71DB",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "ea87465faf1fe41c5144ae37163c18548b73830e",
+     "datavalue": {
+      "value": "Vickers-928",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2672$BEDBD934-EBC1-430F-8B55-3DD20A330A21",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "c8d65f844360afc2bf577c4beb1d2e954b4e3e8b",
+     "datavalue": {
+      "value": "/m/0125sffd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2672$7104A9DB-1571-4267-9148-83892F5CB949",
+    "rank": "normal"
+   }
+  ],
+  "P4527": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4527",
+     "hash": "69fae8ade2ad650bb41b73d35772a2bb840596bb",
+     "datavalue": {
+      "value": "427199",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2672$EF61F928-59D0-42E1-A591-04082BF1EA19",
+    "rank": "normal"
+   }
+  ],
+  "P10632": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10632",
+     "hash": "6b404111af676c2e3c3049832ba3f9d6f5c9ceac",
+     "datavalue": {
+      "value": "Q18339964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2672$0AA4E3D7-2CF3-40EC-87B0-4DE2E676EFC3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Kevin Vickers",
+   "badges": []
+  }
+ }
+}

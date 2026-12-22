@@ -1,0 +1,159 @@
+{
+ "pageid": 38945,
+ "ns": 860,
+ "title": "Item:Q7083",
+ "lastrevid": 292761,
+ "modified": "2026-12-22T15:47:16Z",
+ "type": "item",
+ "id": "Q7083",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sellaginos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7083$9A8F3D05-7BC8-4301-B56A-2A8F8D168FED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "837aa704e34107f2d333280b5b6e24c2c5d7cbcd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 940,
+       "id": "Q940"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7083$93AACA41-A659-4ED7-93DF-8B63900AA041",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bf372d769ac59047fefac9ef0305fe04d73cb1a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 940,
+       "id": "Q940"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7083$BAA4DBB5-63C4-46E6-9ADB-C828462559F3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1b10753a4c708ebe53f42cd7ea72d88141c3413b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 937,
+       "id": "Q937"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7083$2A5F3BD7-35A0-48E0-A959-8B286A90D3EF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bcb06ef31afafe2aeed1a476c1288247d5de8a1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7080,
+       "id": "Q7080"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7083$1AE34662-0520-47D9-91D5-2BD88C243F20",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "72ae20f47979494d76e710caf00faeabe1392ad4",
+     "datavalue": {
+      "value": "Q379743",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8cc79f224fc318bde356029fb68c50be0c84281c",
+       "datavalue": {
+        "value": "Selaginella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7083$9802A18A-A917-49EB-93A7-DCA99D98F6C0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

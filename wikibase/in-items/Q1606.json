@@ -1,0 +1,499 @@
+{
+ "pageid": 30337,
+ "ns": 860,
+ "title": "Item:Q1606",
+ "lastrevid": 291713,
+ "modified": "2026-12-22T08:26:01Z",
+ "type": "item",
+ "id": "Q1606",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Theophylact"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "فيفولاكت"
+  },
+  "be": {
+   "language": "be",
+   "value": "Феафілакт"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Теофилакт Рангаве"
+  },
+  "bs": {
+   "language": "bs",
+   "value": "Teofilakt"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Teofilacte"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Theofýlaktos Rangabe"
+  },
+  "de": {
+   "language": "de",
+   "value": "Theophylaktos Rhangabe"
+  },
+  "el": {
+   "language": "el",
+   "value": "Θεοφύλακτος, γιος του Μιχαήλ Α΄"
+  },
+  "es": {
+   "language": "es",
+   "value": "Teofilacto (hijo de Miguel I Rangabé)"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Teofilakto"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Théophylacte"
+  },
+  "he": {
+   "language": "he",
+   "value": "תאופילקטוס"
+  },
+  "it": {
+   "language": "it",
+   "value": "Teofilatto"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "テオプヒラクト"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "테오피라크트"
+  },
+  "la": {
+   "language": "la",
+   "value": "Theophylactus"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Teofilakt"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Teofilacto"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Teofilacto"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Theophilaktos (asociat)"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Феофилакт"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Theophylact"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Теофилакт (син цара Михајла I)"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Theofilaktos (I. Mihail'in oğlu)"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Феофілакт Рангаве"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "特奥普希拉克特"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "down to whose day Jesus' line ran, in the Gaiad (chapter 180)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5a23b0687f6bf549fe73e889fc08b5ff4dd17061",
+     "datavalue": {
+      "value": "55344e10-c1f6-462e-998e-ce28b0a39c6e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$A697B5FD-39D0-4594-8700-A9A84CCBE600",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2570e2771baf8b86c0ab550f101c97532bf1290b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1899,
+       "id": "Q1899"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1606$6E6857A3-231D-4EEC-B320-932D58267765",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "984eece7ca37c57b77a57dca7a4d02bc7abdc2e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1900,
+       "id": "Q1900"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1606$CB64D0D3-3B16-4732-84EA-9F913A464176",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1606$91218654-2A21-4425-B11F-055338233277",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "61a2a32e1b53180978746d62ac0355416289975c",
+     "datavalue": {
+      "value": "Q7782336",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8aa309619025bc6bbcb0129faf5e83efd01aae08",
+       "datavalue": {
+        "value": "Theophylact",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1606$64704C93-4ECE-45C6-85B9-D9DB013B2E07",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "64558956eb742547dc9925cfd5b43c7b9c5e81ac",
+     "datavalue": {
+      "value": {
+       "time": "+0793-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1606$86A1C79A-961A-4952-A0E2-C1A4F4C5B236",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7bff5dbc8b35e0f9e0ca66b25e51dc165f627056",
+     "datavalue": {
+      "value": {
+       "time": "+0792-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1606$D5299438-7934-443A-B2FB-35D82103E4F8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6395f6d93939fc8d846a7c01707d7ef0b0761201",
+     "datavalue": {
+      "value": {
+       "time": "+0849-01-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1606$090AFDAC-6BB7-42A8-89C8-83EE072B4A6E",
+    "rank": "normal"
+   }
+  ],
+  "P2950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2950",
+     "hash": "cddbdadf285dc1f8ec5bafd6e694d4c48d0a53a8",
+     "datavalue": {
+      "value": "theophylacus",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$AFD02F88-4FB5-4CE8-88E1-5F0F7B2FD8E9",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "487601f37f52e02196ec0b344916d202c2e45e9f",
+     "datavalue": {
+      "value": "149886",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$FF1AF61F-18CA-431A-B396-534D69E0423A",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "95b903564fd6cc4cf422ae453698ff23a20c96fa",
+     "datavalue": {
+      "value": "/m/0jkzs94",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$4E02400C-FDDE-438A-918B-F10198C4F3AA",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "baf377b23302a2042245512b5faf899eaf56d7eb",
+     "datavalue": {
+      "value": "473420",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$BBB3726D-BFF6-4026-82CD-B98E648356A2",
+    "rank": "normal"
+   }
+  ],
+  "P13030": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13030",
+     "hash": "65b727ba33bb02c14f14a4a857d4e809399f125b",
+     "datavalue": {
+      "value": "person/7002",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$50C89826-C1CC-4BA7-9B48-F535B2F87B59",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "4e8d43ede07da153bf23499b8c8cb43d9f076733",
+     "datavalue": {
+      "value": "6000000003645870789",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$7B9977D4-439A-4347-9BE9-279DC45568F7",
+    "rank": "normal"
+   }
+  ],
+  "P2889": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "105c806d3bac7ce2d5845502bd0367c3aaaa08e6",
+     "datavalue": {
+      "value": "GN29-D9J",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1606$FD830E3A-3034-435C-B54E-DA79D7A75565",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Theophylact",
+   "badges": []
+  }
+ }
+}

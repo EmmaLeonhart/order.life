@@ -1,0 +1,104 @@
+{
+ "pageid": 30212,
+ "ns": 860,
+ "title": "Item:Q1481",
+ "lastrevid": 274092,
+ "modified": "2026-12-14T09:03:57Z",
+ "type": "item",
+ "id": "Q1481",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mara"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the lord of death and seeming, in the Gaiad (chapter 171)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "60f7b1788bf930afefb3c9730fe94530cc0dc948",
+     "datavalue": {
+      "value": "0baaf6b8-9aa1-4a59-bcd1-18301019c86e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1481$46AAD33D-1400-4CD0-9B55-073291DC1956",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1481$6F54264F-92EB-41DC-8D7D-8A584D270509",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mara",
+   "badges": []
+  }
+ }
+}

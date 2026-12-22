@@ -1,0 +1,100 @@
+{
+ "pageid": 36340,
+ "ns": 860,
+ "title": "Item:Q4551",
+ "lastrevid": 288467,
+ "modified": "2026-12-15T19:08:19Z",
+ "type": "item",
+ "id": "Q4551",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 51: The Sea Scorpions"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4551$019BB83F-5F8D-4D72-926B-AD100FF1BB34",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4a421b49a86366b2be7d1785a6c9cfba5c5f8ac0",
+     "datavalue": {
+      "value": "51",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4551$4B7FCD04-9E62-4504-9AD2-731FB1A6A2A4",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "106c830950f2652e1919453805fde7c56f86632c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4550,
+       "id": "Q4550"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4551$CFC5CA8B-60DC-41EB-80A1-951791647A40",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "4f08e312d04d6ff86c52c5e3529fdfb490e3b917",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4552,
+       "id": "Q4552"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4551$E206B779-5128-4A62-A78A-0F7023AC207D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36637,
+ "ns": 860,
+ "title": "Item:Q4848",
+ "lastrevid": 288764,
+ "modified": "2026-12-15T19:30:19Z",
+ "type": "item",
+ "id": "Q4848",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 348: The Numbered Thing"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4848$0E8BCDED-EDC6-461F-9717-CB7506425216",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "360da41c336d86973a3a13c3d58a46adf532a1bf",
+     "datavalue": {
+      "value": "348",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4848$19BE62C7-4B39-4461-94C6-D9647AB4F14F",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "5d95866eb0dbc2e2e7f2bd67f2460039160db9ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4847,
+       "id": "Q4847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4848$F9239A1A-0DE2-45E2-BF81-C53E383A69F0",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "5b04e22a56d133194e608b4c96aaaf1250abcad3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4849,
+       "id": "Q4849"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4848$A76624B0-71B1-47DC-A274-2CE00B2671D1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

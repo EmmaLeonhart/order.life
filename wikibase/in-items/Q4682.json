@@ -1,0 +1,100 @@
+{
+ "pageid": 36471,
+ "ns": 860,
+ "title": "Item:Q4682",
+ "lastrevid": 288598,
+ "modified": "2026-12-15T19:18:00Z",
+ "type": "item",
+ "id": "Q4682",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 182: The Fall of Han"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4682$E78E5548-5951-48EC-BE70-73A3DD99F3F8",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "91b888ae48c88ef0ee5d83ebf57c5d01429c3464",
+     "datavalue": {
+      "value": "182",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4682$DDDEDCE5-FADF-4CF4-8370-48C4B3C513EA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "ff38012c7be12298ac9a8be7036c6bd82bca8237",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4681,
+       "id": "Q4681"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4682$30F6762E-391D-4230-9C73-B97C87C63FCC",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "8b0098af123bfc5f5a203b3213bf672dab00b80f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4683,
+       "id": "Q4683"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4682$6BBC1E86-3478-4A59-97EF-D5A3F6E062CD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

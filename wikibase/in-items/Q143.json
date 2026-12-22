@@ -1,0 +1,560 @@
+{
+ "pageid": 14244,
+ "ns": 860,
+ "title": "Item:Q143",
+ "lastrevid": 292945,
+ "modified": "2026-12-22T16:05:50Z",
+ "type": "item",
+ "id": "Q143",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Salpus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Thallasus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "704d68bbef8f385021ddc44a8ee9e0f080d2addc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q143$2A127E71-BFBC-4A11-B17D-197A2DDFA981",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8cdc8e3f3b06b14dc913f8dfcd5cecd5c012e08d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 142,
+       "id": "Q142"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q143$2BBAA6DE-8D1F-47A1-9294-0409BF4CD9D3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3ff5ef6a5b88b11de5c6117642fd491c8b5c5d35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6842,
+       "id": "Q6842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q143$325AD554-AF1D-414B-AB15-4F772ED04E7B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b28ceeecbfdf1429864e815bf589c3b88d919f52",
+     "datavalue": {
+      "value": "c31f900f-37fd-4572-878c-935648685510",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q143$B6FF6708-2B2A-4E80-AA19-4E59365C99BB",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2de9098762a78049e161544a1e98f6b964a22545",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q143$B5D00F30-2916-4A22-BAD5-FA54A031CE9A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q143$BA213144-A009-4547-993E-482F58C5154F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6a7448dfe5b1bc2a38019883266395877a46b658",
+     "datavalue": {
+      "value": "Q1068611",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f4b5be6f692ef534cdbd177c937b089a6e37372f",
+       "datavalue": {
+        "value": "Salpidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "4079ffe00963b2701fe7a4102f6a78a41c83c0ad",
+       "datavalue": {
+        "value": "34759",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "7782c064a76f535325ab50c08d99fe57b143f336",
+       "datavalue": {
+        "value": "159645",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "e3b891a885759e8dc1881da0db0f19073622536d",
+       "datavalue": {
+        "value": "137217",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "896631ae70dc475f997643446555c561df01061b",
+       "datavalue": {
+        "value": "2001960",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "ca53f92d13caaf4019e0a605e63eb4114e006153",
+       "datavalue": {
+        "value": "7343",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "17a8bbb31c7e971efc6c40495238a8cd5e52b72a",
+       "datavalue": {
+        "value": "122325",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "38ec3bbf707d4d6ff12ee4d9a26dc9e3152323b6",
+       "datavalue": {
+        "value": "aa5ce598-10d8-4003-aa5b-57dd892a0ae2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "b76fbf46854c87a9d648d7b572535eb0923e0c0a",
+       "datavalue": {
+        "value": "NHMSYS0021053284",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "52aa4051a4d17f1c9fc3cf6d4272230e3a76a870",
+       "datavalue": {
+        "value": "Salpidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "75275611d98d09bc34b2deba104fe9a2c4796522",
+       "datavalue": {
+        "value": "107245",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "12dc30a3d5f94bd8cc41217ea6d459a3e94a03f8",
+       "datavalue": {
+        "value": "1243726",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f9994bc96041e14e7021ee54ffe390aae1e0ecc9",
+       "datavalue": {
+        "value": "2781055982",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0758c5c36b1510ca784fc252daa8a49d90106bb1",
+       "datavalue": {
+        "value": "/m/0673sl",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "77c1585d2f21a4685333dea66ee1f7fe842d329f",
+       "datavalue": {
+        "value": "186819",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "9ec373b049a3415a58baf2170942b302400dbc66",
+       "datavalue": {
+        "value": "Salpidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "a172291e9b8f4e50c2329251595898d68d0cf250",
+       "datavalue": {
+        "value": "salpe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "4ac427ced2045672f8bf2e7f85bf0d1907d283a6",
+       "datavalue": {
+        "value": "01472364-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "b602cc3260891d2909ce1616aa173add0059876e",
+       "datavalue": {
+        "value": "7NKXB",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b2660c9ca00826d604810f7bcc9858767abd3a67",
+       "datavalue": {
+        "value": "987007532502505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "29b8ae3f237c2da0b29f9ebbfe3fa98c9ec76add",
+       "datavalue": {
+        "value": "321951",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "8e8c39125e6646419fadaafda427b07244e49498",
+       "datavalue": {
+        "value": "sal-py-423484",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "988b26d2fbf7d87ce3ab83c90f967d2e51451b2f",
+       "datavalue": {
+        "value": "concept/0f04dede-f0bc-40c6-be92-b203233a64b6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P850",
+     "P1939",
+     "P846",
+     "P3151",
+     "P2752",
+     "P3240",
+     "P4024",
+     "P5055",
+     "P1245",
+     "P6366",
+     "P646",
+     "P8707",
+     "P6039",
+     "P8313",
+     "P8814",
+     "P10585",
+     "P8189",
+     "P9157",
+     "P11514",
+     "P13591"
+    ],
+    "id": "Q143$0E2B1FB4-E86F-4656-A9AB-0CBA1CE038F3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q143$006ABED0-1BA6-4A86-9B79-7F2F54E30001",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5f89d88124ac85b9c74fed5b7e493481f517a6f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6842,
+       "id": "Q6842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q143$43310EA4-D11E-4337-B6E1-637C94B3C44E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Salpus",
+   "badges": []
+  }
+ }
+}

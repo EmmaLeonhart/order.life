@@ -1,0 +1,117 @@
+{
+ "pageid": 38855,
+ "ns": 860,
+ "title": "Item:Q6993",
+ "lastrevid": 292671,
+ "modified": "2026-12-22T15:38:24Z",
+ "type": "item",
+ "id": "Q6993",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cauda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6993$D5D83EC2-502C-42CC-B026-BA79620D7C07",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a50b4aef80bb0ee5656712344e5f02f786713fc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 767,
+       "id": "Q767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6993$EB3D6455-D94F-4D55-BD2B-0E4FFD7D4992",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "79d6b6cf9646fc285d25a4255dea92916b9218cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 767,
+       "id": "Q767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6993$9AB51A36-A08C-492A-9123-02839C174EC2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5a9c19abe091b14ae029e75d9bc5a71b9978e0b3",
+     "datavalue": {
+      "value": "Q1141060",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2900ae854a0e6553344a30aa03744c73cb7f3d2b",
+       "datavalue": {
+        "value": "Caudofoveata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6993$66DED00D-C16B-4B30-8DA7-6CCABBCFD9D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

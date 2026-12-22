@@ -1,0 +1,201 @@
+{
+ "pageid": 38749,
+ "ns": 860,
+ "title": "Item:Q6887",
+ "lastrevid": 292565,
+ "modified": "2026-12-22T15:27:45Z",
+ "type": "item",
+ "id": "Q6887",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Orthopterina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$52BF924B-DF70-491A-930F-CAEEE78F4D10",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bc5fb4c71614c701faaa09d33cb7e77a44c184b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 543,
+       "id": "Q543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$3BD32658-86D6-441B-B176-D555A15AA305",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9111b77105b92208208818ed765785300b713af3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 543,
+       "id": "Q543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$83762840-3E30-460E-91DC-F338DF28DF70",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "56c833d2703b5ebedccf236ec6fac431a4d6130e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 525,
+       "id": "Q525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$76CEF6A9-2278-424E-83FD-E497CCB8E9DF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f5ca70bd220b285bec119d53aefafead035ba0f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6878,
+       "id": "Q6878"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$3295C8DB-733B-426D-B456-FAB37C8364D1",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "802636c551a11cddd7c5b12abfb630a364661153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2967,
+       "id": "Q2967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$3DC768D2-0B52-4B18-9A05-8A1176230B59",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "513b13f010f736839e8b26bbf2831aa6f9a94116",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 525,
+       "id": "Q525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6887$E9C8D8B6-7F47-47C2-89F3-67AE5966B477",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "af4ae995c50a4ec0cbc2c253aa4fa69411845d0d",
+     "datavalue": {
+      "value": "Q167810",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "04c4e20171156825499632de097f79b9632210ec",
+       "datavalue": {
+        "value": "Orthoptera",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6887$2AD116BF-9635-4131-9EDB-E6C6BB8D41FC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,242 @@
+{
+ "pageid": 29386,
+ "ns": 860,
+ "title": "Item:Q655",
+ "lastrevid": 291228,
+ "modified": "2026-12-22T06:53:06Z",
+ "type": "item",
+ "id": "Q655",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Esther (child of Foramer)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 23)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ad5f70afba29617cd88226b3a3ae465b985dc696",
+     "datavalue": {
+      "value": "727240b6-fe9e-41a4-aa23-350b482cb71e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q655$DFE24FEA-3D1F-4C89-9373-76D4D9FEDC2A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1c431e0a4bcdae81caaf09b43a3c09af9da6d614",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 258,
+       "id": "Q258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q655$615DB6CB-3242-4A4E-AA18-D15AA6D19155",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "04e00921e990a10e4f9bc7e9f3bdc25faa3bd060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2893,
+       "id": "Q2893"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q655$3A71E4FE-8AB2-4413-A8DA-5DAE6A80D3FB",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "6ff5107fae694f092151c90bb1415456ddfe61b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 258,
+       "id": "Q258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q655$67769D64-9EC0-4278-99ED-84234882B955",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q655$D6F3EB37-E180-40FD-8D04-56A1A39A2020",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e69079be7a11a5be7c7258a3d90ea68f9db9c460",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6742,
+       "id": "Q6742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q655$3787E441-A7C1-4534-AC97-41DE4B866B1F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bca513aca16a481dd20551b6b4dbabd28a913dcf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 266,
+       "id": "Q266"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q655$08914E1C-4797-4EC4-82DE-E31D06092DB0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "77258e9989ce3edecb226a8b2f0c2372db93cfe7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 259,
+       "id": "Q259"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q655$90BEF705-8E0B-4A9C-ADBA-3B4D6B4695CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Esther (child of Foramer)",
+   "badges": []
+  }
+ }
+}

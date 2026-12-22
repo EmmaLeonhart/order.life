@@ -1,0 +1,138 @@
+{
+ "pageid": 39082,
+ "ns": 860,
+ "title": "Item:Q7220",
+ "lastrevid": 292898,
+ "modified": "2026-12-22T16:01:10Z",
+ "type": "item",
+ "id": "Q7220",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Afrothera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7220$6ABFE28C-3D1C-458C-BD83-FED72588EB91",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b7e592093ecada9c0d5aee72ae1009c0dd8c1f92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1164,
+       "id": "Q1164"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7220$90D338BB-C965-4007-9474-BA5B0BCA28AB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "df852cddaf3965e4f89814549c5dcd0a02fcf384",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1164,
+       "id": "Q1164"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7220$99918929-9805-40B6-9063-7C334C3C6E11",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b03512c31ee652752448ca809f462eb4e0b0efeb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1159,
+       "id": "Q1159"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7220$71FB0F39-03B8-4063-A9C4-746360D65571",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f2cf85e1cb3506484e9c974635b11e847afd48aa",
+     "datavalue": {
+      "value": "Q27399",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a34ad2cc56e161cde177f3fa2c6c7d6a38c6e293",
+       "datavalue": {
+        "value": "Afrotheria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7220$4CA11182-277C-4171-AFFB-15D0E2567A58",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

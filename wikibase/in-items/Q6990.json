@@ -1,0 +1,117 @@
+{
+ "pageid": 38852,
+ "ns": 860,
+ "title": "Item:Q6990",
+ "lastrevid": 292668,
+ "modified": "2026-12-22T15:38:05Z",
+ "type": "item",
+ "id": "Q6990",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Syllida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6990$B85090EF-5E57-4F0C-9678-8D45A8AAD31C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b75fad777c555227e96e7518a6296aa0abe3ef75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 760,
+       "id": "Q760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6990$6C49393D-77DD-4B5A-8A70-5E3060C05091",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ba5c7d66b406347c5487e2ca6e5417211bcaba73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 760,
+       "id": "Q760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6990$16798B9F-5DDF-4C89-BB6D-2FAEB01871A6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0626946034e0f74cc5725e55a757e734c257a099",
+     "datavalue": {
+      "value": "Q2373923",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "af01e34e4163df723bd7ff5a79ef090ea535f9d6",
+       "datavalue": {
+        "value": "Syllidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6990$30C39416-17E7-4662-AF8B-D1630F1677CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

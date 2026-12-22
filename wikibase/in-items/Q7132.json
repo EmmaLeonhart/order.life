@@ -1,0 +1,159 @@
+{
+ "pageid": 38994,
+ "ns": 860,
+ "title": "Item:Q7132",
+ "lastrevid": 292810,
+ "modified": "2026-12-22T15:52:16Z",
+ "type": "item",
+ "id": "Q7132",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caecilos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7132$5E933444-C326-4526-AE41-83C051E07CF7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3e401d5d81c4b195f472622c3db258cf219713af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1066,
+       "id": "Q1066"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7132$A1E8E7E6-BA2B-40E7-B4E6-1D375F4C6FDC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2085f98ccb78fe676cc407142ca3a875c6b5de5b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1066,
+       "id": "Q1066"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7132$D13707D2-EFDC-43AA-A4C4-07E6AB0EE443",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "27711884c729f073b05284ce91dcdd965f36e77a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1058,
+       "id": "Q1058"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7132$CC7C7DB5-5E2C-4198-B9E4-4A655873ACA4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d68ca1f9a4b411ed64c17e3b645aa1dc349f5ab1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7124,
+       "id": "Q7124"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7132$9E8378EF-D069-46F8-92AD-FE2C7517332E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1bdf2cf6cbf09e32d6f9085fb0c718745644f69b",
+     "datavalue": {
+      "value": "Q4758",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2216ecf8be85588751acc2b0bf34ec08dcdc0445",
+       "datavalue": {
+        "value": "Caecilian",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7132$2A0BF20F-D130-4017-A1F5-D01DDF6FCB2D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

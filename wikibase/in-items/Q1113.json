@@ -1,0 +1,245 @@
+{
+ "pageid": 29844,
+ "ns": 860,
+ "title": "Item:Q1113",
+ "lastrevid": 294347,
+ "modified": "2026-12-22T18:26:35Z",
+ "type": "item",
+ "id": "Q1113",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thalattos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the coast-crawler of the Triassic sea, in the Gaiad (chapter 85)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "aedb8d142211ea1027afc6ce505c1574cf018f5c",
+     "datavalue": {
+      "value": "37e09363-5f47-4e2d-90a8-ad66da4eca2e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1113$309D8C04-AFCE-4FC2-8E33-85D7448953CD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1113$F65478CA-B6E7-4E4D-85D1-E0DBDC7E42F3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6aa095b4fdb76b4f215519aaf55896d48815572b",
+     "datavalue": {
+      "value": "Q1123322",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d588cdb8b3cf727e275a6a9701472ae62fe95933",
+       "datavalue": {
+        "value": "Thalattosauria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "7304152ad29a915b8b9209244985ab481a9c9dd4",
+       "datavalue": {
+        "value": "/m/03csj_d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6f9aa8a98a4859b7e6cb958abe237716a25e9573",
+       "datavalue": {
+        "value": "4532626",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f2e68c7b6c057a43451bd99e7f5b5c9ddbfde3fe",
+       "datavalue": {
+        "value": "36421",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2da3575106c170bfcca4c5050dfff8ddcdf6e49a",
+       "datavalue": {
+        "value": "11414",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "fc5616d8e6e146e54008dc15caaf73446f59b930",
+       "datavalue": {
+        "value": "2780932570",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P5055",
+     "P6366"
+    ],
+    "id": "Q1113$42B88916-9CFA-4006-A74D-9E4D3EB841F7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9a52ce304395b120ee0cf69a3d6fa3656b99edd7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7171,
+       "id": "Q7171"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1113$9F4C58DC-5547-418D-A273-654E966DF1B0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dc0462b621578a36c3619549b2c5e3cb50f81dbf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7171,
+       "id": "Q7171"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1113$88E8CB4E-FC7F-4876-BAE9-A68664964F85",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thalattos",
+   "badges": []
+  }
+ }
+}

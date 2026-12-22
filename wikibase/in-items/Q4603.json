@@ -1,0 +1,100 @@
+{
+ "pageid": 36392,
+ "ns": 860,
+ "title": "Item:Q4603",
+ "lastrevid": 288519,
+ "modified": "2026-12-15T19:12:15Z",
+ "type": "item",
+ "id": "Q4603",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 103: The Flower Revolution"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4603$0C768EC5-0573-4C89-A177-F82E893C6852",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4228bc9373e05a460878771f23ba3749a8a1a029",
+     "datavalue": {
+      "value": "103",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4603$BE194FAE-D569-4151-A84B-D8DBB1E9556F",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b1658ee00d62abf4f4dcb5c9947728c583323057",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4602,
+       "id": "Q4602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4603$2DDE3B9A-F7DF-4D18-B87D-B1F6A933E759",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "e5da9995a188441349c413f55f06aeb688b78ac6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4604,
+       "id": "Q4604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4603$9C56BBAA-81D5-4462-A083-7F4D341B64BC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

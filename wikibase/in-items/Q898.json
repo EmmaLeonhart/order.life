@@ -1,0 +1,557 @@
+{
+ "pageid": 29629,
+ "ns": 860,
+ "title": "Item:Q898",
+ "lastrevid": 293918,
+ "modified": "2026-12-22T17:43:15Z",
+ "type": "item",
+ "id": "Q898",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glomeros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of the mycorrhizal fungi, in the Gaiad (chapter 53)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "fffe372775ee79e5b0511f4f78035b15f598e755",
+     "datavalue": {
+      "value": "c0c6e7e2-2c91-4e72-a071-527c929d2fde",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q898$6382284E-D421-45A1-B333-3B58A7C59B6B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q898$B4759A7E-EF6C-4AE5-A793-4F60F86699D8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c76434d676311aff24aeb5143db132d9d2e3ab35",
+     "datavalue": {
+      "value": "Q753723",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7d4b9309a2cfe3902858f378683454df5256f99d",
+       "datavalue": {
+        "value": "Glomeromycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "78805c8a199c895cc68671624b4b1b3f3fbe200a",
+       "datavalue": {
+        "value": "214504",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c526e1b0b2903a57efc8ef96e200b2fad109854e",
+       "datavalue": {
+        "value": "/m/08f_rk",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1391": [
+      {
+       "snaktype": "value",
+       "property": "P1391",
+       "hash": "144b34e9fa1788c34c5da418ea536a71aee4e06f",
+       "datavalue": {
+        "value": "90511",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "790d483a9dba60223d190a13555b889a1ceefd6e",
+       "datavalue": {
+        "value": "6355",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "6ade4f42e62a8b3c25b4db96ea54a4250654cac7",
+       "datavalue": {
+        "value": "5000075",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P962": [
+      {
+       "snaktype": "value",
+       "property": "P962",
+       "hash": "68a2c75d5add8fb1f83ab98cb15c6c440899c2a9",
+       "datavalue": {
+        "value": "90511",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "e07a0634a5a0a2fda704ae0e615a5ba7b45a2507",
+       "datavalue": {
+        "value": "f5f40b7c-c37c-4884-aa2e-a1d9ee31c2bd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "9122dcea08b578629b2e19c49377d650fbc56364",
+       "datavalue": {
+        "value": "936290",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "cf1693bcdc8ca4fb454de278427a2d2472a47066",
+       "datavalue": {
+        "value": "151868",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "97ab767cfc008420dca88b9d2ec8c9747d6ff4cf",
+       "datavalue": {
+        "value": "1GLOMP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "de1c32ff36183e5d95a1be06938e176f0a771068",
+       "datavalue": {
+        "value": "glomeromycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "e028efc2740de63ed6b44903c83ea38c7cf1e1cf",
+       "datavalue": {
+        "value": "science/Glomeromycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f50718150634726d954f022b4f944603d996b87d",
+       "datavalue": {
+        "value": "212610",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "7260cab6d80a6bbc3605e2a9c996a475b7834510",
+       "datavalue": {
+        "value": "18",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6268": [
+      {
+       "snaktype": "value",
+       "property": "P6268",
+       "hash": "c05ee1b8f787a6ec00a6ed02b0ca8e2383a8b62d",
+       "datavalue": {
+        "value": "65531",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "097ab78eab843fd1412b09fce450e34c4705646b",
+       "datavalue": {
+        "value": "D055137",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "4e79e20e66fb5fa366b68b8fb5117acbad5a5914",
+       "datavalue": {
+        "value": "4772914-4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "013f827e635da658afdf84e76c53c2d7081db73b",
+       "datavalue": {
+        "value": "2779505116",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "d427a165edc51731d3d08dbcf57ff2aea2bf0c16",
+       "datavalue": {
+        "value": "Glomeromycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9076": [
+      {
+       "snaktype": "value",
+       "property": "P9076",
+       "hash": "d03548858645bfd3696facac0a4b5d6d7b498724",
+       "datavalue": {
+        "value": "60013081",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "c2b0ec8ba5c75ebc6645dde432a7a06dcac8274c",
+       "datavalue": {
+        "value": "B01.300.320",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "703a556a75c3a252a08fbb426850864770b656c3",
+       "datavalue": {
+        "value": "1108",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "9b7629ca90746c991ad8d4288226afdad322dc8b",
+       "datavalue": {
+        "value": "C2779505116",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "21c0a654b7e66735de46b75217ebc9664676c45e",
+       "datavalue": {
+        "value": "C1227878",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12294": [
+      {
+       "snaktype": "value",
+       "property": "P12294",
+       "hash": "9ae02e160d8041e5d3b2ca88f9a2cc8c7e8674ef",
+       "datavalue": {
+        "value": "262131",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b084f3105b555c7eacc7f093d2bc58569f797dce",
+       "datavalue": {
+        "value": "385878",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "d6b35138439192791f8e360c1eb28421b79e2169",
+       "datavalue": {
+        "value": "NHMSYS0019999591",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "ba7d6adf17ceaeb35fd316571c1ed3e39614a493",
+       "datavalue": {
+        "value": "FB120179",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14880": [
+      {
+       "snaktype": "value",
+       "property": "P14880",
+       "hash": "cdc2cded2fc1f952c7d51506aeabe945f83f1013",
+       "datavalue": {
+        "value": "332654",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P1391",
+     "P830",
+     "P1939",
+     "P962",
+     "P2752",
+     "P815",
+     "P3151",
+     "P3031",
+     "P3827",
+     "P1417",
+     "P842",
+     "P846",
+     "P6268",
+     "P486",
+     "P227",
+     "P6366",
+     "P8408",
+     "P9076",
+     "P672",
+     "P8707",
+     "P10283",
+     "P2892",
+     "P12294",
+     "P9157",
+     "P3240",
+     "P10701",
+     "P14880"
+    ],
+    "id": "Q898$B624F324-F396-42CD-9F3D-5509BB24C311",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "587fbcf2697be98c8013015a1ff56ed5d6a95312",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7070,
+       "id": "Q7070"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q898$E5A8B796-D889-4310-8247-45DC87234D5E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3806d204a78028672ec78d28a086c007f39c7fd9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7070,
+       "id": "Q7070"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q898$290ACC26-A445-48C5-99DE-84D325594D39",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Glomeros",
+   "badges": []
+  }
+ }
+}

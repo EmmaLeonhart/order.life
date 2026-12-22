@@ -1,0 +1,100 @@
+{
+ "pageid": 36627,
+ "ns": 860,
+ "title": "Item:Q4838",
+ "lastrevid": 288754,
+ "modified": "2026-12-15T19:29:32Z",
+ "type": "item",
+ "id": "Q4838",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 338: The New Coins"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4838$BD14D436-5E18-45BD-A230-F164C05035ED",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e6f67b1812eec65e85aab0d3ba2a49e487276547",
+     "datavalue": {
+      "value": "338",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4838$C9861CC3-F8AC-4EBC-8782-AA81A1C081C2",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2404731df6bfbf3dce31c490e7c58c15cc8071c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4837,
+       "id": "Q4837"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4838$FF33D49F-E9C8-4AF5-ACE1-763D669B8340",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "53e3268acfe1d27f9a1f3e27e83fc57c09a81f00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4839,
+       "id": "Q4839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4838$396E4FC0-145A-4DDB-97CE-89985C46C05D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

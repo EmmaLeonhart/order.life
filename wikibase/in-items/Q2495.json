@@ -1,0 +1,318 @@
+{
+ "pageid": 31226,
+ "ns": 860,
+ "title": "Item:Q2495",
+ "lastrevid": 282420,
+ "modified": "2026-12-15T14:19:32Z",
+ "type": "item",
+ "id": "Q2495",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Magnús Jónsson"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "ماجنوس چونسون"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Magnús Jónsson"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Magnús Jónsson"
+  },
+  "de": {
+   "language": "de",
+   "value": "Magnús Jónsson"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Magnús Jónsson"
+  },
+  "es": {
+   "language": "es",
+   "value": "Magnús Jónsson"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Magnús Jónsson"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Magnús Jónsson"
+  },
+  "is": {
+   "language": "is",
+   "value": "Magnús Jónsson"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "마그누스 욘손"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Magnús Jónsson"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Magnús Jónsson"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Magnús Jónsson"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Magnús Jónsson"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Magnus Jonsson"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Magnús Jónsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who said freedom is for one god, in the Gaiad (chapter 327)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "90b7b51cca1b79fe79cd3daba1226f04a961def2",
+     "datavalue": {
+      "value": "9b8e4a0b-4dcc-497e-bc5e-b7badefcd37a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2495$60437AC5-55D4-4A67-9843-2627AB1FC305",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2495$8435655F-6DDD-4C43-8911-409605FA368E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ea7011f61b888001cf68ddd6349e6035e4a1bcff",
+     "datavalue": {
+      "value": "Q12352176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5ea8d7bd2a98053267cb086bc4f48328778a19a9",
+       "datavalue": {
+        "value": "Magnús Jónsson",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2495$3A972FCF-8201-4252-BC3B-73FA4DC44BDD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9b8ad747f46745ac92a1cbb1c073b4db9e9849e8",
+     "datavalue": {
+      "value": {
+       "time": "+1984-01-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2495$BC1B8682-2A5A-424F-87AD-21A4034616D4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d1b5e71b761d9dbfeba38cdc02d0df4e62444596",
+     "datavalue": {
+      "value": {
+       "time": "+1919-09-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2495$0286BF4D-0E42-48FD-9929-CCFBCB869337",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "4153010f8702685a96af03b61ef153566a732ad8",
+     "datavalue": {
+      "value": "2906152139981111100007",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2495$B92EA733-4F47-4176-A93D-365B04BD4F4C",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "dc7744438367d8acf8b1f7b6b46520d534f38361",
+     "datavalue": {
+      "value": "/m/0n8_nt8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2495$47B6F444-36E5-4D50-A637-0A0140EB535D",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "47fa173239d278a665f55d028fe3b2ee8fee41e5",
+     "datavalue": {
+      "value": "2254927",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2495$A141DE4A-E3FD-4D4D-8733-E880D43EA500",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "1d58cb750e7b7d790c0b7ef77a3fa4f62c2390a4",
+     "datavalue": {
+      "value": "6000000100374698834",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2495$274E354C-C906-4E1A-99E7-50187DC4740A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Magnús Jónsson",
+   "badges": []
+  }
+ }
+}

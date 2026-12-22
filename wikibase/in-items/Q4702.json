@@ -1,0 +1,100 @@
+{
+ "pageid": 36491,
+ "ns": 860,
+ "title": "Item:Q4702",
+ "lastrevid": 288618,
+ "modified": "2026-12-15T19:19:28Z",
+ "type": "item",
+ "id": "Q4702",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 202: The Crusades"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4702$A44451C1-FE13-44A8-AAE5-62B78945554B",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f1cdc834e81b3201c5fe40ff381d28418001d29b",
+     "datavalue": {
+      "value": "202",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4702$ABC8391D-520F-4C63-907E-6668570C791B",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c99d81b90c819c72b01c8ab6faa00679513c1492",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4701,
+       "id": "Q4701"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4702$8FD7C188-AEDF-4D8B-9BC3-39A21BB3881C",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "62fa30d0fa47a0a3d7925c50fa3c32333dfb9c84",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4703,
+       "id": "Q4703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4702$BFCD5DB6-C9C0-4952-B6C6-0C7159B334C0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

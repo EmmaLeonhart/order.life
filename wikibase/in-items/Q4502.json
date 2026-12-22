@@ -1,0 +1,100 @@
+{
+ "pageid": 36291,
+ "ns": 860,
+ "title": "Item:Q4502",
+ "lastrevid": 288418,
+ "modified": "2026-12-15T19:04:37Z",
+ "type": "item",
+ "id": "Q4502",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 2: Aster's First Call"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4502$24DB60FB-CCF2-4114-96D2-52005CD31C29",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7241753c62a310cf84895620ea82250dcea65835",
+     "datavalue": {
+      "value": "2",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4502$F8E16A04-B59A-4A5D-9B99-AD964BE430B9",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "be2cf93ac87e6464388c87b048aae3e43a176f0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4501,
+       "id": "Q4501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4502$28D6D2D7-63B2-4EA7-9149-AE7B0D890BF8",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "34d34a333bf3dba350d7e846ddd03ac6ac4f0d42",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4503,
+       "id": "Q4503"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4502$453EFD40-61C7-4439-A99A-4B60BE44F7E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,400 @@
+{
+ "pageid": 30962,
+ "ns": 860,
+ "title": "Item:Q2231",
+ "lastrevid": 282166,
+ "modified": "2026-12-15T13:59:52Z",
+ "type": "item",
+ "id": "Q2231",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kant"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "كاڤى كانت"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Kavi Kant"
+  },
+  "de": {
+   "language": "de",
+   "value": "Kavi Kant"
+  },
+  "es": {
+   "language": "es",
+   "value": "Kavi Kant"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Kavi Kant"
+  },
+  "gu": {
+   "language": "gu",
+   "value": "મણિશંકર રત્નજી ભટ્ટ"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "カヴィ・カント"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Kavi Kant"
+  },
+  "pa": {
+   "language": "pa",
+   "value": "ਕਵੀ ਕਾਂਤ"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Kavi Kant"
+  },
+  "te": {
+   "language": "te",
+   "value": "కవి కాన్త్"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who mocked the spirit-seer, in the Gaiad (chapter 285)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "badbc066ab283e847c63bcdb733f504f5fe724e0",
+     "datavalue": {
+      "value": "72210d28-afdc-4b68-a22a-64a88df4b17b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$56F7485D-4FB5-4855-B4D5-DE182684D85D",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2231$8BBA024A-58F7-4EBB-8ABB-A60317B920EA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "131a85ea5f379e7fb441ae8e09e202c8982bbf56",
+     "datavalue": {
+      "value": "Q6379210",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "abb5c088f06114ee0e101e3679dcddbdb1a75db8",
+       "datavalue": {
+        "value": "Kant",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2231$5762831A-6CC5-49A1-8DC7-631DB5EEFF18",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "a51a19c4f1cca655b934ff4ea14a0d59f4d8555e",
+     "datavalue": {
+      "value": "30916643",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$D543729E-2623-404D-A410-42B136CC4FFB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8fe80c0cb31c0e89f5e32d1099cc06bcbb716ed4",
+     "datavalue": {
+      "value": {
+       "time": "+1867-11-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2231$4EF009D4-3AB8-48D4-865E-A9B4EAC1907E",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "ac41a5ea289cb3f641f4173cd55fc3cf990a6e45",
+     "datavalue": {
+      "value": "0000000026615565",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$2602379B-33A7-4FA3-BA88-8B8966D99226",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "cad893c9620b969e1a9311c848328c2cc72c7574",
+     "datavalue": {
+      "value": "n83158770",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$D90CD462-99BD-4C3C-8197-6CE23F76695B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "acf35217364cca396f78ac2a58c55e1747854bbd",
+     "datavalue": {
+      "value": {
+       "time": "+1923-06-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2231$61AF4596-BBEF-4EF4-95CD-CB44D1E7D752",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "251794d66e87c2afc89267660e63baf3c154157d",
+     "datavalue": {
+      "value": "OL209270A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$A194BA5C-31F6-44A6-95EB-514F10C81B87",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "1561bd36cce80971dd1093deed8bd82a04004018",
+     "datavalue": {
+      "value": "152468",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$B9A79B4C-7686-4C95-8B32-9F0F50478332",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "0728a514d449ca7eb9929bb84934e935c6c721c5",
+     "datavalue": {
+      "value": "/m/0bmjwkw",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$7DC2D2BC-3FC8-48AE-9097-6CC3338E16CD",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "1faffac5dee4b9a8388be922bd46eae09bb4daa1",
+     "datavalue": {
+      "value": "2126939",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$540166D8-9FD1-4249-ADBD-0820005A21BE",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "9bcc3d9dbd10fad6512d1480eb4aa190034f87aa",
+     "datavalue": {
+      "value": "E39PBJyrVtrKMBT7wpKK7dgYfq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$62801B64-A9DB-4055-BC6A-6DF8EEFBE1B4",
+    "rank": "normal"
+   }
+  ],
+  "P13717": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13717",
+     "hash": "962328b646139a1b36c587439646ac980f2cc8d0",
+     "datavalue": {
+      "value": "kant",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$970A148A-3F91-4A06-BFD5-860445427B8F",
+    "rank": "normal"
+   }
+  ],
+  "P9863": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9863",
+     "hash": "a2fe71af7f812ac88e45e644e018b8697c21af53",
+     "datavalue": {
+      "value": "કાન્ત",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2231$A34E9CA3-E985-451D-8BEC-09D2665B5EA6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Kant",
+   "badges": []
+  }
+ }
+}

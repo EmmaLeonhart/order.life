@@ -1,0 +1,100 @@
+{
+ "pageid": 36301,
+ "ns": 860,
+ "title": "Item:Q4512",
+ "lastrevid": 288428,
+ "modified": "2026-12-15T19:05:22Z",
+ "type": "item",
+ "id": "Q4512",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 12: The Long Genealogies"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4512$382E2B7E-05CC-43E2-9ED6-94705A439EF9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "b1425a27074b51abb46a9cb949eb37d115c2204a",
+     "datavalue": {
+      "value": "12",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4512$0B80C10E-70F5-49D7-A94A-CF932F358B9E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3ad9cf85e04f0d73d2e8d03d2cb90647af5d9d9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4511,
+       "id": "Q4511"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4512$42F9E8B7-C48A-4A6C-AC29-0BD7349805BC",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "33b539e552e831aca8660fd198cc3a9362f3e237",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4513,
+       "id": "Q4513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4512$160BFB02-A59D-46F8-9470-C554CD95571D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38808,
+ "ns": 860,
+ "title": "Item:Q6946",
+ "lastrevid": 292624,
+ "modified": "2026-12-22T15:33:37Z",
+ "type": "item",
+ "id": "Q6946",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tyrosinos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6946$41D15ABC-AD78-4E6B-A47A-BCB5AFAB7488",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c768bc02cf4866fb7aae46f3199154b280d4a31a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 678,
+       "id": "Q678"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6946$183AC94F-6AB3-464F-B9C9-CB7737F54753",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4ad7e4a9e51d7f530f6c17aa4062ade8281eeb6d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 678,
+       "id": "Q678"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6946$24EA8BAB-0762-441B-88E0-F5DBCC72A009",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9c28ccd3c732344453ef6cce980b0f3462814b7f",
+     "datavalue": {
+      "value": "Q188017",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0f1d8cf2974f933ecc558b348b99951b5394335a",
+       "datavalue": {
+        "value": "L-tyrosine",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6946$661DDCA2-F144-4682-BD69-84D35FBD831C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

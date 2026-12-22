@@ -1,0 +1,492 @@
+{
+ "pageid": 29805,
+ "ns": 860,
+ "title": "Item:Q1074",
+ "lastrevid": 294200,
+ "modified": "2026-12-22T18:11:47Z",
+ "type": "item",
+ "id": "Q1074",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dimetron"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the sail-backed master, in the Gaiad (chapter 64)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e5ca5d23ac07cdd497b20ee36f3821058ca48992",
+     "datavalue": {
+      "value": "8fb72033-0819-4ad0-9b9b-30aa48462113",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1074$55F678EA-6DB5-40B9-A0AF-3B8F6470A710",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1074$80FDE866-7EB7-4959-849D-132D479025EA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6deb3a65de469bcf324b52e4e7ff3e2389282fce",
+     "datavalue": {
+      "value": "Q130869",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0088cd8b6b0de8fb0006ee110bae57038dd0727d",
+       "datavalue": {
+        "value": "Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "caf23ace30db719c06995281295d9e715bd6dea1",
+       "datavalue": {
+        "value": "4530661",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6bf30c5a47973b71d601ed04c1613ccd8f01abab",
+       "datavalue": {
+        "value": "/m/02kgj_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "8bd2109eb02ef1722aaf100204cdc4d520ae7869",
+       "datavalue": {
+        "value": "38904",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "37fc5bd8c97460a8bcf3b8f9f74b3e1beb0c378d",
+       "datavalue": {
+        "value": "4819454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "936089f694b24c323f7b70a75c5b98115e0ec72c",
+       "datavalue": {
+        "value": "dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "67a50610d98fde12dbb18fbff872f076874cef32",
+       "datavalue": {
+        "value": "1014058",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "ecd7f8fa698cdda7a12329c8093713090630eead",
+       "datavalue": {
+        "value": "animal/Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "a609bcd92dc7fb5138a780a6497cf1607e577eb8",
+       "datavalue": {
+        "value": "0229215",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ffc58024017be6e55999a347b351ab93ea59fb83",
+       "datavalue": {
+        "value": "2780022671",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "8d5b2a8473581e62657fc1eb94e2523b41e33228",
+       "datavalue": {
+        "value": "Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "9f0ec5348d8090ec1f18d9fa1a2559fabed5cdab",
+       "datavalue": {
+        "value": "01725311-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "58adfd7c52fdb98ee23ec7f8f360c72f1059d9a4",
+       "datavalue": {
+        "value": "Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "c117c748b28a0202cc4ef28ffad8ff725edcabd4",
+       "datavalue": {
+        "value": "Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "b7b791bb1c138b6e2de5976461fcfdc83b728d03",
+       "datavalue": {
+        "value": "Dimetrodon-3J8BV",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "bfaa8bde31c6f9047873491f0dcf084d1665875e",
+       "datavalue": {
+        "value": "417179",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "53924f8f91c6862e1062844a12266f43d9112665",
+       "datavalue": {
+        "value": "03FC87E7-FFF1-C64C-FF5B-F739FD6CFF02",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "82c8951777e3a7eccbb03b8cb4895e76ad045ad4",
+       "datavalue": {
+        "value": "dimetrodont",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "f5e2ce4d2cda3511c9003004c2b9c7ab955187e0",
+       "datavalue": {
+        "value": "prehistoric-wiki:Dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "3b40bbb3ae1275b6851594401ace35ada252627f",
+       "datavalue": {
+        "value": "4126324",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "be8f8361efc7c1aca06db0b8c638f3d42bcd17c2",
+       "datavalue": {
+        "value": "dimetrodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "b9a20454c05bae6612f32dd10897263c096e0269",
+       "datavalue": {
+        "value": "concept/77d0726e-bd49-434f-8982-422325fdae16",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "399f2e90339aa7019dbdf80057c26c23899665ae",
+       "datavalue": {
+        "value": "4C2883EC-E99B-4F9A-BF5B-E607D86DA3D0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "ed3c00acff3d62cd9fdb1e9671ba1ccffd866fdf",
+       "datavalue": {
+        "value": "38904",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "80d4d949fd4c4eaf020209212bad0ae2a19df9b0",
+       "datavalue": {
+        "value": "117392",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P646",
+     "P842",
+     "P846",
+     "P3219",
+     "P5055",
+     "P1417",
+     "P1296",
+     "P6366",
+     "P6706",
+     "P8814",
+     "P8313",
+     "P4342",
+     "P7502",
+     "P838",
+     "P1992",
+     "P12385",
+     "P6262",
+     "P9157",
+     "P11137",
+     "P13591",
+     "P1746",
+     "P10907",
+     "P13613"
+    ],
+    "id": "Q1074$9F150D81-D21B-48FC-B3D8-03427783936D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a001cdbf166c53ff2ae09a5ea61b4418a6434f94",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7137,
+       "id": "Q7137"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1074$BE8E01F6-B191-4E7E-A736-9CB8EA1A4CFA",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9f4683bc71c4982a3d44060c5e37a96df30766b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7137,
+       "id": "Q7137"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1074$14184158-DAF2-4E02-B831-751EADC3FD8F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dimetron",
+   "badges": []
+  }
+ }
+}

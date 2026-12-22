@@ -1,0 +1,417 @@
+{
+ "pageid": 29821,
+ "ns": 860,
+ "title": "Item:Q1090",
+ "lastrevid": 294260,
+ "modified": "2026-12-22T18:17:56Z",
+ "type": "item",
+ "id": "Q1090",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cordaios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Gymnos' first child, the coal-swamp tree, in the Gaiad (chapter 69)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "41829e4776cf9b7704801e8ca475032f5b184cd2",
+     "datavalue": {
+      "value": "37915e20-1e94-45a5-8bd5-66ac192b7197",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1090$14F85A17-3629-4BBB-99D2-3104C1379025",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ce7a779d32d7b3ae3d6138bb7c3c6e9fa8a312e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 944,
+       "id": "Q944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1090$D97FA5E0-0ABE-43A9-9CDB-743A9D870BA0",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1090$3D59A4EC-2B78-4390-BBC0-86CA4EDFCAFA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f5e12446fd73cef5952e3ae46aedbcb9ca92a6b5",
+     "datavalue": {
+      "value": "Q422417",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b11018efcf9e7a4f98f95962087892f84ab9531c",
+       "datavalue": {
+        "value": "Cordaitales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "ea1ef9403cffd213566f924c85201f69602e5e70",
+       "datavalue": {
+        "value": "18026",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b804d164db7c2b278f359e06208fda5a09304891",
+       "datavalue": {
+        "value": "/m/0h3nn5t",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "a2658133dcc61df5364e777a87a05c40fc9d4d1e",
+       "datavalue": {
+        "value": "2496673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "093aa1d58daa483aff99770fc7fa0425f3d83bdf",
+       "datavalue": {
+        "value": "125749",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "25fa94eb163014b9e3cce26c3b4fd1f47af0a9a0",
+       "datavalue": {
+        "value": "plant/Cordaitales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "34663d1758fdb0072c76b4e91ce3ff6304bc4b61",
+       "datavalue": {
+        "value": "447263",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "7e634712a828aa651d02e392aa570927c3a77c96",
+       "datavalue": {
+        "value": "12401",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "05bc6170653807206ae79e4e0be4a3cf185d1bc3",
+       "datavalue": {
+        "value": "2096101",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "11245af142fce52ea7d49157a1862e9d4cc71c0c",
+       "datavalue": {
+        "value": "1081205",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "91aee0cb13629b45df5053e0df973295b23cc7d0",
+       "datavalue": {
+        "value": "2778951050",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b8bc1a923f7c74c2b3673f0f51fc8b29579aa4aa",
+       "datavalue": {
+        "value": "5279144",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "05ea421547a270b19cd3601fa3fd4ee44b4a2153",
+       "datavalue": {
+        "value": "125749",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "cb6cffbf47d31a2c18d8008bc2cbf615ba7e2b90",
+       "datavalue": {
+        "value": "i98377",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P646",
+     "P830",
+     "P842",
+     "P1417",
+     "P4728",
+     "P5055",
+     "P2924",
+     "P838",
+     "P6366",
+     "P9157",
+     "P10907",
+     "P5063"
+    ],
+    "id": "Q1090$3AE2F018-544D-4EE0-BA92-85B477B03D59",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebf60952a07c4b7b115770efa8282884d37b9af9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7086,
+       "id": "Q7086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1090$65CBF342-352F-4BAE-AEF9-CAB3A3939C1C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6b411c6b3acb3abdf68056a97ebe29c7a37a8058",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7149,
+       "id": "Q7149"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1090$E477FC51-64D7-4E66-B040-5A1F27E74FD1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "23469b2af1e36f7557481bdde7af213aec0d3b3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7149,
+       "id": "Q7149"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1090$9E66E24E-7E2F-41E1-95E7-6ABEA25F29CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cordaios",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,784 @@
+{
+ "pageid": 29598,
+ "ns": 860,
+ "title": "Item:Q867",
+ "lastrevid": 293868,
+ "modified": "2026-12-22T17:38:08Z",
+ "type": "item",
+ "id": "Q867",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anthoceros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Osiris' son, father of the hornworts, in the Gaiad (chapter 48)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "18b7c3d952626942c89c1d3afe91743c1bd04f94",
+     "datavalue": {
+      "value": "940a91be-6b57-4945-9f64-79abf7aa285f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q867$DA629566-AD54-4946-9F34-90D6AB3A5569",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "825eba26c630f6db3ec914a9c027af297c722daf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 865,
+       "id": "Q865"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q867$97D998EE-157E-468C-90B3-5FBBE1BB2C87",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q867$CD04AE66-F3AD-466E-9EB3-FDC0186B693C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1a8647147dd13e4f871c9616e73c35311c1915b0",
+     "datavalue": {
+      "value": "Q191156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e4d11cdb314e48ab91f2d3b33b3a412205fc12c1",
+       "datavalue": {
+        "value": "Anthocerotophyta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "2e9fd820f9a73d69c43d3a7e18859df33264d6fe",
+       "datavalue": {
+        "value": "13809",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "46b4db408cca09d0e6d8f8094b86d83a6ddc7581",
+       "datavalue": {
+        "value": "500000",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "fe89f7bc138039c92886f8f41ecfff6c1928bd8b",
+       "datavalue": {
+        "value": "15649",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "5ae7754069e75895b74cab76cf94719d41ac7691",
+       "datavalue": {
+        "value": "/m/02c8br",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6abede65f90f4fa84299d71b1c2c20ddb6d7a18d",
+       "datavalue": {
+        "value": "/m/07thfk4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6d2f6fd06323057bf4ee4d88f45ec7400ddb737a",
+       "datavalue": {
+        "value": "3678",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "c3ea02381b5155acba032f5c23457093be542867",
+       "datavalue": {
+        "value": "5000089",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "6582441ec7f45138e1ab4d069b7410a80f117c76",
+       "datavalue": {
+        "value": "4276732-5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "b3febdca16e2936627cccd0af3d38f05579e7d16",
+       "datavalue": {
+        "value": "1AHOP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "436451fbac383aa7b553c5857f805846864b577a",
+       "datavalue": {
+        "value": "hornworts",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "bff91805785702835e77438d9221cba86452c7fa",
+       "datavalue": {
+        "value": "300310153",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "1bba339b2ccd87b8dec5a64bf539b7d7c8193513",
+       "datavalue": {
+        "value": "702028",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d45fd94e5ac9f29f21b98da55992f9ac063ee841",
+       "datavalue": {
+        "value": "plant/hornwort",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "994fdc6fb5c85b7d684015e81450430258ce970f",
+       "datavalue": {
+        "value": "14876",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "b3a62260ea65733634317296782d30734362568d",
+       "datavalue": {
+        "value": "35207907",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "d574744031987219dd9b9d1dd9b9e3969c5eb47e",
+       "datavalue": {
+        "value": "886300",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5984": [
+      {
+       "snaktype": "value",
+       "property": "P5984",
+       "hash": "de0b7da4d49d69a50881bb00ae359381a1f4887e",
+       "datavalue": {
+        "value": "238892",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c25a0d1629bba090535b2fcd9e4c495fca78c256",
+       "datavalue": {
+        "value": "56327",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "0d8f3f0596fa5c7ede0734d6cbd09f560582729f",
+       "datavalue": {
+        "value": "D049936",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "382e5e1e75eb283b243dd6dfabc6cb910594fdda",
+       "datavalue": {
+        "value": "scot/12339",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "d5cfa956e64eda84fceee3ec327f7a6bac2f6e25",
+       "datavalue": {
+        "value": "2777609330",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "6bf5092dd7ab8259bf4b5c2614aa9df8b8dc94f5",
+       "datavalue": {
+        "value": "13",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "f63166cbbe357e768f3940ab6bce0b21afe3c6d9",
+       "datavalue": {
+        "value": "Hornwort",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "11e2d464dfd356f4b40c0c458e34c10712b70d2f",
+       "datavalue": {
+        "value": "448fb371-8eb0-4c66-aec5-36d20684e98e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "ed6a514e5bac5d584274d22b3e78ccd3d9e3b2e4",
+       "datavalue": {
+        "value": "sh85005529",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "fc3e04183c56f65b94019338c4787ec0fec777bd",
+       "datavalue": {
+        "value": "1132",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "7172783e3ad836a8af39a664467d8583db9ade46",
+       "datavalue": {
+        "value": "987007295585105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "a2f54dd0425fefd71aab05e7fabc4479f458a3ca",
+       "datavalue": {
+        "value": "27371",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "bcb7d31305366a1f90c780e59d7e23f135b5b245",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/anthocerotophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "15742655dd61e1b0b465ddc3aa3ea4b8315cc188",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/anthocerotophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "5a75ffc7ee96d3c8d27f4470cfd11cd37e59aaaa",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/anthocerotophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "897bb654638f8cc88138ebb3fccd11ad8955c63c",
+       "datavalue": {
+        "value": "immunology-and-microbiology/anthocerotophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "63ce117e2ad0bf4e21e40f6499a1bc28288f68da",
+       "datavalue": {
+        "value": "11559271-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "6be930bc792c3b5c2cce12bb00d3063ef8796f84",
+       "datavalue": {
+        "value": "9JHQ8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11095": [
+      {
+       "snaktype": "value",
+       "property": "P11095",
+       "hash": "d7bdef61718537b2b8b3ea540a558ecf6ef6ea31",
+       "datavalue": {
+        "value": "669",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "98bca97627405600e27757b2bd7ed4df8e6db9c5",
+       "datavalue": {
+        "value": "C1000918",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "407cdcfef5f3776429fbca34826f4e8aafd45e23",
+       "datavalue": {
+        "value": "fcc9e30d-dd96-4161-860e-726ab8cfa73b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12293": [
+      {
+       "snaktype": "value",
+       "property": "P12293",
+       "hash": "c17279bee0675b83bb163a52a3e643843a6fc984",
+       "datavalue": {
+        "value": "16404",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "140fb8e843ee9ad3c04b0781fa1c5b5168079437",
+       "datavalue": {
+        "value": "738980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "e28634a37ef200d38a408d7b6d77b227f9790288",
+       "datavalue": {
+        "value": "B01.875.800.575.100",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "7bf7caff2baac79453f8ed44999f589c810b837e",
+       "datavalue": {
+        "value": "concept/77921399-a824-46a9-8c56-922ecac518c5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "7280ed0089b57e44bc9bc7a20070a129be13e06e",
+       "datavalue": {
+        "value": "NHMSYS0021386659",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "5d85f37c2391351a8f5aa7cff502e4a9faabad84",
+       "datavalue": {
+        "value": "뿔이끼",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "2f186df1418cb5dc47e59d7e4736c27416af0a87",
+       "datavalue": {
+        "value": "99657",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P1939",
+     "P227",
+     "P3031",
+     "P3827",
+     "P1014",
+     "P2924",
+     "P1417",
+     "P838",
+     "P960",
+     "P850",
+     "P5984",
+     "P3151",
+     "P486",
+     "P7033",
+     "P6366",
+     "P846",
+     "P8408",
+     "P2752",
+     "P244",
+     "P8707",
+     "P8189",
+     "P2347",
+     "P10376",
+     "P8814",
+     "P10585",
+     "P11095",
+     "P2892",
+     "P12292",
+     "P12293",
+     "P9157",
+     "P672",
+     "P13591",
+     "P3240",
+     "P8885",
+     "P4802"
+    ],
+    "id": "Q867$A55D8B23-B32B-4A56-9D49-9F0F4D3DC0F1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "96a290ef105054637d2c7d45bfc607673edbb61b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7055,
+       "id": "Q7055"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q867$D8CE48CF-A8DC-4537-815F-5813A2FAA4D2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d2afad81e39ce477d3e0559991295c8964b24273",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7055,
+       "id": "Q7055"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q867$03FCF876-F410-47A4-B43F-FEC4CEC92219",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Anthoceros",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39030,
+ "ns": 860,
+ "title": "Item:Q7168",
+ "lastrevid": 292846,
+ "modified": "2026-12-22T15:55:55Z",
+ "type": "item",
+ "id": "Q7168",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mesina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7168$9C067EAA-1800-4A7F-BC07-5FFE2C5A73A4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c02962b61eb625722d92c25a17e86786e62fe8ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1110,
+       "id": "Q1110"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7168$708EEF7E-07D8-40E2-A9D8-A39E29BAD4EC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "128723e1edd38550b0676ba9e1a8801e9944e9f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1110,
+       "id": "Q1110"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7168$15DFFB4A-A5E0-4102-B61A-E5DDFBD0E94B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6d6369ac473b4b00fb06feb611aec2aa4babe8ae",
+     "datavalue": {
+      "value": "Q132822",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c20a5f42a0a0f1daedaec17bfb91d7f623fabb74",
+       "datavalue": {
+        "value": "Mesosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7168$539F6B62-3E18-4EEA-9A14-3D0B0504BCB7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

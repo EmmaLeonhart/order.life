@@ -1,0 +1,100 @@
+{
+ "pageid": 36595,
+ "ns": 860,
+ "title": "Item:Q4806",
+ "lastrevid": 288722,
+ "modified": "2026-12-15T19:27:10Z",
+ "type": "item",
+ "id": "Q4806",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 306: Who Names the Good"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4806$6C10FDAA-B056-4443-BD5A-85B2275F921A",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "fae826a2bad4d2cca8c1678f260865a409864fe7",
+     "datavalue": {
+      "value": "306",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4806$F542F023-5A42-49D9-A69E-F357597F9323",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "579e8bd120a3a951cbf565aee8034e3c71d86f82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4805,
+       "id": "Q4805"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4806$2F036338-613F-46F6-B768-848A7B5D402E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "c2856adea4572e235c4b83b302b4c398e6e383fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4807,
+       "id": "Q4807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4806$0DDB5324-1E62-49EA-9991-C71CB1BA84F4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

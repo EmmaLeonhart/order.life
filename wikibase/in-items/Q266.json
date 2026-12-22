@@ -1,0 +1,451 @@
+{
+ "pageid": 14367,
+ "ns": 860,
+ "title": "Item:Q266",
+ "lastrevid": 292111,
+ "modified": "2026-12-22T09:18:10Z",
+ "type": "item",
+ "id": "Q266",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Monoth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Foramer, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1c431e0a4bcdae81caaf09b43a3c09af9da6d614",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 258,
+       "id": "Q258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$8E477F94-9E7F-47BF-9850-231E467CAD84",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1773f94259d6f027e0421a73c957a45ebc5546c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 265,
+       "id": "Q265"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$0F4AE719-8DE5-4726-8AA9-7DBA346F2C6A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e69079be7a11a5be7c7258a3d90ea68f9db9c460",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6742,
+       "id": "Q6742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$57A48FC0-16E3-411A-84BB-4756C9C04E56",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "74ade99e60a50198d39826171fe95a415f373532",
+     "datavalue": {
+      "value": "42f0d3e4-fc49-4d2c-becf-cce016cef7db",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q266$717A4783-5216-4819-A17C-DBFD61E95502",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "04e00921e990a10e4f9bc7e9f3bdc25faa3bd060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2893,
+       "id": "Q2893"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$02968356-DD10-4F15-8772-3F003C0AFFA3",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "6ff5107fae694f092151c90bb1415456ddfe61b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 258,
+       "id": "Q258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$F089D063-F3B3-49A4-AB8D-C28ECEFDBAF6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q266$3C84AA8C-4BAB-40D3-99A7-5D1EC3919E8A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "df67b1f53c651cd5dd6209930752b493d72f0437",
+     "datavalue": {
+      "value": "Q16608712",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "df3edb8fb2aae71d595de346fc8e649c9d4eaf8f",
+       "datavalue": {
+        "value": "Monothalamea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "e4dec1d9b9740cf08cc1d3310e9712621c4bf1f5",
+       "datavalue": {
+        "value": "744106",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "9b359f01d56d2105b3991a062315695c8d5e1839",
+       "datavalue": {
+        "value": "Monothalamea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "271af30ff18a3ac8fbfcb948d746fb525753b09f",
+       "datavalue": {
+        "value": "1605",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "46943f92780bc9f0dc87c7ab004bb488b7f2babf",
+       "datavalue": {
+        "value": "497927",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "b067f41b4c4adca3d4206a17e3c3bcd2d4fb4b3d",
+       "datavalue": {
+        "value": "2778044131",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "f830fd3a0e00e064869e87985ea83b0e723dae24",
+       "datavalue": {
+        "value": "/m/02f338",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "587782d704f4488db2912a4129d621b3d4eab9b2",
+       "datavalue": {
+        "value": "6011702",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e4bd1e388288b91cab320419e9064a79da6ac41b",
+       "datavalue": {
+        "value": "2912356",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "b6369dee4983930e4319c25863b7c9b2da69b39f",
+       "datavalue": {
+        "value": "Monothalamea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "e3031adf4517b99b2cbf7727dfad5bcfae41fb25",
+       "datavalue": {
+        "value": "8ZXG5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "fa32178b2d9091f68309a0f95f37c865be742f06",
+       "datavalue": {
+        "value": "5362903",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "ba1e2219d4165a61d437284a126e48b43d8bfaa0",
+       "datavalue": {
+        "value": "NHMSYS0021058901",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P850",
+     "P4024",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P646",
+     "P1939",
+     "P830",
+     "P6039",
+     "P10585",
+     "P9157",
+     "P3240"
+    ],
+    "id": "Q266$07C92DE5-5890-403C-8F40-9B68D6FF22F6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9d3162f0f916ed15babc689cd709524e9b663a37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 655,
+       "id": "Q655"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$3E65F007-3723-4904-AEDC-CBFBE15D9379",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "77258e9989ce3edecb226a8b2f0c2372db93cfe7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 259,
+       "id": "Q259"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q266$F3610234-E898-43C3-AA91-2C24FBE184BB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Monoth",
+   "badges": []
+  }
+ }
+}

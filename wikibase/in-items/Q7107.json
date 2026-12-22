@@ -1,0 +1,176 @@
+{
+ "pageid": 38969,
+ "ns": 860,
+ "title": "Item:Q7107",
+ "lastrevid": 294091,
+ "modified": "2026-12-22T18:00:49Z",
+ "type": "item",
+ "id": "Q7107",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ectogna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7107$2FA25424-FC98-4B6A-A964-0059B41F14F5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0ce52ca304cc39f47d0e42aaaff830bf5a7ae403",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1003,
+       "id": "Q1003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7107$2B7D07D6-7C49-431D-8A59-5C78AD30ED9F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ad608a8fcfc653fca602712c3ee7a4aa6191d3bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1003,
+       "id": "Q1003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7107$5585A74C-50A9-4FF6-B744-3A78C3B826AB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1a5d049e2337641b710d1d586bd71bb6fcdb1074",
+     "datavalue": {
+      "value": "Q15712859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a24d76d73c5daf8d6629bffc78be3e4e8747cb0d",
+       "datavalue": {
+        "value": "Ectognatha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7107$3F504BF7-0724-4F80-9E9B-CCFB1BC48E04",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c3d38ab5a27cc2fa814cfe60bd4b9fbe8e4b599d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1005,
+       "id": "Q1005"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7107$88612FBE-47EF-4906-B131-A722CBEFF591",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f5095694cc6907c5cc491b6606b4b71254a1cf84",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7108,
+       "id": "Q7108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7107$ABAC108E-62DF-48E7-AA48-880301ABA215",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ccb991583e90634eb7b6f7b060077514726eebf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1004,
+       "id": "Q1004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7107$8B21E5D8-644F-48A2-BB6B-16B45FCEB93E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

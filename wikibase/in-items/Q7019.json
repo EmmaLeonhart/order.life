@@ -1,0 +1,197 @@
+{
+ "pageid": 38881,
+ "ns": 860,
+ "title": "Item:Q7019",
+ "lastrevid": 293697,
+ "modified": "2026-12-22T17:21:04Z",
+ "type": "item",
+ "id": "Q7019",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Escargona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$A86899A0-9370-4DD7-B556-1A33C8FD04D1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f59572b13cfb335eafd0f47376c34757121b923f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 807,
+       "id": "Q807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$0968789D-3D02-4C8D-BD11-70811308079B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7eb697470c05e17f59f3506584791046277da3d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 807,
+       "id": "Q807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$4E435F92-5888-4289-8983-73AD908E282B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b29ffff693c24580a1bda91404925a82e50b11db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 803,
+       "id": "Q803"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$BF0F5C3F-264F-4160-9DA5-878007C06E19",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e3d2b89abfb367d74392dc877ee0385f8b9bfd1a",
+     "datavalue": {
+      "value": "Q245314",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1a8cc57ab23b515e8aa236496e39234088033ac9",
+       "datavalue": {
+        "value": "Helix pomatia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7019$AB76EA0C-7F4E-4CB5-8D48-31B3CB09D53C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "006d8e4f5aaba8f952e658ab600d3cc0c907f4ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 809,
+       "id": "Q809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$31DE59E8-C202-41CF-92EC-2C28C81F8517",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f502d65f3b067599864e4683c0c375db2723023a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7020,
+       "id": "Q7020"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$07E3DE9E-EAE0-4ED8-85B5-FA04F7E25597",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "36e5377eac2103ba7e39e26ce7f0000ead63d873",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 808,
+       "id": "Q808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7019$788FFAFD-35AF-4C68-B0A3-530E41341E9E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

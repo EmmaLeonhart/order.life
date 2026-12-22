@@ -1,0 +1,355 @@
+{
+ "pageid": 30174,
+ "ns": 860,
+ "title": "Item:Q1443",
+ "lastrevid": 281429,
+ "modified": "2026-12-15T13:03:23Z",
+ "type": "item",
+ "id": "Q1443",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ezekiel"
+  },
+  "de": {
+   "language": "de",
+   "value": "Ezekiel Nathaniel"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ezekiel Nathaniel"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Ezekiel Nathaniel"
+  },
+  "ig": {
+   "language": "ig",
+   "value": "Ezekiel Nathaniel"
+  },
+  "it": {
+   "language": "it",
+   "value": "Ezekiel Nathaniel"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Ezekiel Nathaniel"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Ezekiel Nathaniel"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Ezekiel Nathaniel"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Ezekiel Nathaniel"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Ezekiel Nathaniel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "prophet of the exile, in the Gaiad (chapter 166)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d4d0f4c65f0c4854174d81de6a053782877206dc",
+     "datavalue": {
+      "value": "d5b9cd48-446b-48de-96d4-fc14e7d03202",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$4203ECD4-92A7-4746-9F01-3C5911352C03",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1443$EC11FF11-0BF9-4A0C-96B1-A8BBFF6B9B61",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "53ea4e0d0803ded67a8aa4114eb1f90baa1ea3ce",
+     "datavalue": {
+      "value": "Q113386173",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "09a2791b9cb5d403b75d225152eebf3505ca8338",
+       "datavalue": {
+        "value": "Ezekiel",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1443$3E2C9402-8CE4-4A02-B329-493C5B1B577D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ea5c672cbaff544d0bffd998569db690ad9be69d",
+     "datavalue": {
+      "value": {
+       "time": "+2003-06-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1443$F771D8E9-2537-42CC-8BAE-9A39FB5F690B",
+    "rank": "normal"
+   }
+  ],
+  "P1146": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1146",
+     "hash": "098917d687913b01a5a108e97a766ccbcb03efd5",
+     "datavalue": {
+      "value": "14960533",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$FB5D36F2-3039-492E-84FB-BF839D2D9CDA",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "65cfca99ff926a9cf029ae973c1aebe552ab036d",
+     "datavalue": {
+      "value": "/g/11rqv1x1l9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$DE28DCF5-DC14-4B32-99C0-1F5B028F860A",
+    "rank": "normal"
+   }
+  ],
+  "P8286": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8286",
+     "hash": "64733459c615d09348a9b5707c51c7d714c07d2a",
+     "datavalue": {
+      "value": "150378",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$3085F9B1-B83A-44FE-AFE5-768A60AADCA5",
+    "rank": "normal"
+   }
+  ],
+  "P5815": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5815",
+     "hash": "257a161befcc2f6ffb6797b6f3fb6280930259a6",
+     "datavalue": {
+      "value": "ezekiel-nathaniel",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$BEBA1683-F46F-431E-874E-0F0801EDE883",
+    "rank": "normal"
+   }
+  ],
+  "P3925": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3925",
+     "hash": "73804aa9838d196712fb392c2764d546bcd0882a",
+     "datavalue": {
+      "value": "20924",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$668378F7-2188-4350-A4AA-75FE5522E446",
+    "rank": "normal"
+   }
+  ],
+  "P14105": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14105",
+     "hash": "efd6dbce00161431f1fdaa9c1374dfbe3674aa65",
+     "datavalue": {
+      "value": "2000010832",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$E6FBCA38-71F9-4E62-A472-5100D73003B2",
+    "rank": "normal"
+   }
+  ],
+  "P2003": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "34698f57458e3e70e8c208a54138dfbb4471fd73",
+     "datavalue": {
+      "value": "i_am_nathaniel_ezekiel",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$BA6976DD-7071-4A60-B135-FE3C303D75BA",
+    "rank": "normal"
+   }
+  ],
+  "P3884": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3884",
+     "hash": "1092edf088fc6520ae68da21600ca5a5de9ffd41",
+     "datavalue": {
+      "value": "541548",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$C362B404-1D84-426B-A14F-9C1C3474E4AA",
+    "rank": "normal"
+   }
+  ],
+  "P14843": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14843",
+     "hash": "271d43181b5d43d1f75b55d53a0919683f31305d",
+     "datavalue": {
+      "value": "29541",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1443$5F4720B2-484E-4CFC-83B3-53D9B777C9F7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ezekiel",
+   "badges": []
+  }
+ }
+}

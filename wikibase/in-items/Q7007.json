@@ -1,0 +1,117 @@
+{
+ "pageid": 38869,
+ "ns": 860,
+ "title": "Item:Q7007",
+ "lastrevid": 292685,
+ "modified": "2026-12-22T15:39:47Z",
+ "type": "item",
+ "id": "Q7007",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sargassa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7007$6A6A9BC7-67F7-40BF-A919-1C40C559E346",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4e4a0c6a2daeca1632b701cf9dda6877c2217696",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 784,
+       "id": "Q784"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7007$615AC46D-A204-4B59-8822-511C3970C882",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "64d9a097ea0e0ed79a76f72c42d8899307140ce3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 784,
+       "id": "Q784"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7007$6AC02393-5346-41BC-81CA-B865BD538B66",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bf62b1502275dce8fd10ddeef6a4ff3f1b8f8dd4",
+     "datavalue": {
+      "value": "Q865061",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c1f6fd21221b8e00af7ea86daa1dfba8e31b3a18",
+       "datavalue": {
+        "value": "Sargassum",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7007$B39D976A-A369-4F26-A39E-E155993A7F2B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

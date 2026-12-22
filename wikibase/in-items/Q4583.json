@@ -1,0 +1,100 @@
+{
+ "pageid": 36372,
+ "ns": 860,
+ "title": "Item:Q4583",
+ "lastrevid": 288499,
+ "modified": "2026-12-15T19:10:44Z",
+ "type": "item",
+ "id": "Q4583",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 83: The Harrowing of Hell"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4583$FAECA143-9151-4F43-8552-47AF40732D7C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "cacb40b3e903bb6a46ba2809fa9cf89aecc13dd2",
+     "datavalue": {
+      "value": "83",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4583$ECA38E8B-1AF5-4AD2-8848-58F240308B9D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "4c1e7f3cd11b3f3b34929db445be7c0659158a21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4582,
+       "id": "Q4582"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4583$050F3B4F-6C3E-4B0E-B94A-0370587C94DB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0523d8f93c35b4d42267af32662d4d727d03de22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4584,
+       "id": "Q4584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4583$876778A1-16CE-48CE-9C85-E0C72DF6D867",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

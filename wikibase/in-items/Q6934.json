@@ -1,0 +1,117 @@
+{
+ "pageid": 38796,
+ "ns": 860,
+ "title": "Item:Q6934",
+ "lastrevid": 292612,
+ "modified": "2026-12-22T15:32:29Z",
+ "type": "item",
+ "id": "Q6934",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carotena"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6934$B64DC276-341A-4DC6-8E84-64F640402C57",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "79512ea416f2c8dff9c5a19884955d520649b7e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 644,
+       "id": "Q644"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6934$2A702E39-44D7-44CA-9895-03BBF93D22FC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "42c73575542ced785544d454f7921c06fd8bd6d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 644,
+       "id": "Q644"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6934$01AED991-79D0-4159-A011-98828C2DFFB2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c4a1df250b939dcb7f8955a057e3a4a9068df81f",
+     "datavalue": {
+      "value": "Q1054206",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1a5d60ac17754f9645c5fe524b27d47344c4f43a",
+       "datavalue": {
+        "value": "Halobacteria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6934$A4901E33-C630-429A-90AE-711142F0ABDA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

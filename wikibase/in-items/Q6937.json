@@ -1,0 +1,117 @@
+{
+ "pageid": 38799,
+ "ns": 860,
+ "title": "Item:Q6937",
+ "lastrevid": 292615,
+ "modified": "2026-12-22T15:32:45Z",
+ "type": "item",
+ "id": "Q6937",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paulinellina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6937$6A73E3D9-BB7B-4A3D-A391-AF3D28F40155",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4f7396452c20f01fc718cc5e4d1a41f86d4636f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 659,
+       "id": "Q659"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6937$127E5275-B643-43C0-8AE0-A1E18721112F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5d266d7ca4b56bbeda660aba7019d22cebbb8247",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 659,
+       "id": "Q659"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6937$A5B6BD79-303D-4917-B9CF-421EABE06EDA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e7edd23d1ae3e6fdf5c46b9d5671fcc2a7470e57",
+     "datavalue": {
+      "value": "Q3815918",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2b5338be62cada3ed4f59b6533b898ffe7912ecf",
+       "datavalue": {
+        "value": "Paulinella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6937$42754D44-7DC5-4584-99CC-9367A3535617",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

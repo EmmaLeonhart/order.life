@@ -1,0 +1,324 @@
+{
+ "pageid": 30720,
+ "ns": 860,
+ "title": "Item:Q1989",
+ "lastrevid": 281934,
+ "modified": "2026-12-15T13:42:29Z",
+ "type": "item",
+ "id": "Q1989",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lehi"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Lehi (profeta)"
+  },
+  "de": {
+   "language": "de",
+   "value": "Lehi"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Lihai"
+  },
+  "es": {
+   "language": "es",
+   "value": "Lehi"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Lehi"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Léhi"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "लेही"
+  },
+  "it": {
+   "language": "it",
+   "value": "Lei"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "リーハイ"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "리하이"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Lehi (Mormons bok)"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Lehi"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Lehi"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Leí"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Легий"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Lehi"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Легій"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Lê Hi"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "李海"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "李海"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "李海"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the Book of Lehi, in the Gaiad (chapter 224)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e83a1b8543f177b1d623c02bfa6c4e7c8ed00d82",
+     "datavalue": {
+      "value": "0b77237d-0274-4058-9f70-533c2a36a450",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$618CB42B-EE6C-481F-9A26-7062B9D4450A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1989$AE4D2A7A-65CD-469C-856F-A54D3F81F7EA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72a540f13d6a30171d525e7aa8c0be91400a21b5",
+     "datavalue": {
+      "value": "Q2464947",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "74b2f49865048537388170286e560386e7b1423d",
+       "datavalue": {
+        "value": "Lehi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1989$04104E53-A73F-4F4B-9F8A-292D9823DFA1",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "2dbbe553e2c35cb3cf58c7503495129933ec52e2",
+     "datavalue": {
+      "value": "/m/02fm96",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$12BAD84F-C2FB-405F-8840-A3FF5CAF1358",
+    "rank": "normal"
+   }
+  ],
+  "P2889": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "2862ba93c4e72bd907c538931e9a15c9004ecacc",
+     "datavalue": {
+      "value": "9HFF-QMB",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$9805F4C7-3D7D-4FF7-8F6F-143247EF01A2",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "f2a77d519d5951fb5f0b704eba9c790cb6c32809",
+     "datavalue": {
+      "value": "n89652807",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$EBED9D6A-CE48-499E-8A66-F80F75489C1B",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "df8c9aa8b177cf9ec870c79efd24f36e87590ef2",
+     "datavalue": {
+      "value": "257593",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$D9EAFDBE-88B7-4BFF-B992-AC645090E567",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "1830f11911c46f1c1818545af38b97d803d2b713",
+     "datavalue": {
+      "value": "1621354",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$BFAFAB8D-CC85-42DB-9743-C9CABACEC9BC",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "db77831ca88794f5e3c1460eea671855dfd2812b",
+     "datavalue": {
+      "value": "E39PCjCcgf3qH43tqy6fmXD8qP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1989$4BAA3C98-603A-4A03-B4C1-95B72F339979",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lehi",
+   "badges": []
+  }
+ }
+}

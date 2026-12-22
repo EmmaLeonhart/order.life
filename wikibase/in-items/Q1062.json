@@ -1,0 +1,310 @@
+{
+ "pageid": 29793,
+ "ns": 860,
+ "title": "Item:Q1062",
+ "lastrevid": 294165,
+ "modified": "2026-12-22T18:08:19Z",
+ "type": "item",
+ "id": "Q1062",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Branchios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who kept his gills, in the Gaiad (chapter 63)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9013c4ca42546d728974c00a90cb4deb13ae444b",
+     "datavalue": {
+      "value": "9973a834-abaf-41b7-8e63-120bae754614",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1062$88CD07CC-E5EB-461D-A000-A989371D0083",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1062$6AD46940-0A19-4393-85FC-6FD79A3A5CBB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fc02deb2ced80bc675d28814aba7a3ffff5f9e62",
+     "datavalue": {
+      "value": "Q2331017",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a0757a3d7bf41d5c7d5831274e8a6d5ac910d49b",
+       "datavalue": {
+        "value": "Branchiosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1f13d42fdde09100e8f6287f68ba6f01caf9eb6d",
+       "datavalue": {
+        "value": "/m/0g1yfp",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "3950c393d4105db6c9a16b5711805b0436cabec1",
+       "datavalue": {
+        "value": "37039",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "37bf3e3f64a71899b48ff8c9dac6d0f85c51c52f",
+       "datavalue": {
+        "value": "4815974",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "527f1a26a6adc42f80719c4d1b838011566d1121",
+       "datavalue": {
+        "value": "1047902",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "8de847b1cb14915ee1968b91fb4de54d0bab848c",
+       "datavalue": {
+        "value": "2776236582",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "a85f0bbffa1c0f9dee55fe7777122b4d2487aebd",
+       "datavalue": {
+        "value": "12682",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "84d25e5be4cd6adc52884ef652de7cf9743ebe6e",
+       "datavalue": {
+        "value": "Branchiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "bbd9ad2fbd86d0c9f4e59342a78445ac15e5cf77",
+       "datavalue": {
+        "value": "4948490",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "d8eefed15110902481c874f8d27c8db48174b0f8",
+       "datavalue": {
+        "value": "37039",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "d155b240bf1693d7cab293f1a35ad48e17147379",
+       "datavalue": {
+        "value": "concept/74692029-d6b0-4df4-9008-d21290e805bf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P5055",
+     "P6366",
+     "P7346",
+     "P4342",
+     "P9157",
+     "P10907",
+     "P13591"
+    ],
+    "id": "Q1062$5475CC61-CC55-456E-93B2-F7F01FFF499F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ec35a887313b1d04fe27013597aed03641f1bd43",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7128,
+       "id": "Q7128"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1062$16B71F14-768E-4BC6-A56E-6DA6151FD63C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fa5c1d9ceea7b348299768f0c6ec25bcca15e45b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7128,
+       "id": "Q7128"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1062$4CA6774C-7DF5-4248-AB8A-ED6F7C51460A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Branchios",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "pageid": 29969,
+ "ns": 860,
+ "title": "Item:Q1238",
+ "lastrevid": 281253,
+ "modified": "2026-12-15T12:49:52Z",
+ "type": "item",
+ "id": "Q1238",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paikal"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Paikal Narayanan Nair Thankappan Nair"
+  },
+  "es": {
+   "language": "es",
+   "value": "Paikal Narayanan Nair Thankappan Nair"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Paikal Narayanan Nair Thankappan Nair"
+  },
+  "ml": {
+   "language": "ml",
+   "value": "പൈക്കൽ നാരായണൻ നായർ തങ്കപ്പൻ നായർ"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Paikal Narayanan Nair Thankappan Nair"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "P at Baikal, father of Q and R, in the Gaiad (chapter 141)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "57668e13b696e1486c356914adf77a1fc244a473",
+     "datavalue": {
+      "value": "74e35e11-2c68-496f-9868-a2a1b216668a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1238$B1B0725A-5856-46C8-BBCC-4CE1C0DB3155",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1238$1E4797F1-1559-4203-B41A-BDB421DDC37D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c78e595e106d2e013352955ebb926cbd17a3db08",
+     "datavalue": {
+      "value": "Q65228967",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bcbead5bf5400cad6ba0e3c039ecf6ada84741c9",
+       "datavalue": {
+        "value": "Paikal",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1238$852662D5-601B-491B-9B64-C83D1D5E02C8",
+    "rank": "normal"
+   }
+  ],
+  "P6919": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6919",
+     "hash": "065efd646bfea9dc9f9127d62d48e791c9620334",
+     "datavalue": {
+      "value": "paikal-narayanan-nair-thankappan-nair",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1238$3571A8C6-2427-4B75-87E4-6AABDD7A6001",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Paikal",
+   "badges": []
+  }
+ }
+}

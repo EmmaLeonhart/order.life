@@ -1,0 +1,117 @@
+{
+ "pageid": 39033,
+ "ns": 860,
+ "title": "Item:Q7171",
+ "lastrevid": 292849,
+ "modified": "2026-12-22T15:56:13Z",
+ "type": "item",
+ "id": "Q7171",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thalatta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7171$72046819-5CC6-4BD3-AF47-5CF5D5F87E7B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bcb2ef5ead581d41527dbb36d48ae9a4de639049",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1113,
+       "id": "Q1113"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7171$66755CE7-B56E-4AE1-B464-F1229237015C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b1895d963207979f5f2ab5acc08a22b783752a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1113,
+       "id": "Q1113"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7171$B1914A94-C50C-4701-BDAF-3B2AE7AED778",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6aa095b4fdb76b4f215519aaf55896d48815572b",
+     "datavalue": {
+      "value": "Q1123322",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d588cdb8b3cf727e275a6a9701472ae62fe95933",
+       "datavalue": {
+        "value": "Thalattosauria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7171$4B8639B7-402B-459A-BBBB-B7F871BBA760",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

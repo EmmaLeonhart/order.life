@@ -1,0 +1,271 @@
+{
+ "pageid": 14358,
+ "ns": 860,
+ "title": "Item:Q257",
+ "lastrevid": 292106,
+ "modified": "2026-12-22T09:17:37Z",
+ "type": "item",
+ "id": "Q257",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ulvophyceus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Utico, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "76312040890a53e283210efeee32daf4a8a390d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 264,
+       "id": "Q264"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$ACE27F8E-C1EA-4426-9F28-B431F1F56CFA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9eecf097ca573bd132c341b1e6964477f57628c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 241,
+       "id": "Q241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$F06B51CC-6B17-4DE0-899D-23697C8C7BAD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ba26b3f99cdbd503240018d85617ebc97473a152",
+     "datavalue": {
+      "value": "Q132016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0a946a31c881665f9d10a88c47297e3c34a7de89",
+       "datavalue": {
+        "value": "Ulvophyceae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q257$403A889D-6B64-4F7A-8C4B-23AFDB01CBB0",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "72f048be0b2173fe99066d6970e5d16a276e6bb6",
+     "datavalue": {
+      "value": "79267531-0b6a-49bb-aeae-8591c9a72699",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q257$83C1286E-2502-49C6-9104-5073893431E9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$3B51DEA2-0157-4306-9EC7-3949A05EE2E9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "c5dda655462c752c77dbbb2377a8e137d5e7a14b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 241,
+       "id": "Q241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$1DDC6B04-74C0-4AD8-8801-3C651D4607B6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q257$5537EB23-2C4B-4761-95A5-CE247E34C06D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d13dd33d374ad26d46edaa5456d1842f9f7b3e7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6741,
+       "id": "Q6741"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$9C2ADDC1-A582-47B0-82AB-574BDB67A6C4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0d3970976477dae72c915dd28ed83973fb542c23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6741,
+       "id": "Q6741"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$DA907AFF-62CD-47F6-B71F-4C6A85C97D37",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ca205da2c8773b6e7dacc2dc544f3ab6705a006f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6738,
+       "id": "Q6738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q257$A5274BA8-BBE0-4F17-8A03-478B3B5ACFBB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ulvophyceus",
+   "badges": []
+  }
+ }
+}

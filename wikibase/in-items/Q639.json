@@ -1,0 +1,179 @@
+{
+ "pageid": 29370,
+ "ns": 860,
+ "title": "Item:Q639",
+ "lastrevid": 291220,
+ "modified": "2026-12-22T06:51:37Z",
+ "type": "item",
+ "id": "Q639",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kraken"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 14)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "79c50364f8a2bcea76e3b40ddbc4e9e618769c15",
+     "datavalue": {
+      "value": "1ad7c2f4-ef0c-4543-9247-6ea3d92d0012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q639$04278DD4-1880-4F9B-B3CD-868B9E443BEF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f671dddf9741f9f07a0968e0bea9c5754daa5715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q639$9F4F3DAC-E347-4D91-9478-C128384CDE7F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "922423b8bac3bbd5526afeb5f9b921f202fdeaee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2847,
+       "id": "Q2847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q639$1E346A57-BC23-467D-AB19-62575A9DA24D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d087b6a297c1c064a5feed8a5c023b1aee989abf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q639$4D2E6F9E-1531-44D6-9AA5-B23939F1D202",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q639$E90376D6-6399-444C-BBA5-1CC04573F7E0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Kraken",
+   "badges": []
+  }
+ }
+}

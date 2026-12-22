@@ -1,0 +1,394 @@
+{
+ "pageid": 14329,
+ "ns": 860,
+ "title": "Item:Q228",
+ "lastrevid": 292087,
+ "modified": "2026-12-22T09:15:35Z",
+ "type": "item",
+ "id": "Q228",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chlorovos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Chloros, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "86262a616e103bbc059f326b0bdad8d7c4a9c90d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 241,
+       "id": "Q241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$5B0BDE24-2315-4204-B1FD-5496203694ED",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e8b243cf6b9c078a27db6b5ec80afeab008279e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6738,
+       "id": "Q6738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$F3121606-CEC4-409C-B6F8-69C74DCBB61F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ae2317f626b1ea51b9bce0ac582d1a3edb748216",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 209,
+       "id": "Q209"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$BC414684-C878-4511-9C78-14817143EE6A",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "77dcde63d112cd62b5f758230224a79105c26489",
+     "datavalue": {
+      "value": "a95a4439-0236-480f-a002-65a92e2ba8a8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q228$FD668894-3A34-4499-8EDD-8938AECB5E9A",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "59239a8b02debfe30f4b636b2fbb14779f8e4698",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2885,
+       "id": "Q2885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$76A54125-08CA-4B61-9DFD-CDBDD414E793",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "9e9234b00f4722ac2db7bbb41e01f47666cefaf7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 209,
+       "id": "Q209"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$246A6D43-4082-470F-A5A0-0DBEBBB8BF38",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q228$1A637A63-E567-4B0D-BA2D-EB0487A633EF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7b0cb2ac52841d3a9342ab43c3a1473460499864",
+     "datavalue": {
+      "value": "Q18822090",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd4f99075bbff72cfad9224010b13fb743f54efb",
+       "datavalue": {
+        "value": "Chlorovirus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "732d4f85299f5868b6333dbf5eacd635d11dea01",
+       "datavalue": {
+        "value": "67594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "a9e555b91959db8c61e42b456c401b3932f775e3",
+       "datavalue": {
+        "value": "181083",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "f6f1d5b8a239d8d08e1ce85178c21a6da68d3369",
+       "datavalue": {
+        "value": "1303992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "82f0395836c06c01273298ac66b1c2480affd42d",
+       "datavalue": {
+        "value": "/m/01296xg1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "1e7adc017fe9772df4022edc883f78f8ca0d4cc5",
+       "datavalue": {
+        "value": "600170",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c7d548f2fd14e6bfb5c55f1e8316c8af0a02ddfe",
+       "datavalue": {
+        "value": "10145004",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "d39fff7aaf885a0b0b8c7fa5a13c5c680af1edab",
+       "datavalue": {
+        "value": "62M8T",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "58eef0b4782aa53ed9a3a08f27de7590e00cbe0b",
+       "datavalue": {
+        "value": "C1206070",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P685",
+     "P5055",
+     "P646",
+     "P850",
+     "P846",
+     "P10585",
+     "P2892"
+    ],
+    "id": "Q228$C7616BA6-21C5-427A-8766-8FD9F2091134",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "36660c101103dc792d2e5f6cedf874479b23de97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6727,
+       "id": "Q6727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$4E407711-FDE9-419E-91FF-9D17F8DACE4C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "09937033cfb78abfacaeffd47ce2a2a87c776622",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6727,
+       "id": "Q6727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$2E9C5C96-5843-4F35-9C90-1E650F1D9839",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "acadca63103308d08f81af509d9c533b2ff766de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6721,
+       "id": "Q6721"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q228$1005D0B4-AF56-4FAC-8C7D-53E0D0BC0FC4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chlorovos",
+   "badges": []
+  }
+ }
+}

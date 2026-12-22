@@ -1,0 +1,100 @@
+{
+ "pageid": 36330,
+ "ns": 860,
+ "title": "Item:Q4541",
+ "lastrevid": 288457,
+ "modified": "2026-12-15T19:07:33Z",
+ "type": "item",
+ "id": "Q4541",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 41: The Marine Foundation"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4541$CC2ADDF9-B41C-4FF7-A64D-CDB90C18B79E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "b4281260d750497fff3ee3f3a7ab594ce99643d4",
+     "datavalue": {
+      "value": "41",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4541$393A7181-5C5F-441A-937A-262F10DE2BA8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b30b851dc8e5a06e281ccca493ea8975bd9ac16e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4540,
+       "id": "Q4540"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4541$9B08F69A-903D-428B-92C8-5FDDC60DF8B9",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f44c7cd4df18fb6bde4088d960cfa074e884959d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4542,
+       "id": "Q4542"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4541$CA34423C-F8E4-4936-B911-E48A37D7B34F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

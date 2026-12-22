@@ -1,0 +1,117 @@
+{
+ "pageid": 38964,
+ "ns": 860,
+ "title": "Item:Q7102",
+ "lastrevid": 292780,
+ "modified": "2026-12-22T15:49:16Z",
+ "type": "item",
+ "id": "Q7102",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tremella"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7102$7B608CAE-15AA-41D9-A0C1-267E9587901A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "79632145dc7913b152a7a80f2051ecadb4b8ca69",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 987,
+       "id": "Q987"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7102$8B11C902-3E31-49B5-A5E5-FF6BF470C11C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2a871a151ddecc4ca2aefc925f529b9b8ea29d51",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 987,
+       "id": "Q987"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7102$6867DF24-04B4-44E3-9611-8A870DCB48BD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "622b4499562c7bfc2a6ff7645bbd277d2acaea7c",
+     "datavalue": {
+      "value": "Q133144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9735bc4b2fcfb683a9e6d0523a57afe05a47ae0c",
+       "datavalue": {
+        "value": "Tremellomycetes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7102$C4B4C1D2-BDEC-478E-9B77-F9CBE50323B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

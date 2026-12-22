@@ -1,0 +1,245 @@
+{
+ "pageid": 29445,
+ "ns": 860,
+ "title": "Item:Q714",
+ "lastrevid": 293462,
+ "modified": "2026-12-22T16:57:32Z",
+ "type": "item",
+ "id": "Q714",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Onychodictyon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5dff90b99e3f5ed7b282c87aaeb8fd6d7bca67e7",
+     "datavalue": {
+      "value": "65e1aa25-d3fb-4836-a60d-880ca56b3ea9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q714$9A12EFDD-8BF1-460B-BAF2-2FA384848AFB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q714$E251D9AF-2B21-451F-BCC5-5E1A2F2C44D7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9cebe496e7721d3c00f1a2335149871a95a5de24",
+     "datavalue": {
+      "value": "Q3882788",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b879b0d6f2665a869d9a12dd09d9a09aed426bf4",
+       "datavalue": {
+        "value": "Onychodictyon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "508b4cb5e4d7d35e8ea15a0396de0a562dd5912b",
+       "datavalue": {
+        "value": "18888",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8a5139878df98970bb469bdf9b3cf6e61677462e",
+       "datavalue": {
+        "value": "4884713",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9cd13d72eb8f494a9a8332ac916467eb61c84dda",
+       "datavalue": {
+        "value": "1037986",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "a37661cfdb99d709376d51c725fa6bca5915788b",
+       "datavalue": {
+        "value": "/g/122cnvgj",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "b72f0b929e1bcb336f2f8b0685bf2b9b186005f9",
+       "datavalue": {
+        "value": "prehistoric-wiki:Onychodictyon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P846",
+     "P5055",
+     "P2671",
+     "P6262"
+    ],
+    "id": "Q714$E7D7D9B0-9B23-418C-9299-49FB3058D25E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "765734e76342783b12debcbd8e75fa646907720e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6958,
+       "id": "Q6958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q714$E2C7BBEE-4196-46B5-8A8D-8507A92CFACF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "05b0e75b3145a9ae956fdd9ccf03bbc5c700c89b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6958,
+       "id": "Q6958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q714$B4EE5375-076B-40CE-B61D-14D8F4FD3961",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Onychodictyon",
+   "badges": []
+  }
+ }
+}

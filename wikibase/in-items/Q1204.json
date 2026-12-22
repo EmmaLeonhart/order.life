@@ -1,0 +1,502 @@
+{
+ "pageid": 29935,
+ "ns": 860,
+ "title": "Item:Q1204",
+ "lastrevid": 294552,
+ "modified": "2026-12-22T18:47:11Z",
+ "type": "item",
+ "id": "Q1204",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Colobos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the leaf-eater, in the Gaiad (chapter 126)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1d9b62b81269e605642909e341fd9865fa7eb215",
+     "datavalue": {
+      "value": "d4f79c03-1f0b-4f66-8641-b4df268816ce",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1204$763F4CA9-0F2D-4C6D-838E-5DC8ED44F012",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1204$66FA8AD8-339D-4E74-9583-5D56923B475C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9042be08f45a8a60b6115b49f7dda87211dbeae9",
+     "datavalue": {
+      "value": "Q358813",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d435d0a4df1cf372fd162a559914ae82182e9633",
+       "datavalue": {
+        "value": "Colobus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "a9ffb179270bbe67b560e24aeff53cbd2ffeb41c",
+       "datavalue": {
+        "value": "572829",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "8933f9578e1b9c608904612c611e53b55951d9fd",
+       "datavalue": {
+        "value": "9570",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "3c9f883e05fed760542771db6703c405fa4f7afe",
+       "datavalue": {
+        "value": "/m/0f3k6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4daeab9a0ed82d6ca7e138f27d42de03fb0d8c07",
+       "datavalue": {
+        "value": "15088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "fab1f665c45b41158ed421238664396179fe3046",
+       "datavalue": {
+        "value": "12100597",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "87897f2dc0d14d415f042e75ce18d4744b64c1d2",
+       "datavalue": {
+        "value": "40864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "25a1cf4795ceb8e3209afbdc9cfbac347be35d53",
+       "datavalue": {
+        "value": "1CLBUG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "88e9efef90b8ecc9be8f1d120ef109221798ed2c",
+       "datavalue": {
+        "value": "Colobus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "546a077f1e766b75489e388c9cb1a3a4fe240990",
+       "datavalue": {
+        "value": "animal/colobus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "cd7929d928dbc7d557c59354c3206f040016346b",
+       "datavalue": {
+        "value": "43524",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "2898dd5ab66337a2593e37277a6288cb6df66f00",
+       "datavalue": {
+        "value": "5963043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "625f08968538977b5f85771250e9a7bda91b8462",
+       "datavalue": {
+        "value": "D003104",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7224": [
+      {
+       "snaktype": "value",
+       "property": "P7224",
+       "hash": "435877d0d052ace9ceeb194759892ef5a8e644a8",
+       "datavalue": {
+        "value": "279078",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "3766e624ed090b311c33d110ef65fdc4c2d7064d",
+       "datavalue": {
+        "value": "4466",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "e43a49b19502660d3dbfbdd388e3ab4586bd7ba2",
+       "datavalue": {
+        "value": "kolobusaper",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "5a05bd48b3e9caddad542bcc84bec9d7af2ffaea",
+       "datavalue": {
+        "value": "02491333-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "8da0fc600422f6c20009e8b2c9236604ee239788",
+       "datavalue": {
+        "value": "02491525-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "01fda4af5f348d55c41e1f8639e20b56c33b5869",
+       "datavalue": {
+        "value": "3SG4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "f44bd21f8feb3c1125af1a9e93d434d4436d9208",
+       "datavalue": {
+        "value": "C0009365",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "0b981d923ceb437340b71f16e366ec1fd3a7e0a5",
+       "datavalue": {
+        "value": "4D0067AE-BF26-4247-8865-B77736D1A608",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "cca1cb63c782c1d080a985132a508f7216d73f7a",
+       "datavalue": {
+        "value": "tolstotely-92e927",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "c57e688467a146b956e9168519ff0fca3cd974d4",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.988.400.112.199.150.150",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "14108bd0e7c2de47617d23927074b90c4129146a",
+       "datavalue": {
+        "value": "40864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7666": [
+      {
+       "snaktype": "value",
+       "property": "P7666",
+       "hash": "f37c5f9289976c947989e080fc759006939e1230",
+       "datavalue": {
+        "value": "kolobusai",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "d9b7bd6b9bc7c526f948cf53ec6f4494f54ef6ee",
+       "datavalue": {
+        "value": "colobusser",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P646",
+     "P830",
+     "P959",
+     "P842",
+     "P3031",
+     "P4024",
+     "P1417",
+     "P3151",
+     "P846",
+     "P486",
+     "P7224",
+     "P3606",
+     "P4342",
+     "P8814",
+     "P10585",
+     "P2892",
+     "P1746",
+     "P11514",
+     "P672",
+     "P10907",
+     "P7666",
+     "P8313"
+    ],
+    "id": "Q1204$DAFD2EF1-EE72-4235-AE14-73870FDA9D93",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "54b030ae48152cfb5b448d7aa1f66a2809108b13",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7255,
+       "id": "Q7255"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1204$B50F0542-EC8E-4707-9778-DDFBBC24BFF5",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1fdf67026774eb0cd316ac73b0322571af71448e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7255,
+       "id": "Q7255"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1204$BF66410D-4AAA-490F-829F-F2CCAA34997A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Colobos",
+   "badges": []
+  }
+ }
+}

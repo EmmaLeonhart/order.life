@@ -1,0 +1,117 @@
+{
+ "pageid": 38876,
+ "ns": 860,
+ "title": "Item:Q7014",
+ "lastrevid": 292692,
+ "modified": "2026-12-22T15:40:27Z",
+ "type": "item",
+ "id": "Q7014",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Brya"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7014$F767E8DA-CA7D-4E04-ABD7-29C9C1A64C31",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2bad4c67e08623675f0676d516314a629a0dcb6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 799,
+       "id": "Q799"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7014$F99CDA03-0CFE-410F-AF69-C93306ED190E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "78e1c20ee2a95af0c4360f25dc2221ff4b3b6f9d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 799,
+       "id": "Q799"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7014$3C26EC6F-795C-4595-818C-57C17351B4D5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0a3fc72b19296332dc6b3e02ba8e2c618e615121",
+     "datavalue": {
+      "value": "Q148134",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8753927d332f63aa99d11b2b5711a330e80c3d41",
+       "datavalue": {
+        "value": "Bryozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7014$496F7985-C7C3-4ACB-8CBA-84EBBD5E09CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

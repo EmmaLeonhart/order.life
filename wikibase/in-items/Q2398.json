@@ -1,0 +1,407 @@
+{
+ "pageid": 31129,
+ "ns": 860,
+ "title": "Item:Q2398",
+ "lastrevid": 282326,
+ "modified": "2026-12-15T14:12:14Z",
+ "type": "item",
+ "id": "Q2398",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ivan Kharitonov"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "ايفان خاريتونوف"
+  },
+  "de": {
+   "language": "de",
+   "value": "Iwan Michailowitsch Charitonow"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ivan Kharitonov"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Ivan Kharitonov"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Իվան Խարիտոնով"
+  },
+  "it": {
+   "language": "it",
+   "value": "Ivan Michajlovič Charitonov"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "イヴァン・ハリトーノフ"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Ivan Kharitonov"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Iwan Charitonow"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Ivan Kharitonov"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Ivan Kharitonov"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Ivan Haritonov"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Иван Михайлович Харитонов"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Ivan Charitonov"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Ivan Kharitonov"
+  },
+  "th": {
+   "language": "th",
+   "value": "อีวาน คาริโตนอฟ"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Харитонов Іван Михайлович"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "伊万·哈利托诺夫"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "伊万·哈利托诺夫"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "伊萬·哈利托諾夫"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the cook, killed with the family, in the Gaiad (chapter 312)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bc57fda00b53e6cabcd2538d52488b80e765fb24",
+     "datavalue": {
+      "value": "61e8c5f7-4e2b-4f65-98ac-74b16ff0c5f8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$6DDD75C5-1211-41B8-9954-CA8C707E817A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2398$B4AEBBF5-94A1-4108-B343-4CF8ACC2D089",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1abd26d4f9ea5fe574284169fe4d90a2428af448",
+     "datavalue": {
+      "value": "Q2597622",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ab5710bb29c6178fd7b8118af4a16e189d7cd29a",
+       "datavalue": {
+        "value": "Ivan Kharitonov",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2398$067FF680-6DE7-4429-9441-872EF07F1C14",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "5137deef2dfad412aef89a93fac23a2d3b18a01f",
+     "datavalue": {
+      "value": "96920315",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$8A9EB281-E851-4FAE-8E3E-DE472413C38A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "956997039c49b185556d16ead43cce178e10a8b1",
+     "datavalue": {
+      "value": {
+       "time": "+1870-06-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2398$6C84FAB1-0D74-48DB-8132-673F8CEBC060",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e0179f296067666db25238f55a828de7de3c20e5",
+     "datavalue": {
+      "value": {
+       "time": "+1872-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2398$0435F77B-BAC2-4E9B-9CB1-288859153CE8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "827f37e99ccf372ac1da32292337eea394942d81",
+     "datavalue": {
+      "value": {
+       "time": "+1918-07-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2398$AF8F1A31-EFA7-4799-AB88-15D2B21334B9",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "55f4e28acbdc7df3e2020bf3520a01937279be70",
+     "datavalue": {
+      "value": "/m/02pq2bx",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$9CDCC0AD-F95A-4AE8-85FA-6AF518BE6D4F",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "36b176e6d06c913a94c80eef9e38eb7fc82c9a67",
+     "datavalue": {
+      "value": "0000000070064131",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$7A6B9C6F-4F30-40CC-928C-B93DC87B596A",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "46bb5b94d6001b8ae1171a1b92893864ed1d9257",
+     "datavalue": {
+      "value": "no2009136724",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$DD1E5EBC-4AFF-4BF7-A9A6-D5F0D5C35813",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "31bb6d037b102e08672dd51c1bf72846dc5dab32",
+     "datavalue": {
+      "value": "2369471",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$FDCA24EF-563C-4729-8465-4B0512975935",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "bf76bb12bc8d40bf715453ef047e2f4a7c5ab79b",
+     "datavalue": {
+      "value": "E39PBJbCHwFxfCg8Gr3C8t4Dv3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$D927F411-0624-448A-AAE1-8DF87EB8C09E",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "98d7d50decb3da2b6afc38bb1c8f732cde4a8d41",
+     "datavalue": {
+      "value": "1050972856",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2398$58DBB49A-8F5F-418F-BA84-5F4BF6AAD7AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ivan Kharitonov",
+   "badges": []
+  }
+ }
+}

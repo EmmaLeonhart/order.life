@@ -1,0 +1,117 @@
+{
+ "pageid": 39057,
+ "ns": 860,
+ "title": "Item:Q7195",
+ "lastrevid": 292873,
+ "modified": "2026-12-22T15:58:42Z",
+ "type": "item",
+ "id": "Q7195",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alla"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7195$8F996C5D-5746-4924-BA08-0770CAB557EA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e95dff1de38da31af45edbcb3024008d396e1269",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1138,
+       "id": "Q1138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7195$4373B7FC-E5C5-4169-879E-DFB4FC29FCA9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c242cd05ab8ec05fc574fed5996d866103bf94d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1138,
+       "id": "Q1138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7195$7695979F-9B76-49B6-8E09-99A20056A77D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ba0e40543f9ad708cc9f69cd74de4bc63abf6386",
+     "datavalue": {
+      "value": "Q14400",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1608e34121888b0e24c6b0e84ce5c60f4878d6bf",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7195$3D120FB1-026B-4DEA-9214-FD779B1254DB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

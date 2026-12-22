@@ -1,0 +1,100 @@
+{
+ "pageid": 36294,
+ "ns": 860,
+ "title": "Item:Q4505",
+ "lastrevid": 288421,
+ "modified": "2026-12-15T19:04:50Z",
+ "type": "item",
+ "id": "Q4505",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 5: Aster's Milk Made Fruitful"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4505$09BC6B8A-331B-4673-A768-2DD6ECCD5933",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ea4583c18f699186700d21642b477a2dc1d345c8",
+     "datavalue": {
+      "value": "5",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4505$78AC384F-D846-4054-8675-C85602150E92",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "8a34fcb2227bf2c9be9c254c85e47051f9c1ee10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4504,
+       "id": "Q4504"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4505$72C5F561-0013-4E17-A6EF-64CE6CBE01CD",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "dcf1d49e4e1771192b5eb04919e58b3e6031cc15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4506,
+       "id": "Q4506"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4505$D5C08FB4-875D-4A85-9928-76A95D047E1D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

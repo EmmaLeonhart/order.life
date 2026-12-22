@@ -1,0 +1,117 @@
+{
+ "pageid": 39099,
+ "ns": 860,
+ "title": "Item:Q7237",
+ "lastrevid": 292915,
+ "modified": "2026-12-22T16:02:52Z",
+ "type": "item",
+ "id": "Q7237",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ambuloceta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7237$15F49DDB-D1F7-4ABE-B5D7-4154C5B3BECC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c2253feb9c56f15610bb985747b9c6c51c3b2a41",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1183,
+       "id": "Q1183"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7237$D05950E0-E1DB-4191-A4ED-491A4C12AD37",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "417b38ba2386e0e42234324d767f01b5cfb818e2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1183,
+       "id": "Q1183"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7237$B068AD11-0A3A-4619-978C-167EC5F550ED",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7dda2cecb36c24b8fe6900982331be55a98287b8",
+     "datavalue": {
+      "value": "Q132405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c4b312c5c024697e4b3d7b174405a0ffbeed7965",
+       "datavalue": {
+        "value": "Ambulocetus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7237$C8A557DF-EF98-4751-AC54-96B47FA3E32F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

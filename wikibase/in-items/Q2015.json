@@ -1,0 +1,472 @@
+{
+ "pageid": 30746,
+ "ns": 860,
+ "title": "Item:Q2015",
+ "lastrevid": 281956,
+ "modified": "2026-12-15T13:44:04Z",
+ "type": "item",
+ "id": "Q2015",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carver"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Robert Carver"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Robert Carver"
+  },
+  "da": {
+   "language": "da",
+   "value": "Robert Carver"
+  },
+  "de": {
+   "language": "de",
+   "value": "Robert Carver"
+  },
+  "es": {
+   "language": "es",
+   "value": "Robert Carver"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Robert Carver"
+  },
+  "it": {
+   "language": "it",
+   "value": "Robert Carver"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Robert Carver"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Robert Carver"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Robert Carver"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Robert Carver"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Robert Carver"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the governor who swore with Massasoit, in the Gaiad (chapter 242)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6a618fbc5993dffae84f0179a698e07b24ab444a",
+     "datavalue": {
+      "value": "b55c54a6-f612-46ad-a52a-dc004c3147bb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$593B7E66-9489-4864-9D26-89F0F6A15467",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2015$C7E94847-24F6-4D1E-9CE8-F525325C1E33",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eaa5ffc7e690039c3d50fce6a3c6fda108ab3813",
+     "datavalue": {
+      "value": "Q7342810",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c2304ff5d8d2c95ba8357a23d6237eb93f20b223",
+       "datavalue": {
+        "value": "Carver",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2015$0660468C-8FEB-4545-8BAC-F24877EBFA3C",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "665a41724f02c44ca5186c7188ab5c2aba70810c",
+     "datavalue": {
+      "value": "95769327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$3EA42B14-A018-4D19-8ABA-417B6E3960B0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2d08beea73603306f0dd26562574b1ada63025fc",
+     "datavalue": {
+      "value": {
+       "time": "+1730-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2015$7812708D-7BBE-429C-B2D3-FC9C4DA1BC2C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "037c358e3d0187fe4c8f3c7000406e7244c1d7c5",
+     "datavalue": {
+      "value": {
+       "time": "+1791-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2015$41ABCF47-5B50-4820-A89D-F73D3C95D998",
+    "rank": "normal"
+   }
+  ],
+  "P650": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P650",
+     "hash": "e093715f62fe6815c6484cf4f9428777dfc1fcb0",
+     "datavalue": {
+      "value": "15690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$C2D7397F-E916-4BA7-A540-FD81BC19F964",
+    "rank": "normal"
+   }
+  ],
+  "P245": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P245",
+     "hash": "04acecad403b2d9946a8cef96cad040ca65620c8",
+     "datavalue": {
+      "value": "500014409",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$297B516A-2780-44C5-B0AB-1A0FED5416BD",
+    "rank": "normal"
+   }
+  ],
+  "P2843": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2843",
+     "hash": "0e1b528b42ad45823e8ddef6f2f121a8838ed321",
+     "datavalue": {
+      "value": "B00033098",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$735802EC-C7DC-48AA-B5ED-97C57EBFE6EB",
+    "rank": "normal"
+   }
+  ],
+  "P1367": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1367",
+     "hash": "7d66f37c08551e8e0579e983c51655df96c3f346",
+     "datavalue": {
+      "value": "carver-robert-c-17301791",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$D33ABE72-208D-4A87-9C74-3521D56B1829",
+    "rank": "normal"
+   }
+  ],
+  "P3782": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3782",
+     "hash": "e47decf0e69aea8e77d97b97dcbdcba43e79fb24",
+     "datavalue": {
+      "value": "robert-carver",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$5D6236DA-A51F-462B-9907-3ED7BFE4FB04",
+    "rank": "normal"
+   }
+  ],
+  "P4200": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4200",
+     "hash": "2b5e8474dd0363b8b0bf03a3e128d58fb9a3e606",
+     "datavalue": {
+      "value": "15174",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$3CA50949-7E00-48A0-9187-62B97F392DF1",
+    "rank": "normal"
+   }
+  ],
+  "P1415": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1415",
+     "hash": "e93818c0ccca80d82e309fc02c50e68a7801caf9",
+     "datavalue": {
+      "value": "4830",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$85752A30-D10A-482A-B3BD-CC0456BD9110",
+    "rank": "normal"
+   }
+  ],
+  "P6829": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6829",
+     "hash": "3ce635178224a9eece7b91a63e6eccdb29a36076",
+     "datavalue": {
+      "value": "001528",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$705C9DCB-30C4-4E34-BBDE-5A1BC5A4FA74",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "12bd788e3afc395da2a9f4724c2f645f2a9394ad",
+     "datavalue": {
+      "value": "/m/03c8982",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$11CE6C4C-0194-453E-9D10-1848F512B488",
+    "rank": "normal"
+   }
+  ],
+  "P7848": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7848",
+     "hash": "d07a2308d7a4073fd042946fdf70e46a216638af",
+     "datavalue": {
+      "value": "991004018079707141",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$0BEC80D9-FF4A-4DBD-9B11-0A0AD688A9E7",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "e73b5f8becd1ebcc5dbea5a5a25eafe3e286e4ed",
+     "datavalue": {
+      "value": "1916177",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$4196F6DF-8658-41AF-9BAE-2449620F9BFD",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "79027d4bdc9a665b25e2a572ab9a1571eb31c7e9",
+     "datavalue": {
+      "value": "person/c4ed6f04-fecb-4fad-a7a9-aa0746d2f45b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$F3EB81E5-6545-4001-9230-9712613683D2",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "8f8bca16e3fcffff84c4f954e824bcb3bdcb72a2",
+     "datavalue": {
+      "value": "872E-254B-B7F2-0356-15AD",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2015$57821980-2A5B-4C8F-AE5E-7ADECB425024",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Carver",
+   "badges": []
+  }
+ }
+}

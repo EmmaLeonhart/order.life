@@ -1,0 +1,237 @@
+{
+ "pageid": 30861,
+ "ns": 860,
+ "title": "Item:Q2130",
+ "lastrevid": 291785,
+ "modified": "2026-12-22T08:39:37Z",
+ "type": "item",
+ "id": "Q2130",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olof Andersson"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Olof Andersson"
+  },
+  "da": {
+   "language": "da",
+   "value": "Olof Andersson"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Olof Andersson"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Olof Andersson"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Olof Andersson"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Olof Andersson"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Olof Andersson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "farmer of Bure, in the Gaiad (chapter 261)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b8301185db2ee9874e872dfca185bb261462f1e5",
+     "datavalue": {
+      "value": "ea3d444a-ec35-4791-8203-17c4feceff5c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2130$133CB32C-4ACC-415A-9E31-7C29E777C0DA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "786f6343a9715111e1f8c5edd23564e4f819abb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2132,
+       "id": "Q2132"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2130$288A0339-7BDD-415D-8D54-86ACF78D574C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2130$E78F9473-AA2E-4F21-B450-E557D2F7D33A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2b8b2f664f00b10af00ecddf7fe0456e17f903ba",
+     "datavalue": {
+      "value": "Q6025475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b4bd331a2d111598472515641d09176704a1040c",
+       "datavalue": {
+        "value": "Olof Andersson",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2130$2B6A70C8-71A5-4188-94A5-13E7FDD05192",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c66a424f85c18fcae8ed513bdab303ebe0ee6ef9",
+     "datavalue": {
+      "value": {
+       "time": "+1607-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2130$4B26925E-F86C-473D-B1D1-B56109F8238C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Olof Andersson",
+   "badges": []
+  }
+ }
+}

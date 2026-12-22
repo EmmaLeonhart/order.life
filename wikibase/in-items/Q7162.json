@@ -1,0 +1,159 @@
+{
+ "pageid": 39024,
+ "ns": 860,
+ "title": "Item:Q7162",
+ "lastrevid": 292840,
+ "modified": "2026-12-22T15:55:20Z",
+ "type": "item",
+ "id": "Q7162",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bata"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7162$C1E2DDED-DCDB-45AF-80A2-3DB99A793D09",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fed9dd02608087df6eecf254b94a15e1827e6769",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1104,
+       "id": "Q1104"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7162$83DEC628-C582-46D4-88E8-6C1BEA83EA44",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a518aee76c005a9ca58f4ee983daadefaa773393",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1104,
+       "id": "Q1104"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7162$69F43A0B-5625-496F-878A-BE8EF4068B3C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "200b93a7003f352e69ce78de3b355701e00d88ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1103,
+       "id": "Q1103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7162$9D49AB26-C878-4ADB-AD94-595DEE3EDA3F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "56f382bfac5bbbe693fbceb46c8819dbd0a0ec6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7161,
+       "id": "Q7161"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7162$F61A0F74-029F-48C4-8BC1-C95600D4ECE1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2e65995cd436e3a2e28f9a2e52e5e52f48ef108d",
+     "datavalue": {
+      "value": "Q6495741",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "933532f5eddf63c45f8441a700e56ace6103de02",
+       "datavalue": {
+        "value": "Batomorphi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7162$E247A96A-4E70-444B-896D-B427C11F8DF6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36525,
+ "ns": 860,
+ "title": "Item:Q4736",
+ "lastrevid": 288652,
+ "modified": "2026-12-15T19:21:59Z",
+ "type": "item",
+ "id": "Q4736",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 236: Norse in Vinland"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4736$8EB50042-A5CB-417C-9BFD-C83AB9CADD66",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6c0e0c26ebaaceeba7aef3bbdf576225f8aed8c9",
+     "datavalue": {
+      "value": "236",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4736$9EEAFA50-FFB2-45D5-A985-F504E52A0754",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "703b76e164d8a93feaf621b54813d2f436a07355",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4735,
+       "id": "Q4735"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4736$D570D4D4-0D65-4D13-9D0B-787D2046CA57",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "5f55dc5100ae78a636842a484d7f934ba4da7762",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4737,
+       "id": "Q4737"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4736$FCA75BF7-0AA4-4492-9F2E-25CBC2B42A9C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,228 @@
+{
+ "pageid": 31227,
+ "ns": 860,
+ "title": "Item:Q2496",
+ "lastrevid": 282421,
+ "modified": "2026-12-15T14:19:37Z",
+ "type": "item",
+ "id": "Q2496",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jörmundur Ingi Hansen"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "يورموندور انجى هانسن"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Jörmundur Ingi Hansen"
+  },
+  "es": {
+   "language": "es",
+   "value": "Jörmundur Ingi Hansen"
+  },
+  "is": {
+   "language": "is",
+   "value": "Jörmundur Ingi Hansen"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Йормундур Инги Хансен"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Jormundur Ingi Hansen"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Jörmundur Ingi Hansen"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Йормундур Інґі Гансен"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who made the plaster Þór, in the Gaiad (chapter 327)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5110d2a7af4de3fb7219ea35b9a7cca9522f3321",
+     "datavalue": {
+      "value": "4b911289-2f8e-48f1-8518-a63333de572c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2496$FFA75061-02A2-4C13-BD1F-1C6BCD0C4658",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2496$7CF952F6-6A73-408E-A7DA-6BA981422F8E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f014540d0335c8b9e04b22285d155ef6f1b96a70",
+     "datavalue": {
+      "value": "Q11686993",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ed6fe782acb3a538a585c388799c00045fde7d5c",
+       "datavalue": {
+        "value": "Jörmundur Ingi Hansen",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2496$C5A8E1D4-B821-4B7B-AE50-E2563F3EAF0C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6d719648a25050f9caeb8f36035d0f0b42078f23",
+     "datavalue": {
+      "value": {
+       "time": "+1940-08-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2496$82D6E63D-DB01-4079-B3F3-F5D193624983",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "432de8ff9a951421b71445769eaf8735ec720a75",
+     "datavalue": {
+      "value": "294152138626910981222",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2496$33D98C4E-F811-479B-BD8D-6E2AF8CF301B",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "2471aacf31ea1a57a59e0fc2b9bb6b73c9b53b73",
+     "datavalue": {
+      "value": "/g/120vbqp1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2496$F8E683DB-C732-436D-AED9-24450CC8629A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jörmundur Ingi Hansen",
+   "badges": []
+  }
+ }
+}

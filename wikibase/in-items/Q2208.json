@@ -1,0 +1,752 @@
+{
+ "pageid": 30939,
+ "ns": 860,
+ "title": "Item:Q2208",
+ "lastrevid": 282144,
+ "modified": "2026-12-15T13:58:12Z",
+ "type": "item",
+ "id": "Q2208",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nathan of Gaza"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "ناثان غزة"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Nathan o Gaza"
+  },
+  "de": {
+   "language": "de",
+   "value": "Nathan von Gaza"
+  },
+  "es": {
+   "language": "es",
+   "value": "Nathan de Gaza"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "ناتان غزه‌ای"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Nathan de Gaza"
+  },
+  "he": {
+   "language": "he",
+   "value": "נתן העזתי"
+  },
+  "it": {
+   "language": "it",
+   "value": "Nathan di Gaza"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ガザのナタン"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Nathan de Gaza"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Natan z Gazy"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Натан из Газы"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Nathan of Gaza"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Gazzeli Natan"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "加沙的拿单"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "加沙的拿单"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "加沙的拿單"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the prophet of Sabbatai, in the Gaiad (chapter 278)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d2cfcfe90e9a60f313ac3b632fcad81e280d703c",
+     "datavalue": {
+      "value": "c33fae13-1ffe-40c9-8d58-3edf68fc22bf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$EEDB99A8-F93D-416A-B36D-C64B5EB6206C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2208$0ED33F41-8036-405A-A11B-853BE850FC85",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e53fa009240677f15f33043909ca813d02f4572a",
+     "datavalue": {
+      "value": "Q609696",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2f34786694ffc75ba014cfa883bb2e8050445501",
+       "datavalue": {
+        "value": "Nathan of Gaza",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2208$F8E5D9C9-C333-4592-A340-7D7BA78C8294",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f0e32d172f89c1a5191effd112bde59895f475c1",
+     "datavalue": {
+      "value": {
+       "time": "+1644-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2208$0ABBDCA8-56FB-4BF5-A22A-969C4FB6F936",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "94bea584e73ed6c7db0ca14e137f37b1a5d3d72c",
+     "datavalue": {
+      "value": {
+       "time": "+1643-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2208$5648AB75-F20E-47D4-B8EE-55CE212E13E7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "75284782223ca318cb699947f9cd104fb0a9e360",
+     "datavalue": {
+      "value": {
+       "time": "+1680-01-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2208$23D0B49A-0835-494F-B04D-E55FEEC40B90",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "1e4d4622878dfe40b92e5a8b9c8934160c718bfb",
+     "datavalue": {
+      "value": "/m/025zv5h",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$0DEF5F7E-F677-4810-BF35-5DFF38A611D5",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "e3a08491a6b9b127d7aa904b2eebecb22290a129",
+     "datavalue": {
+      "value": "2363327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$82AD4899-870A-43AD-9DF7-93A66AC2E276",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "23cae746bed3e2e064f8722b4424b53fde4c24d4",
+     "datavalue": {
+      "value": "nr96001278",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$17692AC6-20A2-4B1B-873B-AB6F0C89D655",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "a920a52edf80c6824399db77ae1d968d09cc466c",
+     "datavalue": {
+      "value": "143292323",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$E8AD58B6-A9A7-486A-8E8F-BD4A430D6F51",
+    "rank": "normal"
+   }
+  ],
+  "P1438": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1438",
+     "hash": "8f78281480bfb3820abb31e63e21f8c3a8135e93",
+     "datavalue": {
+      "value": "12915",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$30F62780-6AC4-43E9-88A5-1291569A9490",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "d059b6742ab91c471dae94dbac771ac71c7e7ebb",
+     "datavalue": {
+      "value": "0000000066936208",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$F4D0FDE6-D8A1-455E-94F9-881D4F1CF5C0",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "93d56d73d460e85a12c9561dcbc24eadf11959c5",
+     "datavalue": {
+      "value": "biography/Nathan-of-Gaza",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$9A25FB3A-91DB-48E7-A8CF-EDFF3BF70C90",
+    "rank": "normal"
+   }
+  ],
+  "P2924": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2924",
+     "hash": "3276c3b3b99d33a440f5f0fd9fffbd61c8a30bed",
+     "datavalue": {
+      "value": "2251131",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$988A0DD0-B579-4E4F-8E44-C3EBE2816945",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "e8a85b2ad433b185838321e4615ee6085b6d9af9",
+     "datavalue": {
+      "value": "263663914",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$9F8A2787-987B-4E2B-AC20-93949897C5A3",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "27dfc5cc81a2e260b7f51ded9004558acfb1160c",
+     "datavalue": {
+      "value": "cnp01279808",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$C617F885-0423-4B3C-A3B0-4C788C6DB023",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "c0eacd1057f8cb212a81b581a953d65a53afac82",
+     "datavalue": {
+      "value": "14503638n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$AD9429BB-0C2C-49F3-BD2D-5E3DEFADCD88",
+    "rank": "normal"
+   }
+  ],
+  "P3762": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3762",
+     "hash": "a38fbdad7e5a34950967f42505dce767a122028e",
+     "datavalue": {
+      "value": "304327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$570A8F22-4FBB-4DEC-8516-BC598711FCBC",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "31904c2a9cc40aaffaa3b66da543749730c3df58",
+     "datavalue": {
+      "value": "1959552",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$D3CC3739-5000-4C90-96BE-8AE91478BCA0",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "72ca18a8177141f84801bc250e2eb622afe78b9d",
+     "datavalue": {
+      "value": "143292323",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$4704AB42-BBF7-4B0F-84C1-A534C6BBD527",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "e8554906e2953c1ff671e3fd975f711d56e29291",
+     "datavalue": {
+      "value": "987007261615705171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$D1058724-BCED-47F4-8FAA-6033FBF29C36",
+    "rank": "normal"
+   }
+  ],
+  "P8759": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8759",
+     "hash": "3bb0d197ad97a0e69b872db524077be44b4a8e3c",
+     "datavalue": {
+      "value": "Natan_z_Gazy",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$2A664F20-20AA-4B57-B727-2268AB43DF1F",
+    "rank": "normal"
+   }
+  ],
+  "P10553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10553",
+     "hash": "71ced2c68cc0f37c58b7dcf22f770fc96f1ca468",
+     "datavalue": {
+      "value": "696808838",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$050FA2FF-6210-4B68-8CF5-D5ED6CF1EB1A",
+    "rank": "normal"
+   }
+  ],
+  "P12597": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12597",
+     "hash": "41d894908708ed7add9cfcaf16d356d1b37f0ed8",
+     "datavalue": {
+      "value": "130680",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$C45EA9C2-35A9-4FF6-A658-235C70C73D95",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "be4f681d651182c1c634dcc67873b328d59cce14",
+     "datavalue": {
+      "value": "E39PCjwhPb3tCgg7pbPcr9f8YP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$6F02DED5-A669-462B-BBC0-0A2E7219331E",
+    "rank": "normal"
+   }
+  ],
+  "P7293": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7293",
+     "hash": "a9159e886697b10d1a7921d2e29835b14fdea517",
+     "datavalue": {
+      "value": "9813196467605606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$FEDF426E-7F99-4156-8757-E234A1416199",
+    "rank": "normal"
+   }
+  ],
+  "P6214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6214",
+     "hash": "2acb629ee3cf99ce567eb46b76e1cd7f2ed0039c",
+     "datavalue": {
+      "value": "jmb-pers-584000",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$932E71B2-6785-478E-A03D-BD385247047E",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "747a0d26074fab23fbcd7a4774be5df6d87fe96c",
+     "datavalue": {
+      "value": "143292323",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$93848A87-F679-4D96-8BE4-F692FA514E26",
+    "rank": "normal"
+   }
+  ],
+  "P13183": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13183",
+     "hash": "4063874c6afdc07f75f66a1dc7f066c4641b805e",
+     "datavalue": {
+      "value": "143292323",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$4AA6664A-0110-4525-8FC6-09BB5FC154C1",
+    "rank": "normal"
+   }
+  ],
+  "P9964": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9964",
+     "hash": "a047f15a6c7afa7b7a8b3659dc3734b21559e9b8",
+     "datavalue": {
+      "value": "143292323",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$5558230F-8B90-4EA8-9850-6EB9F580CAEA",
+    "rank": "normal"
+   }
+  ],
+  "P13311": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13311",
+     "hash": "8664af6f17517f5b37ea73c80274c98856b2f3da",
+     "datavalue": {
+      "value": "Q75858",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$8A9E05C6-EC09-4985-984C-A81DD157F1A8",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "f39bdad35e6697d255a7ab156149991004719a2c",
+     "datavalue": {
+      "value": "person/b2cc07ba-3bf9-471d-ab28-b92c311719ae",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$D21CED9D-E2EA-4746-A32A-2F1B3EA4B164",
+    "rank": "normal"
+   }
+  ],
+  "P14608": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14608",
+     "hash": "562ad6905adc6f2d86e8e8cb048e21c85b2711e9",
+     "datavalue": {
+      "value": "143292323",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$BD7188A2-B8F3-4CDB-8BB7-4E7111F59521",
+    "rank": "normal"
+   }
+  ],
+  "P11493": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11493",
+     "hash": "c378fa713810e5aeef4d92ee6403b36fa0fd4155",
+     "datavalue": {
+      "value": "Q12282",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2208$2D10D605-307F-42E2-B5F7-F7371BAF9B72",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nathan of Gaza",
+   "badges": []
+  }
+ }
+}

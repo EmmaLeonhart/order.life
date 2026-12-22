@@ -1,0 +1,100 @@
+{
+ "pageid": 36416,
+ "ns": 860,
+ "title": "Item:Q4627",
+ "lastrevid": 288543,
+ "modified": "2026-12-15T19:14:01Z",
+ "type": "item",
+ "id": "Q4627",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 127: The Apes"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4627$B6DE13C1-63B3-425F-8A6D-D5D70C7DA6F9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "33e4d2c053fee9b61a1776253e8013eb86a2b3e5",
+     "datavalue": {
+      "value": "127",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4627$D65470ED-851B-4825-9F59-9F2C474B76CA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "56807e7e0420f3a92b2b6ac28a87426e8bfc8238",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4626,
+       "id": "Q4626"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4627$9A87F0CF-6E4C-498E-8FDE-0FCED7A42E77",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7e1e46d008597ab8b4a707a91034021d827097d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4628,
+       "id": "Q4628"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4627$E608F923-2EFA-4852-9292-E16E14E4C926",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

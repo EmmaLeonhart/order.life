@@ -1,0 +1,159 @@
+{
+ "pageid": 38956,
+ "ns": 860,
+ "title": "Item:Q7094",
+ "lastrevid": 292772,
+ "modified": "2026-12-22T15:48:25Z",
+ "type": "item",
+ "id": "Q7094",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chondrictha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7094$AD5A60B7-9EE4-446F-B019-357ECAB4FCA3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2d44691c4739b53421676a8e07498e85c4f22a0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 958,
+       "id": "Q958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7094$507AF611-01AF-438F-B0C5-AE42DE976C19",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "05561916ca682a5fe48f24f4cee6d7090b99a7b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 958,
+       "id": "Q958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7094$86325DB1-AF9B-4C44-967D-10F7CFB05649",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6634dd7fc842eff35e5aaf6827ed95c5be1a8c86",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 922,
+       "id": "Q922"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7094$0C138708-2B13-42AB-B8B6-3605AFCE4A27",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "569dcb6ee6cf0a025a5ae309d53b38bbad2aef66",
+     "datavalue": {
+      "value": "Q25371",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "052867e2703edea1309165c3a3e8ed85de1ede8b",
+       "datavalue": {
+        "value": "Chondrichthyes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7094$A89002DB-42F0-44E0-BDD9-CB9CE9A71A3D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a0ed3f7e1714b0df587dc9364c2a6af04ff890a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 959,
+       "id": "Q959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7094$DF9D8F41-1547-495D-A1C2-F61CDABB7681",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

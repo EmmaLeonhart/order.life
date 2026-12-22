@@ -1,0 +1,687 @@
+{
+ "pageid": 14520,
+ "ns": 860,
+ "title": "Item:Q419",
+ "lastrevid": 292957,
+ "modified": "2026-12-22T16:07:04Z",
+ "type": "item",
+ "id": "Q419",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Acorn"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Hemichus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8174365f304d8719e026cc99adc4b852a2878811",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 408,
+       "id": "Q408"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$61565CB9-D7F9-43A6-ACE7-DD2CE8F42DDD",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "35a2ee031cded4cc19f1ac47451658f020e3e913",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 420,
+       "id": "Q420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$00137124-78E6-498D-BF6A-E3B5E8DFFB02",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "71a007f8dbc23aaf43e9f88249cfdda89561a40b",
+     "datavalue": {
+      "value": "fec8fbd7-4053-4c14-b84c-1fdebf64e15c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q419$68A604FD-8FC1-4406-856C-D93EAB4CD6DA",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "fc27d99c3817994f1e5f44706a7f3344f464558b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 408,
+       "id": "Q408"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$7672B675-B56B-4ACA-9199-9E4CED023E50",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q419$8A9437B4-1AC5-4D55-BA2A-B95197E77032",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0a31061bcae8e4cbbc4bcb2598eb8e96198b4ce4",
+     "datavalue": {
+      "value": "Q589697",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3ba805356b54bd8b7286ebca1cdc14ea932aa1b6",
+       "datavalue": {
+        "value": "Enteropneusta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "6cbb7604971829e63549b82545fd9290103c232a",
+       "datavalue": {
+        "value": "10220",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "c99b2906baefe39064a8eadd6f5c7af543abe811",
+       "datavalue": {
+        "value": "158617",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b68ac37b8c7fd6d1714885aaa109044374f45bc8",
+       "datavalue": {
+        "value": "/m/05x6v7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "003d70834054dd91a752f94b872b81549e5deb28",
+       "datavalue": {
+        "value": "1820",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "315572ed4e78d9969c137e5ae92456ca509d2f0b",
+       "datavalue": {
+        "value": "8859",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "fd6694839c58f7696b0c2adc3c50880e585ec5eb",
+       "datavalue": {
+        "value": "4000091",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "ab437bbd4a81b2b6862f7ce4ede1a221576a107a",
+       "datavalue": {
+        "value": "277",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "2ce4ef4e584aa8645e4c1413645d1bc622732bf8",
+       "datavalue": {
+        "value": "animal/acorn-worm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "77705a69e3cc6bae9e1c6f02a677bf97648881fd",
+       "datavalue": {
+        "value": "152119",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "769ba8278486a828e3294274f4912dbc63aecfc2",
+       "datavalue": {
+        "value": "176940",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "f595c439ffadc02375cfb77d5eda09e5ddb647ad",
+       "datavalue": {
+        "value": "b938a955-7a1c-44c9-bb5b-df6936d574f8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "f3b6f8e4030a54be601664e5ca09c68fe3b798a9",
+       "datavalue": {
+        "value": "Enteropneusta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "bcdedde525b5cbea9bb65a8676f25c77154eec98",
+       "datavalue": {
+        "value": "423286",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "aa2c5eede9bd7b75a7dd08c6466b40c905ff6efe",
+       "datavalue": {
+        "value": "33519",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "ef5ba2387a614a62ca9b5526e65cc654b46d9886",
+       "datavalue": {
+        "value": "1167",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "aba84143901872d77da5a5b24ee3d7e541d470d7",
+       "datavalue": {
+        "value": "sh85044084",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f1abf321e09c53d75989f3d9a9cdc3912b32e3f8",
+       "datavalue": {
+        "value": "2776189928",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "4fe7a24a48c27d02bb28e41770d22d8bc4c9ec2f",
+       "datavalue": {
+        "value": "0179448",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "f0c926209d48442d7b488d8082202ae030f9a65f",
+       "datavalue": {
+        "value": "2070734",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "d6eb8334696f7b08f0d39d85c94c5bcb108d004e",
+       "datavalue": {
+        "value": "89",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "1599747612f035806565d3269be5f3418ad5b374",
+       "datavalue": {
+        "value": "445",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "e4539b8d04297a7ce5ba3b94461557afdf2d20e5",
+       "datavalue": {
+        "value": "Enteropneusta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "36582c27da2e74c9a304545993acc06d7780a864",
+       "datavalue": {
+        "value": "krageormer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "e89da5f20a1eb51cd74792d7564a987ad8bfef96",
+       "datavalue": {
+        "value": "987007550673505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "eb92404abe30076808346df5ae4ebe218108ab54",
+       "datavalue": {
+        "value": "8ZXV2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "0648c0d22e8e66506ef6a31e97ec109d027f3d52",
+       "datavalue": {
+        "value": "C0999750",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "76902fcf85914185d432a3523c0b61f9f3c84530",
+       "datavalue": {
+        "value": "enteropneust",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "97624b7d2e7a94dbc189e7f3af24c42bdf6ee7b4",
+       "datavalue": {
+        "value": "570381",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "bcf51dfb360cb61e7d4bf5e1d06cdf1f5b845371",
+       "datavalue": {
+        "value": "concept/23c63afb-1188-4347-8eca-082f227ff1f6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "8aa12292df7a1eb7204706595540e96f64b8c4cb",
+       "datavalue": {
+        "value": "NHMSYS0021054461",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P830",
+     "P1939",
+     "P846",
+     "P1417",
+     "P3151",
+     "P3405",
+     "P2752",
+     "P4024",
+     "P4728",
+     "P842",
+     "P5055",
+     "P244",
+     "P6366",
+     "P1296",
+     "P2924",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P4342",
+     "P8189",
+     "P10585",
+     "P2892",
+     "P12385",
+     "P9157",
+     "P13591",
+     "P3240"
+    ],
+    "id": "Q419$AB3C4CC5-D7B6-447F-9793-04DE0682AE27",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d6533642cd9473365b126aff71c1a7ce5a6fe61c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 420,
+       "id": "Q420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$6EA98B85-6671-46FB-9F9A-6882BC46CC7B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8c67d05e8c6537ff58400ea2015dc7712543756b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6765,
+       "id": "Q6765"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$1C0AA47C-A001-4594-85A9-1B2EC39D976A",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "800044dea19395dadcbe1514bd5db7e4b0d05ac8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2941,
+       "id": "Q2941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$134497DA-3076-4438-87C2-C7E808A702EB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "340120292de42f9b63526dc82b6888d131a95998",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6845,
+       "id": "Q6845"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q419$49FAD86E-5F9D-44B7-8D63-84BEEBDEA332",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Acorn",
+   "badges": []
+  }
+ }
+}

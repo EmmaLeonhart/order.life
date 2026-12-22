@@ -1,0 +1,117 @@
+{
+ "pageid": 39050,
+ "ns": 860,
+ "title": "Item:Q7188",
+ "lastrevid": 292866,
+ "modified": "2026-12-22T15:57:56Z",
+ "type": "item",
+ "id": "Q7188",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Plia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7188$42BAF1C9-FC0C-4509-BC8B-04FF3D006628",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e35a0d3807a227dc77bef5f2a0a8bf899670cf24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1131,
+       "id": "Q1131"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7188$06BC2612-176B-44E3-9DA3-939EA3E695D6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c6db7c0dfb761bc103a31a91c8be6352f802ced8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1131,
+       "id": "Q1131"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7188$E9CCF308-8E59-47C0-AB6B-DA400B116CA6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0eed776c9fcbd62e07d5a591a5f92d5c2165de9a",
+     "datavalue": {
+      "value": "Q930029",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "96e332111db2d33f9f3c6860ea68bbccab34adba",
+       "datavalue": {
+        "value": "Pliosauridae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7188$72474B0F-68D9-47F2-A67B-6744CF977197",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

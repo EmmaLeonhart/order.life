@@ -1,0 +1,100 @@
+{
+ "pageid": 36304,
+ "ns": 860,
+ "title": "Item:Q4515",
+ "lastrevid": 288431,
+ "modified": "2026-12-15T19:05:36Z",
+ "type": "item",
+ "id": "Q4515",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 15: Usagi Luna's Promise"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4515$B0EA122F-4444-4F53-9511-268EC30DE62E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "1c30b5edfe37c20fba82e77d50973f05e0b11f6f",
+     "datavalue": {
+      "value": "15",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4515$10E868C4-4171-4F96-B3EB-1596CCA997C1",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "ed49c9be82ca6dcd0dc41edda38046132417c603",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4514,
+       "id": "Q4514"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4515$F25C326D-1829-4C52-9490-AB105AD7A1FF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "4ce9652e5501c088101ad215c359e6e8339541f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4516,
+       "id": "Q4516"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4515$CE719029-1FBF-45AE-96BF-7A25387312BD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

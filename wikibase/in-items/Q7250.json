@@ -1,0 +1,117 @@
+{
+ "pageid": 39112,
+ "ns": 860,
+ "title": "Item:Q7250",
+ "lastrevid": 292928,
+ "modified": "2026-12-22T16:04:09Z",
+ "type": "item",
+ "id": "Q7250",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ceba"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7250$01848FB6-75F3-4267-94F1-0825D6D4E9C1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c7d0960e5cb829ee6c408717ca611aa50b0328ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1198,
+       "id": "Q1198"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7250$867AEF2C-5A1E-415C-9CCB-2314B7C9ACF7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a4ba8fbba71577ee722486a363fd76f2c381a3b7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1198,
+       "id": "Q1198"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7250$0DFD5E5D-AC88-4E6D-A308-DE8D8734E014",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "20e5be7cb945e3ffa5ad6a8501f3d2d3b8a0a909",
+     "datavalue": {
+      "value": "Q326260",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b8a996d21925e19ec29491dd859ab91ac7b5dcd1",
+       "datavalue": {
+        "value": "Cebinae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7250$7A8E4BDA-5DF1-4A40-AAEB-B623F0A50581",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

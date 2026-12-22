@@ -1,0 +1,233 @@
+{
+ "pageid": 31000,
+ "ns": 860,
+ "title": "Item:Q2269",
+ "lastrevid": 289896,
+ "modified": "2026-12-20T10:33:53Z",
+ "type": "item",
+ "id": "Q2269",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Perkwunos"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Perkwunos"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Perkwunos"
+  },
+  "hr": {
+   "language": "hr",
+   "value": "Perkwunos"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ペクノス"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "페르쿠노스"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Perkwunos"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Perkwunos"
+  },
+  "tl": {
+   "language": "tl",
+   "value": "Perkwunos"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Перквун"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "佩爾桍納斯"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the thunder of the oak, in the Gaiad (chapter 291)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "92c5fbcd251c4327a463a3553cdf70178afd27d6",
+     "datavalue": {
+      "value": "a9fa7f59-211d-4032-b79c-6a93051fce8b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2269$69A8D32A-E78D-470C-B5F0-2B2B7A19AFA2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2269$24B0C90E-20A8-4986-903B-3DF9102841AE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "538434de2e6ed81c10c5b5519d8df8fa2c46d495",
+     "datavalue": {
+      "value": "Q862437",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "006f34c4d620f6438f1dfbb375acf971b529a1a1",
+       "datavalue": {
+        "value": "Perkwunos",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2269$0278882F-8635-4DF5-9CB0-64EF7561FCAF",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "cb06ad5a3fcb825cf7bc2e416f44ee7849a6dd7d",
+     "datavalue": {
+      "value": "/m/0b27nh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2269$D72E5317-7602-440D-ACFC-0B2D70B7719A",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "6477f4491a4fe93fb25603a46adcdd988fffaf55",
+     "datavalue": {
+      "value": "B6EF-2B72-424F-6F0F-4B29",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2269$6EAAC9CE-0D99-48F8-9DA3-D4B967331B30",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7f122207fd39b19a50071152bf70966f4d827680",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2268,
+       "id": "Q2268"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2269$9D1CB00D-483E-4ED9-8FF8-74C14009B56E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Perkwunos",
+   "badges": []
+  }
+ }
+}

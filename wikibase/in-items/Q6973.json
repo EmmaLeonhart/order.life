@@ -1,0 +1,138 @@
+{
+ "pageid": 38835,
+ "ns": 860,
+ "title": "Item:Q6973",
+ "lastrevid": 292651,
+ "modified": "2026-12-22T15:36:22Z",
+ "type": "item",
+ "id": "Q6973",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Clitellos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6973$895C7EAC-0EEA-4F77-B14D-FBA7A942F2CD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2c020c007e26dd8f4104e4d20e09c5e770015c39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 737,
+       "id": "Q737"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6973$FF3F838B-E697-4214-ABD8-10A590565FE3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1bd44046448ab3f42a7ffb8cb19c40a11e60d000",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 737,
+       "id": "Q737"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6973$10FD816F-9BBB-4C87-AEBE-374D2944CC7E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "731ab782620c21e5c4111c57d8cfee778be07861",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 762,
+       "id": "Q762"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6973$B3E96C05-993C-496F-B72A-13740CC07E7D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3ae5e94bd0caf1d5998851dfca617ec75e5e274f",
+     "datavalue": {
+      "value": "Q839350",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "295bbed7bdd42f2175d7f958fc173d3ef2b560c0",
+       "datavalue": {
+        "value": "Clitellata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6973$4B34BFC2-8697-4E7D-B1AC-1BA226B8C56F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

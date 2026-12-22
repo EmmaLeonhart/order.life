@@ -1,0 +1,100 @@
+{
+ "pageid": 36565,
+ "ns": 860,
+ "title": "Item:Q4776",
+ "lastrevid": 288692,
+ "modified": "2026-12-15T19:24:58Z",
+ "type": "item",
+ "id": "Q4776",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 276: The Confluence of the Two Seas"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4776$ABC593E2-92F8-41CE-93CE-1FDB00FFD726",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "30e2dcd2b1edc6a422df272befd5592b8c9bf5e7",
+     "datavalue": {
+      "value": "276",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4776$E8A1C899-8C6F-49DD-87E1-D6E26289EF5B",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "603cacc4975ef6a60a57724df08110c3862c0e93",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4775,
+       "id": "Q4775"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4776$77EAB6F4-8AAD-4D55-B151-D0B12F500CB2",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "28441719c434a76dff23800251d39e391d131178",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4777,
+       "id": "Q4777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4776$A4CFB379-9FF9-449A-8EAF-F83AA291EF42",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

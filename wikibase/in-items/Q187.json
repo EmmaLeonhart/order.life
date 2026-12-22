@@ -1,0 +1,368 @@
+{
+ "pageid": 14288,
+ "ns": 860,
+ "title": "Item:Q187",
+ "lastrevid": 293404,
+ "modified": "2026-12-22T16:51:40Z",
+ "type": "item",
+ "id": "Q187",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Haptistus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Hacroses, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ccf72e092ae5c3dc47e3879dccabc176b36b7126",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 181,
+       "id": "Q181"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$E8F5AB03-CEA5-4E13-A116-7DFBAB31A47A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5d455ad541fbde0e6dea8fe2dfa45296fd82066d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 186,
+       "id": "Q186"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$87E8F97A-16DE-47BB-8929-C532A75EE697",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c5e110be600dd09317e8774ad64b87bd40b394fe",
+     "datavalue": {
+      "value": "2f32aafa-6b25-408f-af43-ec64c4007447",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q187$01425E17-5817-443C-9177-1E8314FB48E1",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e56b0ef417836ea508f9ca2bac9a02907dbca5a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2879,
+       "id": "Q2879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$11B9D96C-5EFC-463D-BC68-992677A740BF",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "304c0143ee1c8cf8a7474d8e3f725aaac16f190c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 181,
+       "id": "Q181"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$A09E6364-A42F-41F2-8E85-BC3BE59A4887",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q187$F9B1E752-B2DC-4DCB-94B8-791EC3B9076B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5c9bdc44126be7b81ce8827f13a556e815e4c6c6",
+     "datavalue": {
+      "value": "Q21588562",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d45a30f31831cdaf0124db29a1055a9861565fbb",
+       "datavalue": {
+        "value": "Haptista",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "e0bf6bb81256725607e0077be24ab377a7c712b8",
+       "datavalue": {
+        "value": "/g/11bx1z4x8w",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "2171899adf01590a88198ae9037ad2ef4c7130ca",
+       "datavalue": {
+        "value": "369189",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2671",
+     "P850"
+    ],
+    "id": "Q187$671AD174-74E4-44A7-947A-FC5FD80CF528",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0ef804592eed64c0533263da58aca856fba21604",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 186,
+       "id": "Q186"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$CC278B99-2B70-46F7-A34C-AA0BDEA19A90",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "65b285d8dfd1c281ad91c594f2952d541dc56a04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6710,
+       "id": "Q6710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$B1A21934-F5DA-4357-A206-49CC55F54A44",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d9eafcf7dd6fe8ffe51bf90ba7d450f5bce4d3da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 650,
+       "id": "Q650"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$B900968F-ACF1-4DFB-81FE-E86BF3F12816",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b9a00d30ff37b20451f9ad3229c2fbb50a925d7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6936,
+       "id": "Q6936"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q187$77A48848-DC90-408A-A51A-96095838AF17",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Haptistus",
+   "badges": []
+  }
+ }
+}

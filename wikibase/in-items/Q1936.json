@@ -1,0 +1,150 @@
+{
+ "pageid": 30667,
+ "ns": 860,
+ "title": "Item:Q1936",
+ "lastrevid": 282739,
+ "modified": "2026-12-15T14:44:06Z",
+ "type": "item",
+ "id": "Q1936",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cosimo"
+  },
+  "el": {
+   "language": "el",
+   "value": "Ζώσιμος της Νεαπόλεως"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Zosimo"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Zosimo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the banker who struck the first match, in the Gaiad (chapter 215)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2811be5f7e0f29bc669dce74de80ceead273aa5b",
+     "datavalue": {
+      "value": "b72fc8dd-9cef-4696-956f-2315ba622e60",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1936$EEFA027E-B39A-459E-BC40-98D45DE5B686",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1936$58040D12-9256-4A03-A0D0-85D4ABC65474",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f5d5733265010fdf274c9c9c4e3c68323fd3c421",
+     "datavalue": {
+      "value": "Q110271894",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "43b2d810cf6059e2419c593e56fb45f09fc3a7ef",
+       "datavalue": {
+        "value": "Cosimo",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1936$D65630E5-D6F9-471C-B020-1666954B0B54",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cosimo",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,1058 @@
+{
+ "pageid": 29907,
+ "ns": 860,
+ "title": "Item:Q1176",
+ "lastrevid": 294502,
+ "modified": "2026-12-22T18:42:19Z",
+ "type": "item",
+ "id": "Q1176",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Canidos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Carnos, the dog, in the Gaiad (chapter 120)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ce5161dd60bbd683fb6ae6f92d2776f7c8a5fcab",
+     "datavalue": {
+      "value": "1c6b4360-b148-4055-9c53-9047c53f983e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1176$10D41EA8-65A0-4FFF-B86C-376B9FDE0532",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1176$9476C377-7609-4CF4-BAD0-3900E4545E93",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "48fb7468330e8fd210a8bbc18845d21f5e409812",
+     "datavalue": {
+      "value": "Q25324",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3561db24b0f03b77cf58f0ff5ec14e04cfe2880c",
+       "datavalue": {
+        "value": "Canidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "5d04940f2c153940964b741d5dd412ca626bf111",
+       "datavalue": {
+        "value": "289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "71619a3a9aa68db7af5daa538466bc7103a7f683",
+       "datavalue": {
+        "value": "180594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "400642cfa4379aa32b19a497032376f8c8948de9",
+       "datavalue": {
+        "value": "9608",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "cb347b6eda8f3a4f3698aacf9d18642738b77ef8",
+       "datavalue": {
+        "value": "00564183",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1184813f692efc8b26c2a4294b8d67f5e1f2ad11",
+       "datavalue": {
+        "value": "/m/01z5f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "a1bc5944e7e4e7594af4d67204b5b12b9b87091f",
+       "datavalue": {
+        "value": "14000691",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "575bd9f2a87a0d4ff7f0d4c4121e813107c97864",
+       "datavalue": {
+        "value": "404128",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "5c2c3bfb1acd9be8e328db0df806cbebf6895941",
+       "datavalue": {
+        "value": "41189",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4cd84445464c2743a2c47ec22e9997d4075f0380",
+       "datavalue": {
+        "value": "7676",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "0bcbe54b5e8eb2650f1cb3c308acc6279a7f98c5",
+       "datavalue": {
+        "value": "12634",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "c254aa06b272332d9f6d246bbfc667623644d1eb",
+       "datavalue": {
+        "value": "2002154",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c71b43b46806c7080c7a6c12234ce24c609d8498",
+       "datavalue": {
+        "value": "9701",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "c90d216906c4b5546798c22f80d7edfbaf426b52",
+       "datavalue": {
+        "value": "300265713",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "703b1349548ac7335c18d1ebcf1377c64207885e",
+       "datavalue": {
+        "value": "5a15f60d-bee5-4b92-a1b9-c6eaf1dd84f0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "7a2922fdbdd36acb85706980ad25defd9d50f859",
+       "datavalue": {
+        "value": "animal/canine",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "63a48ab88ff610f8ca9b70b784e1865421a5edad",
+       "datavalue": {
+        "value": "1CANIF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "3af36df27011221e973d69175327d9e1a8e21129",
+       "datavalue": {
+        "value": "139002",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "0fc5128954fa1a7e54378f2668b7c67cfd54f373",
+       "datavalue": {
+        "value": "NHMSYS0000376166",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "3deeab001be35fb41a9977cd7fe1e95054767c00",
+       "datavalue": {
+        "value": "4398917-2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "b8eb8ba25df7a6d6f8069f627e40a12cfb99bf2e",
+       "datavalue": {
+        "value": "119403115",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "76077844ca5f5cb3117dba5a6d976b22ea25ddab",
+       "datavalue": {
+        "value": "Canidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "960780171708b74be9f3e2c3a431a3994cd6ae8f",
+       "datavalue": {
+        "value": "pcrtPN66ARBqe9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "00e3dedeb096c9085720bbc88c8cfbb77c90481b",
+       "datavalue": {
+        "value": "D046028",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "d773c2823f141a5259c738c64e9b42743f00768c",
+       "datavalue": {
+        "value": "1927637",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "c052009a7352bc99ab5af398a29adfbf398b1428",
+       "datavalue": {
+        "value": "b820d16b-bb0f-4b70-b858-7f6271e59943",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b6ad15187bce7feddd79c595a37ae22d2c5b0636",
+       "datavalue": {
+        "value": "104585",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "efec3d8f8a13a7ca01b805b04d10075fc41c04d5",
+       "datavalue": {
+        "value": "42043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "3f50f6bc14139c8f12453a039daed0a6740f2a02",
+       "datavalue": {
+        "value": "hundefamilien",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "b25a948bb71bb3074d786dac28de26197c6932c3",
+       "datavalue": {
+        "value": "2229",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "33000533106a2b74b975f711f09806310dd0aeb5",
+       "datavalue": {
+        "value": "Hunde",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6870": [
+      {
+       "snaktype": "value",
+       "property": "P6870",
+       "hash": "165c5165c1f5b2b6834aab10673077a846b8c079",
+       "datavalue": {
+        "value": "2120",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5198": [
+      {
+       "snaktype": "value",
+       "property": "P5198",
+       "hash": "d00942b48d69be9acc3bded3b164daa570f950b5",
+       "datavalue": {
+        "value": "294903321",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "1537d31ac76d9f792248ff9f5b5a77df09c62b67",
+       "datavalue": {
+        "value": "57336",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "43afe97a65e59bf47b20c3ac5be91984f97eb851",
+       "datavalue": {
+        "value": "481",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "6c67a7630f8cb4d0d7b940b772b804ed28962614",
+       "datavalue": {
+        "value": "Canids-dog-family",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "51e6af367b9e3f1cb85836f8332fb7e7f1954aac",
+       "datavalue": {
+        "value": "Canidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "e64f346cb37217fbdb7648c65966a62f65414629",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.750.250.216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "4fe7a73d14ca77b436c613ba92a9655beb22ae00",
+       "datavalue": {
+        "value": "CanineAnimal",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8519": [
+      {
+       "snaktype": "value",
+       "property": "P8519",
+       "hash": "647e90ecdec08af32cf22a6fc81749de9838bc28",
+       "datavalue": {
+        "value": "63503",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "3a0278951241918cf7a2cf7c997e0e7f92b19f5f",
+       "datavalue": {
+        "value": "1407",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2a4b4599315c4ea34da847c55b038d5ea10bb7b6",
+       "datavalue": {
+        "value": "48023",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9272": [
+      {
+       "snaktype": "value",
+       "property": "P9272",
+       "hash": "2603435946a1599fe907c8c5934def5c780c2bfb",
+       "datavalue": {
+        "value": "38457",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "19b952417dfc694eb9fff691aab3186c3032e8cc",
+       "datavalue": {
+        "value": "3964098",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "1e08dd6256ee0a213cd10fea8e4ece392e958bfc",
+       "datavalue": {
+        "value": "Canidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "f40f5f969d1217e1d263c9300b1115141e9cdb56",
+       "datavalue": {
+        "value": "hundefamilien",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "a34bf6f015b46cbf85f46bc426872c38e930b2b2",
+       "datavalue": {
+        "value": "180446",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "98df4eac77efcc57a52d7e24b75d686b9998b3a6",
+       "datavalue": {
+        "value": "animals:Canidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "3ef7458b7521473d8e5a8487d8792ae4e89e5e62",
+       "datavalue": {
+        "value": "ph124775",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "34f959c7691cf5e7a58b6517f57e89244ecb8514",
+       "datavalue": {
+        "value": "C3K84",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "5c5cf74ffbc67f7536e34db85babc1360ef3cb74",
+       "datavalue": {
+        "value": "taxon/5C42C29E-65C5-4772-988E-7B81B5251832",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10690": [
+      {
+       "snaktype": "value",
+       "property": "P10690",
+       "hash": "554a1ace4e058b333df0c93653babc928f68fa07",
+       "datavalue": {
+        "value": "1134",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P950": [
+      {
+       "snaktype": "value",
+       "property": "P950",
+       "hash": "6f45c01046fd79c240d569bea62a0804eddd9200",
+       "datavalue": {
+        "value": "XX542056",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12218": [
+      {
+       "snaktype": "value",
+       "property": "P12218",
+       "hash": "c420b5462ead70379d02af42972a71fb2542c516",
+       "datavalue": {
+        "value": "t0005522",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "56217b5d5ba4359c57c5719703607c76d6e75f34",
+       "datavalue": {
+        "value": "Hondachtigen",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "c3975d2f8885a463bb546873dd187d63c07ab14f",
+       "datavalue": {
+        "value": "770319",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "bfe15fcb5fdb5681c96f5d51fde3be8ff9005dfb",
+       "datavalue": {
+        "value": "2339",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "e7eab200bc3044c9f5d62653d271adbc4247a30c",
+       "datavalue": {
+        "value": "fr:Canidé",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "4b0519262644b6a04e6de82c157a917fbb453625",
+       "datavalue": {
+        "value": "41189",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "726e72016c6c35b3fc0062ec57ee0ea7bc4ab643",
+       "datavalue": {
+        "value": "concept/3266f6d4-8b15-43cb-b5d7-650d86ed0b57",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11924": [
+      {
+       "snaktype": "value",
+       "property": "P11924",
+       "hash": "c376a0d9379611c8dfb6782840e3395cd5a01cf0",
+       "datavalue": {
+        "value": "canine",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "3461b5c56ae00b891353e2a0def74d7da311071f",
+       "datavalue": {
+        "value": "636.7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "099959813dcc51b44adab7db9c19d194d6878a61",
+       "datavalue": {
+        "value": "599.77",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "7d52f882fb5adc6beb705d64e00dcfd664e6aee1",
+       "datavalue": {
+        "value": "pwy6pq93",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "d5e47e541d401e2411129e308a3ccd479fa3c7c8",
+       "datavalue": {
+        "value": "0281376-psoviti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "90e5414300489453b72abf344a57b33a326859b7",
+       "datavalue": {
+        "value": "3Xds5e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "839f5a2f3b0c67845fc9d550c5f053e509230c5b",
+       "datavalue": {
+        "value": "Q319873",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "c1617dc16b5c66d0b670f0afa9c395d4abb56876",
+       "datavalue": {
+        "value": "i46355",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "113692632b11ebcca003f26bd3c8f9798b5a1c03",
+       "datavalue": {
+        "value": "02085690-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P815",
+     "P685",
+     "P349",
+     "P646",
+     "P959",
+     "P850",
+     "P842",
+     "P830",
+     "P1895",
+     "P1939",
+     "P846",
+     "P1014",
+     "P2752",
+     "P1417",
+     "P3031",
+     "P3405",
+     "P3240",
+     "P227",
+     "P268",
+     "P4024",
+     "P4212",
+     "P486",
+     "P2924",
+     "P4807",
+     "P5055",
+     "P3151",
+     "P4342",
+     "P2347",
+     "P6573",
+     "P6870",
+     "P5198",
+     "P7202",
+     "P1245",
+     "P3417",
+     "P672",
+     "P8408",
+     "P8519",
+     "P3606",
+     "P8707",
+     "P9272",
+     "P7305",
+     "P6039",
+     "P8313",
+     "P10565",
+     "P6262",
+     "P691",
+     "P10585",
+     "P9495",
+     "P10690",
+     "P950",
+     "P12218",
+     "P12086",
+     "P9157",
+     "P12596",
+     "P12800",
+     "P10907",
+     "P13591",
+     "P11924",
+     "P1036",
+     "P13204",
+     "P9322",
+     "P14541",
+     "P11493",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q1176$0E70FE86-6F40-4DED-AE55-E7A7A2F362D6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3ee916b1fa1e765a5cf2a72f5793587bd3a09e39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7230,
+       "id": "Q7230"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1176$17F82A53-AAC9-4669-B554-F308E09A3A14",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7f48f225c26f5a03083061421e0319b6b4866097",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7230,
+       "id": "Q7230"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1176$588DCDB1-39D8-40EB-B0CD-6CED70851516",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Canidos",
+   "badges": []
+  }
+ }
+}

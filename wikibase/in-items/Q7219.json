@@ -1,0 +1,117 @@
+{
+ "pageid": 39081,
+ "ns": 860,
+ "title": "Item:Q7219",
+ "lastrevid": 292897,
+ "modified": "2026-12-22T16:01:03Z",
+ "type": "item",
+ "id": "Q7219",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Didelpha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7219$B40A9149-F840-420C-9427-AA0568703AA5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7e4e6d4fa9bda47bbc8ee77d0b9370a1246a06c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1163,
+       "id": "Q1163"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7219$BA3B41A8-0573-4B60-AF5E-8E05A1B123B2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d302a274ad8746de897a2b7ad4af35f15d998f5b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1163,
+       "id": "Q1163"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7219$1AB59A57-90F5-4472-99DE-A257558431AF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e2bfb86ba538f5528bde1926089507daa3bfa976",
+     "datavalue": {
+      "value": "Q6584653",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "50cad50d60dd09b157036a0f9739a8e1bfd0579a",
+       "datavalue": {
+        "value": "Didelphimorphia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7219$AAEC41F2-D873-4D44-97D7-854C20CAD88C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

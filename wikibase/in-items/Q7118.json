@@ -1,0 +1,117 @@
+{
+ "pageid": 38980,
+ "ns": 860,
+ "title": "Item:Q7118",
+ "lastrevid": 292796,
+ "modified": "2026-12-22T15:50:52Z",
+ "type": "item",
+ "id": "Q7118",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7118$1B730F11-0690-48A6-B69E-099BE66655D4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6bc511e51e55fa55be61a1c1a7a239ca6e8b5989",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1046,
+       "id": "Q1046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7118$E8C6E416-AD53-43A6-9219-7DF32FC82BC4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6dcd319ddd013299ff93b7fbd5adb39123764fa4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1046,
+       "id": "Q1046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7118$966202B4-45F3-4A3C-BE5E-340CB98927D5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "71dc9cbd7ee892110ff66d26930ce83fe203a166",
+     "datavalue": {
+      "value": "Q1339464",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "aaa63c32dca40846be36668f4269321377735d8a",
+       "datavalue": {
+        "value": "Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7118$A7EF3BAA-75CB-4762-8E28-3024C1E59C32",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

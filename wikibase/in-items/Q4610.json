@@ -1,0 +1,100 @@
+{
+ "pageid": 36399,
+ "ns": 860,
+ "title": "Item:Q4610",
+ "lastrevid": 288526,
+ "modified": "2026-12-15T19:12:44Z",
+ "type": "item",
+ "id": "Q4610",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 110: The Last Mesozoic Day"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4610$EB4CE399-4108-42C7-B58E-41E30540F633",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e93beb5e074588e02afb80b9291e92a417b3a153",
+     "datavalue": {
+      "value": "110",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4610$43F12432-6F71-47A2-8C7A-3A2F1DF8BC65",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a3f12ad6d41c784a2b999d8c026a2cef4183d7cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4609,
+       "id": "Q4609"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4610$9AFD617E-61EC-40AB-9D9B-FAEA8C79743F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "ccc43cb0f8f32657c71d5048ce3e2b0b4029959e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4611,
+       "id": "Q4611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4610$C8BB214E-F3F5-4C81-9087-65E983BEDBC0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

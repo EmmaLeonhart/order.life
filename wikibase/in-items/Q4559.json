@@ -1,0 +1,100 @@
+{
+ "pageid": 36348,
+ "ns": 860,
+ "title": "Item:Q4559",
+ "lastrevid": 288475,
+ "modified": "2026-12-15T19:08:56Z",
+ "type": "item",
+ "id": "Q4559",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 59: The Great Catastrophe"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4559$898E02F7-8A9C-4A96-9FFE-2D3CA15FAF25",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "9676d206a31cf3a758a2202f4ecbeb1d562c94c3",
+     "datavalue": {
+      "value": "59",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4559$364AD3F6-DEFE-4931-9900-9968123B0803",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "192686fe36ef0d57ac3672249664049174e4a90a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4558,
+       "id": "Q4558"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4559$946E9BEA-3C25-45AF-97D4-A085DAF78534",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "21513d6442e7af81f43db74b1efabb971e727e11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4560,
+       "id": "Q4560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4559$C9A9A979-6CED-4E05-B9BA-396D37E9F08B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36604,
+ "ns": 860,
+ "title": "Item:Q4815",
+ "lastrevid": 288731,
+ "modified": "2026-12-15T19:27:49Z",
+ "type": "item",
+ "id": "Q4815",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 315: A Hand and a Name"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4815$DCB76861-D9B5-405A-86E7-1701B4F1ED79",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ff73a224c9e77ff49e7cd08f1dd187d35ed730a8",
+     "datavalue": {
+      "value": "315",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4815$5C3919FB-7C19-4D79-80FB-2F2CB349CA8A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c03d44624d49ef29b2b355ac22115f43c7071620",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4814,
+       "id": "Q4814"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4815$B01F7AA9-2842-4B24-A8F4-E4D5CD6E7810",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "eca4b65be0f9f2bd57aff92dd4f4ede23d9bed4f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4816,
+       "id": "Q4816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4815$5187B2AD-DF0A-45D4-B7A6-F85B275B2411",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

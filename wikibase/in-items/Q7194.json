@@ -1,0 +1,117 @@
+{
+ "pageid": 39056,
+ "ns": 860,
+ "title": "Item:Q7194",
+ "lastrevid": 292872,
+ "modified": "2026-12-22T15:58:36Z",
+ "type": "item",
+ "id": "Q7194",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Archaeina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7194$CF4B78E9-64C9-4FBB-940A-3BF63897FF5E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "214b0ad9a875220e510d93f9297c58c812542d6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1137,
+       "id": "Q1137"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7194$E1C413E7-C69C-4EFF-B21F-86D2633196F2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d839a7ad341009866a8f69299eb2ebdd24493e38",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1137,
+       "id": "Q1137"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7194$45A19BE3-A8BB-40A1-A243-05C298E8ECE3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6326dbb72f5c3991b2fc2f87fd10b9c866817a50",
+     "datavalue": {
+      "value": "Q100196",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9e4721c4ed23a46fa9bf1c7b968278fa77ac8847",
+       "datavalue": {
+        "value": "Archaeopteryx",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7194$6E13C961-5C35-4112-8E17-9DDB6074BE0A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

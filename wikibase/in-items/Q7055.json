@@ -1,0 +1,138 @@
+{
+ "pageid": 38917,
+ "ns": 860,
+ "title": "Item:Q7055",
+ "lastrevid": 292733,
+ "modified": "2026-12-22T15:44:25Z",
+ "type": "item",
+ "id": "Q7055",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anthocera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7055$702382CF-3495-44CF-BBB4-7D7E6DC66B1D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "80800c768ed56a405c52337ce1def72fe812f24b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 867,
+       "id": "Q867"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7055$8AF389F2-C8EA-4E47-B5F2-68019838E6C1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8720f52f523f9c64fe939f8e81d009e4aa2e609b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 867,
+       "id": "Q867"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7055$017C6FC8-6F2E-40EE-B50F-87A47BAC1577",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "825eba26c630f6db3ec914a9c027af297c722daf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 865,
+       "id": "Q865"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7055$BE7AD03C-CDE4-4874-9643-1E6B3FA67F4C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1a8647147dd13e4f871c9616e73c35311c1915b0",
+     "datavalue": {
+      "value": "Q191156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e4d11cdb314e48ab91f2d3b33b3a412205fc12c1",
+       "datavalue": {
+        "value": "Anthocerotophyta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7055$5C0206FC-63B5-47B3-8035-EC78BB680927",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

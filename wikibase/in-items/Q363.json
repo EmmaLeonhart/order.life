@@ -1,0 +1,407 @@
+{
+ "pageid": 14464,
+ "ns": 860,
+ "title": "Item:Q363",
+ "lastrevid": 290998,
+ "modified": "2026-12-22T06:07:23Z",
+ "type": "item",
+ "id": "Q363",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dinomischus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Daihua, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3e2fd77e83fe39fe7778ed718817dcd0dd5a0bb6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 371,
+       "id": "Q371"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$4F14E822-89E1-4906-8DE6-A0CF52D7C986",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "772aefb63ca1f77a0e89faf0d379392bc4cb1cd1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6757,
+       "id": "Q6757"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$AA322E26-44D7-45C1-9CE2-98451E77782D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4168b5aefee91d9463b985f48eff2a7446dba7f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 354,
+       "id": "Q354"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$55DA5915-5826-4F9B-982D-0A70DEA47C90",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "952e2d245f2b77bd4c8daf786274a99d9eb47f8d",
+     "datavalue": {
+      "value": "faa42488-287e-4885-b429-65461587ca4b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q363$5DC5FD1D-3031-4395-A762-F9C1C11BAD86",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ffe340e5f90fa9c3f69ad97ee1357e092d012f4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 354,
+       "id": "Q354"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$A74B980D-57EE-46A6-A320-BBEBFDA2C4B8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q363$40E0C4E9-B34A-44CB-89C5-393B28C42E01",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d8ea2071bbd75f31fa7ea46639c77c7de0b25657",
+     "datavalue": {
+      "value": "Q2315261",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8302dec4a3eb765703f4197df3f7e3e338d05058",
+       "datavalue": {
+        "value": "Dinomischus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "15d5746ef5f9475fdf45650cccdfa3f002b09aee",
+       "datavalue": {
+        "value": "/m/02pv3rw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "bd403e872031045ddecca0a0a5de4da4f0b9fa84",
+       "datavalue": {
+        "value": "4863602",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a88850335d940c26a0ca8e13d6b511aa6c876575",
+       "datavalue": {
+        "value": "7506",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "bd6419508bc101171c9cb12938c6c1ef675594f2",
+       "datavalue": {
+        "value": "1107335",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c2fbbeb5b6b04fba0a8f1a7de943c214abf817b7",
+       "datavalue": {
+        "value": "2781250442",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "3797afac9762acd1ca4a14ba50d30f8ae9c30943",
+       "datavalue": {
+        "value": "Dinomischus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "883889d29f3ba7dc568f80c2917ab677a4b86be0",
+       "datavalue": {
+        "value": "4720890",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P5055",
+     "P6366",
+     "P4342",
+     "P9157"
+    ],
+    "id": "Q363$69C5DBB5-7508-4F2A-9909-A298B0EA5EA9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "be4eb7edb6eeac2274af733bd9ebe5e548b1fbf7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6753,
+       "id": "Q6753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$659E06A1-BBA7-4EB8-A6C7-61B95B3F61E4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "15643bfb4e23e0cb6a1e500c4c7f2e32961f1916",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6753,
+       "id": "Q6753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$00A5CEBD-93B0-4E2D-AB33-F503697F8678",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fd929d39431c65cea3e00a0a42ccc3b70a37377a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6751,
+       "id": "Q6751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$6E278A56-93BE-455D-B9ED-3404FD5A159D",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "ac03bb0ec0c177be67f2326be6a94977cb161b0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2927,
+       "id": "Q2927"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q363$615B86EA-F081-4F67-B3A4-99E4E56183EB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dinomischus",
+   "badges": []
+  }
+ }
+}

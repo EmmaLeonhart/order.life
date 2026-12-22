@@ -1,0 +1,421 @@
+{
+ "pageid": 29880,
+ "ns": 860,
+ "title": "Item:Q1149",
+ "lastrevid": 294445,
+ "modified": "2026-12-22T18:36:34Z",
+ "type": "item",
+ "id": "Q1149",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Parasauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the trumpet crest, in the Gaiad (chapter 106)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8a72936275e896287fdac8a07d8af72f9ed4ad71",
+     "datavalue": {
+      "value": "08eeacd2-97cd-4f56-ad39-4da204131b9e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1149$7CDDBA9F-505D-4BF9-B7CB-E2BB42AA121C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1149$EA9E27E3-8F62-469A-ADDF-56B4C91A03FA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "615e87e5308eb56a7db99a8cb88a11e0db4dbbe6",
+     "datavalue": {
+      "value": "Q203583",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3f8593cd20f95f019670b9a9bfe7942b13c2a3b2",
+       "datavalue": {
+        "value": "Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "bfe0ac517a882c2519d2df0000ba0de231543113",
+       "datavalue": {
+        "value": "/m/06b389",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "01e1d3c23b963b8e9f30ac71824beabc186f4456",
+       "datavalue": {
+        "value": "4823227",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "41b1cf03254ba3d050ab955fdb6de23277a90e26",
+       "datavalue": {
+        "value": "38766",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "9d7336614e11bd19dc420d2f88dc50655d65f7b2",
+       "datavalue": {
+        "value": "animal/Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "0ce5b13cd8346e891fc209ebe71d3ac830feea35",
+       "datavalue": {
+        "value": "1019174",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "615ec620859e1837bf5c50d7af56ce2fdcde963d",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Parasaurolophus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "dc45243d197a56ab5500d51444867dff701222cd",
+       "datavalue": {
+        "value": "2778268246",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "b50bf3148cc28492174456cb3ea3057b49700cfd",
+       "datavalue": {
+        "value": "Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "a99fe5b88553f530626931e3f9f12d0c6484c92a",
+       "datavalue": {
+        "value": "47459915",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "893d16cb20af58ed620008225b32f945f0d808a7",
+       "datavalue": {
+        "value": "50960",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "84c09c8e12098aefe5666a2cf2c6f2286c59112e",
+       "datavalue": {
+        "value": "Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "48d77eddc9dd658fd60bc83123efe27ec3619ff1",
+       "datavalue": {
+        "value": "prehistoric-wiki:Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "1bbccd64877bc05803c5a5c215a96112124fc772",
+       "datavalue": {
+        "value": "fr:Parasaurolophus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14607": [
+      {
+       "snaktype": "value",
+       "property": "P14607",
+       "hash": "7c6de45cf2110f66a0a83c6f88c0790b47ddbebf",
+       "datavalue": {
+        "value": "RTKVQ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10420": [
+      {
+       "snaktype": "value",
+       "property": "P10420",
+       "hash": "ebaf2bda02712beb051bec6656197358f3ead6cd",
+       "datavalue": {
+        "value": "4307594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10420",
+       "hash": "a77c68cfd9b9cd83c03e85c445ad0e2bcbb3eff4",
+       "datavalue": {
+        "value": "148003",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10420",
+       "hash": "a10f178bc0b984c3620a504479bdb9da2541359a",
+       "datavalue": {
+        "value": "1446233",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "789fa97d113e93942d0c6bfebce236d29b3a8656",
+       "datavalue": {
+        "value": "RTKVQ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "013a2b6f99ddaa3cb0b514bf4411afa4caaa29d8",
+       "datavalue": {
+        "value": "1517508",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P1417",
+     "P5055",
+     "P4839",
+     "P6366",
+     "P4342",
+     "P830",
+     "P7066",
+     "P12086",
+     "P6262",
+     "P12800",
+     "P14607",
+     "P10420",
+     "P10585",
+     "P3151"
+    ],
+    "id": "Q1149$345D31F2-7C68-42D1-88EB-7E721EC429D6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ffdacf627cc798fd5473f8317c3b53627f146524",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7206,
+       "id": "Q7206"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1149$1FFA280A-FEF0-49FB-9ABB-A0D11578D9B7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "49d9afd27ffd98fc8730fa14227c1f6cc0a43d78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7206,
+       "id": "Q7206"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1149$3900043B-F52D-4E72-BCE4-BA8E3D7215B9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Parasauros",
+   "badges": []
+  }
+ }
+}

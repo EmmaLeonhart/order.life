@@ -1,0 +1,100 @@
+{
+ "pageid": 36510,
+ "ns": 860,
+ "title": "Item:Q4721",
+ "lastrevid": 288637,
+ "modified": "2026-12-15T19:20:51Z",
+ "type": "item",
+ "id": "Q4721",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 221: The Year of Three Falls"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4721$4C2141CB-B3BF-4909-98D9-BC6A27C7D9EE",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "3986530dd478e63664336dba1b74a26fe14f9f22",
+     "datavalue": {
+      "value": "221",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4721$6B03DF39-D800-451E-AF87-53DE0D359CEB",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "d83f8071b85f9bc9360405f846a72281112337c1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4720,
+       "id": "Q4720"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4721$0CDB6324-23AC-47A9-A18E-1E9B4F41AAE5",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f068f099b96f64cbf25c1ec294fb8244566ee258",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4722,
+       "id": "Q4722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4721$89320C10-58DA-4C38-B57F-718C31AD0DB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

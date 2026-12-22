@@ -1,0 +1,221 @@
+{
+ "pageid": 29439,
+ "ns": 860,
+ "title": "Item:Q708",
+ "lastrevid": 291249,
+ "modified": "2026-12-22T06:57:14Z",
+ "type": "item",
+ "id": "Q708",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fortis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "47fbf3472285241817c0366121d66ca8126ed821",
+     "datavalue": {
+      "value": "e4ef69d6-fed8-42f6-a005-44d1ef70e827",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q708$CC05CCB8-0119-45C1-8CF5-4C971E7F5796",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "47ffbc772e5e0743dd4df6d73964e8610b23ebe0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 710,
+       "id": "Q710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q708$DBB35B91-964E-40D5-8F1D-8E4EDA07044E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "aa5b77e3418b097e9f8c961c9edf95096a5d2a7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 710,
+       "id": "Q710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q708$46C510F0-F4ED-4658-957B-8DCBD4024401",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q708$179BA08F-81C7-434B-9340-5427BABF938B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "aa5076270ee285caa6f89c186c0ff6d86984a18f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 716,
+       "id": "Q716"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q708$9EE66D0E-77F7-4563-9C3D-7C6EC91BED5C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2c7a6cf3dc0e8cdc89067350828c3276d92b48ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 705,
+       "id": "Q705"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q708$E1E0B1F3-1A55-4A59-A60C-116A873ADFF7",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "590d0985c9ae675fdf381e8b76ba17d18e816e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2909,
+       "id": "Q2909"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q708$08969254-4F85-4D91-90A9-2AE4C5AECAB4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Fortis",
+   "badges": []
+  }
+ }
+}

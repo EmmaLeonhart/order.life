@@ -1,0 +1,106 @@
+{
+ "pageid": 36212,
+ "ns": 860,
+ "title": "Item:Q4423",
+ "lastrevid": 288412,
+ "modified": "2026-12-15T19:04:12Z",
+ "type": "item",
+ "id": "Q4423",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wednesday"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "8b7bbbedab98aaf70ee5ec570ba1920112e22a9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6701,
+       "id": "Q6701"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4423$3F9CB472-7C21-4547-8A9C-C4D2E362AFAE",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0e979f28bf306fefdcd352b4eb8dee5da2153a6d",
+     "datavalue": {
+      "value": "3",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4423$14C9FA6A-76FF-4A50-8363-93F42D29F5EE",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "98ea03188fba11930a58634140f6b8a35c442c77",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4422,
+       "id": "Q4422"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4423$2AFB3B6D-AF22-4C19-AD54-BA18AC449F14",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a0b5508dbf6e1cec39d96517db8cd0ebb5cd73fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4424,
+       "id": "Q4424"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4423$D722D65C-E51C-4F46-B5E7-BF4AB986C58F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Wednesday",
+   "badges": []
+  }
+ }
+}

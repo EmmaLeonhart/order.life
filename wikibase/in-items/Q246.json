@@ -1,0 +1,848 @@
+{
+ "pageid": 14347,
+ "ns": 860,
+ "title": "Item:Q246",
+ "lastrevid": 292099,
+ "modified": "2026-12-22T09:16:55Z",
+ "type": "item",
+ "id": "Q246",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dinoflagellus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Myzo, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6325dc8798d086872cb2a7758c1035018d6f4112",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 260,
+       "id": "Q260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$8B1AA12C-319F-4336-B8C9-F6D26A3CB278",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "28b0de5b69689ed9f42f45fe993646b132b18226",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 232,
+       "id": "Q232"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$F3A7437B-3DE5-4B69-99E6-DA3A502DB32C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a780ac55195ba24f0ded7c36d20fa2cef5cc5335",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 247,
+       "id": "Q247"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$ADB708D3-4755-428E-912C-ED521DDD96F7",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7072845aca0da0146c68aa29654c40d4ad449325",
+     "datavalue": {
+      "value": "244193cb-fc48-4da9-925e-2f848d917c0c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q246$05D7CAA7-BD2D-4A13-B049-43959085235C",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$1162EB58-E5D2-4562-A39F-80C3ED5B9E90",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d2894be522913fa4da5e726ee150ecd40a5a6bc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 232,
+       "id": "Q232"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$A7B1CBE7-D0B7-48AB-A569-46D5442E14D7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q246$FFDC2D05-3CDD-4C8D-8409-731C71CF5822",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0706a4ad572349f2e0ac4adab47a397a0974f71e",
+     "datavalue": {
+      "value": "Q120490",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fd30cd6539e60d0f200b19508727dbe68bbbb7df",
+       "datavalue": {
+        "value": "Dinoflagellata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "ffd23df83de6869bd968aebf4a79e1c4afe6b89d",
+       "datavalue": {
+        "value": "5183",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "5352c789f3b2ef567e9ee17aa91aa71b0bf3dea3",
+       "datavalue": {
+        "value": "/m/0gv8q",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "f642afd63f9122522833c01cf037f188da431a27",
+       "datavalue": {
+        "value": "9873",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "93630d0e6d87cffb4bf5508b3e855e07d3b0aaf8",
+       "datavalue": {
+        "value": "4757",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "f8e01daa4577e6cd0bc02d30c912dac547fd67af",
+       "datavalue": {
+        "value": "1DINOP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "66263c4e63cece1626241ce118833cb4c46adda4",
+       "datavalue": {
+        "value": "Dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "0eb14699da6aa6782952a28b6c79857708faed3b",
+       "datavalue": {
+        "value": "science/dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "6ef9544192758fe137c76842a394f12f4cd0776a",
+       "datavalue": {
+        "value": "135587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "e55f0d126e6127c70eb882a4100a48828f9c9654",
+       "datavalue": {
+        "value": "dinophycees-dinoflagelles-peridiniens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "4322372dba7b46f192ed42932e3599ab2feaee76",
+       "datavalue": {
+        "value": "146203",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "e20319051492e43c42e39b26829e8d8b883dc675",
+       "datavalue": {
+        "value": "sh85038084",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "4ec69c55f5d1c019cd5ed1b442a48b135dc68446",
+       "datavalue": {
+        "value": "scot/12957",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "173d28217d24777f81cb4472df58439e2985b296",
+       "datavalue": {
+        "value": "0099144",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6771": [
+      {
+       "snaktype": "value",
+       "property": "P6771",
+       "hash": "614b7b8e38cbb31577324aba9d8e302b6b582f63",
+       "datavalue": {
+        "value": "293363",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "c0f8b84e608a762caa2d76ddf71057e4f8a7812f",
+       "datavalue": {
+        "value": "5118",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "a05bad7607e2d845431423a2b6cc01e1a349cbb0",
+       "datavalue": {
+        "value": "2780204098",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "9bc5e07aefb2d22534b501f1c0f1214327d2681d",
+       "datavalue": {
+        "value": "2908760367",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "4251ea8b952a68faf42ab6a293521c0026acbd7a",
+       "datavalue": {
+        "value": "Dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8468": [
+      {
+       "snaktype": "value",
+       "property": "P8468",
+       "hash": "ac2ceccb807ecd3e94927af5a49fc8ff81c7dd8d",
+       "datavalue": {
+        "value": "7779",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "9047df338712a14f7647fca63103e611a3e1bb01",
+       "datavalue": {
+        "value": "119460364",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "81ee0a2a61320d1becd8d4d3e13a2c341a2917f3",
+       "datavalue": {
+        "value": "17936",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "122c08c9cb79c988c7ea50a2a766511b70068d88",
+       "datavalue": {
+        "value": "32",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "aa9a39007280c7597f4aeac9d7b587ecb4a75035",
+       "datavalue": {
+        "value": "Dinoflagellata",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "c01fbaeef4c87fa7e7ac491d6f9c2db73c7dc326",
+       "datavalue": {
+        "value": "C2780204098",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "d1125ea8617b135733bcc23b5f0599db9b38a5fd",
+       "datavalue": {
+        "value": "7207",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "27e1cd84168f31729d375f485697ebca86f192b2",
+       "datavalue": {
+        "value": "dinoflagellater",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "de5e82e802c5a29d7d8df5bece835009fc391859",
+       "datavalue": {
+        "value": "ph115536",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "5e376dce2cbb81bf0baa6cb8e5834b5e9cd7d610",
+       "datavalue": {
+        "value": "01420002-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "7774ec034a31782948e09d568d2db6d35601e3fb",
+       "datavalue": {
+        "value": "987007555313705171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10921": [
+      {
+       "snaktype": "value",
+       "property": "P10921",
+       "hash": "3bee15f038a858d9c96b4a8eae10e11e8d03ecbb",
+       "datavalue": {
+        "value": "418",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "d30981ab5b82f9e42eb1ab66c6aebc73a40ba7f0",
+       "datavalue": {
+        "value": "pcrt03k99913j7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "5fe4ab27139acc17fca9192b250503c5aa1ec82e",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "15846327edbe7b29ffbbe31bc658a7d4d21561f0",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "3800af9819174298d1952b24aad3a94c2d715f4d",
+       "datavalue": {
+        "value": "earth-and-planetary-sciences/dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "9438352149adaba26715177438b4c320a7cff02b",
+       "datavalue": {
+        "value": "immunology-and-microbiology/dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "b1374970b28e78e2a5c2b503e86fc078b3ba9616",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/dinoflagellate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "18924229c21b914fe2b590ff92495b347742249a",
+       "datavalue": {
+        "value": "dinoflagellades",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d900d11c16135106c6d7495a8866f91ae4df9740",
+       "datavalue": {
+        "value": "5246809",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "ce3b4cfa0aa62f25a2501c626e90766d63bac3b6",
+       "datavalue": {
+        "value": "147917",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "2746ba3b6196aac4f9afa3f6fc194afcdca4242d",
+       "datavalue": {
+        "value": "147918",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "f3b76fa32112e4ad7009dcc43b2f18a9a62fd2c7",
+       "datavalue": {
+        "value": "concept/9add94a2-7ecd-4164-802f-5b8cbc1221b6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "1d8e90eaed1c83ba518a50b1aefe60799b06a13d",
+       "datavalue": {
+        "value": "579.87",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "9b27b6cb3f4f0140c7b33dc16b3c76548fefe106",
+       "datavalue": {
+        "value": "1410906",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "c7131a6d16e46f189c801120740f0746e39c03a5",
+       "datavalue": {
+        "value": "101828",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P646",
+     "P815",
+     "P830",
+     "P3031",
+     "P3417",
+     "P1417",
+     "P4746",
+     "P3219",
+     "P850",
+     "P244",
+     "P7033",
+     "P1296",
+     "P6771",
+     "P7346",
+     "P6366",
+     "P8408",
+     "P8468",
+     "P268",
+     "P2004",
+     "P6039",
+     "P10283",
+     "P2347",
+     "P8313",
+     "P691",
+     "P8814",
+     "P8189",
+     "P10921",
+     "P4212",
+     "P10376",
+     "P12385",
+     "P9157",
+     "P12596",
+     "P13591",
+     "P1036",
+     "P3151",
+     "P4802"
+    ],
+    "id": "Q246$D67CB8EB-9492-4432-B80A-E5B662C9DA43",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0e5afaa31eadcbcfa0d8c280279e2c6ee000b1c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 247,
+       "id": "Q247"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$890A0E47-5B64-4D60-8D4A-51F28A9ACAE8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8d8a46bd9eb89f695415bd9d8bfd7b05617605ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6734,
+       "id": "Q6734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q246$276F9166-52AF-4B69-9F18-C65481ED733E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dinoflagellus",
+   "badges": []
+  }
+ }
+}

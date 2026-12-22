@@ -1,0 +1,100 @@
+{
+ "pageid": 36502,
+ "ns": 860,
+ "title": "Item:Q4713",
+ "lastrevid": 288629,
+ "modified": "2026-12-15T19:20:16Z",
+ "type": "item",
+ "id": "Q4713",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 213: Timur"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4713$B56C0C24-352C-4345-B25B-9A0612FFAE1C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e67d008793b2f2bd1c0031fdf6d0713d62a7606e",
+     "datavalue": {
+      "value": "213",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4713$72E784DB-45ED-4596-A423-AD96D5DD0BA8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "30020e085e09c04bee0e08a8e507e3f0cb91bdec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4712,
+       "id": "Q4712"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4713$6543D9FA-0EEB-4E73-813A-DE9EA4799269",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "895dcca704cad69ee73903f5a18f091403412573",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4714,
+       "id": "Q4714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4713$57FE18D9-A7AA-499C-8765-E415D5F7FA8B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

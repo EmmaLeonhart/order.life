@@ -1,0 +1,344 @@
+{
+ "pageid": 29838,
+ "ns": 860,
+ "title": "Item:Q1107",
+ "lastrevid": 294335,
+ "modified": "2026-12-22T18:25:26Z",
+ "type": "item",
+ "id": "Q1107",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gorgo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Theraps' daughter, the gorgonopsid, in the Gaiad (chapter 78)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bf60e39c0d1ec9804d3ea0df0104caa0d3d5f6f0",
+     "datavalue": {
+      "value": "b967c5e4-b8f2-4b20-b855-6a81de499bec",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1107$6293DAE1-E000-4351-9908-6727DF2762EF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63bdfded0482dc3afad964293bde6e8818a20f30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1075,
+       "id": "Q1075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1107$7D730278-9246-4ADB-B8EA-C7347A7F15F4",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1107$8F1EF225-9049-468A-9C55-B0F82ED911CD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "43c962b441dc64a780a483cf8eba53b1ab317a1a",
+     "datavalue": {
+      "value": "Q131806",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "972ed8b8edb695c5491a94cc19ea2be04c35a1a5",
+       "datavalue": {
+        "value": "Gorgonopsia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6470202d7c02b894794baf0400bf32448afd0d67",
+       "datavalue": {
+        "value": "/m/09wcww",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "ddd4dd941e3810eb3149d97e5210ba3e11def785",
+       "datavalue": {
+        "value": "42329454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "ec74833118faaa8e7d33adbae7c1be7e73dd19e3",
+       "datavalue": {
+        "value": "39095",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1a7678248232027b09cacd5738f0cca865441846",
+       "datavalue": {
+        "value": "2780577256",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "e3323edccac512f9deb108a7e2fd33ca9e46351c",
+       "datavalue": {
+        "value": "18804",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "78aa794657bf05401f85bb7e0204fcd66a2846c8",
+       "datavalue": {
+        "value": "03069396n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "08cf2185c23147a190718a1499963ecfdf73f6b4",
+       "datavalue": {
+        "value": "124308270",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "f4e46b3ace7b54f6c7f5ede28a42a0c40bad2d65",
+       "datavalue": {
+        "value": "39095",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "65f33c9c7a6f670136e186fb16c0b3a523753c0f",
+       "datavalue": {
+        "value": "646731",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P6366",
+     "P838",
+     "P2581",
+     "P268",
+     "P10907",
+     "P7066"
+    ],
+    "id": "Q1107$69D6005C-CCAE-4CFF-B1EC-B85483EA44B2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "09b5c648a72747ad98be121fc6a02e8af53f15cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7165,
+       "id": "Q7165"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1107$6A976E24-EE18-40BB-90C4-2E82F4F1BCCA",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "71b78e5c4caa268fc36f1e75f9d6a373e63a6882",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7165,
+       "id": "Q7165"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1107$F6CBD04E-8E0D-4E89-92AF-3C3B4C3838CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Gorgo",
+   "badges": []
+  }
+ }
+}

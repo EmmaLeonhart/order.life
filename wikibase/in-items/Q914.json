@@ -1,0 +1,362 @@
+{
+ "pageid": 29645,
+ "ns": 860,
+ "title": "Item:Q914",
+ "lastrevid": 291421,
+ "modified": "2026-12-22T07:30:31Z",
+ "type": "item",
+ "id": "Q914",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cynfawr"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Tudwal's son, who sought a home, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5c3b46f7311a1ce08392d7fd16879de553f48dde",
+     "datavalue": {
+      "value": "aabd7ee9-d710-41f0-842d-32d68d615c89",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q914$B02FA74F-F8F2-4A2F-821A-6D27920535A8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "14e6df65d19d3f0b136ed68c39b4ca3de5813b57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 915,
+       "id": "Q915"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$0CA9575C-FF07-4F43-BC29-A00D8084FBEB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b1e462adcc879909228e19a05fab6e168f7de999",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6787,
+       "id": "Q6787"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$DA40C11A-3EBC-4441-9E8D-508BA6A1FC99",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "26ef06cf59e50feb422fa0977ca2845600537a89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 912,
+       "id": "Q912"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$8BFFCDEC-39C7-440F-AD77-70F20A70FFE8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q914$7CF12165-38AA-4CDE-8DE4-1EF94DD41FDB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e98bd1b0bb236b8948501ad947595ac8690833b7",
+     "datavalue": {
+      "value": "Q112532578",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dc8b44a2d4e595e6e8e6e05716d6a09c1036da5b",
+       "datavalue": {
+        "value": "Cynfawr",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q914$AF1262C6-850B-419F-A6F8-5D1794339D87",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "815941c5487b08af1ce32064f821728c6945f8da",
+     "datavalue": {
+      "value": "I00752948",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q914$AF95676F-7E80-4509-8E7E-C2F935B0B7C0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "6ce1d41bd9c646efe045b3fe6ae99504e1984c33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6785,
+       "id": "Q6785"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$62DF136D-E2A0-4042-AB62-EF8E8322FEC8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0f8712f8f58c8339b618d056919ac03b7d26d117",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6786,
+       "id": "Q6786"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$EB8F0362-2803-47B4-A37F-99D7DC10BFEE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5345fa86cb17daadaffb2d8dc1b4b360ed555113",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6786,
+       "id": "Q6786"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$DAD53DDA-ED38-457E-9E92-A5192113788E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "37745a317c3d584634733ea4dccbd35475dfe8d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2969,
+       "id": "Q2969"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q914$F09A05A9-E317-486D-B1F5-4F2D8D5B0E3E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cynfawr",
+   "badges": []
+  }
+ }
+}

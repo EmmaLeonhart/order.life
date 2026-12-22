@@ -1,0 +1,159 @@
+{
+ "pageid": 38939,
+ "ns": 860,
+ "title": "Item:Q7077",
+ "lastrevid": 292755,
+ "modified": "2026-12-22T15:46:40Z",
+ "type": "item",
+ "id": "Q7077",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pagura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7077$2B861ABB-F263-41AA-A7DC-EC727E5D5F94",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5976795c3c7b2180499dfeeea13a43413fd00a01",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 932,
+       "id": "Q932"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7077$A2EE822B-768B-46D0-9AFA-9947C11663BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c213d94c5d38a435763d11adceef4741a488199f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 932,
+       "id": "Q932"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7077$0C468087-450C-4BCA-8592-7E139BE52B2B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a6991ca3857eb2d813443fd11aeee3fc0075e1e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 930,
+       "id": "Q930"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7077$29B96719-04C6-447C-B747-EAA9983DEFA4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a88cc524cede37b99a2241d73b2b506ac287e47b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7076,
+       "id": "Q7076"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7077$3969BEB4-E619-486A-812C-A280B4DDD7A7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8618a01244ff58fe64ca5b80636ef6a2a69e7a91",
+     "datavalue": {
+      "value": "Q273291",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "18f18979570c0d61f14b40d7e963e0faf12d0917",
+       "datavalue": {
+        "value": "Paguroidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7077$BEAE4BFC-DC69-4AA9-A982-6BE2F17BFD16",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

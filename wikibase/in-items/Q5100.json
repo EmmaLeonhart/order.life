@@ -1,0 +1,79 @@
+{
+ "pageid": 36889,
+ "ns": 860,
+ "title": "Item:Q5100",
+ "lastrevid": 288880,
+ "modified": "2026-12-15T19:38:49Z",
+ "type": "item",
+ "id": "Q5100",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "12099 GE"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "8629a0e0a3377cef5d6dcde2172962fe8262eaba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6703,
+       "id": "Q6703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5100$8EEDFD95-F56B-46F9-8630-47B042CABE15",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "658aea571f85dd6c80ae5d4804652dbed99a921f",
+     "datavalue": {
+      "value": "12099",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q5100$27376553-1F42-4A49-9A1D-FCDD4940B9A4",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "bc899571351652e2de947606ce70686af731feca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 5099,
+       "id": "Q5099"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q5100$06D1F11B-C640-4FFD-A29D-119DA7745290",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

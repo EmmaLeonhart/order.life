@@ -1,0 +1,201 @@
+{
+ "pageid": 38732,
+ "ns": 860,
+ "title": "Item:Q6870",
+ "lastrevid": 292548,
+ "modified": "2026-12-22T15:25:57Z",
+ "type": "item",
+ "id": "Q6870",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hymenocarinos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$1F75F067-4C8E-49C4-A59A-C3F707F68F07",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d1c2b9ea528aae5a621162a0abde8da571f58d1d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 510,
+       "id": "Q510"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$ECCF9F5A-4AB9-453E-93AC-32378E59488F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "57034280074b118c0bc2aa8a75f3a62df770550e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 510,
+       "id": "Q510"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$9A650442-9C86-4CB0-9ECF-A08C970F2C8C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ec245f69cb7aa1761109b8b95b2b670d589417a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 496,
+       "id": "Q496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$860DFAE9-A8AB-4657-A812-4B20FBC20233",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a301201e9655c8509c51ef3ac1cf0d21527707e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6862,
+       "id": "Q6862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$59BCFBEE-9270-41FF-9477-DDB074A5CF05",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1c37beae0d76b3d94183410c04d43b0094a045d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2963,
+       "id": "Q2963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$D69AEEC4-5D0B-4333-8851-9F8FAA3FAB17",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "da7dc2257b3f38481755843e4fc6db0700f45cad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 496,
+       "id": "Q496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6870$608FDDA0-DA5A-455F-A212-06E253CCA46A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "dcaa6056ca3340527162a82ad7cc959384e05c29",
+     "datavalue": {
+      "value": "Q96381504",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "205a74ba234179b1b3d31d2500d8550ac2825c27",
+       "datavalue": {
+        "value": "Hymenocarina",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6870$5D45B9A2-0FC6-4EBE-A514-909DC83816C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

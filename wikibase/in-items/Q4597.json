@@ -1,0 +1,100 @@
+{
+ "pageid": 36386,
+ "ns": 860,
+ "title": "Item:Q4597",
+ "lastrevid": 288513,
+ "modified": "2026-12-15T19:11:48Z",
+ "type": "item",
+ "id": "Q4597",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 97: Jurassic Dawn"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4597$D2C7A101-6FB5-4A67-8050-26469B7C18B1",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "b2c58a887af7cd1ea3c25af4cb5ad3f2ec4e7d74",
+     "datavalue": {
+      "value": "97",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4597$CE274F80-57B2-4728-ACA3-B73D05F696BA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c1cd2e7098475109065cc2dfc2c2478b068070dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4596,
+       "id": "Q4596"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4597$3CDF6EE1-EF30-4F7D-B2AE-5F82BC04D562",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "1abab2345234151333833f38c622658b056562a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4598,
+       "id": "Q4598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4597$935E7FE3-3101-46D5-9180-0AE8859660E0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

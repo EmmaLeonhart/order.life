@@ -1,0 +1,268 @@
+{
+ "pageid": 29839,
+ "ns": 860,
+ "title": "Item:Q1108",
+ "lastrevid": 294337,
+ "modified": "2026-12-22T18:25:39Z",
+ "type": "item",
+ "id": "Q1108",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dicyno"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the horn-billed grazer of the Permian, in the Gaiad (chapter 78)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e259e5bca63acfb92fdea95036bac02edc691ec8",
+     "datavalue": {
+      "value": "c9938c8a-b3c0-41b1-95e0-70edae71d55c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1108$6408A904-D2EA-4896-940A-908AB7E65707",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1108$088DB162-8CD7-4CDA-B8BC-606FB190F37B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e824abd466d7c2fe11d05cbde1f37d37f7567d9b",
+     "datavalue": {
+      "value": "Q131682",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4857af457ecbb4dbcc7b5f75fa622b8c9de6eb38",
+       "datavalue": {
+        "value": "Dicynodont",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "22162e4a953fa7f6c59bd69cf5fd3fca2f9fd15c",
+       "datavalue": {
+        "value": "/m/03mc34",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a45ff338039c1440ff67e8617cdbaa4c90049296",
+       "datavalue": {
+        "value": "164268",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "08670481339a5dce39bec7e9ee804b155c48607a",
+       "datavalue": {
+        "value": "38996",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "e051d0cf858d1f951fe4edf821c3735ddba03d6e",
+       "datavalue": {
+        "value": "1960956",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "9bffe6e8fcf9320459eaf74cc568bf835dde374e",
+       "datavalue": {
+        "value": "2777338862",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "d3f667cd8f01959504e30d4e4e004395fdaaa9c7",
+       "datavalue": {
+        "value": "i44357",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "6e92fc866b2b6a109b877bb68c2550f4be93845c",
+       "datavalue": {
+        "value": "01723815-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P2924",
+     "P6366",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q1108$25596514-51C9-4D04-9AA2-25880ABF7722",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "434d25bd50e48c8d8476614dc666c7c95978b47f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7166,
+       "id": "Q7166"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1108$0885CBE7-B778-4949-BCAA-7B75BBE26990",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0c5beee5373bfa743311b699abe2f431227212ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7166,
+       "id": "Q7166"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1108$2430A6B2-CF04-44B9-8CA3-D792D258C95E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dicyno",
+   "badges": []
+  }
+ }
+}

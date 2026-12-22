@@ -1,0 +1,159 @@
+{
+ "pageid": 38988,
+ "ns": 860,
+ "title": "Item:Q7126",
+ "lastrevid": 292804,
+ "modified": "2026-12-22T15:51:41Z",
+ "type": "item",
+ "id": "Q7126",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eryopsa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7126$BCA8B6AB-122E-4988-AB02-AC49F93D39D5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "31001a2f32b9d1e80809d1109c17dec56e0954a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1060,
+       "id": "Q1060"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7126$97698019-E4F2-4920-AF70-78077D10B124",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "eea8d40ed602887b86b093f04691c5ca229ee01e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1060,
+       "id": "Q1060"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7126$63A3D70F-C378-4B4B-AE71-319C66598003",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e89d4efae884dde31964e2a5997e07cb013355dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7125,
+       "id": "Q7125"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7126$0E07651C-BE35-4E8F-A781-146D9D337859",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "36c7f64cdd48ef8b8ca9ba8eedb62386ba2ceb8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1059,
+       "id": "Q1059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7126$3ED2493B-D960-4D0A-B9C7-438BAE33BF53",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f386f9e44d8bc56b14bcae4add855b2358f8cdc7",
+     "datavalue": {
+      "value": "Q18577880",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd4646f21e839f93a0a2be916f96bd4e4dd0d9b5",
+       "datavalue": {
+        "value": "Eryops",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7126$43AEFA3F-13A9-4D15-957B-B7F0F0C21F4D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

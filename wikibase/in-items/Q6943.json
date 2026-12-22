@@ -1,0 +1,117 @@
+{
+ "pageid": 38805,
+ "ns": 860,
+ "title": "Item:Q6943",
+ "lastrevid": 292621,
+ "modified": "2026-12-22T15:33:20Z",
+ "type": "item",
+ "id": "Q6943",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glutamos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6943$88D7EF18-6836-410D-963C-3D6F0EE66D30",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a3a5a7ded8e4b9bdc84809c98d47ae54f2ccca61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 674,
+       "id": "Q674"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6943$52EA14EE-540A-4C35-B734-7E7EADA60D52",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "86753323640fa2aff010fd81f160d51667fd5be8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 674,
+       "id": "Q674"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6943$46F0A749-00AB-4959-AA57-DE6420B95015",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bd65e51c58329abf65d86f011108725a73964ca6",
+     "datavalue": {
+      "value": "Q181136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4ea7f00a2df0825825f5a0159e1e27d86c535069",
+       "datavalue": {
+        "value": "DL-glutamic acid",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6943$EFB59B38-56F7-4DE6-A60F-363DF93029DD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

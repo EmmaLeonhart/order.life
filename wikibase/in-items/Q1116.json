@@ -1,0 +1,352 @@
+{
+ "pageid": 29847,
+ "ns": 860,
+ "title": "Item:Q1116",
+ "lastrevid": 294357,
+ "modified": "2026-12-22T18:27:36Z",
+ "type": "item",
+ "id": "Q1116",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cruros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Archon's firstborn, the crocodile-line, in the Gaiad (chapter 86)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bbc7bb43d994b56a4a408d23a0382f562aa618ed",
+     "datavalue": {
+      "value": "a4566d5f-7634-44b0-9d36-44c529306dad",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1116$DF883C74-4B78-40F4-845C-54F7E418AD25",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "77287826e865b8be68ff0e82796468ccbce39b6b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1081,
+       "id": "Q1081"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1116$7A81D27A-F078-467A-A85F-7ADE75D229B8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1116$02620713-0329-427C-AFD4-107C005EC2AF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7d5717d9bf9ebb2a0f9b97fe88857822ff598877",
+     "datavalue": {
+      "value": "Q2742285",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8a82a8330399c19f5f2b599a26e3b4b33f1d65cc",
+       "datavalue": {
+        "value": "Pseudosuchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "735f7031ddc69d77e25d7766265f1ff0b03f39ef",
+       "datavalue": {
+        "value": "/m/0cx2c1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e3022a14ba5a60d4f7bdf855fa5bd0e96079e4fa",
+       "datavalue": {
+        "value": "93706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "5d56a4be9f5ba2b297418bcd8ac5a7b2985e1b22",
+       "datavalue": {
+        "value": "3170915",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "a5b7d125d79d7ab539f82f594f95b4446f9aa255",
+       "datavalue": {
+        "value": "42334946",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "972181282ab849626cdf2b9094dccf761999c446",
+       "datavalue": {
+        "value": "2776612254",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "81d2acf22836a660913c5cce0e27ed54a6007683",
+       "datavalue": {
+        "value": "91701",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "c3efec1169f85849e8e6965e4732ed7b6778db54",
+       "datavalue": {
+        "value": "93706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "b5329ce839ebe1e63bcb6483d3d5fbcfc8e2ba47",
+       "datavalue": {
+        "value": "1008955",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P2924",
+     "P830",
+     "P6366",
+     "P12596",
+     "P10907",
+     "P7066"
+    ],
+    "id": "Q1116$53462DD3-1698-4312-AEE6-A812B14F7793",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "37f07b5a156fa349e3554fb2b51e7b2dbf9f4d0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7142,
+       "id": "Q7142"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1116$658650ED-7390-44C0-8C5A-167103778C7E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "dc39e1798f00ecf6b7cc8b27509be163d58e7a47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7174,
+       "id": "Q7174"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1116$C93DF065-FADE-4EB7-B918-9CE2CABAA278",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "48c0e7d5be4fe9d44e044fa3dff11ba868e7af3d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7174,
+       "id": "Q7174"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1116$B074451C-871A-4B9C-B9F3-82C7C67BF825",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cruros",
+   "badges": []
+  }
+ }
+}

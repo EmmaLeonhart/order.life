@@ -1,0 +1,100 @@
+{
+ "pageid": 36611,
+ "ns": 860,
+ "title": "Item:Q4822",
+ "lastrevid": 288738,
+ "modified": "2026-12-15T19:28:20Z",
+ "type": "item",
+ "id": "Q4822",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 322: The Published Frequency"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4822$53B9F75C-F390-44D4-B677-2D3FDD4BF2EF",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a8677faf9c472c9a7fb9f0c8d81eabda105dfc46",
+     "datavalue": {
+      "value": "322",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4822$12C18E82-F159-42F8-9C4A-C38856EA05CF",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "5d2ce189208f65c76564057549356e616614b9d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4821,
+       "id": "Q4821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4822$D5A6072E-B14B-4E04-962F-C1ED3351159E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "c605583c6bbeffe7ffd155d42b78a84194b3ad32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4823,
+       "id": "Q4823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4822$FD4D35DB-EA98-44B0-BF38-D291D4C215A0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

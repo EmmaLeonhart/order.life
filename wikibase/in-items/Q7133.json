@@ -1,0 +1,117 @@
+{
+ "pageid": 38995,
+ "ns": 860,
+ "title": "Item:Q7133",
+ "lastrevid": 292811,
+ "modified": "2026-12-22T15:52:23Z",
+ "type": "item",
+ "id": "Q7133",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meganeuros"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7133$3B198A49-D6FB-4C71-BA1E-672A99946EF2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1a29d531e1d7bdee2c10f60917c07deadc91784c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1067,
+       "id": "Q1067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7133$EE6DA5E6-30D1-4143-B859-272C50925174",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "78b677d536e3491ed043d2dc35e564f69e2c22b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1067,
+       "id": "Q1067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7133$E6A585DD-CD62-407E-AB60-3D210ED0E612",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a6fca42de50bc82504d566600bef02c11b7812a2",
+     "datavalue": {
+      "value": "Q283596",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d4f77a27f1adeb98ad0774447cf17017eef44d6f",
+       "datavalue": {
+        "value": "Meganeura",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7133$7B017F72-91D3-443B-9B18-11B0BF7BCAFB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

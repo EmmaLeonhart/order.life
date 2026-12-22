@@ -1,0 +1,280 @@
+{
+ "pageid": 14344,
+ "ns": 860,
+ "title": "Item:Q243",
+ "lastrevid": 290949,
+ "modified": "2026-12-22T05:58:03Z",
+ "type": "item",
+ "id": "Q243",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zancleus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Radios, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3487b5f6c73e9e4b935c61b41f5bafcbcffa52d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 229,
+       "id": "Q229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$B45EA41E-8C35-445D-8CB2-4CC4C4E9E58D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7ec98c39c3d35929caee0b67ad388a3ebb46f765",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 242,
+       "id": "Q242"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$0626A9C8-153B-41E5-84C8-B0B602FEE6EE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8df2fb2d5bab98e10f0b03f5ef1198e76222c701",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 244,
+       "id": "Q244"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$7BD51B5A-E9DA-47A9-B6C6-A2910D45E946",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "138470998365f2fc82d1f4b8805826e34041e005",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 245,
+       "id": "Q245"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$578858F9-F562-46F1-86C4-AA88857B4C8B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "905d864eb246fd7fc116b21dfa71c95b360c8062",
+     "datavalue": {
+      "value": "57b0b3fb-61e2-4864-afe7-6ac1ce6442a2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q243$F31F1F0F-15A0-447B-8C29-3DCD003A25ED",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$7F0B4861-DE21-4E15-9F1F-324138F6BFC5",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2ded58b67804ac6d2357377f866b34e051165c4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 229,
+       "id": "Q229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$B9EECD75-7F5E-49B7-AE96-9A64A6045132",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q243$F9FBDA7E-DA47-4DD4-B39F-1A0677A87E7E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1c0d5e152a844296796680dcf16f1fff4472aa7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 245,
+       "id": "Q245"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$FAFAC595-D699-4A6E-AE76-7F536ED51B16",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e26129bdaa8a9b5dc01a21c8dd949e61eb1307d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 230,
+       "id": "Q230"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q243$F68DA6A9-BA8A-4612-9D1D-39D71241D9AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Zancleus",
+   "badges": []
+  }
+ }
+}

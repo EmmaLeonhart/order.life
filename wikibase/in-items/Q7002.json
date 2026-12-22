@@ -1,0 +1,159 @@
+{
+ "pageid": 38864,
+ "ns": 860,
+ "title": "Item:Q7002",
+ "lastrevid": 292680,
+ "modified": "2026-12-22T15:39:17Z",
+ "type": "item",
+ "id": "Q7002",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Testara"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7002$B5F4C654-CFFE-473F-A1E2-EC5378FF8C5C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2eb22a2b6544b6b7d79c86da829edeb4825f3fb9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 776,
+       "id": "Q776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7002$A1B10DFC-EB94-45ED-9323-473A140C025F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c72da5f5cdb489780ffab45f2a48807238afbf3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 776,
+       "id": "Q776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7002$D8EA87BB-A389-486C-B296-DB71AB5DD713",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4b6dd22bf95f9d6f39683cc7f96003eb718557c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 773,
+       "id": "Q773"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7002$AECD57B1-16EA-4411-8DC4-E6E3620DF1E3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a5045e2f5900741df23137ba349d30cf1c930c9d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6999,
+       "id": "Q6999"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7002$A325A0E2-C7B7-4AC7-A739-1030E9FF3AC3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "01f41aaa1ed305dd01a6150928e744773d206692",
+     "datavalue": {
+      "value": "Q675203",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "91cee06d6b2e2d38bfffda8e1a92bd35cef4e00d",
+       "datavalue": {
+        "value": "Conchifera",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7002$603E31FB-4B9E-4BE1-B7E2-C7B398D9E0EC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,138 @@
+{
+ "pageid": 38935,
+ "ns": 860,
+ "title": "Item:Q7073",
+ "lastrevid": 292751,
+ "modified": "2026-12-22T15:46:16Z",
+ "type": "item",
+ "id": "Q7073",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Petallona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7073$AEE01A8A-0F5D-4316-ACFC-2809CBF9372D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9095893d2b6c33633ae5646999f1d7860ce7de65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 916,
+       "id": "Q916"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7073$395C39C4-54DD-42C5-9043-D2266B5A8E59",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9fe4d991fc1aed7d6ecaf9953591ed9f1c7cf676",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 916,
+       "id": "Q916"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7073$C9AFAF1D-9886-431B-A762-ACF04767327F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f5448b53e80d8123005ae2651214235bc2b8c252",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 915,
+       "id": "Q915"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7073$B8824BAC-0A30-44D6-B8CB-F73461F4F2DB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ffee7b6349c3c27fb4464169042f7b9bbce3af2f",
+     "datavalue": {
+      "value": "Q147585",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7c7639c604e97530fb637e9e28744ea18a7e4114",
+       "datavalue": {
+        "value": "Petalichthyida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7073$DFF64B04-7C14-4AB6-954F-4FD05B350941",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,180 @@
+{
+ "pageid": 38702,
+ "ns": 860,
+ "title": "Item:Q6840",
+ "lastrevid": 292518,
+ "modified": "2026-12-22T15:22:34Z",
+ "type": "item",
+ "id": "Q6840",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Enterogona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6840$86CB4AA5-6E0B-42B6-A941-96D9D7A96823",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "45f9d4dbd578c5ec1d89617608afcaa3a46c804c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 141,
+       "id": "Q141"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6840$C2B23404-A15F-4E11-B865-7CFAFBE01C7F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d4b5288f9da23cabb451bdf3067e2f18d6208b70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 141,
+       "id": "Q141"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6840$087C3A6F-16B8-499D-8383-9A3EC3E55796",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2e6476d5f6fc92ed4103962d7acb5c2f9305d188",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 700,
+       "id": "Q700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6840$57E869CB-266B-4A09-8DCB-D18103BDE8B5",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6840$C50E900F-BFE8-47B7-9096-19C6E6220F8B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "90b41f33862541e1124fc8397b14e5d1c0685407",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 95,
+       "id": "Q95"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6840$2957CF07-27DB-451B-B286-CC73DEA4907D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "23777bbc47b41bc2835bd51ae8eac475dd5e3754",
+     "datavalue": {
+      "value": "Q6034931",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "844227aa4245c4d48b0df98bd812afb7b0d35978",
+       "datavalue": {
+        "value": "Enterobacterales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6840$35A7E52B-B72C-4C57-9CAE-C9AA60EBA254",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

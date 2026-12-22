@@ -1,0 +1,373 @@
+{
+ "pageid": 29580,
+ "ns": 860,
+ "title": "Item:Q849",
+ "lastrevid": 293809,
+ "modified": "2026-12-22T17:32:12Z",
+ "type": "item",
+ "id": "Q849",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Plectron"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cephalopus' son, in the Gaiad (chapter 47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7223b64ece7936c9936be90f64abc88f78058954",
+     "datavalue": {
+      "value": "b78ea064-1fd9-4e73-a237-93d8b383ab60",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q849$5571354D-D6AB-4F81-894D-BDAAC9CC4444",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cbcce94639d9fc92bea34a5fc43ad87fcb9f8cd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 850,
+       "id": "Q850"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q849$3EB7FF66-3489-4ED8-890C-2E47CBF8621D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "24aa00bd9b7b156a2457402fe7cc39db09155601",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 768,
+       "id": "Q768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q849$65DD8968-EE79-4566-87F1-733E6A44E41E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q849$F96C779E-BF52-4EF4-B68D-0C925965262B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d34574dfcba845c2cc3f263b9944ab2e64f28fb6",
+     "datavalue": {
+      "value": "Q7204414",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d7822a942ca1fb6761b39223b7c5b9d2f43277bf",
+       "datavalue": {
+        "value": "Plectronoceras",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "61684bd06abe154440f75bf2804622c873ae83e3",
+       "datavalue": {
+        "value": "4625141",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "932a48cc9068b0d14826317e4e4b456c3b59ed1b",
+       "datavalue": {
+        "value": "1029807",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1a07a9d5eace1ed7ecd1fcdcc8365fa741d4391b",
+       "datavalue": {
+        "value": "12319",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "971bb5b211dbf7917bf062eb84b01afe8e4ca327",
+       "datavalue": {
+        "value": "2775928971",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "222890255e8c3141da051a8e62627d1c7a416026",
+       "datavalue": {
+        "value": "/m/04y8w90",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "30d40e24cb7fc8c3ec61bc48ae6203b8d4ff68b9",
+       "datavalue": {
+        "value": "2870838",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P5055",
+     "P842",
+     "P6366",
+     "P646",
+     "P9157"
+    ],
+    "id": "Q849$94D820EF-9C9C-4494-96D5-EC826A1027CC",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b579d411ca31868cc94cf8065a9c3a23981fef8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6994,
+       "id": "Q6994"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q849$16C21358-48C1-4430-A34E-FE0DDB9D1BFD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "29fa76f2589cdc0e4faafd4ef00cff514efc7e62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7043,
+       "id": "Q7043"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q849$7C69B07C-E175-469A-A7E0-BDA08BD189C0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2adf6a090b2e3745e3b9fc5152209ff9b5d12fa3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7043,
+       "id": "Q7043"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q849$EC8AD298-DD2D-401E-A761-925C304B471B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Plectron",
+   "badges": []
+  }
+ }
+}

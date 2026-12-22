@@ -1,0 +1,358 @@
+{
+ "pageid": 30153,
+ "ns": 860,
+ "title": "Item:Q1422",
+ "lastrevid": 281408,
+ "modified": "2026-12-15T13:01:42Z",
+ "type": "item",
+ "id": "Q1422",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Darius"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "داريوس الميدي"
+  },
+  "ckb": {
+   "language": "ckb",
+   "value": "داریۆشی مادی"
+  },
+  "de": {
+   "language": "de",
+   "value": "Darius"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Dario la Medo"
+  },
+  "es": {
+   "language": "es",
+   "value": "Darío el Medo"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "داریوش ماد"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Darius le Mède"
+  },
+  "he": {
+   "language": "he",
+   "value": "דריווש המדי"
+  },
+  "id": {
+   "language": "id",
+   "value": "Darius orang Media"
+  },
+  "it": {
+   "language": "it",
+   "value": "Dario il Medo"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "メディアのダリヨス"
+  },
+  "la": {
+   "language": "la",
+   "value": "Darius"
+  },
+  "mg": {
+   "language": "mg",
+   "value": "Dariôsy Mediana"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Dareios mederen"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Darius de Mediër"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Dariusz Med"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Dario, o Medo"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Dario, o Medo"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Darius Medul"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Дарий Мидянин"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Darij Medijec"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Darius"
+  },
+  "tl": {
+   "language": "tl",
+   "value": "Dario ang Medo"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Medli Darius"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Дарій Мідянин"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "داریوش مادی"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "瑪待人達理阿"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Darius I, beaten at Marathon, in the Gaiad (chapter 165)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7b20e7f65f1b380fdbcd157371198b8b055d2d89",
+     "datavalue": {
+      "value": "c44b2a91-b4bd-4af2-b91e-484b73ce022d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1422$FFDE046F-8427-4540-B138-8C574B783759",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1422$4B024472-94C2-43F0-9531-7ABB01F1855D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fea581b7a9cdde98964eac7986069e77a74797ba",
+     "datavalue": {
+      "value": "Q603176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2ecce82f9a2e9067214da5e4fc5dbe550c83c985",
+       "datavalue": {
+        "value": "Darius",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1422$AFDD841C-CF1E-44BE-B9E7-2C4B4B42A8C7",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "5bbd4f18631046f20bf18d511e25c7cb1b41dc79",
+     "datavalue": {
+      "value": "/m/0h65gdc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1422$7E46F70E-0242-4741-A695-563DF8A31099",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bfcbedb9268af9412f5a394bd4b247cbbca6d1f3",
+     "datavalue": {
+      "value": {
+       "time": "-0700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1422$37B92CD8-FC5F-4E8D-8055-F7BF7ED017F0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "23d429b27701a1b4c3083b878a7224c035aa54da",
+     "datavalue": {
+      "value": {
+       "time": "-0600-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1422$BD944D29-287E-4972-BB3B-ADAFD15DDE2B",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "c593756b7191396bb090dc8d346903c04aff48a1",
+     "datavalue": {
+      "value": "/g/120m5zvw",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1422$2E6EBA74-747D-41E5-AD2A-4500440C1E02",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "e9d213bd62cb7298d95265dd4b4a164e083e80e6",
+     "datavalue": {
+      "value": "/g/11b7h5lh5r",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1422$15237B73-C130-4DBF-90CF-CF843CEC7EF4",
+    "rank": "normal"
+   }
+  ],
+  "P13772": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13772",
+     "hash": "da2b32aa44b311f0c078b555791a3485402443b4",
+     "datavalue": {
+      "value": "daniel-biblical-character",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1422$9E461282-4DAC-42BE-A8FF-4C3EB173EE5A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Darius",
+   "badges": []
+  }
+ }
+}

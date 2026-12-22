@@ -1,0 +1,260 @@
+{
+ "pageid": 14189,
+ "ns": 860,
+ "title": "Item:Q88",
+ "lastrevid": 292377,
+ "modified": "2026-12-22T09:46:34Z",
+ "type": "item",
+ "id": "Q88",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nucleocytos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Bamphor, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7d443bd55395dd9bf0381847d6a97a6d34b7bb1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 87,
+       "id": "Q87"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q88$22EF0898-6791-4090-A6BD-6AF3B15D3781",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bc5f0cf2c32cce231b80c5cc978174d443f59dd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 99,
+       "id": "Q99"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q88$86D457F6-89F6-4E40-931A-D7E3C96848AC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "723ec18e67a7c2a8e57eb93f1ce3173deeecb695",
+     "datavalue": {
+      "value": "Q92194946",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f49db8eb1f0eb6bc5ac75e90754835c6d0052d97",
+       "datavalue": {
+        "value": "Nucleocytoviricota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q88$BFE1C886-548C-49EA-B6A7-C528AB1EC31A",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bf54baebd390a58aec7be364f2768c7bf4389392",
+     "datavalue": {
+      "value": "c5dc14b9-56d0-5821-814b-e504ea10a934",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q88$FC708BB2-F05B-4743-9B6E-0D5D5605BE15",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "60e9649061156dcc46e0b14b11d01d882e5819f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2853,
+       "id": "Q2853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q88$D836962D-E20A-4A67-B436-199D87FD1570",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "3d90c52fed8f166ba082f2e1075d4cb6ab998256",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 87,
+       "id": "Q87"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q88$06C1691E-F9F9-4888-AEFD-2F99A31D88FD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q88$214E301B-A5F5-4674-9AC0-3289568ADA3D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nucleocytos",
+   "badges": []
+  }
+ }
+}

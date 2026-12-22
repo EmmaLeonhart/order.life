@@ -1,0 +1,117 @@
+{
+ "pageid": 38811,
+ "ns": 860,
+ "title": "Item:Q6949",
+ "lastrevid": 292627,
+ "modified": "2026-12-22T15:33:55Z",
+ "type": "item",
+ "id": "Q6949",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cuba"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6949$D0EE3D1C-ED93-461B-9EC7-476FADAED5A1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b0f03af8dc8f3331e0352324b8bbc5a72602e8a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 685,
+       "id": "Q685"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6949$315A60B4-6B92-42CD-9F50-9CAC1DD5A994",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0bfe00444db94a4ba42811516afac92aec7b0a71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 685,
+       "id": "Q685"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6949$FD471E6A-7C10-452B-A267-7FBC76331515",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "49776811ef3763c348f459a2f507273f205526b3",
+     "datavalue": {
+      "value": "Q273179",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c0285f05040bee48cacf2dc611b0070f2dc1395a",
+       "datavalue": {
+        "value": "box jellyfish",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6949$F40BF7BC-C633-41ED-9339-53D81CA38B4B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

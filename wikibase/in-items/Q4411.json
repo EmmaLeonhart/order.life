@@ -1,0 +1,106 @@
+{
+ "pageid": 36200,
+ "ns": 860,
+ "title": "Item:Q4411",
+ "lastrevid": 288406,
+ "modified": "2026-12-15T19:03:43Z",
+ "type": "item",
+ "id": "Q4411",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Libra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "71e71894b3bb4371905a97d8ec3ec37e02d0eed6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6700,
+       "id": "Q6700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4411$75DBA1FA-C418-42BE-951B-FC3DEEE68EC3",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "4fda4e2a606f90da339710b3368ca24eb2d05ec1",
+     "datavalue": {
+      "value": "11",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4411$FCB53725-72D5-4ABF-99F5-0F59EF09A056",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "d527b3257e519623ac3bacf2ee2010d201f71dcb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4410,
+       "id": "Q4410"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4411$813D5F9B-660E-48FB-842E-456812039344",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "33146f26573207378737aabb1fb67bee3aa26c98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4412,
+       "id": "Q4412"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4411$06E3B6A6-65D6-430C-A0B0-1C63F7170BA3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Libra",
+   "badges": []
+  }
+ }
+}

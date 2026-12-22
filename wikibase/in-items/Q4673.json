@@ -1,0 +1,100 @@
+{
+ "pageid": 36462,
+ "ns": 860,
+ "title": "Item:Q4673",
+ "lastrevid": 288589,
+ "modified": "2026-12-15T19:17:21Z",
+ "type": "item",
+ "id": "Q4673",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 173: The Mahabharata"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4673$DD9F9493-AD81-44B6-99C1-4270F085F1E9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "08a1f46bba5dfc3765ce6596b8032aa943d495e0",
+     "datavalue": {
+      "value": "173",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4673$AF00AE18-CC29-4257-AC3D-2F77A296F28B",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2e960658da35eea3dbf9ba061a5fe1e01efc0c08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4672,
+       "id": "Q4672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4673$C3BE9D96-21A9-447D-AD8E-6E1DF79E6A96",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "79280623b57f8ab2d19cca50065331ccbfdef981",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4674,
+       "id": "Q4674"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4673$F5679C1C-1872-497A-879D-97804C2E807E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

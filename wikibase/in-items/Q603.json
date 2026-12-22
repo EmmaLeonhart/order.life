@@ -1,0 +1,394 @@
+{
+ "pageid": 14704,
+ "ns": 860,
+ "title": "Item:Q603",
+ "lastrevid": 293300,
+ "modified": "2026-12-22T16:41:28Z",
+ "type": "item",
+ "id": "Q603",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Adelops"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Waeringos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4346a0c857ef05c2bbb27baefb13ad74e7404060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 590,
+       "id": "Q590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$1FDB004A-1768-4DEE-A020-81D5987ED7D9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "504fa121b5c007416877e6475c92f91a93f506fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 601,
+       "id": "Q601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$14A929A9-074F-4ABE-9242-74D43A45B506",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2ebb177a8e076c01e18491a033e5dc1dc7598d34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 602,
+       "id": "Q602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$B7433E66-9553-4457-84A9-7FAB8E26F74F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "87dd276bc92ea2a181bbbe43d1a842be6e68ac97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6913,
+       "id": "Q6913"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$1DC26CD2-D131-4AEC-9422-F1935A35FC73",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "033a62f04ff1f9ae2b10ca0a6cbe5e5754ef712c",
+     "datavalue": {
+      "value": "41b004b6-58d3-4c26-a4f9-e7860460beb1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q603$0ED531E0-6C8D-47E3-AE8C-D593AC907683",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "1fce4c1f5218791ab20eeed58a421b89db9eeb4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 590,
+       "id": "Q590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$3C56812B-35AB-494B-B84C-5B655524921E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q603$4D024DF4-B35D-4083-BD26-747B5E01F58C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b85468fa4083cb04a38326c29d50e00c017dfa7f",
+     "datavalue": {
+      "value": "Q4682031",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "82169f2dc4118174e6db3d3482380b347c7f03c6",
+       "datavalue": {
+        "value": "Adelophthalmus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a72195986adfaaf7d5d82b82117045d5f208191e",
+       "datavalue": {
+        "value": "18949",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "ad9f5b069c6aafa20d8b67045fc4d45c67420957",
+       "datavalue": {
+        "value": "201304",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "10bab7cd32705b1d6ce451cb19aa94c689702de7",
+       "datavalue": {
+        "value": "4650061",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b4b0b47867605042143a0238733d04617864bed2",
+       "datavalue": {
+        "value": "1206363",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "95cfbe112083d674ccb0954954009cc8577671b5",
+       "datavalue": {
+        "value": "2780307770",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0317872e58aae5e92723d0c34de28a4ace28fb80",
+       "datavalue": {
+        "value": "/m/03hlx24",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "407ea7a79882490ccb544a54c92f69c1a5ee40c6",
+       "datavalue": {
+        "value": "3581791",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "f91e7713064dee760febd2dd8655d82eb9611cfa",
+       "datavalue": {
+        "value": "concept/96a58a59-f3ef-4088-9bb9-e1ad36b794df",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P846",
+     "P5055",
+     "P6366",
+     "P646",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q603$DE05A1CF-7D1B-4658-8C25-0B76A7773BF4",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "eed9775c5dbfdeee08f5c9ce04447ce09b526ea4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2977,
+       "id": "Q2977"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$BE60BB6E-68F6-44C5-8D02-1ECE8311C252",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d142286b077d069eec468d3bf3322cee3d90ed8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6913,
+       "id": "Q6913"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q603$012694EC-CF6A-4DF4-87D0-2A74ED998C73",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Adelops",
+   "badges": []
+  }
+ }
+}

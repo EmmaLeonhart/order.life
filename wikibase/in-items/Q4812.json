@@ -1,0 +1,100 @@
+{
+ "pageid": 36601,
+ "ns": 860,
+ "title": "Item:Q4812",
+ "lastrevid": 288728,
+ "modified": "2026-12-15T19:27:34Z",
+ "type": "item",
+ "id": "Q4812",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 312: The Old Style"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4812$32050B32-D98A-4E61-B358-62C9AD23E376",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "eb7d1df09447dd9217b9cbb44e70d19bafa97801",
+     "datavalue": {
+      "value": "312",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4812$C05323FC-844B-4BDC-8286-0AF7BB529DFA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "efef000949288ac5d77e56925e39a1b48768d10e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4811,
+       "id": "Q4811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4812$90D89D44-4CC5-4943-88BC-194C3C40CEE9",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "4931e508366132cbf4fc72930b74cd6d4a230087",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4813,
+       "id": "Q4813"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4812$3D53954C-6457-448E-81CF-6743F2D46AFC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

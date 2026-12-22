@@ -1,0 +1,159 @@
+{
+ "pageid": 39044,
+ "ns": 860,
+ "title": "Item:Q7182",
+ "lastrevid": 292860,
+ "modified": "2026-12-22T15:57:20Z",
+ "type": "item",
+ "id": "Q7182",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ornitha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7182$77C1C925-8764-49AE-948E-50F383B2552A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "530a8d129ff843120c227d65c0a26640ea2abf44",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1124,
+       "id": "Q1124"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7182$9AE598C6-AB2A-421D-AB33-292DB33AF7D6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1e840d95ecf5d92fd3002393370f0dc547022d8d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1124,
+       "id": "Q1124"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7182$A2D6068D-97EF-4D36-B02A-EF18AC4C7EA1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "028c7e1abad68511aca3fd8b9993d8e14318a00b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1119,
+       "id": "Q1119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7182$C03B3447-2DFE-4FB9-AE5B-DC33C21D1849",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a41dc79f062d70746b3856794ec7d74b7ad0ca7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7177,
+       "id": "Q7177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7182$B9B5EE3C-E108-4C7E-82A7-C7E094F785EE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "416d648ce3d7b82418e3439340974a5e92913a53",
+     "datavalue": {
+      "value": "Q191488",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "672074dc48ab341a7a96ee1a6ec6e7b8b06d499c",
+       "datavalue": {
+        "value": "Ornithischia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7182$149AFF9A-7650-4163-979E-AE969D918F01",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39087,
+ "ns": 860,
+ "title": "Item:Q7225",
+ "lastrevid": 292903,
+ "modified": "2026-12-22T16:01:40Z",
+ "type": "item",
+ "id": "Q7225",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sireniina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7225$E22C73B8-D85F-419A-BA16-1744A0AAD06F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fce1a0acef7e91681fd6525d68d6b1c5dff75be5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1171,
+       "id": "Q1171"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7225$D7281046-3EDA-415C-9F09-C7427566C4CA",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "63dc0f72d990a27f40b88a28377a5a791c2ba8df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1171,
+       "id": "Q1171"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7225$323BAC56-F902-42EE-BE4E-FDF0A586447B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4d16fc7a33c7d294860ef4aa7e01b71034e24d6b",
+     "datavalue": {
+      "value": "Q25431",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bbebf49cd3297d548db57d59e96f33a572c7578c",
+       "datavalue": {
+        "value": "Sirenia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7225$BA04D1DB-3737-4881-B85D-2088981E833C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

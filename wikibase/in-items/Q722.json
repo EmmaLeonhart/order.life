@@ -1,0 +1,462 @@
+{
+ "pageid": 29453,
+ "ns": 860,
+ "title": "Item:Q722",
+ "lastrevid": 293484,
+ "modified": "2026-12-22T16:59:44Z",
+ "type": "item",
+ "id": "Q722",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Corynex"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 36)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d6ccbeb0a0500390d0084aa7c326317e51d982c5",
+     "datavalue": {
+      "value": "d83acc3f-a0fd-490b-947f-f3d0ce33bd1a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q722$C6267538-8DC6-4D26-8F48-4D56F0EC9A18",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b4df7f97df478044e4eb14198069aaf8f9c345a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 724,
+       "id": "Q724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q722$B6D19E8A-E233-4BA4-AB76-0DA1C5AA7F5A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a149821ca20da76b01388641d910bcf67baa37d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6965,
+       "id": "Q6965"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q722$77E189F1-C58B-4C10-8139-9C3F7FF66559",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q722$96861A94-5D17-4405-A7BC-5C54633DED01",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7e5e6d5bff9f58993b5ce0c1c79cd7cdb5d98341",
+     "datavalue": {
+      "value": "Q987740",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3ac6ce43cd1da35fd531da41bf4ad2db38bfd127",
+       "datavalue": {
+        "value": "Corynexochida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "44f31f11d4e204198d6c29d845752fa40c982e36",
+       "datavalue": {
+        "value": "/m/05xptc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "fbbf1d46e29fdcb82c4bfe91257d591babaf1dde",
+       "datavalue": {
+        "value": "19472",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "245f7885dc4ce00720bb7128546cfc575877554f",
+       "datavalue": {
+        "value": "4323801",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b6db83ef98043f040f86c80b0e817d9d24541df9",
+       "datavalue": {
+        "value": "11239",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "54a61a33d30bcd7fb626262851b13fe3cb28eed3",
+       "datavalue": {
+        "value": "341693",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "48c7bb53ba2ddf3743fd6f8ea718c73d23070981",
+       "datavalue": {
+        "value": "228",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "eac20b831f83f6439844786e57b1fd9cc5733468",
+       "datavalue": {
+        "value": "2781199071",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "fc993b3d9cb0ec41df4d700af101f7be1f93c8ce",
+       "datavalue": {
+        "value": "9556384",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "0f1a21440949a164f886afac2743d9cd5d78003b",
+       "datavalue": {
+        "value": "ZY",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "b1b24862515952dfb3619c21a7ac816a8b76887b",
+       "datavalue": {
+        "value": "94019",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "051dc557b5552b30697529f5254ca04a66ae7844",
+       "datavalue": {
+        "value": "19472",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "55d0aab39528daa750abe7d7b1972c72325ba75c",
+       "datavalue": {
+        "value": "5302058",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "6b22e88c47ef8d9e0eba55b6b71b9e2c414cedc7",
+       "datavalue": {
+        "value": "concept/ca5fb978-faf6-43ab-bafa-048a86ba13be",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P5055",
+     "P3151",
+     "P7346",
+     "P6366",
+     "P846",
+     "P10585",
+     "P7066",
+     "P10907",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q722$83275589-14C1-4C34-8E5D-1DC75D2DAE28",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "68b4a641ac65e82b5ab178eba7a4654b302b6cda",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 555,
+       "id": "Q555"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q722$3FBC5BFC-5C96-4462-802F-41E8CAE1B581",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7efd3d1af77198bc15851a81cc6e4f05041c5e82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6964,
+       "id": "Q6964"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q722$D9EC124C-9B90-4DFE-8EB8-DDA9AA9DED42",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "da5854375ba95adb990bd797b75a900679a2ab31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6964,
+       "id": "Q6964"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q722$9B0191E5-27B3-4FA2-97B6-694B7B4EA0BA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Corynex",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38919,
+ "ns": 860,
+ "title": "Item:Q7057",
+ "lastrevid": 292735,
+ "modified": "2026-12-22T15:44:38Z",
+ "type": "item",
+ "id": "Q7057",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glomula"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7057$F6BB0FB2-F76F-4E01-8D74-A7C9BBC7B923",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "36e8a0078cb78b8da0e72c7fdf94f60e9e357127",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 869,
+       "id": "Q869"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7057$B9D8170A-45A4-49C8-AEFD-77972EEB7103",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b6a6a861f1b1fd66b193ce91eaf408a1deef3ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 869,
+       "id": "Q869"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7057$9011C793-D963-4369-A9E3-5545691022B3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4ade861f3b76343c2d66bd3f376075d475ccc9c6",
+     "datavalue": {
+      "value": "Q1365864",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8ef4ef623005b4f829d63d5989cd2a28aa873d4a",
+       "datavalue": {
+        "value": "Pill millipede",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7057$3A4C92A6-C823-4946-B212-D7F418818C13",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

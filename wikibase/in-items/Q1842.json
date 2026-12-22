@@ -1,0 +1,333 @@
+{
+ "pageid": 30573,
+ "ns": 860,
+ "title": "Item:Q1842",
+ "lastrevid": 291750,
+ "modified": "2026-12-22T08:32:57Z",
+ "type": "item",
+ "id": "Q1842",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mariam"
+  },
+  "be": {
+   "language": "be",
+   "value": "Мар'ям"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Miriam Gruzínská"
+  },
+  "es": {
+   "language": "es",
+   "value": "Mariam"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Marie Bagration"
+  },
+  "ha": {
+   "language": "ha",
+   "value": "Mariam (ɗan Bagrat IV na Georgia)"
+  },
+  "he": {
+   "language": "he",
+   "value": "מרים בגרטיוני"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Մարիամ Բագրատիոնի"
+  },
+  "it": {
+   "language": "it",
+   "value": "Mariam (figlia di Bagrat IV di Georgia)"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "マリアム"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "მარიამი"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Mariam"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Mariam"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Maria (filha de Bagrate IV da Geórgia)"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Мариам"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Маријам (ћерка Баграта IV од Грузије)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "an Artsruni, of Abul Hamza's line, in the Gaiad (chapter 202)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "acf2bcea2cc3d5919436963e05b3e23b6f276bac",
+     "datavalue": {
+      "value": "8ae833af-be42-4441-8432-8be1df8d388a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1842$874D6BD8-81B0-495B-89BA-DF56A2C320BA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "12a578f4f9b9b6fd5c0c8a7601cae4c04d4d44a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1843,
+       "id": "Q1843"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1842$BE1D08CB-6FE8-4D1E-BA35-6283E291D464",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2700dee691fea3200fcec2e395c3044a93f182a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1844,
+       "id": "Q1844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1842$92ED704F-F597-40F4-B0C7-CDCE2D7EAD47",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1842$B592E640-6F2E-43D8-BE3B-2B4BE95D9203",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "51881b5eca64f8dcdf148eaa79efbc5c619b8f32",
+     "datavalue": {
+      "value": "Q3292369",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e9ce8289f46f51d5ce0dfcdfffd4a1f4f6c5c3be",
+       "datavalue": {
+        "value": "Mariam",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1842$F50EAFC3-660E-45B0-8A89-D1D2B443E026",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "a13d3c86251a321f131e7034a9087404cb63f115",
+     "datavalue": {
+      "value": "/m/0h_c29s",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1842$A3D36199-3B75-4062-832C-691F2C2CF1AE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "239d92a2ac2cf366c84d1805e7ffc2815621b007",
+     "datavalue": {
+      "value": {
+       "time": "+1050-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1842$633E6D4D-0E24-4E54-80F5-1AEA38921125",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mariam",
+   "badges": []
+  }
+ }
+}

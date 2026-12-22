@@ -1,0 +1,117 @@
+{
+ "pageid": 39093,
+ "ns": 860,
+ "title": "Item:Q7231",
+ "lastrevid": 292909,
+ "modified": "2026-12-22T16:02:13Z",
+ "type": "item",
+ "id": "Q7231",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Smiloda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7231$3323CFD2-745F-4AB4-8776-DB4936367D3F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a3a79f54c78be5fc3b2c8bf76a865e7aec3d9b6d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1177,
+       "id": "Q1177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7231$4331B07D-0883-4FAD-84D6-B5FEBA4DF43E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a5e4d5064cd33a5f802099d55b4873e789fdac51",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1177,
+       "id": "Q1177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7231$413C4B37-C15E-4124-971B-AFDF1361E6EC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d490bdde27cf1026a9bd318a7402a21851b362d0",
+     "datavalue": {
+      "value": "Q188717",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a6274a9b784a8bfae021531d824ae29f3378c53",
+       "datavalue": {
+        "value": "Smilodon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7231$EA80A9A1-6A4F-4685-B2DC-4873EBD11F22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

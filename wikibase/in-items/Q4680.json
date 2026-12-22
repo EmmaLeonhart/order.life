@@ -1,0 +1,100 @@
+{
+ "pageid": 36469,
+ "ns": 860,
+ "title": "Item:Q4680",
+ "lastrevid": 288596,
+ "modified": "2026-12-15T19:17:52Z",
+ "type": "item",
+ "id": "Q4680",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 180: Jesus"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4680$E6986C45-7A3C-4680-942A-B7F06F2F14D4",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a5d9684cf05463ccb0b1a44d717a5b136da3e33f",
+     "datavalue": {
+      "value": "180",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4680$42E9C323-5DCA-431F-9AD0-B8160C080B3E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "80e5aec6c274cf697f8b98cad6aac0e22181bb8e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4679,
+       "id": "Q4679"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4680$056F8965-75D7-4D43-B49E-C9EF641D37FC",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "1e1d0471aa684412b72e5ba56b49d5108727ebbd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4681,
+       "id": "Q4681"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4680$31465CD8-F5E4-4F2E-8ABF-70B3F620EB8B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

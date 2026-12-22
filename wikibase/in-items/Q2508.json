@@ -1,0 +1,298 @@
+{
+ "pageid": 31239,
+ "ns": 860,
+ "title": "Item:Q2508",
+ "lastrevid": 282433,
+ "modified": "2026-12-15T14:20:36Z",
+ "type": "item",
+ "id": "Q2508",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dmitry Komar"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Dmitrij Alexejevič Komar"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Dmitrij Alexejevič Komar"
+  },
+  "de": {
+   "language": "de",
+   "value": "Dmitri Alexejewitsch Komar"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Dmitrij Alexejevič Komar"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Дмитрий Алексеевич Комарь"
+  },
+  "tt": {
+   "language": "tt",
+   "value": "Дмитрий Комарь"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Комар Дмитро Олексійович"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "德米特里·科马尔"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "德米特里·科马尔"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "德米特里·科马尔"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "德米特里·科馬爾"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "killed in the tunnel, in the Gaiad (chapter 331)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b80575b8c1255cdd7c6694322740d7a0ae61d05c",
+     "datavalue": {
+      "value": "f83063ea-c62b-4d3e-a497-299fa817ddd7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2508$E063551A-CE10-414A-9527-981E9D94AE4A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2508$3195C591-0C8A-4D4F-88FC-A2339B9964B8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4a93b1c828aab32dd1895aaee6042d6427e3de92",
+     "datavalue": {
+      "value": "Q4229423",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "41bff4fe812ebbfd6d89c6ed4962c033acddd9e2",
+       "datavalue": {
+        "value": "Dmitry Komar",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2508$B799FF43-B75B-48AE-8364-39C4301ABBBB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b21a7deff20901ceed07fc052c1fe8e4cbd32ab6",
+     "datavalue": {
+      "value": {
+       "time": "+1968-11-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2508$BBDCD55A-D84E-4B8D-B3CA-53C9C28C4D87",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7b290af269d251430a70f2e6772cff011eac7c94",
+     "datavalue": {
+      "value": {
+       "time": "+1991-08-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2508$8DF62661-D126-4527-93FA-9D19C261BCB5",
+    "rank": "normal"
+   }
+  ],
+  "P2943": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2943",
+     "hash": "1eb48eea71d9a90d551dab4581489b8212779369",
+     "datavalue": {
+      "value": "1199",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2508$CB62C4E9-6525-49D6-AAB2-50CF6D1506A8",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "4508f328a583593349350009e8d41fae4e0abd93",
+     "datavalue": {
+      "value": "/g/122mr332",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2508$A4F5ACAB-7B81-4CD3-986A-0047F5AEE99F",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "4acf27e38ce55be483dc230be88ea77e470a7131",
+     "datavalue": {
+      "value": "246254073",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2508$C2726AEB-779E-46DC-B2EA-BB80B5F6FC0B",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "4d7f3be7a6e694f5037d5d3c33dd802c9b0aa9a6",
+     "datavalue": {
+      "value": "1286069",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2508$BDFADBFE-9161-4A86-BF95-858CA0AF96C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dmitry Komar",
+   "badges": []
+  }
+ }
+}

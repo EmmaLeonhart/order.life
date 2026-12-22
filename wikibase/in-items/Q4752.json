@@ -1,0 +1,100 @@
+{
+ "pageid": 36541,
+ "ns": 860,
+ "title": "Item:Q4752",
+ "lastrevid": 288668,
+ "modified": "2026-12-15T19:23:09Z",
+ "type": "item",
+ "id": "Q4752",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 252: The Unsealed Book"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4752$94089A96-5E7A-46A9-A7EC-6E83F6B83F39",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7baeb8708f2acee4f1e2578700396e83d0d19049",
+     "datavalue": {
+      "value": "252",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4752$445D1C0B-BB57-4BFC-A63F-848107CC7C61",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "07131338eca736a4011e081db290080c8d88daa0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4751,
+       "id": "Q4751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4752$10C0281B-ACD7-47DE-BB14-4277B3E43826",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f1d2acd772660fc01c36b4a18d7e516623ad51cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4753,
+       "id": "Q4753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4752$200515A1-AFE8-42DB-9C97-A8D9C4B50745",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

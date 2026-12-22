@@ -1,0 +1,104 @@
+{
+ "pageid": 30040,
+ "ns": 860,
+ "title": "Item:Q1309",
+ "lastrevid": 275312,
+ "modified": "2026-12-14T10:13:07Z",
+ "type": "item",
+ "id": "Q1309",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Set (god)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the Egyptian god the Hyksos worshipped, in the Gaiad (chapter 154)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b7370da7c9e28e22cb47ecd37c17205af92f194a",
+     "datavalue": {
+      "value": "239c801b-5068-4422-82c8-edb3186d4657",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1309$DA9AA370-D415-49D2-B01E-D91480F64402",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1309$93135DDA-6BF2-44B5-B6B5-5E6FD7D69E07",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Set (god)",
+   "badges": []
+  }
+ }
+}

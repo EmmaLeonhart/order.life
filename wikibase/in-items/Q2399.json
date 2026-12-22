@@ -1,0 +1,398 @@
+{
+ "pageid": 31130,
+ "ns": 860,
+ "title": "Item:Q2399",
+ "lastrevid": 282327,
+ "modified": "2026-12-15T14:12:19Z",
+ "type": "item",
+ "id": "Q2399",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anna Demidova"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Anna Stěpanovna Děmidovová"
+  },
+  "de": {
+   "language": "de",
+   "value": "Anna Stepanowna Demidowa"
+  },
+  "es": {
+   "language": "es",
+   "value": "Anna Demidova"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Anna Demidova"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Anna Demidova"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Աննա Դեմիդովա"
+  },
+  "id": {
+   "language": "id",
+   "value": "Anna Demidova"
+  },
+  "it": {
+   "language": "it",
+   "value": "Anna Stepanovna Demidova"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アンナ・デミドヴァ"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "ანა დემიდოვა"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Anna Demidova"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Anna Diemidowa"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Anna Demidova"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Anna Demidova"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Анна Степановна Демидова"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Anna Demidova"
+  },
+  "th": {
+   "language": "th",
+   "value": "แอนนา เดมิโดวา"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Anna Demidova"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "安娜·德米多娃"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the maid, killed with the family, in the Gaiad (chapter 312)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5b68517a51ba32c4d3db21fc606217e9274532b6",
+     "datavalue": {
+      "value": "0776050c-dc00-4000-ac99-852a566c4478",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$EF5DCF2B-7E9E-4EA7-91B0-00BC6B097064",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2399$3D0A3D86-2850-43F9-8182-43DF7E9B08A7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b65238cfb23949edc4a10f64f1d22d83fb882253",
+     "datavalue": {
+      "value": "Q2850496",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "03c32024e40dfaee2aa3a24823ab061b656695f2",
+       "datavalue": {
+        "value": "Anna Demidova",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2399$A28FEBAB-A9BB-415D-938E-D0BD59EF0A1D",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "190be66c73ee3184c97bfc9a84707a9071de7aee",
+     "datavalue": {
+      "value": "96920294",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$9B0F7F90-3376-4B5D-81F2-2B5040D80F12",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "827f37e99ccf372ac1da32292337eea394942d81",
+     "datavalue": {
+      "value": {
+       "time": "+1918-07-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2399$2689ED56-B9CB-45FC-9226-18F48FB29E4B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5b22b7d02a670c36f1a7e801c12292a91e1c532d",
+     "datavalue": {
+      "value": {
+       "time": "+1878-01-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2399$9A6907E3-51E2-48D6-8E8F-2FF116CD3F44",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "5ade2dbb01f9cd554f93b3f8006f0375e3dc4ad9",
+     "datavalue": {
+      "value": "/m/02pq0sb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$3FA6F9B2-ABD2-407B-8DF6-EE23B0496C5E",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "1970987c2bf54f07dfece0938b4e8dcbd2fbabb0",
+     "datavalue": {
+      "value": "0000000070064123",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$D431FD00-76EA-47A7-865F-47DF2AB43D3C",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "5ba5745ccbd4b6cc15b87da478647e3b10b9acbb",
+     "datavalue": {
+      "value": "no2009136720",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$9875D017-7444-4E6C-90B4-8711B242E618",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "d1449bc3e39383825787068aeb68d394323f4d09",
+     "datavalue": {
+      "value": "2587934",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$A7898E63-D1D2-4FF0-B0FD-F70CCDCBF8EC",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "bf48ccd07a340e84075226f234c625f64ea1a705",
+     "datavalue": {
+      "value": "1050972627",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$A6563650-D437-429C-84D2-FF41EA0ED1FF",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "3d74007c53b5f167e8374356f96b25aa5ab7fc77",
+     "datavalue": {
+      "value": "E39PBJrC9CXq7MT3HxRTYHpQMP",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$2F564E51-6F3E-4819-9545-4216F603144A",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "7ed119ebc16282294987cc7d990cdb3c13efbaf9",
+     "datavalue": {
+      "value": "person/63f3f8e2-17a2-4b65-928d-ddba8dee3c79",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2399$F3B8478A-397A-4EF6-8363-AA178EAAACAC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Anna Demidova",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,655 @@
+{
+ "pageid": 29876,
+ "ns": 860,
+ "title": "Item:Q1145",
+ "lastrevid": 294437,
+ "modified": "2026-12-22T18:35:44Z",
+ "type": "item",
+ "id": "Q1145",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Triceratops"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the three horns, in the Gaiad (chapter 106)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "27c1ea00a163b10f13741052eb19ea3567b6ebf7",
+     "datavalue": {
+      "value": "9307320e-4c8c-4213-afdd-b50d010e9cbe",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1145$CD643C5A-010A-4099-9DAE-8A7913F334B5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1145$CA398699-8E68-4DB2-97D9-5727C191B537",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5a7a06e55d1c553ceb84ab57ddc29676524213e6",
+     "datavalue": {
+      "value": "Q14384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "445fa8a9bab61d55b7c2d1baa14bd6e77e53148d",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4e4ef1471b2aed0f92fc752b7dd8c088db890154",
+       "datavalue": {
+        "value": "/m/0f6mr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e1a80c96d641ef5da50d12c0edb8f18472be2b00",
+       "datavalue": {
+        "value": "4531590",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "b3da20d87b9ccca330eb5e6efbf538239125e1b5",
+       "datavalue": {
+        "value": "4331835-6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "072743e458d37f9644771e3f0ee2c0f9cc245f8b",
+       "datavalue": {
+        "value": "38862",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "a108bf60d5d9535f732f958379babc850cef2dd9",
+       "datavalue": {
+        "value": "4823146",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "8a931575e857c4b7937878d0ce2ce9cf033de635",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "54efe82be3ebb40ea52ff882c87e3947abda1378",
+       "datavalue": {
+        "value": "4204642",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "62c6d82b8756208301ec281cc1ef2b65278222d2",
+       "datavalue": {
+        "value": "animal/Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "d99f984763789d42ffef3e842f590513c1296408",
+       "datavalue": {
+        "value": "triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "e00e118bae31ab7b5646ff97d7473b22ba68b181",
+       "datavalue": {
+        "value": "sh88000254",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "52733ae19b54dbe47011835a9adc27295dfd66a4",
+       "datavalue": {
+        "value": "13184650k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "1c4ed141cf2575d1c39f7c91e49576ab058ea884",
+       "datavalue": {
+        "value": "1023470",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "40726c33297d2f3e13128a237ef5677dc3ea1edc",
+       "datavalue": {
+        "value": "1517501",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "dce5659adc8388485cf8a3964baf888956937999",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Triceratops\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "09fc1afe948411b728a28f7d7f67a9bff4412c6f",
+       "datavalue": {
+        "value": "636240",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "0de9dd2fae45bcaa20da6f3fe0fa566466878b72",
+       "datavalue": {
+        "value": "2777683473",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "b7b341819a0f0acde60f949dea7f4b5d4a01b188",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "59fd57578455f7b9a29306d389659500b29e9303",
+       "datavalue": {
+        "value": "es.prehistorico:Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "1ae8a8be819e2c81fed981611201a05bfeb20393",
+       "datavalue": {
+        "value": "animals:Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "e3fb7e1ed25fd39f2f45de415394cabb07caef3e",
+       "datavalue": {
+        "value": "prehistoric-wiki:Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "f9d588bec2433da74e9fd88352d023cab1f4ef4f",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "51cae263202dddb45bd9b32a65016bc906e973ed",
+       "datavalue": {
+        "value": "987007546342205171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "dbf80b10ed6b6ee6a85838e85df988c9faf4d8cd",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "81db10a8309fbdf1f6af3d9d4366615ae5ab872e",
+       "datavalue": {
+        "value": "01706964-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "029b2787594eeae0187e8a69a2ce6898c4728290",
+       "datavalue": {
+        "value": "ph135643",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "322c79ce94ec34f5f2cd38cae4251da029f72d6d",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d5dd4ae0d3cecc7b3018f28a0103ee2a4b4a5aa9",
+       "datavalue": {
+        "value": "4947055",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12721": [
+      {
+       "snaktype": "value",
+       "property": "P12721",
+       "hash": "2758f8a52ece209765e9c003261b915cfb7e4cdc",
+       "datavalue": {
+        "value": "Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "d2be9204f8a3b0196a059a63ea1b301a4c113fe8",
+       "datavalue": {
+        "value": "es:Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "f35b34e4280595c02d3bd2c40ec4f08de63e6db3",
+       "datavalue": {
+        "value": "트리케라톱스",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "2a235b74173a717020c0c210ed75a705fe1b84d0",
+       "datavalue": {
+        "value": "concept/53385b27-33b3-4de4-885e-2767a76b6dcf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13797": [
+      {
+       "snaktype": "value",
+       "property": "P13797",
+       "hash": "0b81b8ad8a58f430badf84381215f2c80fed0995",
+       "datavalue": {
+        "value": "triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5395": [
+      {
+       "snaktype": "value",
+       "property": "P5395",
+       "hash": "69a0414b827ccf016373a88f3b1f42edddaf59da",
+       "datavalue": {
+        "value": "triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "f578ed04256766490bb4d7daf85ee85aaea161e4",
+       "datavalue": {
+        "value": "79042",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "0eb93858381e260e37a396ef236e3038e0fd7598",
+       "datavalue": {
+        "value": "567.9158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "be26b807d16f4b890cb4272f337769ad6f71170c",
+       "datavalue": {
+        "value": "0254096-Triceratops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "3a838de4aed5cb11c42d8c26fcbde1571e0a5265",
+       "datavalue": {
+        "value": "194345",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P227",
+     "P842",
+     "P846",
+     "P3417",
+     "P2924",
+     "P1417",
+     "P3219",
+     "P244",
+     "P268",
+     "P5055",
+     "P3151",
+     "P4839",
+     "P1245",
+     "P6366",
+     "P8408",
+     "P6262",
+     "P4342",
+     "P8189",
+     "P8313",
+     "P8814",
+     "P691",
+     "P12086",
+     "P9157",
+     "P12721",
+     "P12800",
+     "P8885",
+     "P13591",
+     "P13797",
+     "P5395",
+     "P508",
+     "P1036",
+     "P9322",
+     "P13613"
+    ],
+    "id": "Q1145$1FA40790-DD21-49AC-A4D6-E87FF4428E1C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e9f484bd73fcc9d349069b17a8b40e7f30bb66fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7202,
+       "id": "Q7202"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1145$82E438B1-C42F-44A5-9290-899BD193BCC2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a650582db563c799a9360eb3ada7eb8a67f53afa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7202,
+       "id": "Q7202"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1145$5D741EC2-B98D-49EE-B24B-D10F04676040",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Triceratops",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "pageid": 38952,
+ "ns": 860,
+ "title": "Item:Q7090",
+ "lastrevid": 292768,
+ "modified": "2026-12-22T15:48:00Z",
+ "type": "item",
+ "id": "Q7090",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Psila"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7090$DD2A84B1-CB28-4BE3-839C-BD7DED92D637",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "90b2823e883558818a4cc9219e605925033efec0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 951,
+       "id": "Q951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7090$8BE4E4C5-F15B-4899-A482-5E0352DFA138",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3fbbdf117c084e05a05dc661283ddb3422c7930c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 951,
+       "id": "Q951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7090$27483DA9-44E6-4F90-9412-386C2214A692",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9114466c524cf019f69fe6ffc114ab441e7bdbae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 949,
+       "id": "Q949"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7090$7A649733-35F2-4726-B5A6-41BA4DB30AA6",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5a4cb83d948b709aa93d5d169cf775016fc5d1b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7088,
+       "id": "Q7088"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7090$1CACF325-AA7D-42EB-8B8C-086027EDD8F6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "31f96eaf0da1bbf3d74f96a5b5be6f1ee5d9f7dd",
+     "datavalue": {
+      "value": "Q139732",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "21391d1e64f77ebbafcc9d97698265d4738d55e8",
+       "datavalue": {
+        "value": "Psilotum",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7090$69DED122-4CF1-495B-A33E-1D3E9372D629",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

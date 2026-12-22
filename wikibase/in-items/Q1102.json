@@ -1,0 +1,633 @@
+{
+ "pageid": 29833,
+ "ns": 860,
+ "title": "Item:Q1102",
+ "lastrevid": 294316,
+ "modified": "2026-12-22T18:23:34Z",
+ "type": "item",
+ "id": "Q1102",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chimaera"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Acanthus' son, the ghost sharks, in the Gaiad (chapter 72)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9672b2a77e7d07016c47df240cd50cea7ab50189",
+     "datavalue": {
+      "value": "743e0788-32b5-4cb0-859a-59dfa460842a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1102$2A7A40BD-87F4-4B16-8F52-3B7B513F8AF0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "367419f3058f77922005316cfe6de989e3046282",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 959,
+       "id": "Q959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1102$DA97A263-A435-4EDD-B76C-730898404B28",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1102$8A0C6686-BF14-47B2-8B1C-20D65C862EC0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cc42714f0911b35ead0680c61693d4cbb373c7c6",
+     "datavalue": {
+      "value": "Q5290058",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cbd9cb04ce258186e03461529e599ba22406db8c",
+       "datavalue": {
+        "value": "Chimaeriformes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "120403e86f7bf7247c84ec916c7b1e7e1a9fb02d",
+       "datavalue": {
+        "value": "8902",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "0a4b5460069f892682bbc38029f093b25db6c925",
+       "datavalue": {
+        "value": "161009",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "25bafeb68d86ed89aecf7cba50174ea11a33af0f",
+       "datavalue": {
+        "value": "7864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "7399a3ab47efc716222cb77a6f1b70628f2a2594",
+       "datavalue": {
+        "value": "10217",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "6b08f39cf5bdb0a0ee75174f194fd89404dd8812",
+       "datavalue": {
+        "value": "3000249",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "c1aa81d45d26782dd2393e250df68b1e59aa5936",
+       "datavalue": {
+        "value": "34790",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "525290f144c2ea002087b66778726b7e6da1ff5a",
+       "datavalue": {
+        "value": "880",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "75fd2fe4d65b6b4308922f360458e449c552fbe5",
+       "datavalue": {
+        "value": "300390510",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "11596cf64554ce657b01475ad147227ad9c6bcc0",
+       "datavalue": {
+        "value": "f0e70598-5386-4bdf-b1c7-21b8f17caf06",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "6a3f478552a481e6225948e8a07dda64aa192170",
+       "datavalue": {
+        "value": "NBNSYS0000173046",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "700dc469c72738b226f7843fa6dac54497a206b6",
+       "datavalue": {
+        "value": "Chimaeriformes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "5c70354453337c056880f149a0151bc0fbde33ac",
+       "datavalue": {
+        "value": "animal/Chimaerae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "1d2358498d1e620399d828d1923c2c67b2eb9d29",
+       "datavalue": {
+        "value": "animal/chimaera",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "76633f366acc76b467096c0592c0e30663c4e763",
+       "datavalue": {
+        "value": "animal/ratfish",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "b056b300dce9884d58d8d4bd1fc905488ffe7811",
+       "datavalue": {
+        "value": "4665451",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "33a77f6362f22d55d2e508768f7da8b144f12a1c",
+       "datavalue": {
+        "value": "026575",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "24a023f9ae1ca33bddf05b97df63a354bc7c7638",
+       "datavalue": {
+        "value": "11054",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "158174578c234704fd06c8781f929169ac75ad11",
+       "datavalue": {
+        "value": "4609156-7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "dd9db8b2894f8ac5a75ea6c83e304b0c35aa7ad6",
+       "datavalue": {
+        "value": "60451",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e8ffd937215b1c3f0592b53b3c3a2a599df91fd0",
+       "datavalue": {
+        "value": "/m/02gq_4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "d4eba7242db55cc0dffaa0256b8bf9861c02b1ed",
+       "datavalue": {
+        "value": "227",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "7e2ffd4f05baf44cc9aa94cf85a9b98228fec361",
+       "datavalue": {
+        "value": "290",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "30a31d5917b9cec120973fe745608149e5cf0bed",
+       "datavalue": {
+        "value": "03A3DB49-C050-B83F-82E7-C4FAFE187CBB",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "e8eed9bae393c4a7ec09556ad02372970951c14e",
+       "datavalue": {
+        "value": "03856F28-FF96-8140-14D7-FD2DA609FCCF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "58c87395692ba93cd300e67488531be7337d714c",
+       "datavalue": {
+        "value": "Chimaeriformes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "9fd51f0e7bd46dc2fc3b3560ca03733d4a50baeb",
+       "datavalue": {
+        "value": "havmus_-_orden",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "39ebee6d5113dfd0a888400c31cc2e8e95286067",
+       "datavalue": {
+        "value": "15396",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "223ab792c863ff4b56ab4932d2c4132517c19c14",
+       "datavalue": {
+        "value": "01483972-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "fd433871a2203a3defdfc4b5622ee5a6f16d9607",
+       "datavalue": {
+        "value": "X9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "94f0aeb4339e67410f61940b927cbb10e0e34471",
+       "datavalue": {
+        "value": "987007285647705171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "1ca661aca147107c05fdb9728a60447cb2eb7d94",
+       "datavalue": {
+        "value": "taxon/1BED6F55-3127-47DC-A247-D50EA796ACA4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "1679f08b39ac2db46beb8465a5753aa85af40e43",
+       "datavalue": {
+        "value": "550649",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "3d8729e5f792218d91d2ecd4fe73a750f194fa6c",
+       "datavalue": {
+        "value": "concept/414ce683-b03b-465a-96a1-c91c1766ae1f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P815",
+     "P685",
+     "P850",
+     "P1939",
+     "P842",
+     "P846",
+     "P1014",
+     "P2752",
+     "P3240",
+     "P4024",
+     "P1417",
+     "P2924",
+     "P4746",
+     "P5055",
+     "P227",
+     "P3151",
+     "P646",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P6039",
+     "P4342",
+     "P838",
+     "P8814",
+     "P10585",
+     "P8189",
+     "P9495",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q1102$97FBFF59-81DD-4C8C-B6F9-0A9E4D4510EF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "764d6cf11edba19d0b717026e52210930f48382b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7160,
+       "id": "Q7160"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1102$0DDBD42C-2DD7-4AC2-AB16-A4AB3B3AB7F7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7f417c08592c72f389da9ee8f9d4a9a5ef0c5700",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7160,
+       "id": "Q7160"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1102$6A849CCA-3170-4510-8F6E-9C3898B5F18D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chimaera",
+   "badges": []
+  }
+ }
+}

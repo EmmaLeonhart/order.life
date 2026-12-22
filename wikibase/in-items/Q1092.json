@@ -1,0 +1,863 @@
+{
+ "pageid": 29823,
+ "ns": 860,
+ "title": "Item:Q1092",
+ "lastrevid": 294272,
+ "modified": "2026-12-22T18:19:05Z",
+ "type": "item",
+ "id": "Q1092",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Conifera"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Gymnos' child, the conifers, in the Gaiad (chapter 69)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3c48838bee0c0f57d87b6df5c4c9bc3894cad547",
+     "datavalue": {
+      "value": "e55dea8b-316c-41ac-ac5e-d9a6de8a9e62",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1092$67E6077E-28B0-42F3-AFE0-E1A8760F04C3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ce7a779d32d7b3ae3d6138bb7c3c6e9fa8a312e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 944,
+       "id": "Q944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1092$EBF6A514-5E6D-493D-8B24-3ABD57700CE8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1092$1B62AF25-AFC5-4367-B93A-A279D19E55FB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "066920ed5a4658c89fe015d67e77364f22c47748",
+     "datavalue": {
+      "value": "Q132825",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5bb187b6f55123c44c9790e4d8337e21f4d1c4a9",
+       "datavalue": {
+        "value": "conifer",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "4f63c7b0e1fbd745c1cef66be63a733ba92d1329",
+       "datavalue": {
+        "value": "3312",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ae2db00206dcb404d59719272ee4384a2c918597",
+       "datavalue": {
+        "value": "/m/0hv3g",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "b833465901959794339f6019165de9d646934f22",
+       "datavalue": {
+        "value": "18024",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "2c8a0ceba75f9e0222080806bd5006a8b4092cab",
+       "datavalue": {
+        "value": "13532",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "52b426902c3a31bd9da81c09dfdb93d72b2ea72d",
+       "datavalue": {
+        "value": "300265702",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "582771b28eb433954c2b5030dca9e5e41b36431c",
+       "datavalue": {
+        "value": "75616c7d-4a77-4834-9340-fce3a4f4373e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "df4892eac3de7253052b24c20e9b2da58f9aca16",
+       "datavalue": {
+        "value": "319737",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "61539ed443e3f6809f448f1083c19efaee5b9f21",
+       "datavalue": {
+        "value": "101",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "21aabb125865ac9c6c2fb04fe00fe7ce5b49d362",
+       "datavalue": {
+        "value": "Pinophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "4584105e4970bcde73426f947d23aa53d97b4749",
+       "datavalue": {
+        "value": "conifers",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "93f4dfd92d5592a6f3b00234c471a696fe302c80",
+       "datavalue": {
+        "value": "1PINP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "491b3c826cb86e9632c55fd48151a4a11976758c",
+       "datavalue": {
+        "value": "82139",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "3f9b0c9db8f38d6ec4aed9db39aff018ee68ddaa",
+       "datavalue": {
+        "value": "Nadelbaum",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "a4cf5f33ec8e94f051a861ad81fa1dc76e7ce1d6",
+       "datavalue": {
+        "value": "plant/Pinophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "bb3e4c2f4c85f2f3aa05f31030039e20f8ca1487",
+       "datavalue": {
+        "value": "scot/4293",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "0ed26ed6a6461e5de40c2630266424517666a9f1",
+       "datavalue": {
+        "value": "5063",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "a12d9877ddc9188c62cb915d6f21beb3fcb04c31",
+       "datavalue": {
+        "value": "2776867504",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4e4c0fe7885bb1599ef16efbe15ae7b410ea1ae8",
+       "datavalue": {
+        "value": "2910780715",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "c5a78d3c49063cf05714f0d34869a3f1663bb944",
+       "datavalue": {
+        "value": "DivisionConiferophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8519": [
+      {
+       "snaktype": "value",
+       "property": "P8519",
+       "hash": "04bcdf517d08157a2156113a80aefe5669d749db",
+       "datavalue": {
+        "value": "68471",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "4e3b6c8f51f83b75acb6f40c7712f27e6e96b230",
+       "datavalue": {
+        "value": "43000116",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4527": [
+      {
+       "snaktype": "value",
+       "property": "P4527",
+       "hash": "d264acf74ca9036a4d1e3c771d344d7836ce251b",
+       "datavalue": {
+        "value": "9337",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "c6516b3767cc509288809f9bfcc9bf8b2407b24c",
+       "datavalue": {
+        "value": "13129600-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "a8c16e846dc10566c1fbfbb70e353981a99484c4",
+       "datavalue": {
+        "value": "11664286-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "b00ea144dcaefb4d73124b4421d3233485f9b7f1",
+       "datavalue": {
+        "value": "sh85031129",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "b3aa0c08a53aeffe995065818b1b2f879ed78e47",
+       "datavalue": {
+        "value": "119377828",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "99331d6d10fab67653236773ba691d727b2201ac",
+       "datavalue": {
+        "value": "1110",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "5586acf33d04c8e33f2de292d2573d541f1fe662",
+       "datavalue": {
+        "value": "14522",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6293": [
+      {
+       "snaktype": "value",
+       "property": "P6293",
+       "hash": "e7159e740bb836a456aca77f12a91f3acd09aebe",
+       "datavalue": {
+        "value": "Y95310",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8309": [
+      {
+       "snaktype": "value",
+       "property": "P8309",
+       "hash": "d6dca4a28d956b649dd368a8c8fa7203433010da",
+       "datavalue": {
+        "value": "18-23005",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "5be51c4e463739a56d43aa60d8f175aee8df92ec",
+       "datavalue": {
+        "value": "28532",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "7a401c1ae44ab412a05c736844d49906ee93a39f",
+       "datavalue": {
+        "value": "987007555423005171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9084": [
+      {
+       "snaktype": "value",
+       "property": "P9084",
+       "hash": "e40e3daf210356bb95acee6bfcf26851d5bb5329",
+       "datavalue": {
+        "value": "conifer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "9a4e21a7ce48aee98f72a2c22481a06c571093c5",
+       "datavalue": {
+        "value": "nauka_i_tehnika/biologiya/HVONIE.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8647": [
+      {
+       "snaktype": "value",
+       "property": "P8647",
+       "hash": "04b215d1d77a7ed3fde809a9f3de3802f32ac3e8",
+       "datavalue": {
+        "value": "sj2021055356",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4427": [
+      {
+       "snaktype": "value",
+       "property": "P4427",
+       "hash": "1cd0ed4631d8d6086cda5f38ca8858f39eb26405",
+       "datavalue": {
+        "value": "1262",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10690": [
+      {
+       "snaktype": "value",
+       "property": "P10690",
+       "hash": "498cc0938a1bb1fd6c12387c0b4f69d53e35920b",
+       "datavalue": {
+        "value": "1692",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "204db509f18f95a7f0015d2a046a8f4eaf3b887b",
+       "datavalue": {
+        "value": "0229c328-b79a-4122-a7e0-41cf072656be",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "92d1709464a7103236aaf9452f14e88594073358",
+       "datavalue": {
+        "value": "khvoinye-5edde7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "34a41406f3b26226c5e1bc80ccdf6e1456bb6f1d",
+       "datavalue": {
+        "value": "eu:Konifero",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "42f9f162a67659325a917b5984f0f7eccf6fec9d",
+       "datavalue": {
+        "value": "fr:Conifère",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5437": [
+      {
+       "snaktype": "value",
+       "property": "P5437",
+       "hash": "6d32afbfcdad0c3d806427817aec448c123fe11e",
+       "datavalue": {
+        "value": "2415",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7666": [
+      {
+       "snaktype": "value",
+       "property": "P7666",
+       "hash": "d4f3b39a94cc077b203a92a55ea5aa3a36ad0891",
+       "datavalue": {
+        "value": "pusunai",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "014abb6f3c0833a61709bae113e3833fdcdd6b68",
+       "datavalue": {
+        "value": "concept/59ae5273-9869-4a49-92f0-95f2cfa8036a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "4f3b217fbe68c670931354750854b326a9e98fb0",
+       "datavalue": {
+        "value": "585",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "eef1b5e8c9e1023bfd35e9b25b1a9c7164dd1aa1",
+       "datavalue": {
+        "value": "rpzpnw8m",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7691": [
+      {
+       "snaktype": "value",
+       "property": "P7691",
+       "hash": "46ae1cad25121be2d734999d1fc4d3c3c5db956f",
+       "datavalue": {
+        "value": "conifers",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "7b11e6c21b78ac6107c7a999ecf2ae4fb90df675",
+       "datavalue": {
+        "value": "101235",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P815",
+     "P1051",
+     "P1014",
+     "P2752",
+     "P3151",
+     "P846",
+     "P3417",
+     "P3827",
+     "P3031",
+     "P842",
+     "P6573",
+     "P1417",
+     "P7033",
+     "P1245",
+     "P6366",
+     "P8408",
+     "P8519",
+     "P960",
+     "P4527",
+     "P8814",
+     "P244",
+     "P268",
+     "P508",
+     "P2347",
+     "P6293",
+     "P8309",
+     "P2004",
+     "P8189",
+     "P9084",
+     "P6385",
+     "P8647",
+     "P4427",
+     "P10690",
+     "P12292",
+     "P11514",
+     "P12800",
+     "P5437",
+     "P7666",
+     "P13591",
+     "P1036",
+     "P13204",
+     "P7691",
+     "P4802"
+    ],
+    "id": "Q1092$B1EEF78A-F753-451A-B289-5A43E33906BB",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebf60952a07c4b7b115770efa8282884d37b9af9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7086,
+       "id": "Q7086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1092$31709997-3E7F-4BB8-B7C5-4EE2994F3AA1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d8fbee518ba2b1c44c6cf4a8c1d56ebe041540d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7151,
+       "id": "Q7151"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1092$DE913EBD-CB46-445A-9B6E-BBD6C73D5925",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fc504aca616e6dc9b946cfa6fa18a8e87048fb2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7151,
+       "id": "Q7151"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1092$B1C93F91-08F3-46D4-B66F-00087A33E88B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Conifera",
+   "badges": []
+  }
+ }
+}

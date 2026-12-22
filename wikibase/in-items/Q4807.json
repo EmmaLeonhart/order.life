@@ -1,0 +1,100 @@
+{
+ "pageid": 36596,
+ "ns": 860,
+ "title": "Item:Q4807",
+ "lastrevid": 288723,
+ "modified": "2026-12-15T19:27:14Z",
+ "type": "item",
+ "id": "Q4807",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 307: The Card and the Name"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4807$831AD7D9-6072-4A37-B409-B54A83467759",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ce9a4b0b3f4fcfecd277f0d9a015a53aa2ec1cf2",
+     "datavalue": {
+      "value": "307",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4807$4031C3FE-E035-4D15-8DFB-6343A3F82468",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "087e49a85853819ebf3e92d80ee5317309548827",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4806,
+       "id": "Q4806"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4807$DC896591-E793-47DC-83E5-CA380D946EFD",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d91af64dd939a69a301e10522162eb56864708bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4808,
+       "id": "Q4808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4807$16AEEC51-9608-4054-8D48-A866DDFFB8CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

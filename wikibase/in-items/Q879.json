@@ -1,0 +1,331 @@
+{
+ "pageid": 29610,
+ "ns": 860,
+ "title": "Item:Q879",
+ "lastrevid": 293882,
+ "modified": "2026-12-22T17:39:34Z",
+ "type": "item",
+ "id": "Q879",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Astrops"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hestracon's son, in the Gaiad (chapter 52)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7058a2e59f974cdeb6bae1189440952ff28d328c",
+     "datavalue": {
+      "value": "386435fe-8f60-42b8-9fda-c8426dafe51d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q879$0A9D22CF-E3C2-41FF-9893-7E753AC8233E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "33c98812be55348b08557d4cd6e62b9bef2e5d3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 878,
+       "id": "Q878"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q879$53C1C693-F410-4721-9FD8-947997BC6682",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q879$147CE28A-6C85-4960-BD23-6063D8A383A3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0b8200b2c9a36aa4a0d769b86ca8bfa7952897f7",
+     "datavalue": {
+      "value": "Q3014818",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "836861c9526ef2af0bb4053f38ee924c38159c5b",
+       "datavalue": {
+        "value": "Astraspis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "8c4d893b05278d02d535469ed734f977ba9b3e79",
+       "datavalue": {
+        "value": "/m/0fk6mw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "99547229dcfdb0fd0f063a4468358e87cabc8eb5",
+       "datavalue": {
+        "value": "4656193",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "efb4936aa730c21c42d1917c20e87d2a8708bcb4",
+       "datavalue": {
+        "value": "4842460",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "a6eebb8c1b6a946c8b5fefb25860113e3feb42de",
+       "datavalue": {
+        "value": "1347523",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "af2e1b46e84e7f844a22138e4ff3e89888ea5913",
+       "datavalue": {
+        "value": "34146",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "97c7c3e8bb30bb1c4659eb9263ac83339f8973e8",
+       "datavalue": {
+        "value": "2777568395",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "eaeb852c507477ce5bac66125584a615588d61c8",
+       "datavalue": {
+        "value": "Astraspis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "9dcc498a34239d6c6baee192b5f946e90c586e75",
+       "datavalue": {
+        "value": "4140208",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P846",
+     "P5055",
+     "P842",
+     "P6366",
+     "P4342",
+     "P9157"
+    ],
+    "id": "Q879$ACF91207-B520-4F22-A169-113EEB42AB00",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5836ceb2b97e49a2db66714d2ad6b4e60085f748",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7061,
+       "id": "Q7061"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q879$D9378900-3932-4E25-A73A-BA4F72FA0B82",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0f3875e7e6b058411348ae98a7bb907738d87bef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7061,
+       "id": "Q7061"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q879$62D1676D-3BB1-44A8-9F3B-3E496F487005",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Astrops",
+   "badges": []
+  }
+ }
+}

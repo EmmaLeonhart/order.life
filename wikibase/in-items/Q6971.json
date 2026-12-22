@@ -1,0 +1,117 @@
+{
+ "pageid": 38833,
+ "ns": 860,
+ "title": "Item:Q6971",
+ "lastrevid": 292649,
+ "modified": "2026-12-22T15:36:11Z",
+ "type": "item",
+ "id": "Q6971",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Annelidina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6971$01AFEA6B-0501-4929-BE6E-4B21B0359CA2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d4d7d6743ab36469b90018bb4967230cc8d06020",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 734,
+       "id": "Q734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6971$CBF23885-841C-439A-BB13-7411192CB62A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c0a282fa24b8ee0fe7926fc70ee0394cb85ba2bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 734,
+       "id": "Q734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6971$8FEA7598-87DE-4354-B5B2-E66156D9DA54",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bd199ff31d3a639f3bd6cf5cf3828187436613b5",
+     "datavalue": {
+      "value": "Q25522",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "25beb6eb684514df5b96e607c57798df098ce65f",
+       "datavalue": {
+        "value": "Annelida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6971$4F24EA4C-0E87-4F6F-AE0B-262CECED8889",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

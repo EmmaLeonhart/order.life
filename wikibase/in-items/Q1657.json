@@ -1,0 +1,282 @@
+{
+ "pageid": 30388,
+ "ns": 860,
+ "title": "Item:Q1657",
+ "lastrevid": 281622,
+ "modified": "2026-12-15T13:18:22Z",
+ "type": "item",
+ "id": "Q1657",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Heraclius"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Heraklius"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Heraklius"
+  },
+  "de": {
+   "language": "de",
+   "value": "Heraklius"
+  },
+  "el": {
+   "language": "el",
+   "value": "Ηράκλειος"
+  },
+  "es": {
+   "language": "es",
+   "value": "Heraklius"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "آنتی پاپ هراکلیوس"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Héraclius"
+  },
+  "gsw": {
+   "language": "gsw",
+   "value": "Heraklius"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Heraklius"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Heraclius"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Heraclius"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Heraclius"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "herakliu"
+  },
+  "ta": {
+   "language": "ta",
+   "value": "எதிர் திருத்தந்தை எராக்லியசு"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Heraclius"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "希拉克略"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who won the Cross back, in the Gaiad (chapter 186)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "61fb149daffc8fc6e535b0f57ecc07b482ec084f",
+     "datavalue": {
+      "value": "4e74352b-c27a-4216-b2eb-cbff6ad2913e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1657$01932514-26C5-48C8-911B-791D56BE813B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1657$6F7B68E4-C5D1-4FE1-A4CD-1D191BC68042",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "367438635eab4405627145cfe01e55bba775e684",
+     "datavalue": {
+      "value": "Q1607774",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e870282dba3eab12be8617a2e4810cf6651cc73d",
+       "datavalue": {
+        "value": "Heraclius",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1657$66C092A7-AE9C-474E-9881-1282746DEC8F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3c25e1f2605dd6ca7cd7bb15fe6a711269c45a86",
+     "datavalue": {
+      "value": {
+       "time": "+0400-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1657$F89DE1A2-FC66-4082-9525-1324619233B9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9572fe27a169db13b53093c0dcde1fa841c8bf0a",
+     "datavalue": {
+      "value": {
+       "time": "+0250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1657$CA43EE9D-8FC5-4FF6-8544-D22802420693",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "c46745180dcf0d37454449d5ef3c0380cc9c615e",
+     "datavalue": {
+      "value": "/g/1234n3vw",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1657$60FC8484-845C-4133-B4DD-7DD1E7B21676",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "94bd173ee5e030c8dadc696535a3a383cf0fd0af",
+     "datavalue": {
+      "value": "/g/11h77prrnn",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1657$54D2B07E-3FBA-4637-AC18-A5B4E758EA17",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Heraclius",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "pageid": 29578,
+ "ns": 860,
+ "title": "Item:Q847",
+ "lastrevid": 293762,
+ "modified": "2026-12-22T17:27:33Z",
+ "type": "item",
+ "id": "Q847",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Venus (ch 46)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Clammon's daughter, mother of the Venus clams, in the Gaiad (chapter 46)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e875455e31c961816bfbdd810ccdecfc604f61a6",
+     "datavalue": {
+      "value": "4bff6361-b371-4e9c-a026-3e5364e762b4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q847$F171BC5A-4ECA-4609-9443-A9109BC32786",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09ae88e834b77a8d8844ec78472ae57266aa0621",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 838,
+       "id": "Q838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q847$6B894F2D-37C5-4EA2-B111-CB6557C5C88C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q847$C16D20A6-1880-4095-83B1-C1FD22B13805",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d2f0d59b41f3b21696fee0c98c8095f15e8f2541",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7034,
+       "id": "Q7034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q847$885881A5-F72D-46BD-A0A8-F9C6EA5E6BA4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Venus (ch 46)",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36587,
+ "ns": 860,
+ "title": "Item:Q4798",
+ "lastrevid": 288714,
+ "modified": "2026-12-15T19:26:36Z",
+ "type": "item",
+ "id": "Q4798",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 298: The Engine That Weaves"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4798$53FE719D-E726-4EEA-A71D-D1FCD628ACCA",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d2e4c767ca4fa380011ddbb1675f642dca3f8244",
+     "datavalue": {
+      "value": "298",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4798$660E52F8-850B-489F-AFDE-A6C76103EC3D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "797bda8651634d3ba8354c6f7c96a1b5ee8515b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4797,
+       "id": "Q4797"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4798$8D4BEAD6-314F-4336-9331-3935A59F22B0",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f5c890d5136a3f83905300afad6de5c91c365ab4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4799,
+       "id": "Q4799"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4798$A7BA34ED-38FD-42DF-A031-8F4F802F4A62",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

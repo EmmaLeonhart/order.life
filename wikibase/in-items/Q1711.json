@@ -1,0 +1,385 @@
+{
+ "pageid": 30442,
+ "ns": 860,
+ "title": "Item:Q1711",
+ "lastrevid": 281674,
+ "modified": "2026-12-15T13:22:21Z",
+ "type": "item",
+ "id": "Q1711",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nizar"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "نزار المصطفى لدين الله"
+  },
+  "be": {
+   "language": "be",
+   "value": "Абу Мансур Нізар"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Nizar ibn al-Mustànsir"
+  },
+  "de": {
+   "language": "de",
+   "value": "Nizar ibn al-Mustansir"
+  },
+  "el": {
+   "language": "el",
+   "value": "Νιζάρ ιμπν αλ-Μουστανσίρ"
+  },
+  "es": {
+   "language": "es",
+   "value": "Nizar ibn al-Mustansir"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "نزار"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Nizar ben al-Mustansir"
+  },
+  "he": {
+   "language": "he",
+   "value": "ניזאר אל-מצטפא לדין אללה"
+  },
+  "id": {
+   "language": "id",
+   "value": "Nizar bin al-Mustansir"
+  },
+  "it": {
+   "language": "it",
+   "value": "Nizār ibn al-Mustanṣir bi-llāh"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ニザール・ブン・アル＝ムスタンスィル"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Nizar"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Nizar Ibn al-Mustansir"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Абу Мансур Низар"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Nizar"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Ebû Mansûr Nizâr el-Mustafâ li-Dîn’il-Lâh"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Абу Мансур Нізар"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Nizor ibn al-Mustansir"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "尼扎里·伊本·穆斯坦綏爾"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Adnan's line, in the Gaiad (chapter 191)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f651ef948b775049e803917fbf20d08c6b8f76b5",
+     "datavalue": {
+      "value": "dbc78c8d-050d-48d5-9696-76da6558ec47",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$F3C6D875-87A9-49F5-8D8A-4CA0CCC2B98F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1711$7294AA9C-405A-4C54-89E5-4B4AED9B8826",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a411ae468bc76e70e200e535a93f2302098df376",
+     "datavalue": {
+      "value": "Q2634332",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e1a6c24e398ad735282af51c1981abcf1889e3ef",
+       "datavalue": {
+        "value": "Nizar",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1711$E23BF6CD-60AA-401A-A7F4-751449075E6E",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "92c731c8d456285fc38cb25bfbe813c694ea7fba",
+     "datavalue": {
+      "value": "/m/06v0pl",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$3607EDE5-FC86-461E-AD74-E8F5BF0CDB5E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3e959d9617068a5a81450efcd7aabcd798f5d1c5",
+     "datavalue": {
+      "value": {
+       "time": "+1045-09-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1711$93F6CED4-180C-4906-8CA7-7A85AB8E3649",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9a54caa93869004c37355e628a6872be13a3d7fa",
+     "datavalue": {
+      "value": {
+       "time": "+1097-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1711$B2B3847D-AA3E-48D8-A49C-B1170C256477",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "9a86ad48f1a0dd2cb850ddf3b2e675622cd14f95",
+     "datavalue": {
+      "value": "I00303285",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$13EC8C7C-D7FF-4B1D-A971-930A2E4945D7",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "e2f76760f3af9250ff2a426d6e1acc596579122a",
+     "datavalue": {
+      "value": "2544872",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$77A78355-DCC0-4F10-8B33-5B4A60627C98",
+    "rank": "normal"
+   }
+  ],
+  "P9879": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9879",
+     "hash": "777f9f4be4c8e5ef8ed2988e82aea001faceb730",
+     "datavalue": {
+      "value": "COM-40605",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$3FD3B5C7-FA37-480C-A407-7FB0A422FCC2",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "e65efc355e06225293551dec26a3ccb58a414b1c",
+     "datavalue": {
+      "value": "1218802",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$8FD1FF71-F834-40E1-8DA7-FB5DA56AEC56",
+    "rank": "normal"
+   }
+  ],
+  "P11835": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11835",
+     "hash": "c6eb9dd13a18ae1b728cb2358a7a84feee0c2bc1",
+     "datavalue": {
+      "value": "10140",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$C9E790B9-F490-4B09-B078-0CE3FF96BC10",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "a948522cc812d27c7e04e2b785b57883498e8b16",
+     "datavalue": {
+      "value": "biography/Nizar",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1711$E031CE59-F0F3-418D-B8E1-C467A5A6F248",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nizar",
+   "badges": []
+  }
+ }
+}

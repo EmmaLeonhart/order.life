@@ -1,0 +1,684 @@
+{
+ "pageid": 30911,
+ "ns": 860,
+ "title": "Item:Q2180",
+ "lastrevid": 282117,
+ "modified": "2026-12-15T13:56:09Z",
+ "type": "item",
+ "id": "Q2180",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amakusa Shirō"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "أماكوسا شيرو"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "اماكوسا شيرو"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Amakusa Širó"
+  },
+  "de": {
+   "language": "de",
+   "value": "Amakusa Shirō"
+  },
+  "es": {
+   "language": "es",
+   "value": "Amakusa Shirō"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "آماکوسا شیرو"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Shirō Amakusa"
+  },
+  "id": {
+   "language": "id",
+   "value": "Amakusa Shirō"
+  },
+  "it": {
+   "language": "it",
+   "value": "Amakusa Shirō"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "天草四郎"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "아마쿠사 시로"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Amakusa Shirō"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Shirō Amakusa"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Amakusa Shirō"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Amakusa Shirō"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Амакуса Сиро"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Amakusa Shiro"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Амакуса Широ"
+  },
+  "tl": {
+   "language": "tl",
+   "value": "Shiro Amakusa"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Сіро Амакуса"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Amakusa Shirō"
+  },
+  "wuu": {
+   "language": "wuu",
+   "value": "天草四郎"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "天草四郎"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "young head of the Shimabara rising, in the Gaiad (chapter 274)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c700034e9a6eabd67f1daa8a04ff23b803dbec98",
+     "datavalue": {
+      "value": "60067549-0dff-4f82-af16-cc4431fb6699",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$05AF6999-91D5-445F-AA0C-4949C2C2C61E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2180$FC05CECA-275C-41ED-B8D4-3281D694A505",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "18f77eb4ff0f2f860bafe0d7dc463baf877882aa",
+     "datavalue": {
+      "value": "Q452628",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3d035fae78eee67f4ec43bf7ea3fbae3fbddca4b",
+       "datavalue": {
+        "value": "Amakusa Shirō",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2180$E0204A04-730D-4AF9-8452-86AAF45EE0FE",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "14a3326ae7ca6110d7f164daabf67a1d618254b9",
+     "datavalue": {
+      "value": "60525239",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$BD628320-226C-4BDA-BCA8-1BC942E080C4",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "1f4bd9998e7c6683b6cb8fb4a73a02b47ed672db",
+     "datavalue": {
+      "value": "n85206965",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$D4CD000E-EEBC-496E-B11E-096C7D1D15BF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "61da2ffcbcfbfe1180769fbefbc23bb63ffff53a",
+     "datavalue": {
+      "value": {
+       "time": "+1638-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2180$8A476D87-3A82-45E6-BB7A-CDD9615DE0BA",
+    "rank": "normal"
+   }
+  ],
+  "P349": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P349",
+     "hash": "2534fd72053ed7453773ccf2207f3c992c9096b6",
+     "datavalue": {
+      "value": "00269180",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$6F27C11B-0833-4350-B62A-013B5EDFC5DC",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "2be9b83c6716d9cabdae3cebbf8e908c16fd44e1",
+     "datavalue": {
+      "value": "/m/01zhkq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$83A8A7C2-A9C1-43AF-9360-8BE4E1940011",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2d508401fc5150b4aeb4353018f7bd56da9c2b66",
+     "datavalue": {
+      "value": {
+       "time": "+1621-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2180$29545B50-A4B5-4C05-A4AC-06D3E2FE1053",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "91f82ff3ae4f9a057ef9760cfc66ed3f9d37c27d",
+     "datavalue": {
+      "value": "1804331",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$4F9424F6-CB80-413F-B507-08A2FFE02326",
+    "rank": "normal"
+   }
+  ],
+  "P1015": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1015",
+     "hash": "bdf8fef9bcf2544f44df47044e6e7606939dd5b3",
+     "datavalue": {
+      "value": "4016255",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$C4CF7556-242B-418A-B247-912E4D416D43",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "f0192cf6452ca156ea5e461f1846e239db75a72f",
+     "datavalue": {
+      "value": "0000000025376128",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$358F888B-566D-4E15-9540-F85C11E3778E",
+    "rank": "normal"
+   }
+  ],
+  "P949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P949",
+     "hash": "0885603f2e6d000adfc3c526952fa2286d777cad",
+     "datavalue": {
+      "value": "002144724",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$AB58841C-2C0B-4143-BE53-7EFD8BD6B743",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "ee2d6aa4d6542250943d1f3f0c02f0aad23f498c",
+     "datavalue": {
+      "value": "biography/Amakusa-Shiro",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$89B8146F-2A6A-4898-89F0-1DBD50C3F786",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "b81d16d8a2cc834d7c660e4617a030d1afb554c0",
+     "datavalue": {
+      "value": "168000296",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$E82BCD5F-508E-4D0A-ABFA-B3822BA4337D",
+    "rank": "normal"
+   }
+  ],
+  "P5909": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5909",
+     "hash": "dcea12edafe4ef0e64e0f488a75d4f8caf12cf21",
+     "datavalue": {
+      "value": "9811115564703406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$DD903083-6F64-4B8F-AB6A-1C04BB18398A",
+    "rank": "normal"
+   }
+  ],
+  "P5337": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5337",
+     "hash": "dbc126a33fe50e7bf96066e7de08c6f3ddc57b22",
+     "datavalue": {
+      "value": "CAAqIggKIhxDQkFTRHdvSkwyMHZNREY2YUd0eEVnSnFZU2dBUAE",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$4BAEBB52-801F-4CD4-8DEC-06873B47449E",
+    "rank": "normal"
+   }
+  ],
+  "P2581": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2581",
+     "hash": "eca48c387e0f5e26ba1354ed0c74ba501b239c83",
+     "datavalue": {
+      "value": "02876730n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$3BD6F243-E27D-4F72-8B9B-8CCFCF742DD0",
+    "rank": "normal"
+   }
+  ],
+  "P6900": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6900",
+     "hash": "f2d7fc1427404c295165c3948becfe8cff17c0c7",
+     "datavalue": {
+      "value": "天草四郎",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$F78D79E1-F813-42CF-9875-C178B820DA20",
+    "rank": "normal"
+   }
+  ],
+  "P7506": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7506",
+     "hash": "f58fec9c4d1da0ce95df3d8ebae751d305bb2034",
+     "datavalue": {
+      "value": "3352444",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$0878BE9C-7316-4884-8C1A-0CCEC83105CE",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "46e94853bd98bda9c717c5ab066ad019166aceb1",
+     "datavalue": {
+      "value": "987007605478405171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$37C3E5DD-5FBD-4B7D-97DF-94E2780EA563",
+    "rank": "normal"
+   }
+  ],
+  "P8885": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8885",
+     "hash": "899b1e6e5d0ca3e5807584202479cb7de76aa004",
+     "datavalue": {
+      "value": "아마쿠사 시로 도키사다",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$4CBB4C5A-AC9F-4196-A587-9210784C8A29",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8885",
+     "hash": "6ac8d6271619b0570780e8b146028dadb25595a4",
+     "datavalue": {
+      "value": "아마쿠사 시로 토키사다",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$1873A22C-BE2B-4B1F-9790-15F1881BAC46",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "e9861cb6992a5fb6f780bcb26e5f67d7421eec9b",
+     "datavalue": {
+      "value": "1345015",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$24C08CA6-C835-48EB-821E-1D45AEBE687D",
+    "rank": "normal"
+   }
+  ],
+  "P6698": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6698",
+     "hash": "1ec31bfa5451e88b9956d660c0f8a760b6666d70",
+     "datavalue": {
+      "value": "天草四郎(益田時貞)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$A18A1C56-AE1D-40A0-B53D-67A415D9FC57",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "c70a71db93a6426bee2f2c67b27c67cb9b80c3ee",
+     "datavalue": {
+      "value": "E39PBJmXMtQbCbpPP6gF9wrpfq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$B5739E17-7C57-493D-9767-CE37E7815BE2",
+    "rank": "normal"
+   }
+  ],
+  "P11408": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11408",
+     "hash": "6b5b333299b457fd4f32aa7bafc996d84d7e749c",
+     "datavalue": {
+      "value": "天草四郎",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$1FA77004-08C3-4E49-BCFA-95CB58629080",
+    "rank": "normal"
+   }
+  ],
+  "P15129": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P15129",
+     "hash": "440eac0b6a712633b2108c07baa74086861739d5",
+     "datavalue": {
+      "value": "CUL/天草四郎",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$AE7A78AC-3407-4614-8B3F-61B7360C7DE3",
+    "rank": "normal"
+   }
+  ],
+  "P14983": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14983",
+     "hash": "f4f5a963dbcc430137bcbc48c8db78b85e54f5d2",
+     "datavalue": {
+      "value": "5451193",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2180$F7C44763-D455-4C28-8587-6911265E5C9D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Amakusa Shirō",
+   "badges": []
+  }
+ }
+}

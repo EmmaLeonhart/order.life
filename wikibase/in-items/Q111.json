@@ -1,0 +1,255 @@
+{
+ "pageid": 14212,
+ "ns": 860,
+ "title": "Item:Q111",
+ "lastrevid": 291910,
+ "modified": "2026-12-22T08:56:43Z",
+ "type": "item",
+ "id": "Q111",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Firmicutie"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Fermus, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2746b27a2cd5574f1f7f5299dc803ce9cab429c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 97,
+       "id": "Q97"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q111$24A55E6B-4062-4872-ACFB-A9378C12748D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "aedd2b9b06560cf34caadbd67b691b63356f58b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 124,
+       "id": "Q124"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q111$5567256C-9E56-4B8A-9F47-CAA8CB8CE71C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b33e4a819b76bd1b209471476e6039ee044ff07b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 112,
+       "id": "Q112"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q111$D0A63273-CABF-45F5-A7A7-ECCB7D6E1AFF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3aa40a0610d6cdc326658614336b2dd269b51ace",
+     "datavalue": {
+      "value": "Q149075",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1bff8b822176e3b28745f2f3a2c4d0fbe9b7125a",
+       "datavalue": {
+        "value": "Firmicutes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q111$26747ED9-85C8-46E8-9C3E-135A463107FD",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "537c3d2636c834e416f22f85ca749ec4ba20b241",
+     "datavalue": {
+      "value": "3ee3e381-dce1-41a4-8f5a-08dd1fe00f78",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q111$A1BECCBB-436E-486B-A93F-A96CF1AAEB8C",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q111$89E50719-1C50-4C48-8F6C-EEDF711EB43E",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "376068b53932390f355411fc3aef14affe852767",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 97,
+       "id": "Q97"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q111$E232BB18-3764-4125-AFC9-122E4C905AE7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q111$71C27CB4-7700-4C7B-B162-8BB1C2763796",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Firmicutie",
+   "badges": []
+  }
+ }
+}

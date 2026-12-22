@@ -1,0 +1,100 @@
+{
+ "pageid": 36579,
+ "ns": 860,
+ "title": "Item:Q4790",
+ "lastrevid": 288706,
+ "modified": "2026-12-15T19:25:58Z",
+ "type": "item",
+ "id": "Q4790",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 290: The Four Treasuries"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4790$78050BD6-411C-4520-A7CC-0F8BF8AD1F38",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "78fbc040e92dfc626b30fd69b48a7b8507e225e5",
+     "datavalue": {
+      "value": "290",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4790$FFB2AEFD-DED8-49BB-990C-55D051C2223F",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "14970b2f424ba85d30ca2e9f759d4f6e75dec654",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4789,
+       "id": "Q4789"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4790$E9AA7914-FE3E-465C-9412-7634A2924859",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "9d82e10e3213daf7a3686d901ff3656ab8a49d9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4791,
+       "id": "Q4791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4790$D5EA2CB2-47F7-4B02-906C-D658CB0ADDBA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

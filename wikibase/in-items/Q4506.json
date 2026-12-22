@@ -1,0 +1,100 @@
+{
+ "pageid": 36295,
+ "ns": 860,
+ "title": "Item:Q4506",
+ "lastrevid": 288422,
+ "modified": "2026-12-15T19:04:55Z",
+ "type": "item",
+ "id": "Q4506",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 6: Life Begins on Hesper"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4506$4F7F23A8-537E-4297-BEBE-1C4121C768B9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "32387bd293902a2430b5bb680033d36ecea00dd0",
+     "datavalue": {
+      "value": "6",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4506$001EDAB1-5FDF-4E59-9DEC-8797C770F08A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "d80859d92992fe7c39f573f3813eddb8727dac30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4505,
+       "id": "Q4505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4506$1253732A-FCC7-45DB-9BCC-1954B9EB1954",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3e279e2ffed819e59c41381af1f197f1cfdde8e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4507,
+       "id": "Q4507"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4506$F3659CC4-B85B-4260-A883-25150ACCE8BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

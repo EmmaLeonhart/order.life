@@ -1,0 +1,100 @@
+{
+ "pageid": 36644,
+ "ns": 860,
+ "title": "Item:Q4855",
+ "lastrevid": 288771,
+ "modified": "2026-12-15T19:30:51Z",
+ "type": "item",
+ "id": "Q4855",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 355: The Shell and the Two Fields"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4855$4ADF148C-65BC-4F0A-B260-7731BD62FEFF",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "91e90772e604a358510b418f699e7dc2411d9cd9",
+     "datavalue": {
+      "value": "355",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4855$E8589D1C-2A02-472F-8E3E-DBC0F6001E22",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2ee2aa58c5780d8ae69f65179a3e8cbf7eed41e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4854,
+       "id": "Q4854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4855$7B8D0D96-A272-4A09-9554-984242F8332B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b6ae60e434454da2dc02ef513316ed29458a388a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4856,
+       "id": "Q4856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4855$3FAEF295-A625-4D45-AFD2-7B61FF826098",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36619,
+ "ns": 860,
+ "title": "Item:Q4830",
+ "lastrevid": 288746,
+ "modified": "2026-12-15T19:28:57Z",
+ "type": "item",
+ "id": "Q4830",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 330: The Source Book"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4830$6FFCD7A2-D136-4B2D-93E1-E6E4B62AF194",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d4723d749dd9f03d46202ec423369e7b6cb45845",
+     "datavalue": {
+      "value": "330",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4830$96484784-EBE8-4554-871D-7645B5E48E49",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a15b92092231bea64381dec2839f532f19d7e91e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4829,
+       "id": "Q4829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4830$F6594FFC-C170-49A0-BB0D-FAAB3E74E0E2",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7cb113a9672ec092a16d051516d0e5cc8e42ab64",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4831,
+       "id": "Q4831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4830$658788EC-9BE3-4DA1-A66D-E3BDBFA2422E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

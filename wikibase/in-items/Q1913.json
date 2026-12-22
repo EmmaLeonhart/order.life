@@ -1,0 +1,502 @@
+{
+ "pageid": 30644,
+ "ns": 860,
+ "title": "Item:Q1913",
+ "lastrevid": 281860,
+ "modified": "2026-12-15T13:36:46Z",
+ "type": "item",
+ "id": "Q1913",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ashikaga Takauji"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who founded the Muromachi Shogunate, in the Gaiad (chapter 210)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "275cc24de10ca86b40a936ae8fcbaf2d18ebd522",
+     "datavalue": {
+      "value": "451855b0-5e69-4794-8a77-d4e8ca9a4e57",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1913$03A60EF9-DB01-47C8-B69A-B68CF63EB2B4",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1913$B953ABF8-959E-4DAA-AD80-85DBEDADF289",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "cf5a2f6d58bee821d8485dd445e8e732a559da13",
+     "datavalue": {
+      "value": "Q297107",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8a18769e7bb4917eba896f489a5780171b6edb13",
+       "datavalue": {
+        "value": "Ashikaga Takauji",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "dc71fbcf683abe4054f7a7f6d04d765ea97ba81d",
+       "datavalue": {
+        "value": "60410133",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P213": [
+      {
+       "snaktype": "value",
+       "property": "P213",
+       "hash": "87d2e447d58147565c67c335f7bdba01107305e2",
+       "datavalue": {
+        "value": "0000000122115907",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "a1133ee60684ca240e3fc136a385af9e4fa54500",
+       "datavalue": {
+        "value": "n81112424",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P269": [
+      {
+       "snaktype": "value",
+       "property": "P269",
+       "hash": "e5e161d17dc0c5562cb28dbf48ff1de671e8fd76",
+       "datavalue": {
+        "value": "128054425",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "9c7df5945e264e176ac518fe59e5ea25d53374fb",
+       "datavalue": {
+        "value": "00624956",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "9af040d0c62e90979b79851488ee9bb2590f5c01",
+       "datavalue": {
+        "value": "/m/01rczc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P245": [
+      {
+       "snaktype": "value",
+       "property": "P245",
+       "hash": "8d3d892422ed4ff8ca2cce3d32aa292e1bc7fd01",
+       "datavalue": {
+        "value": "500329615",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "14634b222b608ff00e16779726949aade74f75f8",
+       "datavalue": {
+        "value": "80025",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P949": [
+      {
+       "snaktype": "value",
+       "property": "P949",
+       "hash": "774de1d29e01680b6a20d838c26279ee98e8ad63",
+       "datavalue": {
+        "value": "000293150",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3430": [
+      {
+       "snaktype": "value",
+       "property": "P3430",
+       "hash": "c5e59bf73898237e7afa1aa41cf50d9ed0029dd4",
+       "datavalue": {
+        "value": "w69w2rk2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2949": [
+      {
+       "snaktype": "value",
+       "property": "P2949",
+       "hash": "4db72342bce8d084562530aed4b2efb127a04c30",
+       "datavalue": {
+        "value": "Ashikaga-5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "d1a261b4875d7f45d13daafc26d2ce75b97dc4d7",
+       "datavalue": {
+        "value": "ashikaga-takauji",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "5665ca33415a78d39ba6fa5f051cec65720f20e5",
+       "datavalue": {
+        "value": "takauji-ashikaga",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "a4bd37059fb82b0a76eaad7be01290248d6e5576",
+       "datavalue": {
+        "value": "biography/Ashikaga-Takauji",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1711": [
+      {
+       "snaktype": "value",
+       "property": "P1711",
+       "hash": "daaf4027b5253d68953d7eb8288170fa72988f37",
+       "datavalue": {
+        "value": "179",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6698": [
+      {
+       "snaktype": "value",
+       "property": "P6698",
+       "hash": "6307d4ba8e085750f19e3f72943715c07bb75eb9",
+       "datavalue": {
+        "value": "足利尊氏",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6900": [
+      {
+       "snaktype": "value",
+       "property": "P6900",
+       "hash": "b75840e2c8cf7118bc829ba983a3a10576eca4f6",
+       "datavalue": {
+        "value": "足利尊氏",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "74e6b53e81cc3622ddb06c95b49c7000592d8007",
+       "datavalue": {
+        "value": "987007306158105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "05fc7053ba60215cd45f8e7760f924d58b07da06",
+       "datavalue": {
+        "value": "3871649",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3368": [
+      {
+       "snaktype": "value",
+       "property": "P3368",
+       "hash": "95311bb202d03babe3ee8e74b416a652d71f70f7",
+       "datavalue": {
+        "value": "1716887",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "d9ce1acd973a6697768e85320729410914b647c5",
+       "datavalue": {
+        "value": "17158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11408": [
+      {
+       "snaktype": "value",
+       "property": "P11408",
+       "hash": "db12c14ad8ecc380fe0dbe341803f8aff822920f",
+       "datavalue": {
+        "value": "足利尊氏",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "ffa1f9b4d85b8bca7506956ad0ee175c52d0d4b5",
+       "datavalue": {
+        "value": "993902",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10832": [
+      {
+       "snaktype": "value",
+       "property": "P10832",
+       "hash": "c4657249039c9f73f509d439c8104466e6ee6f64",
+       "datavalue": {
+        "value": "E39PBJwMGpygymXB4hq7pqPYT3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "d8e95b1a76e414801846d63417d4a7bc8bb94f52",
+       "datavalue": {
+        "value": "아시카가 다카우지",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "666c352c5ce8e6d3357ba84a7c51d12ffeb8101e",
+       "datavalue": {
+        "value": "person/2ff0eb5a-ac76-4be0-8a37-d5ec5c886371",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "c857cec7e1b77b293828bcb26e7c27e4c95dc851",
+       "datavalue": {
+        "value": "1h9MXJ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14983": [
+      {
+       "snaktype": "value",
+       "property": "P14983",
+       "hash": "d2a1aaa530d3773c67f5ef45cc6be731039685f9",
+       "datavalue": {
+        "value": "4954335",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P214",
+     "P213",
+     "P244",
+     "P269",
+     "P349",
+     "P646",
+     "P245",
+     "P2163",
+     "P949",
+     "P3430",
+     "P2949",
+     "P3219",
+     "P3222",
+     "P1417",
+     "P1711",
+     "P6698",
+     "P6900",
+     "P8189",
+     "P7305",
+     "P3368",
+     "P10565",
+     "P11408",
+     "P1185",
+     "P10832",
+     "P8885",
+     "P13591",
+     "P14541",
+     "P14983"
+    ],
+    "id": "Q1913$401FBCE3-FE8F-4C2E-B379-F2A767264762",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ashikaga Takauji",
+   "badges": []
+  }
+ }
+}

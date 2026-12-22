@@ -1,0 +1,515 @@
+{
+ "pageid": 31128,
+ "ns": 860,
+ "title": "Item:Q2397",
+ "lastrevid": 282325,
+ "modified": "2026-12-15T14:12:10Z",
+ "type": "item",
+ "id": "Q2397",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alexei Trupp"
+  },
+  "de": {
+   "language": "de",
+   "value": "Alexei Trupp"
+  },
+  "en-ca": {
+   "language": "en-ca",
+   "value": "Alexei Trupp"
+  },
+  "en-gb": {
+   "language": "en-gb",
+   "value": "Alexei Trupp"
+  },
+  "es": {
+   "language": "es",
+   "value": "Alexei Trupp"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Alekseï Egorovitch Trupp"
+  },
+  "it": {
+   "language": "it",
+   "value": "Aleksej Egorovič Trupp"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アレクセイ・トルップ"
+  },
+  "lv": {
+   "language": "lv",
+   "value": "Aloizs Trūps"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Alexei Trupp"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Aleksiej Trupp"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Alexei Trupp"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Alexei Trupp"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Алоизий Егорович Трупп"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Alexej Trupp"
+  },
+  "th": {
+   "language": "th",
+   "value": "อเล็กเซ ทรุปป์"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Трупп Алоїзій Єгорович"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "阿列克谢·特鲁普"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "阿列克谢·特鲁普"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "阿列克謝·特魯普"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "killed with the tsar's family, in the Gaiad (chapter 312)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d919333ad908dc1aca350e248b77db78e0e6e9f4",
+     "datavalue": {
+      "value": "3408b592-2b76-415f-bacb-3455f51ad40f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$35CF6F91-CDF2-43D7-936A-0029AF2C3BCA",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2397$B3D15334-4998-4BF9-B98B-950D21E9FD53",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0ba414b8d6e194e9a667e74a63eb20c8e7b1a056",
+     "datavalue": {
+      "value": "Q1981230",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "aa9b8ef3c11cbb227fc307ff4df262e46d95d2ef",
+       "datavalue": {
+        "value": "Alexei Trupp",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2397$AC6A3D48-8019-4C0D-A4A9-2CCE21684694",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "a983f3a1fc4ea06a54ac0c424ecbbf0b1796fb3b",
+     "datavalue": {
+      "value": "no2009136713",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$949D825C-0D2A-4382-9196-B1D923B0D932",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "fb9889ff9d6af0628813293ae2fa3c7f538d122e",
+     "datavalue": {
+      "value": "96920256",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$3D2CDD77-AD4D-4B50-BBAC-6A426FF4077A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d1e9fac48c3770dbf131d67eae7bb53fdffe8667",
+     "datavalue": {
+      "value": {
+       "time": "+1856-04-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2397$D8D5E8A3-B832-4D06-8211-EF57B63D5908",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4dee2d988a3077e7bca036ca883051e72cf92fd8",
+     "datavalue": {
+      "value": {
+       "time": "+1856-04-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2397$39FA934F-7D48-4099-8C74-FBBD63671667",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ad4f6afd440732893136a8faeec39e6d055b896e",
+     "datavalue": {
+      "value": {
+       "time": "+1856-08-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2397$EA212D7D-E3BA-408D-9292-A298C5481EEB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f388e0abeb52a8fedc20b490ca80af751c5eae10",
+     "datavalue": {
+      "value": {
+       "time": "+1856-08-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2397$ABEF21A1-195F-4543-9C7E-93A7669F02CF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "827f37e99ccf372ac1da32292337eea394942d81",
+     "datavalue": {
+      "value": {
+       "time": "+1918-07-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2397$B813DB3B-A64C-4B98-80F7-DE55A3765D3C",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "666cdddf99164e26840b4d658fd67376123c6043",
+     "datavalue": {
+      "value": "/m/02pq24c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$2E87B04F-4F1D-43FC-BFAD-9B176F624B2A",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "90fde3ff2e11a7e0d44cd3694c094fa1fd8a4201",
+     "datavalue": {
+      "value": "0000000069252776",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$B833E9D1-EA76-49A3-BDCF-2D48671A02C2",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "eb423e998a6533537595b0503426a689d879af1e",
+     "datavalue": {
+      "value": "1050972325",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$993821F1-9767-4F22-9805-7A3FD40FADFE",
+    "rank": "normal"
+   }
+  ],
+  "P1368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1368",
+     "hash": "132e517c78159761c4dfcace539a667ed6b2f85b",
+     "datavalue": {
+      "value": "000236147",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$485CAEDD-56A7-4A8D-A790-8BDA239AE143",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "749b02106f279b5bbd55ab96d7c7fe0f91d6d0ca",
+     "datavalue": {
+      "value": "6000000076940088402",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$79580CF4-4160-498A-9515-1466F703465D",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "3ac33f00534af07e9fab1ebefd6c14887d7c7449",
+     "datavalue": {
+      "value": "2572384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$A178CC2B-5B08-4B3E-ABBF-1E3F658EBEC6",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "9b80ef0d01c60cd93b675ad51375c8bdf25baa01",
+     "datavalue": {
+      "value": "12388903",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$CEA616BE-F1AA-4195-836E-1A84E2E09A45",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "ff573e54aac3d0f4d027ee9f815d30b7b1a8955a",
+     "datavalue": {
+      "value": "1005577",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$D94BDF1B-9A57-42E9-B6C9-AC031A7E9606",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "981488ef82cf6a500101989779c120c8321318d4",
+     "datavalue": {
+      "value": "E39PBJg4gGt3k77WjHrXHC7j4q",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2397$E9F3A652-FB34-469E-B944-9F0CC1F88E22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Alexei Trupp",
+   "badges": []
+  }
+ }
+}

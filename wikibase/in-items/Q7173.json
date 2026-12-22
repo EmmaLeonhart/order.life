@@ -1,0 +1,117 @@
+{
+ "pageid": 39035,
+ "ns": 860,
+ "title": "Item:Q7173",
+ "lastrevid": 292851,
+ "modified": "2026-12-22T15:56:24Z",
+ "type": "item",
+ "id": "Q7173",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Plaka"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7173$CD07A0F8-BF1E-49E0-921A-62C061DAB090",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8883620b649b77141b3698d44417b944e6d59c31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1115,
+       "id": "Q1115"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7173$CCD276FD-6194-4A70-A88E-33FA6778C680",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "736057de998a8357285b002e4149ddd8916651e2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1115,
+       "id": "Q1115"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7173$2BC68375-283B-43C4-93EC-6BF69C008EF7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "88ad67419ad3f5692c64d8d1d27a1d31d9224f9e",
+     "datavalue": {
+      "value": "Q132828",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cb5844f1677bbc96327e71f648449a925a6dda2a",
+       "datavalue": {
+        "value": "Placodont",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7173$C2A0CC2B-9A94-4421-BE66-A2232F1144AB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

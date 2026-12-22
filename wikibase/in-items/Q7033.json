@@ -1,0 +1,138 @@
+{
+ "pageid": 38895,
+ "ns": 860,
+ "title": "Item:Q7033",
+ "lastrevid": 292711,
+ "modified": "2026-12-22T15:42:16Z",
+ "type": "item",
+ "id": "Q7033",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Scallona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7033$5119DFF8-B9CC-4ADC-9E5A-DF6A10F1E1DA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a788744cf8ecb2cf62e277ec823f4c9104fca91a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 836,
+       "id": "Q836"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7033$10E0C0CD-AA65-47F5-9986-E6CCC59D77BF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a62baa3b7a3e61534c53ca525d63e2ffe01eace7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 836,
+       "id": "Q836"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7033$5ADB4582-DE76-4B32-A456-3B22810357B4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d7fcdd5946042b925c02e2c33efebe9291f70952",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 835,
+       "id": "Q835"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7033$70B1A7CB-66E7-4883-AAAC-5DEB48867B66",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ca9b543034065401ff6196217176abe623f2b726",
+     "datavalue": {
+      "value": "Q1311395",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "60539f70ebe416b32fd68ecb14b99f234fab85ce",
+       "datavalue": {
+        "value": "Pectinidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7033$409167CB-BA5E-467D-8A25-EA788EAAD76B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

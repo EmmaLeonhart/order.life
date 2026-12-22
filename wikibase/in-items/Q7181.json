@@ -1,0 +1,159 @@
+{
+ "pageid": 39043,
+ "ns": 860,
+ "title": "Item:Q7181",
+ "lastrevid": 292859,
+ "modified": "2026-12-22T15:57:14Z",
+ "type": "item",
+ "id": "Q7181",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sauropa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7181$A6A06A7F-8038-46A9-A608-159A77E82095",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d368ceea91513888b4068dc9a63d45a52c178629",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1123,
+       "id": "Q1123"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7181$9F2BF7E5-441F-4F04-8E7A-F491EAD6D10D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8ce5f2eaba80fa2212fca8a1368801be2fdd41af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1123,
+       "id": "Q1123"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7181$4B7CD825-EE18-47C2-AF62-D40AD062823E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "028c7e1abad68511aca3fd8b9993d8e14318a00b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1119,
+       "id": "Q1119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7181$40380BF3-A826-4016-A2B7-91FE39B25057",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a41dc79f062d70746b3856794ec7d74b7ad0ca7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7177,
+       "id": "Q7177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7181$3C5010AF-30C2-4A48-A7B1-FB548E9F11F2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9a99aa6b48904b7970902cfaa0c5f12f7f82d317",
+     "datavalue": {
+      "value": "Q133012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "15cc30c35ca882b88c7680d3a5ecc443af97e82b",
+       "datavalue": {
+        "value": "Sauropodomorpha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7181$9A54824C-18F4-42F7-974B-9A584C7C1885",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,159 @@
+{
+ "pageid": 38882,
+ "ns": 860,
+ "title": "Item:Q7020",
+ "lastrevid": 292698,
+ "modified": "2026-12-22T15:41:00Z",
+ "type": "item",
+ "id": "Q7020",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nerita"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7020$5F43EB70-C852-42F4-A6C1-5E8E500EFC81",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0c34e37b926244fa490de7870bf86ad1ebcc30d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 808,
+       "id": "Q808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7020$AE0B84B0-FB38-447E-BA66-83997B921F7A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "530c9a921cc6c2d70d3cd57fbe14fb83b17e7efa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 808,
+       "id": "Q808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7020$FC334D61-90F4-4E10-BA60-531112BA6417",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "57ce49758af1988a7013c71953e32c74b33235e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 807,
+       "id": "Q807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7020$0A849F6E-E9AE-4C3D-AE08-7FBC96D9B571",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "df47111953c8ae1408fc25b19c25479a2e176642",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7019,
+       "id": "Q7019"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7020$544F1388-AF0C-483F-A2C5-0E9C643B663D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ea0f73758e4d2c1818a8b6ebc5d410b1544e9f01",
+     "datavalue": {
+      "value": "Q1721241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6a0dac064ba18d07433e25c8c630106bfc3ce4f8",
+       "datavalue": {
+        "value": "Neritidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7020$96B5D5E6-9526-40B0-BA84-140CD144172D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 14579,
+ "ns": 860,
+ "title": "Item:Q478",
+ "lastrevid": 275836,
+ "modified": "2026-12-14T10:44:05Z",
+ "type": "item",
+ "id": "Q478",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trent's great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trent's 2nd great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5475b818812329cc48a8f5653ab6404e64f38a18",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 486,
+       "id": "Q486"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q478$2406F5D9-FDED-4310-8FCD-AF34A33EADE8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d805cc693140fd7f7811c79b74e1e3152f126c7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 470,
+       "id": "Q470"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q478$2F07AAFF-821A-43B0-9AAA-C2DED03A5FBE",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e7c54ba0459bd6330c2999c8b1e9a2fcd8682432",
+     "datavalue": {
+      "value": "c075b851-c2cb-4fb8-a15a-7192f4a4fcb8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q478$15D748DE-01BC-4240-AE01-6255A24257DC",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "d318702138a394b58464754ef161708df7b38c08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2955,
+       "id": "Q2955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q478$577FC75C-19BE-44B1-A1A3-F5F4E4BF6A76",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d181ac087d3109735da72ecb2ba49a44e235ce3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 470,
+       "id": "Q470"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q478$A38A4A3D-D9AA-4CC5-80D5-C5D8D9CA9F39",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q478$10037D2D-04CB-4F39-BE70-C670B6272804",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Trent's great-grandparent",
+   "badges": []
+  }
+ }
+}

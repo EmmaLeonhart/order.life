@@ -1,0 +1,310 @@
+{
+ "pageid": 14207,
+ "ns": 860,
+ "title": "Item:Q106",
+ "lastrevid": 291864,
+ "modified": "2026-12-22T08:51:49Z",
+ "type": "item",
+ "id": "Q106",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Beth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Proteus, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "34e35aa0a03dcdf94dce95cfaeca943bf60ee730",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 95,
+       "id": "Q95"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$DA45F2E3-1656-42AE-BE3A-3A11D446CFB6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "87684e1b08e754f2400b296333ae20dc4a9cd012",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 105,
+       "id": "Q105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$D5D33DBC-A9D6-4DA4-A1DA-F56DF2EB6B20",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "87307129920e7013747b67d9fd56cffc9094272a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 107,
+       "id": "Q107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$4C6C97DE-30AE-4CDE-A365-3D1B0F80EB27",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "17cc1cae57729e4fa81dd80d96dda37de42687ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 108,
+       "id": "Q108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$A3F6584B-5855-4F9A-9628-E421DBC94A82",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "97e4b6a08c0a5ec174fd394613817ba5f2584875",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$7100BF85-4E30-4C4B-95FE-3A131238A1D1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d4b5288f9da23cabb451bdf3067e2f18d6208b70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 141,
+       "id": "Q141"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$ED3A7DCF-374A-4D6B-8744-981107F5F149",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "16cb08f0b26a5ab05f57e3c557a5550ee5f7a0a4",
+     "datavalue": {
+      "value": "Q136674",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6a06e7daa73bf0b66fab92850fe03841e45cc9d8",
+       "datavalue": {
+        "value": "Betaproteobacteria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q106$50038DCB-6F7B-4055-86AB-CB336E751977",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3c9e5d19066ecfa91063c5021fb276d50c32019d",
+     "datavalue": {
+      "value": "307df942-26db-445e-adc2-afe291880fbe",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q106$4B6B5933-E940-4F08-B2D9-62AEEFA65ABA",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$EFCE44F0-D4ED-40F7-B5E6-77612405E788",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "90b41f33862541e1124fc8397b14e5d1c0685407",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 95,
+       "id": "Q95"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q106$2B174B98-EAD1-403A-A231-A8ECEF40A8E3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q106$C6558BCB-C5C8-4EEC-A672-E53A14B8294C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Beth",
+   "badges": []
+  }
+ }
+}

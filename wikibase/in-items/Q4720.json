@@ -1,0 +1,100 @@
+{
+ "pageid": 36509,
+ "ns": 860,
+ "title": "Item:Q4720",
+ "lastrevid": 288636,
+ "modified": "2026-12-15T19:20:47Z",
+ "type": "item",
+ "id": "Q4720",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 220: The Eve"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4720$A4C024C7-9D8A-4CD6-BA60-8AEB7F58D747",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "bc4904b6b4b15e54b1e7301576e58374acb97f19",
+     "datavalue": {
+      "value": "220",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4720$7F653C4D-A652-40AD-810B-A0A2C5748454",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "10351d63d97f3fb6695214d8dcf261b3caa41f2f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4719,
+       "id": "Q4719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4720$CAC054B0-38F2-4304-89A3-DB78A5296283",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "9a848cc8cfeb61e16d70f0169a31e27ec155f6db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4721,
+       "id": "Q4721"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4720$2C045DE4-7C45-4BE2-BABB-3827CE5A302F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

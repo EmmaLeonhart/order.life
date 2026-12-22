@@ -1,0 +1,214 @@
+{
+ "pageid": 29472,
+ "ns": 860,
+ "title": "Item:Q741",
+ "lastrevid": 291281,
+ "modified": "2026-12-22T07:03:46Z",
+ "type": "item",
+ "id": "Q741",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eunice"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Eunice"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Eunice"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Eunice"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7c50c996e686a7cb14ec0dcab6621d4c0a610307",
+     "datavalue": {
+      "value": "fa03e88e-934e-4232-8364-b784114235f3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q741$364ECE6B-EBE7-4AF9-AC33-FFAC7CBBA18D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e5cb3fa0a27ec1340898bd20b354b4daf2fa053c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 742,
+       "id": "Q742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q741$325A60CF-1D53-476D-B2A6-273FCE04194F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q741$C430A406-8D2F-4D6A-8DB1-9D6D0E846DD5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "293a091da845d01a4c1e9ce25f157ef6ca5ef2ac",
+     "datavalue": {
+      "value": "Q109758956",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "591e858971a2c2bf9b482bf6171721fd9a62f221",
+       "datavalue": {
+        "value": "Eunice",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q741$36AD2792-FFE0-4F69-A478-3DD1E2CC8C2C",
+    "rank": "normal"
+   }
+  ],
+  "P10023": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10023",
+     "hash": "2ab293939fab23cc55b082306f15561e73cb3e76",
+     "datavalue": {
+      "value": "118582",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q741$3F7D917C-98C0-49B8-861F-14B12B6F137B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Eunice",
+   "badges": []
+  }
+ }
+}

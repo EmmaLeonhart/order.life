@@ -1,0 +1,117 @@
+{
+ "pageid": 38818,
+ "ns": 860,
+ "title": "Item:Q6956",
+ "lastrevid": 292634,
+ "modified": "2026-12-22T15:34:39Z",
+ "type": "item",
+ "id": "Q6956",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cyathina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6956$3601FEDC-D95B-4C75-9E69-8200AC4BE11D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a0af239f4c34dbcbdefb120fdf603e41f9daf27a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 706,
+       "id": "Q706"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6956$24D93601-9E5F-430A-94BC-55E0E30A556C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fb2614db2b4bdd9ac0c6404298726c271626d6ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 706,
+       "id": "Q706"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6956$5331A21A-DBE6-4F9C-BEB6-8993623018A0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c5b278833cc923c44d01425474c487bcf83df9e7",
+     "datavalue": {
+      "value": "Q510821",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b5050133da0cb869b2a0e9f65c805b62cae91d17",
+       "datavalue": {
+        "value": "Archaeocyatha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6956$B2CC8BA2-A591-4CEF-B06E-D3024AA8EEB0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

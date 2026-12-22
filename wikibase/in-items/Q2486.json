@@ -1,0 +1,178 @@
+{
+ "pageid": 31217,
+ "ns": 860,
+ "title": "Item:Q2486",
+ "lastrevid": 282742,
+ "modified": "2026-12-15T14:44:21Z",
+ "type": "item",
+ "id": "Q2486",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charley Kline"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Charley Kline"
+  },
+  "de": {
+   "language": "de",
+   "value": "Charley Kline"
+  },
+  "es": {
+   "language": "es",
+   "value": "Charley Kline"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Charley Kline"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Charley Kline"
+  },
+  "it": {
+   "language": "it",
+   "value": "Charley Kline"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Charley Kline"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Charley Kline"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Charley Kline"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Charley Kline"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who typed the first message, in the Gaiad (chapter 326)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "30f19002c39ff3ad830ad3d2549c7e126a2e3f5a",
+     "datavalue": {
+      "value": "be3192c9-d014-46f7-a459-fa4ec107b4f2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2486$310190A4-9FC5-4DBB-946F-E2AA5DDE59E3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2486$E8537C6F-7524-406A-B643-B00DB8D671DE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f47a9da4080c2543b36bad6aa05dd84ac778fbd6",
+     "datavalue": {
+      "value": "Q85715722",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d64e6e28eaf758b1294c46633e1f4a9ef5b4cb25",
+       "datavalue": {
+        "value": "Charley Kline",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2486$A4CF5032-9C01-4AAD-B6D2-DE3CA217FCFB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Charley Kline",
+   "badges": []
+  }
+ }
+}

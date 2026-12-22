@@ -1,0 +1,100 @@
+{
+ "pageid": 36339,
+ "ns": 860,
+ "title": "Item:Q4550",
+ "lastrevid": 288466,
+ "modified": "2026-12-15T19:08:16Z",
+ "type": "item",
+ "id": "Q4550",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 50: The Silurian Recovery"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4550$9BFFBC9A-3A3B-49CE-807A-69FE72894F1C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "341b30877cb2932f56b4c5980abf5f4e9dfe0553",
+     "datavalue": {
+      "value": "50",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4550$2D94B564-A735-45B7-A739-58B5B7114E7A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2e75166288cb99f38f7be846a7705b9a2969a85b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4549,
+       "id": "Q4549"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4550$7A55ADC4-54DF-4A7B-A680-6D868308B99E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3ce78c641fcf6316c22164a48e514765416a343e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4551,
+       "id": "Q4551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4550$B7EE5AE1-7961-4C88-A52F-C44ED7CB412D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

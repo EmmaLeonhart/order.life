@@ -1,0 +1,435 @@
+{
+ "pageid": 29553,
+ "ns": 860,
+ "title": "Item:Q822",
+ "lastrevid": 293735,
+ "modified": "2026-12-22T17:24:54Z",
+ "type": "item",
+ "id": "Q822",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Blastosa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Esther's second daughter, mother of the blastoids, in the Gaiad (chapter 45)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b5a660d47a064ce37b44b199a7c07655ed87eff5",
+     "datavalue": {
+      "value": "7b5ecb7b-0289-424f-bd4d-c46e697dabfb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q822$24A6275A-87CA-422A-ADC9-830834997190",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f9050d02f392018972ce793fbfa0da92267bec62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 820,
+       "id": "Q820"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q822$1CC056D1-A8FA-42C7-8992-9A58C148CA46",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q822$494907F8-9A78-4855-AD24-6B0F08D5C378",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "42c45d3b0d8a2b163bae00f5d8122f7f3571bcaa",
+     "datavalue": {
+      "value": "Q1566901",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "527f606fb0c02a701c3f3a25311eb00c052a5b84",
+       "datavalue": {
+        "value": "Blastoid",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "37b3a07c261e664d5db031126d5bb3f2329fa788",
+       "datavalue": {
+        "value": "/m/03_z3b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "062c57c5d9776a276b52a9a34d7e6a36f2d6d8cc",
+       "datavalue": {
+        "value": "4717197",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "13ca561db2009f49fe076d9fa4ea67bff6601727",
+       "datavalue": {
+        "value": "1872997",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "f24e436801052c023ec0730da32167a20235b32f",
+       "datavalue": {
+        "value": "animal/blastoid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "d28ea7334ed61cb5aed459cd5c1b5b1626d2387c",
+       "datavalue": {
+        "value": "30820",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "8ab9878999fc2c8e1c7464d8605cfd99e08c9173",
+       "datavalue": {
+        "value": "132552",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b2693f5ed4f9489e4a98d94310ebbb3d22c18706",
+       "datavalue": {
+        "value": "1366",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "1dfbaa4c75f0ceb584fa4e1d85089a68ebe8cd31",
+       "datavalue": {
+        "value": "453695",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "55b10c92dd6e89c990c904acc1763cab023a0857",
+       "datavalue": {
+        "value": "2775912362",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "67bf9bb59772413744c6349b078cb0efc45e54f5",
+       "datavalue": {
+        "value": "Blastoid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "25e6fad5061efcce62e1ce2886b2d5c0eeca8a59",
+       "datavalue": {
+        "value": "C2775912362",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "6e427178ce7666689229aba555c45192be9b09e1",
+       "datavalue": {
+        "value": "ph115842",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "d2a08494e0771b08fe4efa3e5b21ccc5839be1f1",
+       "datavalue": {
+        "value": "150875",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "74ad4f574553279fefa3ca3db71d39c1dd6ae9ae",
+       "datavalue": {
+        "value": "5292657",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "c8744228f02f010d1a160f015f25e632c801d9fb",
+       "datavalue": {
+        "value": "20338",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "6f9f9b19fc010d43eb299707f1ba9769359ccb02",
+       "datavalue": {
+        "value": "3aztwd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P2924",
+     "P1417",
+     "P842",
+     "P4746",
+     "P5055",
+     "P838",
+     "P6366",
+     "P8408",
+     "P10283",
+     "P691",
+     "P10565",
+     "P9157",
+     "P12596",
+     "P14541"
+    ],
+    "id": "Q822$A892F16E-7376-450A-8C3C-C6739A7B6156",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5dccd043d026e9ddf8535de94bf412931a0a0eb6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7028,
+       "id": "Q7028"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q822$8B55E7D6-AA6D-45D7-B5EC-5F2054D0DC11",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e2397530484e6a916bd46fbae7a07b66f2a6844c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7028,
+       "id": "Q7028"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q822$9ECACEAA-078B-4217-BB66-EB5EB9ACAEDB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Blastosa",
+   "badges": []
+  }
+ }
+}

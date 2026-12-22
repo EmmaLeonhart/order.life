@@ -1,0 +1,674 @@
+{
+ "pageid": 29797,
+ "ns": 860,
+ "title": "Item:Q1066",
+ "lastrevid": 294189,
+ "modified": "2026-12-22T18:10:40Z",
+ "type": "item",
+ "id": "Q1066",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caecila"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Amphibos' daughter, who went underground, in the Gaiad (chapter 63)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "eb9507eb25fc04bf7c0936fb768a6f959558279b",
+     "datavalue": {
+      "value": "1f106341-4163-4e18-9e63-45fa7cdc36fa",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1066$F1902BAB-9B7A-4E8A-986C-F362CF723A12",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "27711884c729f073b05284ce91dcdd965f36e77a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1058,
+       "id": "Q1058"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1066$19E68117-8388-4E8D-9710-06999B603E57",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1066$C5E1C94D-83D2-417F-A65F-15E57BBFD9B3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1bdf2cf6cbf09e32d6f9085fb0c718745644f69b",
+     "datavalue": {
+      "value": "Q4758",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2216ecf8be85588751acc2b0bf34ec08dcdc0445",
+       "datavalue": {
+        "value": "Caecilian",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "9e5c63f71bccf9673b07312c0fd367f2dee7378d",
+       "datavalue": {
+        "value": "173746",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "e8f2f684114b2664414320e8dfe20f43d3d75775",
+       "datavalue": {
+        "value": "8445",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "a3c76ed5f6eb4b3db78c4b078863a8a7c1a8feec",
+       "datavalue": {
+        "value": "00562747",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6a7125fcda879a2aff26520891377476ed442e6f",
+       "datavalue": {
+        "value": "7529",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "207408751ed10b74825bdac528b6c0bccba6317b",
+       "datavalue": {
+        "value": "775",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "e301bec05689402dd341c7af8d0313d21236c387",
+       "datavalue": {
+        "value": "300310223",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "42686a1020116dc02808d02c4e1408b31e197048",
+       "datavalue": {
+        "value": "37332",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "6b14126670e774ed4fbea21d4174d780641c33ab",
+       "datavalue": {
+        "value": "animal/caecilian-amphibian",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "cbe8a90b63f80b18ebc90dc25d07c82387d11454",
+       "datavalue": {
+        "value": "27880",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "9a7a33d9aa8146e50af7554dcc46e97dfa07006f",
+       "datavalue": {
+        "value": "Gymnophiona",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "188da41494fd0292ed507aa67e5389c3e10210c7",
+       "datavalue": {
+        "value": "Gymnophiona",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "7dc33f5cc7d18f30e2d3f855fff3787512271c4a",
+       "datavalue": {
+        "value": "1852239",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "407ff226e7de4bb16406d065acc81f0fbc9a485b",
+       "datavalue": {
+        "value": "gymnophiones-cecilies-amphibiens-apodes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "88b44374b43379023a5a0f87f21c14c419d81698",
+       "datavalue": {
+        "value": "10811",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5354": [
+      {
+       "snaktype": "value",
+       "property": "P5354",
+       "hash": "e46fef9b6bcc7c475fa3fc45a11ef6a8126b3fc4",
+       "datavalue": {
+        "value": "Gymnophiona",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "d9386f8ddfa766dfc977c5b161d8a7c3700e2264",
+       "datavalue": {
+        "value": "2779791240",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "d0f1fafe9171c0e4771a774ab920e40d9a124206",
+       "datavalue": {
+        "value": "Caecilian",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "df29447cd333724cfdce2fbd602a720af5860556",
+       "datavalue": {
+        "value": "01657985-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "7cc414137c99fd86c6656133a6ba271934531b0e",
+       "datavalue": {
+        "value": "221",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "77a0b44758542f0d0143703c608ef83e133c234f",
+       "datavalue": {
+        "value": "246",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "da59f4b0ef45b23ead3f47e65be23dd81990a863",
+       "datavalue": {
+        "value": "/g/11bvv3w6gs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "d81e218de279f2eb695badf59393f9bde86fe0c5",
+       "datavalue": {
+        "value": "EB2187D1-F019-FFC0-FF08-F9B4FD853CDB",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "c6540d5c262b1514bea233249fb711447ee218cc",
+       "datavalue": {
+        "value": "03A50C2F-FFC8-FFA0-FF64-D84B609A7E3A",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "cea2b46489f468a17a473bcf05103fb08cd9dcbd",
+       "datavalue": {
+        "value": "ormepadder",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "90fb91e5b0ff3a0295b7f67f6b1a9af0ab271b6b",
+       "datavalue": {
+        "value": "ormeamfibier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "7ab388e2c2d1848b333a029f2ea9239d6480d234",
+       "datavalue": {
+        "value": "ph216301",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "ede5ac37d365912532374ad6737193a2295cb556",
+       "datavalue": {
+        "value": "623BD",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "65b978c3594c492a1f9caf440e7700b0b024c9e6",
+       "datavalue": {
+        "value": "beznogie-amfibii-13b94f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "da121c1cf17c64f7307cbf9ce1e39fa0b9a8a636",
+       "datavalue": {
+        "value": "Wormsalamanders",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "431232a1b9645b52b3a63dddaaf039d6c617e9ab",
+       "datavalue": {
+        "value": "118027",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "a49e00591dd4320dae32cf713b331567d4f016a8",
+       "datavalue": {
+        "value": "37332",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "f6fac22ca27911a913f347cc9c60caa844d44d07",
+       "datavalue": {
+        "value": "concept/0720b6e3-68c0-419b-b3fd-fe9a70ad80d8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "61ca970559d1b4699e6a7305ce000eca23ceaf64",
+       "datavalue": {
+        "value": "nauka_i_tehnika/biologiya/BEZNOGIE_ZEMNOVODNIE.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P349",
+     "P830",
+     "P846",
+     "P1014",
+     "P842",
+     "P1417",
+     "P3151",
+     "P3417",
+     "P4024",
+     "P2924",
+     "P3219",
+     "P5055",
+     "P5354",
+     "P6366",
+     "P8408",
+     "P8814",
+     "P3606",
+     "P8707",
+     "P2671",
+     "P1992",
+     "P8313",
+     "P4342",
+     "P691",
+     "P10585",
+     "P11514",
+     "P12086",
+     "P9157",
+     "P10907",
+     "P13591",
+     "P6385"
+    ],
+    "id": "Q1066$F0346AF2-0EE4-412B-9361-8EA54D30A865",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d68ca1f9a4b411ed64c17e3b645aa1dc349f5ab1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7124,
+       "id": "Q7124"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1066$41D5D911-572A-4E5A-ACC4-352FA30B9417",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f0c08a25c7a0aad5c03eea45d0fa9bdd2f4d0c96",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7132,
+       "id": "Q7132"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1066$58456BF8-5F75-4861-A877-57E29AD8D60A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d07b6bf22c91905ee7a531b35428ae66731950a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7132,
+       "id": "Q7132"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1066$03538099-D449-4AAF-8743-6A5138154D4D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Caecila",
+   "badges": []
+  }
+ }
+}

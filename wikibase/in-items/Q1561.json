@@ -1,0 +1,350 @@
+{
+ "pageid": 30292,
+ "ns": 860,
+ "title": "Item:Q1561",
+ "lastrevid": 281531,
+ "modified": "2026-12-15T13:11:19Z",
+ "type": "item",
+ "id": "Q1561",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Theudas"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "ثوداس"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "ثيوداس"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Теудас"
+  },
+  "bn": {
+   "language": "bn",
+   "value": "থিউডাস"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Teudes"
+  },
+  "de": {
+   "language": "de",
+   "value": "Theudas"
+  },
+  "es": {
+   "language": "es",
+   "value": "Theudas"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Theudas"
+  },
+  "he": {
+   "language": "he",
+   "value": "תאודאס"
+  },
+  "id": {
+   "language": "id",
+   "value": "Teudas"
+  },
+  "it": {
+   "language": "it",
+   "value": "Teuda"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "드다"
+  },
+  "mg": {
+   "language": "mg",
+   "value": "Teodasy"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Theudas"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Teudas"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Teudas"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Февда"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Teuda"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Theudas"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Teuda"
+  },
+  "sr-ec": {
+   "language": "sr-ec",
+   "value": "Теуда"
+  },
+  "sr-el": {
+   "language": "sr-el",
+   "value": "Teuda"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Theudas"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Fevda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who claimed to be the one, in the Gaiad (chapter 178)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c590002e9f98830c3c4047f9d2da9cefadffd777",
+     "datavalue": {
+      "value": "205f2ae4-ce23-444c-992c-060cd6857f84",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1561$F80E1373-C2D0-444D-ADD9-CAF6AC875258",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1561$966FD2CF-4A2E-4A38-A595-F7ADEDD57A20",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "822ff7e27ecd113da5e6dc0d6b773cc616a54581",
+     "datavalue": {
+      "value": "Q562394",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "671f084bea7e01e90a6448a607b7dfb48c6a410d",
+       "datavalue": {
+        "value": "Theudas",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1561$60EDC6E3-94C1-4184-968A-2271442BBFD0",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "5e6f6335eb360c17126d8f5691e2fe6a8895444c",
+     "datavalue": {
+      "value": "/m/0286yp",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1561$1F248167-5F63-4E85-8739-69EEDAE86999",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "63555f08282f1c5b6bf9aebeb152e39e8daba313",
+     "datavalue": {
+      "value": {
+       "time": "+0046-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1561$576B81AE-D39F-454D-9C58-76D260C2B133",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "968248cc9eccfde3d03d0b0b3db1559d7b6982ed",
+     "datavalue": {
+      "value": {
+       "time": "-0050-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1561$78B4BD8E-FCFA-4335-A6ED-606F301FEE25",
+    "rank": "normal"
+   }
+  ],
+  "P4223": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4223",
+     "hash": "9770cb78abbdf743125859108b3569865f0f874b",
+     "datavalue": {
+      "value": "teuda",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1561$F8511446-3142-48D5-86F2-29B62DD0D8F5",
+    "rank": "normal"
+   }
+  ],
+  "P3365": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3365",
+     "hash": "c4381bd34bf0a253b55847cb52801be8eeb8628d",
+     "datavalue": {
+      "value": "teuda",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1561$4D58C1FC-B6AA-4F9A-B5C6-60D70C3D81F3",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "2ef17c748e88aa76aafc5df74bdcfcda59dde7a3",
+     "datavalue": {
+      "value": "6992",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1561$70714CF9-F607-43D6-833E-437EEEBEFEBC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Theudas",
+   "badges": []
+  }
+ }
+}

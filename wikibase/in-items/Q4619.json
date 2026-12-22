@@ -1,0 +1,100 @@
+{
+ "pageid": 36408,
+ "ns": 860,
+ "title": "Item:Q4619",
+ "lastrevid": 288535,
+ "modified": "2026-12-15T19:13:25Z",
+ "type": "item",
+ "id": "Q4619",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 119: The Boreoeutherian Opening"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4619$6565566F-6152-4726-B758-487F9A4D1438",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6a6e8a8568d92149425418207a1ea98e241385c7",
+     "datavalue": {
+      "value": "119",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4619$C1C9D195-9229-47A8-9110-459F29679943",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "8a762d32de252533b905c02f4dee8275e84a4f17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4618,
+       "id": "Q4618"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4619$0E9E5939-C933-4CB6-819C-9CE19A1DA126",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "ee988d8a5a3f770628085d115de0ed7e765465df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4620,
+       "id": "Q4620"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4619$095F5FD1-D7E3-476A-B250-D1B7B121CFBF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

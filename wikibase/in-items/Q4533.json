@@ -1,0 +1,100 @@
+{
+ "pageid": 36322,
+ "ns": 860,
+ "title": "Item:Q4533",
+ "lastrevid": 288449,
+ "modified": "2026-12-15T19:06:57Z",
+ "type": "item",
+ "id": "Q4533",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 33: Ice Age Ends"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4533$C2B8AF46-8E24-49E7-A825-7AC0EB7DF431",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7e0fd78590d9b29a4208f4d0c42d675937c99878",
+     "datavalue": {
+      "value": "33",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4533$9BE09445-1A6D-4E05-80B7-F892C5F55294",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "35902a7c51928b8f07e7e244fc867c71bee7a449",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4532,
+       "id": "Q4532"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4533$5C24A8BD-3411-4D22-90B5-7A8456D3C9B4",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b3defdc80df85b85f9bd890158bf69e09642a141",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4534,
+       "id": "Q4534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4533$A962633B-D047-4753-9091-F6A437A9F56B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

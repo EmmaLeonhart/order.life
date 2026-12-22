@@ -1,0 +1,328 @@
+{
+ "pageid": 29443,
+ "ns": 860,
+ "title": "Item:Q712",
+ "lastrevid": 291253,
+ "modified": "2026-12-22T06:57:59Z",
+ "type": "item",
+ "id": "Q712",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Luolishania"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f343f5237429c15ff04241fad454a50485983542",
+     "datavalue": {
+      "value": "a4026d57-cb07-4dcf-8299-541f03dec082",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q712$6F42B347-73D9-4596-A56F-9BE9DFFCA77E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "432b3c318ceb9dc98808b558d07320dd1b6dc251",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 711,
+       "id": "Q711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q712$E9BC66A3-1EC9-4889-B092-B95F193FB1FE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "f7392610192052347066ee840ab79af8f9f769d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 711,
+       "id": "Q711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q712$D46CBDF5-3476-45FF-AB84-BB9ADD1D30B8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q712$0FFFF830-1154-4324-853F-38451ADF6F06",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f411c0505987064894062b025eab46a12c599605",
+     "datavalue": {
+      "value": "Q21368797",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "503a5d1f9ac256d6b3aaa2059762f9c6058cc566",
+       "datavalue": {
+        "value": "Luolishania",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "9eb601729b48c47e1392d795d9a46685b176605e",
+       "datavalue": {
+        "value": "18885",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "72f7aee7a40b247d53e7c83acd4e49ca80f5e2dc",
+       "datavalue": {
+        "value": "1064320",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d32ca6b9a5c9a88fc3b97a458fe7605b04c3342e",
+       "datavalue": {
+        "value": "8667911",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "7914d7442565009116e989f0c0b8e6d4f1b0846a",
+       "datavalue": {
+        "value": "4722142",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P5055",
+     "P846",
+     "P9157"
+    ],
+    "id": "Q712$433058AE-70EA-4EFE-95AE-8AC25A5A250B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "871ea986046c8832aed7b874d2f7e38aec8e2b2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6747,
+       "id": "Q6747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q712$2AFAAC9D-FCBD-455C-885F-975B535BE9CB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ee5ec4f9abe75cdd6b36e059b02fbe8aed310c65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6747,
+       "id": "Q6747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q712$CB8BE61C-35FF-4623-A5BE-872E3F1F8D62",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "49129606523c0a0216da3206c53caabafc77bd37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 703,
+       "id": "Q703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q712$B18730DC-F911-4EEC-B17D-74911D7D685C",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1b259ac064b274ca8c603a08fda6d2488642d7a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2911,
+       "id": "Q2911"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q712$9289FBD9-E3EA-4BC3-B821-E0155B92AB41",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Luolishania",
+   "badges": []
+  }
+ }
+}

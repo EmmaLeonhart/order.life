@@ -1,0 +1,405 @@
+{
+ "pageid": 29808,
+ "ns": 860,
+ "title": "Item:Q1077",
+ "lastrevid": 294207,
+ "modified": "2026-12-22T18:12:30Z",
+ "type": "item",
+ "id": "Q1077",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paraps"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sauros' elder son, the parareptile, in the Gaiad (chapter 65)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "dc253fb307fb35f60cb14e82f686561e4a687254",
+     "datavalue": {
+      "value": "a4c073a8-8a82-4ec3-8825-4ad55f6d1ffc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1077$81D8DF5E-A473-4E72-A1D6-00EEFAB9952A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1e97843c0978e80be16981cd04617e0bafb77374",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1078,
+       "id": "Q1078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1077$805B4DFF-D473-49BE-86A0-2EF357E9AD15",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d42600367c2b63ab66dbe30d29af8b8367168d39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7139,
+       "id": "Q7139"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1077$0FAA980C-B412-41FB-812B-713498E83F25",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2031947223202b0437e055ca8c6d2e6e6c7efe62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1072,
+       "id": "Q1072"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1077$1AB6FB4A-F319-4298-A751-D785B8AA3051",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1077$D292FF1B-56CA-48EB-AFCC-F43B5069AA3B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a4aa5f6d1cc4aa9f5d982de04450a4529cabd3e5",
+     "datavalue": {
+      "value": "Q1719140",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e4db9616922965b7a67cc2da72cbaafac93943a2",
+       "datavalue": {
+        "value": "Parareptilia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "16a36dd18c5f2dd889e43807a720ac5964cfed69",
+       "datavalue": {
+        "value": "/m/0d5pdp",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "5335a40f9026ec7d8cf416ba02d74f5b291fee17",
+       "datavalue": {
+        "value": "42340506",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a49246fd43f6fcc08a69f9387b28f4110484a97d",
+       "datavalue": {
+        "value": "99778",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "9e7d46702061943e642f270fef5db3f2feeb0c16",
+       "datavalue": {
+        "value": "topic/Parareptilia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "90f1abd63886225d0f6dadc062133def5802bd1f",
+       "datavalue": {
+        "value": "2777420225",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "a9c5b400250ca7333268221bb9754150087232d9",
+       "datavalue": {
+        "value": "138228",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "4042cfce29669e6644fe55974570b91484149c67",
+       "datavalue": {
+        "value": "4926318",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P1417",
+     "P6366",
+     "P10907",
+     "P7066"
+    ],
+    "id": "Q1077$9280F020-E356-45DC-9739-632FBB1E0883",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7c56ca857061e63118b0212689c6a7f468847514",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7136,
+       "id": "Q7136"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1077$F56DA7E3-BE32-4005-B2E7-7FA7FABC0F8F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4bb2eeb988ad404cd230489e46323fb6f3f93049",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7138,
+       "id": "Q7138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1077$6F3D9232-946A-4014-8A58-38FE93D9C6CB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0cd4cceea737bcbd7768d98ae04967b314d96db4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7138,
+       "id": "Q7138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1077$1FC4C910-BB2B-443B-8C65-82AA20A0167D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Paraps",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36511,
+ "ns": 860,
+ "title": "Item:Q4722",
+ "lastrevid": 288638,
+ "modified": "2026-12-15T19:20:55Z",
+ "type": "item",
+ "id": "Q4722",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 222: The Eve of Sengoku"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4722$537097B4-70C0-4583-AEFA-4A7200E4203D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "28edb7f3444b2a21915532e647b17468a89f9ae6",
+     "datavalue": {
+      "value": "222",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4722$AE1D7747-5FAC-4125-B8CD-3B1ECAA34BF8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a80cf8a14f9354be78fff2259ab5d6fe0d8e9969",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4721,
+       "id": "Q4721"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4722$589D9D94-53C4-4099-8222-6CC5131B8C16",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "26a1b5d3d3501a45a35377a063b44411ace5fc27",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4723,
+       "id": "Q4723"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4722$486812A9-1E43-4217-97AC-5BF7DAF1B8D9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

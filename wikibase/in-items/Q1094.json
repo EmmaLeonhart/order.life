@@ -1,0 +1,534 @@
+{
+ "pageid": 29825,
+ "ns": 860,
+ "title": "Item:Q1094",
+ "lastrevid": 294284,
+ "modified": "2026-12-22T18:20:21Z",
+ "type": "item",
+ "id": "Q1094",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Belemno"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Coleos' first child, the belemnites, in the Gaiad (chapter 70)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2b3197a400ec658849559043b72bf2d56ade2038",
+     "datavalue": {
+      "value": "d260c796-f652-4687-a09b-9a2e167e21bb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1094$DA6A9A59-E52C-4740-9333-6F946803B1E7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f6c06a142b979e301fa46bbc668052791e6df26b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 928,
+       "id": "Q928"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1094$6B66187E-0599-494D-B096-B8DE73467000",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1094$AA152489-3993-4C69-BDF3-31CA6DF625FF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8b80578d06de92b30713436a02ca11a77bbe4f1d",
+     "datavalue": {
+      "value": "Q378085",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7ff997e8d2bbad8051d7c916795698bebb4d46f1",
+       "datavalue": {
+        "value": "Belemnitida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "16935d44d01bf3302f6cc7a1269c17edff9c65ea",
+       "datavalue": {
+        "value": "4780317",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "d6174a8c39c366fc99831988791603e778808ff5",
+       "datavalue": {
+        "value": "15832",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "0ac4ba18a1ba58c197b294fef5cddd38a2ffb221",
+       "datavalue": {
+        "value": "1853603",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "450597375ea929e4b0290484ed95d114ad3d28df",
+       "datavalue": {
+        "value": "belemnitida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "b6bf5533dd4c0c91c36e6c24ceee060a5435fa68",
+       "datavalue": {
+        "value": "007621",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4613": [
+      {
+       "snaktype": "value",
+       "property": "P4613",
+       "hash": "2ac271f1e8c25e84cfedcf7931b070887fd34cdf",
+       "datavalue": {
+        "value": "39036",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "aa9f94c539964085b68a008e97dcce714a38de0f",
+       "datavalue": {
+        "value": "11946",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "5e37298809bd290c398b98df33b35212e38a62ac",
+       "datavalue": {
+        "value": "480155",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "46fcb75b66f9be420e043dbed4ab1b31b635c38f",
+       "datavalue": {
+        "value": "0083873",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ca4135aa46ddeb8d32b970e884374f02f855bdae",
+       "datavalue": {
+        "value": "2776175959",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "ff62cfeccf6ad1146caf0696180a0cefd829c6a0",
+       "datavalue": {
+        "value": "13086",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1759a8c15cd9b03a640d376e4e10401a9afa0540",
+       "datavalue": {
+        "value": "/m/0gmgdw3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "ea9a6692003086adb8e7e5466987eb4eb315e0bd",
+       "datavalue": {
+        "value": "9341894",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "ecee31840e97a84f2a1d83c39b05805fbda9fff9",
+       "datavalue": {
+        "value": "01976364-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "010b07fb1eaff1c1c8c0bc0724d89f6f6cda4e05",
+       "datavalue": {
+        "value": "ph890248",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "080dd79c08d10be01d2ed2b95cc15132c24f813c",
+       "datavalue": {
+        "value": "T4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "4975bf7fbaf68cbf3fe9859f7259547f5a4afa17",
+       "datavalue": {
+        "value": "504235",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "10a6f85108523967070376b40d54938e347b85ee",
+       "datavalue": {
+        "value": "belemnit",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "712eacd79c953ad9715ea7bfce120ee2d6ec5553",
+       "datavalue": {
+        "value": "5297515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "4115ec496cad47d369b84ec7695b593f68407830",
+       "datavalue": {
+        "value": "80285",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "029b195ed85775a2e1da3083dfd1479703c57673",
+       "datavalue": {
+        "value": "15832",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "d4771f71d16849bb2655d8b7c6e41cee07acb230",
+       "datavalue": {
+        "value": "concept/2f115a9f-421d-4318-ae6b-fec4391163cd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13691": [
+      {
+       "snaktype": "value",
+       "property": "P13691",
+       "hash": "d045189dbf4200473951c85638348d5833e46d51",
+       "datavalue": {
+        "value": "22886",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "384b4625e9447d26e43ffe850446afb44031142b",
+       "datavalue": {
+        "value": "4dYWV",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P842",
+     "P2924",
+     "P3222",
+     "P4746",
+     "P4613",
+     "P5055",
+     "P3151",
+     "P1296",
+     "P6366",
+     "P7346",
+     "P646",
+     "P846",
+     "P8814",
+     "P691",
+     "P10585",
+     "P10565",
+     "P12385",
+     "P9157",
+     "P7066",
+     "P10907",
+     "P13591",
+     "P13691",
+     "P14541"
+    ],
+    "id": "Q1094$AF2060F4-4419-4739-B60D-7991905298DC",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "78177d668af207356976aa31ae66d34182657a0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7075,
+       "id": "Q7075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1094$145447BE-8690-498B-9648-B13C294DB72A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "43b613985440fb6306fa7e521b386fb168d2fd05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7153,
+       "id": "Q7153"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1094$00C1CC02-98E3-4159-BC57-CAA5D9B4000D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7ec84b54459cad8e52207a04f3d7cbbb64acfa72",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7153,
+       "id": "Q7153"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1094$9F9925DC-0851-4F8E-9C14-DFAA76E23F34",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Belemno",
+   "badges": []
+  }
+ }
+}

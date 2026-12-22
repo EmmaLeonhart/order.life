@@ -1,0 +1,336 @@
+{
+ "pageid": 29875,
+ "ns": 860,
+ "title": "Item:Q1144",
+ "lastrevid": 294435,
+ "modified": "2026-12-22T18:35:32Z",
+ "type": "item",
+ "id": "Q1144",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ceratops"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ornithis' finest shield, the horned faces, in the Gaiad (chapter 105)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2fa45ee54bcce228ed40a4c753dc09aed75e760b",
+     "datavalue": {
+      "value": "586ba483-bcd2-4daf-aaca-46094f648ecd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1144$1096DCA8-F52F-43D7-BE75-868FDA462A13",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1144$35F9F44F-341D-4325-8AF5-A04423962974",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ee7a5e0c1cace8564670a33c388383cf3c2a5f5e",
+     "datavalue": {
+      "value": "Q131381",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "951522c126393f9ab4eb009efad99af6ca7fed03",
+       "datavalue": {
+        "value": "Ceratopsia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ef17397c5b88209a9849e49ffed8bf0174b40f5b",
+       "datavalue": {
+        "value": "/m/04qb56",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "2a96f17d80191f1ff84d5b0dbea15fd2ef9503ec",
+       "datavalue": {
+        "value": "42418284",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "47296b15bfe371d67558c45c9b89a73c28914032",
+       "datavalue": {
+        "value": "animal/ceratopsian",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "c2144b9c8ceb9007332e519ae29a4f2358d48c8d",
+       "datavalue": {
+        "value": "ceratopsiens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "46fca459c449f3866e74df95e25a1d2c590c863e",
+       "datavalue": {
+        "value": "147916",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "b8013105d8b0842f73c4a19954e627e997e81c3d",
+       "datavalue": {
+        "value": "132558",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "90eadf0042d7a82489b68914b866ff20f1aeed27",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Infraorder:Ceratopsia\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "5096db98b353b4e7a5f62e76fd0f349fe3e74020",
+       "datavalue": {
+        "value": "2780682386",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "fb09e5d56a97f81f3b87da9657b59bc468b55919",
+       "datavalue": {
+        "value": "i44261",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "8aca3ab782510d688da6754a0a0e669b1c746f9f",
+       "datavalue": {
+        "value": "3511995",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "36535e7eee2e185303d611b0de4f717c2856e1c5",
+       "datavalue": {
+        "value": "6608880",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "b53ba4b8cf2e48b74ad5687b6ee071ad799bb25b",
+       "datavalue": {
+        "value": "147916",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P1417",
+     "P3219",
+     "P842",
+     "P4746",
+     "P4839",
+     "P6366",
+     "P5063",
+     "P2924",
+     "P7066",
+     "P10907"
+    ],
+    "id": "Q1144$BFFC7FB8-BCA5-4F24-8AC2-152DAC153141",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9c3df1a09eaffeea0377d02eb651102c6145ba8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7201,
+       "id": "Q7201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1144$C3A66DA8-04DA-4A10-A2CD-40DAE3E3FE77",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "472ed953fd695984a5057654f9b51bfd1677a2a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7201,
+       "id": "Q7201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1144$9453C3E1-A5B1-44F0-90A1-12B87DB9CFE4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ceratops",
+   "badges": []
+  }
+ }
+}

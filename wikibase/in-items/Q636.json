@@ -1,0 +1,646 @@
+{
+ "pageid": 29367,
+ "ns": 860,
+ "title": "Item:Q636",
+ "lastrevid": 291217,
+ "modified": "2026-12-22T06:51:02Z",
+ "type": "item",
+ "id": "Q636",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Enceladus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 13)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b5e2019ad196dc1aa11389ddb64622bd68b8326a",
+     "datavalue": {
+      "value": "ba6dbc58-44e3-4988-b655-66f09262c119",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q636$4DF14D15-7BCB-475E-B9D8-1A3A1759CDCC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ec17e95efcbc79392c980efdce84bbfdd08bdccb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 71,
+       "id": "Q71"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q636$7C280CC0-D9F9-405D-8293-6A399E00135C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "25da74e606424a7c829948f17e7852acba32cc00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2845,
+       "id": "Q2845"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q636$AF18216C-D98A-4E73-BF24-E5EC5DC24858",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "1f437c27eb1ff2f2631aab83a17747e7fd87aea8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 71,
+       "id": "Q71"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q636$10D10BCA-F2A2-4E82-ADE2-A2A290E424CA",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q636$BC171936-17BC-43AB-A8B1-4D0D555A6E34",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f13fa00798f8d2bd227fe70cb4aabe9ea993e260",
+     "datavalue": {
+      "value": "Q3303",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "639cbccc57a03ff0dd1fb87013993dd8198ff31c",
+       "datavalue": {
+        "value": "Enceladus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2956": [
+      {
+       "snaktype": "value",
+       "property": "P2956",
+       "hash": "71404e4ede02983ef20feb4b902e15fae827e712",
+       "datavalue": {
+        "value": "602",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "17e7edbf1756fa48ec6013517a25cd6126e30701",
+       "datavalue": {
+        "value": "Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1667": [
+      {
+       "snaktype": "value",
+       "property": "P1667",
+       "hash": "75646cb397a3d31f3c853e47b3de412787a1686e",
+       "datavalue": {
+        "value": "7031556",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d7060573f072943b576229a34de1be4ded48c30b",
+       "datavalue": {
+        "value": "place/Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5905": [
+      {
+       "snaktype": "value",
+       "property": "P5905",
+       "hash": "3cc5aea0b5c992f614139d5ac39eb6fdc0a82c7f",
+       "datavalue": {
+        "value": "4020-57888",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "3d3b972cc66db3ebf6ab61e75b9cefd7113df8d7",
+       "datavalue": {
+        "value": "sh2007003231",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "d0062ffd2f8b8b6c12e89305714a328774f4acab",
+       "datavalue": {
+        "value": "Entity[\"PlanetaryMoon\", \"Enceladus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "fb1859dc6eac83b64003b8f7501fcc9b26b0da85",
+       "datavalue": {
+        "value": "0023987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "a01fe61d0f47589f04bd1b6a17cd4aef00e6575e",
+       "datavalue": {
+        "value": "Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "1d36e3c0c67eee28bfec10c86db6f0e10f2f6599",
+       "datavalue": {
+        "value": "1619436",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "3322607c88e4ab10cc7e7066884e105c4c3e7b4b",
+       "datavalue": {
+        "value": "2777156515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e4967d0c47636d0921b2eaf7a0f0e2a66f4d2d68",
+       "datavalue": {
+        "value": "/m/01dlxf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "bdcbb308b63faeaa43b8d3755bdf02e1a6a825bc",
+       "datavalue": {
+        "value": "space:Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "4619aa4b990af49cacce58f00d6f3f47f3a3d00e",
+       "datavalue": {
+        "value": "concord:Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "bb6b072e05f65a4eb1061412c0fdf7a745921c78",
+       "datavalue": {
+        "value": "thesolarsystem:Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "45b4e0a4b9e86781f5abfc560bc32d1255f96a74",
+       "datavalue": {
+        "value": "987007556593505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "eb9f8aa782810f3e839fbf6e0feaa135079a5cb0",
+       "datavalue": {
+        "value": "C2777156515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "14b26ff0ffe1e0942bac5b629f91313c93a7b41f",
+       "datavalue": {
+        "value": "Enceladus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "c9ee3a8fb9e85f685b05240d090aa558ad55206f",
+       "datavalue": {
+        "value": "ph632739",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1617": [
+      {
+       "snaktype": "value",
+       "property": "P1617",
+       "hash": "df4e5cd74a94f176099be85d0ba13eb7b8030e6c",
+       "datavalue": {
+        "value": "0a831960-52fc-4f3e-8484-09a074691f12",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6900": [
+      {
+       "snaktype": "value",
+       "property": "P6900",
+       "hash": "98b0a95c4c0d4e6ffd5dde6f4a19866631d44f4d",
+       "datavalue": {
+        "value": "エンケラドゥス",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "d58ba45ae899c1d5a263ba8f2d4d625da291fa5b",
+       "datavalue": {
+        "value": "엔셀라두스",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "45191b200b374690b4b4d9dd164ef81e10dfdfd1",
+       "datavalue": {
+        "value": "4936292",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "06fbc84f83041027aa67bcf683ffd4b179ed4456",
+       "datavalue": {
+        "value": "Enceladus_(maan)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "c57b1c7a2aa5853132ef274c3b5a73a6a067e00d",
+       "datavalue": {
+        "value": "encelad",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "39dea37445651f9d3050aa0bd2b72dae3075ff42",
+       "datavalue": {
+        "value": "it:Encelado_(astronomia)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "69ba0755425a40f822cd620dd281635e9859dc2c",
+       "datavalue": {
+        "value": "fr:Encelade_(satellite)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11408": [
+      {
+       "snaktype": "value",
+       "property": "P11408",
+       "hash": "bbc970b6b4252c1813d2675514d749395c56e980",
+       "datavalue": {
+        "value": "エンケラドゥス",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "4946a0258927fe0ca9bbcc4b901f550dd1347b14",
+       "datavalue": {
+        "value": "16405221n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9885": [
+      {
+       "snaktype": "value",
+       "property": "P9885",
+       "hash": "08e0f2aed6ad2c812c8f6fb58203192bf2344f03",
+       "datavalue": {
+        "value": "def63eb6-f5a3-4332-78a1-44d8aa6f07ce",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "1fbc621f4fc21c701d04310718e968c028ef35db",
+       "datavalue": {
+        "value": "place/8834d2c9-ed70-406a-a7fc-d53a919b1a4d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "daf8d9be48b3f614b303007405ff676fb38c84e5",
+       "datavalue": {
+        "value": "119003",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "4b7a7847b211cdf9734815041afefb8d89618733",
+       "datavalue": {
+        "value": "4276695-3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14983": [
+      {
+       "snaktype": "value",
+       "property": "P14983",
+       "hash": "c5b7659406e58481ab98c8eb62580cc2f50b5da9",
+       "datavalue": {
+        "value": "5346675",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2956",
+     "P3417",
+     "P1667",
+     "P1417",
+     "P5905",
+     "P244",
+     "P4839",
+     "P1296",
+     "P4342",
+     "P1245",
+     "P6366",
+     "P646",
+     "P6262",
+     "P8189",
+     "P10283",
+     "P8313",
+     "P691",
+     "P1617",
+     "P6900",
+     "P8885",
+     "P2924",
+     "P12086",
+     "P12385",
+     "P12800",
+     "P11408",
+     "P2581",
+     "P9885",
+     "P13591",
+     "P13613",
+     "P227",
+     "P14983"
+    ],
+    "id": "Q636$2A216478-4BD3-4ECF-9AB7-78F8ED072EF0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Enceladus",
+   "badges": []
+  }
+ }
+}

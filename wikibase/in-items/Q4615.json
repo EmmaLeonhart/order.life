@@ -1,0 +1,100 @@
+{
+ "pageid": 36404,
+ "ns": 860,
+ "title": "Item:Q4615",
+ "lastrevid": 288531,
+ "modified": "2026-12-15T19:13:07Z",
+ "type": "item",
+ "id": "Q4615",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 115: The Monotremes"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4615$63E6E0E5-818D-455A-A82B-FAF6FA74B166",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0911bb0b9273bd27525c3cf109c8c7f56433e5cb",
+     "datavalue": {
+      "value": "115",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4615$EA727DB5-A8D9-4DAF-AE7D-2A9CAAF34663",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "422699af465b2eb88e4f875c0ffe513bb6cd22a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4614,
+       "id": "Q4614"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4615$B7FD6F48-E100-4C7E-A492-D392882DB33E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b6e83374dd09392656c10d7e9536871fc0107316",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4616,
+       "id": "Q4616"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4615$8DC8301D-4665-46C4-A14B-9C3F4BB0336A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

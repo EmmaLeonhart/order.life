@@ -1,0 +1,216 @@
+{
+ "pageid": 38927,
+ "ns": 860,
+ "title": "Item:Q7065",
+ "lastrevid": 293906,
+ "modified": "2026-12-22T17:42:06Z",
+ "type": "item",
+ "id": "Q7065",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ostea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$FF995B3A-DAF2-4334-A823-8F10136272A2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3b591014101c4bbe154737aee12f9b4b1968649b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 885,
+       "id": "Q885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$9A33163E-57B6-45E1-8593-237AF688A4EF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7c34c98e4ac68c54956787be4de50c140183eadb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 885,
+       "id": "Q885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$EA69391F-80AA-43AB-96B1-2277FB8A40CB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "97192f5e77d3c6330d0b8f0bdc29a3c9cafd7560",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 875,
+       "id": "Q875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$D9C589BC-A242-45F3-8304-9A66863038D0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8261cbb2182a17ffcf4b85900f9f421f3320c27a",
+     "datavalue": {
+      "value": "Q132935",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7fb788ad54a41a7a54f72a8b3d4a660727395060",
+       "datavalue": {
+        "value": "Osteostraci",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7065$A5B686FC-E188-447F-9AF4-B46DC4D12A70",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "43ebce6bd6dee2815ac9b05dfcf47972c92ed158",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7066,
+       "id": "Q7066"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$69F1ECCB-222B-4104-965A-67FBAAFFDBF1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0144714ce36eb5ce9885f0679bcc1d2af237bc1a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 886,
+       "id": "Q886"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$699A49EB-475C-4BD1-B114-DB85F7E809E8",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "20d7651ce3a0edecb5f04466712a4f516f1c3e71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7067,
+       "id": "Q7067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$1A502DEC-9E20-4B69-815D-403818F7A2BC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0e4a7c2e0c1a63ab03f2cce1744cd6d83b09743f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 887,
+       "id": "Q887"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7065$6CB1B48D-61DE-4251-BE9C-1EBFE9D7C285",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

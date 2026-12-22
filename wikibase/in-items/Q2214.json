@@ -1,0 +1,233 @@
+{
+ "pageid": 30945,
+ "ns": 860,
+ "title": "Item:Q2214",
+ "lastrevid": 282149,
+ "modified": "2026-12-15T13:58:36Z",
+ "type": "item",
+ "id": "Q2214",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tournon"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Dominique Jérôme Tournon"
+  },
+  "de": {
+   "language": "de",
+   "value": "Dominique Jérôme Tournon"
+  },
+  "es": {
+   "language": "es",
+   "value": "Dominique Jérôme Tournon"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Dominique Jérôme Tournon"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Dominique Jerome Tournon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the legate who died at Macau, in the Gaiad (chapter 281)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "352bb17737e1175ea48a485f238b48e054021745",
+     "datavalue": {
+      "value": "1e10692a-91b3-4106-9c35-2eeec36adb57",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$B145E552-1F29-452F-B9E6-3867BBE2BEA8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2214$DB375CA3-4922-4A77-9C88-8468D94B8965",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a916d35e068354c638b2450fce9233244dad12e1",
+     "datavalue": {
+      "value": "Q21610903",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6ff44a23d4d3947aac5a22a7f639d74681bf9b0c",
+       "datavalue": {
+        "value": "Tournon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2214$463A6ABC-3F92-4CFA-83B7-8D026F5906AA",
+    "rank": "normal"
+   }
+  ],
+  "P428": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P428",
+     "hash": "8310a768ba215c20c9725686526917885536b020",
+     "datavalue": {
+      "value": "Tournon",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$BDB75C3F-4C4D-4E6C-A6BB-BB4A83C7C764",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bf3acc6a8384971228add6d818639ceeaddac2b6",
+     "datavalue": {
+      "value": {
+       "time": "+1758-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2214$B78DC656-C225-4061-BC93-5C0B2B50D2FE",
+    "rank": "normal"
+   }
+  ],
+  "P586": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P586",
+     "hash": "51a48c1b8c4e743becfcc2caeaaff6ae61ab17ee",
+     "datavalue": {
+      "value": "10765-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$F24D132A-C808-4FBD-BE2D-0F4A8CB235E1",
+    "rank": "normal"
+   }
+  ],
+  "P6264": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6264",
+     "hash": "2b56120206aac2fb0bd4d1600f8040115ba29141",
+     "datavalue": {
+      "value": "75571",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2214$478C8C9E-37BC-4174-AB65-63F8A7261DA9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tournon",
+   "badges": []
+  }
+ }
+}

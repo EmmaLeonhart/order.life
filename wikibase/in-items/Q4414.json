@@ -1,0 +1,85 @@
+{
+ "pageid": 36203,
+ "ns": 860,
+ "title": "Item:Q4414",
+ "lastrevid": 288409,
+ "modified": "2026-12-15T19:03:58Z",
+ "type": "item",
+ "id": "Q4414",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Horus"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "71e71894b3bb4371905a97d8ec3ec37e02d0eed6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6700,
+       "id": "Q6700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4414$6DDA4946-3075-4CE6-918C-1F52B180C6C0",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "2c80382503f2260434d0a61f856e7202ac2ef14e",
+     "datavalue": {
+      "value": "14",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4414$EC251A62-134F-4E2C-AD92-4F11CD1DB39C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "351a82ae9cade4893718cdf5ea2d0be94cd6db65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4413,
+       "id": "Q4413"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4414$6D4A3EBF-DE9F-4474-8F29-FD851DEC27E5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Horus",
+   "badges": []
+  }
+ }
+}

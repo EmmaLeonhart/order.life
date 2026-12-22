@@ -1,0 +1,440 @@
+{
+ "pageid": 29498,
+ "ns": 860,
+ "title": "Item:Q767",
+ "lastrevid": 293597,
+ "modified": "2026-12-22T17:11:04Z",
+ "type": "item",
+ "id": "Q767",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caudos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 39)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7839fca1cf7ccee762cec5a4a2e83d6e8a4bf105",
+     "datavalue": {
+      "value": "efd56e3b-b1be-4ebe-bb40-f374431aab14",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q767$9F35FF6A-99D0-409D-8419-56B11CA47AF6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q767$7E60961D-B49F-4CEF-ADE2-7DF49403918A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5a9c19abe091b14ae029e75d9bc5a71b9978e0b3",
+     "datavalue": {
+      "value": "Q1141060",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2900ae854a0e6553344a30aa03744c73cb7f3d2b",
+       "datavalue": {
+        "value": "Caudofoveata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "d333a507c74e84514928d31e92fb42dee1a8612d",
+       "datavalue": {
+        "value": "52919",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "4b4b926114e363af3037db11360464f00c4875ee",
+       "datavalue": {
+        "value": "205357",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "5da4fe706f0bb3a801b4d83ea8b7428446e9593e",
+       "datavalue": {
+        "value": "/m/01c8ks",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "fa1efe0a987e3ee71cc92f9b719564d7fd7a2580",
+       "datavalue": {
+        "value": "151365",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "06f8f313646412d28c69e8eaea84e02c98447732",
+       "datavalue": {
+        "value": "4000052",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "21e155247782f6a9100ca1bce8d931c6a59cbcd9",
+       "datavalue": {
+        "value": "300310163",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "7b9fbc402140bcbcaab7811e1104ad1292e44882",
+       "datavalue": {
+        "value": "176485",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "78a9c595baacf57e33dbe0dd34f274a619cbc9b5",
+       "datavalue": {
+        "value": "Caudofoveata",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "ab039d99316ba44d62fdf7668971eb6e007f624c",
+       "datavalue": {
+        "value": "2053446",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "2d00ee8915b67fa389566f9d7bb20587f14c0ed2",
+       "datavalue": {
+        "value": "animal/caudofoveate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "486a9ed5910a113931fee2e8fb87777085e98f34",
+       "datavalue": {
+        "value": "106730",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "93ba3bfba24994c43c9738d44f3c64d786b6b73b",
+       "datavalue": {
+        "value": "550638",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "479a935772fd3a010133c30f78c10a8c4c232d91",
+       "datavalue": {
+        "value": "2776219832",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "887c885cc4a7c11c50ee6f84c4bcb25a4b02b27f",
+       "datavalue": {
+        "value": "532382",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c066ac14b595e06347b6cc7fc1d98bf89e4ce1f5",
+       "datavalue": {
+        "value": "8066236",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "e2c1ce20db49fbef584eccbd07d3fb47b3167cba",
+       "datavalue": {
+        "value": "120312",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "f0b2975eed27d24f639b0020d35d83aed9a265da",
+       "datavalue": {
+        "value": "7NF3D",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "a6c6fd771b56ef24d120b36b56761553180d5b40",
+       "datavalue": {
+        "value": "C1083538",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "da1e133a0bca7cd030d29514186b84dfb5f2e3cf",
+       "datavalue": {
+        "value": "Schildvoetigen",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "6f9c1837ed205d4a0945d9f9fcd43e696ec3e381",
+       "datavalue": {
+        "value": "204591",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P1014",
+     "P3405",
+     "P4024",
+     "P2924",
+     "P1417",
+     "P842",
+     "P3151",
+     "P6366",
+     "P3606",
+     "P846",
+     "P8707",
+     "P10585",
+     "P2892",
+     "P12086",
+     "P9157"
+    ],
+    "id": "Q767$0716141E-8948-4CEF-B0A0-F2A7DCBC7E1F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a9fdbe0e69a130f90e8e5ce335538cda473d228a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6993,
+       "id": "Q6993"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q767$56972850-CFE8-4C2C-943D-EEA1473C2964",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ac9ffea9383c3ccca2138f730050e3a0e8d4a8ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6993,
+       "id": "Q6993"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q767$17639C1E-A32A-4049-A237-6CA6CDCBDCF3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Caudos",
+   "badges": []
+  }
+ }
+}

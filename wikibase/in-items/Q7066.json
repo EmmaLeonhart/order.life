@@ -1,0 +1,159 @@
+{
+ "pageid": 38928,
+ "ns": 860,
+ "title": "Item:Q7066",
+ "lastrevid": 292744,
+ "modified": "2026-12-22T15:45:33Z",
+ "type": "item",
+ "id": "Q7066",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ostraca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7066$EBD34B0E-4A24-4B1A-B036-19950ABBAFB4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "21a8b6461de699045d326bbce00e5cd8a7606a30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 886,
+       "id": "Q886"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7066$A18997BF-D486-4517-9B60-4CF0EEE45243",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d38e5d8f8474bae8bbbcb60c3f0c25069a7d504f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 886,
+       "id": "Q886"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7066$1E6C241E-E5EF-4974-BD32-A7E29E20950D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "883871788f5b51f2753e1580d89b5c99b5b97eb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 885,
+       "id": "Q885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7066$1C2DAC4F-85B7-45BA-A2A8-0BFC32B123D8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "573eaf707fa6f61f27a8f7da18033eaf768b5d3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7065,
+       "id": "Q7065"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7066$9D7AE33D-35B9-422A-82E6-C6E0312DB0D9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5e31361f4905d1531ab7da472e5c185bfe839719",
+     "datavalue": {
+      "value": "Q74083",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3f7df069fb91191dc8bbba0ace683bf56cd7a869",
+       "datavalue": {
+        "value": "Ostracoderm",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7066$73E795D9-B4D9-4EA6-96C6-C341A4418E20",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

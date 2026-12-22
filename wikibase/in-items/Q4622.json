@@ -1,0 +1,100 @@
+{
+ "pageid": 36411,
+ "ns": 860,
+ "title": "Item:Q4622",
+ "lastrevid": 288538,
+ "modified": "2026-12-15T19:13:38Z",
+ "type": "item",
+ "id": "Q4622",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 122: The Marine Mammals"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4622$99842A31-3D6A-4234-8320-5227EFC07729",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "9fc46e2d07a5f08a2f18964a8f1ed9f7c64bef39",
+     "datavalue": {
+      "value": "122",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4622$DCBC47D9-5D5C-40F3-904A-9AE495203646",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "4e8b3c14295d1b66004ca25a462d5bf3ef1b6b2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4621,
+       "id": "Q4621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4622$D2F4F56D-7504-4316-AB5C-052DA8B1CAFB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "1ebc0891c61afa13b03cab9c1353c65520952670",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4623,
+       "id": "Q4623"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4622$EDBD1CD4-59B4-44E1-A8C9-E0D1C239E6F0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,555 @@
+{
+ "pageid": 29908,
+ "ns": 860,
+ "title": "Item:Q1177",
+ "lastrevid": 294504,
+ "modified": "2026-12-22T18:42:32Z",
+ "type": "item",
+ "id": "Q1177",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Smilodos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the saber-tooth, in the Gaiad (chapter 120)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "48f75f394bff578ab1bbf4b2c603b09fdbd31376",
+     "datavalue": {
+      "value": "4fe01c90-eb5a-4322-9432-1255d0868c0b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1177$9F65A506-8392-46AB-BA8C-19912F385568",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1177$1D40A328-FCE4-4FD2-843E-7C2D565100AC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d490bdde27cf1026a9bd318a7402a21851b362d0",
+     "datavalue": {
+      "value": "Q188717",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a6274a9b784a8bfae021531d824ae29f3378c53",
+       "datavalue": {
+        "value": "Smilodon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "dc0aabad3d0f0cbed8d4bcb8597c5fb7aa1a9454",
+       "datavalue": {
+        "value": "13265",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "860eb44e0d617ca6baa0fadba5a21a2d233dabe0",
+       "datavalue": {
+        "value": "/m/016n3w",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e6ac4a2b4e1b3c5875f2dbe20151b7be0d142fa5",
+       "datavalue": {
+        "value": "4443389",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "5cfc81e39287e68fad1d241784fc9fe532904da5",
+       "datavalue": {
+        "value": "41079",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "1f5bf581a4b3380c481431a2818e510faa157401",
+       "datavalue": {
+        "value": "317779",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "5e594beed271ccb2d7a08f7b7ebcccec76d264b7",
+       "datavalue": {
+        "value": "17181920",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "d8aac7b22ca843e8900fe9600074e5f8ef203f0e",
+       "datavalue": {
+        "value": "45433453",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "3976131e39fa076288b952268a77507f1e642f2f",
+       "datavalue": {
+        "value": "animal/Smilodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "da81d484d69cf844b8a8c0a7acaed1b7dbe59ce0",
+       "datavalue": {
+        "value": "3240061",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "89a8b987e7464b56c9b6c8c7547bcd9d106347bf",
+       "datavalue": {
+        "value": "sh85123647",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "2b121928c168cd9974ff791bff7d8ff97dfe826a",
+       "datavalue": {
+        "value": "2779690205",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "9733e9b6a5ebedce5eef4c5598e4d33d35bf1f46",
+       "datavalue": {
+        "value": "923234",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "ff7f09929ac117effdd46cd5a9fb82ca081e9a54",
+       "datavalue": {
+        "value": "walkingwith:Smilodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "5de5c1a73ed516bd39ad4d4bfbd6918f8bcad41c",
+       "datavalue": {
+        "value": "ru.extinct-animals:Смилодон",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "c9836cf8ced4328689e15565fb8a86b4ca9979e2",
+       "datavalue": {
+        "value": "es.dino:Smilodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "600a88e53b553acabe2a0e81319089568650f469",
+       "datavalue": {
+        "value": "dinopedia:Smilodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "50e52a10c540717efd1fd7b9696fbc4c2b339b3d",
+       "datavalue": {
+        "value": "prehistoric-wiki:Smilodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "0181b9a16969b2e2e7f1d99a7462a8dd4487923c",
+       "datavalue": {
+        "value": "987007548509305171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1149": [
+      {
+       "snaktype": "value",
+       "property": "P1149",
+       "hash": "49d8ec992fe26986d82bb028ee9d3f84371b1477",
+       "datavalue": {
+        "value": "QE882.C15",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "6b039ed49124c3200438735cf33276b299d04ad7",
+       "datavalue": {
+        "value": "ph937981",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "0bc108717e8be6f6b03def1c3738590eef2499d2",
+       "datavalue": {
+        "value": "C1081288",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "4384ca5607bb546ef21805b68396102203e80e35",
+       "datavalue": {
+        "value": "41079",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "150fc8eaf5b7fa80caeff4735f72f96b1b7ed53f",
+       "datavalue": {
+        "value": "74BA6CEE-520F-4B94-BF14-957D8C9CBC7A",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "87e7229c3d1a52e4ba3e830662d5cb7e92d70ebe",
+       "datavalue": {
+        "value": "Smilodon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "7f73a0d375d9cf1625ab62f13c78383ca873eac4",
+       "datavalue": {
+        "value": "4117904",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "71b67a356c3516e2808b3698ad6fafebc1058fbb",
+       "datavalue": {
+        "value": "103668",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "88000368ac1365c2e24e16636f677f738b6071cb",
+       "datavalue": {
+        "value": "fr:Tigre_à_dents_de_sabre",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "2edf5e6df90d6383d9cf9ebca3ffc757163c4eb9",
+       "datavalue": {
+        "value": "concept/18b6169b-1fb0-4cff-a208-f434096a3b33",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "9a774ecedc87f93edaae4c98ab8494944a2026d7",
+       "datavalue": {
+        "value": "i46653",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "be4568acef80e01ee46433689c11f266b03c0f14",
+       "datavalue": {
+        "value": "02133447-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P830",
+     "P842",
+     "P3151",
+     "P2163",
+     "P1417",
+     "P846",
+     "P244",
+     "P6366",
+     "P3606",
+     "P6262",
+     "P8189",
+     "P1149",
+     "P691",
+     "P2892",
+     "P10907",
+     "P1746",
+     "P12086",
+     "P9157",
+     "P12596",
+     "P12800",
+     "P13591",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q1177$BC601C85-3121-47F9-81AD-5692A8AFCB79",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "580b28a022c61b4d1f8e36a8d513a7bbdfc105d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7231,
+       "id": "Q7231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1177$55CFB494-90D0-4C4B-BB60-8E6DAB0D37C1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "09a1414dff22b7523661230f06574ae8d4d2b6a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7231,
+       "id": "Q7231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1177$934224D5-3ACF-4731-AB30-29CF6B766052",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Smilodos",
+   "badges": []
+  }
+ }
+}

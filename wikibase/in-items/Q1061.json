@@ -1,0 +1,391 @@
+{
+ "pageid": 29792,
+ "ns": 860,
+ "title": "Item:Q1061",
+ "lastrevid": 294163,
+ "modified": "2026-12-22T18:08:05Z",
+ "type": "item",
+ "id": "Q1061",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mastod"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Temna's daughter, of the flat skull, in the Gaiad (chapter 63)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6685dd1e51a3d4edfcf36619703cd0d6872f1fef",
+     "datavalue": {
+      "value": "aef3c44e-5b20-4ddf-b5dc-97586bc8da42",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1061$AC41A3FF-FF4F-4C52-A769-78D6D6D38193",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "36c7f64cdd48ef8b8ca9ba8eedb62386ba2ceb8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1059,
+       "id": "Q1059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1061$C4A9C01C-3D2F-4142-AB9E-482E520B9928",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1061$18E61030-D0EA-42CE-A36B-B166F96B7711",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "04fe5f9ecf0db813ce843bc022d68e24b42a1238",
+     "datavalue": {
+      "value": "Q134300",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a0f69d6ea4de277a825ebd0360e06a1553109e6",
+       "datavalue": {
+        "value": "Mastodonsaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "f91cb05c319fd1fd0918534e765b736c8db24bfa",
+       "datavalue": {
+        "value": "/m/0dyq_b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "c95876e7f68cb1362184424aded1493c35c6ef73",
+       "datavalue": {
+        "value": "37108",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "83c8667942a349a9580453f7e1f5bb53908c3965",
+       "datavalue": {
+        "value": "4815863",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "5d4edd0426144919bd1f9d836fa2848be6b134fc",
+       "datavalue": {
+        "value": "1017885",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "d10b1ebae755a4799d312e7dda7df1d14ef6d582",
+       "datavalue": {
+        "value": "2780562014",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "19adaece59871253f6698d94dde212316d3b6c26",
+       "datavalue": {
+        "value": "Mastodonsaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "4123315fb7e963e0238ec6cd4872d651249a01a2",
+       "datavalue": {
+        "value": "2191606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "83ccae6fd4b72b735c3db56c6653d0454ec59963",
+       "datavalue": {
+        "value": "prehistoric-wiki:Mastodonsaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "194028761c6d48dd1b37f5381591600528766a96",
+       "datavalue": {
+        "value": "3620723",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "084677cecb592a36486a73f957c6c4ae6ebfce02",
+       "datavalue": {
+        "value": "37108",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "c0101545c60d5afabd0fcc40c34bd7c17c659fd8",
+       "datavalue": {
+        "value": "concept/3325b580-1bf8-47a2-abe9-caa6c560b799",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P5055",
+     "P6366",
+     "P4342",
+     "P2924",
+     "P6262",
+     "P9157",
+     "P10907",
+     "P13591"
+    ],
+    "id": "Q1061$C5E04B56-539E-4AC0-A598-ECA3CD246CA0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e89d4efae884dde31964e2a5997e07cb013355dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7125,
+       "id": "Q7125"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1061$97C81511-B050-46B3-96BD-86F31C67946F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e36473f65d3bafba43bbf1eba1ae8e7ddebcc449",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7127,
+       "id": "Q7127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1061$CD69311D-E8F0-488F-AAED-687AD207CB02",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bfbb8f66a3bf2a4c5ed9e4b99375b3a907036533",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7127,
+       "id": "Q7127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1061$24EE1028-F314-492C-8B13-787821555512",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mastod",
+   "badges": []
+  }
+ }
+}

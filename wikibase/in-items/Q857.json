@@ -1,0 +1,373 @@
+{
+ "pageid": 29588,
+ "ns": 860,
+ "title": "Item:Q857",
+ "lastrevid": 293847,
+ "modified": "2026-12-22T17:36:01Z",
+ "type": "item",
+ "id": "Q857",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Oncos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Tarphy's son, in the Gaiad (chapter 47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "610b70cddc7eb190e903afe1b48d4c2367ea3cb9",
+     "datavalue": {
+      "value": "2534a5cd-2cf2-4b70-910c-1463966929cc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q857$D7177FAC-9A4B-4811-B92E-FD65E8E7AA07",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "795d3cb972874d6896e10e33b5a937d40b4695f4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 859,
+       "id": "Q859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q857$4964D75C-1FEA-418E-9173-B9912AB3842C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7efad9db59fa551f7050f29a4c2251321dd48e3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 855,
+       "id": "Q855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q857$94DE75F7-6607-4FB2-9B81-BFB16881F0FF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q857$C40D6D43-7735-4EF9-BC37-F9BE168D7DE2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e309c311d1945ac2a266a01886bdf401608b0e21",
+     "datavalue": {
+      "value": "Q3882417",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "131e96f5f5a07d101089ad6a8f77c5bca56d2c11",
+       "datavalue": {
+        "value": "Oncocerida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "4f4d57da864204739280f8eafffddd29fccabae9",
+       "datavalue": {
+        "value": "146593",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "e43c28ac6d06709540290e7da12d5fd509aeb8e9",
+       "datavalue": {
+        "value": "10448",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "e946e95a53d7e84fb0dcd4ff4966662583c71208",
+       "datavalue": {
+        "value": "133784",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "6fe760d92ce149a979989af04524ddf29f9e846b",
+       "datavalue": {
+        "value": "2777738411",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "6617e0a2cb3d7dba6fafd120bff0b4c4779af6cf",
+       "datavalue": {
+        "value": "568",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1d14da9e8f78efbb4d4001852a5426b6165681ea",
+       "datavalue": {
+        "value": "/m/03qp2mz",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P5055",
+     "P838",
+     "P6366",
+     "P7346",
+     "P646"
+    ],
+    "id": "Q857$B44AA8EF-3F9B-4DF1-A696-47BF40167D44",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9972dbed00f53aec6a34e42495218758b00d0a75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7048,
+       "id": "Q7048"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q857$D9C91546-0B54-4804-9488-91D1B973DF19",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "527e7caae4d2cb72393acfea40933dd961a15c8c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7050,
+       "id": "Q7050"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q857$4106EFD6-2300-4357-8EEC-BF6F883DEAE0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "21f244865c6418138a892020751850a878c1d2ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7050,
+       "id": "Q7050"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q857$9E858C54-73BC-4F04-A1FF-D26F17A1F220",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Oncos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36380,
+ "ns": 860,
+ "title": "Item:Q4591",
+ "lastrevid": 288507,
+ "modified": "2026-12-15T19:11:20Z",
+ "type": "item",
+ "id": "Q4591",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 91: Pangaea Divides"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4591$27DA5C28-19BA-4B16-84A5-E6B996B4CB1F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7390b5ab4813819124da39ff5de7ec7b40c87cb6",
+     "datavalue": {
+      "value": "91",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4591$7D6DB6EF-70FE-49A8-94C7-7EF3BC5D5000",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "60b6a088aca2ac35acfa8aed688937ff39967440",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4590,
+       "id": "Q4590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4591$91A58661-5D72-4A73-A53D-3AAB3D7019EF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3c8955e6251bdfd186ce282d374983b88d26563a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4592,
+       "id": "Q4592"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4591$48E40A4A-7742-470C-9B78-BC7E0841EA87",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

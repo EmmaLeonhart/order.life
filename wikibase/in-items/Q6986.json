@@ -1,0 +1,159 @@
+{
+ "pageid": 38848,
+ "ns": 860,
+ "title": "Item:Q6986",
+ "lastrevid": 292664,
+ "modified": "2026-12-22T15:37:43Z",
+ "type": "item",
+ "id": "Q6986",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Spaghetta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6986$17473B02-34E1-43F5-A696-AE16D7B091A5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8617be154a661112275bc1fe822bfdc1b3b5310e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 756,
+       "id": "Q756"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6986$3FC4583D-C8DC-420C-9B5A-40BBA3764C83",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4d4974390ff169e8fa072585f3da052e7e9db187",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 756,
+       "id": "Q756"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6986$69494890-E8BD-446B-AEAA-3D8CFF9CC01F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c794d8e470c2cdba231457042199a17dd342a5d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6985,
+       "id": "Q6985"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6986$EB2B0754-72DF-472B-9010-A632C5B0B90C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "02044073a7cb27d2b71ed236891fe30706d48d10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 761,
+       "id": "Q761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6986$2BA72DD4-5D5E-4DD4-A93D-65BD6AE8378C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "18ee42f90bbcb0f53c075946cced780118254453",
+     "datavalue": {
+      "value": "Q3608334",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cc6968dc5285a255e9f83e4ddde50954aa5ce8de",
+       "datavalue": {
+        "value": "Terebellidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6986$B14A16F0-32D0-4247-9047-44C0595B445B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

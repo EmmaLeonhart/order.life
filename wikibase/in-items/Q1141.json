@@ -1,0 +1,995 @@
+{
+ "pageid": 29872,
+ "ns": 860,
+ "title": "Item:Q1141",
+ "lastrevid": 294425,
+ "modified": "2026-12-22T18:34:30Z",
+ "type": "item",
+ "id": "Q1141",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Angios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Gymnos' line, the flowering plants, in the Gaiad (chapter 103)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1fb0d7aee84928a2ee7d08420eab72ae808741d3",
+     "datavalue": {
+      "value": "b7abc8e8-90ca-49c7-b5d7-e4971f5155c3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1141$A5C680E7-BE8F-4C9B-9815-A19FCD54AA90",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1141$8F02DA63-CA8C-4C2B-9AA6-545D15F156C7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "97a3fa325cd3562128e1c190592744549b9a5787",
+     "datavalue": {
+      "value": "Q25314",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5bad0b209d2631e4e7157e8ab7e7a0847c3b05c0",
+       "datavalue": {
+        "value": "Angiosperms",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "5872cb1fea2c6326df302dedf0a6fea541ee0172",
+       "datavalue": {
+        "value": "1036",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "ad76dd17394bec4bccbe83991a200a6f93a12d8f",
+       "datavalue": {
+        "value": "00563270",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2927fae1d20f8eb394fd7dcc5a9479c7f6f6e817",
+       "datavalue": {
+        "value": "/m/04sjm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "587bad19e7aca392489a6dc0fb34037042336b17",
+       "datavalue": {
+        "value": "861",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "82d1bc61bf5a7fea680e0bb0d6d3b2a8f81e8429",
+       "datavalue": {
+        "value": "Angiosperms",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "6d907d86f8bdf609e2e668e0631d2661c4951a17",
+       "datavalue": {
+        "value": "flowering-plants",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "a2d7882ecfe945874aa5d9bf75fda2c3ea53f4b0",
+       "datavalue": {
+        "value": "plant/angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "bb23d8d76e49ad3ecb5c8b5cd897be9dd58bfdca",
+       "datavalue": {
+        "value": "020365",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "9fab89aec28b917327acb6174c6b511b15885deb",
+       "datavalue": {
+        "value": "angiospermes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4255": [
+      {
+       "snaktype": "value",
+       "property": "P4255",
+       "hash": "2f1f04b888780f866a32562b134a27660b0b36a0",
+       "datavalue": {
+        "value": "Angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "9e7360e8e381236e11f43460bdcce95420645348",
+       "datavalue": {
+        "value": "4144254-4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "effb8446d4ae4695a38a58b8b29ab33e12e05d2e",
+       "datavalue": {
+        "value": "pcrtxu8i90ticA",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5748": [
+      {
+       "snaktype": "value",
+       "property": "P5748",
+       "hash": "cda7d14d103391d2e697ca0076e1112ca28c8f4e",
+       "datavalue": {
+        "value": "42.56",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6061": [
+      {
+       "snaktype": "value",
+       "property": "P6061",
+       "hash": "88696861161e1802984a09fc3eff8e4f0ba2fbd7",
+       "datavalue": {
+        "value": "parasites/plantae-parasites/angiosperma-parasites",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6061",
+       "hash": "6af61293ba84d0b96ba4e75207058b3af81fe6aa",
+       "datavalue": {
+        "value": "host-plants/plantae/spermatopsida/angiosperma",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "e80eda7cce17b710d0842b68bdf5d51775b102c4",
+       "datavalue": {
+        "value": "sh85005034",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "c24aaf89e4d33215f0db78444e529146ae3df1ef",
+       "datavalue": {
+        "value": "scot/2876",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "d9c246158b81870d635ff2a930f0c8d884ce8eb8",
+       "datavalue": {
+        "value": "0273887",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "156c7f8578086b89e9a10a9c3b7f234bb13f823c",
+       "datavalue": {
+        "value": "1ANGC",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1245": [
+      {
+       "snaktype": "value",
+       "property": "P1245",
+       "hash": "79cbbd710ba246be589237ee19e1aa41996bc2bf",
+       "datavalue": {
+        "value": "173",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6771": [
+      {
+       "snaktype": "value",
+       "property": "P6771",
+       "hash": "29db2edbd0adc61d8cb6bb1703973514f4b84d6f",
+       "datavalue": {
+        "value": "293339",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "d0c71624a599394625f0bf897e1b779fbb823467",
+       "datavalue": {
+        "value": "2779233841",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "8a0b0e07e94b3c74a09e4a3ac7c4c1af0da892b9",
+       "datavalue": {
+        "value": "AngiospermSpecies",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8248": [
+      {
+       "snaktype": "value",
+       "property": "P8248",
+       "hash": "5f11c4fc053a2deb33555821d4996033c9014a14",
+       "datavalue": {
+        "value": "I5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8072": [
+      {
+       "snaktype": "value",
+       "property": "P8072",
+       "hash": "92d85dff82494d321cf2f205670e65d8540cd54b",
+       "datavalue": {
+        "value": "23278",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "5f0c9947578cde88cdebfc82197eafc8b6c3fe5a",
+       "datavalue": {
+        "value": "47125",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "c22f62f1f4a005da63382eaf7597db0c19cc0bcc",
+       "datavalue": {
+        "value": "1281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "1f1344386552efb8e3e001adca3908b7b7602f7e",
+       "datavalue": {
+        "value": "11978328f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P950": [
+      {
+       "snaktype": "value",
+       "property": "P950",
+       "hash": "42b9de3a52e9c0ac3be88829f4231d96df6143b1",
+       "datavalue": {
+        "value": "XX525097",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "bdc661ca206c4e39537d145e67aa1e90ac568246",
+       "datavalue": {
+        "value": "3950556",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "30cbc21e471d32d4d77fd1e30ee80216cd27081e",
+       "datavalue": {
+        "value": "133097",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "8e597d68f3f166f3732a88d3ce86b5ac87838b2d",
+       "datavalue": {
+        "value": "987012366955205171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "d0f91e5b1ae3d9b3d35cac03952bfd5ff69215d3",
+       "datavalue": {
+        "value": "C2779233841",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "5b6c3b814f271e7c3b86595d6d4e28809e4874be",
+       "datavalue": {
+        "value": "1171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "8bb834ac071a29246dd4bbc96f3dbb1876eda927",
+       "datavalue": {
+        "value": "FB128482",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "85375ba4a1b373f17a3e433444dc5d302fc309f6",
+       "datavalue": {
+        "value": "ph115022",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "e5c263f199792a7f5f6a03fd21bc8ee4492095fb",
+       "datavalue": {
+        "value": "ph165195",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "97197f302392bcfedfb0675baa19dd94d99cb38a",
+       "datavalue": {
+        "value": "11685823-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3102": [
+      {
+       "snaktype": "value",
+       "property": "P3102",
+       "hash": "4eec4ba4340b5b209164adaead2eec2adccf14a8",
+       "datavalue": {
+        "value": "41302",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "b955cb9937f5a5bb72363fa7f40cac859ca49349",
+       "datavalue": {
+        "value": "nauka_i_tehnika/biologiya/TSVETKOVIE.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11095": [
+      {
+       "snaktype": "value",
+       "property": "P11095",
+       "hash": "a902a808d12e3ab9d584e14603eb8437aefbe765",
+       "datavalue": {
+        "value": "401",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8647": [
+      {
+       "snaktype": "value",
+       "property": "P8647",
+       "hash": "31681a2131314ad6b07459138a0aeb9489b3fa8b",
+       "datavalue": {
+        "value": "sj2021054044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5221": [
+      {
+       "snaktype": "value",
+       "property": "P5221",
+       "hash": "389ab0d4f5cda6573c6d74a0098d079e0a8ac318",
+       "datavalue": {
+        "value": "20646",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "4aaf67ad08603b046cb803547a3c9586e634b42e",
+       "datavalue": {
+        "value": "tsvetkovye-rasteniia-b5d2fb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "27bfa343dce2cd6058b757376da2069b474e1dfd",
+       "datavalue": {
+        "value": "124263",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "1c53f150d084754667ba1123e42d7f81a09669a0",
+       "datavalue": {
+        "value": "646259",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "4775efddfc56af8886113e89fe94ac199bc979ea",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "eaca9348b8cc83d5026d668ac880d2c453d66a55",
+       "datavalue": {
+        "value": "immunology-and-microbiology/angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "9d7e14c695e2ef87580a42ee772e55a9b6362a3a",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "03c405afc016e6e0e77e313c8960bd95ca09fd69",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "2c84878da631a4ce0f1c5e634ee60dfd09c949c8",
+       "datavalue": {
+        "value": "earth-and-planetary-sciences/angiosperm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "f9a0a44aaf0aee3acd07b650c6c3656286159366",
+       "datavalue": {
+        "value": "Bedektzadigen",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "cc4fbb474cc0617d84bfd2d40f02facb64ec0ae5",
+       "datavalue": {
+        "value": "157555",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "fe5faaaeaa8eac009a4d0289ee59a85695e03e5e",
+       "datavalue": {
+        "value": "5710",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "e80c1ffd430cfe40cc5b24b6e1ce609777b1874e",
+       "datavalue": {
+        "value": "fr:Plante_à_fleurs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "a6c045ab449215a75e3c2fa10bfe0cdc410ead85",
+       "datavalue": {
+        "value": "flowering_plant",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "e2294469c1577dadd5e95a1e6401b8d27387ce59",
+       "datavalue": {
+        "value": "concept/3cbd4bb1-602e-4460-af3d-fac77f8d4684",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "abd4c3906890dcd52b39e768fb243305908f398d",
+       "datavalue": {
+        "value": "gömfröiga-växter",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "eaca32b392fe75fdf5b76a7eb9d4c4bbf9863765",
+       "datavalue": {
+        "value": "580",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "26508b9c0e197f33450e74c23fa38b8903c0884e",
+       "datavalue": {
+        "value": "msfufhfd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "1bbe572977e35558882c72c3b34f27a8fda96da5",
+       "datavalue": {
+        "value": "h0006866-kvetouci-rostliny",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "7afd1cc2962c65c5cd09f94d232a24ba7423b2ba",
+       "datavalue": {
+        "value": "h0009510-krytosemenne-rostliny",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "d9c2426636a1441d0661ea0eac2e9ee18af26866",
+       "datavalue": {
+        "value": "khGnR",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "32343aecd268617de848be31f45f8ce4c1c33245",
+       "datavalue": {
+        "value": "2rZOP1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "116441ff8bacd1fe87f6cee2c7a107d040fd88ef",
+       "datavalue": {
+        "value": "45057",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P349",
+     "P646",
+     "P1051",
+     "P3417",
+     "P3827",
+     "P1417",
+     "P4746",
+     "P3219",
+     "P4255",
+     "P227",
+     "P4212",
+     "P5748",
+     "P6061",
+     "P244",
+     "P7033",
+     "P1296",
+     "P3031",
+     "P1245",
+     "P6771",
+     "P6366",
+     "P8408",
+     "P8248",
+     "P8072",
+     "P3151",
+     "P8707",
+     "P268",
+     "P950",
+     "P7305",
+     "P2004",
+     "P8189",
+     "P10283",
+     "P2347",
+     "P10701",
+     "P691",
+     "P8814",
+     "P3102",
+     "P6385",
+     "P11095",
+     "P8647",
+     "P5221",
+     "P11514",
+     "P10565",
+     "P10376",
+     "P12086",
+     "P12596",
+     "P12800",
+     "P11137",
+     "P13591",
+     "P3222",
+     "P1036",
+     "P13204",
+     "P9322",
+     "P14541",
+     "P4802"
+    ],
+    "id": "Q1141$F209A33C-F23C-4412-99B3-3C3D291CD965",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "421500b287edef330951b64bef7f8926a117664c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7198,
+       "id": "Q7198"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1141$04506351-AC13-43A5-BC6C-2D4D03905D8C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3e942c29ff74ac90ec6b33b54905e5103d04daf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7198,
+       "id": "Q7198"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1141$02DAA644-0950-46F4-8B30-E60AF2F66181",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Angios",
+   "badges": []
+  }
+ }
+}

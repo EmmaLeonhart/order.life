@@ -1,0 +1,104 @@
+{
+ "pageid": 29722,
+ "ns": 860,
+ "title": "Item:Q991",
+ "lastrevid": 274173,
+ "modified": "2026-12-14T09:08:25Z",
+ "type": "item",
+ "id": "Q991",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Matsya (ch 59)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the prophet who carried the warning across the world, in the Gaiad (chapter 59)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d09b3f67a72ebef47594c1c9982ffc55bc53f8ea",
+     "datavalue": {
+      "value": "6f6cd209-b215-4e89-89b0-e1692daa6f33",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q991$16286634-30CD-45B7-A6B0-564957D5F4C4",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q991$216398ED-A882-4018-82FF-0E6AF097B597",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Matsya (ch 59)",
+   "badges": []
+  }
+ }
+}

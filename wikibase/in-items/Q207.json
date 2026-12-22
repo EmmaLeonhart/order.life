@@ -1,0 +1,250 @@
+{
+ "pageid": 14308,
+ "ns": 860,
+ "title": "Item:Q207",
+ "lastrevid": 292071,
+ "modified": "2026-12-22T09:13:53Z",
+ "type": "item",
+ "id": "Q207",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mygaster"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Amoebus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a38143415e97d0cb8afa866be36f91cc73a14435",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 196,
+       "id": "Q196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q207$A35DA76C-9412-46FA-A3D0-8E530B485818",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0bdc1715174420e710ef8e88dc05c42a99e2ae89",
+     "datavalue": {
+      "value": "Q46309",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a3cf330980c3e0d380c4408efded30c33daad4a5",
+       "datavalue": {
+        "value": "Myxogastria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q207$6899D132-B392-4FD8-B585-ED4D946E597F",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ea17e079e775a430ebb0561175affe81c7ed2242",
+     "datavalue": {
+      "value": "6fdfed1e-5dfb-4618-9323-12fc4254e768",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q207$56AE01B7-848E-4CAF-BF1E-B2588DD18309",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9450741a2e18940a09e213ce250ba7be361bdca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2883,
+       "id": "Q2883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q207$894B482F-BAD2-4A07-B34B-A1E87E5CE084",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "30336f669e9f0e045e3258645d631e1271e6ea43",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 196,
+       "id": "Q196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q207$0BCBCBCA-33F4-4E5E-811E-A92A804A12A5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q207$CD52548F-98B8-48F9-A078-6F5FA449F9DD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3c60f97827196e40205779eb51374f7f31953dbf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6725,
+       "id": "Q6725"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q207$561B5489-E1B1-4893-BEA5-BC88D2C1C1D5",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c5cf7004b07f9b042f3156691ab96ec2b714fb0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6725,
+       "id": "Q6725"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q207$EF624F4F-0DD0-4790-A8E9-2E5D0FFF7FC0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a55514249e477d5ded95c18219ca434396f71fd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6714,
+       "id": "Q6714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q207$7267E5B1-FBF8-466D-BE1D-607CD1464474",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mygaster",
+   "badges": []
+  }
+ }
+}

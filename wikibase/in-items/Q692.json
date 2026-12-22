@@ -1,0 +1,331 @@
+{
+ "pageid": 29423,
+ "ns": 860,
+ "title": "Item:Q692",
+ "lastrevid": 293449,
+ "modified": "2026-12-22T16:56:16Z",
+ "type": "item",
+ "id": "Q692",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amisquius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 33)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "96d56d7eac573055acce935d9be103da980ff80e",
+     "datavalue": {
+      "value": "26114a97-0b43-44d4-b38b-5c5702163e7f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q692$67CD761F-43CE-4810-A966-1430806907C7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c823cb3e86b4c142be49ab690edad7f862fb454b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 694,
+       "id": "Q694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q692$D1ED98F7-3D1C-4FB0-8C13-CF0E9CD94DA2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q692$9790E01A-0049-4D9A-BC08-0DA11F6C8AC7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f9e7262b506970197ae2865aab0014785c45fd39",
+     "datavalue": {
+      "value": "Q15104428",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "95ec8b62d3d38eacc451de3ab83a3f0e490e8494",
+       "datavalue": {
+        "value": "Amiskwia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "7a203cafdff86bcde3aebe56ba61becfcbb680bd",
+       "datavalue": {
+        "value": "158653",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "3a79a395908bdc9667dc53dfe803dd8ad132f936",
+       "datavalue": {
+        "value": "4281601",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "7cbe818f9c6b7f36c9ea80fb3eb2930c607d4d1b",
+       "datavalue": {
+        "value": "1096179",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "eb7356df168a5fe56f30414b55c7f2b299c03afb",
+       "datavalue": {
+        "value": "7479",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "dc050f7c805881d38f557d24d5e6ea2da7f0e0ab",
+       "datavalue": {
+        "value": "2779974537",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "3feb7b442fdcba8e5191638e9d5def03fb52550a",
+       "datavalue": {
+        "value": "Amiskwia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "22dcc45cb4b27c63cea00c5d9e3ea0a3da8de5d6",
+       "datavalue": {
+        "value": "/m/01brz5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "fe50516ba899dfaa769c258f964cf4e4edbfb80d",
+       "datavalue": {
+        "value": "3660624",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P846",
+     "P5055",
+     "P842",
+     "P6366",
+     "P6706",
+     "P646",
+     "P9157"
+    ],
+    "id": "Q692$03D02FF5-4723-4FFE-8788-4485D61FE24E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d109b2b572a46b03491d3cfe9a5f8765966d4978",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6953,
+       "id": "Q6953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q692$FACEB29A-060B-44B6-8A30-ED1714A85C9A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ee39103f641661ec6300f5f995409b9071e6625c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6953,
+       "id": "Q6953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q692$DDCD9719-82C0-4CB9-AFE1-F1E66BADFB50",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Amisquius",
+   "badges": []
+  }
+ }
+}

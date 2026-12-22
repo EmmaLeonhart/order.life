@@ -1,0 +1,159 @@
+{
+ "pageid": 39015,
+ "ns": 860,
+ "title": "Item:Q7153",
+ "lastrevid": 292831,
+ "modified": "2026-12-22T15:54:23Z",
+ "type": "item",
+ "id": "Q7153",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Belemna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7153$00883DBC-E651-4065-B548-70C33E621550",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8c1c42a4dbba05d0a3d0b1d65fcac1671de32ddc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1094,
+       "id": "Q1094"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7153$4AE5DBCC-4999-43BE-8649-41CAD0D9847D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "796fbbbb092e8837836a30c824302a0953ac1f68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1094,
+       "id": "Q1094"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7153$B782F601-DC81-4236-8873-22AD760E1BD4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f6c06a142b979e301fa46bbc668052791e6df26b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 928,
+       "id": "Q928"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7153$ED779A3C-165D-45E6-9B8C-0BF45F659222",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "78177d668af207356976aa31ae66d34182657a0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7075,
+       "id": "Q7075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7153$9EB8EF95-19F8-4A05-B990-214263D5655F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8b80578d06de92b30713436a02ca11a77bbe4f1d",
+     "datavalue": {
+      "value": "Q378085",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7ff997e8d2bbad8051d7c916795698bebb4d46f1",
+       "datavalue": {
+        "value": "Belemnitida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7153$A2AC35BD-7B7E-4CE3-8160-8DEBA078FBA6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

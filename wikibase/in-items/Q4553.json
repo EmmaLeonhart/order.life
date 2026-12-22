@@ -1,0 +1,100 @@
+{
+ "pageid": 36342,
+ "ns": 860,
+ "title": "Item:Q4553",
+ "lastrevid": 288469,
+ "modified": "2026-12-15T19:08:29Z",
+ "type": "item",
+ "id": "Q4553",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 53: The Great Sorceress"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4553$E5289092-98D9-4752-A385-35CAD4ECBDC3",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7161e07d1e070a45c8191a213ae8b61828233c00",
+     "datavalue": {
+      "value": "53",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4553$F4BD0B52-391C-457D-8F0E-D0EAFDE2BD45",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "359b15147d45512bf48fe3ebed19f8007c1f1867",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4552,
+       "id": "Q4552"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4553$7797BFE2-63A3-48FA-99D9-2B81A3FFC864",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "336328f2d9ef05cde690d8625d51437e65cd46b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4554,
+       "id": "Q4554"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4553$6904B0A7-72DB-4A96-8E42-48301ACB1EA0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

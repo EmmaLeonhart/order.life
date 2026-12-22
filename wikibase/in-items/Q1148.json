@@ -1,0 +1,525 @@
+{
+ "pageid": 29879,
+ "ns": 860,
+ "title": "Item:Q1148",
+ "lastrevid": 294443,
+ "modified": "2026-12-22T18:36:22Z",
+ "type": "item",
+ "id": "Q1148",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hadros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the duck-billed, of the crests, in the Gaiad (chapter 106)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "733b37b7e30682d2a10de04cee87d5125f917576",
+     "datavalue": {
+      "value": "5aa66a64-d195-4a3e-9073-2b1a4e640153",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1148$445166D9-35B6-46B7-AAB0-440D02ED6C29",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1148$559F7583-6C9E-4A0A-AA76-FD4BB2421708",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8fdfe76fc5e1674f1129bacc41606e5d72499d47",
+     "datavalue": {
+      "value": "Q271841",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "70a8c91c5f16ca7b756bdeb723181785d0bfd4ff",
+       "datavalue": {
+        "value": "Hadrosauridae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "f7866c93c365cae0008a5b78181dfa69dd832bcc",
+       "datavalue": {
+        "value": "643742",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1a03022d71198272db2c862373dc2b81f6efc6a0",
+       "datavalue": {
+        "value": "38755",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "3ebd19fcd2f0b01dcd1ef71996fdeb2013db9dc5",
+       "datavalue": {
+        "value": "4823263",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "f2137445f95ddd55bbe4223a7e4722f0e136a35f",
+       "datavalue": {
+        "value": "4531646",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "69a7d82969de079c5adb4fd80a041439ce25b53e",
+       "datavalue": {
+        "value": "Hadrosaur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "1635e30ab7dd6cbe07ad516a3ab87b8ca4ea6cc7",
+       "datavalue": {
+        "value": "132574",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "86a1c9eee897eafbeb978a5fa17cd4cf4f816bc5",
+       "datavalue": {
+        "value": "animal/hadrosaur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "ee51f614d39d7534d750a965d5406da0c107d8b3",
+       "datavalue": {
+        "value": "116963",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "bb8fdfe1ac04391fd0653a7049b4f096ef9a3a7c",
+       "datavalue": {
+        "value": "354865",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "7e6e308087de3dfdd00ff40da692f539f5b0d5b5",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Family:Hadrosauridae\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "bdd254c6b66e7ddf60aedcdd1778ecbb3003fc8d",
+       "datavalue": {
+        "value": "2779078063",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "196a28dcd6fe58e0b811459c83236f3dbafab4e3",
+       "datavalue": {
+        "value": "/m/0jt1bv5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "e8751c32261d0886d8403c0096e78ee2a27a4320",
+       "datavalue": {
+        "value": "utkonosye-dinozavry-403b1a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "15fbf45aba8d99ad11dafd4a43be915514ab441f",
+       "datavalue": {
+        "value": "C2779922",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6058": [
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "91e89f3323a9e45b6c4dd9aacc5fc4d6f49df7a6",
+       "datavalue": {
+        "value": "divers/hadrosaure/57216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "b64e8b2cab9fb919c6c924592b8ee020a4c56276",
+       "datavalue": {
+        "value": "images/Reconstitution_dun_hadrosaure/1005235",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "72e7be6ce4158a776ba97b8bfc96b7bf09624505",
+       "datavalue": {
+        "value": "609297",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "0e9030f79c9c2dfc89cd1ac3a58015cf70f3ccca",
+       "datavalue": {
+        "value": "fr:Hadrosauridé",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "80899b155c14060d724207f21990d21ff43941ca",
+       "datavalue": {
+        "value": "concept/fbc2ad6f-7d81-4e24-ae5b-540b66986776",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "ed135019634fdc0928ce96fc33e0e8b8e30e9129",
+       "datavalue": {
+        "value": "38755",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "2c32df8efe2baeef3edfb4554c4183e884b648d5",
+       "datavalue": {
+        "value": "50948",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "d44b4f0f12fe47488988bdba65870561ebec799e",
+       "datavalue": {
+        "value": "59C23C38-0AAC-4734-81A0-F38B024AFC9F",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "13d9eee26835f9f2c3e70749f17a21107b466bf0",
+       "datavalue": {
+        "value": "anknäbbsdinosaurier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13266": [
+      {
+       "snaktype": "value",
+       "property": "P13266",
+       "hash": "944f034ff4237c3585e6a34d48ef421fbd83517e",
+       "datavalue": {
+        "value": "3743",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P13266",
+       "hash": "116f894cf8bd3536e6274a4fa01a5f4d36469550",
+       "datavalue": {
+        "value": "3744",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "f720168dd64e2cf5d2b452197b103fcaad2d15b3",
+       "datavalue": {
+        "value": "i44274",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "d7fad4b6c2873eecfc089557874d1b8c4b3df64d",
+       "datavalue": {
+        "value": "01708358-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P842",
+     "P846",
+     "P830",
+     "P3417",
+     "P4746",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P4839",
+     "P6366",
+     "P646",
+     "P11514",
+     "P2892",
+     "P6058",
+     "P9157",
+     "P12800",
+     "P13591",
+     "P10907",
+     "P7066",
+     "P1746",
+     "P3222",
+     "P13266",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q1148$902EF53B-8138-4942-9AE0-699ED8BEA40E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a02fe856923fd0ff9f8cbf599df83dd6380d76f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7205,
+       "id": "Q7205"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1148$5D6CA7FA-9187-4132-BB7E-8091A2D8B9B2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1ac3669bfe3a5a53c286e1105d877ffdbd145767",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7205,
+       "id": "Q7205"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1148$92732A06-6D29-4D04-8BD4-9C0E3CC30912",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hadros",
+   "badges": []
+  }
+ }
+}

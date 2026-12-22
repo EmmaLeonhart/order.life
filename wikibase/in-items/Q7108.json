@@ -1,0 +1,159 @@
+{
+ "pageid": 38970,
+ "ns": 860,
+ "title": "Item:Q7108",
+ "lastrevid": 292786,
+ "modified": "2026-12-22T15:49:53Z",
+ "type": "item",
+ "id": "Q7108",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Archegna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7108$3F582620-B366-4896-B04F-B5A5BC2A8C23",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e230d7036b29c96af27ca452cb01d913c4aa732b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1004,
+       "id": "Q1004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7108$1EDFFA67-301F-449B-B793-1AA8A8B0A75B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "25bf3444bde62cd857373fff69bdc08fca540db3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1004,
+       "id": "Q1004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7108$9ABE4B03-3DA7-41DF-9B91-7D38BF2E4CE8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b38a353ea0bcc3f1073252a6e3460c6326c3f575",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1003,
+       "id": "Q1003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7108$04962D63-587D-488A-84C6-0738FE6F119F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a7667fc321f1a8c1ccf3542b3ba376b9c52332f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7107,
+       "id": "Q7107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7108$47215872-337C-4F5E-A859-77E19BA8D0AF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fae45c71e4bae11e9f424e3c13fc3c854119b991",
+     "datavalue": {
+      "value": "Q637179",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7f2dc60206b3e2f7b7e7da1826e810d18c649805",
+       "datavalue": {
+        "value": "Archaeognatha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7108$C38A433C-E82C-4E7F-8DF0-BA15D9E88F20",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

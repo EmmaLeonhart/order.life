@@ -1,0 +1,301 @@
+{
+ "pageid": 30380,
+ "ns": 860,
+ "title": "Item:Q1649",
+ "lastrevid": 281614,
+ "modified": "2026-12-15T13:17:45Z",
+ "type": "item",
+ "id": "Q1649",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shapur"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "سابور بن بابك"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Šápúr"
+  },
+  "el": {
+   "language": "el",
+   "value": "Σαπούρ (γιος του Παμπάγκ)"
+  },
+  "es": {
+   "language": "es",
+   "value": "Shapur"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "شاپور پسر بابک"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Shapur"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Shapur"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Շապուհ"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "シャープール"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Sapor"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Sapor"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Шапур"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Šapur Perzijski"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Shapur"
+  },
+  "tg": {
+   "language": "tg",
+   "value": "Шопур"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Шапур"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who took Valerian and let Mani preach, in the Gaiad (chapter 186)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "648b759a216c3a7293da28a2991a4ae1004f92f0",
+     "datavalue": {
+      "value": "da2e5455-5e3d-4713-8587-2f26088b964a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1649$25D407A1-D161-417C-831A-053FF3131427",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1649$83D477D7-869E-4632-9D50-51E8A8F9277A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b187cc2457296e21e26f0161753d2e5a83c8e821",
+     "datavalue": {
+      "value": "Q5722303",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6440846a2a3607e57f6303dd443b0b3b3e359bc8",
+       "datavalue": {
+        "value": "Shapur",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1649$B26FF488-303C-4CA1-BEE6-8567BDD28A92",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e180ef463a5ba60956815dd613448101c9568fb0",
+     "datavalue": {
+      "value": {
+       "time": "+0101-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1649$FA25B6B0-DD4B-4816-AF15-5C233896FC85",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "69844cef520e22537889f591ac3542f72c5e4a6e",
+     "datavalue": {
+      "value": {
+       "time": "+0211-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1649$B74F0A99-CC83-49F4-8202-CE24FB8EDCB7",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "bda1a4aac6fe04c890317b282f623e13905f1cc2",
+     "datavalue": {
+      "value": "/g/1hc0gf9jh",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1649$AB79D3F0-4154-476B-9E15-7EDE5B1C3C4C",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "878164348d614a696404359e5f90228330709962",
+     "datavalue": {
+      "value": "I00799732",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1649$01087BDE-8D49-477B-AD53-BA6937AC6A05",
+    "rank": "normal"
+   }
+  ],
+  "P11835": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11835",
+     "hash": "ce64ea0408b4fa5702f3233cf7d8f3c9e90cbfa6",
+     "datavalue": {
+      "value": "12087",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1649$ECA92876-A46A-4C76-A9ED-90478C3E20EC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Shapur",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,883 @@
+{
+ "pageid": 30516,
+ "ns": 860,
+ "title": "Item:Q1785",
+ "lastrevid": 281737,
+ "modified": "2026-12-15T13:27:18Z",
+ "type": "item",
+ "id": "Q1785",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olaf Tryggvason"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who took Norway by might, in the Gaiad (chapter 196)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d3ba876f4cae619a9e3d618c965ca1473705aca5",
+     "datavalue": {
+      "value": "14fa7539-7737-4be1-80d5-879e2b1bd19a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1785$4A495623-782B-4811-8239-D2079F7A61B9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1785$185F104C-290A-4D9E-8335-11451EC5E610",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "7662886163b6d1776d028fe61c5c39fe3accedb0",
+     "datavalue": {
+      "value": "Q213801",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "00b5722505086fd8528c698d24405d3e8b241d45",
+       "datavalue": {
+        "value": "Olaf Tryggvason",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "09eeb7f31f5595f82612813136a2ebd3a8664d46",
+       "datavalue": {
+        "value": "n83063297",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "17d8c280a6207165ef0160dd64ac634fdce04ec9",
+       "datavalue": {
+        "value": "101145970006632250471",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "80910afc929f33e926ba0d9e0dec19d936f59d3d",
+       "datavalue": {
+        "value": "15713467",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "812e9c700d5f0e63cccfb3b4a1d72639fc51b395",
+       "datavalue": {
+        "value": "124766870",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P213": [
+      {
+       "snaktype": "value",
+       "property": "P213",
+       "hash": "e3a5bbee34c09d52229f37c163621c2dd56c56aa",
+       "datavalue": {
+        "value": "0000000118619942",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "7ea04720a070576477d4468ce334fb92c22fe428",
+       "datavalue": {
+        "value": "/m/0hjj3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P269": [
+      {
+       "snaktype": "value",
+       "property": "P269",
+       "hash": "8bc9cb8849acbbcb4ee12a95ff16d9bfed5ce0eb",
+       "datavalue": {
+        "value": "14440639X",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "0ec9856051a29f6ac498d7cf8c2f38ee117d1e37",
+       "datavalue": {
+        "value": "0046990",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "117c6ad380f732cf08ea41ea0e54681e70f1f9fe",
+       "datavalue": {
+        "value": "112434",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2949": [
+      {
+       "snaktype": "value",
+       "property": "P2949",
+       "hash": "4c52f0e3e434d3b90a3b2e8e600e2f6449f4aa7b",
+       "datavalue": {
+        "value": "Tryggvason-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "c75e44fd1050d0379590d1aa282fb659f049d758",
+       "datavalue": {
+        "value": "2688184",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1263": [
+      {
+       "snaktype": "value",
+       "property": "P1263",
+       "hash": "575d138e02b3513ef9645d3a798b7561f294a7fd",
+       "datavalue": {
+        "value": "979/000102673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4159": [
+      {
+       "snaktype": "value",
+       "property": "P4159",
+       "hash": "c008b5ed0604fca6dce81e34038bc8a7f75da47f",
+       "datavalue": {
+        "value": "Olav_Trygveson_(1)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1415": [
+      {
+       "snaktype": "value",
+       "property": "P1415",
+       "hash": "a884300d4395945f68ceb97708e0565ad4ee801d",
+       "datavalue": {
+        "value": "49266",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P906": [
+      {
+       "snaktype": "value",
+       "property": "P906",
+       "hash": "90c4bc231db583c8b938eadc8917ca7dbdd685c7",
+       "datavalue": {
+        "value": "229426",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "581fac609cf43b10c331b12261dd8f5aef274495",
+       "datavalue": {
+        "value": "biography/Olaf-I-Tryggvason",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "9be0de79bca9a36acff8c94eb343422e8cb206ce",
+       "datavalue": {
+        "value": "biography/Olaf-Tryggvason",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5587": [
+      {
+       "snaktype": "value",
+       "property": "P5587",
+       "hash": "1e99683fc07bbb29cf69af44a13ebd0af13c7d7c",
+       "datavalue": {
+        "value": "0xbdg0fj0kbx2tt",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "80c38f524568b2a6038fc2db833ebeb909c0a048",
+       "datavalue": {
+        "value": "cnp00582580",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6520": [
+      {
+       "snaktype": "value",
+       "property": "P6520",
+       "hash": "8e6b4bf1a4be4b6a268cc0447431dd409fdf6770",
+       "datavalue": {
+        "value": "Olav_Tryggvasson",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "b44d97e016039bc2eb151c0d916e6af7fc32efa5",
+       "datavalue": {
+        "value": "Olav_Tryggvason",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5080": [
+      {
+       "snaktype": "value",
+       "property": "P5080",
+       "hash": "28c0bb4cc5100b43d4b1493dcc94aa003a2ff099",
+       "datavalue": {
+        "value": "Olav_1_Tryggvason",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6404": [
+      {
+       "snaktype": "value",
+       "property": "P6404",
+       "hash": "0b436cfcdc38fa7323053d5da45bd37c6b673438",
+       "datavalue": {
+        "value": "olaf-i-tryggvesson",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7466": [
+      {
+       "snaktype": "value",
+       "property": "P7466",
+       "hash": "9b609d792ea93420a2c58f47cc36283803627b2f",
+       "datavalue": {
+        "value": "1036",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4638": [
+      {
+       "snaktype": "value",
+       "property": "P4638",
+       "hash": "735183df8d49e9d21c822c6ec0beca969d0e66e8",
+       "datavalue": {
+        "value": "p4290.htm#i42895",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2600": [
+      {
+       "snaktype": "value",
+       "property": "P2600",
+       "hash": "2399d91d0465eef8e0b5a757019213c059727b7a",
+       "datavalue": {
+        "value": "6000000003867333182",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8172": [
+      {
+       "snaktype": "value",
+       "property": "P8172",
+       "hash": "c0b7b6a0a5d6810a4853700633c4358b08a70a41",
+       "datavalue": {
+        "value": "dw.142",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1819": [
+      {
+       "snaktype": "value",
+       "property": "P1819",
+       "hash": "f016d6fd1d3b6d80591aec3e0414e9c670b46677",
+       "datavalue": {
+        "value": "I00614986",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1819",
+       "hash": "58eb1d7b56bbacb622300209a1a85f03a98c21d2",
+       "datavalue": {
+        "value": "I00079516",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "ece0d3b0e0e7b6961a889668e0ca998963b6a0df",
+       "datavalue": {
+        "value": "12311280f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7293": [
+      {
+       "snaktype": "value",
+       "property": "P7293",
+       "hash": "09ec6a35e1d1bd88fd0ee9ceabd64907612ac04b",
+       "datavalue": {
+        "value": "9810683648605606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1695": [
+      {
+       "snaktype": "value",
+       "property": "P1695",
+       "hash": "e0721b894c372bc240d1d2ff59e7f20b7ec06439",
+       "datavalue": {
+        "value": "a0000003648439",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4223": [
+      {
+       "snaktype": "value",
+       "property": "P4223",
+       "hash": "848ed6e76f6b5dfac50159ea3acedd76329b8ffc",
+       "datavalue": {
+        "value": "olaf-i-re-di-norvegia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "3fe9513062b4f324a77ac4a74cebcf8628630c21",
+       "datavalue": {
+        "value": "987007266289505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10242": [
+      {
+       "snaktype": "value",
+       "property": "P10242",
+       "hash": "ad42a57e6f8fd540760f7501755751737cfeab77",
+       "datavalue": {
+        "value": "04527/eu_o_0686/o0686",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "210174b9d1f0f0c7b55c9e1f91c1bf2b7976b6be",
+       "datavalue": {
+        "value": "3950668",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "fee60963585f8ed4285b7775aa066bc98b05c2ca",
+       "datavalue": {
+        "value": "istoriya/OLAF_I.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1260": [
+      {
+       "snaktype": "value",
+       "property": "P1260",
+       "hash": "970924a18fb5cb9dd9fdab438b83198645a9bd39",
+       "datavalue": {
+        "value": "LSH/agents/22119",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "8f88793ed1f085c9bdafb16d6b0ae56f686442a5",
+       "datavalue": {
+        "value": "706707850",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "8f5c098b4ae294a25fa96fe63d3f4a58dd4daed4",
+       "datavalue": {
+        "value": "person/6317A35B-21F5-4F5D-A6F4-F3F80ED636DA",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "d068a5f6f6629414ebacac9909f97a7849ad093d",
+       "datavalue": {
+        "value": "370917",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10231": [
+      {
+       "snaktype": "value",
+       "property": "P10231",
+       "hash": "fd8a8b7c7d023ad157e27ec90488720ae0caf6f5",
+       "datavalue": {
+        "value": "23154",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9037": [
+      {
+       "snaktype": "value",
+       "property": "P9037",
+       "hash": "44c0e05c1aaede9eae9af27b8ef437d7f8a21fb4",
+       "datavalue": {
+        "value": "8819c631-f3b5-4805-9cec-7179c5bf1d16",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5002": [
+      {
+       "snaktype": "value",
+       "property": "P5002",
+       "hash": "4b8ce77654ddbaa823f1053247af79b5cfa742cf",
+       "datavalue": {
+        "value": "2578273",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11835": [
+      {
+       "snaktype": "value",
+       "property": "P11835",
+       "hash": "4b5eb77b18607895597483595787d84e6546b1ef",
+       "datavalue": {
+        "value": "411",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "49a62d3657832078462e1852da9ec57b1cd66583",
+       "datavalue": {
+        "value": "olaf-i-de-noruega",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12483": [
+      {
+       "snaktype": "value",
+       "property": "P12483",
+       "hash": "80d09e31fc030c336063cddd9b758d49197fd124",
+       "datavalue": {
+        "value": "146560",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12597": [
+      {
+       "snaktype": "value",
+       "property": "P12597",
+       "hash": "c74659e0cbd4d85595bd6c075e07f0171599de96",
+       "datavalue": {
+        "value": "29335",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13030": [
+      {
+       "snaktype": "value",
+       "property": "P13030",
+       "hash": "57940006a5d05782b6c71521d260a927093b38f1",
+       "datavalue": {
+        "value": "person/4578",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13049": [
+      {
+       "snaktype": "value",
+       "property": "P13049",
+       "hash": "c601e30a389baa7ed0458cdeb266c84d9bdaebed",
+       "datavalue": {
+        "value": "124766870",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "32c56c00a9ad988b16a43f6a1d6b341a13827eba",
+       "datavalue": {
+        "value": "person/6086dcd4-d522-4065-847e-367d7205deec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7982": [
+      {
+       "snaktype": "value",
+       "property": "P7982",
+       "hash": "1b99a5f1dbafabcb688d188fcff8fafd60b8bb74",
+       "datavalue": {
+        "value": "44987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1015": [
+      {
+       "snaktype": "value",
+       "property": "P1015",
+       "hash": "48d84f274bebf30e0a13350b10533610d41b71b0",
+       "datavalue": {
+        "value": "90520839",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10227": [
+      {
+       "snaktype": "value",
+       "property": "P10227",
+       "hash": "ec2dd1ad0598624f091584a91c2798616adcf38f",
+       "datavalue": {
+        "value": "vtls001100864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1006": [
+      {
+       "snaktype": "value",
+       "property": "P1006",
+       "hash": "4f5adb84f64f7c30ddb48f0cc4cfe099b543ebe5",
+       "datavalue": {
+        "value": "070861641",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7039": [
+      {
+       "snaktype": "value",
+       "property": "P7039",
+       "hash": "c13b9bf1de4abc83aae4015251ef3fe62caba33d",
+       "datavalue": {
+        "value": "981014194263806886",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2889": [
+      {
+       "snaktype": "value",
+       "property": "P2889",
+       "hash": "e77608783d9646054f539b12a3a75eee29189439",
+       "datavalue": {
+        "value": "G5HM-952",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P535": [
+      {
+       "snaktype": "value",
+       "property": "P535",
+       "hash": "9cae4c7e701ffe7b82e4e1bfc315920b231d6529",
+       "datavalue": {
+        "value": "107445370",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P244",
+     "P214",
+     "P227",
+     "P213",
+     "P646",
+     "P269",
+     "P1296",
+     "P2163",
+     "P2949",
+     "P2924",
+     "P1263",
+     "P4159",
+     "P1415",
+     "P906",
+     "P1417",
+     "P5587",
+     "P1871",
+     "P6520",
+     "P4342",
+     "P5080",
+     "P6404",
+     "P7466",
+     "P4638",
+     "P2600",
+     "P8172",
+     "P1819",
+     "P268",
+     "P7293",
+     "P1695",
+     "P4223",
+     "P8189",
+     "P10242",
+     "P7305",
+     "P6385",
+     "P1260",
+     "P10553",
+     "P9495",
+     "P1185",
+     "P10231",
+     "P9037",
+     "P5002",
+     "P11835",
+     "P12385",
+     "P12483",
+     "P12597",
+     "P13030",
+     "P13049",
+     "P13591",
+     "P7982",
+     "P1015",
+     "P10227",
+     "P1006",
+     "P7039",
+     "P2889",
+     "P535"
+    ],
+    "id": "Q1785$23449399-1EA1-4F25-B9E2-03D9B9174FFD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Olaf Tryggvason",
+   "badges": []
+  }
+ }
+}

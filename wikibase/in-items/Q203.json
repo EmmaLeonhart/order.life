@@ -1,0 +1,295 @@
+{
+ "pageid": 14304,
+ "ns": 860,
+ "title": "Item:Q203",
+ "lastrevid": 292067,
+ "modified": "2026-12-22T09:13:29Z",
+ "type": "item",
+ "id": "Q203",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Oomy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Heterokon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "80d0ef6b8aa885f464109cb4773880461a83bca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 192,
+       "id": "Q192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$48B2E827-1E02-4538-8D47-87607E058C7F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1d06e38134021d25554e2c6d218789cd6c8a6e0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 201,
+       "id": "Q201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$936F0977-0AD9-4097-A169-B3735FB10B4E",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e2e7772724954d0a197377fd6f443650b6c96115",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 204,
+       "id": "Q204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$E5A89E6F-734A-4B69-AC90-0523865DA314",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c595556cc3e21709d6f577330e0a4bb9ff93fcdb",
+     "datavalue": {
+      "value": "Q223597",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "970a979993790b6803600dfc9873614cef82d290",
+       "datavalue": {
+        "value": "Oomycetes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q203$7ED67FC7-F0BC-47E1-950C-3B06E883526E",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "76cdfc2b650978d3d989a9027e543dfcbe29e861",
+     "datavalue": {
+      "value": "14c3ba60-f26b-4d2b-802c-559c5c842fa9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q203$C845B0BF-BDF8-4D10-ADC2-D17586872AC9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9450741a2e18940a09e213ce250ba7be361bdca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2883,
+       "id": "Q2883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$3C629205-0556-42EE-BBF2-8888B5513C2D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "a150cd53dff55cef4fd1ae529beaf3e4c0531f3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 192,
+       "id": "Q192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$233DA198-8566-418D-B6AD-446EA5FF07A0",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q203$180BD3B4-010A-470D-9944-EE6F7690E457",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "34c1fae15c13d145a35505606ef3f61441638b35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 204,
+       "id": "Q204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$40BB887E-9662-4858-BFC8-3A8815018738",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "156abfcff222b97be4798afaebf7090d6c8d7aa7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6715,
+       "id": "Q6715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q203$85AE71A4-000A-4506-AC61-D573421C2124",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Oomy",
+   "badges": []
+  }
+ }
+}

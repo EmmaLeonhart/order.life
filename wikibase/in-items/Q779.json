@@ -1,0 +1,645 @@
+{
+ "pageid": 29510,
+ "ns": 860,
+ "title": "Item:Q779",
+ "lastrevid": 293633,
+ "modified": "2026-12-22T17:14:41Z",
+ "type": "item",
+ "id": "Q779",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chytros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 40)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "fcf9c0557b50eb507838c58ff37bcc81da20a185",
+     "datavalue": {
+      "value": "49e75993-5f37-4373-9321-4814161eb9a6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q779$5509F2CE-7E8E-4156-B96C-96146BB22065",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q779$4976C8DB-78BE-436B-BDED-3819CAD4A8D6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "41df4dcb11fe4b7be19daad643bd53b3ee5a764b",
+     "datavalue": {
+      "value": "Q473747",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3c81fbccbff51c6ed3e7e6d16e5a663c6babf60b",
+       "datavalue": {
+        "value": "Chytridiomycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "25fd28ea7cef7a990d0d2def7e42e7cb07342d35",
+       "datavalue": {
+        "value": "4761",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6bda2015f43cd955d74ecd23003cc6d3b8987f7d",
+       "datavalue": {
+        "value": "/m/01b48j",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1391": [
+      {
+       "snaktype": "value",
+       "property": "P1391",
+       "hash": "4a14f6a4611e0275b5ec3d3a5b8f638b2b18e97b",
+       "datavalue": {
+        "value": "90736",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "9743630d9b8907621e1460707bd6e1c60b8693fb",
+       "datavalue": {
+        "value": "5767",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "86dba2c00b0ec8ec159651c908abd6ed4012da9d",
+       "datavalue": {
+        "value": "5000041",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P962": [
+      {
+       "snaktype": "value",
+       "property": "P962",
+       "hash": "8b6414b493f98c23accee48b6a26cd3ac1156d41",
+       "datavalue": {
+        "value": "90736",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "f6e2855d795de5d62a515d7f16f8d5561b95cd6a",
+       "datavalue": {
+        "value": "11cbc8b0-7d39-4d19-95aa-44510b1d8353",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "52410b890ee53f50cfa9d30ce027705aff1e3a28",
+       "datavalue": {
+        "value": "936289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "725f9487f6bb741d3653f4744e9b0c136f5e2d99",
+       "datavalue": {
+        "value": "125609",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "e7646dc205fe4f6b3be6bbcf8b5706827435a6f0",
+       "datavalue": {
+        "value": "1CHYTP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "5fd53451bffa154bcb86e6f380985855b1ff673a",
+       "datavalue": {
+        "value": "chytridiomycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "086b59ea8eaff387f469fd441d9173997e50e195",
+       "datavalue": {
+        "value": "4666916",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "8e38fe728f9288bbb7aa1a27e9577ff8fc4def59",
+       "datavalue": {
+        "value": "science/Chytridiomycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "371852fb4e75f56d33f217f15027b7d01f7476b1",
+       "datavalue": {
+        "value": "94",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6061": [
+      {
+       "snaktype": "value",
+       "property": "P6061",
+       "hash": "c94cf6308f168ac20a91e3ca683335720b588bc6",
+       "datavalue": {
+        "value": "parasites/fungi/chytridiomycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6268": [
+      {
+       "snaktype": "value",
+       "property": "P6268",
+       "hash": "ae1dd6bcd3fba2ce70010e075bc3d0c402cca74f",
+       "datavalue": {
+        "value": "60110",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "1b7492872bfc77cb7279f4f518737acf20f0b977",
+       "datavalue": {
+        "value": "D008411",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c2cf60519d5992ed72521aab4484858133c27c7e",
+       "datavalue": {
+        "value": "2778653143",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "dd60257ba6b04d31329a045c6021e3c5e22c0dd3",
+       "datavalue": {
+        "value": "2909724985",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "07bc58aba732c8da4e85e8391c261aaff68034bf",
+       "datavalue": {
+        "value": "DivisionChytridiomycota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "75a3eb46e49af5a9ce79349b2c8111216fc04004",
+       "datavalue": {
+        "value": "100370527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "55d56a3af5ba522bfd62c830fba56e952024295f",
+       "datavalue": {
+        "value": "B01.300.283",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "8bdadab45b676b86a55749c4d9cf017d90d479da",
+       "datavalue": {
+        "value": "59176",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "625025af95b961a3ec9a41a0591812a267e717cc",
+       "datavalue": {
+        "value": "1098",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "766d956bf3c23c388ce9155b64bedeaf5e09f08e",
+       "datavalue": {
+        "value": "C2778653143",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "2ad3e3963d3074675a60fa74d07cf0d887a48ba0",
+       "datavalue": {
+        "value": "piskesvampe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "2b8b0503af7d25a47b376594690c170aebae5e09",
+       "datavalue": {
+        "value": "146701",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9222": [
+      {
+       "snaktype": "value",
+       "property": "P9222",
+       "hash": "128d13f22eb7e65d1dabe1d0fe639bb0ade2cdf0",
+       "datavalue": {
+        "value": "74193",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c743760e2bd818507b3c20c825903aedf1d8ffcb",
+       "datavalue": {
+        "value": "C0024892",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "2aa99bbbc372d8d1fb3b1677f5018ad9d27e7335",
+       "datavalue": {
+        "value": "1cb1cece-36b9-11d5-9548-00d0592d548c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b108e973174bdb23b7f029202489db357e495282",
+       "datavalue": {
+        "value": "177160",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "4c34c9e1d52a939b5b88535a1ad92b976016ae67",
+       "datavalue": {
+        "value": "BMSSYS0000043700",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "a5fcc9b6b04d317325b3c3a3c39d0e9ceef5699b",
+       "datavalue": {
+        "value": "FB120177",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "12c9bac833f10d57d8f78c7b8076e61b9025938f",
+       "datavalue": {
+        "value": "1I628A",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14880": [
+      {
+       "snaktype": "value",
+       "property": "P14880",
+       "hash": "d1648b867c5cacb3ba655dc2fc88a44de1c63cd0",
+       "datavalue": {
+        "value": "332653",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "2c7efc8e90bb841203620a9bda5f900df91148d0",
+       "datavalue": {
+        "value": "Schijnschimmels",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P1391",
+     "P830",
+     "P1939",
+     "P962",
+     "P2752",
+     "P815",
+     "P3151",
+     "P3031",
+     "P3827",
+     "P2924",
+     "P1417",
+     "P846",
+     "P6061",
+     "P6268",
+     "P486",
+     "P6366",
+     "P8408",
+     "P960",
+     "P672",
+     "P7202",
+     "P8707",
+     "P10283",
+     "P8313",
+     "P10565",
+     "P9222",
+     "P2892",
+     "P12292",
+     "P9157",
+     "P3240",
+     "P10701",
+     "P14541",
+     "P14880",
+     "P12086"
+    ],
+    "id": "Q779$6EE5FC24-B07B-4CA0-99C2-C9FD854CD67F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "496bc46803f65d6db221eba4890957333b62ed5b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7003,
+       "id": "Q7003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q779$12F16E80-1C29-46B3-B91B-6D1ACB57FAB6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "386b43810253c6aef045d4db2a42abe098acd76a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7003,
+       "id": "Q7003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q779$6A33D2E6-45F3-4B0D-94CE-1F691DA465DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chytros",
+   "badges": []
+  }
+ }
+}

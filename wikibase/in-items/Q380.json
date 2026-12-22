@@ -1,0 +1,242 @@
+{
+ "pageid": 14481,
+ "ns": 860,
+ "title": "Item:Q380",
+ "lastrevid": 291009,
+ "modified": "2026-12-22T06:09:25Z",
+ "type": "item",
+ "id": "Q380",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jelly"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Meduson, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "df8f2e39868d495fed0571d7bd138bd133cb1c3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 370,
+       "id": "Q370"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q380$F4AF5D82-ABCB-4804-8C2B-6747DC9A5BAA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b57e4e52c1cbdc3ff0de71d79035678758a33a89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 379,
+       "id": "Q379"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q380$ED31F5F0-4125-4EDA-AB63-3D247FA17CF9",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2bd9cb0ae3bb2b17051a3c781de9701acda302ab",
+     "datavalue": {
+      "value": "3ce65552-f276-4076-8c90-46defa05c2fc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q380$9967CDC6-2074-4321-B4FE-5C10DE7ADEB7",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "5fb38712f37ef86ed03a86d52102409cea6a06b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 370,
+       "id": "Q370"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q380$42AF9DAE-D9EB-4F26-8827-CF4417C53E6B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q380$55AB840E-0E21-4C0A-B05D-DA9897F05F74",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c5d6b1476c6d75f33a59ccc9a8966279e4952f56",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 379,
+       "id": "Q379"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q380$219F05F0-A12D-4A02-9732-548EE258E4A1",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a6e87e58a2a49ea3600bdf01b80c4ad1f0d92bdc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6755,
+       "id": "Q6755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q380$E4112805-24A3-4656-B1D2-85AE36AF75BB",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6c80915db0edc894c3f803444d084811ee9b19db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2931,
+       "id": "Q2931"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q380$524102B8-A9DE-4B16-B9AF-D267A4640DB9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jelly",
+   "badges": []
+  }
+ }
+}

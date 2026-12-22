@@ -1,0 +1,100 @@
+{
+ "pageid": 36417,
+ "ns": 860,
+ "title": "Item:Q4628",
+ "lastrevid": 288544,
+ "modified": "2026-12-15T19:14:05Z",
+ "type": "item",
+ "id": "Q4628",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 128: The Great Split"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4628$9FD7D9DD-DF96-4E85-B35C-E1ED50CE5EDA",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d4282034df532bdde7d590f6942b01ef46fd4b54",
+     "datavalue": {
+      "value": "128",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4628$AE67FEB6-6051-47C2-980D-F408DCB14F14",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "7d9669b8f217d7801669f29b741beeb1f18c118d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4627,
+       "id": "Q4627"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4628$8F4901BC-90A9-4E67-BF53-52EFDD5BB066",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "41aaa78418776e8571b87f6bbdfe952647ac7a8e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4629,
+       "id": "Q4629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4628$3CDF26F9-85AE-4DB5-B0C8-75964EFF7339",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

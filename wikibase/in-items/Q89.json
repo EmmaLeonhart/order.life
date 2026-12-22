@@ -1,0 +1,293 @@
+{
+ "pageid": 14190,
+ "ns": 860,
+ "title": "Item:Q89",
+ "lastrevid": 292384,
+ "modified": "2026-12-22T09:47:17Z",
+ "type": "item",
+ "id": "Q89",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Methana"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Yuri, in the Gaiad (chapter 16)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0da9ffe17fcb68bca5fa56fb882727d30ac388d4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 83,
+       "id": "Q83"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$11603471-0106-4752-B1BF-8F8685C315BE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b80bd2214ecdf2a3424571747882a0b36949d622",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 90,
+       "id": "Q90"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$8F6BEFBA-D486-4F7B-928A-41C71B60563C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a6931a8f8ea3763037c2d8aec9d072c1e04b9ff2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 90,
+       "id": "Q90"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$02448FF5-9BE3-4779-A081-D247804DF450",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1dc9d5642c85fdb75dc0d4155094b08b34c24256",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 91,
+       "id": "Q91"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$B2A646FE-6068-476C-B48F-9F9CDAACACBD",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f37e140bfcea52f404d5df3c1e8937bceb1b0d5d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 92,
+       "id": "Q92"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$07F49031-95C5-4BEA-BF30-E955B4B464DD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4f34e4c686f9efc6f94a2e5e904fdb79a6fb6044",
+     "datavalue": {
+      "value": "Q1136630",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f316bc44525dba2cc9a6fa69c2522ed980592234",
+       "datavalue": {
+        "value": "Methanobacteria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q89$4EBA73DC-FE48-4CFC-90E3-BDB85D9EB355",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "34cf2cab640964bf64f2e67ebb0206ff472dfc64",
+     "datavalue": {
+      "value": "2c51365f-1a3f-4c7b-83cc-584035bf3f45",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q89$EE3E5EC9-CAF6-48EE-BDAF-D73D4F39BD7B",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "60e9649061156dcc46e0b14b11d01d882e5819f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2853,
+       "id": "Q2853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$1226012D-96BD-44F0-8494-57F98815B9D1",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "a426566ea92a20b2c667f583096d2ecfb9a1ab5e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 83,
+       "id": "Q83"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q89$05A72899-70C4-4A77-A415-F36C48B10BDE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q89$301ECDB1-BC7E-4EFA-9161-D155841A59E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Methana",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "pageid": 38790,
+ "ns": 860,
+ "title": "Item:Q6928",
+ "lastrevid": 292606,
+ "modified": "2026-12-22T15:31:54Z",
+ "type": "item",
+ "id": "Q6928",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Megarachnos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$8731457E-2676-4116-858A-ABA49306F2B6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e91c9080882f2853d23fd4eb0a75e7410c487a61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 624,
+       "id": "Q624"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$17C2547A-AB10-4CF6-9CC0-9F01DB3B2442",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "46c8e2e159363d907321160c84bf5c3314d2b24a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 624,
+       "id": "Q624"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$88F78837-D88D-4D9E-BECD-99F3CF85D480",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5c02aefafcf087e60b6b84da4fce0b7aed54425b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 611,
+       "id": "Q611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$3AF6157A-8A68-4E44-B80D-776147C63556",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5b41b9084ff4374aeb8716a20e8e582f89b525ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6916,
+       "id": "Q6916"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$83562944-C9F5-464C-A0E5-060B9B56DAD0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "57edbef01f3bcbf0633dfdc7cb4695b976a22432",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2981,
+       "id": "Q2981"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$816CB927-75B3-4EAC-9280-882209855DDA",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "3437ade6bcad0fab0f4668c781f80260f01c69e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 611,
+       "id": "Q611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6928$C60CDADC-F609-4609-9601-93F7D15E5E0D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "abdadce967a74c6c67d608e34c89737952a17b2c",
+     "datavalue": {
+      "value": "Q141230",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "502f95a9717cf77e89a0ba961380477ec4af9aef",
+       "datavalue": {
+        "value": "Megarachne",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6928$797F2644-4AE2-4E76-9C47-44ECF5F3ABD1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

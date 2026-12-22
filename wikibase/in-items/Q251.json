@@ -1,0 +1,250 @@
+{
+ "pageid": 14352,
+ "ns": 860,
+ "title": "Item:Q251",
+ "lastrevid": 292102,
+ "modified": "2026-12-22T09:17:12Z",
+ "type": "item",
+ "id": "Q251",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chytrus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Hyphus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "782470bffc2ef8e984d458551a8ddc6ae20e865f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 237,
+       "id": "Q237"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q251$63B4A109-99FA-4EED-8051-67E9A2B81601",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "53eac561ca88b36172f5a1e6b7ce29e89c503965",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 252,
+       "id": "Q252"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q251$22FB604D-E025-42A2-A174-9AC1624EBE5C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "41df4dcb11fe4b7be19daad643bd53b3ee5a764b",
+     "datavalue": {
+      "value": "Q473747",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3c81fbccbff51c6ed3e7e6d16e5a663c6babf60b",
+       "datavalue": {
+        "value": "Chytridiomycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q251$4876C218-D749-4A2C-BF7F-7E48E67E715D",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a70a7ce5323ea9117dbcdf86335ef995ad953f65",
+     "datavalue": {
+      "value": "d6dc5b31-eaa4-4f9c-adc1-94ad7d45cad3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q251$C84001A6-ED10-4DF1-A4A0-AC2394E644AF",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q251$23376CB8-259F-4732-B18C-ECB04E7F6881",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "062432ec2298c1aa7d8610dd7c6fc5161fee2fc8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 237,
+       "id": "Q237"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q251$B737B79B-135F-4306-8271-C50344C989C6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q251$8BAC2024-91A2-4F99-B66B-8B396F930CA4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f22a1a4bf8e5447c79e81ab25e0a6a499ac6575c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 252,
+       "id": "Q252"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q251$8B7CCFAB-843C-4EC4-901A-31FA9DBBD53D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4b503350b82ced34affc0804eb49eb8767e7ccd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6733,
+       "id": "Q6733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q251$61A48E3B-CCAF-42B1-8B48-DD67FDBFFDF0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chytrus",
+   "badges": []
+  }
+ }
+}

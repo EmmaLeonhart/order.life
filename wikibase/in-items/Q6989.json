@@ -1,0 +1,117 @@
+{
+ "pageid": 38851,
+ "ns": 860,
+ "title": "Item:Q6989",
+ "lastrevid": 292667,
+ "modified": "2026-12-22T15:37:59Z",
+ "type": "item",
+ "id": "Q6989",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Swimos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6989$CE2B22CF-66EF-4BB9-AC57-5F165705C963",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9c9cc36cc9617b448afe04dce1aaae8f950b33b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 759,
+       "id": "Q759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6989$C50885DB-9F02-4C2D-BF27-8A10A492525E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d80436d3c89b0c2eb597271065f53a5b1920dcc6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 759,
+       "id": "Q759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6989$9963CDBF-A0EB-4839-B5CF-EEA8075AB18F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "805255e4d531113fe6580b9f159e15cb716c4e36",
+     "datavalue": {
+      "value": "Q146032",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ceba9a11898f9de12cedd61a217f82c3a4bd3c2",
+       "datavalue": {
+        "value": "Swima bombiviridis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6989$2489A850-CA5E-45B0-9F32-BE3945435E02",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

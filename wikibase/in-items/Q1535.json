@@ -1,0 +1,369 @@
+{
+ "pageid": 30266,
+ "ns": 860,
+ "title": "Item:Q1535",
+ "lastrevid": 281506,
+ "modified": "2026-12-15T13:09:22Z",
+ "type": "item",
+ "id": "Q1535",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Baal Hammon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "god of Carthage, in the Gaiad (chapter 176)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "81c2868a0e844ac93c6115794c5c140a53738166",
+     "datavalue": {
+      "value": "cd583eb9-c5aa-4f1b-b88f-9951faa887d7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1535$2A6F341E-A751-43A1-8C5F-14589258FC67",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1535$E1482F5E-4F50-4560-B218-32BACAF30672",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "25ec45453a6f51b1b0d5ab03c399470f3d8f06f8",
+     "datavalue": {
+      "value": "Q83879",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f39122a1f25e5e638c823a7431a5fc2513a19a93",
+       "datavalue": {
+        "value": "Baal Hammon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ba9d4acc505161f9658ca282cf679a9f0aa4cfd0",
+       "datavalue": {
+        "value": "/m/03fqpb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "cccf0c1eacabe2af9f33e7ad02f09b076a0e3123",
+       "datavalue": {
+        "value": "120991551",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "cbf2e9288ee6dc0fae8f6cdc69dd80c350b8e4cc",
+       "datavalue": {
+        "value": "858180",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "5104591e83c17a17db4154e1475f90bcceaafc59",
+       "datavalue": {
+        "value": "3223158127384415150008",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "9ed23a6796cfe4d75ae08bbc483c43cd6cf71b97",
+       "datavalue": {
+        "value": "Baal-hammon-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "ab164bf30b1dc1af8aa46c2fbdc110e2023cf932",
+       "datavalue": {
+        "value": "biography/Baal-Hammon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "8c60c08463bf568d9bd83ef5263cc66c972c3cf5",
+       "datavalue": {
+        "value": "cnp00562725",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "1ac81453118773ba2b9272d778bbadf57e29fe30",
+       "datavalue": {
+        "value": "sh93001186",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c721abe48b0037d893197c163338663c75a01054",
+       "datavalue": {
+        "value": "2777773272",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "330516f631b1b0d8a486ca00ed19531b1cc26a85",
+       "datavalue": {
+        "value": "pcrtQBaMwUWd7Y",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "36968ec20644fc02f628d0b4cd56de6f7523999e",
+       "datavalue": {
+        "value": "13166797k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P269": [
+      {
+       "snaktype": "value",
+       "property": "P269",
+       "hash": "3026acb44f91944938f3dc009c0b25aef0dc7b33",
+       "datavalue": {
+        "value": "035097418",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "c6c2f0f9e65216bc5301459784a19666587a54f5",
+       "datavalue": {
+        "value": "705143716",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "80a0b605a213ecf9d5ee555f4acf23bc649302d6",
+       "datavalue": {
+        "value": "987007548899805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13094": [
+      {
+       "snaktype": "value",
+       "property": "P13094",
+       "hash": "96000c37455e2f1cb2e8b4a23e746cd58c815e80",
+       "datavalue": {
+        "value": "CZKPRy=sSiCzhRv55Q5qZw=",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "662280a6cc9246b3ac6d11a85275bc659011fd21",
+       "datavalue": {
+        "value": "concept/c1ed6c5f-d8b7-4898-8dc7-ccc1c11f147c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "f0f71587363966266164b5d94bc0bf6eb2fd94ea",
+       "datavalue": {
+        "value": "baal-hammon",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14750": [
+      {
+       "snaktype": "value",
+       "property": "P14750",
+       "hash": "39b8dca0c70b27d7ea78773f42c65583866e59e3",
+       "datavalue": {
+        "value": "E684-6B6A-5AAE-106E-0437",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P227",
+     "P214",
+     "P3417",
+     "P1417",
+     "P1871",
+     "P244",
+     "P6366",
+     "P4212",
+     "P268",
+     "P269",
+     "P10553",
+     "P8189",
+     "P13094",
+     "P13591",
+     "P3222",
+     "P14750"
+    ],
+    "id": "Q1535$0BC22E1E-97DE-4D99-9426-55C5DD0E03E0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Baal Hammon",
+   "badges": []
+  }
+ }
+}

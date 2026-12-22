@@ -1,0 +1,159 @@
+{
+ "pageid": 38887,
+ "ns": 860,
+ "title": "Item:Q7025",
+ "lastrevid": 292703,
+ "modified": "2026-12-22T15:41:29Z",
+ "type": "item",
+ "id": "Q7025",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olivellos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7025$2F1E0F16-016E-44CD-B952-4C00B14D55F5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ed57222bf79ba827a497637493c4211766a12bd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 817,
+       "id": "Q817"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7025$D5A346AD-8600-4E02-A7EF-BAD87E42FBFC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0f4a505a14da2f219cdd002dcfac92b3e2fc8741",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 817,
+       "id": "Q817"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7025$F57820CB-5024-498C-838B-B5AB3C4FAB83",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f738ea5a87d257d79dc921ca83b348758f9a3d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 816,
+       "id": "Q816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7025$F572DF26-7656-49A1-816B-56E713184B42",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "50507bf0a2056ccbd54480a916c0bbb1119a6c5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7024,
+       "id": "Q7024"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7025$5DA1CF68-1CB2-48DF-89F0-8C4B81824D59",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0bd2b5168aacdf86412bf29fa2f366c32587e3ef",
+     "datavalue": {
+      "value": "Q4943481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7036fec154296b86ff1b5472f706af9ecb1ebbe7",
+       "datavalue": {
+        "value": "Olivella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7025$AB5590F2-E75A-45BC-8D53-416C7E510698",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

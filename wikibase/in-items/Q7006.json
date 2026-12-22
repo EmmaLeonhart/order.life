@@ -1,0 +1,138 @@
+{
+ "pageid": 38868,
+ "ns": 860,
+ "title": "Item:Q7006",
+ "lastrevid": 292684,
+ "modified": "2026-12-22T15:39:41Z",
+ "type": "item",
+ "id": "Q7006",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Roseobellos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7006$A5E139C8-EA1F-4C2A-9110-08A1E1BF3EA8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e7b3f44d26a301760c542d7e6320566ac06df6a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 783,
+       "id": "Q783"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7006$0D82CA94-DD5C-4848-85FA-4BFA5637EC64",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "73558c211c1b973895cd2459ba6e4db7df06eb57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 783,
+       "id": "Q783"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7006$849FD88C-7E9B-4563-8D5A-CFFBA18436C0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "72d7a44bf6fc37c2a3b9cd002de2adb1c98626bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 780,
+       "id": "Q780"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7006$DFEF1422-4721-4895-8B3E-92E8DCAF6217",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3d4352711fa392d907079158f45275f547edca84",
+     "datavalue": {
+      "value": "Q7368622",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "889ed2490e850cdc04559ce70233752b2a8c58b6",
+       "datavalue": {
+        "value": "Roseobacter",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7006$F8F616D3-7020-48EB-94C7-7DF44E97FB6B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

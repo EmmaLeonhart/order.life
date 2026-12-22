@@ -1,0 +1,357 @@
+{
+ "pageid": 31440,
+ "ns": 860,
+ "title": "Item:Q2709",
+ "lastrevid": 282626,
+ "modified": "2026-12-15T14:35:23Z",
+ "type": "item",
+ "id": "Q2709",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Heather Heyer"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Heather Heyer"
+  },
+  "be-tarask": {
+   "language": "be-tarask",
+   "value": "Гізэр Гэер"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Heather Heyer"
+  },
+  "de": {
+   "language": "de",
+   "value": "Heather Heyer"
+  },
+  "es": {
+   "language": "es",
+   "value": "Heather Heyer"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Heather Heyer"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Heather Heyer"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Heather Heyer"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Heather Heyer"
+  },
+  "ig": {
+   "language": "ig",
+   "value": "Heather Heyer"
+  },
+  "it": {
+   "language": "it",
+   "value": "Heather Heyer"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Heather Heyer"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Heather Heyer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "killed at Charlottesville, in the Gaiad (chapter 353)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "58122d5b75b447c78f37b0013c17e48dafa9754b",
+     "datavalue": {
+      "value": "d56d7e76-1242-4cf1-9d0a-5bb1c9c00ae9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$10BF9D4C-2A1E-416D-8767-DB63307C5945",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2709$27A69170-03AE-4652-A524-FA83F22E4198",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5904fa7547a261d98d867aeb4ddf7fe0a564125c",
+     "datavalue": {
+      "value": "Q36338039",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "df6e1415f3eeabccf160ce12d3a356da26a0266b",
+       "datavalue": {
+        "value": "Heather Heyer",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2709$3B2A5748-6159-457A-86E2-3700B8A09134",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2f9ae0d298e835560edb002057ce3da9b06823ed",
+     "datavalue": {
+      "value": {
+       "time": "+2017-08-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2709$DF67E1A6-6AD7-46DB-9606-901BC7C3BF36",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "df52541d2c8c5e6ab0f442581aff4b30feffe5a7",
+     "datavalue": {
+      "value": {
+       "time": "+1985-05-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2709$14418008-B3A6-475A-9302-90BE966140E9",
+    "rank": "normal"
+   }
+  ],
+  "P6634": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6634",
+     "hash": "b5322e87b76f673d51b72c2fef74bdebbe4851d7",
+     "datavalue": {
+      "value": "heather-heyer-3b902b5a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$130DA8E9-0AF9-4B19-9386-91FB0288B84D",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "f4ef6c0a70cc7eaf28c8d634266006a4b11038ec",
+     "datavalue": {
+      "value": "1644155919369739730006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$73A83485-D567-4950-88B0-CE0E7F97C970",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "dae7fc3ceaa0974e3d77d6669c9c260170c7ff2c",
+     "datavalue": {
+      "value": "/g/11f01ykvmw",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$5EC8191C-39F8-433D-9AFB-C99C6D938952",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "0c0b1eda6dc1cd21ccbdf6fddbe5a8e730f85ac3",
+     "datavalue": {
+      "value": "0000000495989017",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$D454B39C-F5F8-4E8E-8C15-5736B6415ABE",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "f5c89be1bc1ddf380316ada2abc1a4d8a8402605",
+     "datavalue": {
+      "value": "n2019029471",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$CE931004-D323-49FE-9D63-4E01D56C01FE",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "cad410aa0256aad8c970fa80c2f0b9a1b59e4f6c",
+     "datavalue": {
+      "value": "Heyer-185",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$C0570CD7-6F68-46D6-9163-67CCE08EFE25",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "d2016dff1c8ae546be356655884bee2803eadcf7",
+     "datavalue": {
+      "value": "E39PBJwRVJcb4cgTKB3DGGJdQq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2709$032AA068-5495-4E4F-91AF-B55BAA145352",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Heather Heyer",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,1643 @@
+{
+ "pageid": 29405,
+ "ns": 860,
+ "title": "Item:Q674",
+ "lastrevid": 293423,
+ "modified": "2026-12-22T16:53:35Z",
+ "type": "item",
+ "id": "Q674",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glutama"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 27)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "83ebc5673e2989de5454157285447d8823c88dc5",
+     "datavalue": {
+      "value": "8a544e0e-5985-4d4f-a1a4-6af30ec88545",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q674$FBB89EDD-02CE-4057-9961-7188535EC231",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q674$8AFA89F0-98BA-4A7B-A9C7-1377FF221781",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bd65e51c58329abf65d86f011108725a73964ca6",
+     "datavalue": {
+      "value": "Q181136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4ea7f00a2df0825825f5a0159e1e27d86c535069",
+       "datavalue": {
+        "value": "DL-glutamic acid",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "5974ab74ab3e003d3bbbca7e3f980f94ac25ae2c",
+       "datavalue": {
+        "value": "48",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "ad3e58224acf64cbd87e6456b2f71b550fea4c8e",
+       "datavalue": {
+        "value": "00562658",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c5dc3ba7dce87a5e7f082d9434888f455ab0fa3c",
+       "datavalue": {
+        "value": "/m/0h1tg",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P231": [
+      {
+       "snaktype": "value",
+       "property": "P231",
+       "hash": "299cd9f47432969ac166e3298967c200a879cf27",
+       "datavalue": {
+        "value": "617-65-2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P662": [
+      {
+       "snaktype": "value",
+       "property": "P662",
+       "hash": "cd1cca37f234ec3707e4f235e33df4f456c34243",
+       "datavalue": {
+        "value": "611",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P662",
+       "hash": "b87a5cd6337df80038a37b0402e06b93ce757163",
+       "datavalue": {
+        "value": "57397101",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P683": [
+      {
+       "snaktype": "value",
+       "property": "P683",
+       "hash": "b517a6d6266beea63ddafe41b3e8daee9549c68d",
+       "datavalue": {
+        "value": "18237",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P234": [
+      {
+       "snaktype": "value",
+       "property": "P234",
+       "hash": "e27302235131369442900ccde440a3c0d6cc535c",
+       "datavalue": {
+        "value": "InChI=1S/C5H9NO4/c6-3(5(9)10)1-2-4(7)8/h3H,1-2,6H2,(H,7,8)(H,9,10)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P235": [
+      {
+       "snaktype": "value",
+       "property": "P235",
+       "hash": "b6165f5f764350add154fa4d6d8349ba8e806337",
+       "datavalue": {
+        "value": "WHUUTDBJXJRKMK-UHFFFAOYSA-N",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P665": [
+      {
+       "snaktype": "value",
+       "property": "P665",
+       "hash": "bee85ec36b75a7c50c003f2a1535a6396d954dcf",
+       "datavalue": {
+        "value": "D04341",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P665",
+       "hash": "f2170bbc7def51fb50a39e6bf8d8c408ef8c962e",
+       "datavalue": {
+        "value": "C00302",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P661": [
+      {
+       "snaktype": "value",
+       "property": "P661",
+       "hash": "d9664ec5b89f48d3d79e8e8dad974b4d69b57f8a",
+       "datavalue": {
+        "value": "591",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "a3f37e9ab4beaa44ed618cac676b720aca6ed140",
+       "datavalue": {
+        "value": "4113764-4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P628": [
+      {
+       "snaktype": "value",
+       "property": "P628",
+       "hash": "62354c4831121bbecd5e12a52f2e3b09443e90eb",
+       "datavalue": {
+        "value": "E620",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "0881387bbf869814c4c5215002de93c4b5265cd1",
+       "datavalue": {
+        "value": "sh85055379",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2566": [
+      {
+       "snaktype": "value",
+       "property": "P2566",
+       "hash": "eb592eb608fcdad7ae2ccaac16b6f9f6498f95f9",
+       "datavalue": {
+        "value": "100.009.567",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2064": [
+      {
+       "snaktype": "value",
+       "property": "P2064",
+       "hash": "e1c60d46c51e94a2f0ac2d0fa4456e19e96f5b04",
+       "datavalue": {
+        "value": "C00001358",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2064",
+       "hash": "5d5d019a4292dd143c37e1c30bc9094802b3a44b",
+       "datavalue": {
+        "value": "C00019577",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1579": [
+      {
+       "snaktype": "value",
+       "property": "P1579",
+       "hash": "2e0ff21dfcb74b3a2fe0345149db103ecccae216",
+       "datavalue": {
+        "value": "1723799",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P652": [
+      {
+       "snaktype": "value",
+       "property": "P652",
+       "hash": "d6d7dcd16df8d705ca71ccb9c41c1e998827a865",
+       "datavalue": {
+        "value": "61LJO5I15S",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P232": [
+      {
+       "snaktype": "value",
+       "property": "P232",
+       "hash": "cd5660f336f5480196b4102b8fa601bdacbd33fc",
+       "datavalue": {
+        "value": "210-522-2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3117": [
+      {
+       "snaktype": "value",
+       "property": "P3117",
+       "hash": "f66ec3fe8e911c6714a175f739d1d86b84083a70",
+       "datavalue": {
+        "value": "DTXSID0046987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1820": [
+      {
+       "snaktype": "value",
+       "property": "P1820",
+       "hash": "23a4c30063eca2eb67374e7d0adbe26af574c039",
+       "datavalue": {
+        "value": "e620-glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3471": [
+      {
+       "snaktype": "value",
+       "property": "P3471",
+       "hash": "dc3edc5e5efcb5bf321bae65dcdce4dee63137a9",
+       "datavalue": {
+        "value": "60012",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4964": [
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "8dd2cf179cbeb654824819c001e1a45d909c29da",
+       "datavalue": {
+        "value": "splash10-001i-3900000000-e514d6585bdf9bc9e803",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "88578d13382b43b8d4e633c5eeb27703927888ae",
+       "datavalue": {
+        "value": "splash10-001i-9300000000-f36781f2872f0c748fcf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "0e46bd97b0fe1ff27e402598d9669a882ab65904",
+       "datavalue": {
+        "value": "splash10-001i-9000000000-f8b643434e08f4b8477a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "0c578fb3a01789acc4b07d0f8f9ffc87470e636e",
+       "datavalue": {
+        "value": "splash10-0002-0910000000-0cae73de7aafccd2b88c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "e8950baf6050ae0e766dd6f5015152c1654a9870",
+       "datavalue": {
+        "value": "splash10-001j-0900000000-4540874a0e2bf8f3dd2d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "97eebaf8bcc40d0906f86311bf268cf502fc7692",
+       "datavalue": {
+        "value": "splash10-001i-0900000000-cbb82b980b4695c335e3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "9558573191ba2a8a941aa561fa3b41a19d28eb02",
+       "datavalue": {
+        "value": "splash10-001i-3900000000-a21b10181a571a52903d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "64d6b67c590def0d60fe66ea094cb8bc8719e18d",
+       "datavalue": {
+        "value": "splash10-001i-5900000000-7ac8323be081a359f516",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "d10d705334809ed6c9cd02c9c0fbb24de5485e18",
+       "datavalue": {
+        "value": "splash10-001i-9510000000-c02c74d8cf00a9aafc84",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "be637f83ef5e17bc23e3feb49cc606d768f1ec3f",
+       "datavalue": {
+        "value": "splash10-001i-9100000000-2ce1c558d28c50a3e6c7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "3d5615925778f2b0d7378fb5e3e3190c38132332",
+       "datavalue": {
+        "value": "splash10-000t-0920000000-fc4e9b818816049b3eac",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "2a152c48c3a7b974a6abf925e93689005a3ed8a2",
+       "datavalue": {
+        "value": "splash10-001i-1900000000-c619c9c0aa5fa4776a9a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "4fb26d3afb26f63b5e592e3fb65cd769f83fc440",
+       "datavalue": {
+        "value": "splash10-001i-9300000000-f6470a0cfd89aa7eb825",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "7eb7a09a93212e8ffe22d1ae9146ce3a24d01fc7",
+       "datavalue": {
+        "value": "splash10-001i-9700000000-b65a3cfe30f5568af901",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "9d35d0609c41832c2a0d2e7a4920d8b6c0f28f59",
+       "datavalue": {
+        "value": "splash10-0002-0930000000-dac6a530acd2a68c237d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "66ceaf31fb3abafb7980b4806e3d8b472dcd1822",
+       "datavalue": {
+        "value": "splash10-0ue9-0900000000-64bc57b5310cb336bebe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "900bbfc6bf60cd8156a8d810585dbc52e8a8b953",
+       "datavalue": {
+        "value": "splash10-0udi-0900000000-aff44a88212d1f0e59f6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "571b7d33ed6752e5ea9ad7bb2953c534966643f0",
+       "datavalue": {
+        "value": "splash10-0ufs-0900000000-1c5ddec3198a6dd6f0f5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "93f0d4010af81673dd69f955b3579c2f6fe4a064",
+       "datavalue": {
+        "value": "splash10-0udi-0900000000-c23ea6e031c1e4930944",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "25d8a24dc0bd3de233a7be9c2fd0564aa6f0d69d",
+       "datavalue": {
+        "value": "splash10-0002-0900000000-1b3f41e7b6ce1d9193f9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "60c1768b9ee89b729c90aff08a6a63b5453c7ca1",
+       "datavalue": {
+        "value": "splash10-0002-0900000000-9204135c5826e3ae8474",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "6295d2bdc8171041a463cf12dffff220ccb4e73f",
+       "datavalue": {
+        "value": "splash10-0002-0900000000-7f5af6ad32bf40bee01e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "be026964659da78680f859a5dd31a57ae98b8eb6",
+       "datavalue": {
+        "value": "splash10-002b-0940000000-ef4582bb9263bdfba6cd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "065ba62c6bf4a2f6441c2078215b6dd91d64bf4c",
+       "datavalue": {
+        "value": "splash10-05fr-1900000000-ffc4d661283cf00cdeb8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "aaedf393305e5c9903c7c50194bb4a93a13c6f76",
+       "datavalue": {
+        "value": "splash10-001i-9400000000-ea17381c8080282a86e4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P4964",
+       "hash": "abd666c12694b11a9c5cf6fac187066cba247891",
+       "datavalue": {
+        "value": "splash10-001i-9000000000-a9f003887aee86656dc9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5076": [
+      {
+       "snaktype": "value",
+       "property": "P5076",
+       "hash": "40dc41bdd78569c501db9a8ae488adf91efc836c",
+       "datavalue": {
+        "value": "RD-07-01434",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1578": [
+      {
+       "snaktype": "value",
+       "property": "P1578",
+       "hash": "3db65b09b128c040528d6dd1e9ca5abaf82a49f6",
+       "datavalue": {
+        "value": "101971",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2085": [
+      {
+       "snaktype": "value",
+       "property": "P2085",
+       "hash": "0207aa624ba18941697d5a54d98d01cf8c4ef3c8",
+       "datavalue": {
+        "value": "J9.171E",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "f9bb2abc7d29cdf76f3cf9b7e2cb29fd0fff8d6d",
+       "datavalue": {
+        "value": "D018698",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "01a2cddcb934b1378d47e8644c448b6570a13f17",
+       "datavalue": {
+        "value": "science/glutamate",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6689": [
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "5735bcf20716dc6ca3631c0923aa327c4ea15867",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000651",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "5f20cc6bdf10091e989cecf437fb83917df16725",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000652",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "b4852d69bcb08f64a184606ca4a37a3712ee6ccf",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000653",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "a145a87e9eafd2db7d997f51254e136dc48f8b7d",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000654",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "bf6a0d8fd006b76481882ecfaea1e4affed185ca",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000655",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "cfbeece111389d89c621305f715c724cfb8b8eac",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000656",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "4079180575136b6b7b073d8e3870053a88dbdcf2",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000657",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "87fb1ff3bcbb6a54bee905b1f6379816772f551e",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000658",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "98b8bf05d11564b5deab5fd93d714307ca108dad",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000659",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "02027e7e138c1767fdc7e4af24b13ba20da2e967",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000660",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "cc1c824a69d39b902d7cac63c8225792ecb67ed7",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000661",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "61eb852d845d54db92d4d25d22912f76c82fa815",
+       "datavalue": {
+        "value": "MSBNK-MPI_for_Chemical_Ecology-CE000662",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "32e0b0acf8a2174b47ea64717daf0ed114692cd7",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML01280",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "483c640bbcc0e36889b7436448f443a7d37c4d3d",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML01286",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "c4ee065feeef58df9e6324446e00b0257127a663",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML01298",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "b1027c74acee6accfc1565c48be1174d787f566e",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML01303",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "00486d416974985c4243948e7374daaeadbb62a5",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML81310",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "e56050ba66fdc9084baa93680b79a3c8d42d7158",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML81311",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "a9d2217fa7ceb91188689057ad8b2617bb8037d9",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML81312",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "48eac1ae538f08f9f0bbd5a7fcd3995587b68510",
+       "datavalue": {
+        "value": "MSBNK-Washington_State_Univ-BML81313",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "32ae6694bfcb7b14b284616acb0a12d54b5e09a3",
+       "datavalue": {
+        "value": "MSBNK-IPB_Halle-PB000461",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "b59cd2dfd3139e9d388880b41ec954f52307ed96",
+       "datavalue": {
+        "value": "MSBNK-IPB_Halle-PB000462",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "741630b750e452cc112c8c102c392c9e7de1a59e",
+       "datavalue": {
+        "value": "MSBNK-IPB_Halle-PB000463",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6689",
+       "hash": "d842f1e158c87bc291e3e6e6aaf92a94d9693242",
+       "datavalue": {
+        "value": "MSBNK-IPB_Halle-PB000464",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "ead807369d8566505922613d1ae9fbdb951f6e64",
+       "datavalue": {
+        "value": "0112348",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2840": [
+      {
+       "snaktype": "value",
+       "property": "P2840",
+       "hash": "8b2a40084eee7fdcd186d67a25a853835f527f4c",
+       "datavalue": {
+        "value": "9967",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2840",
+       "hash": "8d7981b1cfe28f01bde835e1def7d4c9e39200f7",
+       "datavalue": {
+        "value": "206301",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "34828bfdf9ac30352ee25901aff04b818224e961",
+       "datavalue": {
+        "value": "2778740566",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "721c25f867f48dc7cd1340b1e1c0872bcf552320",
+       "datavalue": {
+        "value": "2911206640",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P679": [
+      {
+       "snaktype": "value",
+       "property": "P679",
+       "hash": "db8aa4fcecec21eee5d62c90e6d18135f7ad4811",
+       "datavalue": {
+        "value": "12900",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "8bdb8cf4ac7de12f634bbfb9e15941ea22b88d9f",
+       "datavalue": {
+        "value": "13575",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "4161481e818847de17dba1e7901c8cd7f12fa9dd",
+       "datavalue": {
+        "value": "GlutamicAcid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1402": [
+      {
+       "snaktype": "value",
+       "property": "P1402",
+       "hash": "80f2cb134de6e44854a0028c15959708a7b7aa81",
+       "datavalue": {
+        "value": "82762",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5019": [
+      {
+       "snaktype": "value",
+       "property": "P5019",
+       "hash": "be8bd4b081df729226ef623fa4e50a2018b4a3b0",
+       "datavalue": {
+        "value": "glutaminsäure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8494": [
+      {
+       "snaktype": "value",
+       "property": "P8494",
+       "hash": "ae8f7fe13c1ff30db90e91c91c7847e0b2048b10",
+       "datavalue": {
+        "value": "DTXCID8026987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "57ec94923e029ca037931a8c5ff1930c76607072",
+       "datavalue": {
+        "value": "D12.125.067.625.349",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "6250f5047bdebceccfe0440aa0fb230967d8ceb6",
+       "datavalue": {
+        "value": "D12.125.119.409.349",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "45d459c37df13f3e429f449c61a57ba0a55a1d36",
+       "datavalue": {
+        "value": "D12.125.427.300",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "f1b42b0d3dfa5400628c85f5f5187e16398e090b",
+       "datavalue": {
+        "value": "12267307z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "890a90ca000158a67b90331a928b82fdeb0af5b5",
+       "datavalue": {
+        "value": "7791",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b638e3f3ecc2dbdd2c47642f3a15a0f2bbcdf1e7",
+       "datavalue": {
+        "value": "987007531218405171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "60d9b60a67d04a9fcaba8b47608bb79c046bee59",
+       "datavalue": {
+        "value": "C2778740566",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "77260c29b009f02ab28943e33cf4d55e7bb0e89e",
+       "datavalue": {
+        "value": "glutaminsyre",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "aa7553188c84f7aabfaa669a9afe9f3eb63f754d",
+       "datavalue": {
+        "value": "14908732-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "8ffb9411f8ce80979dbcbd5a16b0b861d7246a87",
+       "datavalue": {
+        "value": "glutaminsyre",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11199": [
+      {
+       "snaktype": "value",
+       "property": "P11199",
+       "hash": "3f659beb32e1805af0336e2e643074f7eaf85bf9",
+       "datavalue": {
+        "value": "PD074297",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "0316fbcf8d4af4aaf4e39313eeb9d4d0ba23c18e",
+       "datavalue": {
+        "value": "glutaminovaia-kislota-4e0d1c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "30560e8dbcbf36339e9544736511037fc5645f48",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "d04123f864d7b3c271e7766cab5a7b23099d7c9a",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "7a5a428a6e4f9fd4d13bb20a8d005b1b5b4d23bf",
+       "datavalue": {
+        "value": "nursing-and-health-professions/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "2dba3dbd06c69f01fa6f9fbb36c4c7b5cf13eb04",
+       "datavalue": {
+        "value": "neuroscience/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "d4d3bb8675bd3acdef2d7decc0a09961021ed0d2",
+       "datavalue": {
+        "value": "medicine-and-dentistry/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "e23dcd07e5cce0f1b237142bb36eda7b686027b8",
+       "datavalue": {
+        "value": "food-science/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "3c5d8161cc73db1bc8042a2deb1ec4c77626da5b",
+       "datavalue": {
+        "value": "earth-and-planetary-sciences/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "1a7a9ee9392b211f1e46d18479bc043a06db06f2",
+       "datavalue": {
+        "value": "chemistry/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "4f8fc51c8e1d09b2ebc767c52e7c3faa0a37416a",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/glutamic-acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11089": [
+      {
+       "snaktype": "value",
+       "property": "P11089",
+       "hash": "1b1648f4d61b578459219caa2a54d3f5ad1ba335",
+       "datavalue": {
+        "value": "45966",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "5d525998771dbdee79f0f5f3ee95f71ea09352d1",
+       "datavalue": {
+        "value": "acid-glutamic",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2057": [
+      {
+       "snaktype": "value",
+       "property": "P2057",
+       "hash": "f9e02d8af81f0351394490f951524a1fad4a460b",
+       "datavalue": {
+        "value": "HMDB0060475",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9405": [
+      {
+       "snaktype": "value",
+       "property": "P9405",
+       "hash": "84573a6f101f2f747f62eb7557cd956bf2458965",
+       "datavalue": {
+        "value": "10016967",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "37bcc6ad46bf7b9cd35d1500293658ab5cc678f2",
+       "datavalue": {
+        "value": "fr:Acide_glutamique",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "d535cbb604af1226bf9bd0ca6102ee153c566100",
+       "datavalue": {
+        "value": "ph1235238",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3365": [
+      {
+       "snaktype": "value",
+       "property": "P3365",
+       "hash": "d53027aa8b986cc7edc0735b40bc50e3b2924c19",
+       "datavalue": {
+        "value": "acido-glutammico",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10022": [
+      {
+       "snaktype": "value",
+       "property": "P10022",
+       "hash": "24f0996bf2115adf1109e6b8f9a139f5b4fad1da",
+       "datavalue": {
+        "value": "acido-glutammico",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3847": [
+      {
+       "snaktype": "value",
+       "property": "P3847",
+       "hash": "e9ec9faece4512d3d35f927ac9528272ae7b504b",
+       "datavalue": {
+        "value": "glutamic_acid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "64fc47984b2575350dc5c5ee5fd8fd20c2557eeb",
+       "datavalue": {
+        "value": "572.65",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "76636520908aed41d75852a18e0d6df48dbe9e13",
+       "datavalue": {
+        "value": "573.84",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "176dbcf8fa98554ee4b9bd0c3ff2e87bc0c77eca",
+       "datavalue": {
+        "value": "612.015756",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "fe4a0855da20fd45dbc6f96416ec1403b6de1e40",
+       "datavalue": {
+        "value": "612.8042",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "85dcd5fefd23a217c3c3f855c134d398d71ee1fa",
+       "datavalue": {
+        "value": "concept/49c00c2d-e5b2-409e-b3af-ee2b639a8673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2877": [
+      {
+       "snaktype": "value",
+       "property": "P2877",
+       "hash": "cf55fd9a94bb584f5d7e83b3d5f760318c16fc6d",
+       "datavalue": {
+        "value": "757896",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2877",
+       "hash": "cf48b44a9418d55244a39dad539b176767ffeb7c",
+       "datavalue": {
+        "value": "2201",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1368": [
+      {
+       "snaktype": "value",
+       "property": "P1368",
+       "hash": "2d82dadbdbc0be6475054346398afbc2166fb1da",
+       "datavalue": {
+        "value": "000287016",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P349",
+     "P646",
+     "P231",
+     "P662",
+     "P683",
+     "P234",
+     "P235",
+     "P665",
+     "P661",
+     "P227",
+     "P628",
+     "P244",
+     "P2566",
+     "P2064",
+     "P1579",
+     "P652",
+     "P232",
+     "P3117",
+     "P1820",
+     "P3471",
+     "P4964",
+     "P5076",
+     "P1578",
+     "P2085",
+     "P486",
+     "P1417",
+     "P6689",
+     "P1296",
+     "P2840",
+     "P6366",
+     "P679",
+     "P2347",
+     "P8408",
+     "P1402",
+     "P5019",
+     "P8494",
+     "P672",
+     "P268",
+     "P2004",
+     "P8189",
+     "P10283",
+     "P8313",
+     "P8814",
+     "P4342",
+     "P11199",
+     "P11514",
+     "P10376",
+     "P11089",
+     "P12385",
+     "P2057",
+     "P9405",
+     "P12800",
+     "P691",
+     "P3365",
+     "P10022",
+     "P3847",
+     "P1036",
+     "P13591",
+     "P2877",
+     "P1368"
+    ],
+    "id": "Q674$3D043EBC-4D6C-41EA-AB36-1A2934A18895",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "aa137a049a5b82263637c22a1993f4ed619626ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6943,
+       "id": "Q6943"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q674$E2BFCDA3-E35D-4A26-BC5E-73DBE1F21088",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "860452ddaf38d4ec904b5f288c18ce3fded8e3a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6943,
+       "id": "Q6943"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q674$22E514A8-D948-4809-BB7A-B5991E215B9E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Glutama",
+   "badges": []
+  }
+ }
+}

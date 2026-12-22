@@ -1,0 +1,179 @@
+{
+ "pageid": 29369,
+ "ns": 860,
+ "title": "Item:Q638",
+ "lastrevid": 291219,
+ "modified": "2026-12-22T06:51:24Z",
+ "type": "item",
+ "id": "Q638",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jingpo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 14)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "209f4d0847d3e353a07a28dcedd46dc32a255387",
+     "datavalue": {
+      "value": "43d3c7e4-efd6-4da3-85e2-58376b5f6d60",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q638$6A40CC27-7CD8-4BFB-ABC1-472B3363A357",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f671dddf9741f9f07a0968e0bea9c5754daa5715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q638$FE70B2AD-51E0-45D3-B5C7-C21C2E005031",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "922423b8bac3bbd5526afeb5f9b921f202fdeaee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2847,
+       "id": "Q2847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q638$231E9FB9-C7A5-4A1D-B32F-0F3000EE9116",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d087b6a297c1c064a5feed8a5c023b1aee989abf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q638$D52C98F3-76F8-47CD-8BF4-A0F4E5FD5625",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q638$F22ADA44-EFC2-4967-8B00-D3F349A465F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jingpo",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "pageid": 14539,
+ "ns": 860,
+ "title": "Item:Q438",
+ "lastrevid": 292974,
+ "modified": "2026-12-22T16:08:46Z",
+ "type": "item",
+ "id": "Q438",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ctenocyston"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Biscarpon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "60febcdc594f9274db7af9db8e70a3529da8fe78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 428,
+       "id": "Q428"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q438$1E7B5163-99DC-4C49-BE36-3D0FEDCDCA0E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e40a5ed79864cbd30a44367203750bbb7d575373",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 437,
+       "id": "Q437"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q438$59C1B0C8-C497-4E94-9E98-A760B2C9C25C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1cae5e3e7d15a1a4519c31348ccf735c65961c98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6849,
+       "id": "Q6849"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q438$C9A73F4E-B74F-4739-8BDC-6A4898096D62",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "97090d1e95369a46f45d78798250b62db023f9b6",
+     "datavalue": {
+      "value": "2e2ef342-0c92-4085-80ea-96874b1ed666",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q438$CCC27F0F-8C16-4DAD-8B1D-1CAFBCE1FFFA",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "8969e07b0ae3ccd37ba81906822fea385bed66e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 428,
+       "id": "Q428"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q438$17D79555-93A5-4F84-8D78-B33B8C8E81CA",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q438$9C282839-7ED7-48F9-B7E1-091819D9D13C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "73d6ce33ba3fd271826aae225bed99c91260007c",
+     "datavalue": {
+      "value": "Q5792856",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "142f9f70a72cf35f2d66574cc13fcb3112dcbfed",
+       "datavalue": {
+        "value": "Ctenocystoidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "e9237f38d79256f2457b500078e222e09d1783c8",
+       "datavalue": {
+        "value": "animal/Ctenocystoidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "8a30869e5a18bf5b8a701b18b5ad322127e35533",
+       "datavalue": {
+        "value": "1382",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "4ef28ecffd64bd1a6f482967265c88c24b436665",
+       "datavalue": {
+        "value": "917648",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "92de6c84916a8cff9766c04a6843930cc90ac94f",
+       "datavalue": {
+        "value": "31127",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "1a2b1e9bd57910b217d4339e39e180fe0be5de3a",
+       "datavalue": {
+        "value": "ctenocystoidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "8cb1069b1c142cc514422d1d1dc2ae0b9497db6d",
+       "datavalue": {
+        "value": "/g/121hfg8b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "ccdd67eda6e8665e7155901ae87a1c0879ee6add",
+       "datavalue": {
+        "value": "5292828",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P1417",
+     "P5055",
+     "P838",
+     "P842",
+     "P3222",
+     "P2671",
+     "P9157"
+    ],
+    "id": "Q438$0052E825-79C1-483E-9920-F28D4C63A46E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6ed29cd3fdedf58b41dfd429e738c6e59d5c9638",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2945,
+       "id": "Q2945"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q438$BFD8AEE4-517D-4E6F-9F18-788ABDA407A9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "660a9a1ae7666b3ee181f984e245c8b71c196979",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6849,
+       "id": "Q6849"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q438$A64CCCEF-12A9-4BBC-9E29-92E453A1BA84",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ctenocyston",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "pageid": 29929,
+ "ns": 860,
+ "title": "Item:Q1198",
+ "lastrevid": 294542,
+ "modified": "2026-12-22T18:46:16Z",
+ "type": "item",
+ "id": "Q1198",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cebos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the capuchin, the tool-user, in the Gaiad (chapter 125)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3c54b70de0c6dbf780e23cb4310a724a8adcf13c",
+     "datavalue": {
+      "value": "d9ce5de1-dd15-498d-95f6-759d4626cbb1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1198$C497F045-3212-4A39-9C5B-0A28735FF689",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1198$EF36EEE2-A1A2-4A1E-B095-F57197E8529E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "20e5be7cb945e3ffa5ad6a8501f3d2d3b8a0a909",
+     "datavalue": {
+      "value": "Q326260",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b8a996d21925e19ec29491dd859ab91ac7b5dcd1",
+       "datavalue": {
+        "value": "Cebinae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "175610bcc180970c83c32ceb98dd2e0ee14340bd",
+       "datavalue": {
+        "value": "552350",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "97763d698d6f6a0fdbcc5e2e7017a9ddbb283c82",
+       "datavalue": {
+        "value": "38070",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b0c635a6d7e2921af2a8fe3ff872c81241dd1188",
+       "datavalue": {
+        "value": "/m/04l5sb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "34eb83c16239a459504ae84879b66aec4b93ae8f",
+       "datavalue": {
+        "value": "12100254",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "112835a9ff164971fcbfb4edd2ada37cf44af8e2",
+       "datavalue": {
+        "value": "92600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "789e7b2210513d90b199ff7fbdd3b9c5337ecf53",
+       "datavalue": {
+        "value": "D016646",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "e50f797d834a2389ec2767075c186cd7af07c083",
+       "datavalue": {
+        "value": "kapucineraber",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "048a3846d37df2351ba11e22903030410ea11e66",
+       "datavalue": {
+        "value": "kapucinere_-_aber",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "df252ce1cc63762e15ea3ceacae3aa78b853a68f",
+       "datavalue": {
+        "value": "02494666-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "e3199f84d819ddb0abb449500dc3fce0b608ad91",
+       "datavalue": {
+        "value": "626TK",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "a66fb7c2cdbbb228dcecc6def0622296e2cccdf4",
+       "datavalue": {
+        "value": "C0085212",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8647": [
+      {
+       "snaktype": "value",
+       "property": "P8647",
+       "hash": "bbeb5abe02d1725cf3078578c0860a83e0734d8d",
+       "datavalue": {
+        "value": "sj2021058523",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "1fb45b56555fe09f07ef7f035af9ec190fc8a534",
+       "datavalue": {
+        "value": "655808",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "0518f11fc06364f22b308ceab0c73e6497b0c073",
+       "datavalue": {
+        "value": "92600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "16e0f36a948891d7310dcf26c39514236d0cf18f",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.988.400.600.150.170",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "d883b47bc911f311920140107e20cd91ba103732",
+       "datavalue": {
+        "value": "sh85020027",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "3e8612f5196c2d8db2dbca311eb65b2555ef0798",
+       "datavalue": {
+        "value": "tmpqm5ms",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P646",
+     "P959",
+     "P842",
+     "P486",
+     "P8313",
+     "P8814",
+     "P10585",
+     "P2892",
+     "P8647",
+     "P9157",
+     "P10907",
+     "P672",
+     "P244",
+     "P13204"
+    ],
+    "id": "Q1198$42C8995A-2867-48DF-943F-C917885F5555",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b67644c4f9a505fcf7f2223fd8268fb51d1a0dc5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7250,
+       "id": "Q7250"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1198$3DB70672-42B3-48B2-9E8D-0C4EB8D4E034",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "735b8a450043edd01deb14523dd93792a23372eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7250,
+       "id": "Q7250"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1198$A11D4041-8436-4F43-A821-A10F84C210FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cebos",
+   "badges": []
+  }
+ }
+}

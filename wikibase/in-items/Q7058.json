@@ -1,0 +1,117 @@
+{
+ "pageid": 38920,
+ "ns": 860,
+ "title": "Item:Q7058",
+ "lastrevid": 292736,
+ "modified": "2026-12-22T15:44:43Z",
+ "type": "item",
+ "id": "Q7058",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Millipos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7058$4A84566A-35C8-4D81-8D23-0E5446420386",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "16145c6229c927660dcbfd6acdcd5331ad19f0a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 870,
+       "id": "Q870"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7058$212FE304-7A06-4387-9AEB-352A1EDBA84E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9f7c8db2f12bf55080288f86122bc34ce7bc99e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 870,
+       "id": "Q870"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7058$9563631C-12C7-4E44-B59F-F73C5863A471",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d4216fa4e5f9cc7582e18e98cdcbd4558d6ef769",
+     "datavalue": {
+      "value": "Q167367",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5a032623da5ce6afcd816078bfa7b954dcc54574",
+       "datavalue": {
+        "value": "Diplopoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7058$FC75FA04-CA07-454A-962F-B3EE258F8251",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

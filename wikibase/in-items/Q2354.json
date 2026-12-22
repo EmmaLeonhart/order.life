@@ -1,0 +1,327 @@
+{
+ "pageid": 31085,
+ "ns": 860,
+ "title": "Item:Q2354",
+ "lastrevid": 282282,
+ "modified": "2026-12-15T14:08:52Z",
+ "type": "item",
+ "id": "Q2354",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Samuel Lyle Rogers"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Samuel Lyle Rogers"
+  },
+  "da": {
+   "language": "da",
+   "value": "Samuel Lyle Rogers"
+  },
+  "de": {
+   "language": "de",
+   "value": "Samuel Lyle Rogers"
+  },
+  "es": {
+   "language": "es",
+   "value": "Samuel Lyle Rogers"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Samuel Lyle Rogers"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Samuel Lyle Rogers"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Samuel Lyle Rogers"
+  },
+  "it": {
+   "language": "it",
+   "value": "Samuel Lyle Rogers"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Samuel Lyle Rogers"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Samuel Lyle Rogers"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Samuel Lyle Rogers"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Samuel Lyle Rogers"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Сэмюэл Лайл Роджерс"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Samuel Lyle Rogers"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the census man after the fire, in the Gaiad (chapter 307)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "372cdcb422b186bc7db0f21a7ae861cb2aeab86a",
+     "datavalue": {
+      "value": "75924b81-dba6-46f3-acbb-cf0b21a22f4c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2354$E5D0F4CD-F684-40B8-9A48-A0DECD102AEC",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2354$A4250567-48A8-4EFE-9CE6-7D40FEEB5967",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "74e91550647a8d1da2d5ddbd17cb7ea900e38d6d",
+     "datavalue": {
+      "value": "Q63929862",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "64272d473ab65a7ab226eddd1f80f157e8344f7a",
+       "datavalue": {
+        "value": "Samuel Lyle Rogers",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2354$32FEE69A-F0F6-4206-9229-4B26563BB86E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0ed66564a10dccff93318563820256938abd0ba4",
+     "datavalue": {
+      "value": {
+       "time": "+1859-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2354$49E8C3A5-D5CD-4448-A9D4-8D07AF71119F",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "911c471fce583358b8cf29f89b8fb1ad65779e2a",
+     "datavalue": {
+      "value": "53954468",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2354$F128FB86-9C8B-4211-B08B-43E0CB278FAE",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "bb48c2a26686ab0b5e7cddd747aefc3a0b3c5a45",
+     "datavalue": {
+      "value": "no2008048303",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2354$03B58295-838F-4156-81D5-28AA4FF42019",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "85a193135be317c34113e1efbb962655f32bbe3e",
+     "datavalue": {
+      "value": {
+       "time": "+1925-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2354$44CAE3B7-20E6-4451-A5E6-054B27756CC6",
+    "rank": "normal"
+   }
+  ],
+  "P1225": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1225",
+     "hash": "465936a91aafeb87fd61db52b4b03350a97dc165",
+     "datavalue": {
+      "value": "10611457",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2354$AF367E8B-DB59-4B07-8770-C743AF6DDE81",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "308f944ccda640759bdadceaf40c654312704150",
+     "datavalue": {
+      "value": "E39PBJycHpmTQPxWVQvHPHWRrq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2354$6C3E4304-D6FF-4C99-A94F-E521681058B8",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "41d17445a4cd5d505e13fe54f10d446c94c2f8ae",
+     "datavalue": {
+      "value": "person/92b2b321-3841-485b-84b3-a92ea99c05d2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2354$8B29CD30-145D-45BE-8631-E39E93BD0A47",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Samuel Lyle Rogers",
+   "badges": []
+  }
+ }
+}

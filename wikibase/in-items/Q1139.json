@@ -1,0 +1,349 @@
+{
+ "pageid": 29870,
+ "ns": 860,
+ "title": "Item:Q1139",
+ "lastrevid": 294421,
+ "modified": "2026-12-22T18:34:05Z",
+ "type": "item",
+ "id": "Q1139",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ceratosauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the horned theropod, in the Gaiad (chapter 102)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f223d4914fac338aa5761da47dddcaee4301a2be",
+     "datavalue": {
+      "value": "8905b8af-0546-4762-9181-7ed9820f4572",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1139$0F385C43-936D-4969-B892-DFFDA2A18AC6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1139$A3C175AB-E94D-4253-A7A5-5A2845A6E730",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "47c6a45b144718ccf1e4bea24107e79c5125b0ee",
+     "datavalue": {
+      "value": "Q130902",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "614b92049f6006353a8a8f4840bd3ee0051a25ae",
+       "datavalue": {
+        "value": "Ceratosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e0374a2a33ccc650e834e50979137a7ea4ba2e9d",
+       "datavalue": {
+        "value": "/m/046c8k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "3b453be23c7675946d3f62167674bdee71afb461",
+       "datavalue": {
+        "value": "38600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4b3cb66377effce2bf629b210bc998f2925391fe",
+       "datavalue": {
+        "value": "4531431",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "58865e07d7d1e69b9ae9a2cfde161ba51a4bf5f6",
+       "datavalue": {
+        "value": "4818607",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "ae51d23a52a2312335d227f0dbac74d5d8789594",
+       "datavalue": {
+        "value": "animal/Ceratosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "cb0c87cdc4c7ca93c681af0bfbfbbc8771316dc9",
+       "datavalue": {
+        "value": "ceratosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "f8e25cefdef92009d40c5b4231aa3cfaa2f60844",
+       "datavalue": {
+        "value": "4675840",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "a0ecd668ae11c25db041334cabe52fa552e26489",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Ceratosaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "464e97cb1a3a94e5ad5d01f750e6dd3074277bb7",
+       "datavalue": {
+        "value": "2780598513",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "57261acec7e23192a8784e154a385334d27f77fe",
+       "datavalue": {
+        "value": "i44310",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "8b22dd4a0d7bb919e7dbcddf2f194eb2449052d3",
+       "datavalue": {
+        "value": "01715393-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "c96285f0fb467c218a45ecd36f10e60881b6ee43",
+       "datavalue": {
+        "value": "Ceratosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "f9a5ee108a9407a8aa45cbaf1cce856933f832b3",
+       "datavalue": {
+        "value": "prehistoric-wiki:Ceratosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P1417",
+     "P3219",
+     "P2924",
+     "P4839",
+     "P6366",
+     "P5063",
+     "P8814",
+     "P12086",
+     "P6262"
+    ],
+    "id": "Q1139$8A08B954-4F20-43C9-A1E6-343FB957F583",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "af71cab8bebdcd6a3758255aeede666e48239502",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7196,
+       "id": "Q7196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1139$0DBCC433-5E40-4C90-BEF1-6CDF1B90C9C7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f96ad33f43066656a6ab7062fefd2e6f65872650",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7196,
+       "id": "Q7196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1139$62476960-E719-43CA-8649-42DD929E5EB6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ceratosauros",
+   "badges": []
+  }
+ }
+}

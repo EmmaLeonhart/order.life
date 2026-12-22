@@ -1,0 +1,117 @@
+{
+ "pageid": 39117,
+ "ns": 860,
+ "title": "Item:Q7255",
+ "lastrevid": 292933,
+ "modified": "2026-12-22T16:04:38Z",
+ "type": "item",
+ "id": "Q7255",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Coloba"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7255$8E0B8DFF-31A3-4409-9D22-142CD8FAFCBD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2eb99919808bd2b56bb9926317db67b1918d8493",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1204,
+       "id": "Q1204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7255$FA115A55-C96F-4CBA-B1AA-ED88C30BFD39",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8e7027d9fbb1513c8264e47ef0141a6575eaf935",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1204,
+       "id": "Q1204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7255$D3DCC7EA-C1C8-4EF4-B771-CC15928DD0EC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9042be08f45a8a60b6115b49f7dda87211dbeae9",
+     "datavalue": {
+      "value": "Q358813",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d435d0a4df1cf372fd162a559914ae82182e9633",
+       "datavalue": {
+        "value": "Colobus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7255$EFC5A95C-BAEA-466E-9AC8-B6E9D51DAC87",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

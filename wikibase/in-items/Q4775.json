@@ -1,0 +1,100 @@
+{
+ "pageid": 36564,
+ "ns": 860,
+ "title": "Item:Q4775",
+ "lastrevid": 288691,
+ "modified": "2026-12-15T19:24:53Z",
+ "type": "item",
+ "id": "Q4775",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 275: The Mandate Changes Hands"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4775$193A6E75-D33D-4708-B9E6-48563645BC25",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "5db92a4e230eb45e434a9cef096165a9c67b8bba",
+     "datavalue": {
+      "value": "275",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4775$CAEC77D1-661A-48D5-B260-C242933E3D05",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e946f8bcce16eca7b591ad8ff507ae2144a9d673",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4774,
+       "id": "Q4774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4775$1E20AD28-AA68-452D-B5E4-629F0663915D",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "000657496151d21096285d3b3740ac63f896057b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4776,
+       "id": "Q4776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4775$8B5DF40A-EF13-43AC-9262-1D0A10072019",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

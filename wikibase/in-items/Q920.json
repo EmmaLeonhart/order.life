@@ -1,0 +1,384 @@
+{
+ "pageid": 29651,
+ "ns": 860,
+ "title": "Item:Q920",
+ "lastrevid": 291427,
+ "modified": "2026-12-22T07:31:36Z",
+ "type": "item",
+ "id": "Q920",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Qilinyu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Maxil's son, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ce3ab70327ebca557eff962db996b15bfe931e5a",
+     "datavalue": {
+      "value": "5f33e924-5dbd-410f-83fb-bff74bd2794d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q920$7AE61F0A-6CA4-4429-AE60-9C071683CA4F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "217150433132a54711e54ac41f8a6e203a55b1c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 921,
+       "id": "Q921"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$A034B437-C42B-4724-B99B-82ED7D923F96",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d6d1d6fe1d602d1aea0c7abac05ae1c7b579c621",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6791,
+       "id": "Q6791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$8FE5085B-E3A3-483A-8ED9-8C36DE38EC22",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e611b70d1e7b344185b573e1f4d27cac12fbd034",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 919,
+       "id": "Q919"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$1EC2A9BC-462B-4C52-8E1F-D244EE1AB42B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q920$13055B2B-4E7C-4E37-84D1-BC862F6C54C8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f5ec8d583020504230523c7dfce8bd9d0f13c09a",
+     "datavalue": {
+      "value": "Q28224012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b01d84f8f51f652873417f66e12499e5b56a7833",
+       "datavalue": {
+        "value": "Qilinyu",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "acaa4a1156ae170d71e32a50b00de6098052600b",
+       "datavalue": {
+        "value": "378431",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "5bca281468feebc8adbc9aac888a2b1b8f373f5f",
+       "datavalue": {
+        "value": "/g/11cs6k8qh1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "1ba5116854be73d014e3f65ef978a1f629d861b0",
+       "datavalue": {
+        "value": "9275336",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P2671",
+     "P846"
+    ],
+    "id": "Q920$3FDC3B2D-86D3-472C-A13E-49DF5A043EF3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9189936d62dbee432a55c8cf02039308a170d3d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6789,
+       "id": "Q6789"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$A58E7838-11E0-4A48-95F8-7CD1E25E2F7B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f4281cbe671096fd8b60c766f665bf2b4b26b28c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6790,
+       "id": "Q6790"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$61571AFF-FE19-4E54-AF59-2FCE7699AD0B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bd566fab2d693c0e08c68151b3a782503bcc271a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6790,
+       "id": "Q6790"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$949B9795-678C-4C76-848E-478AD66A01CE",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "eed9775c5dbfdeee08f5c9ce04447ce09b526ea4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2977,
+       "id": "Q2977"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q920$576C6D20-6F49-4450-8A81-FF48E99E8A8A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Qilinyu",
+   "badges": []
+  }
+ }
+}

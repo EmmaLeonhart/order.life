@@ -1,0 +1,909 @@
+{
+ "pageid": 29707,
+ "ns": 860,
+ "title": "Item:Q976",
+ "lastrevid": 294060,
+ "modified": "2026-12-22T17:57:40Z",
+ "type": "item",
+ "id": "Q976",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Penicillius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the penicillin mould, in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e2aab1860f49dea834814079e2b419681678270d",
+     "datavalue": {
+      "value": "8ce6be54-7415-4950-993c-bec52a338e12",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q976$EE428659-40B9-455D-A203-DECD24FDF3DA",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q976$FDBE2EC0-4A6A-48FB-9CCE-183B0B0FCECE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3240d0919b6e04c47bc362ff833241015bb5e1e2",
+     "datavalue": {
+      "value": "Q843136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9d60a0456ad832330fa97cd9acb4635992c4ec2c",
+       "datavalue": {
+        "value": "Penicillium",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b6db69969a2d9d81635471c0dd7c1ec417d81010",
+       "datavalue": {
+        "value": "/m/015jyb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "9f558fe436d4f4035fc39fce67d4cb8a83841363",
+       "datavalue": {
+        "value": "5073",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "9c3f92d5dfb775d117cbc7b79cbb6cf16f0c5a46",
+       "datavalue": {
+        "value": "16374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1391": [
+      {
+       "snaktype": "value",
+       "property": "P1391",
+       "hash": "138570d16b1a9c6725a41b8e8bafc9f941860fdd",
+       "datavalue": {
+        "value": "9257",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "0b9525e7ffa265f0a3ca3379654b61d54faead54",
+       "datavalue": {
+        "value": "868",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P962": [
+      {
+       "snaktype": "value",
+       "property": "P962",
+       "hash": "6cc0f0784b29f282fb136400cadd000ed3e86f2f",
+       "datavalue": {
+        "value": "9257",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "eac0c83087b5aad1485bc3b4aea3e9431096e17f",
+       "datavalue": {
+        "value": "100236",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "8a81182c3c058bcb09ca910e8e6814d3877f9398",
+       "datavalue": {
+        "value": "300378938",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "fc8685ae4a30dc39fb38fba9cf63595e26859ca4",
+       "datavalue": {
+        "value": "40442a93-f8be-4f03-8a2b-170ee4dd2126",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "28c7ce498353655d252b0524de295f92511c7701",
+       "datavalue": {
+        "value": "194449",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "a736cb1fa61a60e3c5f0f4302ed35cc0dc3c05d2",
+       "datavalue": {
+        "value": "1PENIG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "9bbce560e61bc65f4afd3b9b70d3c3b9196024ab",
+       "datavalue": {
+        "value": "134222",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "1aef313bfd6861ad6c1a24ed77553c7e03b75cd3",
+       "datavalue": {
+        "value": "Penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "d23a169e66c9340b5e7f8af5a5bfd09f3e9f947d",
+       "datavalue": {
+        "value": "1015459",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "32d3b7ce3da3802a9d28090ab66a3a32789587e5",
+       "datavalue": {
+        "value": "BMSSYS0000012921",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "f40bc3afc388c4c8880cfaf9fa4ebbee0f9954ba",
+       "datavalue": {
+        "value": "penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "08d2bd7cb79c196cc6464dd63d6be597fcf67395",
+       "datavalue": {
+        "value": "00039062n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "095570e6a913ac02609a0aedc74e4abe819b403e",
+       "datavalue": {
+        "value": "science/Penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d396d565bd14817977a59d60b649dc60fed1d4d7",
+       "datavalue": {
+        "value": "7635114",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "317515b39403cae0ff9ec6b79100fb067cceb7b6",
+       "datavalue": {
+        "value": "56316",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6268": [
+      {
+       "snaktype": "value",
+       "property": "P6268",
+       "hash": "e5a8f49e961df400175f7bb5453130c9436f758e",
+       "datavalue": {
+        "value": "62877",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "45a85f46b9ff7c7b57b010e8a828d65f14e0f281",
+       "datavalue": {
+        "value": "D010407",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "627e3d43b5ef917a31f29474e37fd3cdb5b0fc80",
+       "datavalue": {
+        "value": "2710435",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "902bdb1890eeac84749b9761d4b8853fd5fe7281",
+       "datavalue": {
+        "value": "2777484150",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "c0dcf94eb7447bf06343574f266e92244ccce1e9",
+       "datavalue": {
+        "value": "Penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "65e47c6ec0c11af9d26f9c83ea93335664ab5311",
+       "datavalue": {
+        "value": "1247967",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9076": [
+      {
+       "snaktype": "value",
+       "property": "P9076",
+       "hash": "18422768f1dfb1b9055f89364ca82c436a85246b",
+       "datavalue": {
+        "value": "60014114",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "b79dea276a7b41b54ecfa14e19522aa2d5729b10",
+       "datavalue": {
+        "value": "199764",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "173aacf6266fcf149475f14f7b7115bbf55b601a",
+       "datavalue": {
+        "value": "128326",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "793f3a7b7ffbae9a66d9330d81a5a30184dde01f",
+       "datavalue": {
+        "value": "66211",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "8fbc239b91948dfdeca130f668d8107a1c4fccf9",
+       "datavalue": {
+        "value": "123615851",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "3278f7fd4158637e17ac5e62ea43df4b5ad608dc",
+       "datavalue": {
+        "value": "sh85099403",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "57d53e9a22bbd050bbfaeaead8c138df22e9b1b2",
+       "datavalue": {
+        "value": "4174714-8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "fade606262c3a2ce1281b26dc73f929087b15d7d",
+       "datavalue": {
+        "value": "B01.300.381.662",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "ecbcd732ab9e8be6660913281e09f5897e6774e4",
+       "datavalue": {
+        "value": "32815",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "98e26f85ad823f61501e9e3a397c711d163731f4",
+       "datavalue": {
+        "value": "987007533961005171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "32676732f9afa9b45013f05d24866dcdbe2a9585",
+       "datavalue": {
+        "value": "C2777484150",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "9b4e2887cf8d92248ac11b57be9c12e71f508286",
+       "datavalue": {
+        "value": "6KN6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "f6854c10b15f45ebcc79f1e32090af7b7ce7b1b5",
+       "datavalue": {
+        "value": "ph1010258",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "cd5199d9866e11b95e708fe6ee73353d53e9f027",
+       "datavalue": {
+        "value": "C0030843",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "cdc14555221c9dac39ab8c1777c30f3500cbc77f",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "d570f1269a65a769a45669f4a7a2fa2f11db6d69",
+       "datavalue": {
+        "value": "pharmacology-toxicology-and-pharmaceutical-science/penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "6127e0c65b754fe824b26cdf276f3259cb2efa74",
+       "datavalue": {
+        "value": "immunology-and-microbiology/penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "57f251b8f51b4bbf95210d9fa42a09bc84e96c8f",
+       "datavalue": {
+        "value": "food-science/penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "da792b13410ebf0197f5764bc033c192ff170827",
+       "datavalue": {
+        "value": "biochemistry-genetics-and-molecular-biology/penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9799": [
+      {
+       "snaktype": "value",
+       "property": "P9799",
+       "hash": "c7e32818975a56f285a490eb3ee7e42b8c5630eb",
+       "datavalue": {
+        "value": "19662",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "78c4cf8c74029176bc870538b5381bf436584b77",
+       "datavalue": {
+        "value": "Penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5019": [
+      {
+       "snaktype": "value",
+       "property": "P5019",
+       "hash": "318177d8209a3d768795b5600f4729894241bdb7",
+       "datavalue": {
+        "value": "penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "9f9070b6a358b06f76a9b6f6871a5bf9b3c62d97",
+       "datavalue": {
+        "value": "penicillium",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "aeac668a45313fe768624ff046793c58c75e3aa3",
+       "datavalue": {
+        "value": "concept/eceb771e-2dd5-47b6-88e0-622d6473cd61",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "e77a9f758608dff63bbb5fa4cd15f5db75a98a00",
+       "datavalue": {
+        "value": "1cb1c9c1-36b9-11d5-9548-00d0592d548c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "1d29498803b57f0a80ec84d31146589c7dcec941",
+       "datavalue": {
+        "value": "FB93466",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "cd676ca846c0b6b7b3288000c9b2cdaa5629db5c",
+       "datavalue": {
+        "value": "579.5654",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "e9dddebdce543dd54b7ae44215fcea85a2e1bc85",
+       "datavalue": {
+        "value": "qyrhevua",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "e3c28e27b53c67bba91c7a35a16e4a4d0f9f8eeb",
+       "datavalue": {
+        "value": "i105450",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "5542cd3bd5b532d414739c2c2c0ba24abafe086d",
+       "datavalue": {
+        "value": "13100713-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "d7df04c7eacaec83ae9d3759d3a372f969bb2398",
+       "datavalue": {
+        "value": "165745",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P685",
+     "P830",
+     "P1391",
+     "P1051",
+     "P962",
+     "P850",
+     "P1014",
+     "P2752",
+     "P3151",
+     "P3031",
+     "P3405",
+     "P3417",
+     "P1939",
+     "P3240",
+     "P3827",
+     "P2581",
+     "P1417",
+     "P846",
+     "P7202",
+     "P6268",
+     "P486",
+     "P2924",
+     "P6366",
+     "P6706",
+     "P5055",
+     "P9076",
+     "P9157",
+     "P8707",
+     "P508",
+     "P268",
+     "P244",
+     "P227",
+     "P672",
+     "P2004",
+     "P8189",
+     "P10283",
+     "P10585",
+     "P691",
+     "P2892",
+     "P10376",
+     "P9799",
+     "P4342",
+     "P5019",
+     "P3222",
+     "P13591",
+     "P12292",
+     "P10701",
+     "P1036",
+     "P13204",
+     "P5063",
+     "P8814",
+     "P13613"
+    ],
+    "id": "Q976$78CC3C43-5B85-46A2-842B-7679A6A0140D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c49a49e462c935f2eb95bd6725069fe467b0f466",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7100,
+       "id": "Q7100"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q976$BC30F314-B645-4291-BB58-CB270FFB463C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "55d4e84e98de831119b2b89df929a4d3f9c5fe1f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7100,
+       "id": "Q7100"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q976$EE62FFE1-EA06-4FB0-97D2-989104E03B72",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Penicillius",
+   "badges": []
+  }
+ }
+}

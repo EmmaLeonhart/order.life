@@ -1,0 +1,100 @@
+{
+ "pageid": 36621,
+ "ns": 860,
+ "title": "Item:Q4832",
+ "lastrevid": 288748,
+ "modified": "2026-12-15T19:29:06Z",
+ "type": "item",
+ "id": "Q4832",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 332: Files on the Net"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4832$7062DB56-5A1C-41C0-AF1A-790F768BF036",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e1ad1a4646c6f1421dc93568af2517ca9056a125",
+     "datavalue": {
+      "value": "332",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4832$FA19FEC1-7F84-4630-9B12-C95DB1837926",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "8ba7646d57f68cb8d6ef7be6a1f5be4fffbf1d57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4831,
+       "id": "Q4831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4832$D06BBF20-12F8-4C03-A693-2592D7E30CB9",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "e4c5fa4e02a3b82bda0d68fe6fa999cec64b617d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4833,
+       "id": "Q4833"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4832$087E7436-A3DA-4A7F-BA19-8B7536603892",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36401,
+ "ns": 860,
+ "title": "Item:Q4612",
+ "lastrevid": 288528,
+ "modified": "2026-12-15T19:12:54Z",
+ "type": "item",
+ "id": "Q4612",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 112: The Mouse and the Chicken"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4612$64C28167-92E2-4E13-ADDF-F38AD2C5100D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "25c38d10e53fd1c6c6290e41fca80df1f6b93045",
+     "datavalue": {
+      "value": "112",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4612$C5AB7DF2-9EE2-4538-B4A4-4FA6EE06A9E8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "6727ebea123acb7dbd081c01def699b5e3422828",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4611,
+       "id": "Q4611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4612$B5F89912-1D2C-41AE-BAD0-CF5F77165D55",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0aefe1d70155194cce5e0c67264b2f1f883e083c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4613,
+       "id": "Q4613"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4612$E658B024-CDA7-4061-9EF1-83ECBBFEBFF9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

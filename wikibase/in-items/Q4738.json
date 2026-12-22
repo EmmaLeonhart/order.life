@@ -1,0 +1,100 @@
+{
+ "pageid": 36527,
+ "ns": 860,
+ "title": "Item:Q4738",
+ "lastrevid": 288654,
+ "modified": "2026-12-15T19:22:09Z",
+ "type": "item",
+ "id": "Q4738",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 238: The Redeemer"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4738$5908DD77-374D-487E-BC4E-2DE3D8F39464",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e51513220bd4f9ab766bc79734fef7acce6af07b",
+     "datavalue": {
+      "value": "238",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4738$53439485-90CF-4647-B664-7FAF6365E9D0",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "0cc2f062db4c247f2245d6ba406840fd61053a47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4737,
+       "id": "Q4737"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4738$19142DB3-9744-4819-BD0A-BA4FE6858B1E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "2cf152551d3054af9309457b07de3b5ab55434ca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4739,
+       "id": "Q4739"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4738$844B9D69-8BA6-439E-99BB-E8D06BC18A39",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

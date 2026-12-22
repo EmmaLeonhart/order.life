@@ -1,0 +1,665 @@
+{
+ "pageid": 30762,
+ "ns": 860,
+ "title": "Item:Q2031",
+ "lastrevid": 281972,
+ "modified": "2026-12-15T13:45:15Z",
+ "type": "item",
+ "id": "Q2031",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "James Clinton"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "جيمس كلينتون"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "James Clinton"
+  },
+  "bn": {
+   "language": "bn",
+   "value": "জেমস ক্লিনটন"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "James Clinton"
+  },
+  "da": {
+   "language": "da",
+   "value": "James Clinton"
+  },
+  "de": {
+   "language": "de",
+   "value": "James Clinton"
+  },
+  "es": {
+   "language": "es",
+   "value": "James Clinton"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "جیمز کلینتون"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "James Clinton"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "James Clinton"
+  },
+  "it": {
+   "language": "it",
+   "value": "James Clinton"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ジェイムズ・クリントン"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "제임스 클린턴"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "James Clinton"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "James Clinton"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "James Clinton"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "James Clinton"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "James Clinton"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Джеймс Клинтон"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "James Clinton"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "James Clinton"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "詹姆斯·克林頓"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who burned the Seneca towns, in the Gaiad (chapter 247)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a94499fc72ec89737fe259f79ba78cb4f65561f0",
+     "datavalue": {
+      "value": "67733509-1e3d-449b-be13-67e8f4f2db56",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$99933F94-0C06-45C9-B265-B0CD30329304",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2031$9DE30BE9-15DA-4462-A76F-7E86FB563DDA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c5124424ac17ffc8a2aaf0deb4ce1db179019120",
+     "datavalue": {
+      "value": "Q3160988",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "772901a3727f2b89f96042985ce01c00521fae2b",
+       "datavalue": {
+        "value": "James Clinton",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2031$4146335B-D6BD-4AF7-B826-83450A029679",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "4afb1847aaff717f04e1b92fd2e5bc15b86c354e",
+     "datavalue": {
+      "value": "4792842",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$3F4E4F93-77AF-499E-814E-643CD0AD3283",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "1cc8bcbdecd3b05684e970c7518c515be37c46ec",
+     "datavalue": {
+      "value": "13454538",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$183CD393-5E50-4FFF-9B4F-17291054B69F",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "04238a1c7b2fdc71f811311d04dd2e3e2d62a875",
+     "datavalue": {
+      "value": "nr92016172",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$5EF6AB18-C923-4DD3-87BB-BEF2E8051818",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "8aee5f116696259da0a1cd687d966ed48629da7c",
+     "datavalue": {
+      "value": "/m/049t_b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$CF5860BF-2969-4C1C-8DF7-515ECB49B7BC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6d1f8404e50718cbf35166fa283210db4453b3dc",
+     "datavalue": {
+      "value": {
+       "time": "+1736-08-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2031$A55220C5-821B-4A90-9D29-7F8BC5158677",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8035aec7f8512f7cf02b811e9bdbfc79450a1d64",
+     "datavalue": {
+      "value": {
+       "time": "+1812-09-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2031$3845377D-58A2-414D-B3F8-A649FAD47E91",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "cb19929c556b40e91e17169de30692475f7db84d",
+     "datavalue": {
+      "value": "303364",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$D9C07503-38D0-422A-968B-24CC3F12884E",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "8fe9bfcd80f18c84d9b56301ae59c45301ae234e",
+     "datavalue": {
+      "value": "Clinton-146",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$A6DFFDB6-99EB-4E88-9F2B-2637766469DD",
+    "rank": "normal"
+   }
+  ],
+  "P3430": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3430",
+     "hash": "bd7c3cd3466174efeddd570fbc7fa3937b679b49",
+     "datavalue": {
+      "value": "w69g60ms",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$56A7E962-70D9-4F2D-A707-3304E52E94C4",
+    "rank": "normal"
+   }
+  ],
+  "P4823": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4823",
+     "hash": "7a104a4d1e4d274286fc47e2b27e34a90cccbc73",
+     "datavalue": {
+      "value": "0200078",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$CD84F7CC-9E70-44E6-971F-0CE336F97D5D",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "b892902a1e252f4e2127606da3c386c1571891d3",
+     "datavalue": {
+      "value": "0000000054079763",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$9A27316F-5AF4-44C8-966D-4ACAB5624FB9",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "05aaf137bccb775ed4e8bd13fcfa9eb802d4685b",
+     "datavalue": {
+      "value": "1081210974",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$CD4FAC9F-EE29-4227-B13C-C9F319D6EBCC",
+    "rank": "normal"
+   }
+  ],
+  "P1225": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1225",
+     "hash": "315d9aeae70a08f5c0cf5a3f287f4d041a168cfc",
+     "datavalue": {
+      "value": "10575768",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$53C937DA-0E0C-4381-896A-1BF71B4C6E04",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "21e0601ecb17f75a7c9b65fc441d43e45e423f0a",
+     "datavalue": {
+      "value": "I00475386",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$1BEDB05C-AA07-4EF5-AE32-E68C45205CDD",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "32189ed8d6e77ea5fff11822335c93c2aa99be1a",
+     "datavalue": {
+      "value": "1081210974",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$3DBEA208-119B-4D2F-8DF2-776B9EA4A21F",
+    "rank": "normal"
+   }
+  ],
+  "P8094": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8094",
+     "hash": "d7e78cd7375f8f800741853079b45c3d671dad5c",
+     "datavalue": {
+      "value": "clintonj",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$275F7AEF-D2EF-4BC3-B8F9-F006985C3619",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "b91d54036639cdadeb92b35d7f258d17d81115bb",
+     "datavalue": {
+      "value": "6000000006174980953",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$D05CA4DB-6B9E-4AD1-B01D-9F4EF91A137E",
+    "rank": "normal"
+   }
+  ],
+  "P8462": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8462",
+     "hash": "ad28c0a04df8489682a0a20341a8f7fb48430768",
+     "datavalue": {
+      "value": "clinton.html#056.32.63",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$7CDD5067-A860-4BD4-8532-AFFE681FF985",
+    "rank": "normal"
+   }
+  ],
+  "P8143": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8143",
+     "hash": "9d5837b4c766cb89df2cdac13a8cc29065648f0c",
+     "datavalue": {
+      "value": "134941",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$1791AB95-60A9-4B63-9DAE-A40319FCDDF0",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "20f7b148f0cf4ce6b9632bd5c080cfb00c2ffef6",
+     "datavalue": {
+      "value": "cnp02136451",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$E5C46C78-1805-4EA0-B903-384F3D766CC9",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "f81f5242d355f4ec1f7570322778502308701690",
+     "datavalue": {
+      "value": "79813",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$939D59C0-F0BF-4038-9B47-ABC943F26EA1",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "b89cd205eac0bb4d1fad4b206df7f49465267e40",
+     "datavalue": {
+      "value": "E39PBJgXg8ppjPbJJW6vtt6Frq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$00C3716B-29B1-4269-9B62-99B3CA0F6DF8",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "6bb668fd4c7a17e491081c0a9f75c459efe6fa41",
+     "datavalue": {
+      "value": "1091335",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$0B00FFDA-2507-4891-B53F-361D318B123A",
+    "rank": "normal"
+   }
+  ],
+  "P9964": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9964",
+     "hash": "c8ebfc3f88d15b24b55e0804f9695ff163b0b6e5",
+     "datavalue": {
+      "value": "1081210974",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$FF5EBF5D-7C6F-4E7F-86D6-2F2ED65FD349",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "a9ea1762501f0cd13e10d16c4b7ab36236c180c2",
+     "datavalue": {
+      "value": "person/3009cdc9-4e56-483c-a3f9-0e4c6e899ba3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2031$330D13D8-A4CE-43D5-8B4F-5413F2A08BDC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "James Clinton",
+   "badges": []
+  }
+ }
+}

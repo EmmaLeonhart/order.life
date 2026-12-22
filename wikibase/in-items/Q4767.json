@@ -1,0 +1,100 @@
+{
+ "pageid": 36556,
+ "ns": 860,
+ "title": "Item:Q4767",
+ "lastrevid": 288683,
+ "modified": "2026-12-15T19:24:16Z",
+ "type": "item",
+ "id": "Q4767",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 267: The Company"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4767$6AC1F80B-C368-4440-94D6-C4F1C7597BBF",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "de0a0fc1263a0eb05a6817c013342f5a6bd4c31d",
+     "datavalue": {
+      "value": "267",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4767$2AF293AC-399C-4EDD-B0D6-932099AA0503",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "eb5ce2248f5e97e12a6ab5fdd8627173be42d501",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4766,
+       "id": "Q4766"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4767$B72FA02B-3A8E-4757-9C6C-E95A238B189A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3ae80fcb040d7607b887863d03cff9ab1ffd5dc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4768,
+       "id": "Q4768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4767$B4221858-5484-49BC-B244-BDA01D16F72B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

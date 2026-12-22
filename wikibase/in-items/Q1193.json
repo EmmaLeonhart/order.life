@@ -1,0 +1,362 @@
+{
+ "pageid": 29924,
+ "ns": 860,
+ "title": "Item:Q1193",
+ "lastrevid": 294534,
+ "modified": "2026-12-22T18:45:29Z",
+ "type": "item",
+ "id": "Q1193",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lemuros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the lemur of Madagascar, in the Gaiad (chapter 124)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4e2bfc689083b96d9725ece229fb3047bf8b91be",
+     "datavalue": {
+      "value": "397b4326-7e6f-4d73-aa29-b9d777bd84fb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1193$10329D07-2359-47B6-9E78-2CBF1F1701EF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1193$2962FF0E-F458-4A26-819E-8AC6F8BB2DA3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b3bc836dbaea0569f80a52260c4c2f0b02187208",
+     "datavalue": {
+      "value": "Q1192405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "29fe5bbf7263f9ba9fa96f6d21131df3ac4eeaed",
+       "datavalue": {
+        "value": "Lemuroidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "0baa31698c24a0a087886bf1f2c1bf40f8daec74",
+       "datavalue": {
+        "value": "12100032",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4984642df524b643ba414d2a868c16b7aa70ec16",
+       "datavalue": {
+        "value": "/m/02f9pk",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "a2f6170dce0ac16b3ead1441a8dd62a45f68ef53",
+       "datavalue": {
+        "value": "943781",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "015dfcd60621c1839858a8e303f8bec07e8cc707",
+       "datavalue": {
+        "value": "231656",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "ff422334f83c2da7da42f6813b50db9dd0825684",
+       "datavalue": {
+        "value": "Lemuroidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "ff734d5558d8188bf4378fa6041eb1fe69f8639c",
+       "datavalue": {
+        "value": "5518821",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "e44e980b2791df3ebafcc9ed617cc83df8c93c46",
+       "datavalue": {
+        "value": "467897",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "08237fddf5b2ff7157aed306c355979119e00b72",
+       "datavalue": {
+        "value": "Lemur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "6e2f47f5123dec1ba8c8764416dd2889d65242a3",
+       "datavalue": {
+        "value": "C123665754",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "3c811c3e34f7dabe16c1de21d097809bfaa25381",
+       "datavalue": {
+        "value": "lemurer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "6fe5cc0864db5599f5bc33f3fa015821e155e260",
+       "datavalue": {
+        "value": "622ZR",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "6d66993887e78f5ff4ff0999e0298b568545dfda",
+       "datavalue": {
+        "value": "Lemur-Z3NBG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1617": [
+      {
+       "snaktype": "value",
+       "property": "P1617",
+       "hash": "a8810c07a251dd64935e0f78ecd44ed4648aadda",
+       "datavalue": {
+        "value": "c32ddb11-1e20-4788-952d-72225303f7d1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "804a74f710e3df0611d965a0ba95a9132d3c1168",
+       "datavalue": {
+        "value": "40772",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P959",
+     "P646",
+     "P815",
+     "P842",
+     "P4024",
+     "P4728",
+     "P3151",
+     "P8408",
+     "P10283",
+     "P8313",
+     "P10585",
+     "P7502",
+     "P1617",
+     "P10907"
+    ],
+    "id": "Q1193$FE360E23-6103-449F-B53E-C5C1E387F4C8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3ca86d3effcb67ee85cf46f7ff52f871b00214fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7246,
+       "id": "Q7246"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1193$0A66C76F-15B4-481C-982C-34D358D75F45",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cc33dacf3c1fc09b0694557af2ae17051e6a1f5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7246,
+       "id": "Q7246"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1193$8BE21F69-8E84-41FB-8EDB-2508AC79B737",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lemuros",
+   "badges": []
+  }
+ }
+}

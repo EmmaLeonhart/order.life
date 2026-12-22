@@ -1,0 +1,117 @@
+{
+ "pageid": 39025,
+ "ns": 860,
+ "title": "Item:Q7163",
+ "lastrevid": 292841,
+ "modified": "2026-12-22T15:55:26Z",
+ "type": "item",
+ "id": "Q7163",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stethacantha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7163$1102E6CE-CC60-4786-A0EB-6033C333C401",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "94857c74dde0da2be5344c131af98f29447adffc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1105,
+       "id": "Q1105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7163$F090B316-80E0-4797-A038-D8970308E9F5",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ac6d393d148bf682b02ee4ecbc5113d06e342156",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1105,
+       "id": "Q1105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7163$70DF4A61-677A-482F-8A6B-3D7736912C46",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3482e8976c80e88fd97bd8d7a4cf2bc9d0ac3443",
+     "datavalue": {
+      "value": "Q133370",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3c7738716c554e09364a9779d2d0de222d8dd1ce",
+       "datavalue": {
+        "value": "Stethacanthus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7163$7703D52D-452A-4783-A7BB-1360FF8692F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

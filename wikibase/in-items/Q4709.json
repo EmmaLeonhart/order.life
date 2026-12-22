@@ -1,0 +1,100 @@
+{
+ "pageid": 36498,
+ "ns": 860,
+ "title": "Item:Q4709",
+ "lastrevid": 288625,
+ "modified": "2026-12-15T19:19:59Z",
+ "type": "item",
+ "id": "Q4709",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 209: The Houses of the Keys"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4709$E143CB0D-5423-462A-813E-58D81D827AFA",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "58794462521ad738243f2fa609af227ab4effbd2",
+     "datavalue": {
+      "value": "209",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4709$28FFC9D7-5442-4E1F-8321-271F3F7EB0A0",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "1c38d51aa744fcb74f891608249f5a6818210277",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4708,
+       "id": "Q4708"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4709$4EC2B72C-8447-478A-A225-143DAF682262",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "da363e5e02c0e45b3ea48d5b702dfa1d0dcace0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4710,
+       "id": "Q4710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4709$00792F32-02A0-4868-B5E8-25DDBAA629F2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

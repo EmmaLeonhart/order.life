@@ -1,0 +1,117 @@
+{
+ "pageid": 39103,
+ "ns": 860,
+ "title": "Item:Q7241",
+ "lastrevid": 292919,
+ "modified": "2026-12-22T16:03:16Z",
+ "type": "item",
+ "id": "Q7241",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mysticeta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7241$9DD3253A-24F1-4CA0-9B32-143F2D056648",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b8a79e7ccccd4e5088f643d7879bcc1a66042503",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1187,
+       "id": "Q1187"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7241$28971290-DA9B-4543-9ECA-664100072919",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d006e9717c334d7ec98fee137e9fb4778597c3bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1187,
+       "id": "Q1187"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7241$730E3418-D1D4-4EB3-917A-33EDBD661D41",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "33001643bbd742f0710f65eb144a9e7b8b41f802",
+     "datavalue": {
+      "value": "Q168366",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "905d8a822e64602d5e4872b2439afdfe9ad84aa3",
+       "datavalue": {
+        "value": "Mysticeti",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7241$DA4E8240-AF02-4199-96DC-DEB45BB2D8EA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

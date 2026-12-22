@@ -1,0 +1,219 @@
+{
+ "pageid": 14613,
+ "ns": 860,
+ "title": "Item:Q512",
+ "lastrevid": 291094,
+ "modified": "2026-12-22T06:27:49Z",
+ "type": "item",
+ "id": "Q512",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Homosteus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Brachy, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e7c16ba68a0139039b81fff486362952a9c15f62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 498,
+       "id": "Q498"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q512$C9D6DF66-051B-4A83-BDC4-3402DF501894",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4a42296f6404c8c5aa734bb31a013fa2109852d4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 513,
+       "id": "Q513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q512$BAE0E236-080F-427C-AFDE-345EFB9DA7AC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "51a76bb85407e8c5a29f9806ff1118995b47c33a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 514,
+       "id": "Q514"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q512$D4347E43-C504-4188-831B-0635D7A941BB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ff8d0be96e1b0ecd3430f53ae7fafa41e72ecf44",
+     "datavalue": {
+      "value": "38576d9e-8fe4-4b86-bb80-6c46453d5769",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q512$7A9CDA8F-9E01-4A15-A951-8968B8A9EEF9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "693311744d5c7424de1f6a78927395d0f064a0f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 498,
+       "id": "Q498"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q512$A00F2FD0-1D54-4974-9567-EFD152A9EFAD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q512$1AC8D716-4680-4DCF-B366-CFE2D944EE99",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1c37beae0d76b3d94183410c04d43b0094a045d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2963,
+       "id": "Q2963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q512$0863D122-13B1-455B-8135-F413118D93D8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Homosteus",
+   "badges": []
+  }
+ }
+}

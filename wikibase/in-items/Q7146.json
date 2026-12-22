@@ -1,0 +1,117 @@
+{
+ "pageid": 39008,
+ "ns": 860,
+ "title": "Item:Q7146",
+ "lastrevid": 292824,
+ "modified": "2026-12-22T15:53:40Z",
+ "type": "item",
+ "id": "Q7146",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paddla"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7146$6CF564D9-07A2-4A67-AB67-505A4CB9957F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5468a92e84d74e120ec7b6605a6d3e5504ffe32f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1087,
+       "id": "Q1087"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7146$ACF23E00-A68E-4CE4-9370-4F925FF72B23",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "47f2ae37216a01fc9569a714e402fbc3c9ede46d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1087,
+       "id": "Q1087"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7146$0EC63738-6283-4B28-B847-4A76278D4937",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5d37ed568a2c41ddd81d5dc08f30d9d66ce74771",
+     "datavalue": {
+      "value": "Q827142",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f6d4401cd2ab728557034983712a8becf467ec3d",
+       "datavalue": {
+        "value": "American paddlefish",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7146$CD80AD3A-40BB-45E8-807C-269E738184DE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

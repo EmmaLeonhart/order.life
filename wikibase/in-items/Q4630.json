@@ -1,0 +1,100 @@
+{
+ "pageid": 36419,
+ "ns": 860,
+ "title": "Item:Q4630",
+ "lastrevid": 288546,
+ "modified": "2026-12-15T19:14:15Z",
+ "type": "item",
+ "id": "Q4630",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 130: Adam"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4630$4C94BE07-4E9E-4135-8892-8D1BD689B73B",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "9bf6aeb3d530f0a4ab96d84c17a1214d07d27473",
+     "datavalue": {
+      "value": "130",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4630$D5F39FC6-2235-46D7-8E9E-08AA54C40D76",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "576bda78a7976e4d627082f1dab1fe635b98625f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4629,
+       "id": "Q4629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4630$A130B515-9758-4F36-9F84-36C1319F9C1B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a93b2539dc0522ffe5cf2c592b20be95819e04b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4631,
+       "id": "Q4631"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4630$C521A578-AD56-4981-83FB-7052755507F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

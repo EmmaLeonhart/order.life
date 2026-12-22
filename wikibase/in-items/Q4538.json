@@ -1,0 +1,100 @@
+{
+ "pageid": 36327,
+ "ns": 860,
+ "title": "Item:Q4538",
+ "lastrevid": 288454,
+ "modified": "2026-12-15T19:07:20Z",
+ "type": "item",
+ "id": "Q4538",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 38: The Line of Ambulus"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4538$7DD889F2-52CB-4D91-A3B9-0FDC239D0C2A",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7f30b6acb8c2c74d12942d68407495a19377cd01",
+     "datavalue": {
+      "value": "38",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4538$BAE8CBF3-5501-4C9E-A087-9BACB2FBA5AB",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "f062f1409ff5e27e6a9ee3ce1d606e39d0b454bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4537,
+       "id": "Q4537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4538$0A9409A6-93EC-4EC3-AE0F-CD24450F65EE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d9e8f0ff51e89d3ad07f09d5722817b309e87f1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4539,
+       "id": "Q4539"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4538$E29C42EE-D44C-4008-9070-643BB5BE5EEB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

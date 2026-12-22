@@ -1,0 +1,187 @@
+{
+ "pageid": 14224,
+ "ns": 860,
+ "title": "Item:Q123",
+ "lastrevid": 292018,
+ "modified": "2026-12-22T09:08:13Z",
+ "type": "item",
+ "id": "Q123",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Azotobacter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Camilla, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c69d3a1d738915d40628c9547a2622bdea798ba8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 107,
+       "id": "Q107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q123$57884ACA-1015-4EDA-B4A1-66F0B9BF4E88",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2e5cb6b326ce3eb986948f6d58b1e2edf77c3c0f",
+     "datavalue": {
+      "value": "Q132995",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c0946a376c0d59b266bda76a7a70f9d852ef1c28",
+       "datavalue": {
+        "value": "Azotobacter",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q123$5927B29B-60E0-48D7-B05F-FCB953956B9A",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d5b0c6ad1da4ec012cecb81e6ab99d2d463d5613",
+     "datavalue": {
+      "value": "b95c641f-709e-4e39-a140-9e43361b901b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q123$3C6004E3-99AB-4341-B7B7-C765E0952490",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q123$F4F7F4B9-9235-460B-8B8D-CCA6C325E90B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "dc54b4e24c3e2ff61c8e25d1406c6b9f3c72fb6e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 107,
+       "id": "Q107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q123$5CC159F9-EAFA-43DA-A172-76F46FF8CD79",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q123$EA5E9197-3F6E-4353-AFB0-4EA5ED2E1AFE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Azotobacter",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "pageid": 14232,
+ "ns": 860,
+ "title": "Item:Q131",
+ "lastrevid": 292025,
+ "modified": "2026-12-22T09:08:56Z",
+ "type": "item",
+ "id": "Q131",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hypha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Kalia, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d00610bbaa796e29c2977c666948ec313e96f689",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 118,
+       "id": "Q118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q131$79B445B7-1BFD-4148-A1ED-4BBAA1087100",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "05e932f2dff27ef941663a2c54015128b5995a09",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 132,
+       "id": "Q132"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q131$FB13A948-A4D0-4628-A4C1-E6FEF2603849",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c7eff606d1d74368b4cdaf7824e66cb5d1e33b06",
+     "datavalue": {
+      "value": "Q115138941",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e927af6bda538e7a9e80fb5e65107ba2e1a5543d",
+       "datavalue": {
+        "value": "Hyphomicrobiales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q131$077212FE-83C1-4EB9-9024-1E38FBF726CB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9ae357355b81a5c647c4806b99626e7ad7352cdb",
+     "datavalue": {
+      "value": "07cf143f-9f7e-4df2-a0a6-3a024332ff20",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q131$EDAC0820-0525-4ED0-A720-33C39DD8AE3D",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a2136b6fc10d03adfc2225b662dacb4176f337ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2859,
+       "id": "Q2859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q131$D6CD18AA-7F12-478B-A1B0-5C24FFB3387C",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "670d4f499471285b22d8f908e5d5eccd3d660c24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 118,
+       "id": "Q118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q131$B8647B5A-CC89-4F00-BDBF-C8CAE8B3E038",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q131$815B4FF5-CE65-4C25-8AEF-C06D05A5BB5F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hypha",
+   "badges": []
+  }
+ }
+}

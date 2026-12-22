@@ -1,0 +1,117 @@
+{
+ "pageid": 39075,
+ "ns": 860,
+ "title": "Item:Q7213",
+ "lastrevid": 292891,
+ "modified": "2026-12-22T16:00:28Z",
+ "type": "item",
+ "id": "Q7213",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ornithorhynca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7213$7F600F81-02C7-4502-93B7-843E7237952B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b4a727c21d7dd750865676641868a2c3b2e41034",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1156,
+       "id": "Q1156"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7213$EB15B38F-7046-4F9A-B1A2-92E9E501F22E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fdecef38e867af87275b50b0500b6125eb97c4a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1156,
+       "id": "Q1156"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7213$8563C4CD-0863-4D24-B66B-3EC3798E3C8E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f3a0d7dc3b5423c8aa6fd64179ae7f2b38ea0b66",
+     "datavalue": {
+      "value": "Q15343",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4a87ea4e9741595868823ae5dd97bc0eb7a1a25a",
+       "datavalue": {
+        "value": "platypus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7213$E6610B14-DC79-4BD7-8563-F83661812368",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

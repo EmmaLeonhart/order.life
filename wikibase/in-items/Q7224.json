@@ -1,0 +1,117 @@
+{
+ "pageid": 39086,
+ "ns": 860,
+ "title": "Item:Q7224",
+ "lastrevid": 292902,
+ "modified": "2026-12-22T16:01:34Z",
+ "type": "item",
+ "id": "Q7224",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hyraca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7224$AAB8A573-82AB-4AD7-BADD-705CB8F1146E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4bfd13426695c0eebb4657c7000d2fbb7547d422",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1170,
+       "id": "Q1170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7224$E605804E-B309-4B12-A24C-7F3EAD573E78",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "414917524e73ea9d2fc102ce226f964d3d4cd7e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1170,
+       "id": "Q1170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7224$041A8CEA-0A47-4FA3-B256-2B63B2BA4C08",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e658396cb82ff2ebb973f8ee59a210dbb979f355",
+     "datavalue": {
+      "value": "Q2388549",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "241d260397fdf352c6a45a77f8caa8a382ec31b3",
+       "datavalue": {
+        "value": "Procaviidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7224$139001DF-D9E3-4B88-9589-8251DB33D4C7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

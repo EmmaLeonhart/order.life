@@ -1,0 +1,117 @@
+{
+ "pageid": 39090,
+ "ns": 860,
+ "title": "Item:Q7228",
+ "lastrevid": 292906,
+ "modified": "2026-12-22T16:01:56Z",
+ "type": "item",
+ "id": "Q7228",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7228$9A059A94-24C1-4BA0-AB8C-8850D06B25F0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "61b86e8e120055e238779b623db64b9a361ef1c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1174,
+       "id": "Q1174"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7228$F7E3BF73-DEAD-4E46-BCD5-F11424062E40",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3dcbcc481dbc2e0adb3779b235286f11dc368e8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1174,
+       "id": "Q1174"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7228$1DA4AE0D-954C-4386-BBC6-61B4A74D7C1C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6db8bc2330a8c24dedeca1d6fb4d56144ed75925",
+     "datavalue": {
+      "value": "Q25306",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bfeb777bb641538203ab8e97037d072e509f31ea",
+       "datavalue": {
+        "value": "Carnivora",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7228$E3AC84A1-B678-4CC9-85D3-C77BE74DA3EB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

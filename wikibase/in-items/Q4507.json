@@ -1,0 +1,100 @@
+{
+ "pageid": 36296,
+ "ns": 860,
+ "title": "Item:Q4507",
+ "lastrevid": 288423,
+ "modified": "2026-12-15T19:05:00Z",
+ "type": "item",
+ "id": "Q4507",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 7: Aster's Shells and the Three Brothers"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4507$220EF487-11ED-452C-BF33-0C14B994D75D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "9a4403310d2d27312d0a93830981a1e51b735843",
+     "datavalue": {
+      "value": "7",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4507$2494AEC5-0AA2-41A5-AA04-2EF7F6F0859D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "bfc07b6e4cb7e799db16155f489f7156fab1a15c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4506,
+       "id": "Q4506"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4507$42B2C6B1-2BA4-4142-A5F1-495B557E5B65",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3903145920542d9aac52e886f72db24d5798294c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4508,
+       "id": "Q4508"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4507$48E54ED5-EFA3-4055-8539-DA9E0B4F89FD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

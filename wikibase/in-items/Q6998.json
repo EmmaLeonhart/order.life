@@ -1,0 +1,159 @@
+{
+ "pageid": 38860,
+ "ns": 860,
+ "title": "Item:Q6998",
+ "lastrevid": 292676,
+ "modified": "2026-12-22T15:38:54Z",
+ "type": "item",
+ "id": "Q6998",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kampta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6998$C0BB76D6-BB0C-4C13-A205-F220AC4EB18A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1e85c161bb10cd9a0681b535eeba488d05e7847e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 772,
+       "id": "Q772"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6998$258DEA88-F6BB-4E54-B1EE-925BD216B786",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "85204270b2431e21a90d7adf075212b3b6dae6d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 772,
+       "id": "Q772"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6998$28AF3767-16B1-4274-9157-6CC876308338",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "80a0727aca86be92698dadfa84ca41c37cd2fcb0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 777,
+       "id": "Q777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6998$AB6DB2AF-354D-48A7-B390-8C15235BF877",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "92fcf92cc65b3e1bca431dc9e6a17efb21429ad7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6997,
+       "id": "Q6997"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6998$3EF685B1-6619-409D-AD89-68026CBCD380",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8132b1b856e974d08953c5240885db567885da9c",
+     "datavalue": {
+      "value": "Q208580",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "493c2447d1b493bae1b4e5c995c948f80491df78",
+       "datavalue": {
+        "value": "Entoprocta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6998$C21F4664-32B6-410B-8EE4-34CAFF1493CA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

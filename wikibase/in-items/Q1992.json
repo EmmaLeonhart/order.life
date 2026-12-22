@@ -1,0 +1,262 @@
+{
+ "pageid": 30723,
+ "ns": 860,
+ "title": "Item:Q1992",
+ "lastrevid": 291774,
+ "modified": "2026-12-22T08:37:31Z",
+ "type": "item",
+ "id": "Q1992",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mulek"
+  },
+  "be": {
+   "language": "be",
+   "value": "Мулек"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Mulek"
+  },
+  "de": {
+   "language": "de",
+   "value": "Mulek"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Mulek"
+  },
+  "es": {
+   "language": "es",
+   "value": "Mulek"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Mulek"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ミュレク"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "뮬레크"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Mulek"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Мулек"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Mulek"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "缪莱克"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "缪莱克"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "缪莱克"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "繆萊克"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Zedekiah, who founded Zarahemla, in the Gaiad (chapter 231)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d9963a26f944de0ffe6045a179edc5e38657c261",
+     "datavalue": {
+      "value": "4ce823c4-8e7f-49b3-ac7d-c8016d478679",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1992$C1227D66-79E0-49B5-B164-8044FE14AE72",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2c7d97fcac2066fe95dae502fe79cf781b28feb9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1442,
+       "id": "Q1442"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1992$2D803D70-254A-495A-A480-2630DFE85B6C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1992$AEF7745C-A937-4424-BE48-09F33AB44674",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6b74c4bac253d741d70cc6134692f023c25b5cf4",
+     "datavalue": {
+      "value": "Q6933911",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "be842171cdc8d240d275be6f76778b185ea71db6",
+       "datavalue": {
+        "value": "Mulek",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1992$662CB501-41F0-415E-9E9C-BF0CD110ED4A",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "bc26c3e443e211c932d02b6a91048d181bd1afe1",
+     "datavalue": {
+      "value": "/m/03dlpv",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1992$9CF5BB1D-36E8-4F9A-8617-F9E626C7356C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mulek",
+   "badges": []
+  }
+ }
+}

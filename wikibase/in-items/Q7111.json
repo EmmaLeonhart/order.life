@@ -1,0 +1,180 @@
+{
+ "pageid": 38973,
+ "ns": 860,
+ "title": "Item:Q7111",
+ "lastrevid": 292789,
+ "modified": "2026-12-22T15:50:08Z",
+ "type": "item",
+ "id": "Q7111",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isopterina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7111$A5E67D7B-898E-4419-9A2C-7B6B9ECAD06A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7e50928910efea6dfa390bcfb686a35dc977b269",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1008,
+       "id": "Q1008"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7111$AF20A140-46B9-4CE9-A765-5E36432BB3D3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "932c8ee94a9dbd4e3410c6b11a236ad42edf0b69",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1008,
+       "id": "Q1008"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7111$2096B291-0741-454C-8229-69D3CA2B50C3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2f966543dee02223e19017ef8de634f2a01ea937",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1007,
+       "id": "Q1007"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7111$CEC1C426-0EDD-4589-8035-4DB995F04773",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3a44d0576698d523c9ec92914abde34fc81dc760",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7110,
+       "id": "Q7110"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7111$D6F37BAB-AE37-420B-93F3-997958D91115",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "210649d2b64c95c2a8d9402fa6ac9c12d763f77b",
+     "datavalue": {
+      "value": "Q546583",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "084f38f60e998ad59e5d1aaf051b1b1ac152fa2c",
+       "datavalue": {
+        "value": "termite",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7111$7EE8AD9D-3368-4D1B-A0DA-3E63476B8918",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "39db5c2d0a2d1b83a4a66ec11763bfb0ae0ae120",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1010,
+       "id": "Q1010"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7111$CA7B08C9-FBD8-42C2-BF8D-DF01BBB18004",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,318 @@
+{
+ "pageid": 29614,
+ "ns": 860,
+ "title": "Item:Q883",
+ "lastrevid": 293890,
+ "modified": "2026-12-22T17:40:25Z",
+ "type": "item",
+ "id": "Q883",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thelos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Tsubasa's son, who broke his armour into scales, in the Gaiad (chapter 52)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d5561aef22683976e79aea99002e8d4f76eb2130",
+     "datavalue": {
+      "value": "cffa333c-1094-42bd-8163-ccd4f2de2e31",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q883$806434EB-9741-43CF-A682-22E23FCFF39C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63fa284aedaef4166e3dd6ca3b514dd7d76636e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 882,
+       "id": "Q882"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q883$10B00364-7DAB-4F99-A54F-9B77DF9ABACF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q883$12F2D2FA-296C-45BB-A1C1-1623E7A451DA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "500c329b168ec2ce79fbfe52a533a9546c8729b6",
+     "datavalue": {
+      "value": "Q138088",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd445fe0c0c8480a7ce4efc338808a02f70f6328",
+       "datavalue": {
+        "value": "Thelodonti",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "3cb21d9d5de3df699af29c3edf67420414e4d4cf",
+       "datavalue": {
+        "value": "/m/073h37",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "fdae9342d0823180a72c5685219364b6dc78c16c",
+       "datavalue": {
+        "value": "3014428",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "7db61ed7be272a55cb29261479646e65519aca5c",
+       "datavalue": {
+        "value": "topic/Thelodonti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "809461d56c3ace7c0e9e269537844416db7c4c11",
+       "datavalue": {
+        "value": "1572",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1b8dc8765ef80c21951f73a89278db849046ba07",
+       "datavalue": {
+        "value": "117959",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "0715fe149c43ed0faf2edb5563b1274963f2148c",
+       "datavalue": {
+        "value": "2776690742",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "ae203b333785711a0f13f20eb5e8257c47074461",
+       "datavalue": {
+        "value": "283",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P1417",
+     "P5055",
+     "P842",
+     "P6366",
+     "P7346"
+    ],
+    "id": "Q883$3C6FB493-8367-431C-A663-F50C8D29F317",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f4d8b325eb8624af95de332ba9f42cec14db4fa4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7063,
+       "id": "Q7063"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q883$EC28DC7E-98C7-49EB-B129-33215B96A665",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8bd688325f6dd9e04387b63a69b39e78f3c19af5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7063,
+       "id": "Q7063"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q883$31BCED12-6033-49EB-B7BF-A09EB23B5713",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thelos",
+   "badges": []
+  }
+ }
+}

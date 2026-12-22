@@ -1,0 +1,261 @@
+{
+ "pageid": 14379,
+ "ns": 860,
+ "title": "Item:Q278",
+ "lastrevid": 290498,
+ "modified": "2026-12-22T04:24:21Z",
+ "type": "item",
+ "id": "Q278",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sexagesmus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Eudorinus and Zoe Xanthella, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "93d579ee1d76d0f08f94dbdca29237571acb52fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 279,
+       "id": "Q279"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$0B43B3EF-69D5-4124-BCDF-0853DCE32A85",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "367d3e64d4af3a53e1449c772c81610f1397baae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 283,
+       "id": "Q283"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$C44A690F-AE74-42CE-8743-FA355567DDC7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f86b24b00b0ff1738329c7ede6ed2e1622256b2f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6743,
+       "id": "Q6743"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$0740B174-FF47-4EF3-8C0B-D5D440DE9BCF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "33001355ec6462149250e2c664a1eb987fb17670",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 272,
+       "id": "Q272"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$B34A353A-752A-4E9F-90DB-710618D52A58",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a21dc8d040bc7119e533d0e07eedcb0c8ecffc6b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 273,
+       "id": "Q273"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$65EAEFAA-7CB1-45E3-8E76-6EB55A73221C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b9a6a2408b99e949f1fe2111272ed2399fbeac86",
+     "datavalue": {
+      "value": "ddf8fbb4-30ea-4943-8e11-ef5debf1d1bb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q278$3BB60CA5-CD7B-4DFE-934F-5F1F4EB6462D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "fc67885c78e6b424d6a27311808dbab7a8ac8c42",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 273,
+       "id": "Q273"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$66BC7F86-82B8-4948-98DE-B92FB8B1781F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q278$E484CCCA-D988-4F37-8256-8EF859F9352C",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "2d2d2ad1b5fb89d5fa6282ce4dbd1b21cde5f6c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2897,
+       "id": "Q2897"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q278$CD584E7F-7916-4061-B352-C4542E0DDEA4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sexagesmus",
+   "badges": []
+  }
+ }
+}

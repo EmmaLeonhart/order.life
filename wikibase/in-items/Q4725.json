@@ -1,0 +1,100 @@
+{
+ "pageid": 36514,
+ "ns": 860,
+ "title": "Item:Q4725",
+ "lastrevid": 288641,
+ "modified": "2026-12-15T19:21:09Z",
+ "type": "item",
+ "id": "Q4725",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 225: First Migration"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4725$8F579A77-B468-4F02-A639-653EFAD27BEA",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a9450570d0718a44dfbf182ff420a1ce9c0d71db",
+     "datavalue": {
+      "value": "225",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4725$415D0B09-49D2-46A2-B59C-ADC1E770767E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2850616bcccf2361b01a66a0e18507e06b71f6d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4724,
+       "id": "Q4724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4725$F272F251-F4E6-49CA-95AB-F8131B60EEE0",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "c7801057b9522e6d75d4f0d80085f36bba374d76",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4726,
+       "id": "Q4726"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4725$036EC464-CF3F-4474-8C5E-22BB5209A1D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

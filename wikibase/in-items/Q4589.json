@@ -1,0 +1,100 @@
+{
+ "pageid": 36378,
+ "ns": 860,
+ "title": "Item:Q4589",
+ "lastrevid": 288505,
+ "modified": "2026-12-15T19:11:11Z",
+ "type": "item",
+ "id": "Q4589",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 89: The Dolphin Shape"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4589$9BC7D2E3-783A-4DFC-9F02-C2DCB5A8955D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a222dce24a3c0f93ffc44ef4fd90968768c6e87a",
+     "datavalue": {
+      "value": "89",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4589$D18C47B6-B327-4D36-ADA6-123F7513C198",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "7672869ccd98ac2a30a7c9ecf06ad7fe7e98520e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4588,
+       "id": "Q4588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4589$35C07A42-581D-460C-91CA-E603306D6A52",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "1527ee6fcaf3159a1f9a086747ad38e6a8bcb2d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4590,
+       "id": "Q4590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4589$CD8F6A05-31F9-49A3-848C-15F537905E64",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

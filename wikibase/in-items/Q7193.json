@@ -1,0 +1,117 @@
+{
+ "pageid": 39055,
+ "ns": 860,
+ "title": "Item:Q7193",
+ "lastrevid": 292871,
+ "modified": "2026-12-22T15:58:31Z",
+ "type": "item",
+ "id": "Q7193",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Argentinosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7193$8258CDE7-28A7-4EA6-846C-485B63CF04CF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bd3767e9a00845f1c93b0798c8475943d9306916",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1136,
+       "id": "Q1136"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7193$D7EF3CDB-2822-45D3-88F6-1C256DBEF225",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "71c2ccf4c9c6fe0a7dc108c582135d3090064871",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1136,
+       "id": "Q1136"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7193$A8165542-0F49-4886-98E3-09D03AC0EBDC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bb48f5f11146f931efe56fe8cff7d11898b51cc3",
+     "datavalue": {
+      "value": "Q130859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5917f631d05687bc9bce48af38015ae78038c244",
+       "datavalue": {
+        "value": "Argentinosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7193$D0A4B970-E88E-4EA9-80AF-5AF83811D5C8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

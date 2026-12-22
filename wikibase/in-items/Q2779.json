@@ -1,0 +1,187 @@
+{
+ "pageid": 33727,
+ "ns": 860,
+ "title": "Item:Q2779",
+ "lastrevid": 270595,
+ "modified": "2026-12-14T03:37:50Z",
+ "type": "item",
+ "id": "Q2779",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Baby Boomers"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "generation born 1946–1964"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Boomers"
+   }
+  ]
+ },
+ "claims": {
+  "P580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P580",
+     "hash": "c7268899122cabc4116553033ac749704613e144",
+     "datavalue": {
+      "value": {
+       "time": "+1946-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2779$7E98A349-7B86-41FD-95A4-75CD35AC36E1",
+    "rank": "normal"
+   }
+  ],
+  "P582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P582",
+     "hash": "fcc40bb59e9d66282138db060ab0d3bb7fb3f435",
+     "datavalue": {
+      "value": {
+       "time": "+1964-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2779$5CC781BE-464E-4475-B9ED-1454EA20B2D3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "21fa6718cc9a42a6c4c58c1dbc9dc163772694ae",
+     "datavalue": {
+      "value": "Q797819",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2779$7EEA1ED7-5A88-4BCB-B236-DF879596C8EE",
+    "rank": "normal"
+   }
+  ],
+  "P82": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P82",
+     "hash": "25c16c40ab7fe991a904cf80bfd4b2c7c5bc8706",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2777,
+       "id": "Q2777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2779$2B6FA3CF-2D13-4AB2-9F6E-7B89F5A41609",
+    "rank": "normal"
+   }
+  ],
+  "P79": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P79",
+     "hash": "85d138c584a3bb3c4857349bc68968550abedecf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2781,
+       "id": "Q2781"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2779$595AC0B8-46C0-4D56-916A-FE06D1E05091",
+    "rank": "normal"
+   }
+  ],
+  "P83": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P83",
+     "hash": "7095dda496751cf78c05e4a4d61407fe7cb56e84",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2778,
+       "id": "Q2778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2779$C992D468-51D8-4F6C-A203-446AEFC6C17A",
+    "rank": "normal"
+   }
+  ],
+  "P80": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P80",
+     "hash": "b2ee019104a2ba3722c467b1144c868ebba23d68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2780,
+       "id": "Q2780"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2779$C3BD099D-934D-4B36-A24E-5663BBEEF0CA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Baby Boomers",
+   "badges": []
+  }
+ }
+}

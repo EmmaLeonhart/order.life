@@ -1,0 +1,172 @@
+{
+ "pageid": 29775,
+ "ns": 860,
+ "title": "Item:Q1044",
+ "lastrevid": 293711,
+ "modified": "2026-12-22T17:22:26Z",
+ "type": "item",
+ "id": "Q1044",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Siphonogloss"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Pulmon's son, in the Gaiad (chapter 62)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1d1cc5c9f4c7c3756fadeb9d9fe4b8765ed887bf",
+     "datavalue": {
+      "value": "d3861db5-e959-4d41-8438-81fc78f850ab",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1044$B1D0D723-576A-42DF-B57E-4590B11A1400",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "38aca549ad2335cce2f6e155d7f7aec37dfdb944",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 815,
+       "id": "Q815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1044$E050DA00-1C2C-49DC-ABEC-1226FE8B1B45",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1044$9CEC7641-1B6C-4B08-B493-95B075920415",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0efa24d7ecc4be173e179daad458f8fcd0c281d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7023,
+       "id": "Q7023"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1044$0332D0FB-D8C1-447F-A41B-64EF640A6FD8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Siphonogloss",
+   "badges": []
+  }
+ }
+}

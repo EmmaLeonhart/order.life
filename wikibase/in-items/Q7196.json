@@ -1,0 +1,117 @@
+{
+ "pageid": 39058,
+ "ns": 860,
+ "title": "Item:Q7196",
+ "lastrevid": 292874,
+ "modified": "2026-12-22T15:58:48Z",
+ "type": "item",
+ "id": "Q7196",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ceratosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7196$805DFD1D-D46B-4C4A-A726-96B9F4B3FBB8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ea298eb06317b3fe2b1fd84d3c57d27b65a4b646",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1139,
+       "id": "Q1139"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7196$C34C120D-7C9E-4D29-A8E4-10A52B03D584",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6a9d12bf92d2954a876df6d72f3e470279dcf7de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1139,
+       "id": "Q1139"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7196$71DB53E6-0519-49FF-83A8-EF7F20CCBC6C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "47c6a45b144718ccf1e4bea24107e79c5125b0ee",
+     "datavalue": {
+      "value": "Q130902",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "614b92049f6006353a8a8f4840bd3ee0051a25ae",
+       "datavalue": {
+        "value": "Ceratosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7196$DB2A1D6C-22AB-4EE2-89CD-508C6D355990",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

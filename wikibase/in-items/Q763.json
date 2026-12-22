@@ -1,0 +1,440 @@
+{
+ "pageid": 29494,
+ "ns": 860,
+ "title": "Item:Q763",
+ "lastrevid": 293591,
+ "modified": "2026-12-22T17:10:30Z",
+ "type": "item",
+ "id": "Q763",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tomopteris"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c28924e23622d9c697263839690c815721ab8f9f",
+     "datavalue": {
+      "value": "36628776-0cba-470b-9e4c-f35ffc4b09b9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q763$256C6BB4-247B-4D60-8966-3AA904E35B53",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q763$896924FC-CAED-4005-860B-8F01BD79EFC9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a7be7ab4230f1a1500d24c04d4c30ce09f95c7e5",
+     "datavalue": {
+      "value": "Q3280378",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3bb1297d0bb82a97e79c72555f30f5735f1d9c66",
+       "datavalue": {
+        "value": "Tomopteris",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "d0b4c207b766f77f4d829aab9da118236ea5e7a3",
+       "datavalue": {
+        "value": "/m/06qn7x",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "035a7e76a34f8c507a9908f79e12f25c6f3ecf8b",
+       "datavalue": {
+        "value": "58004",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "9b5267e98114cce8f254137c3ee132675eae5fa7",
+       "datavalue": {
+        "value": "1007331",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "143ac028cc477450daaf43ad17afdebd1e75fb51",
+       "datavalue": {
+        "value": "129715",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "4291745ebcdc511c8753467e5886fd7d630aeaa4",
+       "datavalue": {
+        "value": "2312692",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "89b5d21db2118fd863a02e267289868cfa0e5e04",
+       "datavalue": {
+        "value": "a0441680-cf82-4ceb-a017-e3c534332c0a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "a042ef772867b899a16bde8adcef6aeeb6909fd5",
+       "datavalue": {
+        "value": "65460",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "fbe5e02ae566598e8162c2bd11b818d12bcf7839",
+       "datavalue": {
+        "value": "397573",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "67dc6063ec99d599ba35acaeb78c1710fef08909",
+       "datavalue": {
+        "value": "194976",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "7355924d2e5d0a27abbf3044ad4bc03ff9fa0232",
+       "datavalue": {
+        "value": "NBNSYS0000178405",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "95fd48103554cc19f13f8d5435dbe181d1a89931",
+       "datavalue": {
+        "value": "1369675",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "b3bd9d4af6e634b53065ca7d92d56953f34e71c1",
+       "datavalue": {
+        "value": "2777567022",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "7e5573c32e1f6e3977d5f13baee70ad2cc131112",
+       "datavalue": {
+        "value": "178448",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "f3faaa03618c6315054e7b189c7dda0de96401e4",
+       "datavalue": {
+        "value": "152390",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "50158bc336b0fe72671e842ee36a38779f9dda82",
+       "datavalue": {
+        "value": "Tomopteris",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "cd4202af21a33486e7ea7699e8ed5de7abd54480",
+       "datavalue": {
+        "value": "84VB8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "0426a3fc8374e6af30780903dcb82d49f32e70bd",
+       "datavalue": {
+        "value": "987007548716005171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "e78d75f45a2ac79d0e1e60e74fc87dc15efbd271",
+       "datavalue": {
+        "value": "C1946127",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d59322613102a7293900cfa27bc27b9c6744b4bc",
+       "datavalue": {
+        "value": "798209",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "1e04d32a0628a69fa99b53d0aa32a442e7dd744b",
+       "datavalue": {
+        "value": "concept/236d2455-acc3-4768-85fb-4a380849c667",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P1939",
+     "P850",
+     "P846",
+     "P2752",
+     "P815",
+     "P685",
+     "P3151",
+     "P3240",
+     "P5055",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P10585",
+     "P8189",
+     "P2892",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q763$C62833AF-53FA-481B-B217-27F3B230743F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a91beec4d85362526381a24c255601e9ffe319d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6991,
+       "id": "Q6991"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q763$FE966E20-443B-4D6D-9B2B-EBFA59C8A275",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "69297b436b495df05acf032843539cb2a9ea4264",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6991,
+       "id": "Q6991"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q763$C322075C-B161-401D-A615-A3A9E7B7B620",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tomopteris",
+   "badges": []
+  }
+ }
+}

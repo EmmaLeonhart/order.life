@@ -1,0 +1,100 @@
+{
+ "pageid": 36592,
+ "ns": 860,
+ "title": "Item:Q4803",
+ "lastrevid": 288719,
+ "modified": "2026-12-15T19:26:58Z",
+ "type": "item",
+ "id": "Q4803",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 303: The Short Plant Returns"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4803$D77A585E-AF76-4B85-8A56-310748ABC3A5",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f017d76249f46b3f13b16a9790554ef6b27798c6",
+     "datavalue": {
+      "value": "303",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4803$054A9097-1415-46A5-931E-051CD83400B6",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3695351191dc672857f85a05bdbada72ba6b32c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4802,
+       "id": "Q4802"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4803$E21C695B-5F37-4924-A4B6-09DC47E6F7FE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "413873082021ba3783ade51387f769fa97a28859",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4804,
+       "id": "Q4804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4803$50E2A86E-E0E6-4D22-8C93-4BD3B4CB31E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,933 @@
+{
+ "pageid": 29628,
+ "ns": 860,
+ "title": "Item:Q897",
+ "lastrevid": 293916,
+ "modified": "2026-12-22T17:43:05Z",
+ "type": "item",
+ "id": "Q897",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tracheus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cookson's grandson, father of the vascular plants, in the Gaiad (chapter 53)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8421ce98197bb4d1c10559a0cbab86c2a3d3f8eb",
+     "datavalue": {
+      "value": "8e0eece9-f320-4504-a972-aa546a8c5533",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q897$80BBCA89-DA44-4D46-B3AC-B7EC4632D42D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f4757ca93cf6f00d57141ec19d8b880a082fb71d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 935,
+       "id": "Q935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q897$1689F101-8FBF-4C3A-99E3-7696EF4294BC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q897$1F6657B6-63B4-44B5-BAE6-9B3728EAD809",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1e93feba5d7c4f52a044e4a3022881a010716744",
+     "datavalue": {
+      "value": "Q27133",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "69105df7df733dbf57a8a4a349777b50eafa5b52",
+       "datavalue": {
+        "value": "tracheophyte",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "90b529cfc5e65e310884bf454980c16350c159ac",
+       "datavalue": {
+        "value": "4019654-9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "7b7c1f5e953e475810f96816c9a67c9d41f1b680",
+       "datavalue": {
+        "value": "21441",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "5d974a704a333d27342ffba9bb4e4cc070ce9c32",
+       "datavalue": {
+        "value": "00564013",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "84808ff9df81814165555d33ba193f810d144112",
+       "datavalue": {
+        "value": "846496",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "f6690500cc6340ce97457233a60baaa85cf88fdf",
+       "datavalue": {
+        "value": "58023",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "8cc832b38e1410747c9e002c50b65854d7273f2f",
+       "datavalue": {
+        "value": "/m/0hn6w",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "df5f0fc0ec438cec756eef9cf365a05aabe48513",
+       "datavalue": {
+        "value": "596326",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "f57f140ad35d580f39371e4760e76cb28d4474e9",
+       "datavalue": {
+        "value": "4077",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "39f35bd27413b61b67afc0de6fe7f22c13fea7a9",
+       "datavalue": {
+        "value": "6000506",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "53ee4c2a2451f0cd3355322352c7284d6eafb9a1",
+       "datavalue": {
+        "value": "211194",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "d81af9dad6abcfc96a8e945325e31c1e25a6c8cc",
+       "datavalue": {
+        "value": "vascular-plants",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "6713022014af6af929e58afd7eb7393825bd151b",
+       "datavalue": {
+        "value": "plant/tracheophyte",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "66164cd4f25866ee0dd9a6ebb91f4cf832a77f46",
+       "datavalue": {
+        "value": "7707728",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "25f1b7a822b0f03d05ccaca227a7383a3e3f073c",
+       "datavalue": {
+        "value": "196405",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5945": [
+      {
+       "snaktype": "value",
+       "property": "P5945",
+       "hash": "45beec5142df5afd94ec5c7e5bd6e0f09a94630c",
+       "datavalue": {
+        "value": "6abc498a-70de-11e6-a989-005056b0018f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7090": [
+      {
+       "snaktype": "value",
+       "property": "P7090",
+       "hash": "7febd57eeb782a20a92282fd99e558d602757e24",
+       "datavalue": {
+        "value": "9344",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "e9a7ca88fd66ba9f4cbe4c86ee7a112a85bf0dbc",
+       "datavalue": {
+        "value": "0172176",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6771": [
+      {
+       "snaktype": "value",
+       "property": "P6771",
+       "hash": "9ca0139e3c67c121a6250ff883c52859adcc95bb",
+       "datavalue": {
+        "value": "293334",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "459eea1dcbcd15d03a7a9912cbde7368fe452f5a",
+       "datavalue": {
+        "value": "2777707638",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "55bfe9042e3c6a5f9f7b4e7e51c6865aaad27539",
+       "datavalue": {
+        "value": "15807",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "2cea564162ccde138fa8e3957716f801167ff87f",
+       "datavalue": {
+        "value": "TracheophytaDivision",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "bea0fd96392232fac5479d5d9dff6c5928e88c26",
+       "datavalue": {
+        "value": "d73edb3c-e6ad-4f73-b857-b17c96d49d1d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "7a823ddfcd890ab803ca5982948bb57907fcfdee",
+       "datavalue": {
+        "value": "D064028",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9741": [
+      {
+       "snaktype": "value",
+       "property": "P9741",
+       "hash": "87e89590e7019be59d8f566de8fa48807d246348",
+       "datavalue": {
+        "value": "1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "bdd2c4715c8b426485321043a12f64c558a13ba3",
+       "datavalue": {
+        "value": "205896",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "3338a1b65c48ea71db8de506e3b1bac66530b07b",
+       "datavalue": {
+        "value": "C2777707638",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6293": [
+      {
+       "snaktype": "value",
+       "property": "P6293",
+       "hash": "04bc2bbd45934b66a41f771105949cb82a86e712",
+       "datavalue": {
+        "value": "Y98329",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8309": [
+      {
+       "snaktype": "value",
+       "property": "P8309",
+       "hash": "fd8898ffbf421bf31ecea080391558b1e13b7146",
+       "datavalue": {
+        "value": "18-215942",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "476b102abc869142958f5f9dbff2fe4708f83e9a",
+       "datavalue": {
+        "value": "karplanter",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "6fb2e4004e134ee78ab3f35c1839e3590f132502",
+       "datavalue": {
+        "value": "236079",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "4c4d35d496d44b8c5b1982590da12c0c35c7e61f",
+       "datavalue": {
+        "value": "ph114278",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "6a48619a10969880a1d7433f0379452762712910",
+       "datavalue": {
+        "value": "TP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "19f5589d448d04a3df58a72b87a70468d0eb28d7",
+       "datavalue": {
+        "value": "B01.875.800.575.912",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11095": [
+      {
+       "snaktype": "value",
+       "property": "P11095",
+       "hash": "fbc920a72634d45931a8a00abd3f078f0c4d1a89",
+       "datavalue": {
+        "value": "1265",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9423": [
+      {
+       "snaktype": "value",
+       "property": "P9423",
+       "hash": "e9a61ef0c2b29b9f5c21c17442c9750ff8427f68",
+       "datavalue": {
+        "value": "2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "9bdf64855b971fd37a7815e0681da7ebe496acc5",
+       "datavalue": {
+        "value": "118987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "4bc93153d1780a5c9c1e0c0a087763efecba40a5",
+       "datavalue": {
+        "value": "118907",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "e2ccb8d0bccd9efb55e3cafa120e5eea18208d59",
+       "datavalue": {
+        "value": "163382",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "aef6d5c519dd8635dbf0b84f69a75d50f32e820e",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/tracheophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "bd15e9e55782f6bbafaf448c7a45ffe81fe8b971",
+       "datavalue": {
+        "value": "C0682475",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "d5e344e72f3a2703679c705204349ade1f553660",
+       "datavalue": {
+        "value": "9e388b79-e5f9-4ebf-9fa3-4b65c14dd182",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12380": [
+      {
+       "snaktype": "value",
+       "property": "P12380",
+       "hash": "211d2bd76649d82f11f5d44bd6dfba753ea7301e",
+       "datavalue": {
+        "value": "af8a89a9-5d35-41cc-acb1-d4b696148a10",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12405": [
+      {
+       "snaktype": "value",
+       "property": "P12405",
+       "hash": "488e2d743c00dfa20b2993b44d8a0849515b2535",
+       "datavalue": {
+        "value": "7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "21697dcb61e0c45af0ef42656e1339a15defaaae",
+       "datavalue": {
+        "value": "cormofits",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "4c0ac4695001d761a0940fb60aaf520c1ce50c37",
+       "datavalue": {
+        "value": "10210",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "d8696d66e308ed506db22055cbdbdb0941d9d1a9",
+       "datavalue": {
+        "value": "5673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "36f1af54e10daafe8eb6a6f71103a5988141d900",
+       "datavalue": {
+        "value": "5677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1368": [
+      {
+       "snaktype": "value",
+       "property": "P1368",
+       "hash": "af5a5a0c9f5a7541347cd9d9c7c96e540d7b68a3",
+       "datavalue": {
+        "value": "000348342",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "9b301553668bfa8ba5cb8a19cc3c5cf2ab10c85d",
+       "datavalue": {
+        "value": "concept/b26d98c5-12e7-44c5-9964-f6295817c64c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "eaca32b392fe75fdf5b76a7eb9d4c4bbf9863765",
+       "datavalue": {
+        "value": "580",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "82035f6b4267605e0e2c6256f2c8dd51766482cc",
+       "datavalue": {
+        "value": "관다발식물",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "f8b88125afad22c71046e05803d4afb7ce203468",
+       "datavalue": {
+        "value": "g2ph8eb3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "6eeeac07552789c94945d962bfa3a85bca93ab16",
+       "datavalue": {
+        "value": "h0005422-cevnate-rostliny",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "443b41daad995c7e506c3015ef9c69489332e253",
+       "datavalue": {
+        "value": "YAw64",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "394d6a2635e8b04a98920392048ead7947efe71a",
+       "datavalue": {
+        "value": "3ScA6G",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P227",
+     "P508",
+     "P349",
+     "P815",
+     "P685",
+     "P646",
+     "P850",
+     "P830",
+     "P1939",
+     "P3151",
+     "P3827",
+     "P1417",
+     "P846",
+     "P842",
+     "P5945",
+     "P7090",
+     "P1296",
+     "P6771",
+     "P6366",
+     "P2347",
+     "P8408",
+     "P2752",
+     "P486",
+     "P9741",
+     "P8707",
+     "P10283",
+     "P6293",
+     "P8309",
+     "P8313",
+     "P9545",
+     "P691",
+     "P10585",
+     "P672",
+     "P11095",
+     "P9423",
+     "P10565",
+     "P838",
+     "P10376",
+     "P2892",
+     "P12292",
+     "P12380",
+     "P12405",
+     "P12385",
+     "P9157",
+     "P12596",
+     "P1368",
+     "P13591",
+     "P1036",
+     "P8885",
+     "P13204",
+     "P9322",
+     "P14541"
+    ],
+    "id": "Q897$77198FD9-DEA9-4244-9F0E-2AA6A7910409",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "19f117261b3665f774ef3cea1ce6f798a190db75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7069,
+       "id": "Q7069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q897$08C8389F-8430-4689-93EB-863C0F7DECC8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "98a139bf3783082b63ed927bea2c2778a15031df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7069,
+       "id": "Q7069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q897$63B51965-2D62-43A0-8BF4-C6403C7C76D3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tracheus",
+   "badges": []
+  }
+ }
+}

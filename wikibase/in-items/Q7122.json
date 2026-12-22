@@ -1,0 +1,138 @@
+{
+ "pageid": 38984,
+ "ns": 860,
+ "title": "Item:Q7122",
+ "lastrevid": 292800,
+ "modified": "2026-12-22T15:51:16Z",
+ "type": "item",
+ "id": "Q7122",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hygra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7122$06FB83EC-1A62-4331-AF9E-1106B3FFBDB2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f7730022bcc176e767b9d1fc97a077ef4eb02b1f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1054,
+       "id": "Q1054"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7122$02F119CE-2D47-4CA9-BCF2-850E9396E382",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ba60629a49c1f0867c831522b18d1c2958ab3b3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1054,
+       "id": "Q1054"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7122$99865876-ED2A-46FB-8D7E-7ABFDEEE9CF4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9dd488286f8d3fd6d63ac50349d954e5120a182a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1053,
+       "id": "Q1053"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7122$DF31506F-6440-4366-8D1E-A0FA0E12E2FF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "43c4e51082b0f9b431ab51b6ff4b0509729f5168",
+     "datavalue": {
+      "value": "Q872645",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "251d29bc5ffa56837f96194f5cb95dc6ebca29c6",
+       "datavalue": {
+        "value": "Hygrophila",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7122$26D103DE-ABF2-4F13-B276-8BA223356F1C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

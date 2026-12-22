@@ -1,0 +1,529 @@
+{
+ "pageid": 31083,
+ "ns": 860,
+ "title": "Item:Q2352",
+ "lastrevid": 282280,
+ "modified": "2026-12-15T14:08:44Z",
+ "type": "item",
+ "id": "Q2352",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William C. Hunt"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "William C. Hunter"
+  },
+  "bn": {
+   "language": "bn",
+   "value": "উইলিয়াম সি হান্টার"
+  },
+  "es": {
+   "language": "es",
+   "value": "William C. Hunter"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "William C. Hunter"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "William C. Hunter"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "William C. Hunter"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "William C. Hunter"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "威廉·亨特"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who raced Hollerith, in the Gaiad (chapter 307)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5d1e84e1eb3d4ffd2ed15f1cc6d765e87bb34b68",
+     "datavalue": {
+      "value": "ca96aded-6a26-4075-b944-34ba90ecbb07",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$AC3F491F-90C3-4AA1-BC2A-9C1AEBF9A251",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2352$A3ADAF5D-967F-4531-BDFD-F4FDA09CAE3F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7be095ba812825f6e599f43cdd10f8d712d9ebc4",
+     "datavalue": {
+      "value": "Q22998191",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "067c510c486a90e861a7bc0ccadb4b79bcc0cbc3",
+       "datavalue": {
+        "value": "William C. Hunt",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2352$DFC3A522-5F6B-4457-A9A5-2021C6BBB252",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cc624ca54e748007bb0ad613a2717fe81ea21e3d",
+     "datavalue": {
+      "value": {
+       "time": "+1812-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2352$9A4EECE1-EB84-4FC5-B736-BFF5632697B3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "06828cd6e8e0f7a19bc1a74b0bc4924b891acef3",
+     "datavalue": {
+      "value": {
+       "time": "+1891-06-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2352$BC016D01-E865-43A6-BC9A-64FBAAEE881F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c38fb44568a9849227f8401fbf117b789fbb7e58",
+     "datavalue": {
+      "value": {
+       "time": "+1891-06-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2352$2D6E4FBD-B9BB-4F72-99A4-30CAE5E843C3",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "ed74efb4198a9fef9652d036dadf3de471260269",
+     "datavalue": {
+      "value": "nr95031226",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$5F0DA6D1-7E7F-4A50-B524-C28FC4CC1DAA",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "342cde868dbf1ea97c3da465121514c85413d778",
+     "datavalue": {
+      "value": "1058622684",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$7EB1CB46-DC6A-4E8D-8622-1546DB0511E5",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "d98b2f73d0d9cc55d28d688ae63e8abb2f66c484",
+     "datavalue": {
+      "value": "08590063X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$C1C2CF0C-38C3-4B35-8955-97CCFBC8461C",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "bcdfc552952c8f193b23a34dc95e820a53557d24",
+     "datavalue": {
+      "value": "9836540",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$2008BC59-1DFE-439C-AF3D-70257192874D",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "93e6fc1474c731a15fda4e2e4ceba3bfa64c34d6",
+     "datavalue": {
+      "value": "1523539",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$3A66DC0B-39E6-430C-BB1B-1B56A6656240",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "cf4a96ac838b90b4639af22e7851a79ccbab09c9",
+     "datavalue": {
+      "value": "OL113014A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$55FB102D-8CCC-4560-B689-002585D60DB6",
+    "rank": "normal"
+   }
+  ],
+  "P3762": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3762",
+     "hash": "bcba5eb1ab4563fcc71a021e7836e11347b82f00",
+     "datavalue": {
+      "value": "23085",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$FFA3AA6D-F8BF-43AE-B700-D51F572876DF",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "627d4dec1fbbc20ff781237d5a3c9733d0afb0f2",
+     "datavalue": {
+      "value": "10473004d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$2AF6C36E-E1C1-4B5E-9DE3-1A10CCFDB98F",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "178f055aea342861d6dfa3d1480737edc84551fb",
+     "datavalue": {
+      "value": "0000000083556979",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$94C326F7-955D-4E65-9828-47AB0E4FB3F9",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "85fc9ef8693ae85c423380dbfced103df1b41c0c",
+     "datavalue": {
+      "value": "304981532",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$2A3C2DB4-E3A7-44CB-92D0-3FCBC68C997C",
+    "rank": "normal"
+   }
+  ],
+  "P1938": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1938",
+     "hash": "a6ebf5e3c99dcd5b44bfa2e81aa42847775c5a9b",
+     "datavalue": {
+      "value": "41816",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$0095F0AF-AA44-4C22-92EB-DDC2A39CA682",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "af3749b80db02e4197e59c15b009ab7d0f537a41",
+     "datavalue": {
+      "value": "/g/11clyt5by9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$1E861BA6-0FC9-4178-8EE3-B107F9374A0E",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "944b4aed1a48a757be45d259c1bd643bdf93a62e",
+     "datavalue": {
+      "value": "cnp01307661",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$C815A8EB-EAB5-4CA2-A222-1F6206A7CCB4",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "ed97eae2606de1caecaad20ee4509798591ee3f1",
+     "datavalue": {
+      "value": "987007290255805171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$824E4EEA-5FAD-4A6D-9B46-EFC3A46E148E",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "af1d22908b5cd28ed5b617cf12ef019faa73c505",
+     "datavalue": {
+      "value": "E39PBJxxfQWrGMWCpkwp9TvvHC",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$71DB825F-ABC2-4C17-AA7E-6EDF93BF5DCF",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "a40e91b79d3d21276967c446b6026502ceaa374d",
+     "datavalue": {
+      "value": "person/25645ca6-d8a6-4b20-8299-4a8b8dcfbb4d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$A34D430C-2D37-47C5-AE92-CA70FC02BF4B",
+    "rank": "normal"
+   }
+  ],
+  "P396": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P396",
+     "hash": "74b83427f6a99cbd724bddd365d8a0b79d5f803d",
+     "datavalue": {
+      "value": "RMSV090026",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2352$0E21ACBC-F310-47D1-8264-7F7FA590B048",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "William C. Hunt",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "pageid": 30769,
+ "ns": 860,
+ "title": "Item:Q2038",
+ "lastrevid": 281978,
+ "modified": "2026-12-15T13:45:42Z",
+ "type": "item",
+ "id": "Q2038",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tomas Katari"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Tomás Katari"
+  },
+  "de": {
+   "language": "de",
+   "value": "Tomás Katari"
+  },
+  "es": {
+   "language": "es",
+   "value": "Tomás Katari"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Tomás Katari"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Tomás Katari"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "토마스 카타리"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Tomás Katari"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Tomás Katari"
+  },
+  "qu": {
+   "language": "qu",
+   "value": "Tomás Katari"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Томас Катари"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Томас Катарі"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose death named Tupac Katari, in the Gaiad (chapter 248)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5220e99f354c88e3eb2d7056a268453953687070",
+     "datavalue": {
+      "value": "2577241f-0867-4c1b-9357-2da647769684",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$65BB34B4-9B9D-410E-8140-0B93818054A9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2038$B27D7C40-D92E-4DE6-A2AB-55DA7511C012",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1683bfbeca0992e86ccd7aed9f5d00b5bdb80013",
+     "datavalue": {
+      "value": "Q2885655",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a0789ae514bbeaa270a41f5bd7f168ec2f92455",
+       "datavalue": {
+        "value": "Tomas Katari",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2038$DBD63EA9-9593-45BA-99EA-920D02A259E3",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "f981d9030680ecc1cad3c4be826dd1b44a0997b0",
+     "datavalue": {
+      "value": "/m/076xgpr",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$F66994BF-44C8-4A10-91E1-2DADCF62469E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "71e90d6b50bd4134b62e9bfeb082957e888bc7c7",
+     "datavalue": {
+      "value": {
+       "time": "+1781-01-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2038$FDAC50EA-CD59-43B2-9CA1-CBEE3407CCE5",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "37d042e2cfd81b83b5e93580ddcf8114f9404374",
+     "datavalue": {
+      "value": "208783241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$2AE3078A-9823-47A8-8773-6ACB8C8E4CC5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "19ac996afc15e3fe5dfd4baf1111b462ff7b2850",
+     "datavalue": {
+      "value": {
+       "time": "+1741-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2038$71AB5588-33F7-4912-B589-94061C36DF7A",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "557b7c8e0bbce29ab3ab5806afd1fa3b5820ca4f",
+     "datavalue": {
+      "value": "n95039480",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$11729D64-B9FC-485E-A779-F365450E283C",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "d36ebd13e899042d24e3c14779af980747d27cc2",
+     "datavalue": {
+      "value": "035464372",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$1AA54F36-A210-4F4A-AC1B-284F3FBFEA13",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "96ca862920503bac340633b92349dea80060bd2f",
+     "datavalue": {
+      "value": "0000000034960844",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$8A405178-E29A-44C2-92F3-947EDB36640F",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "b3b3b04416f9c1ec5e52456a5f0498a4459bf4f5",
+     "datavalue": {
+      "value": "268089",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$B402ECD7-3C7A-405F-B270-010CCFF3116A",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "47f81eb1f565abc871214bd2e37f28836ec73d51",
+     "datavalue": {
+      "value": "13191216s",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$97BC46E6-2A8A-4D5E-8273-87B2A798623A",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "e4505b9a1479776ff06e488bce0e66fec1e35308",
+     "datavalue": {
+      "value": "E39PCjqqWh9VtXvg7BHMW4dd43",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2038$E53FB4EB-2F24-4957-AD1D-F111EB3B2549",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tomas Katari",
+   "badges": []
+  }
+ }
+}

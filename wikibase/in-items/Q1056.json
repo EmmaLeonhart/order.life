@@ -1,0 +1,172 @@
+{
+ "pageid": 29787,
+ "ns": 860,
+ "title": "Item:Q1056",
+ "lastrevid": 294139,
+ "modified": "2026-12-22T18:05:45Z",
+ "type": "item",
+ "id": "Q1056",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pulmon (son of Euple)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Euple's son, a descendant of the first Pulmon (line 104 retagged 1052 -> 90932), in the Gaiad (chapter 62)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "412b572b5c599211b483f66baf9bfd8fcbb003ca",
+     "datavalue": {
+      "value": "ad1d97a9-ea5e-58a5-85d4-0a279cd3687a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1056$CBA92510-48BA-47DC-B0FE-94BF69ECFA2B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "aeac8bb89eee32b40a5d8553977133d05ee87b72",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1055,
+       "id": "Q1055"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1056$1682D3BB-2BFB-4A02-BD0D-8968FA2E9FFF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1056$1375716F-85F7-4AAA-88D8-441A3E37DB3F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f9377e459e0a0ec89e43861cac4a794304b30162",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7123,
+       "id": "Q7123"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1056$C76B8CC3-F10B-4867-B4B4-D72B5AEB6E3B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Pulmon (son of Euple)",
+   "badges": []
+  }
+ }
+}

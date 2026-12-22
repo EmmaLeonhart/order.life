@@ -1,0 +1,100 @@
+{
+ "pageid": 36351,
+ "ns": 860,
+ "title": "Item:Q4562",
+ "lastrevid": 288478,
+ "modified": "2026-12-15T19:09:10Z",
+ "type": "item",
+ "id": "Q4562",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 62: The {{c|90837|Final}} {{c|90838|Breath}}"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4562$E4EE6C30-9036-47C7-8275-8BDD7C5196E3",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "131c5f9b2eb748abde53b90753e442e3a6ab95e5",
+     "datavalue": {
+      "value": "62",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4562$5628E56D-B304-48F5-9253-035F14CA8BEA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "30e629d8ba98e5a35a040712978fe1fa6a5168dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4561,
+       "id": "Q4561"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4562$2FC551C4-DC7A-41DF-B147-5E30CDBA972B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "2636aa1ec6abe7f9b8648fa996de3847dba5ca92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4563,
+       "id": "Q4563"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4562$55BB21B9-E873-49E0-A413-0B3E1299CE87",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

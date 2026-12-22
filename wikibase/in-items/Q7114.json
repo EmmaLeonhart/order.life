@@ -1,0 +1,138 @@
+{
+ "pageid": 38976,
+ "ns": 860,
+ "title": "Item:Q7114",
+ "lastrevid": 292792,
+ "modified": "2026-12-22T15:50:27Z",
+ "type": "item",
+ "id": "Q7114",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Megalictha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7114$15FB923A-2F70-4A65-8F5F-A9B08AA04529",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f68d7aa2bc58a598500f8475843af9d38c447064",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1026,
+       "id": "Q1026"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7114$932BD4A7-1FC5-4C2B-BAC0-86D3EF12201C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "87f4bb6c7867bd7ea7e95753661b3067723cbda2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1026,
+       "id": "Q1026"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7114$648F0470-B9B7-4A73-9690-E03603B6800F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "382d6cd5d209065749c900ef64950cde824d6d49",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1025,
+       "id": "Q1025"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7114$E69C5718-1816-46A0-9538-D0B76F41E329",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9dd781ec84448de38749408998419e822f9d5a93",
+     "datavalue": {
+      "value": "Q29578875",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "712af74a9a31c337cf4d39d7d334dd6c215df7c0",
+       "datavalue": {
+        "value": "Megalichthys",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7114$A8068196-2775-4644-B794-CF4EB584BE36",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

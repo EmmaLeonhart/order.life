@@ -1,0 +1,179 @@
+{
+ "pageid": 29371,
+ "ns": 860,
+ "title": "Item:Q640",
+ "lastrevid": 291221,
+ "modified": "2026-12-22T06:51:49Z",
+ "type": "item",
+ "id": "Q640",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ligeia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 14)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d23a26cc01313164a457bc6103b00567d446e137",
+     "datavalue": {
+      "value": "c0a6418e-abc5-4d83-a134-1de38cc40a74",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q640$40295493-9B9D-40D8-ABF6-D124EA962014",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f671dddf9741f9f07a0968e0bea9c5754daa5715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q640$FBD29C3B-52A7-4F8B-B13D-5E549ABCD216",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "922423b8bac3bbd5526afeb5f9b921f202fdeaee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2847,
+       "id": "Q2847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q640$3C1638DC-CD1D-4F50-9DDF-4B1F4155CAD9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d087b6a297c1c064a5feed8a5c023b1aee989abf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 637,
+       "id": "Q637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q640$61FAB068-601D-4E0D-B049-710E911EA26B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q640$7CDB6990-9615-4154-A4A8-8578C9ABF6DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ligeia",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36468,
+ "ns": 860,
+ "title": "Item:Q4679",
+ "lastrevid": 288595,
+ "modified": "2026-12-15T19:17:47Z",
+ "type": "item",
+ "id": "Q4679",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 179: Rome"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4679$05791466-712C-43AE-937D-22C8AA9A244E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "580f4d2599b44edacccc2213f3d180f8313857ae",
+     "datavalue": {
+      "value": "179",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4679$3B238F13-90E9-4E03-9CA9-BB484637DE4A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "27435e36b541efae80e7cc0436a3de752a30db9a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4678,
+       "id": "Q4678"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4679$321FBDF5-77B9-4E27-AE7C-FF56CA27892B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "3939b75db6c95205c29c36a1da3fb7fc59c77f51",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4680,
+       "id": "Q4680"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4679$715E60A1-357E-4E44-90BF-E604668D47C7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

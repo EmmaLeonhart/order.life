@@ -1,0 +1,345 @@
+{
+ "pageid": 30439,
+ "ns": 860,
+ "title": "Item:Q1708",
+ "lastrevid": 291730,
+ "modified": "2026-12-22T08:29:05Z",
+ "type": "item",
+ "id": "Q1708",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joktan"
+  },
+  "am": {
+   "language": "am",
+   "value": "ዮቅጣን"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "يقطان"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "يقطان"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Joctan"
+  },
+  "da": {
+   "language": "da",
+   "value": "Joktan"
+  },
+  "de": {
+   "language": "de",
+   "value": "Joktan"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "یقطان"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Yoktan"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Ioctán"
+  },
+  "he": {
+   "language": "he",
+   "value": "יקטן"
+  },
+  "id": {
+   "language": "id",
+   "value": "Yoktan"
+  },
+  "it": {
+   "language": "it",
+   "value": "Ioctan"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "욕단"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Joktan"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Joktan"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Joktan"
+  },
+  "pnb": {
+   "language": "pnb",
+   "value": "یقطان بن ہود"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Joctan"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Ioctan"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Иоктан"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Yoktan"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "یقطان بن ہود"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Ioktan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Eber's son, of the south, in the Gaiad (chapter 191)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b561b0a6a5c9fcb83cd2fe8e7b620fb345ba15ec",
+     "datavalue": {
+      "value": "93a094a4-3980-4ed7-be20-11ddcf595c16",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1708$4219EE49-4EBD-4262-832E-99B165C860C0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cd7e90a05e2feb4b667554b58cefd29ff65cbc35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1707,
+       "id": "Q1707"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1708$4FF9EB47-909F-4E13-A262-E3275667E316",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1708$7448856F-923A-4825-A440-1E9675BF6B21",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fd5a10535206d08f8a0b24cd9f4eacb7b1b40a43",
+     "datavalue": {
+      "value": "Q1553059",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "24137d92bc923ca205850bb445a91dba1a49739c",
+       "datavalue": {
+        "value": "Joktan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1708$04B6AC79-D77D-41FE-9180-1E72CD107CCD",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "824c8aa1b972f850a442ef1a2abf46732ad1283a",
+     "datavalue": {
+      "value": "/m/03dyqc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1708$CC2A3F27-1AC7-4A83-8A4B-F6790EC081AA",
+    "rank": "normal"
+   }
+  ],
+  "P4342": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4342",
+     "hash": "3db8384fd83202964a0cb0ed27152f38b1bd22e9",
+     "datavalue": {
+      "value": "Joktan",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1708$0A2BF2C2-0D69-4A24-A965-2C1E3AA036A1",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "9a80cd2a4166c8c99f3f65d8ac79084c33b1dc8b",
+     "datavalue": {
+      "value": "78270",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1708$183A2284-155D-47F4-A5F9-429BCA083C75",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "5d9f1092052773dd710f2ab71f216498490c4238",
+     "datavalue": {
+      "value": "9E95-F066-5F2B-C54C-EA36",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1708$EFFD5310-7DEA-4998-B22C-16098C9D80D9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Joktan",
+   "badges": []
+  }
+ }
+}

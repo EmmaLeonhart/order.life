@@ -1,0 +1,100 @@
+{
+ "pageid": 36410,
+ "ns": 860,
+ "title": "Item:Q4621",
+ "lastrevid": 288537,
+ "modified": "2026-12-15T19:13:34Z",
+ "type": "item",
+ "id": "Q4621",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 121: The Artiodactyls"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4621$F7AC018D-09D9-4404-BFEF-177D2C2B85B0",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "483206230c497d92d14446f50335fba8d2b102f1",
+     "datavalue": {
+      "value": "121",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4621$EBBC94F0-42E9-4093-B8FE-E90AD04DCBC9",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "91c7d20bc4d269862d5ddd07087854e48569b7b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4620,
+       "id": "Q4620"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4621$66AE21EF-8B5C-4E77-BFCC-CB8AB5235673",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d1a0b215e7695b9e1fe97420a3baa3bf9513bf2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4622,
+       "id": "Q4622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4621$0491E5FD-8357-4129-A604-A3601AF1F614",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38866,
+ "ns": 860,
+ "title": "Item:Q7004",
+ "lastrevid": 292682,
+ "modified": "2026-12-22T15:39:30Z",
+ "type": "item",
+ "id": "Q7004",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pelagios"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7004$3A1C290C-C03B-4DCB-BA5C-22950F9579E5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ffb401b49cca2ab58285c18d4e2023110c743cfb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 781,
+       "id": "Q781"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7004$5C8010A0-1FCE-4966-9FB1-8386252E33AD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5dc16a1d0762b767c3ba067bc7e3020516deb197",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 781,
+       "id": "Q781"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7004$E06A7315-D3C5-435B-941C-1A638544CAC4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3a0c1b0a320f1d897ecbbb1a81ca2f14213cb05c",
+     "datavalue": {
+      "value": "Q7388740",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ada4ae32f6552450a4ad84f40d2c351b9649590c",
+       "datavalue": {
+        "value": "Pelagibacterales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7004$9C29F006-6C70-4902-9F80-B1DD619EA4F2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

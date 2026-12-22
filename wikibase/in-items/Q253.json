@@ -1,0 +1,250 @@
+{
+ "pageid": 14354,
+ "ns": 860,
+ "title": "Item:Q253",
+ "lastrevid": 292104,
+ "modified": "2026-12-22T09:17:24Z",
+ "type": "item",
+ "id": "Q253",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rozellida"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Rozella, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0f77295aadd2dee64c6976d43aa566b99e805634",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 238,
+       "id": "Q238"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q253$2881092B-F6E5-4105-BC27-0330AE545E23",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f677b4da26107f4cb2c47e59b043224707e66cff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 254,
+       "id": "Q254"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q253$075E2ECD-AAA4-4838-920B-DF23279B8BB0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "dec58d782f57be33745b038b287672d2162b5021",
+     "datavalue": {
+      "value": "Q1142300",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "80e7aca2981e38ffb48393bfbd4359e14e281e9b",
+       "datavalue": {
+        "value": "Cryptomycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q253$022A4DD5-297B-4C8C-BA4D-C90942C54AFC",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a5eea6999cf6afd48cd341b00f6971b3a9e4bfd4",
+     "datavalue": {
+      "value": "1c281611-4d81-4082-a39c-133730ae7d43",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q253$36C503A8-9B5C-40D1-AE0D-605052DF9DA7",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q253$25B7D031-2DA4-4FB3-A676-E2A61FD789BD",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "bdcb8a0139d55bb9c36952ff0a75591fbfc4952e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 238,
+       "id": "Q238"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q253$252BDCF2-1879-4659-A2B0-26C7CF3A2AB0",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q253$4C96E46B-754D-4B6B-A206-CB6F66682740",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f42f662a57294be0ac8a80bbb4936a8c719247b7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 254,
+       "id": "Q254"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q253$F2D4E43A-CE93-4C09-8714-66A5773FE15F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "76fe89c0eb24bd6be4ec988d3b47967c8d1628a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6736,
+       "id": "Q6736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q253$91260D26-2850-4E46-982C-FD0E52112B27",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rozellida",
+   "badges": []
+  }
+ }
+}

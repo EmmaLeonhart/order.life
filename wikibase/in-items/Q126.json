@@ -1,0 +1,255 @@
+{
+ "pageid": 14227,
+ "ns": 860,
+ "title": "Item:Q126",
+ "lastrevid": 292020,
+ "modified": "2026-12-22T09:08:24Z",
+ "type": "item",
+ "id": "Q126",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Prasina, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "58b4b501ed0c3f51fae9ae2e233efc666251ce21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 114,
+       "id": "Q114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q126$FBE4CD70-5E66-4031-8AEA-AE882FA020D1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a2547ef607d335df2b92a2a4d22952c173d5ac19",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 135,
+       "id": "Q135"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q126$11D58FDC-9991-4F74-83DC-8062880EF4D9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f37862da35bad119cdd2c756d9845d71dbf8f894",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 127,
+       "id": "Q127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q126$BFD749BF-04D1-4C26-8F88-0D013F7B3D98",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2a94e17aa5ec7aff2fabb66a52b85ada8126f382",
+     "datavalue": {
+      "value": "Q93315",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "642aa1f1658ccebd4913624061152341fd1437ed",
+       "datavalue": {
+        "value": "Cyanobacteria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q126$D4E50FC3-9446-445E-B729-07FA12710603",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "816a46970453c19e3a5dc4ba26c5ee54cf35f474",
+     "datavalue": {
+      "value": "95294145-8bd8-4c4c-ae2b-c6968cd977ff",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q126$A09F87FA-E646-44E5-9A16-E5B7B696E499",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q126$422D6465-AD4D-4CFF-A23C-301B44E91D8A",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "51c1914b339d3536b3ab85b72757d31b73770d57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 114,
+       "id": "Q114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q126$2E74CC6D-FC8A-4275-A48F-701DCF9E343E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q126$3BD24EAE-7423-4B0C-A801-C55B7E8CD7B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Saya",
+   "badges": []
+  }
+ }
+}

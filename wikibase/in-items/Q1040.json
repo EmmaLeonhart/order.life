@@ -1,0 +1,608 @@
+{
+ "pageid": 29771,
+ "ns": 860,
+ "title": "Item:Q1040",
+ "lastrevid": 291852,
+ "modified": "2026-12-22T08:50:33Z",
+ "type": "item",
+ "id": "Q1040",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Icthyos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Acanthos' son, who joined mouth and nose, in the Gaiad (chapter 61)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "303fd0352c1a0c42e0a9ad1f79fa35b5cb9b8d92",
+     "datavalue": {
+      "value": "a53be66b-ff22-4206-86cb-9bf3ff0940b1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1040$C6FCDEA4-5D79-4C17-9234-0FDAC9D85876",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "31d362bcce00dcdddc4c8c0d39994cfb6c09f765",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1041,
+       "id": "Q1041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$B88F42E5-D949-407B-BF37-1FAB5233AEAB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ea7bbdb544fdba68fd5b1f13ca5ed3b13d856e9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6810,
+       "id": "Q6810"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$3C828016-D64F-4E0B-B4B5-33FC589E0B7F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "87cc9c93d2a95d5691d99f277b85a8f8e5830885",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1039,
+       "id": "Q1039"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$C6A0C2A6-2A75-4A9A-B678-E8D159A9CA83",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1040$2F4356BA-7554-48EE-8D33-7A44310FBAF2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e32fb8426e870be9b50e54f55242099ee23d8713",
+     "datavalue": {
+      "value": "Q131475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "caeb2fcc44562713fff597d7dbeec488a50ffb42",
+       "datavalue": {
+        "value": "Ichthyostega",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ee03b25e10b584a7e607c7f3b2703fa55a8e80ef",
+       "datavalue": {
+        "value": "/m/01tl4z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "9adba81396e9fde145ac2a363397b18abc4072ad",
+       "datavalue": {
+        "value": "36965",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c0b1b31357bf4eaaa7696678ea78d1835bbf4120",
+       "datavalue": {
+        "value": "4816229",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "5785f0dc34741dc033752a258635195536dcfd54",
+       "datavalue": {
+        "value": "animal/Ichthyostega",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "ceaa1cb621be2a6dc0b95ead697bd883ab9f3582",
+       "datavalue": {
+        "value": "description-d-ichthyostega",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b5bc7b3c5a13bf0b84e7b369ed41ac749a531209",
+       "datavalue": {
+        "value": "1017289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "a2daef638a83c8ea78424d629b1be97e7e8c1cce",
+       "datavalue": {
+        "value": "0517874",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "782739d8eb76aed834b54c258d2bcfaba9bd3be3",
+       "datavalue": {
+        "value": "2776931413",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "21d2fd6bbaef9843c5c7a12f0afe6b3caa15e40b",
+       "datavalue": {
+        "value": "15078",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "f83d07235d4629e1cc7cd211256c4ad3b4c550d1",
+       "datavalue": {
+        "value": "Ichthyostega",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "7acf4e4a987b49bd41b481d433ffa89170e316d9",
+       "datavalue": {
+        "value": "/g/11hf7zlgq0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "b0e0eae7a26c9df00adfa4018889b1108935a1d3",
+       "datavalue": {
+        "value": "143904",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6058": [
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "7b6dbc9e535bb3f46fc7827b2c9a64e2a0b22a80",
+       "datavalue": {
+        "value": "images/ichtyostéga_amphibien_du_dévonien/1313520",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "53ca77214ee9ddeb931d17dde68698e95f2b29fb",
+       "datavalue": {
+        "value": "ictiostega",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "be428cf0e5309f9b37c2acc38ed6f0317f066703",
+       "datavalue": {
+        "value": "3620842",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13266": [
+      {
+       "snaktype": "value",
+       "property": "P13266",
+       "hash": "9925dc5e66c821a0455f8f843e5785386bacfda0",
+       "datavalue": {
+        "value": "4135",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "f8d5be8dc901c48ebca4594b495e0921a42a69be",
+       "datavalue": {
+        "value": "concept/5d6e88b4-824a-48a9-827f-fd48bbe88844",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "81552ae0e140eed6b55ee6a13800fded7ed937f2",
+       "datavalue": {
+        "value": "이크티오스테가",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "56634321836d766d1af44b22ec8f3629650a1dec",
+       "datavalue": {
+        "value": "i43866",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "2806aa0e1cc7a204dd61857468e1c313942b8325",
+       "datavalue": {
+        "value": "01630789-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "0a876ace205d6b8c471a097039abcfdb83fad4bb",
+       "datavalue": {
+        "value": "4427458-0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P1417",
+     "P3219",
+     "P5055",
+     "P1296",
+     "P6366",
+     "P7346",
+     "P4342",
+     "P2671",
+     "P838",
+     "P6058",
+     "P12385",
+     "P9157",
+     "P13266",
+     "P13591",
+     "P8885",
+     "P5063",
+     "P8814",
+     "P227"
+    ],
+    "id": "Q1040$9C793DAB-3373-4882-8196-1F9AE96406E5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7038ee44d36c7fc4328790635270c87422013beb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6808,
+       "id": "Q6808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$C3132241-DE3D-47AD-8C2F-B4EC25ED3D5B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "242e1603e38e1c1d020ecd094b9ed0012df6680b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6809,
+       "id": "Q6809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$AA60159E-04B9-4738-8043-BB59761D60F6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "858556190d5a3c1a4ef1a082efc185f014eab954",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6809,
+       "id": "Q6809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$0845CB5A-5B60-4574-A6F3-FADFDCEBC7A7",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6424a4908c1fe09334794b52a03ed5feeca1ce70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3017,
+       "id": "Q3017"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1040$6CD06994-FE30-4BDA-8F5F-179A6E64E4C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Icthyos",
+   "badges": []
+  }
+ }
+}

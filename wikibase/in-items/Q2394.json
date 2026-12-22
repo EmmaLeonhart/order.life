@@ -1,0 +1,694 @@
+{
+ "pageid": 31125,
+ "ns": 860,
+ "title": "Item:Q2394",
+ "lastrevid": 282322,
+ "modified": "2026-12-15T14:11:56Z",
+ "type": "item",
+ "id": "Q2394",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anastasia"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "فيسكا"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Wiska"
+  },
+  "azb": {
+   "language": "azb",
+   "value": "ویسکا"
+  },
+  "de": {
+   "language": "de",
+   "value": "Wiska"
+  },
+  "en-ca": {
+   "language": "en-ca",
+   "value": "Wiska"
+  },
+  "en-gb": {
+   "language": "en-gb",
+   "value": "Wiska"
+  },
+  "es": {
+   "language": "es",
+   "value": "Wiska"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "ویسکا"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Wiska"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Wiska"
+  },
+  "it": {
+   "language": "it",
+   "value": "Wiska"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Wiska"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Wiska"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Wiska"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Анастасия Павловна Гришай"
+  },
+  "sc": {
+   "language": "sc",
+   "value": "Wiska"
+  },
+  "sco": {
+   "language": "sco",
+   "value": "Wiska"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Wiska"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Wiska"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Wiska"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Гришай Анастасія Павлівна"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "ویسکا"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "薇丝卡"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of the tsar, in the Gaiad (chapter 312)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7e6a3ad4cc48bc5e6cbf4989074553f2904ad077",
+     "datavalue": {
+      "value": "789a312d-d638-417b-8c50-bd3fff7f5421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$1EE957B3-25D4-47CE-BED6-6DC15D3EBA27",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2394$4965777F-9D1D-4E9C-99AA-43005DC4DAAB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "01a120e497b95489ca33674c12205b52de6d1402",
+     "datavalue": {
+      "value": "Q4149842",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c2ea495dba09f45eea77b0e33894d0db59db487a",
+       "datavalue": {
+        "value": "Anastasia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2394$07AC9205-2EA6-4331-B002-5D0E21E9907A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9b6f522e5b6db9c86706d91aa509b0c1c54ead47",
+     "datavalue": {
+      "value": {
+       "time": "+1985-10-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2394$2F6DE5DC-031D-4A55-8B14-064D56782B14",
+    "rank": "normal"
+   }
+  ],
+  "P345": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P345",
+     "hash": "1d7ac11cf817ac3f9d58dace59d3142faeeb060b",
+     "datavalue": {
+      "value": "nm2371234",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$5E338DBA-E766-4726-9D97-B810BD6A8092",
+    "rank": "normal"
+   }
+  ],
+  "P3351": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3351",
+     "hash": "8901e277c07ea0162be39a8756092235ed6c20c1",
+     "datavalue": {
+      "value": "42603",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$034418FE-9F62-49C6-8E20-7B42C83BB980",
+    "rank": "normal"
+   }
+  ],
+  "P3869": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3869",
+     "hash": "4716dddbed4ce4dc9942e7edc2ba3596c706169e",
+     "datavalue": {
+      "value": "Wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$F8C46631-3004-4628-B8BB-C006BFF8CD4B",
+    "rank": "normal"
+   }
+  ],
+  "P5267": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5267",
+     "hash": "0879808755fbdf79e2c1e9254cb214cb6aa1ac2d",
+     "datavalue": {
+      "value": "6689",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$5C5B169A-73E7-4ADF-848E-503094164709",
+    "rank": "normal"
+   }
+  ],
+  "P2604": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2604",
+     "hash": "ac939d02649686a690be9a058ce95f3de8bfc681",
+     "datavalue": {
+      "value": "4000074",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$9C379320-B1EF-4804-BF00-36132CC83620",
+    "rank": "normal"
+   }
+  ],
+  "P2003": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "42c6afafa8cba512a4ca942aa8d2ab4ef09b9719",
+     "datavalue": {
+      "value": "anastasiahagen",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$4FCE829D-7BC8-47CE-A297-A150E9D1D20D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "84de5ed920e0def1e054ba0a7fd1f3f0075fdc97",
+     "datavalue": {
+      "value": "omgitshagen",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$E5BB60BD-7319-4ECA-90FA-AE873024BB3E",
+    "rank": "normal"
+   }
+  ],
+  "P5246": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5246",
+     "hash": "4ce5b5a674ea9657901528d0a1044f52938050fa",
+     "datavalue": {
+      "value": "wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$9BA188EA-FB6C-470B-953D-41E488E5BB37",
+    "rank": "normal"
+   }
+  ],
+  "P5540": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5540",
+     "hash": "9382f1818e3f1d51a914c0073cd66343522cc64c",
+     "datavalue": {
+      "value": "wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$EA4C6E80-AE33-4E84-B97F-C4B55E135B2B",
+    "rank": "normal"
+   }
+  ],
+  "P8767": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8767",
+     "hash": "dc423efa395bdff3514cfac6265cc4ee924f1acd",
+     "datavalue": {
+      "value": "w00032",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$2FDE31C5-83DF-48F1-88DB-5271EE621C3E",
+    "rank": "normal"
+   }
+  ],
+  "P8718": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8718",
+     "hash": "5b57c73cf215ec760c30825320452c210ea6336d",
+     "datavalue": {
+      "value": "239395",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$7D0E1D65-780A-4F81-B545-019970479DA9",
+    "rank": "normal"
+   }
+  ],
+  "P8720": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8720",
+     "hash": "c584a669ae0e10c1fd3c090a799c1eac0d8241bd",
+     "datavalue": {
+      "value": "wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$B28760EE-B268-4C63-B82F-92A7D4C9B754",
+    "rank": "normal"
+   }
+  ],
+  "P2013": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2013",
+     "hash": "9ea81cc64e7973c1dd2e3a87e274c6cf907287b0",
+     "datavalue": {
+      "value": "anastasijahagen",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$B0886E7A-2F57-4D0D-BF2C-8B5EBAB9C238",
+    "rank": "normal"
+   }
+  ],
+  "P8604": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8604",
+     "hash": "9b31c97374f767ba86c9f3f06947d8aea2b1c0c6",
+     "datavalue": {
+      "value": "hagen_anastasia",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$D916DBA0-32F4-452C-95F3-3B7775E4F25A",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "e90b084d3b13904b173bdb97d6706f0025b59b48",
+     "datavalue": {
+      "value": "/m/0wxsz34",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$DFC07AE5-8272-4D5D-934D-1E10B36EAA19",
+    "rank": "normal"
+   }
+  ],
+  "P4985": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4985",
+     "hash": "883563b263e16692bc3c248c024648bade582b2e",
+     "datavalue": {
+      "value": "1898725",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$91D6667A-283B-44D6-B598-F9BC1F449129",
+    "rank": "normal"
+   }
+  ],
+  "P3185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3185",
+     "hash": "eb2da719ab0040f62e8608dc939b0f18186c4efb",
+     "datavalue": {
+      "value": "id125644245",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$E9C53313-1FB0-4C8C-869E-FA1A08621C61",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "835a42c813108265fa5f95ff1f8c05d8f3a52473",
+     "datavalue": {
+      "value": "2576687",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$BDD1DF4A-7DE7-4745-9173-36DD44714F53",
+    "rank": "normal"
+   }
+  ],
+  "P9187": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9187",
+     "hash": "fcd3e69a55e556a41c65a7b6b19168f6a6d9c780",
+     "datavalue": {
+      "value": "wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$B3C6A074-EF21-4C2C-94AD-9095C4CEFA86",
+    "rank": "normal"
+   }
+  ],
+  "P12098": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12098",
+     "hash": "401a485f5c5383e48d9fa2f6a3d682ef6eb0fb7b",
+     "datavalue": {
+      "value": "1308563",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$E77F34EA-6C39-4E6E-955F-FE67E352C56D",
+    "rank": "normal"
+   }
+  ],
+  "P12776": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12776",
+     "hash": "0fcfad79e0da6ec577870763d38be7e14e3752ca",
+     "datavalue": {
+      "value": "1da82311-e655-4a2c-81e7-3cf1998aeb66",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$33AA566A-002A-41B6-A13C-226FE702EA6F",
+    "rank": "normal"
+   }
+  ],
+  "P11892": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11892",
+     "hash": "67b4dc9654047da91c266545e59f0e3eeeb9fbcf",
+     "datavalue": {
+      "value": "anastasiahagen",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$D7A49B0E-4A7A-4136-8BFF-FC1EB47B5AF7",
+    "rank": "normal"
+   }
+  ],
+  "P14374": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14374",
+     "hash": "7106f2a9a1505f889ba54e62ffb0119bbddc69b9",
+     "datavalue": {
+      "value": "wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$1164A1FF-4769-4F66-A09A-8BF1E63AC260",
+    "rank": "normal"
+   }
+  ],
+  "P14380": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14380",
+     "hash": "a5ef44a0b92cb12065b2d8ade0dab313e08f8ec2",
+     "datavalue": {
+      "value": "wiska",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$43BF3362-DC22-4DF7-A042-8231D4725903",
+    "rank": "normal"
+   }
+  ],
+  "P12836": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12836",
+     "hash": "b24e52b876b9122c3b79bf524a752e840ec405df",
+     "datavalue": {
+      "value": "27465350",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$6077BA1C-7283-42F4-AED4-8F9076A590A8",
+    "rank": "normal"
+   }
+  ],
+  "P14994": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14994",
+     "hash": "9cd4f2e2fd5aa1cb63144163803cafd7af709a2d",
+     "datavalue": {
+      "value": "wiska-61434",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2394$E4A72099-25AA-4BC0-BC3E-DFCA5B46BD01",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Anastasia",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,829 @@
+{
+ "pageid": 14256,
+ "ns": 860,
+ "title": "Item:Q155",
+ "lastrevid": 290890,
+ "modified": "2026-12-22T05:46:53Z",
+ "type": "item",
+ "id": "Q155",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rickettsia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Lilith, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "13853bbad4696d641f64ae5b0c844cdcfa2d9741",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 138,
+       "id": "Q138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q155$319BF7DA-2000-48ED-BD54-E87114D59B02",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "949d0d6421ded105490d8390a0a6767e2d8d59e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 156,
+       "id": "Q156"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q155$5238B39D-DDB6-47FB-9867-EDB491DBE31D",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "25bb8afd93417931cf574e7374b6eb3e0351873d",
+     "datavalue": {
+      "value": "80e498d5-a814-42b7-9b90-74b0d892f199",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q155$B31AFE4C-A25A-488B-BCD5-97DAC34441B3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "d3174dcdcbd5a3e1b83f42ec453e877bcc3716bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2863,
+       "id": "Q2863"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q155$26176A8A-34D4-4C6C-817C-91265B24C6E6",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "dce2f611c980b7c2f38665515fd19dabc22ee6da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 138,
+       "id": "Q138"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q155$9754FB98-5580-4BBE-88C9-5F5D998C270F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q155$00AC000A-D230-4F27-B720-CD884F22B898",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d0829c322e6ed18bc3c0c4334e0cdc7066ad13b7",
+     "datavalue": {
+      "value": "Q627992",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cdb1dc7397e77dbe7c9cb0d855549efeaf953e4e",
+       "datavalue": {
+        "value": "Rickettsia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "f0d515cb29802118497f3237021dc6a465fa14d0",
+       "datavalue": {
+        "value": "00569462",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "d9538969cbc48f5dc68c4d6a81cfbd54c09b801d",
+       "datavalue": {
+        "value": "/m/0l7qf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "7f49e6c8251fa7fe94ff8f358552473c6144cd9f",
+       "datavalue": {
+        "value": "780",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "fa7bcbb4dd0bfdfdd2d94f2d15efa605701b9b6e",
+       "datavalue": {
+        "value": "97609",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "b7702cefeb2ec61f77960e87e6947f514d8eafa0",
+       "datavalue": {
+        "value": "842",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d915a9fe46f770a1003900e4f7ce4f22564108dc",
+       "datavalue": {
+        "value": "3221436",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "a4e5b1b70dc3a5e713b45e4fe5d88ab0f0509a42",
+       "datavalue": {
+        "value": "957982",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "5320ea810a3741e5c2bba1819b04e3104d1fc4a1",
+       "datavalue": {
+        "value": "1RICKG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "8ce440916f0f85dc735b511b0354ada5a3a30674",
+       "datavalue": {
+        "value": "426ac125-5e7a-45e7-a0b1-c7c1a0cdbfc4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "72537d6b5680f8009c1c800cfd5018b57897cc07",
+       "datavalue": {
+        "value": "Rickettsia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "23e83c4dda8e51d54e82e1028ddb93732d93db5b",
+       "datavalue": {
+        "value": "science/Rickettsia-microorganism-genus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "0b8d77657418f15a8faef1d10c0f323ceaaf19bc",
+       "datavalue": {
+        "value": "science/rickettsia-microorganism-group",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "537bdda470754ce7509e49bdc5c0dd474ebad467",
+       "datavalue": {
+        "value": "rickettsia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "41953f7b318449180670328ad295edc3174f8c52",
+       "datavalue": {
+        "value": "D012281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "7eceabd753ab091d70d755ed58b38e4a602e4b5a",
+       "datavalue": {
+        "value": "rickettsies-et-rickettsioses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "76a39148b951f9fa621bf60486809f8696915e91",
+       "datavalue": {
+        "value": "030331",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "00202c890bb59bb9513924d374e727faf07f31d5",
+       "datavalue": {
+        "value": "1054813",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "9c661296a95659f35410acdd6e3a601ecdf59d1f",
+       "datavalue": {
+        "value": "356686",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "344c9f2cb5d7e93dab95ada12eeb9754fcf51d36",
+       "datavalue": {
+        "value": "2780414542",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "bb30b657fbc1168fa206317f275f6297d9587079",
+       "datavalue": {
+        "value": "Rickettsia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7807": [
+      {
+       "snaktype": "value",
+       "property": "P7807",
+       "hash": "9b3b34a6e3b8a54a80579c372a22d5fa369409a2",
+       "datavalue": {
+        "value": "507535969",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7329": [
+      {
+       "snaktype": "value",
+       "property": "P7329",
+       "hash": "84ff446c686141b76f9dc1c735fbf4a050b442b4",
+       "datavalue": {
+        "value": "XN4YH",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "812d69bc6e0211a85990b78b5757d1377576cf82",
+       "datavalue": {
+        "value": "6035224",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "5ac32ca815165f715707bbcf151e0f17be26f090",
+       "datavalue": {
+        "value": "63304",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "6959b828362469c41c9c46acd3141ddba0681bac",
+       "datavalue": {
+        "value": "124652829",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "5c348b0b547a7cb8c0f787296263e1ebf61b5cb5",
+       "datavalue": {
+        "value": "sh85113953",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "570340dd0b131fffb579705728f207e5d33c9447",
+       "datavalue": {
+        "value": "4300169-5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "c55a848a2a617c773edc2f91b847fbd0033800b3",
+       "datavalue": {
+        "value": "61536",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "bb9ae5eccc1fadf2b3e6f76417271896d175a0de",
+       "datavalue": {
+        "value": "987007538879305171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "cb9a8a19eee9442c3dc659299f2a7f420a06ea49",
+       "datavalue": {
+        "value": "C2780414542",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "ebf19167c129a739f759350bdb596df00d7b0c0c",
+       "datavalue": {
+        "value": "01374124-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "a4ee37ff14f9cb973d9eadd660b147d9d0eb7b57",
+       "datavalue": {
+        "value": "B03.660.050.783.875.650.650",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "23992889f3a22035301ce67faeb3efb6b7c33bee",
+       "datavalue": {
+        "value": "ph1122020",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "e9362884e077421f65ecb34c3501b52e01f5fd07",
+       "datavalue": {
+        "value": "biologiya/rikketsii",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5082": [
+      {
+       "snaktype": "value",
+       "property": "P5082",
+       "hash": "a7d616eea210837ac450140f4c2a1dc0111878d1",
+       "datavalue": {
+        "value": "Rickettsia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "e4b9025e86fdc6998789c32b336807f4ac37ac2f",
+       "datavalue": {
+        "value": "79XK",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11143": [
+      {
+       "snaktype": "value",
+       "property": "P11143",
+       "hash": "098162735226f9e1498c885ac4154d2c64492be1",
+       "datavalue": {
+        "value": "Rickettsia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "4e95eb4ca83978c344d3eb785c2317d15daf078e",
+       "datavalue": {
+        "value": "320593",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "5dd33468164e8226e68f2ca8ac9145480377ea0d",
+       "datavalue": {
+        "value": "concept/9a28b54d-ddee-4fe0-8991-9559488fc506",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13490": [
+      {
+       "snaktype": "value",
+       "property": "P13490",
+       "hash": "c3e43809306994fd090f225489c20fc6d6800783",
+       "datavalue": {
+        "value": "52",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "785397ffe05180cfd22c6f13f3effa31a575c826",
+       "datavalue": {
+        "value": "579.327",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "109ff56e12f85728f632b2f8a9dd95b5d305c5a5",
+       "datavalue": {
+        "value": "616.92201",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "bae63e7ca3ee0c366ab5c4320997914d6608c201",
+       "datavalue": {
+        "value": "178527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P349",
+     "P646",
+     "P685",
+     "P830",
+     "P1051",
+     "P846",
+     "P815",
+     "P3031",
+     "P2752",
+     "P3417",
+     "P1417",
+     "P3827",
+     "P486",
+     "P3219",
+     "P4746",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P8408",
+     "P7807",
+     "P7329",
+     "P1939",
+     "P508",
+     "P268",
+     "P244",
+     "P227",
+     "P2004",
+     "P8189",
+     "P10283",
+     "P8814",
+     "P672",
+     "P691",
+     "P6385",
+     "P5082",
+     "P10585",
+     "P11143",
+     "P9157",
+     "P13591",
+     "P13490",
+     "P1036",
+     "P13613"
+    ],
+    "id": "Q155$D0D72AAE-1D34-44BD-A0C3-D4D3FA8A736B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "06f61a467b92c084539deb1cb3dc49c565f73619",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 156,
+       "id": "Q156"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q155$D4D3FE1F-A680-486C-A8D8-E1D1E072EB53",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3bee7d0993ffa0c38673e0f74e086a532fb9c82a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6704,
+       "id": "Q6704"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q155$656BFD4D-D6EA-4630-8238-EF4C504AD416",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rickettsia",
+   "badges": []
+  }
+ }
+}

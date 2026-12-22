@@ -1,0 +1,321 @@
+{
+ "pageid": 14178,
+ "ns": 860,
+ "title": "Item:Q77",
+ "lastrevid": 292305,
+ "modified": "2026-12-22T09:38:56Z",
+ "type": "item",
+ "id": "Q77",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Luca"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Nolah and Gaia, in the Gaiad (chapter 15)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cce48965f61aa731e51e8c4d49be09c837177c6e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 34,
+       "id": "Q34"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$5DC73C9C-9ABE-4966-ACEC-F1B50F7937B3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f8ee7e172534eac55347b4e31e18ed2e61c9d736",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 75,
+       "id": "Q75"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$93C9779D-9450-4DE9-8ADE-C19F0F3A6E37",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b173480b94f674aecdcea5ba1fcc58cc26d2b7a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 79,
+       "id": "Q79"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$F228D3A5-A705-47B4-AAFE-568676F871BD",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "04a726f7a9579d2304e7c3bbd25c7bd48fb6c22c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 80,
+       "id": "Q80"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$0C48E316-26D3-4C63-A990-B15FA3A6C285",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "164ad98959c398d97bc1417b8819f2da9f8c9b3f",
+     "datavalue": {
+      "value": "Q3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ef62688570e3a2ab0adbcfa9b9df95c917160f98",
+       "datavalue": {
+        "value": "life",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q77$31A79B50-FFFE-4A9F-BBB9-FE051A23C144",
+    "rank": "normal"
+   }
+  ],
+  "P42": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P42",
+     "hash": "843771778ef4d871c7bb0788f8e7e44b8ba22afd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 78,
+       "id": "Q78"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$D09E25A7-A41F-4E77-9F5D-886E9B652F46",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "bc0fcd5c304cced6cdd2ee075bc974ba1307c6d8",
+     "datavalue": {
+      "value": "69fd68da-32f9-4c56-b130-a2cf0618771a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q77$2EC675AE-608A-495E-B8EE-42B34643D01B",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "922423b8bac3bbd5526afeb5f9b921f202fdeaee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2847,
+       "id": "Q2847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$C6045827-7D1C-4A66-8A6D-8D59A01E9873",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "65b8ffc9a8df3b21373298cd3288d2d0ac236c35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 34,
+       "id": "Q34"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q77$466754E4-88FB-44B9-A657-BCF283C685FC",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q77$3850C828-4338-49DE-8CD2-421B2C60B4AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Luca",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "pageid": 30660,
+ "ns": 860,
+ "title": "Item:Q1929",
+ "lastrevid": 281876,
+ "modified": "2026-12-15T13:38:02Z",
+ "type": "item",
+ "id": "Q1929",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Perun"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Perun"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "पेरुन"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "페룬"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Перун"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Perun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the Slavic thunder, in the Gaiad (chapter 214)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5bd02b5ad4cac04f8a9174d3d303046520e65371",
+     "datavalue": {
+      "value": "35ec12ad-cf42-4414-8871-9062a8210dc6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1929$3F23BF81-4822-42A1-B592-B5B1574EFC0B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1929$2407627B-1CD6-4ACE-8B45-30E926CA5DF5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "276f27825b85d0357c26e6ed886fa6f3abd3fac8",
+     "datavalue": {
+      "value": "Q3376197",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1084aa486f3a551d7395833ed4a7749695ee0c89",
+       "datavalue": {
+        "value": "Perun",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1929$89A1B77A-0864-48F5-B34F-7BCE7D63166F",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "4c2d9fcfa3fc2bf34177e8cd56931cdb42889a7f",
+     "datavalue": {
+      "value": "/m/0dvg5m",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1929$DD9BC813-0686-4EB9-BFA9-E4F448764225",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "f49afad1fb61a8bdc810b6464cbc31cc648e08bc",
+     "datavalue": {
+      "value": "B269-57AC-199A-0254-422A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1929$1563D9C2-18E8-4B7B-B30F-C38B93BD8B68",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Perun",
+   "badges": []
+  }
+ }
+}

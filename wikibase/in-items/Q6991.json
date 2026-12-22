@@ -1,0 +1,117 @@
+{
+ "pageid": 38853,
+ "ns": 860,
+ "title": "Item:Q6991",
+ "lastrevid": 292669,
+ "modified": "2026-12-22T15:38:12Z",
+ "type": "item",
+ "id": "Q6991",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tomoptera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6991$77F143F5-B6FE-4D7A-9CC9-6551782BD2B5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6c285e08a5913e441026b7e7e0507b3d041df8fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 763,
+       "id": "Q763"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6991$06C68295-397F-449E-8C57-91228A79CE7D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "84c2f5b21947e8bdcc418f0861f0f0df302c0b77",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 763,
+       "id": "Q763"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6991$A478EB5E-D5D0-4A1E-9980-92DDE51D7E17",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a7be7ab4230f1a1500d24c04d4c30ce09f95c7e5",
+     "datavalue": {
+      "value": "Q3280378",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3bb1297d0bb82a97e79c72555f30f5735f1d9c66",
+       "datavalue": {
+        "value": "Tomopteris",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6991$65100FDA-2DE1-4251-9B60-6FB24458D03F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36352,
+ "ns": 860,
+ "title": "Item:Q4563",
+ "lastrevid": 288479,
+ "modified": "2026-12-15T19:09:14Z",
+ "type": "item",
+ "id": "Q4563",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 63: The Children of Two Worlds"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4563$1CDBF74E-68E5-4B39-968F-34E8E2C5969F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c70a96287ee9d68fa9f21313431008d72cf6b3ea",
+     "datavalue": {
+      "value": "63",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4563$30D93280-2B83-40B3-9A13-6BF4A49CEE3F",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e44e78bbeb1aa7585ab3fdeab063fd47751acb8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4562,
+       "id": "Q4562"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4563$F64D1308-0B80-424D-B9DE-3F0277DDAF76",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "353ad8aa26235d9693b28cabe9f0d005805ebc22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4564,
+       "id": "Q4564"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4563$D32B969D-2595-4367-90A1-A58FCECE3EE7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

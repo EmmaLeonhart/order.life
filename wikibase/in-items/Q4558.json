@@ -1,0 +1,100 @@
+{
+ "pageid": 36347,
+ "ns": 860,
+ "title": "Item:Q4558",
+ "lastrevid": 288474,
+ "modified": "2026-12-15T19:08:52Z",
+ "type": "item",
+ "id": "Q4558",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 58: The {{c|90834|Fungal}} Kingdom"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4558$C6D08743-C2DB-4EEE-A75C-13D2EB48DB17",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7c0b61c349c15cc89708dd62c0fd036e2125c1e3",
+     "datavalue": {
+      "value": "58",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4558$21BCC5D9-7285-44AA-89BF-6B7C363F04A0",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "5275473d95e26f4594d89427f71557f66e6e9f31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4557,
+       "id": "Q4557"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4558$07B102F1-D1E0-4A1B-9AE1-0AA2714052CB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7a8045bf046b753b83af08ab0d31de8f4d048eff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4559,
+       "id": "Q4559"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4558$37E720E8-75A9-40E7-96C9-99FB9EBD8DE9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

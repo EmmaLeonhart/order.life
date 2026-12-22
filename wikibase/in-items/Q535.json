@@ -1,0 +1,259 @@
+{
+ "pageid": 14636,
+ "ns": 860,
+ "title": "Item:Q535",
+ "lastrevid": 293114,
+ "modified": "2026-12-22T16:22:56Z",
+ "type": "item",
+ "id": "Q535",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Helmut"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trilobon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "89a27c0c7790c8b66234c1a7ab8c7a8ae49c40fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$5A8A036C-5014-4D5B-93E6-B82B15DB0447",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d24782fad7f3a23599742cdef1cc7a7b0eb8ab1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 532,
+       "id": "Q532"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$D8D5C581-AE5C-4088-9C51-329576774C73",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6082bd1a4380da49c0e1123efb327aa8bac47d02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 533,
+       "id": "Q533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$DCBEE7F4-1642-48DC-BF17-13875162DFFC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "10ff72f53d383cf8425f51c83c75422c40c7e55b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 534,
+       "id": "Q534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$DF7BBA13-7837-41CC-8217-EF8C5A0492E5",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f6c4e238634bd1878f4c8683f302c17e0026ea38",
+     "datavalue": {
+      "value": "0eede8ec-3274-4953-b81c-d012597364b4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q535$013CDF6A-203D-47B3-B186-39254D4DCE78",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "962018ccd7b6be71e4526e8ee78ff1bab8979ca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$5D24582F-EA4C-4FA2-8CA1-2323B6C36C1A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q535$ED3AF996-D2C3-4EDF-B062-597381053455",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "802636c551a11cddd7c5b12abfb630a364661153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2967,
+       "id": "Q2967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$173A8C91-DEDF-4576-BF42-57E38C7D33C1",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7c9f918ada574c1efb9c92ea6130df4f2d929bf0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6875,
+       "id": "Q6875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q535$029531D6-E874-4798-AB2F-5C32C3B1A589",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Helmut",
+   "badges": []
+  }
+ }
+}

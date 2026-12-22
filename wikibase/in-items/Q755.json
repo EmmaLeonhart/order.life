@@ -1,0 +1,705 @@
+{
+ "pageid": 29486,
+ "ns": 860,
+ "title": "Item:Q755",
+ "lastrevid": 293569,
+ "modified": "2026-12-22T17:08:19Z",
+ "type": "item",
+ "id": "Q755",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sipuncula"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2c7b0ab478be045ba18211776cf860131e747b00",
+     "datavalue": {
+      "value": "f383d369-3857-456d-b595-c017ae22a9c4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q755$13D94BDD-655D-43FC-AEFB-1EFEABDC292E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d1a2814ec4cbfbac03b6b07bc848a3836654eb9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 733,
+       "id": "Q733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q755$7DBB2427-CCA4-433A-BB14-48CA5028FB37",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q755$C61D26DC-58C5-4CCB-89CB-30B5E0BC2884",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "163b4456f66507e3b805dac074ca5d79c8013172",
+     "datavalue": {
+      "value": "Q205712",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bd1fc3480aa353bbc80fe5988edc97ee9c1b9243",
+       "datavalue": {
+        "value": "Sipuncula",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "e56808b7a95d2492c6b4e34557a93767788af272",
+       "datavalue": {
+        "value": "154520",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "55b7226fdda3fe17f140d94a6d6e97bb481834da",
+       "datavalue": {
+        "value": "/m/0bv0p",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "8054aae1e92f0cd8e28fc79f3748196e905b75fa",
+       "datavalue": {
+        "value": "6433",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "bb394ce00eba43101f6487f72905fb1ec381ff77",
+       "datavalue": {
+        "value": "8871",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "5d03e17ff6b90113c3e12bdffd77faa627ac0f86",
+       "datavalue": {
+        "value": "1268",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "f6b6f87aafc85b8576d44f3f65b3101e2496c912",
+       "datavalue": {
+        "value": "5000020",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1eb9753ed52d0af7694b058b53c6a56fd878aa44",
+       "datavalue": {
+        "value": "67166",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "3d50a2d49289ddbf6c2696efad59800c645593c9",
+       "datavalue": {
+        "value": "300310246",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "312db89e6f713790537c417d1bcb5878712542de",
+       "datavalue": {
+        "value": "4554bec7-b7cd-4189-9c31-25fee2056b1a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "d1153678e4afa0637db046bf60754c6a9ef246ed",
+       "datavalue": {
+        "value": "Sipuncula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "19e71047fd764b797901a2763de932007ee2ca24",
+       "datavalue": {
+        "value": "4182590-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "b95086080de3a11aad751d3671604d2d32e90876",
+       "datavalue": {
+        "value": "animal/peanut-worm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "3ed003d44a6d0d980eff7117300569c1ba62e649",
+       "datavalue": {
+        "value": "3665573",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "8602ed81e7b7112f7eea812bc8975864b80683a6",
+       "datavalue": {
+        "value": "230457",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "c1841368083932495d58d22fbc252e6b74b93fc0",
+       "datavalue": {
+        "value": "200",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "33b55548e3ca8c2906e5dd2a501b1209e01282b5",
+       "datavalue": {
+        "value": "48665",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "45e1e183829c1a390d2a687f0eea85651df3aa38",
+       "datavalue": {
+        "value": "74",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "b9094238ef92dcba31eef17d84c62e85e13b812a",
+       "datavalue": {
+        "value": "0522154",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "887d0d29b04c71d31618feca559f3fb8990185b8",
+       "datavalue": {
+        "value": "0521794",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "11ff217c7a721b933a2c8df351bf23b8dec94d4a",
+       "datavalue": {
+        "value": "scot/14173",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c6f2c9f96747cae01b9805fc6e1f328b7e565482",
+       "datavalue": {
+        "value": "2780775691",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "e76d5307e1bb33e9246dc85ab7f6aff95387ebc9",
+       "datavalue": {
+        "value": "15",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "21f826e442d2715d2976361f8dba9762e8f31aa8",
+       "datavalue": {
+        "value": "628",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "753a1c87ebd5574a6c02035c9a7a2ddf112c376f",
+       "datavalue": {
+        "value": "sh85122960",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "239f0a1954a40ec135274e07871fb53e5b2fb8ba",
+       "datavalue": {
+        "value": "stjerneormer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b861d51ee9f3323282aca2202739fce7721886ae",
+       "datavalue": {
+        "value": "987007546239405171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "9b0ac4b973829b2b9392f32ad5f78e17174ba1dd",
+       "datavalue": {
+        "value": "Sipuncula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "b598468295c9cafb5f29c9d295d6301545000dfb",
+       "datavalue": {
+        "value": "9340",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "487f5e276e97863c7967f5f65209670e354c1841",
+       "datavalue": {
+        "value": "ph849175",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "ef1f30be67906204058914b2defe431753c6942e",
+       "datavalue": {
+        "value": "C0037204",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "33bc2f26227aa59a627823b451c37a384cab573c",
+       "datavalue": {
+        "value": "sipuncul",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "cf1d474f97e54580af7c6ed7ccc52c64f8eab9ab",
+       "datavalue": {
+        "value": "377817",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "8d1c625a42966e9797eaa508a63ab42d9725ed6a",
+       "datavalue": {
+        "value": "concept/36a5f0b4-808e-4d39-9859-77f7af14e52d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "045a7f49fb1f159de564c8e32ea76f5e407c131f",
+       "datavalue": {
+        "value": "NBNSYS0000177981",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "ec3d996cb983b4e1e1c2adee9047f693e05e64c6",
+       "datavalue": {
+        "value": "i47717",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "574b63122db2d9de672bf70f265cbde7cc860ec2",
+       "datavalue": {
+        "value": "02318348-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "14e9af744b5d8454eafc4c8b7a9a1e2ab20c2a87",
+       "datavalue": {
+        "value": "109792",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P646",
+     "P685",
+     "P830",
+     "P850",
+     "P1939",
+     "P842",
+     "P1014",
+     "P2752",
+     "P4024",
+     "P227",
+     "P1417",
+     "P2924",
+     "P4728",
+     "P5055",
+     "P3151",
+     "P846",
+     "P1296",
+     "P7033",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P244",
+     "P4342",
+     "P8189",
+     "P6039",
+     "P2347",
+     "P691",
+     "P2892",
+     "P12385",
+     "P9157",
+     "P13591",
+     "P3240",
+     "P5063",
+     "P8814",
+     "P4802"
+    ],
+    "id": "Q755$EA697766-3956-4B58-BEF7-1EA80096CCA4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "616e9df96faf0f8c16abb940ed9cf6cd3e275520",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6984,
+       "id": "Q6984"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q755$E79226D5-5E85-4DAE-B8EA-F59187E48062",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6a42c9839df0b1be8e76e8b39fb3f965e690dccd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6984,
+       "id": "Q6984"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q755$2EA4797B-37DB-47C3-8750-18754C11E199",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sipuncula",
+   "badges": []
+  }
+ }
+}

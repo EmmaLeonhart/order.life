@@ -1,0 +1,117 @@
+{
+ "pageid": 38810,
+ "ns": 860,
+ "title": "Item:Q6948",
+ "lastrevid": 292626,
+ "modified": "2026-12-22T15:33:49Z",
+ "type": "item",
+ "id": "Q6948",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Physcios"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6948$B98C2F22-1EE0-47F3-90A9-139082506533",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "990ff3a956a1943156d19d1df7d0b652e3e0af94",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 684,
+       "id": "Q684"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6948$F5702C03-2CEE-4A5F-9C93-D6C4A17284C4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ee6be1df82695d1c6efa7eb34d596a204f8d0284",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 684,
+       "id": "Q684"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6948$62404A1A-0889-4013-871C-26C8EBAB43F9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6b2d99344b69c42858f2116d17853cb4307541a0",
+     "datavalue": {
+      "value": "Q962051",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "468738f8890950706e008c86e37c51e8ba1ecf70",
+       "datavalue": {
+        "value": "Physcia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6948$AB8E4073-C257-4EA7-A349-E281515B60BB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

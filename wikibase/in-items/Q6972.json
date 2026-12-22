@@ -1,0 +1,195 @@
+{
+ "pageid": 38834,
+ "ns": 860,
+ "title": "Item:Q6972",
+ "lastrevid": 293559,
+ "modified": "2026-12-22T17:07:17Z",
+ "type": "item",
+ "id": "Q6972",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Annelona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$A0F62AF4-1594-48E7-B07F-982192AD5C9C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "42d8d0b6c07feea91d33ed740a4124b6ec011146",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 735,
+       "id": "Q735"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$419281ED-F6D4-407B-964D-C4AD7C0BB6B4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2fdcba9cf2b02eb5e25608e2b5c18966bcfa9678",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 735,
+       "id": "Q735"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$3EE1AE6E-0B9A-4916-AE14-111CF038D73A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bd199ff31d3a639f3bd6cf5cf3828187436613b5",
+     "datavalue": {
+      "value": "Q25522",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "25beb6eb684514df5b96e607c57798df098ce65f",
+       "datavalue": {
+        "value": "Annelida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6972$5048367D-A798-4B7D-9328-9BFC128DD9DE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "237f11a67beb8056a6a3d87109e2605675d63732",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6975,
+       "id": "Q6975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$3C4C4B48-4940-49BD-9106-2DC53834F3D6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ea0fab5f86c73cda812b5097435d50d5464c694e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 754,
+       "id": "Q754"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$FE5B0543-DDC6-4005-AB9E-16F70605BFC8",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2a7ffc436f619095562b14d1af1d397d5413c642",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6981,
+       "id": "Q6981"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$8FBE71B0-0856-4F24-AF5C-0595D05837E1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9987bbbe8cf83788e03ac56cf47f58b8322fd469",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 750,
+       "id": "Q750"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6972$563AA8BB-F77E-4273-A647-0DEA55FC90B9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

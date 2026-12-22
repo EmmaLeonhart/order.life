@@ -1,0 +1,562 @@
+{
+ "pageid": 14471,
+ "ns": 860,
+ "title": "Item:Q370",
+ "lastrevid": 292138,
+ "modified": "2026-12-22T09:21:01Z",
+ "type": "item",
+ "id": "Q370",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meduson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Anaxydros, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "094ebe12d510f583d6e9ca13dab5c8fc93456bc2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 379,
+       "id": "Q379"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$7E895481-2F06-4D02-9BA5-D417C923E0CC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8f1b55de4ddbc9a8a3e7f20273148b07f85d06c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 380,
+       "id": "Q380"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$FFBF4AB3-C912-4757-9217-8E5EA70350D9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "931d088500d69f089f1be48935a4cd98afff3c8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 362,
+       "id": "Q362"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$1B4917A1-B927-4F8B-AC49-BBD4C3809DBC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "59f3843cb0ab93bf53092d99836f8b4bde9e5afd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 369,
+       "id": "Q369"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$F15413CC-A587-401C-AFED-7B6DD8C880F6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fc10ea3fd519f4e3093cb60aba8acfa0559cf088",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6755,
+       "id": "Q6755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$2EF89EC0-2304-4351-B07D-7E4ED83BF596",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ef6f961149809ba597f8c532410712da05217e3d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6756,
+       "id": "Q6756"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$82E2CB57-CD10-4DA1-BD9C-537B7EA113C1",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8ba296871fc672107043d828af59aaf94d299e2f",
+     "datavalue": {
+      "value": "0fb0a45c-9da1-4330-89c4-946866f51672",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q370$59710790-0932-4447-8C84-429F94BC3988",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "af8b225098d96a85208954f831e45e05b5946ada",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 362,
+       "id": "Q362"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$0F1273AD-0531-4691-BD92-D0522196E926",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q370$B7438BA0-1E8D-4A24-BA83-9E3BA68E8F23",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fb122af97fb9b2746259776b2c77188de117cc23",
+     "datavalue": {
+      "value": "Q6596143",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "af697ce77e2178de7ba51cf33ae6deefcc789555",
+       "datavalue": {
+        "value": "Medusozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "9e0db01feeb570516cc34a9a260f2ace16408665",
+       "datavalue": {
+        "value": "718920",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "fd915e8bcac754495e72dc13484b05e2449677ad",
+       "datavalue": {
+        "value": "10980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "894177afded5cd0aa077c5493123c9cc98b38265",
+       "datavalue": {
+        "value": "4000005",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "0bf48a738fa2c02240db1e4f2c942e28a1111be2",
+       "datavalue": {
+        "value": "62b27c3c-965d-4e21-86ff-ccaf93853523",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "1fd4e5ce475f41fc87b1a963fe973620fe44a590",
+       "datavalue": {
+        "value": "20146",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "0d85514725921345243c6286c64f3c0e56b8996d",
+       "datavalue": {
+        "value": "349684",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "dde5c57a75488b9a6408b31a7b3b4241b42e133d",
+       "datavalue": {
+        "value": "11578",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "713358f9f9cb8bfcab99816f06c22c98f1c1b1b8",
+       "datavalue": {
+        "value": "2777333597",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "dae4d0a18464c7e5ea54b1e7dce8b58d28aa97bc",
+       "datavalue": {
+        "value": "/g/1211qvj0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "9c22bd32c8066a6a37673d978ea099dcfae3bdff",
+       "datavalue": {
+        "value": "Medusozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "3edc5dcd2ca1a32c3d22b15c2721c85693380024",
+       "datavalue": {
+        "value": "58945888",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "e897df44d374df89f82026599d065b577b27f7d5",
+       "datavalue": {
+        "value": "1740301",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P1895",
+     "P1939",
+     "P4807",
+     "P838",
+     "P842",
+     "P7346",
+     "P6366",
+     "P2671",
+     "P6039",
+     "P830",
+     "P850"
+    ],
+    "id": "Q370$F82912EA-613F-4C1F-8ACC-1D0383E33367",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a764e2940acc0bf623d976025bcd438c9e2b47d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6755,
+       "id": "Q6755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$458ED31B-8BFC-4230-BB25-524B29AE1373",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c5a337f8e971dd53e638f7836e87f73ffd04cd47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 361,
+       "id": "Q361"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$5550CF64-46E3-4789-AFB3-0A34F5CFE680",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "bd946c576372971bd2cb91a85be557d450bdd2bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2929,
+       "id": "Q2929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q370$056B3DE3-EF67-484F-8CF2-7373C985324A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Meduson",
+   "badges": []
+  }
+ }
+}

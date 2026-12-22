@@ -1,0 +1,100 @@
+{
+ "pageid": 36313,
+ "ns": 860,
+ "title": "Item:Q4524",
+ "lastrevid": 288440,
+ "modified": "2026-12-15T19:06:15Z",
+ "type": "item",
+ "id": "Q4524",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 24: The Rise of Multicellularity"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4524$1F3AFED0-842E-4F7B-BD96-782538A1423C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0f81c461e0edbb9c5613e6b49511d44fefcaeec1",
+     "datavalue": {
+      "value": "24",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4524$8678520D-B145-4FDA-A002-CD7748819777",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c813a031ee72d397ad34e9e1b8129d1af8be2f07",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4523,
+       "id": "Q4523"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4524$845F38D7-75E4-46E5-A802-3DB678199F54",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "13ff2583e099ac5819ceebf85233196e0772ebfd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4525,
+       "id": "Q4525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4524$2C25F998-C804-4B0A-B12C-A593C38B93E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

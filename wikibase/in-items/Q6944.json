@@ -1,0 +1,117 @@
+{
+ "pageid": 38806,
+ "ns": 860,
+ "title": "Item:Q6944",
+ "lastrevid": 292622,
+ "modified": "2026-12-22T15:33:26Z",
+ "type": "item",
+ "id": "Q6944",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Iodinos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6944$A176AE54-0586-477A-BDDA-E802C55F41B9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "dfdc37dde6f3335af50a70b1589c815a57e12639",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 675,
+       "id": "Q675"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6944$47FB5D8D-FF10-4A78-9138-E274D7CA86FC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6385dd72042cfcab0585653237e1f6ed741294b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 675,
+       "id": "Q675"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6944$5AF4F7B1-2013-4894-8A02-509EFA482E4A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f407e821d0df524c604ac4efdda6c12ecb9a2602",
+     "datavalue": {
+      "value": "Q1103",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5f7ba9b40b92369fb9065cd64766e632f96c324a",
+       "datavalue": {
+        "value": "iodine",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6944$1898EA2A-372E-48E7-A1BA-26F500ED3C5A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,469 @@
+{
+ "pageid": 29549,
+ "ns": 860,
+ "title": "Item:Q818",
+ "lastrevid": 293728,
+ "modified": "2026-12-22T17:24:11Z",
+ "type": "item",
+ "id": "Q818",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agaronia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Olivius, in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4a4f20d004d40c262f996c92793b259a7745249b",
+     "datavalue": {
+      "value": "0aa37706-bef7-4eeb-817b-93801a0c5995",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q818$68BA2354-B09F-4564-8189-542255AA65D5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f738ea5a87d257d79dc921ca83b348758f9a3d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 816,
+       "id": "Q816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q818$D6D1EEA9-901A-4B13-9B29-1E478B37CA76",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q818$1199D862-6EEE-407C-9EC4-9E814BA5C172",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a5c1a617851b9bf4ec72bd35e8da0a1feb4f9c98",
+     "datavalue": {
+      "value": "Q2826426",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bcd2c4788da7c4268f7ae7528462232ddf7c0867",
+       "datavalue": {
+        "value": "Agaronia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "841d94c032b9627948588b44b7a4d459c09403de",
+       "datavalue": {
+        "value": "/m/0bwfr9_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "ea1a1a637dff5ef4148eadc6a9ebb4c064298a0e",
+       "datavalue": {
+        "value": "10728",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4f6b0c843b281c90f062c664369e47b55e114632",
+       "datavalue": {
+        "value": "3055114",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "be9850fbdbeaaa8c71857d594ef30a46d33227a2",
+       "datavalue": {
+        "value": "225055",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "bcd4db296ad52203247e894cbfe27ff25f8e1115",
+       "datavalue": {
+        "value": "3243374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "48a230801fca13da24c7c12dd8d97bd5d8aef668",
+       "datavalue": {
+        "value": "246448",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "5fbfa640a2330f3eaffbb2716d04bc70a7692f55",
+       "datavalue": {
+        "value": "1920595",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "67110cbb6ec8c582154561376151f7c4b0e6a704",
+       "datavalue": {
+        "value": "Agaronia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "50394edf036ad4063b10cd8e61ffdf1590f843bb",
+       "datavalue": {
+        "value": "4060160",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "aa6f1e17ab3afdacaceae425f2ee46f719c908a3",
+       "datavalue": {
+        "value": "1282845",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ff01d6a1a175092987780e8aaf289074d424d9cb",
+       "datavalue": {
+        "value": "2780082737",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "b27877f9e727b6ead66fbbdd67a1cffbecde3a9c",
+       "datavalue": {
+        "value": "206135",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "433863ce8d48ec89259a35fc3e9c13af51333b7c",
+       "datavalue": {
+        "value": "7NNB3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "412c7e0b4148eea21ee80cff660fcc5375e7fbf5",
+       "datavalue": {
+        "value": "C4438493",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "b091159eaa4c28003d34e7d3f9a1d34d62196401",
+       "datavalue": {
+        "value": "739791",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "22e1eb86e85b482355f6d1e61241c6580556e2b5",
+       "datavalue": {
+        "value": "2908079",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "a49c76eba43026ebe0d51f498e6a840af8806e00",
+       "datavalue": {
+        "value": "concept/3574f744-3233-4342-aa2e-864224a86e38",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P850",
+     "P846",
+     "P3151",
+     "P685",
+     "P4024",
+     "P4728",
+     "P5055",
+     "P6366",
+     "P8707",
+     "P10585",
+     "P2892",
+     "P3606",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q818$A73D7494-FAD9-4394-A757-9BAAFB2C0FA7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "50507bf0a2056ccbd54480a916c0bbb1119a6c5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7024,
+       "id": "Q7024"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q818$E8855638-A1D8-4CFE-91B1-06E3FA35BE21",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "188e1ff887006b7618defccbd92d24ceaad3f72e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7026,
+       "id": "Q7026"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q818$8CDDC0E3-8CC1-4752-BFB9-728F879DFDF3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8fa97be66bf0aba0a4a2cac624fd993eb1661c36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7026,
+       "id": "Q7026"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q818$CA40749C-6AC5-4D9D-B918-808246A5B712",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Agaronia",
+   "badges": []
+  }
+ }
+}

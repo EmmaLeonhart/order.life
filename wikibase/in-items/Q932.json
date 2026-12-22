@@ -1,0 +1,677 @@
+{
+ "pageid": 29663,
+ "ns": 860,
+ "title": "Item:Q932",
+ "lastrevid": 293942,
+ "modified": "2026-12-22T17:45:31Z",
+ "type": "item",
+ "id": "Q932",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paguros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Anomuron's son, father of the hermit crabs, in the Gaiad (chapter 55)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9860a97d6371ec96b4d9e4ae018f709e7afb63d9",
+     "datavalue": {
+      "value": "22c64980-fef6-40ac-bbab-23f9bdad76de",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q932$79476270-69CC-4685-80A3-74E4654D7501",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a6991ca3857eb2d813443fd11aeee3fc0075e1e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 930,
+       "id": "Q930"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q932$9582A255-E4D0-4CC7-AFD6-66ABDF2F0392",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q932$ECE6B92F-4A15-45B1-B3B4-A548059C196F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8618a01244ff58fe64ca5b80636ef6a2a69e7a91",
+     "datavalue": {
+      "value": "Q273291",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "18f18979570c0d61f14b40d7e963e0faf12d0917",
+       "datavalue": {
+        "value": "Paguroidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "e541490ca4e589b13fbe3468add11d0f34bded27",
+       "datavalue": {
+        "value": "00574178",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "e6ae76c58442b69f6eb20fdcf02eb31fca9f673f",
+       "datavalue": {
+        "value": "6744",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "667c603ab93b78263f4b90720a3aba765d2e22a1",
+       "datavalue": {
+        "value": "206947",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4f96d1281cca0a67f4c01e2f9ffd066be681977d",
+       "datavalue": {
+        "value": "/m/01p7ws",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "2dae4dcbc5b547951999b9d978f24d0d2807bbd6",
+       "datavalue": {
+        "value": "106687",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "7ad5ea7cc462b084e531fa0beeaedc1174126548",
+       "datavalue": {
+        "value": "2003387",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "c9507635a65fe191a6c12c41154c3ccfb4b09611",
+       "datavalue": {
+        "value": "4151406-3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2464": [
+      {
+       "snaktype": "value",
+       "property": "P2464",
+       "hash": "a33cc6bac492608eab8542e396649058275dffdc",
+       "datavalue": {
+        "value": "354377",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "60327e7525ad1949caa551698211607a9c8ecba5",
+       "datavalue": {
+        "value": "NHMSYS0021049580",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "bc3b342e448f3c01ba898ee07ab5aefbfbae3e05",
+       "datavalue": {
+        "value": "Hermit-Crabs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "dd421257fba1bae3f12f618ce45cea1a1b0a137e",
+       "datavalue": {
+        "value": "hermit-crabs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "27a540dcbe4e71dba0e98bfd2d6b684afc7f473b",
+       "datavalue": {
+        "value": "63294",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "29147d35f5fa377ca09a48a07e46efa060b22228",
+       "datavalue": {
+        "value": "animal/hermit-crab",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "1debb3b6c635c4ed98d81128ae9ffebc317c97eb",
+       "datavalue": {
+        "value": "023119",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "20529603dbd3959b4588c8b2dbf4629e0d49f49e",
+       "datavalue": {
+        "value": "47398",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "dcc7402dfa0831ec75dbf3455da547351460d646",
+       "datavalue": {
+        "value": "2780620755",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "9438ab63eaf2eff6c6fba9353b32f401ec8f9195",
+       "datavalue": {
+        "value": "Crab-Hermit",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "945664f20d349994782c912731bf4841f71d856d",
+       "datavalue": {
+        "value": "Hermit_crab-KDAAN",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "509c7711b1ac5c3cbcd1ffb33b651a6ad7e2d80b",
+       "datavalue": {
+        "value": "01988855-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "57a07b3fb81533b9a42ebf6ed7054e2b527762d3",
+       "datavalue": {
+        "value": "sh85060411",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "84e137b43823f22ad134e51456092a4557da5708",
+       "datavalue": {
+        "value": "987007557902905171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "0c98d84e96f2b2480b7e8832ba6ed7eb5b98660d",
+       "datavalue": {
+        "value": "Paguroidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "e30208ecd28119f7b66a4ca35d212e60c58acad8",
+       "datavalue": {
+        "value": "C2780620755",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "65f402c03b94a8453117b5e9f03bf7058c99b2a7",
+       "datavalue": {
+        "value": "ph225446",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "3719a67f12fc6568da90b0db7c17f28f35b0ab03",
+       "datavalue": {
+        "value": "46503911",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11196": [
+      {
+       "snaktype": "value",
+       "property": "P11196",
+       "hash": "3a26d07aebf8d738c984f1764575b62b96a60212",
+       "datavalue": {
+        "value": "寄居蟹",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12253": [
+      {
+       "snaktype": "value",
+       "property": "P12253",
+       "hash": "e457b184ca6987b8736177c56caef6d3de30516c",
+       "datavalue": {
+        "value": "nookipedia:Hermit_crab",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "2d75532c26d04a24e83de2443d9d7d5a21a9261a",
+       "datavalue": {
+        "value": "hermit_crab",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "cc01f7f280e5993307c5634eef30e6a497cfb192",
+       "datavalue": {
+        "value": "i45792",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "4fdba20e79ac7ec60cfb7e76a8df7a74a743c267",
+       "datavalue": {
+        "value": "concept/14ad0611-68aa-4c8e-a832-ca55fcd1a8d3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "d86542d61beac30f65b4657e5a3a84a12e88f4f2",
+       "datavalue": {
+        "value": "0308874-poustevnicci",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "ddceebb1693652a9715326398f6b810f7f113075",
+       "datavalue": {
+        "value": "hermit-crabs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "df07f81f4522f1be504cde7b936ca7b5c45d774b",
+       "datavalue": {
+        "value": "100599",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P349",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P227",
+     "P2464",
+     "P3240",
+     "P3417",
+     "P3827",
+     "P842",
+     "P1417",
+     "P4746",
+     "P3151",
+     "P6366",
+     "P8408",
+     "P7502",
+     "P8814",
+     "P244",
+     "P8189",
+     "P6039",
+     "P10283",
+     "P691",
+     "P830",
+     "P11196",
+     "P12253",
+     "P11137",
+     "P5063",
+     "P13591",
+     "P9322",
+     "P13772",
+     "P4802"
+    ],
+    "id": "Q932$D1386A65-43B0-4F17-B782-C374225B1889",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a88cc524cede37b99a2241d73b2b506ac287e47b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7076,
+       "id": "Q7076"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q932$714B0E07-1CDD-4FFD-9FEB-540DCEDAB8E7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "501be2d7747a20747164448d9a3b3025d357da8d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7077,
+       "id": "Q7077"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q932$071025BC-2AB8-45D3-91B8-9C89C2DBB192",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b3583e34955331fed32456b2a53f0cb06f1f3300",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7077,
+       "id": "Q7077"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q932$4CD8E2B3-02CF-43C2-8E42-CC1DA6F207F6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Paguros",
+   "badges": []
+  }
+ }
+}

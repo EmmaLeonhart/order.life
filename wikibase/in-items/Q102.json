@@ -1,0 +1,291 @@
+{
+ "pageid": 14203,
+ "ns": 860,
+ "title": "Item:Q102",
+ "lastrevid": 291838,
+ "modified": "2026-12-22T08:49:01Z",
+ "type": "item",
+ "id": "Q102",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thora"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Asgarda, in the Gaiad (chapter 16)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b01a377643ed70a8cf519ee6a94dda97e8fe6d53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$A8620C90-DB58-40A7-9074-5F722E8BFBC9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "deef869825966dc539aea07085bffcf60432bd7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 100,
+       "id": "Q100"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$BB8E2645-D0D2-4AE0-B299-62A21097F56F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5ca9f61a5311d710503ce809b0a93826d3068a43",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 101,
+       "id": "Q101"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$F2C2F449-A011-4B75-9409-13AB732DC994",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d7eefa7c2152c82119d2cbf5bbc8379525449842",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 103,
+       "id": "Q103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$11A4C66F-0183-4CC1-A73C-54DADB079A4A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "243b727bff0b154dd0cfc8eb49a3835a6e24d3bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 104,
+       "id": "Q104"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$0D5A3D70-4BF9-43C2-B5F7-51BA3DCE0D16",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d06c44e9b9c345b99fc60c301cc285dc2a505cf4",
+     "datavalue": {
+      "value": "Q27668676",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4d1a455cae21b5d0e8efd476b93ecf6d1c31128a",
+       "datavalue": {
+        "value": "Thorarchaeota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q102$8AF8A53B-36C7-4FCA-B447-76367442D489",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "cbcb4637f50fd963ed093051012be35203b055d6",
+     "datavalue": {
+      "value": "a9f3c620-04d1-418f-9723-f9e2b3b7488d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q102$772D0DFF-CBB6-4D52-813D-8468FA56E6B0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$5898416F-7239-4403-8F20-2CD85174D65A",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "5e0fee8c812085e2dbaf7fea57ac75865bc6892d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q102$2EB35CC1-28E3-4898-9A24-B8482AD94502",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q102$20AEAABF-B003-4190-AA2D-32F66196847B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thora",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 14368,
+ "ns": 860,
+ "title": "Item:Q267",
+ "lastrevid": 276203,
+ "modified": "2026-12-14T11:05:19Z",
+ "type": "item",
+ "id": "Q267",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zoe Xanthella's parent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Zoe Xanthella's grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7903a5c750736cc9b3b1a8bc1321316c524ae557",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 272,
+       "id": "Q272"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q267$7BAB2756-8719-4AB1-919B-D94BFC9C0E6B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3f0cf7fd79c57dba728e3cea34d10b2583ab4536",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 260,
+       "id": "Q260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q267$0EAFC76E-D850-4F5B-AAF0-5D1BCBCCE4F2",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "49cbe371c9ebf4b535ffaedd5e75faca5232af73",
+     "datavalue": {
+      "value": "88e985e0-dc1f-4d10-81f8-90c553a902ab",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q267$46702AC5-C176-471D-8E3A-EA62AC60AB48",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "04e00921e990a10e4f9bc7e9f3bdc25faa3bd060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2893,
+       "id": "Q2893"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q267$9CCE78DA-11EB-4F05-B1A8-AD8D4F4EB709",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "289c34e9c8b30154b30233e70fe52d009a88b332",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 260,
+       "id": "Q260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q267$7C48E2C3-9B98-492D-981E-94FBFBBA23E8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q267$E5D11746-41CF-487B-8AD3-5BC6E614A90B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Zoe Xanthella's parent",
+   "badges": []
+  }
+ }
+}

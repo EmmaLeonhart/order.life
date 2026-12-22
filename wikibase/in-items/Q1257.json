@@ -1,0 +1,104 @@
+{
+ "pageid": 29988,
+ "ns": 860,
+ "title": "Item:Q1257",
+ "lastrevid": 274428,
+ "modified": "2026-12-14T09:22:43Z",
+ "type": "item",
+ "id": "Q1257",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nanna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the moon-god of Ur, in the Gaiad (chapter 146)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ca0504bf2ad632d55bc5da840ef7f6cd560cfc84",
+     "datavalue": {
+      "value": "f2975e9d-a58d-4678-99b6-4c21fb10c442",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1257$001FC1E2-2418-489C-8F13-5E989F540EAE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1257$C830D677-49E7-4F03-8D93-14BE77605142",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nanna",
+   "badges": []
+  }
+ }
+}

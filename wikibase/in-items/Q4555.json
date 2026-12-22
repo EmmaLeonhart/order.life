@@ -1,0 +1,100 @@
+{
+ "pageid": 36344,
+ "ns": 860,
+ "title": "Item:Q4555",
+ "lastrevid": 288471,
+ "modified": "2026-12-15T19:08:39Z",
+ "type": "item",
+ "id": "Q4555",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 55: The {{c|90831|Forest}} {{c|90832|Cathedral}}"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4555$43ECB907-B9E0-423E-BEBA-03CEFC25A86F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6a6542ae5ae669788b67f4630ce9383b09f22934",
+     "datavalue": {
+      "value": "55",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4555$834D1DCA-FDB6-45A6-B5C2-B46A577F18A6",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "095087be895a6bac5bb1619dbb79c628c370e556",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4554,
+       "id": "Q4554"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4555$2D24CADF-13CC-42D6-B017-00787C0FEE03",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "e398f3ada5e06cd0eb79c07affe73258aa1ad02e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4556,
+       "id": "Q4556"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4555$0F1EF929-3462-47ED-9511-A27F649DD903",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

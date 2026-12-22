@@ -1,0 +1,197 @@
+{
+ "pageid": 30572,
+ "ns": 860,
+ "title": "Item:Q1841",
+ "lastrevid": 291749,
+ "modified": "2026-12-22T08:32:46Z",
+ "type": "item",
+ "id": "Q1841",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gurandukht"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Gurandukht"
+  },
+  "es": {
+   "language": "es",
+   "value": "Gurandukht"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Гурандухт"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "David the Builder's Cuman bride, in the Gaiad (chapter 202)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "71629cbf9491db63fc16a0120083c46615f77c9c",
+     "datavalue": {
+      "value": "14c47791-8ecb-4e46-b2e2-b1abc0c9fd1e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1841$A7E0FE6C-AC57-4BFB-86F1-8A77C638EBDE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "879afc446846ee04b1e573ea6a481163330ef39c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1840,
+       "id": "Q1840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1841$E116640B-F838-47BF-95C2-F9DE86474073",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1841$D77EE540-F90E-46CA-B47A-99353534F751",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8e0b67627485965e98e178bad67f75e23867bb2d",
+     "datavalue": {
+      "value": "Q28152073",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "be45eb7a0998620cc4414653a921911c48fdbf79",
+       "datavalue": {
+        "value": "Gurandukht",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1841$8BEB05CC-6224-4355-B8E1-5A6D51AA6F51",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Gurandukht",
+   "badges": []
+  }
+ }
+}

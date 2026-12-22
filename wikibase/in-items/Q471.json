@@ -1,0 +1,238 @@
+{
+ "pageid": 14572,
+ "ns": 860,
+ "title": "Item:Q471",
+ "lastrevid": 294562,
+ "modified": "2026-12-22T18:49:44Z",
+ "type": "item",
+ "id": "Q471",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ptycho"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Arthur Ironfoot, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fcb690298fcfe4770270c0d8f481234f97ecb8c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 918,
+       "id": "Q918"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q471$5E5FC8FB-6ED2-4B1A-A324-B80FE9E0CDA8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "eb06c76434afb3d9d2828f2c94d17d5887367699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 472,
+       "id": "Q472"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q471$95AA36D4-CFA0-4753-9949-774D6F9BF6D3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c1284e93bc3847ad2ab68eefb715533110c32df1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 473,
+       "id": "Q473"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q471$0CB4BB67-D214-4503-BDE7-8364F7ECC867",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "12eeab6eb100698a504f3891eed6bb0461e089c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 474,
+       "id": "Q474"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q471$6BFA51B6-6D67-479D-809D-64CBE0CDA158",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "37ed56856c89677e0e190759cca8089eb353d447",
+     "datavalue": {
+      "value": "89f1c276-0d93-44a6-bb0a-f92c0a6a3805",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q471$E507C686-18AC-42D4-BBB8-06A93CCB3EF4",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "eb3ae18dd8e3222bc4695eef5ead58661f371699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 464,
+       "id": "Q464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q471$C9EEDA89-F91B-4F5E-94ED-93C039269615",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q471$4378B235-DABA-4DD3-9A9A-B2ABF7DECAE9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "d318702138a394b58464754ef161708df7b38c08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2955,
+       "id": "Q2955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q471$D02F81F0-FC77-412F-A972-D834FA9345DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ptycho",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36324,
+ "ns": 860,
+ "title": "Item:Q4535",
+ "lastrevid": 288451,
+ "modified": "2026-12-15T19:07:06Z",
+ "type": "item",
+ "id": "Q4535",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 35: The Three Great Houses"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4535$D65C81C0-28FC-4B01-9136-1D3B15D05AA0",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "d740cac90d200e5debed9a62312f8fc6a50b9804",
+     "datavalue": {
+      "value": "35",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4535$6EDB72B7-30A3-4E7A-BFA2-81AEC27AE2C8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "0bd39c82cde08f5d82d43827326a79b31efc1766",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4534,
+       "id": "Q4534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4535$EC302278-80A7-4ABD-AC70-DA475B82B36A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a3e2a4f1d8377826f2693b58d74bb1ac997e604b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4536,
+       "id": "Q4536"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4535$664A5F5D-A3D3-4831-B430-D8E45F0D246A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

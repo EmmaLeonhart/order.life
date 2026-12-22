@@ -1,0 +1,334 @@
+{
+ "pageid": 29618,
+ "ns": 860,
+ "title": "Item:Q887",
+ "lastrevid": 293909,
+ "modified": "2026-12-22T17:42:24Z",
+ "type": "item",
+ "id": "Q887",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pituri"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Osteos' son, the long snout, in the Gaiad (chapter 52)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9bfa5176e9a96fbb4f0e3ad4533d281b958de4c4",
+     "datavalue": {
+      "value": "16657d64-41d0-4128-8f7d-470d6b86317b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q887$25C95FC0-C114-4E35-BDF1-86F402B36878",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dcadf98af9bb16e37170f68bb84091f80e8bf88f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 888,
+       "id": "Q888"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q887$281E2D8D-5CED-4532-8871-49C6936DE2EC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "883871788f5b51f2753e1580d89b5c99b5b97eb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 885,
+       "id": "Q885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q887$E02068AC-D19C-4F7B-BAC8-024191360081",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q887$F96906C3-D7F7-428D-9A8F-7F97194B0BD9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6380ee33cb541de884c2b37bd3573c827a20c7f6",
+     "datavalue": {
+      "value": "Q134520",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a3b8f680a9ed0b153183a1bd02e244cd7c3e05e5",
+       "datavalue": {
+        "value": "Pituriaspida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "521a2ff4d7c3bd717c40652028a8a358920d540b",
+       "datavalue": {
+        "value": "/m/073_dg",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "60b3a18e44b5c225afff192ca29182a72ce08794",
+       "datavalue": {
+        "value": "3014435",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a503601c2652dddb07269ef9b4e274e9a0adf186",
+       "datavalue": {
+        "value": "226957",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842"
+    ],
+    "id": "Q887$44A936F5-9DD3-4C75-8DB7-8FD24FD51091",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "573eaf707fa6f61f27a8f7da18033eaf768b5d3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7065,
+       "id": "Q7065"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q887$D2711DB8-B9BC-4113-8558-BED7513D150A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "82d22cadc0cc60a992b06758e0fa920ff52fbc6c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7067,
+       "id": "Q7067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q887$3546E554-7449-4B2D-AAD6-7F90D9644686",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9d7612ba862424e75934843e8059848a4f69650a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7067,
+       "id": "Q7067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q887$EDB6C77C-C512-499F-AAD1-61C2DC23DD41",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Pituri",
+   "badges": []
+  }
+ }
+}

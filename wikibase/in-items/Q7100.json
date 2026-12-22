@@ -1,0 +1,117 @@
+{
+ "pageid": 38962,
+ "ns": 860,
+ "title": "Item:Q7100",
+ "lastrevid": 292778,
+ "modified": "2026-12-22T15:49:02Z",
+ "type": "item",
+ "id": "Q7100",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Penicillia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7100$8D1C24B4-62EF-4493-BE2B-30A0D2BC3931",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fe940b0ec2a67015118f25af0aa809277ed5f674",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 976,
+       "id": "Q976"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7100$BF4A8855-72D8-4A74-91C8-C36BA2B9F10B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "14869fde5db7d6575b4a49c28a75f6d7cd83e056",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 976,
+       "id": "Q976"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7100$5B67F8B9-E6E6-4D88-B44B-9F68AFA71ADC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3240d0919b6e04c47bc362ff833241015bb5e1e2",
+     "datavalue": {
+      "value": "Q843136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9d60a0456ad832330fa97cd9acb4635992c4ec2c",
+       "datavalue": {
+        "value": "Penicillium",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7100$E3889960-1F49-40DD-8658-6CAB09F2BCEF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

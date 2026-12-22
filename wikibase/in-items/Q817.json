@@ -1,0 +1,502 @@
+{
+ "pageid": 29548,
+ "ns": 860,
+ "title": "Item:Q817",
+ "lastrevid": 293722,
+ "modified": "2026-12-22T17:23:34Z",
+ "type": "item",
+ "id": "Q817",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olivella"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Olivius, in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b2f26b17de9b873d79f1b5d05b12f57ad32d3eb9",
+     "datavalue": {
+      "value": "e44a6ba1-3ed3-40e1-95a6-1127201b1e2c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q817$130A4C91-7D37-41DE-891C-685E714F52D2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f738ea5a87d257d79dc921ca83b348758f9a3d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 816,
+       "id": "Q816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q817$4AC6C486-3C03-4E00-8B92-2134AFDD9F86",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q817$B0823602-A697-4BFB-AC42-60A111475669",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0bd2b5168aacdf86412bf29fa2f366c32587e3ef",
+     "datavalue": {
+      "value": "Q4943481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7036fec154296b86ff1b5472f706af9ecb1ebbe7",
+       "datavalue": {
+        "value": "Olivella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "883e0ad5ac49407807c1c70073b157bac43becaf",
+       "datavalue": {
+        "value": "51192",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "14ad42deb7e1dbef5b9782212971b92cddf12a3d",
+       "datavalue": {
+        "value": "604253",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "31fef787d0bea3a8e36d0b8317d4e0ed47ea8c62",
+       "datavalue": {
+        "value": "74224",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "d312843eff2eadcd512b13eaff4cdbeebe2377c2",
+       "datavalue": {
+        "value": "138274",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f1d6994b01ce0fac732d922d3aaa11712dc2f86b",
+       "datavalue": {
+        "value": "11446",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "8b2c22d61686f56780bece21ed590428e1849663",
+       "datavalue": {
+        "value": "11488",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "93af5a3f9b916e51c19e841c97747227650c0f8b",
+       "datavalue": {
+        "value": "2302757",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "b3092c514bf600a06e00d0a24d7cdf6e56403e30",
+       "datavalue": {
+        "value": "05de065e-2f03-4055-81eb-c139720616d8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b039ff1ecebf33c08a225ac6852a918679240614",
+       "datavalue": {
+        "value": "1426250",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "02640dffc61b01361c7008527f5d3f8b08bcd511",
+       "datavalue": {
+        "value": "61806",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1974c85c8617a78768e6ab1ef6e3d7eb51c71936",
+       "datavalue": {
+        "value": "2780745344",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "797e06a23954f28053baeb1e86cf4be743cb488a",
+       "datavalue": {
+        "value": "/m/080khhc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "3366f75ab210bcd8c1e0378756f70ec2c9c231d8",
+       "datavalue": {
+        "value": "148872",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "a9ecd23ba030693d249b5ee4325829b0754f67ee",
+       "datavalue": {
+        "value": "212033",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "f1375387b2a5aa69e17e914637f057ade05df502",
+       "datavalue": {
+        "value": "7PB77",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c4a9953ebc98a74426742c0b3960dc9e264de230",
+       "datavalue": {
+        "value": "C2772933",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "cf5cce88fbe4c48103e32e8987625d9b484ccfe1",
+       "datavalue": {
+        "value": "554625",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "56caa1cc29e551bed3f05afdbc54aee84461b1ff",
+       "datavalue": {
+        "value": "7496790",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "bc27528b8c3b03841c97055fb2ffbfe7d4793226",
+       "datavalue": {
+        "value": "concept/4b6f1dea-2b60-4bdb-8204-580451f15381",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "afef63f6923732a7b594b96198be1ede1bde4856",
+       "datavalue": {
+        "value": "314411f8-c0e1-423f-99c8-e3dfa5595caf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P685",
+     "P815",
+     "P850",
+     "P842",
+     "P846",
+     "P2752",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P646",
+     "P3606",
+     "P8707",
+     "P10585",
+     "P2892",
+     "P9157",
+     "P13591",
+     "P12292"
+    ],
+    "id": "Q817$C31B307B-441A-47F1-BDCC-AE5062FD31E8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "50507bf0a2056ccbd54480a916c0bbb1119a6c5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7024,
+       "id": "Q7024"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q817$0C420784-E230-4981-AF9C-8EB7B000A895",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6eec90fd216a5a3d1db4b599c056a2f0fcb0a890",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7025,
+       "id": "Q7025"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q817$55D52521-8367-4DB1-B70C-DCE52C039E30",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e597caed881b653495f89fc9c682f5b62cd5fbe1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7025,
+       "id": "Q7025"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q817$9DC6A3E5-F60C-4C38-879B-98C1DD840457",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Olivella",
+   "badges": []
+  }
+ }
+}

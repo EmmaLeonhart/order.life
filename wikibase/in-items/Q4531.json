@@ -1,0 +1,100 @@
+{
+ "pageid": 36320,
+ "ns": 860,
+ "title": "Item:Q4531",
+ "lastrevid": 288447,
+ "modified": "2026-12-15T19:06:48Z",
+ "type": "item",
+ "id": "Q4531",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 31: Rodinia Supercontinent Forms"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4531$212FF583-F54B-43A7-9FBE-EC57526CD36A",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "01695eb28e0d7caabee4b1deb26ba303c8fd5c39",
+     "datavalue": {
+      "value": "31",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4531$9E53CAC6-995A-470E-BC30-42BE45C42DB3",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "31b546dd199235fd2653afe2f7847a2beb6f628d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4530,
+       "id": "Q4530"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4531$596D6D95-5D28-409A-B8B4-1A30DCFA8B32",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "601bd3c83774a00417330e98172f90b91e2c7208",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4532,
+       "id": "Q4532"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4531$4B54AD6D-A33E-4537-980F-B21ECFB45B83",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

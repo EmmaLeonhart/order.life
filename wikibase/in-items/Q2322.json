@@ -1,0 +1,235 @@
+{
+ "pageid": 31053,
+ "ns": 860,
+ "title": "Item:Q2322",
+ "lastrevid": 282252,
+ "modified": "2026-12-15T14:06:35Z",
+ "type": "item",
+ "id": "Q2322",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gordon"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "غوردون (عبد)"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Gordon"
+  },
+  "de": {
+   "language": "de",
+   "value": "Gordon"
+  },
+  "es": {
+   "language": "es",
+   "value": "Gordon"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Gordon"
+  },
+  "he": {
+   "language": "he",
+   "value": "גורדון"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Gordon"
+  },
+  "it": {
+   "language": "it",
+   "value": "Gordon"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Gordon"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Gordon (niewolnik)"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Gordon (escravo)"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Гордон"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Gordon"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "高登"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who fought for the throne, in the Gaiad (chapter 300)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4a56b06f033facd6c39de6efd3215f5c06d2ae1c",
+     "datavalue": {
+      "value": "a3d6de67-5294-47e9-8577-1a741d7276da",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2322$8690319C-10AB-4A3C-A505-1D3749371266",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2322$19B54680-9CF0-4B23-A48C-289FA6958CA8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1bda9386559f75549ac5d92e4d349ce814252e71",
+     "datavalue": {
+      "value": "Q16200625",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c9342a3ccaf26d0d91f1bc1262b5e7aeefe645d5",
+       "datavalue": {
+        "value": "Gordon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2322$D2B1DA66-A69C-4F1D-B20C-9DAC8C8524CB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e9dfde757c05820b0360b3041ca4d32ead9b2ebb",
+     "datavalue": {
+      "value": {
+       "time": "+1900-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2322$C18BFBC3-4B5F-4809-81AF-91B6EF72425F",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "b6c9579b711d7fcaa3edc28bab63905aa03122fe",
+     "datavalue": {
+      "value": "/m/0wy0f1k",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2322$903117EC-4AD3-4084-84BC-93D7E86EC48C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Gordon",
+   "badges": []
+  }
+ }
+}

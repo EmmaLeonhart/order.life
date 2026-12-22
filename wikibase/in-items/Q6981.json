@@ -1,0 +1,159 @@
+{
+ "pageid": 38843,
+ "ns": 860,
+ "title": "Item:Q6981",
+ "lastrevid": 292659,
+ "modified": "2026-12-22T15:37:12Z",
+ "type": "item",
+ "id": "Q6981",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ribbona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6981$8E708C26-A5E9-47F1-AD6C-9867DB465E55",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9b02ca4b1f76b5625455f166eb9ebf06f36ba18c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 750,
+       "id": "Q750"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6981$4A3286A0-F335-41DA-AC2D-0772EB19B896",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bef6cd5a4fad30f8a9b4c55acbc97a1f59a25468",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 750,
+       "id": "Q750"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6981$5BA81E46-657E-4889-8420-2358A634726B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1aeb73c147114e4d3d08b67c8d1a792c49f348a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 735,
+       "id": "Q735"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6981$D5A1B443-0CF6-4469-8E64-574AE216BC56",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d23dc6521a0ff07b79960b35460e0d91bc71a44f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6972,
+       "id": "Q6972"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6981$4B1173FE-2EE6-4583-823F-92F433008A7B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "46929fe16c58c8fc9723e5c62d29e549a4fe76b8",
+     "datavalue": {
+      "value": "Q185631",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b2c2df2ffa63a8621c1893b3b33d31114ab0307f",
+       "datavalue": {
+        "value": "Nemertea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6981$54606FC7-408A-4BF6-9A54-7CE924662C33",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

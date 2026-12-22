@@ -1,0 +1,100 @@
+{
+ "pageid": 36412,
+ "ns": 860,
+ "title": "Item:Q4623",
+ "lastrevid": 288539,
+ "modified": "2026-12-15T19:13:43Z",
+ "type": "item",
+ "id": "Q4623",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 123: The Rodents"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4623$5BD25127-9248-40EF-974E-060A997AD5FD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "8eeac3a3646d1faeccf132d9eb122ef7970ee19d",
+     "datavalue": {
+      "value": "123",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4623$8EF68963-102F-4C36-978C-0CCF81438A6E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3a10168b550e9ff15fb1cf7aff91eadd5ed07440",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4622,
+       "id": "Q4622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4623$65136398-2A74-4E36-8405-1273000405AE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f9b20222d82347244b84ccdbeb34141daa6f49b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4624,
+       "id": "Q4624"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4623$C870FFA1-C1A8-4A66-AE2B-BC91C30DBAA4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

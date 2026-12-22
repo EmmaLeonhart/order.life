@@ -1,0 +1,117 @@
+{
+ "pageid": 38850,
+ "ns": 860,
+ "title": "Item:Q6988",
+ "lastrevid": 292666,
+ "modified": "2026-12-22T15:37:53Z",
+ "type": "item",
+ "id": "Q6988",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Squidworma"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6988$BA34F822-AACC-490C-845E-FAB468021478",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c6d1c1ba368d8c7beca0ede3fe733961c96f3da9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 758,
+       "id": "Q758"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6988$FBF60D2D-A32F-4B5E-ABC6-D791707D5E42",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8e986cb849ea1baf7c3e107f9f4269edcaa3d654",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 758,
+       "id": "Q758"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6988$B218EDD4-B13B-44B1-BA2F-057FBD8D3327",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7b2658cbf5340561c85b9f9fff57550fe01cf0b3",
+     "datavalue": {
+      "value": "Q15303032",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4cad5c006a01442b89796d62a6ef3187114c42ca",
+       "datavalue": {
+        "value": "Teuthidodrilus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6988$1C2E2E8D-699F-4B75-95AB-FF745E41A943",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,504 @@
+{
+ "pageid": 30379,
+ "ns": 860,
+ "title": "Item:Q1648",
+ "lastrevid": 281613,
+ "modified": "2026-12-15T13:17:40Z",
+ "type": "item",
+ "id": "Q1648",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kartir"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Kartir"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Kartír"
+  },
+  "de": {
+   "language": "de",
+   "value": "Kartir"
+  },
+  "es": {
+   "language": "es",
+   "value": "Kartir"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "کرتیر"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Kartir"
+  },
+  "he": {
+   "language": "he",
+   "value": "קרתיר"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Կարտիր"
+  },
+  "it": {
+   "language": "it",
+   "value": "Kartir"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "カルティール"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "카르티르"
+  },
+  "ku": {
+   "language": "ku",
+   "value": "Karder"
+  },
+  "ku-arab": {
+   "language": "ku-arab",
+   "value": "کاردەر"
+  },
+  "ku-latn": {
+   "language": "ku-latn",
+   "value": "Karder"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Kerdir"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Kartir"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Carteir"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Carteir"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Картир"
+  },
+  "sk": {
+   "language": "sk",
+   "value": "Kartír"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Kartir"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Kartir"
+  },
+  "tg": {
+   "language": "tg",
+   "value": "Картир"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Kartir"
+  },
+  "tt": {
+   "language": "tt",
+   "value": "Картир"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "卡蒂爾"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "科提尔"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "科提尔"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "科提爾"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the high priest who struck the rivals, in the Gaiad (chapter 186)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ded5bd0fa48b2a482e0f03ee8e4b57c05dc6e76d",
+     "datavalue": {
+      "value": "880cf9d8-39c2-4b91-8b55-64b9a2c7b67f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$D17A2593-537E-470E-863D-BCC51C029B27",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1648$A2967C4C-3962-4B5C-A74B-8730046F7BB0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b0587a400102f763b39137ef2363249ebc9c9f5a",
+     "datavalue": {
+      "value": "Q557619",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bc30075c88adf913e9faa1d84299e9af83a99651",
+       "datavalue": {
+        "value": "Kartir",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1648$25284612-20A5-43A9-B25C-386B0E33FD58",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "0187b584cf2f4d6edc6892c390bfb655987c492e",
+     "datavalue": {
+      "value": "/m/025ts5y",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$ED525C1C-01EF-410C-840C-379F10854509",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1f940987cf93f1063164ecc8aee3316a0073abb8",
+     "datavalue": {
+      "value": {
+       "time": "+0300-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1648$142B4877-0745-42EF-80A4-B63FE3E6ED55",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dde7a5078b987f8b029bc78c9bfc0e7b5a63582c",
+     "datavalue": {
+      "value": {
+       "time": "+0300-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1648$BA06582E-4404-496E-8389-D9A8A1D9A569",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "3e217573330b09cb5961d36e6e494eac67ff72cb",
+     "datavalue": {
+      "value": "biography/Karter",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$31E82813-A6C8-4E23-9C25-29CCC7600A62",
+    "rank": "normal"
+   }
+  ],
+  "P3021": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3021",
+     "hash": "9f838d972756be9e60a97bc57091a0738efd5654",
+     "datavalue": {
+      "value": "kartir",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$712B978B-1431-4AAD-AD6F-2962F492ABF2",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "fbd1b1d690407c05957be58e266f27678d462058",
+     "datavalue": {
+      "value": "cnp00554685",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$58C45D0B-574E-4EAA-AACD-052596C9677B",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "545a03c5a7b1afaa8e4cf51ead6e555e7358d7d4",
+     "datavalue": {
+      "value": "987007273206605171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$DA06220E-F350-47B7-A03B-75C8B10262ED",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "5d7ecad5f21b0a1229b77a327901661f67b73291",
+     "datavalue": {
+      "value": "1828044",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$BC4E7A08-EB1A-46B1-8A6E-CE4D5BE1F5BE",
+    "rank": "normal"
+   }
+  ],
+  "P12597": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12597",
+     "hash": "3a86ed66c22b66dd8578a9f6bb3fcfb80a862d95",
+     "datavalue": {
+      "value": "66096",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$9E00161E-CC23-4C7F-9C65-98A7C4B8EC38",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "7740091af9f8e7ae1455c3bd8f295c8cfb654b08",
+     "datavalue": {
+      "value": "18586696",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$D0D3D8A5-3645-4B77-915A-D3674CF1587B",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "b8ac6c1b1ef5dc18e987611a862deff9a207a6bf",
+     "datavalue": {
+      "value": "13099252",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$446712F2-F0F5-42DC-B508-00B27CAA3FEC",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "c9a68bf2ea14bf95041162bed17998f8d38263f3",
+     "datavalue": {
+      "value": "n82270595",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$5C9C92C7-87E9-455D-AEA4-0008A7C06AC4",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "6fe74979c65879d25274fb59aac950e4eb9929a7",
+     "datavalue": {
+      "value": "118560344",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$23B585FA-E8B3-45B0-A489-EB53BB7D13F9",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "634dcd1d12591591b1716ddfaf0b542852c6e3c9",
+     "datavalue": {
+      "value": "118560344",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1648$E0078330-8B09-4E49-A784-2BA3D34C7EB8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Kartir",
+   "badges": []
+  }
+ }
+}

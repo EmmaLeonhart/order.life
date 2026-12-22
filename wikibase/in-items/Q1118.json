@@ -1,0 +1,349 @@
+{
+ "pageid": 29849,
+ "ns": 860,
+ "title": "Item:Q1118",
+ "lastrevid": 294365,
+ "modified": "2026-12-22T18:28:22Z",
+ "type": "item",
+ "id": "Q1118",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tanystros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the long-necked fisher of the Triassic shore, in the Gaiad (chapter 87)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "10775feebe18c14c9e62633615833593b273b141",
+     "datavalue": {
+      "value": "219211bd-c7a7-4797-8e4e-a9af78475d4d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1118$AFF3E2C9-8E5F-4F83-86EB-386108859F67",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1118$5D2E68BD-C4CC-4BFF-8045-EE0D315E5CB9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "41adbdfb4cd8a3fb9d6169504b30d41029b10a71",
+     "datavalue": {
+      "value": "Q131782",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "43a7d28c1b4ecd38d12da4bbf95c3ce57833cae7",
+       "datavalue": {
+        "value": "Tanystropheus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "08363217bb5d7d10979b1d05c72ecea2fbc76d91",
+       "datavalue": {
+        "value": "/m/05clnk",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e4474dde515150422488fb3e0da76bc2e15f9907",
+       "datavalue": {
+        "value": "38196",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "0c6d383cb9d41fef2827fa3a9b304601bdbc4cb0",
+       "datavalue": {
+        "value": "4532608",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8b6f3264d966bf05672414f0e5804860a79ef949",
+       "datavalue": {
+        "value": "4823442",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "832f3a29bd099c88ed2c358b7006211b4e20f4ce",
+       "datavalue": {
+        "value": "1020148",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ce0b50d51eccb1870dcca8c79641303f927ae802",
+       "datavalue": {
+        "value": "2775944308",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "c05bf614459a5dc75a74d2b92d549a92d89d043f",
+       "datavalue": {
+        "value": "prehistoric-wiki:Tanystropheus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "7e01e23e69c2d11a37e886daa463bda05e3b6526",
+       "datavalue": {
+        "value": "50505",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "4bbb4e9801dd990e5f3b7a959267b9607d618ff2",
+       "datavalue": {
+        "value": "38196",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "f949c5633f2bf15b3d3e5185a8542f7dafee64ca",
+       "datavalue": {
+        "value": "BF575614-826C-47F7-98A5-C0A781A1AECF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "a3c66fb86d15f10bb7ba1b5ff078a6738e0a2668",
+       "datavalue": {
+        "value": "concept/bf06cb7a-b9a3-4131-aff2-5c123f79e10d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "3205eacaf52fa81bb61ad5f983f682e820f8ef94",
+       "datavalue": {
+        "value": "T9792",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "6f71f3150202b860207ce19c786bb48b899b5073",
+       "datavalue": {
+        "value": "7606784-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P5055",
+     "P6366",
+     "P6262",
+     "P7066",
+     "P10907",
+     "P1746",
+     "P13591",
+     "P10585",
+     "P227"
+    ],
+    "id": "Q1118$A217E5C1-022D-47AD-BF1C-111378DBACC9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "384c9898fb93fdf61b1b348dbbf47c812c985303",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7176,
+       "id": "Q7176"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1118$F1B64B3D-626E-4E94-8F11-C835F6F3B719",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "de41a70b8c88cdcdc61a655f3bfeffb2db938868",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7176,
+       "id": "Q7176"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1118$72809481-0DEE-47DE-B9AD-F77640F9C363",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tanystros",
+   "badges": []
+  }
+ }
+}

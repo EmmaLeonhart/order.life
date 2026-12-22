@@ -1,0 +1,273 @@
+{
+ "pageid": 14222,
+ "ns": 860,
+ "title": "Item:Q121",
+ "lastrevid": 292014,
+ "modified": "2026-12-22T09:07:48Z",
+ "type": "item",
+ "id": "Q121",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chlamydi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Chloram, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7b739b038d5c4b23eb6bfc47776bfbd9603e3e06",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 110,
+       "id": "Q110"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q121$4389A14E-237C-4BA5-B3A8-1CD059560EDE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5193788ff3a115380caa53f690ad1d8bacff2f55",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 122,
+       "id": "Q122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q121$9DF3AD15-B260-4001-91F3-7C8CD6A645C1",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "393fb26120ec571d030d57cf7e28ea925270162c",
+     "datavalue": {
+      "value": "ef116069-ab94-4f9a-95b3-84a01ee1c594",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q121$70BFE176-AA63-4A4A-ADFB-FCF2EF0AD8DE",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q121$645061B4-3D05-477E-BC42-30CBC2DBE335",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "85c06414187a75598524a103686bea21e0847f0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 110,
+       "id": "Q110"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q121$6D47C36B-0FD6-4858-87D5-A36F34058E87",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q121$5BC3A692-6156-4B8E-9436-F76B777EDC24",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "20b6eb5dd2741993f1fbe12e92129f36971f783b",
+     "datavalue": {
+      "value": "Q20388896",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "70a2b3678c7e72c6d106ac4623552b5e63918ae9",
+       "datavalue": {
+        "value": "Chlamydiota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "a4c20e6f498004f5e84240cbe92f79616bddc7a4",
+       "datavalue": {
+        "value": "11141473",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "636cfc20f5b9633a9490d5eeeeed451b20925438",
+       "datavalue": {
+        "value": "204428",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11143": [
+      {
+       "snaktype": "value",
+       "property": "P11143",
+       "hash": "8690963944b8ecc9cbca58a4c417bbef6abf5eba",
+       "datavalue": {
+        "value": "Chlamydiota",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P685",
+     "P11143"
+    ],
+    "id": "Q121$BD5D52F7-62CA-4E7A-A945-58969F2D495E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chlamydi",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "pageid": 29533,
+ "ns": 860,
+ "title": "Item:Q802",
+ "lastrevid": 293679,
+ "modified": "2026-12-22T17:19:16Z",
+ "type": "item",
+ "id": "Q802",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Limpus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Gastropus' firstborn, father of the limpets, in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a92b5fb90a05ce0b12df173c8dbf527570943cfc",
+     "datavalue": {
+      "value": "72d4840e-2837-4e62-b32d-660de2eeba5b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q802$93F9ED6B-4DA6-47A6-9847-89F2EA56B8B4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a5ab780e6abc9a1040c66f82cdcbec3a6bc0d2c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 771,
+       "id": "Q771"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q802$405C3DAC-34C0-4E07-99F6-74FD963AD042",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q802$CC25D26B-F48B-477B-82D8-11E7F645522C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7365b3337fe58563b852e66895e64d551f2ccc13",
+     "datavalue": {
+      "value": "Q17076044",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e1fe640eb54f8cb3fd5dc9a5e59d325a08aed799",
+       "datavalue": {
+        "value": "limpet",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "099e414ca4b55546175034ee108215671631daf4",
+       "datavalue": {
+        "value": "animal/limpet-gastropod",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "28373d1b6fe6a4bbead60dc95b20ec3be1d645bc",
+       "datavalue": {
+        "value": "2777124643",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "2a9311c899dc419186152fb5a8e269cde23a0e96",
+       "datavalue": {
+        "value": "Limpet",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "786b5909e64b03922e9306e00c35d8ce5ed8c4d7",
+       "datavalue": {
+        "value": "/m/05s5wz",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "4de15296784b834d1b222a057df30208b5ebc4e8",
+       "datavalue": {
+        "value": "01951214-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "e31fecdcc0c312cb511b9f17f783865f9a65646e",
+       "datavalue": {
+        "value": "07808616-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "8a95a762593235440fc66aae2003ca6fd85208fa",
+       "datavalue": {
+        "value": "C2777124643",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "314502f65a69c92c1605c9a6e659896c77aefa53",
+       "datavalue": {
+        "value": "2231301",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "97bafbf5d33af77df786826c1108ba3c09e09b24",
+       "datavalue": {
+        "value": "fr:Patelle",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3984": [
+      {
+       "snaktype": "value",
+       "property": "P3984",
+       "hash": "a28bdef0147da20c0d5a2e3576709045c12b9e60",
+       "datavalue": {
+        "value": "AquaticSnails",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P1417",
+     "P6366",
+     "P8408",
+     "P646",
+     "P8814",
+     "P10283",
+     "P2924",
+     "P12800",
+     "P3984"
+    ],
+    "id": "Q802$0CF60760-2B29-4245-B3E1-DE7DBDA9265C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4c3c0d740c2c96c78bba22b45cba9d1697d13385",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6996,
+       "id": "Q6996"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q802$6BC377C5-5C46-43E4-8A14-5D00866F1394",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8d2409bd8b5df820b359a45fb010ba3df8b4cdd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7016,
+       "id": "Q7016"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q802$854E5528-39D6-4C61-B3E2-4514B0E07FBF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "07a8cbc2965087596f1b1d50281ddc6e57967ea8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7016,
+       "id": "Q7016"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q802$15AA1A44-5B28-4BCC-A9A5-5B019DD7702A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Limpus",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36332,
+ "ns": 860,
+ "title": "Item:Q4543",
+ "lastrevid": 288459,
+ "modified": "2026-12-15T19:07:43Z",
+ "type": "item",
+ "id": "Q4543",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 43: The Golden Age Begins"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4543$D6555FB4-9C4E-4B6B-B343-35470BA69E97",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "5309b59fd2e039d43bf126b6adad7043ce168563",
+     "datavalue": {
+      "value": "43",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4543$2D1B55E4-3550-4A34-BDDA-3F0FF114AD2C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e6b39370eec36d068a10b077f11db9bc1cd57a52",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4542,
+       "id": "Q4542"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4543$12014748-06D3-4F65-8889-ADEF1CB29CDF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "84df6e79e6456eeb2ebc9e2640da196b927ebf9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4544,
+       "id": "Q4544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4543$6B9B0903-5F8E-47B1-AA34-F850BE96011C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

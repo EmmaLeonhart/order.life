@@ -1,0 +1,234 @@
+{
+ "pageid": 29706,
+ "ns": 860,
+ "title": "Item:Q975",
+ "lastrevid": 291480,
+ "modified": "2026-12-22T07:41:27Z",
+ "type": "item",
+ "id": "Q975",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lecanius"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Lecani Ari"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Lecani Arios"
+  },
+  "de": {
+   "language": "de",
+   "value": "Lecanius Areius"
+  },
+  "es": {
+   "language": "es",
+   "value": "Lecani Ari"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Lecanius Areius"
+  },
+  "it": {
+   "language": "it",
+   "value": "Lecanio Areio"
+  },
+  "la": {
+   "language": "la",
+   "value": "Lecanius Areius"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Lecanius Areius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Leotios' son, of the lichens, in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ec4099ba9a17a78d5cd1265b5563d8f48c2f44e2",
+     "datavalue": {
+      "value": "33111529-4bb2-4594-97bd-7e0765db6ccb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q975$08472C50-F1B7-42AD-8E13-9BDED65CD956",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f03ef8173e5f082db9096c28e4deca68f8f3eb1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 973,
+       "id": "Q973"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q975$06403137-C0D6-4933-ABDE-E332A0CE818F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q975$FB524F35-399C-468E-944A-F9AA8BA3C1AD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3164519c05d98f92eb51b9c512820b392e8ab6d8",
+     "datavalue": {
+      "value": "Q11931290",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a7cf051494332057c424bb1411a3604064bc585",
+       "datavalue": {
+        "value": "Lecanius",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q975$0F47988B-8A73-4507-ABA9-4A1F857A46E1",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "98b63313a1a158eddd017cdae5a92d3b42242f7a",
+     "datavalue": {
+      "value": "/g/1224bh15",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q975$204576DC-534A-420E-9EDE-20D5AF787FFA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lecanius",
+   "badges": []
+  }
+ }
+}

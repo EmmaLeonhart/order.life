@@ -1,0 +1,138 @@
+{
+ "pageid": 38849,
+ "ns": 860,
+ "title": "Item:Q6987",
+ "lastrevid": 292665,
+ "modified": "2026-12-22T15:37:47Z",
+ "type": "item",
+ "id": "Q6987",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Spionos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6987$CBE0139B-2546-4F73-8321-74DBA8B5A578",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c8be660c771508f796b66ea02076ebba60d9deb2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 757,
+       "id": "Q757"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6987$616AC1B0-2DBE-43FF-97E2-19237F642431",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "05bbbe6cd745f8ff64fc6967a851f657c200e0a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 757,
+       "id": "Q757"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6987$E9A62871-8C4E-41EE-9CF2-87BB27448FC5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d790cca9a0c60ea9baab168cd40d25d0364ce0ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 753,
+       "id": "Q753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6987$93B3C11A-438E-4F2F-8BCA-1A30EA16D17E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "dfd0c4a595d6271312fbddc24326ff6b32b274a7",
+     "datavalue": {
+      "value": "Q3610966",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c7e85f001f3a9108caea206c73371c8b76a67e44",
+       "datavalue": {
+        "value": "Spionidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6987$935C50A1-7493-481B-B113-3E51D1297C57",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

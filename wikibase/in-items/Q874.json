@@ -1,0 +1,137 @@
+{
+ "pageid": 29605,
+ "ns": 860,
+ "title": "Item:Q874",
+ "lastrevid": 291383,
+ "modified": "2026-12-22T07:23:15Z",
+ "type": "item",
+ "id": "Q874",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tetra (wife of Minirachne)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Minirachne's wife, in the Gaiad (chapter 51)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5b5d4fea440bc5ce9be0ddd53d90d00d90cf1735",
+     "datavalue": {
+      "value": "641c1a66-1409-4bdf-8d0b-d39b4fdaf144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q874$AA248662-CC4A-46C4-B197-DA592E3C8BEB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b32d18e90787475da25ec285795eab4df3247f75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 625,
+       "id": "Q625"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q874$A7B3284B-7BC6-44E9-A5AB-2503498F0F04",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q874$1BEF7FBA-6C2D-4A70-A375-6CF7A80230D1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tetra (wife of Minirachne)",
+   "badges": []
+  }
+ }
+}

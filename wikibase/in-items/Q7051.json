@@ -1,0 +1,159 @@
+{
+ "pageid": 38913,
+ "ns": 860,
+ "title": "Item:Q7051",
+ "lastrevid": 292729,
+ "modified": "2026-12-22T15:44:02Z",
+ "type": "item",
+ "id": "Q7051",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Barrandea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7051$73D3B158-377C-4217-A422-1728BD455788",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "16839ede3a39c8dd03d465f47d25e769d86d8954",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 858,
+       "id": "Q858"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7051$B08BEF64-3A62-45A5-8B44-1C7973EB5A87",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "50f564ea7cd0d636cab4da7e7fe99b802de8a6a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 858,
+       "id": "Q858"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7051$B3D2B484-A2D3-40F4-A492-A8667372930C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7efad9db59fa551f7050f29a4c2251321dd48e3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 855,
+       "id": "Q855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7051$F237A298-E9DD-467D-A167-47B26444514E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9972dbed00f53aec6a34e42495218758b00d0a75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7048,
+       "id": "Q7048"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7051$34C137C2-0F41-4343-A99A-73B3527ECAF4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6e3a5eb35de213c50541f2a0b65c46b1f3389724",
+     "datavalue": {
+      "value": "Q4863239",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8cb9c37ab19f5cdfc99878ef61e977a8fe6f5418",
+       "datavalue": {
+        "value": "Barrandeoceras",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7051$AD577137-9FD9-4A88-A727-5C36487B6C20",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

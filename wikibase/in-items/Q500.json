@@ -1,0 +1,174 @@
+{
+ "pageid": 14601,
+ "ns": 860,
+ "title": "Item:Q500",
+ "lastrevid": 275590,
+ "modified": "2026-12-14T10:29:38Z",
+ "type": "item",
+ "id": "Q500",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Symbio-Mygus's parent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Symbio-Mygus's grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "087414a8228168aa676ca0a90ae8e2030b2293c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 516,
+       "id": "Q516"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q500$BCBACED9-3FA9-4269-AD05-40DADE4E98F7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d78b51a04d2eea455826c1e4cb598a13324f084c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 492,
+       "id": "Q492"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q500$4C75EC57-3231-4CE8-BBC6-D9364B9F5BEC",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "31c08e111f4202b78cbfda4080500f622dc9bf19",
+     "datavalue": {
+      "value": "06f5a325-ac6f-4a79-a4d3-0d6b25f0bd56",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q500$5DB9AB0B-729F-40CD-89B8-25F77EF68933",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "7a6ef4f538791d5fb9626cf6e132d043bc9626c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2961,
+       "id": "Q2961"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q500$8A3BFDA1-916E-460A-AF20-A455093CA03B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "f50da117ab3d30cc954208a5a14c0f68343ce3ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 492,
+       "id": "Q492"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q500$E6221A99-1CB1-4431-9589-DA98E1A12797",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q500$00EC138B-9AA3-4CD3-88EB-D3051AC298C0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Symbio-Mygus's parent",
+   "badges": []
+  }
+ }
+}

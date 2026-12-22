@@ -1,0 +1,159 @@
+{
+ "pageid": 39036,
+ "ns": 860,
+ "title": "Item:Q7174",
+ "lastrevid": 292852,
+ "modified": "2026-12-22T15:56:31Z",
+ "type": "item",
+ "id": "Q7174",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Crura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7174$579FB234-CEA2-4144-80CD-364C31F2E046",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "83973c1890e75208b4a9a98a281ecffa8af6e7f4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1116,
+       "id": "Q1116"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7174$7FC3B748-502D-414A-98DA-41A43EF680FC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "268859f8344a4a30bb07e8205add0301551a3019",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1116,
+       "id": "Q1116"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7174$1872269E-0EC7-488A-8606-93663A2AF415",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "77287826e865b8be68ff0e82796468ccbce39b6b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1081,
+       "id": "Q1081"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7174$C4860114-99D3-40D9-80C9-9CAB06270546",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "37f07b5a156fa349e3554fb2b51e7b2dbf9f4d0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7142,
+       "id": "Q7142"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7174$C7940901-9952-4342-9476-66A32388F0D7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7d5717d9bf9ebb2a0f9b97fe88857822ff598877",
+     "datavalue": {
+      "value": "Q2742285",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8a82a8330399c19f5f2b599a26e3b4b33f1d65cc",
+       "datavalue": {
+        "value": "Pseudosuchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7174$452EAB81-AD53-4D79-AEAE-03E734580E3A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

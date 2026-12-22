@@ -1,0 +1,159 @@
+{
+ "pageid": 38909,
+ "ns": 860,
+ "title": "Item:Q7047",
+ "lastrevid": 292725,
+ "modified": "2026-12-22T15:43:40Z",
+ "type": "item",
+ "id": "Q7047",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Endocera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7047$E0DD2DC3-F959-42D7-B567-670E37D76575",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b400dfb9e6336c6a61d719865548682d703c2bfe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 854,
+       "id": "Q854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7047$597B9001-4786-4DBD-AFE4-59C68AC6CFD3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "20ba9de941e895846d0e9feb4354497eea394574",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 854,
+       "id": "Q854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7047$ECE69DC5-4794-4DD9-84DA-4CE4E9C5B6A9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5654edd4de92ef53c826932b50ec15867fb66aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 853,
+       "id": "Q853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7047$E9D13ECC-4B96-4697-B502-84B9A887033D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "76274505e79992b81ab2e3b4e2b90d1c0cb67718",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7046,
+       "id": "Q7046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7047$8E369059-9B73-4660-A3D4-346D9392C548",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "36ae748a0c083a138cc21558abe550a5d8296c1c",
+     "datavalue": {
+      "value": "Q135494",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b51f33874f800e7f640873d8659fc55d239fc03d",
+       "datavalue": {
+        "value": "Endoceras",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7047$A8F17C9C-F494-415D-A038-6767A646B9C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

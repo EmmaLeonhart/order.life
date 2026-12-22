@@ -1,0 +1,259 @@
+{
+ "pageid": 14620,
+ "ns": 860,
+ "title": "Item:Q519",
+ "lastrevid": 293064,
+ "modified": "2026-12-22T16:18:00Z",
+ "type": "item",
+ "id": "Q519",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Esmeralda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trilos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f89cf059e15197e3b176b45f42870d121b8daeb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 505,
+       "id": "Q505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$A293C25A-44C3-4985-B342-370F64A535D1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8ec6337af758fdec4049bb658238a94817c9981c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 518,
+       "id": "Q518"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$4048E5A6-7940-44B7-9B79-7404C994BEB1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "404fd2ad6423b564f0ceb4d28f86fca9682f5688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 520,
+       "id": "Q520"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$F1D9EBB3-89FC-4EC2-A4CF-0974175E4999",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1823ce84be986364d78ad829670c5871aba1672a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 521,
+       "id": "Q521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$2B4BED83-46CD-44E7-A7D5-FB68173D395D",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e10636a760305b2cd19bdab8e3eb0facc1e524cf",
+     "datavalue": {
+      "value": "48c46715-2932-4e42-ba4e-097a2a9ce5dd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q519$6CB51A4C-5374-471C-8728-1065E27DE4A9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "abe3ba2e25cd8eb5ff7a72b02c2a27eb5d1a232b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 505,
+       "id": "Q505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$7B7845D0-C10E-4CE3-A0F8-668A24D9916B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q519$153A90CC-C6C9-4392-B6C4-6D70EC4AD8B0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "ed499b7685325b4da0912e06fcc38d8a4930d75d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2965,
+       "id": "Q2965"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$44FABD79-D523-4C78-A743-1B79C816ABE4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f7ec15767effba8639ded17ca7248c3d3a45d155",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6867,
+       "id": "Q6867"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q519$EA701F7F-532D-4966-AE0D-FDE41F77FBF3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Esmeralda",
+   "badges": []
+  }
+ }
+}

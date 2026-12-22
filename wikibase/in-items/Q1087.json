@@ -1,0 +1,710 @@
+{
+ "pageid": 29818,
+ "ns": 860,
+ "title": "Item:Q1087",
+ "lastrevid": 294250,
+ "modified": "2026-12-22T18:16:54Z",
+ "type": "item",
+ "id": "Q1087",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paddlos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the paddlefish, cousin of the sturgeons, in the Gaiad (chapter 68)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0142591c26b81c5d3285b37fb792649097016e49",
+     "datavalue": {
+      "value": "f80c4a9f-8c0a-4764-b2f4-09d623f97920",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1087$47746EE3-3B1E-4516-A8EF-10F803C72CA7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1087$FCF753B3-3611-45A0-8528-A4702C427B92",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5d37ed568a2c41ddd81d5dc08f30d9d66ce74771",
+     "datavalue": {
+      "value": "Q827142",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f6d4401cd2ab728557034983712a8becf467ec3d",
+       "datavalue": {
+        "value": "American paddlefish",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "89605389a05886870b2d5de05738fbd3b45c5b43",
+       "datavalue": {
+        "value": "161088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "4c7c1b5ac13af509a8814cddafa123d5a1c8bd62",
+       "datavalue": {
+        "value": "7913",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "39379a2fa32f8f0bcebcf4fe4eff708326e2cce4",
+       "datavalue": {
+        "value": "/m/01nsg2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "fe923964484c1ede66d7bd814d5a66c2eb8b1aac",
+       "datavalue": {
+        "value": "94913",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b02b017e6900f4d25c5e1de61395f59101b74ab9",
+       "datavalue": {
+        "value": "208600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d772a0e4e5c9e8eb889044e417966ce6baf19b1a",
+       "datavalue": {
+        "value": "5212833",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P938": [
+      {
+       "snaktype": "value",
+       "property": "P938",
+       "hash": "61d3148b47635dd10d5e3646477b5f2efa34875a",
+       "datavalue": {
+        "value": "174",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2040": [
+      {
+       "snaktype": "value",
+       "property": "P2040",
+       "hash": "a83ede38f962577abe914751145ab08fe0a3589a",
+       "datavalue": {
+        "value": "8229",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "dd4a38d5577a9b4c3b698ebc733d4d5e2cd1769b",
+       "datavalue": {
+        "value": "animal/American-paddlefish",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P627": [
+      {
+       "snaktype": "value",
+       "property": "P627",
+       "hash": "61a9b178b0b57cf170ecdb9518ee664095904bad",
+       "datavalue": {
+        "value": "17938",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2833": [
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "f3e3746fea6c40325f2d6dc4d81d94e55f44ef3e",
+       "datavalue": {
+        "value": "polyodon-spathula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2833",
+       "hash": "e5940fb03476b70bf3d4f41f7561a8f145443466",
+       "datavalue": {
+        "value": "paddlefish/polyodon-spathula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "11ce976fd1715716fa7c7c07b6711b9afb943587",
+       "datavalue": {
+        "value": "PLDNST",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "993fd282b0d607f52f690a0e9d592a8ca4edca7b",
+       "datavalue": {
+        "value": "54721",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "38b7257addaab47bfd8f3528655acd4e07633d09",
+       "datavalue": {
+        "value": "Polyodon_spathula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "8993bd5668e5bc04d86ab0d76c04122a4bb3f4fc",
+       "datavalue": {
+        "value": "994653",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b0f4f7902b5ddee5d4f600d549567245e0de2843",
+       "datavalue": {
+        "value": "10145191",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6019": [
+      {
+       "snaktype": "value",
+       "property": "P6019",
+       "hash": "52ca9af7e63d2c5e7bfd67bfd04711cb19b8f796",
+       "datavalue": {
+        "value": "63",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6163": [
+      {
+       "snaktype": "value",
+       "property": "P6163",
+       "hash": "41c17dd72f9f5304d93e74bf713599e0e5a8bd47",
+       "datavalue": {
+        "value": "876",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ca9a1460058ef75b4a93fb3d11f9e61a50d09aad",
+       "datavalue": {
+        "value": "2775840555",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P652": [
+      {
+       "snaktype": "value",
+       "property": "P652",
+       "hash": "8c5ccecee3db9d5b06eab40dd019b480f2fd5d91",
+       "datavalue": {
+        "value": "5RVJ2551ZM",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "a7abed15339d4c9c4ad05c0de83a628952292d85",
+       "datavalue": {
+        "value": "29747",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6177": [
+      {
+       "snaktype": "value",
+       "property": "P6177",
+       "hash": "ec34ddcc5379c6fe5e5859e4c9c0ce177acd9414",
+       "datavalue": {
+        "value": "124049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10243": [
+      {
+       "snaktype": "value",
+       "property": "P10243",
+       "hash": "449918814693f1a1ab7d1f9c99ab4ebaa804ecac",
+       "datavalue": {
+        "value": "2.105060",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "cc34cb98199681c73982547a7cddf7b1042f8c07",
+       "datavalue": {
+        "value": "02642235-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "7c933fc08d6afa30d64a4116050506722c97b463",
+       "datavalue": {
+        "value": "ph136876",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "197a7bb355cdbfe04eb87a705b852c92ef1bdd48",
+       "datavalue": {
+        "value": "139582",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "92ed7811c7ed296b45fda95f6bb934e6f90b53a7",
+       "datavalue": {
+        "value": "6W65D",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6289": [
+      {
+       "snaktype": "value",
+       "property": "P6289",
+       "hash": "0dc93fc52cc6ed2751ae1bdfe2566022985dd26f",
+       "datavalue": {
+        "value": "fish/paddlefish",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9685": [
+      {
+       "snaktype": "value",
+       "property": "P9685",
+       "hash": "c0702acf203eb6e3addc0d7ec0bf07fe357f1f93",
+       "datavalue": {
+        "value": "AFCAB01010",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "ce06dbf0bcee895889ecd8885e4fd8d0c029008b",
+       "datavalue": {
+        "value": "C0998829",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11078": [
+      {
+       "snaktype": "value",
+       "property": "P11078",
+       "hash": "5fbf62c4fb06f5c47ef56b01bb5a7876c7e9fbee",
+       "datavalue": {
+        "value": "24371/amerikansk-spadestoer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4333": [
+      {
+       "snaktype": "value",
+       "property": "P4333",
+       "hash": "172300074917c59c7ab39d45682d1e8221259d1d",
+       "datavalue": {
+        "value": "GCA_017654505.1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12177": [
+      {
+       "snaktype": "value",
+       "property": "P12177",
+       "hash": "08d9dddab51a18aedfd44b48a82338e22cb024da",
+       "datavalue": {
+        "value": "AFCAB01010",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9503": [
+      {
+       "snaktype": "value",
+       "property": "P9503",
+       "hash": "f2a107c66bde6aad8c1ab6fdbf0e0dd860c50aff",
+       "datavalue": {
+        "value": "66531",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "a15263e1c4a24f8a232487fe4ebbe616e363b4b8",
+       "datavalue": {
+        "value": "904101",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12554": [
+      {
+       "snaktype": "value",
+       "property": "P12554",
+       "hash": "73052baa30217c90316e17a2379e8426413c8b51",
+       "datavalue": {
+        "value": "Polyodon+spathula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "2e14f837cff7d69a8c892586f1268091dd78bd2e",
+       "datavalue": {
+        "value": "i49601",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "90ccbce45008c9e81b1de325f5582bece9ffed0c",
+       "datavalue": {
+        "value": "concept/4376d837-3ff5-41e9-b24a-27afbe4f8ee4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13734": [
+      {
+       "snaktype": "value",
+       "property": "P13734",
+       "hash": "b0a856667dc693d569102b776fc82cb9e278562c",
+       "datavalue": {
+        "value": "R11994",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "8d5f2ea16ea1683946e0feb0142e428cfda1f142",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/polyodon-spathula",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P685",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P938",
+     "P2040",
+     "P1417",
+     "P627",
+     "P2833",
+     "P3031",
+     "P3151",
+     "P4024",
+     "P850",
+     "P5055",
+     "P6019",
+     "P6163",
+     "P6366",
+     "P652",
+     "P3606",
+     "P6177",
+     "P10243",
+     "P8814",
+     "P691",
+     "P838",
+     "P10585",
+     "P6289",
+     "P9685",
+     "P2892",
+     "P11078",
+     "P4333",
+     "P12177",
+     "P9503",
+     "P9157",
+     "P12554",
+     "P5063",
+     "P13591",
+     "P13734",
+     "P10376"
+    ],
+    "id": "Q1087$885F1C53-7E4B-4290-A1A5-5D7610358C67",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1e0891ddf0e211ab9af7d91d18a01a428cb51bd2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7146,
+       "id": "Q7146"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1087$C748586A-7112-4DF2-A46D-858A4F4F7573",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5966df13e1f761bf82eea8bb10fea8c887880643",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7146,
+       "id": "Q7146"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1087$55C0E848-ED2E-438E-AD67-18CDDFD026A6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Paddlos",
+   "badges": []
+  }
+ }
+}

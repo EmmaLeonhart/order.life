@@ -1,0 +1,100 @@
+{
+ "pageid": 36507,
+ "ns": 860,
+ "title": "Item:Q4718",
+ "lastrevid": 288634,
+ "modified": "2026-12-15T19:20:38Z",
+ "type": "item",
+ "id": "Q4718",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 218: Joan of Arc"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4718$1617012B-F048-4779-9C28-70CB5F4C8A54",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "6e88f29f40a9275b6fba2e567aea810e4522deb6",
+     "datavalue": {
+      "value": "218",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4718$AE1F9ECF-D502-407C-99ED-56463B287926",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "d1b28fb5ab2d60c3ca3e21cb70c20e86d6cd2f9a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4717,
+       "id": "Q4717"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4718$FBF94091-C8DC-4FC3-B5AE-14685F05600C",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "225adee63490e012621517c3511dddff97a02d24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4719,
+       "id": "Q4719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4718$2183319B-5FFF-4F5D-83B3-4A35D0576935",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

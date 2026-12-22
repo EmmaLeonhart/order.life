@@ -1,0 +1,221 @@
+{
+ "pageid": 14066,
+ "ns": 860,
+ "title": "Item:Q13",
+ "lastrevid": 290513,
+ "modified": "2026-12-22T04:27:17Z",
+ "type": "item",
+ "id": "Q13",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marigold"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Chrystella in the Gaiad, the first lover, with Rhodes"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "35a69437c578254110320962eace000735865d6d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 9,
+       "id": "Q9"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q13$311A804F-4B8F-489C-A2CC-2176F2EE6C04",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d27fac0c7841b1c65d175021064e205b30f6f02d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 12,
+       "id": "Q12"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q13$84CD37A9-A4EB-4C76-AA10-8B6118C160CA",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b8968201d085d05a595478b34a0a71be2e6590a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 50,
+       "id": "Q50"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q13$F67ABBC8-6E4A-4BFA-A11A-A29B568D4B6E",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "890403afd091713446e9317e2af890dff17757bf",
+     "datavalue": {
+      "value": "f6acab97-d563-43b7-b9f5-e36ab15d0ff6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q13$EEBF8445-C8EC-4AA0-905D-EBCCE702588A",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a5e3412079759d7b9e41757442017b60c5461acf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2811,
+       "id": "Q2811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q13$061E25D0-D369-4A2E-AA6A-85D6220EC9BE",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "29fc428e19cb50e43f5d000d51016d3b1b9be46c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 9,
+       "id": "Q9"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q13$ABE8317D-2B66-41A6-A440-C95CEA96BFAC",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q13$DED48B13-EAF4-41E5-9C89-8660BF98FC55",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Marigold",
+   "badges": []
+  }
+ }
+}

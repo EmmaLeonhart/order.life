@@ -1,0 +1,892 @@
+{
+ "pageid": 29699,
+ "ns": 860,
+ "title": "Item:Q968",
+ "lastrevid": 294045,
+ "modified": "2026-12-22T17:56:02Z",
+ "type": "item",
+ "id": "Q968",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Melchizedek"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d4ccd684aac588114b010df525c1ed80250f397b",
+     "datavalue": {
+      "value": "f3cf2a07-3289-4bd4-8925-9591dbd7919a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q968$BBA39E9F-65F3-45FD-AF20-73833AAC3734",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fc57136bd1bcee26c2aa42ea588ef31b9615f642",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 967,
+       "id": "Q967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q968$C02290DE-0048-4734-B25B-8CCDC193A22E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q968$3885D991-47D4-4B7C-B646-CAC488DC4A40",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "a6382b817d03e1b210ee7e8a90a1e5d86d23b6ac",
+     "datavalue": {
+      "value": "Q219395",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e1f70e826d525a3d4af993724bbd515d0ff5c124",
+       "datavalue": {
+        "value": "Melchizedek",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2c1ac297f180ddfda603ba8edea57f2c4a3546f5",
+       "datavalue": {
+        "value": "/m/02fp1z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1422": [
+      {
+       "snaktype": "value",
+       "property": "P1422",
+       "hash": "50379ddf9680d7a4d6794b6c5710acec4aa48bd5",
+       "datavalue": {
+        "value": "1743",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "bbe22dde70e29e33d25c50d13a438354840ba211",
+       "datavalue": {
+        "value": "0041840",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "a646df38038044a2e8535f218629070e7dff6d67",
+       "datavalue": {
+        "value": "biography/Melchizedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "5985442a19e1faed95a6a1686829ce1f0d4082e7",
+       "datavalue": {
+        "value": "118580515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "410b779b8beb5027327b65bbc6fc4b3da0904023",
+       "datavalue": {
+        "value": "283467894",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "fdbb905c3e29e6b72537d4b3af9e37a3224cd988",
+       "datavalue": {
+        "value": "65317303",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "24fc4dfcd32a6db62b900beabffa7836992fb5f4",
+       "datavalue": {
+        "value": "Melchizedek-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4286": [
+      {
+       "snaktype": "value",
+       "property": "P4286",
+       "hash": "169b264e7623baaadd00ccad66472cc492785b5f",
+       "datavalue": {
+        "value": "861/Melchisedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3241": [
+      {
+       "snaktype": "value",
+       "property": "P3241",
+       "hash": "29feb8f1b5a7881c0546cd02496bfe6e98ec7d5d",
+       "datavalue": {
+        "value": "10156b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "e93987bd5f62da8ceb8e8403574251d9e7914326",
+       "datavalue": {
+        "value": "melchisedech",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "b429b60fa4ccd318905ec672ff4948996713cdd4",
+       "datavalue": {
+        "value": "cnp00559417",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5905": [
+      {
+       "snaktype": "value",
+       "property": "P5905",
+       "hash": "25540527c3aa0c80569e106bb7e82f474e159386",
+       "datavalue": {
+        "value": "4005-44339",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3365": [
+      {
+       "snaktype": "value",
+       "property": "P3365",
+       "hash": "bc13e13729c7de5b52a8d49caa0b6a8c9440e7b2",
+       "datavalue": {
+        "value": "melchisedec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4223": [
+      {
+       "snaktype": "value",
+       "property": "P4223",
+       "hash": "9e4744af9babda978295d4378917383762bc6ea1",
+       "datavalue": {
+        "value": "melchisedec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6126": [
+      {
+       "snaktype": "value",
+       "property": "P6126",
+       "hash": "729423ae44c6fe862af0b65332e2a361cb2ff9c5",
+       "datavalue": {
+        "value": "92445",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "cdc86e0d003e9fb81d3cfca21f0c25521529cd94",
+       "datavalue": {
+        "value": "Melchizedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1711": [
+      {
+       "snaktype": "value",
+       "property": "P1711",
+       "hash": "ed76ca4536c7274bc9911b3091200fb9f7311a14",
+       "datavalue": {
+        "value": "139318",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "75dd630358d432df23f29f76296b33f82f3f9392",
+       "datavalue": {
+        "value": "uk2005277718",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "76d3880578d51f6fa6b7e9844847ec7621c318da",
+       "datavalue": {
+        "value": "pcrtlewovoL7j1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7902": [
+      {
+       "snaktype": "value",
+       "property": "P7902",
+       "hash": "41e8495a424f3c212bbeeca224c5a87b6216efcc",
+       "datavalue": {
+        "value": "118580515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "474b4f3ea19d29eb48a88c72d690616b250d638e",
+       "datavalue": {
+        "value": "kultura_i_obrazovanie/religiya/MELHISEDEK.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "5126b8d48b80fd85f7c208db32909dac7dcf5bad",
+       "datavalue": {
+        "value": "2203138",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5002": [
+      {
+       "snaktype": "value",
+       "property": "P5002",
+       "hash": "1e642b736850ed55e5ec654935bfcd4254e24512",
+       "datavalue": {
+        "value": "2562922",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5019": [
+      {
+       "snaktype": "value",
+       "property": "P5019",
+       "hash": "f003ef3c5be18e88b850ea7fc5ae7bf4ed16eb62",
+       "datavalue": {
+        "value": "melchisedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6482": [
+      {
+       "snaktype": "value",
+       "property": "P6482",
+       "hash": "f8455adc5f1e7559cbd1ec72a73115dddb788860",
+       "datavalue": {
+        "value": "Q219395",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "1abf98b6ab12575b55535ca48e619131b05af994",
+       "datavalue": {
+        "value": "694805432",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10297": [
+      {
+       "snaktype": "value",
+       "property": "P10297",
+       "hash": "c310d14131486202f68d18ef99c3c0d6d42fc380",
+       "datavalue": {
+        "value": "m02fp1z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10799": [
+      {
+       "snaktype": "value",
+       "property": "P10799",
+       "hash": "f7e36ad02563e52cf2c27116ad293bb87e74d275",
+       "datavalue": {
+        "value": "08/26/08-26-00--1800-melchisedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "b9f4e6a18ea576b47385354aeea56442bdbfd67b",
+       "datavalue": {
+        "value": "term/ccd5c22a-e71c-418b-b837-92c534969a9e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "25d187c7b0be8c99f53505b03dceab6885aa25bf",
+       "datavalue": {
+        "value": "3939481",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "bbaf997dc338db990b1d1e2289096017720928e7",
+       "datavalue": {
+        "value": "n80163553",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "b7201269b4f857f0d466ec94c1fdb3eeeab0c1e8",
+       "datavalue": {
+        "value": "65647",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "ee395b2bd81880e95c6b4b950412e1a3d74b6c7f",
+       "datavalue": {
+        "value": "melkisedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7982": [
+      {
+       "snaktype": "value",
+       "property": "P7982",
+       "hash": "14b9f96756f140e443ad469d240689c1ad6a198d",
+       "datavalue": {
+        "value": "40015",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "38a53375807056cc90dfd384e33692640c4bdcf0",
+       "datavalue": {
+        "value": "melquisedec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b14ec1bf66f98e26815f65113c3d53c787be986e",
+       "datavalue": {
+        "value": "987007299939605171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12597": [
+      {
+       "snaktype": "value",
+       "property": "P12597",
+       "hash": "3e7682021b9d664a6409852bed889472f378813e",
+       "datavalue": {
+        "value": "65587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10832": [
+      {
+       "snaktype": "value",
+       "property": "P10832",
+       "hash": "d1699776ecddf463d65a108ba108ee3d9906e350",
+       "datavalue": {
+        "value": "E39PCjqvbwW3YPKbxVhfyW87Xm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13049": [
+      {
+       "snaktype": "value",
+       "property": "P13049",
+       "hash": "f1a4604f5ce53caa21598f517c29bceeed612c59",
+       "datavalue": {
+        "value": "118580515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10608": [
+      {
+       "snaktype": "value",
+       "property": "P10608",
+       "hash": "a2d0928f3c61f56fca0aca295c00c8358fc1b791",
+       "datavalue": {
+        "value": "agent/gnd_118580515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "b8a272dcc34a9a704d975493d138c0c043a37fbc",
+       "datavalue": {
+        "value": "person/1d9da051-8e51-49df-8225-37926edbf735",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8636": [
+      {
+       "snaktype": "value",
+       "property": "P8636",
+       "hash": "17dc1cccab2d269df3b86bc36e4d53f447cd9430",
+       "datavalue": {
+        "value": "M/melchizedek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9069": [
+      {
+       "snaktype": "value",
+       "property": "P9069",
+       "hash": "3d94c510d87649af3aed38aeda33b706fb41ef53",
+       "datavalue": {
+        "value": "M/melchizedek-melchisedec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "3f010dae9827837aa147a1a3b3ed37ef72255be1",
+       "datavalue": {
+        "value": "멜기세덱",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "6840c0bd2a723d8b14b583be12c2fbcb9ef94bd7",
+       "datavalue": {
+        "value": "bn74hvzn",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14483": [
+      {
+       "snaktype": "value",
+       "property": "P14483",
+       "hash": "9a4ebc3e20bf6c6efedf10dde0bcc83601525c86",
+       "datavalue": {
+        "value": "m/melquisedec",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "89e7f04ca3f42137dffa30107d677af9dee8a1c9",
+       "datavalue": {
+        "value": "0397176-Melchisedech",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14536": [
+      {
+       "snaktype": "value",
+       "property": "P14536",
+       "hash": "ee209fb1a41e2b8c5eb8a19bfbc9a1fac43303ed",
+       "datavalue": {
+        "value": "409416",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8590": [
+      {
+       "snaktype": "value",
+       "property": "P8590",
+       "hash": "2d3d48c251071bd5961f3c48c851044eb233d9a4",
+       "datavalue": {
+        "value": "10602",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "85637d0c957c450c250e7618f88d2f16a167965a",
+       "datavalue": {
+        "value": "Q229828",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14750": [
+      {
+       "snaktype": "value",
+       "property": "P14750",
+       "hash": "083d738fe5cbf715e213a916417484787f6e14a9",
+       "datavalue": {
+        "value": "DAC3-7829-65C4-2C4C-2520",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P15033": [
+      {
+       "snaktype": "value",
+       "property": "P15033",
+       "hash": "eff64a97cb6292462999d64c699622a995b7381e",
+       "datavalue": {
+        "value": "ed_ahj_hj2_scc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P1422",
+     "P1296",
+     "P1417",
+     "P227",
+     "P214",
+     "P3417",
+     "P4286",
+     "P3241",
+     "P3219",
+     "P1871",
+     "P5905",
+     "P3365",
+     "P4223",
+     "P6126",
+     "P8408",
+     "P1711",
+     "P691",
+     "P4212",
+     "P7902",
+     "P6385",
+     "P2924",
+     "P5002",
+     "P5019",
+     "P6482",
+     "P10553",
+     "P10297",
+     "P10799",
+     "P9495",
+     "P7305",
+     "P244",
+     "P2163",
+     "P3222",
+     "P7982",
+     "P12385",
+     "P8189",
+     "P12597",
+     "P10832",
+     "P13049",
+     "P10608",
+     "P13591",
+     "P8636",
+     "P9069",
+     "P8885",
+     "P13204",
+     "P14483",
+     "P9322",
+     "P14536",
+     "P8590",
+     "P11493",
+     "P14750",
+     "P15033"
+    ],
+    "id": "Q968$BBAB661B-81E4-4D48-BB08-2A38960215E0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "97f93de815ab4f7d63af3cac2467d02caaa2a566",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7097,
+       "id": "Q7097"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q968$9C58903D-3A1D-4AFB-BF14-5BA9C0C97E71",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Melchizedek (Primordial)",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38809,
+ "ns": 860,
+ "title": "Item:Q6947",
+ "lastrevid": 292625,
+ "modified": "2026-12-22T15:33:44Z",
+ "type": "item",
+ "id": "Q6947",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cephaleurus"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6947$5452EFA0-9573-44BF-9B7D-57AB617A6CAF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "28e54fb09d9c5c67133dda651adf05b6a0f1d730",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 682,
+       "id": "Q682"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6947$C0174295-7A01-4F07-83A6-2D4821597B8C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "06988cbbce0a7681a912a63be1a7c8251ea9dca6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 682,
+       "id": "Q682"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6947$A1B85BEA-B4AA-427F-9EEC-B5DDCD0AEC1F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "75ba844dacb90f6986d874b2a6bda53685a51f75",
+     "datavalue": {
+      "value": "Q5063258",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5bccea11b2b616fb74ac875c0f806513abb7cde7",
+       "datavalue": {
+        "value": "Cephaleuros",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6947$05056A52-9956-48B4-BB9F-4BFA2C9E8197",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,755 @@
+{
+ "pageid": 29575,
+ "ns": 860,
+ "title": "Item:Q844",
+ "lastrevid": 293798,
+ "modified": "2026-12-22T17:31:06Z",
+ "type": "item",
+ "id": "Q844",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Adapa"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "أسطورة أدبا"
+  },
+  "azb": {
+   "language": "azb",
+   "value": "آداپا"
+  },
+  "be": {
+   "language": "be",
+   "value": "Аанес"
+  },
+  "cv": {
+   "language": "cv",
+   "value": "Адапа"
+  },
+  "de": {
+   "language": "de",
+   "value": "Adapa"
+  },
+  "el": {
+   "language": "el",
+   "value": "Αντάπα"
+  },
+  "es": {
+   "language": "es",
+   "value": "Adapa"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "آداپا"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Adapa"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Adapa"
+  },
+  "he": {
+   "language": "he",
+   "value": "אדאפה"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "अदापा"
+  },
+  "hr": {
+   "language": "hr",
+   "value": "Adapa"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Adapa"
+  },
+  "it": {
+   "language": "it",
+   "value": "Adapa"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アダパ"
+  },
+  "ka": {
+   "language": "ka",
+   "value": "ადაპა"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "아다파"
+  },
+  "ku": {
+   "language": "ku",
+   "value": "Adapa"
+  },
+  "lt": {
+   "language": "lt",
+   "value": "Adapa"
+  },
+  "nan": {
+   "language": "nan",
+   "value": "Adapa"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Adapa"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Adapa"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Adapa"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Adapa"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Адапа"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Adapa"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Адапа"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Adapa"
+  },
+  "tl": {
+   "language": "tl",
+   "value": "Adapa"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Adapa"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Адапа"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "阿達帕"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Clammon's son, father of Geodoros and Razoron, in the Gaiad (chapter 46)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "60903137753c5df59cba6d344c6389c7e420d87f",
+     "datavalue": {
+      "value": "37cb15de-3672-4f89-95a9-35f16615e741",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$82EB62F6-7349-479A-BABB-B80BE92D8C63",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "696345e698fc8ce3d361897d729ce3471b428582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 845,
+       "id": "Q845"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q844$4C3856AD-307D-44E4-84FF-31F290801B77",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "be8e16672ac071d7a8e635139f849f062bd9e03e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 846,
+       "id": "Q846"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q844$A8B4B6DC-902A-4C82-8490-F16B800DBD1E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a86733fa8fb9bfd73daeabdc885e4b5351603238",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7040,
+       "id": "Q7040"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q844$4FD36781-558A-4B59-874A-442C707D75C8",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5cd012f65c0833778a8f0f243ab01aeb53b30560",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7041,
+       "id": "Q7041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q844$2A308D0E-7695-453C-A377-E35046202421",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09ae88e834b77a8d8844ec78472ae57266aa0621",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 838,
+       "id": "Q838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q844$6F2362FF-5D15-4514-A72A-1915DED44286",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q844$05BB2AD6-7E79-47F0-AF76-1D602F688426",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7292622889ee6dc8ed238c5b56deadd6c8bd2757",
+     "datavalue": {
+      "value": "Q1051459",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f137c6d7e6a6127c144b2ce3123c7f41160c2c95",
+       "datavalue": {
+        "value": "Adapa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q844$B119D6DE-8A81-4A8D-A5D6-8A63CF6ED7A5",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "f770b1fb8584df69fdaf62388a928dd61e7aae91",
+     "datavalue": {
+      "value": "/m/04x764",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$D6875935-4DEB-4DD5-BACD-6AA1F251B2FE",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "6744c81310faedefc7046532f2ddf9167781fe93",
+     "datavalue": {
+      "value": "122397819",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$40A91C00-36FC-44CC-BACC-7B76CCB7F821",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "5e5f96f06183c058f5410601615c84e02cd1adad",
+     "datavalue": {
+      "value": "cnp00569458",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$6C8D9A7C-4F5E-43F5-A5B5-CB3AFC2F86D4",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "f815f8895310569c0132c62a7f748f56c20eb24a",
+     "datavalue": {
+      "value": "67347099",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$C5A01831-3C6C-45CB-9678-9F264E74F7A9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "043e462af1054420156ddd01b9253e3fd8795951",
+     "datavalue": {
+      "value": "7717158127396715150006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$8B8695CE-9775-447C-8DEC-0C114355AFA6",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "2dfe7b4274121a5a57a9fa7701e4ebce4f4d4c1e",
+     "datavalue": {
+      "value": "topic/Adapa",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$F698D0BF-5BDD-4EEC-BE2A-3C8E4376D0FA",
+    "rank": "normal"
+   }
+  ],
+  "P4212": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4212",
+     "hash": "a4e3af83fd0b1c2cb7f2eb4474729d7d22d9acb1",
+     "datavalue": {
+      "value": "pcrtsm9BsefGp7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$F23BFA0D-280F-4AEE-BB3F-9679767601BC",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "e3d8ddbdea872d1d3d582c62f35e50f4deccdcb7",
+     "datavalue": {
+      "value": "14450178n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$10693E3F-87FB-41A1-8EA5-53AA4B546EF7",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "82b4b4a67ed0140d648bd8396087383ae4d9eef9",
+     "datavalue": {
+      "value": "078602475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$DAAF64CE-7680-40E3-8D5E-2CF6585AF5DA",
+    "rank": "normal"
+   }
+  ],
+  "P5063": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5063",
+     "hash": "6afb24b0e8c481644e002db33f54cccc96a64101",
+     "datavalue": {
+      "value": "i86624",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$A53E887C-ADFD-43CB-B148-21568B14B1CC",
+    "rank": "normal"
+   }
+  ],
+  "P8814": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8814",
+     "hash": "6f5234bb3a049c41bf9cc3c08290d824d8fd733b",
+     "datavalue": {
+      "value": "09538266-n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$67557F67-DB45-4A1F-871F-55065CE51B3A",
+    "rank": "normal"
+   }
+  ],
+  "P6385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6385",
+     "hash": "fa8f27331ec752181bebc136485d613402c3af7c",
+     "datavalue": {
+      "value": "religiya/adapa",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$9070B968-9242-422B-B303-28FBF120BAC4",
+    "rank": "normal"
+   }
+  ],
+  "P10553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10553",
+     "hash": "a6f002a6b6615cccf18db69585da637f61a394f9",
+     "datavalue": {
+      "value": "705893405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$975A20B3-3445-457B-9436-A953C1ECFD7A",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "0fd42b62ffc3ada85e844baac0feac9f78dffcd9",
+     "datavalue": {
+      "value": "122397819",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$B818877F-297C-4AA4-832F-84D6660F881F",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "33feffd620ea1909e0469fba25ff40616459d55c",
+     "datavalue": {
+      "value": "987007291739805171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$6783D7A6-BBFB-42CD-935E-6D0114BA0F79",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "a5e60aafabb3c101ed943af5c561f0873c51326a",
+     "datavalue": {
+      "value": "sh00005123",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$A3A4EB65-1909-4CD1-AE08-08005069C02D",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "8b212d4ff99616909747271440f74f45be4d302a",
+     "datavalue": {
+      "value": "E8A8-286C-3835-AE04-D97E",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q844$CF27E04C-A9F6-478D-8A0C-50AB5A44B55C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d2f0d59b41f3b21696fee0c98c8095f15e8f2541",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7034,
+       "id": "Q7034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q844$5E5B9113-B724-4E55-8CC9-9434AF8B37AF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Adapa",
+   "badges": []
+  }
+ }
+}

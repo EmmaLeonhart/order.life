@@ -1,0 +1,100 @@
+{
+ "pageid": 36302,
+ "ns": 860,
+ "title": "Item:Q4513",
+ "lastrevid": 288429,
+ "modified": "2026-12-15T19:05:27Z",
+ "type": "item",
+ "id": "Q4513",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 13: Solar Nebula Collapse"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4513$5A331509-0B2E-49B9-9876-DF88C3424EBB",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f156fb34fcce34ed7b7ab814d08b4f127f7d0c0a",
+     "datavalue": {
+      "value": "13",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4513$0F7E2E30-53CD-46BB-8995-9EB98803361A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a07c502cc581ac07f88ebfae0603881fc6ec7501",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4512,
+       "id": "Q4512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4513$E3A04F2C-06E2-48D3-9C96-4EF9C6971F17",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "96584caf5a08c1a23eea3bc3371a06fe0e881664",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4514,
+       "id": "Q4514"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4513$35AD3686-F435-4116-942E-32F91D1BF06C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

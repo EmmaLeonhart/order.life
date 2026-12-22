@@ -1,0 +1,117 @@
+{
+ "pageid": 39120,
+ "ns": 860,
+ "title": "Item:Q7258",
+ "lastrevid": 292936,
+ "modified": "2026-12-22T16:04:57Z",
+ "type": "item",
+ "id": "Q7258",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pana"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7258$1BEDC71A-6AB1-4AFB-968A-C1DD4B1A5251",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3c42dc407997fc3eaf8604bfbb8a1e90bc9646fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1209,
+       "id": "Q1209"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7258$3B1EE960-7A84-4D02-8F79-348811650D0B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "54ed79f278da687006ee689862d1319688f9dc38",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1209,
+       "id": "Q1209"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7258$AC2F1263-8783-4CEE-8963-2084F9AE8BB1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e2d06d4201dc53111290d8074b196e84df1a93b7",
+     "datavalue": {
+      "value": "Q80174",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "afcaeabf4fade7939436868d96fd9803e8f758ef",
+       "datavalue": {
+        "value": "Pan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7258$0892FA69-7954-437D-85CF-9F78F62D2830",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

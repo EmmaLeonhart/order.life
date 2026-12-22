@@ -1,0 +1,117 @@
+{
+ "pageid": 39097,
+ "ns": 860,
+ "title": "Item:Q7235",
+ "lastrevid": 292913,
+ "modified": "2026-12-22T16:02:39Z",
+ "type": "item",
+ "id": "Q7235",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bovida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7235$7112D062-0E3E-4228-8747-92048508395B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c0d4b0a523714599dbc5646826272f056e4a1c6c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1181,
+       "id": "Q1181"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7235$9992E3A5-7443-4D83-B4DB-762DDB0E2621",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c5fe1e4d3372cc650fb726fc59d69bc85921a92b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1181,
+       "id": "Q1181"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7235$51424B4D-FFBD-43BB-8839-21E2CD5088F5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "78b0c7f9d839e5c919cd412118289fe2de20e2b2",
+     "datavalue": {
+      "value": "Q25497",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d8dcc9822b59f0828a4b47a8847fdff83428ce8b",
+       "datavalue": {
+        "value": "Bovidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7235$192C05F9-100F-466E-8317-4ACA7135E8C2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

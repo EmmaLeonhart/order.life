@@ -1,0 +1,138 @@
+{
+ "pageid": 38815,
+ "ns": 860,
+ "title": "Item:Q6953",
+ "lastrevid": 292631,
+ "modified": "2026-12-22T15:34:20Z",
+ "type": "item",
+ "id": "Q6953",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amisquia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6953$B7A1FB59-C3FF-45DB-A6A3-BF5685E1174C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3f9a646c412abd8d1ce94d99ee38ec0a781c3bca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 692,
+       "id": "Q692"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6953$38727A78-E385-4B71-BCF1-782D66A5D72A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d5b889b548c1631d5aed7c17b4b306fd9ac50ef1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 692,
+       "id": "Q692"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6953$5C882E22-3F0E-4BCC-9677-77409A659A2E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c823cb3e86b4c142be49ab690edad7f862fb454b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 694,
+       "id": "Q694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6953$E0092B05-ED80-404C-84DA-7997E4764B7A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f9e7262b506970197ae2865aab0014785c45fd39",
+     "datavalue": {
+      "value": "Q15104428",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "95ec8b62d3d38eacc451de3ab83a3f0e490e8494",
+       "datavalue": {
+        "value": "Amiskwia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6953$1ED929C3-9B5A-4E07-BA0D-64F448D9278B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

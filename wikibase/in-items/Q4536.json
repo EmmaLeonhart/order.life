@@ -1,0 +1,100 @@
+{
+ "pageid": 36325,
+ "ns": 860,
+ "title": "Item:Q4536",
+ "lastrevid": 288452,
+ "modified": "2026-12-15T19:07:12Z",
+ "type": "item",
+ "id": "Q4536",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 36: The Arthropod Radiation"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4536$A6F1297B-DD64-4900-A9E5-2C274CDF53D0",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a5a17d924a943d498c302ff429c1a0b52fc17de4",
+     "datavalue": {
+      "value": "36",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4536$74822648-225C-4D37-BA82-45B643E49C4F",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "eb02aa5c01545a463871050545111abc01c26be6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4535,
+       "id": "Q4535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4536$55F95DDF-B4DC-4DEF-80AC-43DEA2579AC2",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "2e9741023d7872aaeca7bd259aa1c38cda92eb60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4537,
+       "id": "Q4537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4536$712CA22F-3191-49FD-A1AB-C9180E886349",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

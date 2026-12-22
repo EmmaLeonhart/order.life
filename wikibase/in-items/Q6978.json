@@ -1,0 +1,159 @@
+{
+ "pageid": 38840,
+ "ns": 860,
+ "title": "Item:Q6978",
+ "lastrevid": 292656,
+ "modified": "2026-12-22T15:36:54Z",
+ "type": "item",
+ "id": "Q6978",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Myzina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6978$DBA04B01-0115-4722-87E6-DD5E7B8BD1D6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7fa770251230ca647fd678af2fda22dbb4317dab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 745,
+       "id": "Q745"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6978$A2ED1CFE-927E-48B0-B013-FBD7351C726E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dce53900760c1a45664bd96cfa087b44369ac82d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 745,
+       "id": "Q745"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6978$4AEF8199-DDEC-482C-8F66-39C57AE8B3C8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8c60e8ab2e87f8c81ec5c802cc44ce9921876fe0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 740,
+       "id": "Q740"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6978$42C2CADC-B11D-4757-B6B0-A8C9C8994074",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e8cb3a13815059385bf9cdb532d78ade9a446cb6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6977,
+       "id": "Q6977"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6978$8A54DAD4-E924-4561-BD9C-5E918ACC4342",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fa53932e25078311434e2562af7e9450db45d536",
+     "datavalue": {
+      "value": "Q1096964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "27463414bea7521c1baa9f981d06f96896e1d6fe",
+       "datavalue": {
+        "value": "Myzozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6978$ABC41D7B-C842-4A15-B037-CB54518125C6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

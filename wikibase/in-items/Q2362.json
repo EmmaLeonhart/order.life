@@ -1,0 +1,541 @@
+{
+ "pageid": 31093,
+ "ns": 860,
+ "title": "Item:Q2362",
+ "lastrevid": 282290,
+ "modified": "2026-12-15T14:09:30Z",
+ "type": "item",
+ "id": "Q2362",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vladimir Kozhevnikov"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Vladimir Kozhevnikov"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Vladimir Aleksandrovič Koževnikov"
+  },
+  "de": {
+   "language": "de",
+   "value": "Wladimir Alexandrowitsch Koschewnikow"
+  },
+  "es": {
+   "language": "es",
+   "value": "Vladimir Kozhevnikov"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ウラジーミル・コジェフニコフ"
+  },
+  "kk": {
+   "language": "kk",
+   "value": "Владимир Александрович Кожевников"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Кожевников, Владимир Александрович"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Vladimir Kozhevnikov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who printed Fyodorov, in the Gaiad (chapter 308)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "cc7e3f098f3c61cfe085f10b707efbc196f8dca6",
+     "datavalue": {
+      "value": "e7f260d0-2389-44f0-94ab-e1dd78d3abe0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$8DEE249F-8213-45E2-89FA-14E0A3675D7D",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2362$91A4EF54-E82C-4C0B-B865-EF0D572DE8AD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "31c7ad6193b8186575f98be60b7ac8e6e777b6ce",
+     "datavalue": {
+      "value": "Q18436215",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6c9970e4b5f41c2c2be399b53daf0acee6d16747",
+       "datavalue": {
+        "value": "Vladimir Kozhevnikov",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2362$A1CF146E-8DC9-465B-B741-D39CFD62BE15",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "be5ef7a270b4157def22a18a72af48562ba697a7",
+     "datavalue": {
+      "value": {
+       "time": "+1852-05-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2362$2BE597A7-91A2-4D5D-A67C-17FADD1DCA7E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "30c657d9f1e7dfe2eb522fd38e7901d74b7778e6",
+     "datavalue": {
+      "value": {
+       "time": "+1917-07-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2362$478FEA63-4B3E-47B3-B2E8-5010EEBC9AC0",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "0efc3e149eef1ccf5021367cdf6e18eef88100ac",
+     "datavalue": {
+      "value": "305068919",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$071D3317-750F-4370-A6BA-D058DB85ED9D",
+    "rank": "normal"
+   }
+  ],
+  "P2924": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2924",
+     "hash": "c31ddd1721dcce17e6d7624dface450bb8dfe4ed",
+     "datavalue": {
+      "value": "2078492",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$3BC42938-C398-4A15-A596-0551DB0CA7F9",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "371eb9d6fd0d4aeab022a139fa161bc59b823cb7",
+     "datavalue": {
+      "value": "n2003102581",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$0EEDE9E0-7034-47DA-BA4C-A0F3A34DC5C7",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "93925f7c066ec811d0903749117022a4f6690c24",
+     "datavalue": {
+      "value": "0000000435350676",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$13BA2ECE-3314-47A3-9806-470F8B0AD22C",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "9ddd3573195ee646b3f210495841704bafa97e45",
+     "datavalue": {
+      "value": "1579985",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$9CAB8347-F5FC-4C43-B730-309AFDD9AFBB",
+    "rank": "normal"
+   }
+  ],
+  "P691": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P691",
+     "hash": "249834a0d62436bd6c4d67d341c87504a3618bc6",
+     "datavalue": {
+      "value": "js2015872176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$9DCAC111-C7CC-46E4-9102-C2967874F4C0",
+    "rank": "normal"
+   }
+  ],
+  "P1207": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1207",
+     "hash": "6dfe7bc8cba82fa24cf4efd59d7ca10ada45c3cc",
+     "datavalue": {
+      "value": "n2006147870",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$319BF5FB-B95E-4F50-8C14-499E086FC673",
+    "rank": "normal"
+   }
+  ],
+  "P7293": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7293",
+     "hash": "8f86259f1e0354fca276a56a94bc914b3ec73d94",
+     "datavalue": {
+      "value": "9810597333405606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$339C948C-D063-4C67-A603-D35D3173879D",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "5b5b1f1578f5e5e2c57dac98675db58a6da59bcd",
+     "datavalue": {
+      "value": "/g/11b6d_kcvg",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$E5F4A0AA-9089-455D-82A4-E5002DB9B2FE",
+    "rank": "normal"
+   }
+  ],
+  "P5002": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5002",
+     "hash": "0052b7d969a30e3615891f2f15def613b4efefae",
+     "datavalue": {
+      "value": "1841666",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$E749BBA1-21B4-461E-9FA8-3BACE080CD73",
+    "rank": "normal"
+   }
+  ],
+  "P10399": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10399",
+     "hash": "c72df25b6060b363167206532673dda355b4d870",
+     "datavalue": {
+      "value": "670",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$1694C528-0813-4A3E-9ECD-6C6D96C92A58",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "801bbcb43d358ef415d18888eac7f4e9ad4c85ef",
+     "datavalue": {
+      "value": "987007335533005171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$9DCE2CDC-1FAA-4EDC-8EF3-17C8AA99D58D",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "5f61c8b7af4006f32b4c593145a3da11c940d76a",
+     "datavalue": {
+      "value": "199389977",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$F9236368-2C2B-470C-90A4-2674E01CD581",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "4dee180685c06c8b0a29f56bacc2573efaa6c7a0",
+     "datavalue": {
+      "value": "1089505671",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$76CBD4A5-568E-4293-8FC7-EAED1D92FD4C",
+    "rank": "normal"
+   }
+  ],
+  "P12614": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12614",
+     "hash": "03c6a2029448b89bf1800d62c94c7e6d27881f4c",
+     "datavalue": {
+      "value": "k/kozhewnikow_w_a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$E66B2068-77D2-42E9-85E2-8C89F0057DF2",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "d808197d25f847742c4debd079dc98656a04ec32",
+     "datavalue": {
+      "value": "E39PBJkT4KpqymjXDHMYqkhbVC",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$10E47668-0A0F-4400-8530-80B37F06BCBE",
+    "rank": "normal"
+   }
+  ],
+  "P1368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1368",
+     "hash": "fa9d7451e3efa165614a3cd86614d1d2e360c1f3",
+     "datavalue": {
+      "value": "000073636",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$B27FFC56-D9C3-49FD-9D5B-5DEFB7F84E6B",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "8243c32aa92a7f3fa256755f74239b4417dbbcb5",
+     "datavalue": {
+      "value": "person/676ec1f3-2408-4085-8aa8-0f161af74b8e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$45CF3852-1885-427F-B817-00604F503462",
+    "rank": "normal"
+   }
+  ],
+  "P6385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6385",
+     "hash": "59771d303c912b01928700608919613b9e762737",
+     "datavalue": {
+      "value": "istoriya/kozhevnikov-vladimir-aleksandrovich",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2362$CD4D0F0E-63FD-43D9-929C-BF45158A2231",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Vladimir Kozhevnikov",
+   "badges": []
+  }
+ }
+}

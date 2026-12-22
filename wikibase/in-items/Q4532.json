@@ -1,0 +1,100 @@
+{
+ "pageid": 36321,
+ "ns": 860,
+ "title": "Item:Q4532",
+ "lastrevid": 288448,
+ "modified": "2026-12-15T19:06:53Z",
+ "type": "item",
+ "id": "Q4532",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 32: Pannotia Fragments"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4532$DF1CAE95-CEB5-450B-A7BF-0B77E00C950D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ccb86ea9592091d633aad66243c68404f8d7279f",
+     "datavalue": {
+      "value": "32",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4532$5AFBC2F0-39B0-49B4-8CE3-DB32289BB762",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "df20931b03d867be50b14dd55c53aaedeca1144c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4531,
+       "id": "Q4531"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4532$EEF981D3-C7F4-47FC-BB8B-E81EC2DEF5EC",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f071a11bc5de1aead753efe6e32b1b3cb6fc2f97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4533,
+       "id": "Q4533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4532$3D8FF157-9149-4F78-ABF5-DDA414D3020D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

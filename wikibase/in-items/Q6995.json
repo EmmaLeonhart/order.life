@@ -1,0 +1,117 @@
+{
+ "pageid": 38857,
+ "ns": 860,
+ "title": "Item:Q6995",
+ "lastrevid": 292673,
+ "modified": "2026-12-22T15:38:36Z",
+ "type": "item",
+ "id": "Q6995",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ctenofera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6995$3EE38A64-4AD2-4E55-996A-DF8CE4412AF1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "34cf01fd37b94be75aee18bf28466fe2ca4b177e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 769,
+       "id": "Q769"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6995$6CD161B9-21FE-40EA-8026-39DE4CBE7248",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "36f48bd79f7eed02c0b67a0f66f7e7c4ac0cf176",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 769,
+       "id": "Q769"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6995$79EE1928-DF89-4CEC-83B6-93C458498D4E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "37a40e2abd92c9aa695ea1b57a41ef468531fd5d",
+     "datavalue": {
+      "value": "Q102778",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8f3f15bb9bf17a05d1a74d8637c52e714566274c",
+       "datavalue": {
+        "value": "Ctenophora",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6995$39804B3B-B013-41BB-8602-A0A132DC69FE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

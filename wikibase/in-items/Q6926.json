@@ -1,0 +1,201 @@
+{
+ "pageid": 38788,
+ "ns": 860,
+ "title": "Item:Q6926",
+ "lastrevid": 292604,
+ "modified": "2026-12-22T15:31:42Z",
+ "type": "item",
+ "id": "Q6926",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amphipa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$98411875-FD5C-41DE-9E06-92307B0D0938",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "46a1e69c5e95893df5caa5db320d727ee9bc5437",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 622,
+       "id": "Q622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$3087CEC6-878A-470E-813F-D201A84AE036",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2d7eb88644c3d2ccaf54d43c44fad611a5d4b3c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 622,
+       "id": "Q622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$2D888A7F-C938-4326-8BCF-93AA3D42CBB0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "677d3617444d86810f03866bb28420facd3d5f0b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 609,
+       "id": "Q609"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$0A62EDB7-2A88-4FAD-B81A-8F55D1634978",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "aedbb3f5bdb1681224c1c76c6fed8cd513e17a79",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 610,
+       "id": "Q610"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$44C199E8-6F16-4007-9D42-056C615129AF",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "378490b822924bb1a80837957dad37f3d9e9f880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2979,
+       "id": "Q2979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$54EBD50B-8BF3-4B62-A706-EA34386B5323",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "8b7ea960bcff389a5953a7218e4ada2c932ecada",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 609,
+       "id": "Q609"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6926$3BC5ED8B-5031-42E1-B343-35003054AC1E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "78e43b3e1be942c57f32960f9bf726142989b3a7",
+     "datavalue": {
+      "value": "Q193418",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bd60ffc26859ed4f489cfc5ff9e1d4432b7f116d",
+       "datavalue": {
+        "value": "Amphipoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6926$FD8FC643-DC54-4393-959D-D141BFD3A71B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39069,
+ "ns": 860,
+ "title": "Item:Q7207",
+ "lastrevid": 292885,
+ "modified": "2026-12-22T15:59:53Z",
+ "type": "item",
+ "id": "Q7207",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ankyla"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7207$4E0BA4BB-13D4-4E33-AFFF-9E736CF1CD9C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a1e4c6cd2b99c352081100b52f91efc8f626b32b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1150,
+       "id": "Q1150"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7207$BE6E1602-AD4A-4ADC-830F-1CE5D0AF5904",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e055729df67d3c2ebc054fdc7033f062c912c6be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1150,
+       "id": "Q1150"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7207$DED29E46-F872-48A4-898E-342DFAA3AD4E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b8de5ee327126b16a946b88da579626262cd29b4",
+     "datavalue": {
+      "value": "Q273617",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "19829989f3b6337df0accc2f15994c777f68aa7f",
+       "datavalue": {
+        "value": "Ankylosauria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7207$D05C9F2C-20B4-4FDA-A015-B6512B16B14A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

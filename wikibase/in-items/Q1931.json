@@ -1,0 +1,261 @@
+{
+ "pageid": 30662,
+ "ns": 860,
+ "title": "Item:Q1931",
+ "lastrevid": 281878,
+ "modified": "2026-12-15T13:38:11Z",
+ "type": "item",
+ "id": "Q1931",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Žemyna"
+  },
+  "az": {
+   "language": "az",
+   "value": "Jemina"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Žemina"
+  },
+  "de": {
+   "language": "de",
+   "value": "Žemyna"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "زمینا"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Žemyna"
+  },
+  "hy": {
+   "language": "hy",
+   "value": "Ժեմինա"
+  },
+  "it": {
+   "language": "it",
+   "value": "Žemyna"
+  },
+  "lt": {
+   "language": "lt",
+   "value": "Žemyna"
+  },
+  "lv": {
+   "language": "lv",
+   "value": "Žemīna"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Žemyna"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Žemyna"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Жемина"
+  },
+  "sgs": {
+   "language": "sgs",
+   "value": "Žemīna"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Žemina"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Žemyna"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Žemyna"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Жеміна"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Jemina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the earth, in the Gaiad (chapter 214)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4a625f4274595ff9b9c89c068ed94747292b5129",
+     "datavalue": {
+      "value": "ee059e3e-1fbb-4b27-9f70-90ee1fffe77b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1931$1D2E30FA-3B74-47C1-AA12-FF76F7EF852A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1931$9823461F-E77D-4384-8653-3D68D243A8A2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3a9ffc7e2278fdea73327f8bffdc8606ca62cd39",
+     "datavalue": {
+      "value": "Q393833",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b49c881005df0ffbebe3a7dc876b1c83a771d8ed",
+       "datavalue": {
+        "value": "Žemyna",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1931$845A29A0-2CAC-4487-B332-567DC5298292",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "3a5eb4fcb8cb671d5c1ba8986e7bd587fa716b87",
+     "datavalue": {
+      "value": "/m/040ldk",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1931$7AEA94CA-8C15-435C-8F5A-07C5A60E987F",
+    "rank": "normal"
+   }
+  ],
+  "P7666": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7666",
+     "hash": "fedf611a2fbbcb13c6727493d9ae15186fe1a76c",
+     "datavalue": {
+      "value": "zemyna",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1931$66771024-3B14-4981-82C3-6E6B4B2AEDE6",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "542e2a9f3bc88fc0da13f3955257dd604d3ec9d3",
+     "datavalue": {
+      "value": "A75D-CA18-97EB-2586-A32A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1931$AC9E6196-2EA8-4960-9BB1-041000AEC139",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Žemyna",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36548,
+ "ns": 860,
+ "title": "Item:Q4759",
+ "lastrevid": 288675,
+ "modified": "2026-12-15T19:23:42Z",
+ "type": "item",
+ "id": "Q4759",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 259: The Register of Every Soul"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4759$002CDF18-8A44-452E-A556-36C6E6BC3329",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "54a77a93afae452f22650e8e5a08d2db86928435",
+     "datavalue": {
+      "value": "259",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4759$4C189573-287C-42D0-A6B3-9CE17ABD5C48",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "19e3a9e98b4b171f5ba57c3b1e0e7ae9e38d26b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4758,
+       "id": "Q4758"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4759$7C7C6481-A5AF-4CEF-83D1-4CE96FADA453",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7846caf1c8d58d26610435926e5f5cdb988abf34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4760,
+       "id": "Q4760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4759$31B7A6AA-1B6A-42C9-A4F6-CDB2B6D4FCBD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36599,
+ "ns": 860,
+ "title": "Item:Q4810",
+ "lastrevid": 288726,
+ "modified": "2026-12-15T19:27:26Z",
+ "type": "item",
+ "id": "Q4810",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 310: The Round Altar"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4810$CDE34145-50AD-48C4-8431-1E0DA60BB722",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c0311b3b1e081998a21a9483b802fa943e265829",
+     "datavalue": {
+      "value": "310",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4810$8C290EB8-53A7-4302-BE6A-7B9456BE961A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "6bf777562c59b45b38acc6c8744f4168501ddb73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4809,
+       "id": "Q4809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4810$C749A5F4-D1D7-4869-959A-6F767B452F05",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "ea6e232b2216f2bd4c9b41b0146856a984661775",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4811,
+       "id": "Q4811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4810$E90F751C-CF8C-4C22-AFBC-6897D0A845F7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

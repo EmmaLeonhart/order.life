@@ -1,0 +1,172 @@
+{
+ "pageid": 31303,
+ "ns": 860,
+ "title": "Item:Q2572",
+ "lastrevid": 282491,
+ "modified": "2026-12-15T14:24:59Z",
+ "type": "item",
+ "id": "Q2572",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Reagan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "tear down the wall, in the Gaiad (chapter 340)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "86c2c3bd5550f217972012befd7c10181f8299e8",
+     "datavalue": {
+      "value": "c34420d7-138c-4a71-b2fb-8e1585b981b9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2572$9A341DBB-B338-4B9D-8174-035157DAD43E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2572$A660A212-ED3E-4C03-AC56-84F23407D319",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "852538703708a6b863a8b52f96b0fc01939af51d",
+     "datavalue": {
+      "value": "Q140346720",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7e13ca9c50dae2cf57d18c4312cd1b1b58e71970",
+       "datavalue": {
+        "value": "Reagan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2572$CDF14ACF-7478-4E8E-BF99-96CD34CD8523",
+    "rank": "normal"
+   }
+  ],
+  "P345": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P345",
+     "hash": "c9f5021a3c5e3b13ae800c86066361000c9b365e",
+     "datavalue": {
+      "value": "nm18565285",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2572$B697458D-8F21-4F7C-8D8C-9C66E30056F3",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "3938b6b43439afd8c109ebe67db18331fb21fe8f",
+     "datavalue": {
+      "value": "77E1-0A31-4A73-DD71-68B4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2572$53ED1823-289E-4550-90A9-974C2902A124",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Reagan",
+   "badges": []
+  }
+ }
+}

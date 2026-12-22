@@ -1,0 +1,100 @@
+{
+ "pageid": 36400,
+ "ns": 860,
+ "title": "Item:Q4611",
+ "lastrevid": 288527,
+ "modified": "2026-12-15T19:12:49Z",
+ "type": "item",
+ "id": "Q4611",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 111: Good Mesozoic Friday"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4611$24DDCF39-45B1-4A54-A3D7-EED6C11D8946",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c1a31063204b5618449ceb685cab79ac72c2ce2b",
+     "datavalue": {
+      "value": "111",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4611$5BE4E163-8B18-4EFC-9750-D46E9405D094",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b42dbd3921b1f8283c193a561fdd3b33a01290e2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4610,
+       "id": "Q4610"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4611$2BF0502F-8615-45B6-A5D0-70268E794C12",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "1a614c12a6a5e270e35c05c648759bf4b3ffc27b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4612,
+       "id": "Q4612"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4611$9DF24184-D264-438D-9BFF-97BE9DD83C18",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

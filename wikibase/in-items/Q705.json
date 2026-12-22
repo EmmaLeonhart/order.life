@@ -1,0 +1,174 @@
+{
+ "pageid": 29436,
+ "ns": 860,
+ "title": "Item:Q705",
+ "lastrevid": 292489,
+ "modified": "2026-12-22T12:56:11Z",
+ "type": "item",
+ "id": "Q705",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cardios"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e3cb5c57573e081652cc3e107cb4638f52379792",
+     "datavalue": {
+      "value": "99538632-bce2-44fc-a4c7-7d4a0d9151e9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q705$C42FABA6-E531-4505-BC5D-6539C7A156B7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q705$D29F95D1-1518-424E-8EC8-A3DB6AED3524",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ab2ca1b826e62b776a66b202a52a7641358de67a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 710,
+       "id": "Q710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q705$2AA04C54-6D4E-4FDC-852A-690C83F21E7F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "14df13e9f738bd5ed7c6f856030e5849c1c25d4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2907,
+       "id": "Q2907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q705$506A2363-C3F8-4312-9E97-CCF3A791D6C5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ac6b70a15d65ea27afcea8250282ee74d8376944",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6839,
+       "id": "Q6839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q705$8900508A-5267-4005-8625-0EF558AFD7F2",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "dd5bd60d4b2caf98d5b8c75df9d4ab67834d35d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6839,
+       "id": "Q6839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q705$2A3DD120-8AB2-44D0-9019-DA3E3C7B4926",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cardios",
+   "badges": []
+  }
+ }
+}

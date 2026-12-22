@@ -1,0 +1,195 @@
+{
+ "pageid": 38854,
+ "ns": 860,
+ "title": "Item:Q6992",
+ "lastrevid": 293760,
+ "modified": "2026-12-22T17:27:20Z",
+ "type": "item",
+ "id": "Q6992",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Biva"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$A3471B0F-81D1-4763-9638-91331F36A662",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5e367bfb1e273eb1ca64869ba7e0802947850be1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 765,
+       "id": "Q765"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$A95352E6-F333-4A08-B09F-2B6970551991",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7a9a2ae286260660b495ff35c4ee46bf01e67697",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 765,
+       "id": "Q765"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$DBA6E916-239E-4CD2-B825-131C91B2423D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5e4a7f3f275325b1e7bc3e392d97a7c90c5591c2",
+     "datavalue": {
+      "value": "Q25368",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ea8c38c87c7bea56210dc84ad8c86cab57dc1a61",
+       "datavalue": {
+        "value": "Bivalvia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6992$5ED517FC-E0CE-4555-9787-4CCEB9CAC9BE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8af61f40252f36709d916ee949311df0079687c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 833,
+       "id": "Q833"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$01FEB3E9-6499-4EC5-8097-6503D5A70FFE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c877cc532ed0b71c29ba361373a9f6c83ef8aa5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 835,
+       "id": "Q835"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$4D648009-14E1-4895-A92C-5C0A27D7CC9E",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3092272f11b3ec5ca69a073df76a7cd25586391a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7034,
+       "id": "Q7034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$F286EDFB-A26C-47C2-BF17-9CD7ED3CA966",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c4976819df8162b58288f605a08084bbf056d1c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 838,
+       "id": "Q838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6992$90CE9140-3B58-48BA-BFEB-18BC1436A6DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

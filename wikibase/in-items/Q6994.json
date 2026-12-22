@@ -1,0 +1,178 @@
+{
+ "pageid": 38856,
+ "ns": 860,
+ "title": "Item:Q6994",
+ "lastrevid": 293806,
+ "modified": "2026-12-22T17:31:54Z",
+ "type": "item",
+ "id": "Q6994",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cephalopa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6994$04D33BD2-8141-46A7-96AB-F468A531B4B5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7ea5b660b83af6375406b6407e5c5a0833607692",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 768,
+       "id": "Q768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6994$71469564-45B0-4E84-9EA3-46338B940F5D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "389bc0283e077ff4d1b54d0f779c62009604c1fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 768,
+       "id": "Q768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6994$4FCB7ADB-C866-4042-AEC0-21E1A94BA921",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e2de25e22b7605a76c25868c5689e4d258d802bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 770,
+       "id": "Q770"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6994$A207703B-D425-4868-8A8B-560899C9643D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bb7d798be8ce82f05104ecbe6742d4622c930315",
+     "datavalue": {
+      "value": "Q128257",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d13374b415661d15ce4e2f29b168aed7b2796f4e",
+       "datavalue": {
+        "value": "Cephalopod",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6994$DBA1C9EF-D1FA-4473-B6F4-5EEC1227B244",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cb81266f4beb36472c9c472b6b0941844148305d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7043,
+       "id": "Q7043"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6994$57E1853B-15BB-4452-9F14-1E57BD26C7A4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ae4896393ff5b2f5fe742e8a39e7f998b4b811f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 849,
+       "id": "Q849"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6994$4666CCC6-6C95-45F1-BE67-7B4AC94F346B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,260 @@
+{
+ "pageid": 14234,
+ "ns": 860,
+ "title": "Item:Q133",
+ "lastrevid": 292027,
+ "modified": "2026-12-22T09:09:08Z",
+ "type": "item",
+ "id": "Q133",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chlorobia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Korba, in the Gaiad (chapter 17)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7080bfa737f228034b7b17429ff925ae78e8499a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 122,
+       "id": "Q122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q133$5E1AADC9-5562-4D38-B5E2-C07C28718659",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "651a7c66b801bb8a05d2bb445c70976452a13f54",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 134,
+       "id": "Q134"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q133$A57E232D-9120-4ED7-A47F-6E2547FE2DDF",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "dbbb6ad61516bff88a253573431469cb396078d9",
+     "datavalue": {
+      "value": "ff71c957-b11a-4ca1-9a53-2506251f1fac",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q133$49EEF527-5298-43D7-BAC4-DFC753A21FD9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a2136b6fc10d03adfc2225b662dacb4176f337ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2859,
+       "id": "Q2859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q133$5A20B381-6B7E-4142-A0AE-D96849BC996E",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "0bcf37586c0e730b62e115d99924a35b6d6ca9b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 122,
+       "id": "Q122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q133$8BBF309B-203F-4FDA-B451-75ADAACF0E1C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q133$589729BA-F31D-4C58-BDDE-6DD73362F9BB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "95101073312c3a1344180ff1762854d523ba8ed4",
+     "datavalue": {
+      "value": "Q12962791",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "91e0b92a0e829c3d23e74a10e8abe445b0d338a6",
+       "datavalue": {
+        "value": "Chlorobiota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "b1a5332f23cc12630b21edf50f9323f42029ae9a",
+       "datavalue": {
+        "value": "1090",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13490": [
+      {
+       "snaktype": "value",
+       "property": "P13490",
+       "hash": "d2ada5fa2b133b71e6b2d3f9aadfdc7c5a18b1dc",
+       "datavalue": {
+        "value": "5022",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P13490"
+    ],
+    "id": "Q133$68F2F600-F7FA-4BD5-8C91-4243421CA63A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chlorobia",
+   "badges": []
+  }
+ }
+}

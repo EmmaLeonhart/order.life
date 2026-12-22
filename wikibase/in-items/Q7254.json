@@ -1,0 +1,117 @@
+{
+ "pageid": 39116,
+ "ns": 860,
+ "title": "Item:Q7254",
+ "lastrevid": 292932,
+ "modified": "2026-12-22T16:04:33Z",
+ "type": "item",
+ "id": "Q7254",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Macacina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7254$45E3D327-650D-492F-AA89-3EF564C217CB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "898632bdec6b3231b46693a1a4673e42f41d08c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1203,
+       "id": "Q1203"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7254$8BF9C87B-2A75-439E-B61C-3213182F1967",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6eae5d1d6d851ac94948b7a1584995cd11e3d2b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1203,
+       "id": "Q1203"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7254$9C1FBD0E-AD54-47C8-B5C5-9F335900736E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "947156b33e1017dd1cf21bd9c33a0b9989db6774",
+     "datavalue": {
+      "value": "Q177601",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2c6083e412f66c2d91a3ed096f6b16e7ece344db",
+       "datavalue": {
+        "value": "Macaca",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7254$AF4E174D-BC2C-4B84-B0BD-192E5C005EAD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

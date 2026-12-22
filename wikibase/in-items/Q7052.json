@@ -1,0 +1,138 @@
+{
+ "pageid": 38914,
+ "ns": 860,
+ "title": "Item:Q7052",
+ "lastrevid": 292730,
+ "modified": "2026-12-22T15:44:08Z",
+ "type": "item",
+ "id": "Q7052",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nautila"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7052$FC41A003-BF7C-4FAE-AE6C-1A29EA6533AC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "102d8d95f99a51be8b91ec89d6bce36fe1e4632e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 860,
+       "id": "Q860"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7052$C9421D16-3253-49B6-8F0E-88403CD36454",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c07aa5a5e10ad5074c9c2cf070905086ea39e975",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 860,
+       "id": "Q860"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7052$7A9B018A-3BD4-4D42-B233-742F6755A72B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5984a55f00dd02ba63928f742e50b90692c5c1a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 859,
+       "id": "Q859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7052$B855EC45-314D-44B4-B110-ECEBF3A6AC42",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cea8dfc1d3cb71bb8e844ee1becc80190bf2ad99",
+     "datavalue": {
+      "value": "Q223939",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b4bb4cf60c0098116982c5a427f9a97cce401f67",
+       "datavalue": {
+        "value": "Nautilidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7052$5077D494-1E58-4A8F-8740-CC5B8C717814",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

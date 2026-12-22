@@ -1,0 +1,432 @@
+{
+ "pageid": 14360,
+ "ns": 860,
+ "title": "Item:Q259",
+ "lastrevid": 292108,
+ "modified": "2026-12-22T09:17:49Z",
+ "type": "item",
+ "id": "Q259",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Polycyston"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Retar, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6e6e161fe5726f8e37760f473a4a2f251b3156fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 244,
+       "id": "Q244"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q259$B59421BC-DDFD-4251-81CF-6581F398A345",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bb31fd5ef49261507e3a4c8855334a7575ba8a45",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 258,
+       "id": "Q258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q259$3B06F427-04F5-42CB-8C62-584D73C7EC17",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f0880021496af28a6d4af5f8a63d0f93714cc790",
+     "datavalue": {
+      "value": "1a7ec518-f35f-488d-aed4-edbb685ebdb7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q259$A9C82C00-C1DF-41E6-B0E2-DB785F791FA9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "bb451cec74344fc41200b1687bdbdefc4c83cdc5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2891,
+       "id": "Q2891"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q259$1432FAD9-4BEC-4E1C-B9A4-A477D0E6A5F9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "144558a6577121811756c24250c55c4294ddd3a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 244,
+       "id": "Q244"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q259$837068CE-B332-4C09-8F14-8C9107624BA5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q259$24DFE63A-5BFA-43F4-9F26-C11011490D79",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "07bb6d9ccdbec1c5cebae2dd0b2f25503e784f55",
+     "datavalue": {
+      "value": "Q3314313",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bd0a69d74ebd9a1e92c613877d80ba8aba3919b3",
+       "datavalue": {
+        "value": "Polycystine",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "52491c9898068ade7f146b0963f2a9a453232f64",
+       "datavalue": {
+        "value": "/m/01vhll",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "e909d7c85dbd33c0fae51c13020db4abfeedb592",
+       "datavalue": {
+        "value": "d269bb8e-9087-4352-8eb0-4e6a2384291e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "ceec653eb7a27a43778f3fb7524676505e227d40",
+       "datavalue": {
+        "value": "65582",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6818df25dd9d4ef6badfa53c43903e4a2ea7350e",
+       "datavalue": {
+        "value": "2911248",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "fe7bd2ad110d2d4a55ee66cda4adde1ad6fdb14b",
+       "datavalue": {
+        "value": "11331",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "e8842dddd638110ab64fa4069aa19e1866f91e4b",
+       "datavalue": {
+        "value": "340483",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "d62e17ef68b05123d74a757ade2ebf43c0c8a365",
+       "datavalue": {
+        "value": "111719",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "bc3668ef912cce763e9bf61a9080ae75830859dd",
+       "datavalue": {
+        "value": "5428672",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "5663041f8d136dbeb217c88f647cf23d8faa5194",
+       "datavalue": {
+        "value": "2777861772",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "5491778c3b67d9e861a228fe99036e1e83ad66a4",
+       "datavalue": {
+        "value": "235740",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "796704c40d569a21045c875964818c6493c897c7",
+       "datavalue": {
+        "value": "C1025450",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "00441c4b6d12666ed54aa5df887cd26e520ed977",
+       "datavalue": {
+        "value": "566633",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P2752",
+     "P685",
+     "P830",
+     "P5055",
+     "P3151",
+     "P842",
+     "P846",
+     "P6366",
+     "P850",
+     "P2892",
+     "P9157"
+    ],
+    "id": "Q259$8200ED2C-A476-4840-A7D7-EB542C80EC45",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "aba3f60e2a19c7739ba90b0a0573a39baf9567fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 258,
+       "id": "Q258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q259$7DD4D577-A659-4B3F-9FE2-851AB4574C7B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "15be0c920f4e6ac81eb309609b5ca7ad7068361f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 242,
+       "id": "Q242"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q259$1CE059EA-FB23-4693-BD47-3BAD99D13895",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Polycyston",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36367,
+ "ns": 860,
+ "title": "Item:Q4578",
+ "lastrevid": 288494,
+ "modified": "2026-12-15T19:10:22Z",
+ "type": "item",
+ "id": "Q4578",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 78: The Gorgon's Reign"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4578$BFBB2948-BABC-4B85-BAE4-1FC730833467",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "17abe0e86d3351d82a03371538a1a87d0a5d93bb",
+     "datavalue": {
+      "value": "78",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4578$C323F1C3-9F58-4AE6-87EC-84653D29DF01",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "63fa360996fe0f0c42c294320087b4de8a4f9de2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4577,
+       "id": "Q4577"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4578$112735F8-18D7-4BDA-B25D-9ADE72D583FF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "69448d90b244efc2f8ada0c47e24fb574b168830",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4579,
+       "id": "Q4579"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4578$18F67830-92DD-407D-8A01-8133800BF7B6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

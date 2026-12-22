@@ -1,0 +1,100 @@
+{
+ "pageid": 36439,
+ "ns": 860,
+ "title": "Item:Q4650",
+ "lastrevid": 288566,
+ "modified": "2026-12-15T19:15:40Z",
+ "type": "item",
+ "id": "Q4650",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 150: The Yellow Emperor"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4650$B9B5C952-3205-40D4-94FC-9A993CD301FD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "cedbfbab4ab0f81de3581590d326be6d9a91bec1",
+     "datavalue": {
+      "value": "150",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4650$3DFA6097-28D9-40BD-92F0-39EC0B52A8BA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "4a0dd9f0ad27938941bdcec99aef6586ca5ffae6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4649,
+       "id": "Q4649"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4650$3B311E38-F6A7-477A-AD57-EA972AA8F56F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b7f8abf68a70e71f3e14dd6b662bc43abc12f93d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4651,
+       "id": "Q4651"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4650$AFBE5781-A5CF-4A42-A597-36824EDE0531",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

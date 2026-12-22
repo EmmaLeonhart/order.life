@@ -1,0 +1,595 @@
+{
+ "pageid": 14616,
+ "ns": 860,
+ "title": "Item:Q515",
+ "lastrevid": 292178,
+ "modified": "2026-12-22T09:25:20Z",
+ "type": "item",
+ "id": "Q515",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trentophila"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Trent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cf94f3104b94494e3d79065b5092584a1d4c1268",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 516,
+       "id": "Q516"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q515$07B759BA-5D40-4781-B899-41D74E6E215D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2fe1a6650d2e7158566db305489dd89b82bdefa1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 502,
+       "id": "Q502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q515$C43FA773-54DA-4738-BEC2-42AD81399456",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3cc76cf14c166494f235384a12c892398f13a148",
+     "datavalue": {
+      "value": "e480cf49-291a-4003-9c13-b20bcd47fe61",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q515$A92B6161-C0D8-472B-846F-955CA3F8304E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "1c37beae0d76b3d94183410c04d43b0094a045d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2963,
+       "id": "Q2963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q515$D4089CE0-74F2-4B4D-9788-8C3F1BBB6E9C",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "1e6b5e00272dafe26e4979313639163286647ca8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 502,
+       "id": "Q502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q515$C2445338-74FD-43C7-AB5F-07BAA7BCC5E9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q515$27EFA134-F7F6-4071-9831-30203832C1F9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4e06f844f684455613982022e4d74b2472aed0d8",
+     "datavalue": {
+      "value": "Q1938278",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "945143bbdeff1fd966bed75b1ada7a9e5eb8ee9f",
+       "datavalue": {
+        "value": "Trentepohlia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "06d90285accda9482bad43ff30706da00b7216c4",
+       "datavalue": {
+        "value": "173374",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "15a46f132aa71007ea759814e3a638d22e33b9ab",
+       "datavalue": {
+        "value": "9334",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0c41d633943cb3fb3b2e676264368dfe327b67c7",
+       "datavalue": {
+        "value": "/m/02z8128",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "d7da5589b4d4e4df1d299cbcd83f430926ccea2d",
+       "datavalue": {
+        "value": "11642",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "43600e529896695381782cd2150edf6596aa291f",
+       "datavalue": {
+        "value": "600726",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "1d564a1110529f18a78283b81b3ae6598a3a6a36",
+       "datavalue": {
+        "value": "1014019",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "11c148ce23b7ab8152c2b275fbd46dc1cd7882c0",
+       "datavalue": {
+        "value": "1c32ad42-2d88-4511-93f4-48169eb1aa98",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "7b1e672dd2195d3e698352ca124c6743e06dabbf",
+       "datavalue": {
+        "value": "117041",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "615fc107343004f7cb31d6376fa3dff9dfb80e96",
+       "datavalue": {
+        "value": "NHMSYS0000607320",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c956006b2fee295af3f1bb68bace604b4bbd797b",
+       "datavalue": {
+        "value": "68611",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "238ff7a83b8600561f6d3d289bc8e3804fd27bbb",
+       "datavalue": {
+        "value": "2645003",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1391": [
+      {
+       "snaktype": "value",
+       "property": "P1391",
+       "hash": "18c9afb83c03cd8ed9ed8c2ff09a8cf5a67e6296",
+       "datavalue": {
+        "value": "27847",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "6b14d880effe71a7ac9fb0be596991ceada635a5",
+       "datavalue": {
+        "value": "53881",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "1af49b030372b483ee717929c10b3d95f5ba394b",
+       "datavalue": {
+        "value": "0275996",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P961": [
+      {
+       "snaktype": "value",
+       "property": "P961",
+       "hash": "b713798cf693b3c8d4351a95545d08ca37171cdc",
+       "datavalue": {
+        "value": "13141-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c545057affce93788d3516dded6e6feb29ff4a39",
+       "datavalue": {
+        "value": "2777494953",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5037": [
+      {
+       "snaktype": "value",
+       "property": "P5037",
+       "hash": "971508d70f8f05d58c92f4a72555280c52814a8d",
+       "datavalue": {
+        "value": "urn:lsid:ipni.org:names:13141-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "41a9904b6a9ccdfbb6d3c5de2ff4ec782e035093",
+       "datavalue": {
+        "value": "5602302",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "a1b6afd57c527751adfcb61a477d524c6aa7c98b",
+       "datavalue": {
+        "value": "26764",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P962": [
+      {
+       "snaktype": "value",
+       "property": "P962",
+       "hash": "bab21c536b4b3c96d892b38d13d60678bb95bfc0",
+       "datavalue": {
+        "value": "27847",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "e24c85092993212be5c55eafc599e7d725b65f60",
+       "datavalue": {
+        "value": "106253",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "76ad0d89fd95ee875567aa78373707ca4f74353f",
+       "datavalue": {
+        "value": "7YRS",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "62a8022e0b35a06133a0a80bccff88e54a65a016",
+       "datavalue": {
+        "value": "C1199864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "4930120f1bb436c5268e4ba53b04737297ffb7ee",
+       "datavalue": {
+        "value": "1088349",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "21ccaade4dd0a0d269a6e3cf9a95cee2a2d31e38",
+       "datavalue": {
+        "value": "trentepolia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "89f88f54bfbe50bd03634d2199aded19024fd1b0",
+       "datavalue": {
+        "value": "be9b9437-e4a6-46f5-b5aa-27efc2421e94",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P850",
+     "P1939",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P3151",
+     "P846",
+     "P1391",
+     "P7202",
+     "P1296",
+     "P961",
+     "P6366",
+     "P5037",
+     "P9157",
+     "P962",
+     "P8707",
+     "P10585",
+     "P2892",
+     "P5055",
+     "P12385",
+     "P12292"
+    ],
+    "id": "Q515$E08CA368-2FFF-4FB3-A7E2-5A356C11E35F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Trentophila",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "pageid": 31250,
+ "ns": 860,
+ "title": "Item:Q2519",
+ "lastrevid": 273992,
+ "modified": "2026-12-14T08:58:21Z",
+ "type": "item",
+ "id": "Q2519",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Louise Addis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the first web server outside Europe, in the Gaiad (chapter 332)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "791fc38c09602ac9d219e45b75d1b8fc43172376",
+     "datavalue": {
+      "value": "29f007ae-8b03-4dc5-833f-0dd1fd942aed",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2519$18B988DE-D304-4D7A-9B6E-A907166288F7",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2519$3BF4825F-CD58-4DC0-B3F5-E874E793A3D4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Louise Addis",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "pageid": 36609,
+ "ns": 860,
+ "title": "Item:Q4820",
+ "lastrevid": 288736,
+ "modified": "2026-12-15T19:28:11Z",
+ "type": "item",
+ "id": "Q4820",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 320: The Recommendation"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4820$92554CCA-A911-4F1B-BCEA-0E98267393E5",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "210e8051a5677855bbd89ae74575f6c893905b4a",
+     "datavalue": {
+      "value": "320",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4820$9F5E25D1-86C7-48AA-A999-42BA24B97B6E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "eee92d685b83e0f8d083123f3758ac6e5f26a262",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4819,
+       "id": "Q4819"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4820$B6717897-B51A-4EFB-9984-AB45018C20AE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a2fe6dacb276ae09eefc77d28b57dcdb9699a946",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4821,
+       "id": "Q4821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4820$53101077-695D-4DA6-93D8-EC7E48A929CA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

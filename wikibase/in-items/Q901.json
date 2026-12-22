@@ -1,0 +1,482 @@
+{
+ "pageid": 29632,
+ "ns": 860,
+ "title": "Item:Q901",
+ "lastrevid": 291408,
+ "modified": "2026-12-22T07:28:05Z",
+ "type": "item",
+ "id": "Q901",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Llŷr"
+  },
+  "br": {
+   "language": "br",
+   "value": "Llŷr"
+  },
+  "cy": {
+   "language": "cy",
+   "value": "Llŷr"
+  },
+  "de": {
+   "language": "de",
+   "value": "Llŷr"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Llŷr"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Llŷr"
+  },
+  "it": {
+   "language": "it",
+   "value": "Llyr"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "スィール"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "를릐르"
+  },
+  "lt": {
+   "language": "lt",
+   "value": "Liras"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Llŷr"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Llŷr"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Llyr"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Llŷr"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Devon's son, of the Welsh line, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "927f4b2a83b82672d5c46ed6b59b24bd69ed8c0c",
+     "datavalue": {
+      "value": "9ebf41cd-3826-4303-a81d-e8274c38a07f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q901$AD93DA40-420D-4FA2-B57B-ADD9BAE06844",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3a11975a95a8bf7ac77375ffc8c94992db913916",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 903,
+       "id": "Q903"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$4A6C2FF8-C90D-4947-A6C4-F0BB72D21E11",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0b2e6a0cf0d3eba950ccc4daa7b6b211090fa87e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6779,
+       "id": "Q6779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$555A1720-B035-4279-97E8-65B025084BA5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "98552c7cd924c921969b4522fcf8477eb2669be7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 900,
+       "id": "Q900"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$A34121A8-C783-48C4-A823-03AAA8E0E4E2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q901$D1F94CA1-B0A5-40B1-B0D7-30EB27087EE6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d439501ca530b672eedbc3034db669b0d3948725",
+     "datavalue": {
+      "value": "Q1761627",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5679ce66f5aa608be95d4152a00ad2921b51517d",
+       "datavalue": {
+        "value": "Llŷr",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q901$787D5090-B393-4446-B78B-6D1E72A08AF1",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "c07df4716e4dd27649bfb3a7ccd6500fc55e12cc",
+     "datavalue": {
+      "value": "/m/0clxbm",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q901$C329EE75-FD97-471E-8D86-D59A2142D1FB",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "14af9bf87926f143094973d935d780f678dc5276",
+     "datavalue": {
+      "value": "topic/Llyr",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q901$31CBED33-1108-4F7F-88ED-A25663284967",
+    "rank": "normal"
+   }
+  ],
+  "P5063": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5063",
+     "hash": "36c236e1926cfb3901cf793e0f60302bdcb4b045",
+     "datavalue": {
+      "value": "i86597",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q901$B9B0907B-6F7D-4DF9-BCAA-8DAFFA309E36",
+    "rank": "normal"
+   }
+  ],
+  "P12749": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12749",
+     "hash": "036d23e2232e41b7d1e33130db2475ec9bd975fa",
+     "datavalue": {
+      "value": "Q132551",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q901$B28D97EF-F893-48A3-A898-1096E5554830",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "fb06cc2f75eb4026b84945f199c0816a7bded92a",
+     "datavalue": {
+      "value": "E781-F93C-9FF2-DE67-D06A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q901$08A76742-0EFF-40EE-A5A1-0B530BFB96F7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "95d9b3efd9fdc37d8ec4c7f5aa194cb0dab803cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6777,
+       "id": "Q6777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$D54E769C-3A04-47DC-B62C-73497B3E57AB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1bec2b69b77fb1c3489b4b0bfcec5a0dc8498ab6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6778,
+       "id": "Q6778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$957544CD-3FD1-41E7-BA55-1FD0FDBB7104",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "74ef247738d8b89cdc63b6ad5992b07cb993079a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6778,
+       "id": "Q6778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$9C932AEC-95FB-41B7-9D13-580338F82CAB",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "0ecce96d2928477a50ba732e5a0b0160fa271582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2953,
+       "id": "Q2953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q901$751263EA-2846-42A5-B6F8-3B826D979AF1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Llŷr",
+   "badges": []
+  }
+ }
+}

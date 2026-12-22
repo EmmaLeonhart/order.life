@@ -1,0 +1,325 @@
+{
+ "pageid": 14555,
+ "ns": 860,
+ "title": "Item:Q454",
+ "lastrevid": 291056,
+ "modified": "2026-12-22T06:20:38Z",
+ "type": "item",
+ "id": "Q454",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Denton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Haikus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8a0e1666de3fc272531f96d345a6d520087ae439",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 447,
+       "id": "Q447"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$AAA79719-8B84-4615-8BB3-1F8D4620877C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3798cf297b022c4fb03f589fb83549cac6613df4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 455,
+       "id": "Q455"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$55DCDC82-7CB6-45A6-9E75-90B860ED807A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "30d43086fd025a6693ba89ae6a7e816ac68f33a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6776,
+       "id": "Q6776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$4C5ABCCD-219C-45D0-AFBE-EDDF5B1A96DE",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b48ece2b38e19ca68fbcd69b33de96b0454f2b95",
+     "datavalue": {
+      "value": "7fcee885-0fef-476e-931d-8bc113fec80b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q454$65369937-9B7D-4246-AFB2-5F242FD3B1AE",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "555d04845142c5137e8bb90aa91ddd40e58357b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 447,
+       "id": "Q447"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$E4813DFD-14A8-4BDE-A67A-44831952083E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q454$806B9B8F-4A29-49BD-AD7C-E6F5AF3134F8",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "c818476fb4f64d93ef2242e5f4b01e566aa6b438",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2949,
+       "id": "Q2949"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$313B24A2-A5C2-46C7-89E4-078D6983B96D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "75f48a9a4df4da1e6c19b5b79c55c8fce2afa3d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6775,
+       "id": "Q6775"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$67A1994D-F767-4D79-B02D-153337EAC07E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "af85832f7a5f92de4960f912787c858a44dedbb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6776,
+       "id": "Q6776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$8B68F2B4-14E2-47E4-B216-633D8D2E9C31",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4209cf607280e0d6b4a50e34cfe1083e6441c275",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 900,
+       "id": "Q900"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$FAB42867-36ED-407A-AA48-600D57888F31",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "393bdcdede0246eb3b351310a58141829c7b8797",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6777,
+       "id": "Q6777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q454$6E45039D-D702-4D9A-A7C1-841229AD9542",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Denton",
+   "badges": []
+  }
+ }
+}

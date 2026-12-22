@@ -1,0 +1,221 @@
+{
+ "pageid": 14728,
+ "ns": 860,
+ "title": "Item:Q627",
+ "lastrevid": 293337,
+ "modified": "2026-12-22T16:45:06Z",
+ "type": "item",
+ "id": "Q627",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thyrus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Holoxos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f2d657e931fab2776395c0e271838b85b420304",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 618,
+       "id": "Q618"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q627$E12CBA00-5BA2-4023-A067-96183B83CA13",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3ecc4a5e35a0550590f758fe52b8a35c0c9e6c0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 628,
+       "id": "Q628"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q627$E1824D4E-AA0B-41E7-A262-62AF956CE03D",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6858f42a8ffbf346318bf8f7bba13384c98bd8d1",
+     "datavalue": {
+      "value": "a0101e68-5bc8-4868-9f8d-8f262ee7862b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q627$9485D6F4-C9C7-4318-BE4A-BC5B2FD88AE1",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "01cf832689c90ddf5f9e030d686410efd32a7b3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 618,
+       "id": "Q618"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q627$D04BBD82-D241-4A97-8C11-2D8CB6FA4B4B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q627$A7742360-2CEA-475C-B17B-9F3894AA5273",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "57edbef01f3bcbf0633dfdc7cb4695b976a22432",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2981,
+       "id": "Q2981"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q627$30CE1890-0049-436E-9E96-947E4DF3145A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "57e637ade597d1fa36ae383f3c7a345364dc6b45",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6922,
+       "id": "Q6922"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q627$C8656EE9-3225-4E75-88BA-84B06F4F2722",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thyrus",
+   "badges": []
+  }
+ }
+}

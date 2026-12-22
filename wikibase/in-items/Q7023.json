@@ -1,0 +1,178 @@
+{
+ "pageid": 38885,
+ "ns": 860,
+ "title": "Item:Q7023",
+ "lastrevid": 292701,
+ "modified": "2026-12-22T15:41:19Z",
+ "type": "item",
+ "id": "Q7023",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pulmonina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7023$4BC7ABF0-5474-438F-A20E-EB9B88D6D27E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "979fad6b308bd5237272c83338f46daa8b883ac6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 815,
+       "id": "Q815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7023$36773059-A03D-4C2F-9B4A-9D82B568B809",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "126fe0dc3e75b6b3a56ec8fe110a572ed34f8198",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 815,
+       "id": "Q815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7023$3AB58B77-C1C1-482F-B9CF-BF606460464E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c9c5739a34b3a87ce13add7cf86628814a697402",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 813,
+       "id": "Q813"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7023$7665D0BB-5AA3-40A7-A624-89BFB14B0BB5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1a49ce605b31f62aaa5e69b87b4d375660ed805a",
+     "datavalue": {
+      "value": "Q840453",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9a245296df4a764bbdc60b7e6fde39925deee9e5",
+       "datavalue": {
+        "value": "Pulmonata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7023$AAE6EB0A-DCC4-4916-99A1-64FF74F6EFCC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bc13e0dcfce62c293162f7c0f3e1031aded7aadd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1044,
+       "id": "Q1044"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7023$A9427973-789B-4E99-8AAD-ADF7C46C7B24",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "119b9c8ce956f6f4e8e34a2c262e21e86d2ef792",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1047,
+       "id": "Q1047"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7023$9A6951C6-EEFB-4542-9D42-91E32B3073FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,284 @@
+{
+ "pageid": 29914,
+ "ns": 860,
+ "title": "Item:Q1183",
+ "lastrevid": 294516,
+ "modified": "2026-12-22T18:43:48Z",
+ "type": "item",
+ "id": "Q1183",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ambulocetos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the walking whale, in the Gaiad (chapter 122)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4e6293ce493f511f7055c15bb8e41ecb6973280c",
+     "datavalue": {
+      "value": "4844f10f-f6d9-4322-9cff-31e7a02ca0ee",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1183$F22A1B4B-34E9-4F84-8F68-630626BFC8A8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1183$ECDE51B8-BDE0-48CA-82F8-6A1080D99D14",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7dda2cecb36c24b8fe6900982331be55a98287b8",
+     "datavalue": {
+      "value": "Q132405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c4b312c5c024697e4b3d7b174405a0ffbeed7965",
+       "datavalue": {
+        "value": "Ambulocetus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "bfd9e29d618b6d95d08097615a8cbd0f3ea14416",
+       "datavalue": {
+        "value": "/m/03mgrs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e7b1aa6997a4ee0991fbac109564c6ddfc5b3a49",
+       "datavalue": {
+        "value": "36660",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "05d198585719aad484d83a1e97dab2c94e6d7bdf",
+       "datavalue": {
+        "value": "4525263",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "272eef1300c42ee6b0c8881ee603147600df97dc",
+       "datavalue": {
+        "value": "4832333",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "4d390b72f14054b0c948c9b93f2f4ffcc9222ead",
+       "datavalue": {
+        "value": "1059445",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "5a606d7bdad988113849bc0cd1a5da2e73d5c65f",
+       "datavalue": {
+        "value": "2780879152",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "1666268604da194e9b9105203968dedea16d6a2e",
+       "datavalue": {
+        "value": "3612352",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "47800ba333d76d52859c8e0d3d2165cefa446c17",
+       "datavalue": {
+        "value": "36660",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P5055",
+     "P6366",
+     "P9157",
+     "P10907"
+    ],
+    "id": "Q1183$05AA27CE-460F-40AA-962D-9DB16F0B4ABD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4e2c4f7143bd5017c39c0b4034beac572684d92a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7237,
+       "id": "Q7237"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1183$0023E4BC-1E35-406E-946B-084FF4326B3C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "775b9c1ecea44fd2b922356855bc5a5ef1f79cbd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7237,
+       "id": "Q7237"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1183$DD58E701-F713-48ED-AEAE-CA951C2EE474",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ambulocetos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "pageid": 30708,
+ "ns": 860,
+ "title": "Item:Q1977",
+ "lastrevid": 281922,
+ "modified": "2026-12-15T13:41:32Z",
+ "type": "item",
+ "id": "Q1977",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ahmad Khan"
+  },
+  "bn": {
+   "language": "bn",
+   "value": "আহমেদ খান বিন কুচুক"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Ahmad Khan (Horda d'Or)"
+  },
+  "ce": {
+   "language": "ce",
+   "value": "Ахмат"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Ahmet chán"
+  },
+  "de": {
+   "language": "de",
+   "value": "Akhmat Khan"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Aĥmedo"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ahmad Khan"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Ahmed de la Horde d'Or"
+  },
+  "gv": {
+   "language": "gv",
+   "value": "Ahmed Khan bin Küchük"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Ahmat kán"
+  },
+  "it": {
+   "language": "it",
+   "value": "Akhmat Khan"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "アフマド・ハン"
+  },
+  "kk": {
+   "language": "kk",
+   "value": "Ахмет"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Ahmed Khan bin Küchük"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Ahmed-chan"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ахмат"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Ahmed bin Kučuk"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Ахмет-кан"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Ahmed Khan bin Küchük"
+  },
+  "tt": {
+   "language": "tt",
+   "value": "Әхмәт хан"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Ахмат-хан"
+  },
+  "uz": {
+   "language": "uz",
+   "value": "Ahmad"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "阿黑麻汗"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "last lord of the Golden Horde, in the Gaiad (chapter 223)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f37ac3ea09f66794067fd384b47972ce0b912a2c",
+     "datavalue": {
+      "value": "4feee205-50c8-47a0-8a26-c35ea388fa6e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1977$F008495B-2F81-4BE0-BDE1-1D47679B6F5B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1977$F0877A22-9B49-42C7-B141-6CA9DC36F83E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "44d563ef2fe63214f478d23cb523bf8dae88807c",
+     "datavalue": {
+      "value": "Q417715",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3455cd57e19d8cf87c9da00bf147ea6f2a253ec1",
+       "datavalue": {
+        "value": "Ahmad Khan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1977$368599BF-7400-4C73-B28C-71DBF2F6F0B2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "685a7f1ed86ec7fcd1fb9337c1c3b6c778eb9bc4",
+     "datavalue": {
+      "value": {
+       "time": "+1481-01-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1977$3ACBD24D-7F4E-459D-90CD-0D1948275FCD",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "add2f772be4140c0e51d42f3b69625bab6af3250",
+     "datavalue": {
+      "value": {
+       "time": "+1481-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1977$27F43280-13B8-4747-9706-73ECC3E6BB28",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "d85ab7ecb568b6298bc6e6151942b82aa7c3e622",
+     "datavalue": {
+      "value": "/m/042xnc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1977$740687FA-A01B-46C5-856D-9FAB13A4EA52",
+    "rank": "normal"
+   }
+  ],
+  "P2924": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2924",
+     "hash": "536782910cefbb4372c712086f74e8f46f3fa91f",
+     "datavalue": {
+      "value": "1842553",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1977$7BDAD141-D6E3-47BC-B8DF-5EF1A016C0B7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9c1bf74732a662b07c87e14cb515be2467495afe",
+     "datavalue": {
+      "value": {
+       "time": "+1410-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1977$92B836FC-BF88-405A-A4A1-04257D0F7827",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ec25c005d894d646dfa23fdbb48d52cc6aa366d2",
+     "datavalue": {
+      "value": {
+       "time": "+1420-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1977$34EB44D2-9EAD-43FB-9A5D-34D3E086BB6B",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "8f051096cd9d1cc85f1a66227ba923efaaa192a3",
+     "datavalue": {
+      "value": "1263367",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1977$FAFBCBBF-869B-418C-8E3A-26C00ABE1DAA",
+    "rank": "normal"
+   }
+  ],
+  "P11835": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11835",
+     "hash": "ddebc17e5b5094dcd29bbb0fe70739ac3a7f592b",
+     "datavalue": {
+      "value": "5986",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1977$360887E8-D366-4A43-B004-0674907CB930",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ahmad Khan",
+   "badges": []
+  }
+ }
+}

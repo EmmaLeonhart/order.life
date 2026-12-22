@@ -1,0 +1,100 @@
+{
+ "pageid": 36438,
+ "ns": 860,
+ "title": "Item:Q4649",
+ "lastrevid": 288565,
+ "modified": "2026-12-15T19:15:35Z",
+ "type": "item",
+ "id": "Q4649",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 149: Yamnaya — The Steppe Breaks Europe"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4649$B30C4CA5-5E3E-4466-B07E-5CB578534072",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ef7da0463788b7bcad29a424866de71431c8f0ee",
+     "datavalue": {
+      "value": "149",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4649$C7820E50-1596-4E5E-AFAE-D873B6431700",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "edc94cc7086d590285b6ae9255ad987aa70b9e9b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4648,
+       "id": "Q4648"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4649$B252BDF0-00A5-46F1-A071-514F9D42E8E5",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "e205621b0dbd8017d99b1e5418a65bcaa6ab22eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4650,
+       "id": "Q4650"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4649$8E1CB5F1-6F11-4A6C-964D-7F96C2885187",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

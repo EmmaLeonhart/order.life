@@ -1,0 +1,422 @@
+{
+ "pageid": 29895,
+ "ns": 860,
+ "title": "Item:Q1164",
+ "lastrevid": 294480,
+ "modified": "2026-12-22T18:40:07Z",
+ "type": "item",
+ "id": "Q1164",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Afrotheros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Placentos' son, born in Africa, in the Gaiad (chapter 117)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "82d0141f58bf231a5d9e159d0b3476a5c1e94443",
+     "datavalue": {
+      "value": "1d9522bb-de85-4fcf-8305-dd1e4c9109d8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1164$20D54A85-7297-4ADA-9198-87CD821F634D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b03512c31ee652752448ca809f462eb4e0b0efeb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1159,
+       "id": "Q1159"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1164$5F468E59-B2D0-45F7-B7F0-4FC52701E43B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1164$8128AEA9-8B9E-4DFB-BDDC-C0A56F6B95EF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f2cf85e1cb3506484e9c974635b11e847afd48aa",
+     "datavalue": {
+      "value": "Q27399",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a34ad2cc56e161cde177f3fa2c6c7d6a38c6e293",
+       "datavalue": {
+        "value": "Afrotheria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "94374096967f4a41027f8c7707f848aac1cfe2c3",
+       "datavalue": {
+        "value": "311790",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "3b8a34f04d5070aba7631edf381dab9590c861e5",
+       "datavalue": {
+        "value": "/m/01thb_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "c48fa94661bfc06c262170bc7fe9ee02d0e628b2",
+       "datavalue": {
+        "value": "33304914",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "486a5c60158e54c61c5d4d1db46f80a49fb6c4e1",
+       "datavalue": {
+        "value": "92584",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "4147f6d6ef3ef48c3474261d157a3f1c4a0fbfe9",
+       "datavalue": {
+        "value": "501129",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "9ed35684aa48028713f73e70592d95fa49961166",
+       "datavalue": {
+        "value": "2778964920",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "1ac2bd5e3abb1766d998a3aedbccb6a89ec623a2",
+       "datavalue": {
+        "value": "Afrotheria",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "410562b61d8a5176fb5bba33da25fde642f41c23",
+       "datavalue": {
+        "value": "Afrotheria",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "f61c59c588dffa34f72509c2b4e3a0d4dbc55b32",
+       "datavalue": {
+        "value": "D000091122",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "ea1ed26fdd1aef7df16bbe66ae2593b3f9ebf478",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.250",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11043": [
+      {
+       "snaktype": "value",
+       "property": "P11043",
+       "hash": "66413ae14dc118a2ea382030115405be0deb5791",
+       "datavalue": {
+        "value": "4425",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "dc3033741dfd89e1aec832a54ca0f6f58d8f2720",
+       "datavalue": {
+        "value": "Afrotheria",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "2bec51e584eefe9b7d2970b87acade2f2a38f6ec",
+       "datavalue": {
+        "value": "746703",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "54bc929432d0bdcf4e7c81d9823d146a5e0fd367",
+       "datavalue": {
+        "value": "23870",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "d2c75d8e5f14a05ea382d965810e287138a1806b",
+       "datavalue": {
+        "value": "92584",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P830",
+     "P842",
+     "P3151",
+     "P6366",
+     "P8408",
+     "P8313",
+     "P486",
+     "P672",
+     "P11043",
+     "P12086",
+     "P9157",
+     "P12596",
+     "P10907"
+    ],
+    "id": "Q1164$E7520A5C-D058-4600-9020-0C5D41418FCE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "756c2dd974297c2c8a339ea7c8f4433d07f29780",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7220,
+       "id": "Q7220"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1164$3B066C39-69E7-4BBB-ADB6-BEC9AE2CB003",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bb782a1408d4af40263d20af1c5d81efe59b22e8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7220,
+       "id": "Q7220"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1164$39DE0A9E-5FA5-4F4B-96C1-DE670318C674",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Afrotheros",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "pageid": 14065,
+ "ns": 860,
+ "title": "Item:Q12",
+ "lastrevid": 290512,
+ "modified": "2026-12-22T04:27:07Z",
+ "type": "item",
+ "id": "Q12",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rhodes"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ロデス"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Ruby in the Gaiad, the first lover, with Marigold"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "674f7829cacfe433fb1079b1cb7339141728771c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8,
+       "id": "Q8"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q12$E5328A23-9D47-45E4-BF32-A1CAE791997F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9e705058d39ed90306d057edc4037150d2c64f9d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 13,
+       "id": "Q13"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q12$FE7FAAC9-1918-4478-9CC5-78A3292BF002",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b8968201d085d05a595478b34a0a71be2e6590a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 50,
+       "id": "Q50"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q12$2D370796-BA7F-4907-A789-2A4BF4B9D94F",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "93a44760200c13787f2c57f9d16e760bf92a728b",
+     "datavalue": {
+      "value": "3221e86d-c959-4839-b355-94f5067b6552",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q12$17CB4E9E-E6E1-4C67-AFFC-E533DE2C09A9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a5e3412079759d7b9e41757442017b60c5461acf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2811,
+       "id": "Q2811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q12$B31ADDA5-66AC-43AD-9685-90482C1BAC95",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d151f9f3b10b60cdcb7f775e7d14b12efd7c104d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8,
+       "id": "Q8"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q12$5EFE021C-D6DE-4C5D-89BC-0A2790DA916C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q12$02B31562-B1A8-4AF3-B532-DE974310875B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rhodes",
+   "badges": []
+  }
+ }
+}

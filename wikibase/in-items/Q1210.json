@@ -1,0 +1,387 @@
+{
+ "pageid": 29941,
+ "ns": 860,
+ "title": "Item:Q1210",
+ "lastrevid": 292015,
+ "modified": "2026-12-22T09:07:53Z",
+ "type": "item",
+ "id": "Q1210",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sahelanthropos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the oldest face of the human line, in the Gaiad (chapter 128)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e9961190fa8569dbbedaace5d6f8215af8c53fe2",
+     "datavalue": {
+      "value": "7bfe6506-7814-4913-9500-249bd189efbb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1210$3C7C0346-678F-4803-AEF9-D645352BD248",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1210$85424F5B-8F14-440A-90F9-5713E8436FE7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "46fef0525dc45670598140117b763d9aacfaac2c",
+     "datavalue": {
+      "value": "Q15103944",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6af184ff681173ea008371c7197e7b5d6010b70a",
+       "datavalue": {
+        "value": "Sahelanthropus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "372e7a3768242f4853623e845695a2b7652425d8",
+       "datavalue": {
+        "value": "77367",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c3f38a73491226975bf43af1965e470ca1bff5b0",
+       "datavalue": {
+        "value": "4827668",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "b9cb14a3011386bd6b2e1dc08a35f2c9eb23812c",
+       "datavalue": {
+        "value": "1207402",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "45dff01ef158a59e0baadeca1347e5bb9be08603",
+       "datavalue": {
+        "value": "32364",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "be1a23ed17f29db18bb67b550750d64d1d8617c6",
+       "datavalue": {
+        "value": "4454149",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "d7dd421b0763063f1824d67c06c81eb5adb1e9de",
+       "datavalue": {
+        "value": "prehistoric-wiki:Sahelanthropus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "6b3fd52e74af080a63b09e9cf836da92e7aa5e04",
+       "datavalue": {
+        "value": "3607688",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "f6437800841c636773444cb161e175e875308afc",
+       "datavalue": {
+        "value": "77367",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P846",
+     "P5055",
+     "P838",
+     "P830",
+     "P6262",
+     "P9157",
+     "P10907"
+    ],
+    "id": "Q1210$805AB27C-DE1F-4787-A3CF-634C59B4ED0E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7cfe51b2dede823deaeb05d00b2cc6385a3baee9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1208,
+       "id": "Q1208"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$57B3F3AB-78BC-421C-9713-7A1031F2E4C5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "62a808694f30a2c1a3a52f555b16eb818420dd0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6829,
+       "id": "Q6829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$F7B2742C-CB83-4614-A66F-FC48B56B60B7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "459d32897aeb873f93f2d8ff88d3dcb2751352a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6830,
+       "id": "Q6830"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$257E2A19-1F6E-42EF-8797-4BC007AC41F2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "127008b60aa9dcc7c637e07e9fae9af3fe1cc37a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6830,
+       "id": "Q6830"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$CF74BB30-5722-4456-9994-031117BA0C77",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a579558cc174d6e86aa499e79d92c6d4116ff392",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3055,
+       "id": "Q3055"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$A9F164F7-ACCF-4635-A072-9447C620C1CF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "474011af7ca490d938228add2b26e454edd6b4c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1211,
+       "id": "Q1211"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$9B33E817-F65E-4482-B071-BBE27BD269CC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bb2527c77c4484f66729d85f62d586e47badd06d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6831,
+       "id": "Q6831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1210$44BD5E28-3917-4E20-863D-4FFC2F20AB93",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sahelanthropos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "pageid": 31465,
+ "ns": 860,
+ "title": "Item:Q2734",
+ "lastrevid": 282651,
+ "modified": "2026-12-15T14:37:21Z",
+ "type": "item",
+ "id": "Q2734",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ahmaud Arbery"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Ahmaud Arbery"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Ahmaud Arbery"
+  },
+  "de": {
+   "language": "de",
+   "value": "Ahmaud Arbery"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ahmaud Arbery"
+  },
+  "et": {
+   "language": "et",
+   "value": "Ahmaud Arbery"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Ahmaud Arbery"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Ahmaud Arbery"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Ahmaud Arbery"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Ahmaud Arbery"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ахмад Арбери"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "shot as he ran, in the Gaiad (chapter 356)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3027cbf3d4cc391d56c33cf333f2105fca45f256",
+     "datavalue": {
+      "value": "092c15ab-73bb-44f6-81ef-0fd6d23aa89b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$5380D019-0AB1-45C0-B7C5-7B4CD042D7A9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2734$9A65DE58-6183-4C1A-BDAC-5089F3D68368",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "24d3486363842469ec351985c7e04522e043a7cf",
+     "datavalue": {
+      "value": "Q93437574",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b571c1e99ef9396defcacf3e945956e0db719fe9",
+       "datavalue": {
+        "value": "Ahmaud Arbery",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2734$0BAD00B8-6CEF-4DE9-8BF9-2F4FFF444360",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ae9f0f923bba375d2f0574ad49a99de0c13ef8fd",
+     "datavalue": {
+      "value": {
+       "time": "+1994-05-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2734$CD0856DA-393F-46B5-9BBE-DAD509127015",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7543415ca217eab582ad142f2a7dfd544a804dda",
+     "datavalue": {
+      "value": {
+       "time": "+2020-02-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2734$F6E51EB2-1914-4187-800B-EFC04AA9C800",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "cf7b5d242e206a8b5f21fc5a4700a94ff97ce5e3",
+     "datavalue": {
+      "value": "208315064",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$E977CE80-B319-4CD6-A23F-1BE308E25C06",
+    "rank": "normal"
+   }
+  ],
+  "P11137": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11137",
+     "hash": "44dae85d7d365e2e08e2eb7daff972a1b7526077",
+     "datavalue": {
+      "value": "ahmaud_arbery",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$469DA326-2C89-40B6-9A23-73CA0512CCFB",
+    "rank": "normal"
+   }
+  ],
+  "P8309": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8309",
+     "hash": "fd5f6cc13bed8496001849ae168976bd452449d2",
+     "datavalue": {
+      "value": "18-325370",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$99182760-FD01-4D96-8B30-EA02236435D4",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "99a3022fc22c88ca840e059a0beae1dc0b519cda",
+     "datavalue": {
+      "value": "Arbery-21",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$D9CD400E-32E4-4185-A7FF-607E180C743F",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "0e474131be79702cd4fba8026cc68e67be9667d7",
+     "datavalue": {
+      "value": "person/5e3205a9-555d-4cbb-8ddf-6521a5fa7e11",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$34C087B0-E5A5-47DA-8B03-AA0F0438F915",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "4771d7746b3c92e037694609d12d1175619a4852",
+     "datavalue": {
+      "value": "1375549057",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$0F145710-0E5F-4BBC-89D5-3D756B885E69",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "482218a38d4dacac8c7c2842c32af9f1f7267e07",
+     "datavalue": {
+      "value": "1265166007120475590009",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$C0AC04B4-878B-4745-831B-FC69F587C55E",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "91d69bf13968cc1a823869965985447cb51ff52d",
+     "datavalue": {
+      "value": "no2022094421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2734$28BFEFD4-0D6D-48BF-912E-FBEBA0127639",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ahmaud Arbery",
+   "badges": []
+  }
+ }
+}

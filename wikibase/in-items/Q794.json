@@ -1,0 +1,386 @@
+{
+ "pageid": 29525,
+ "ns": 860,
+ "title": "Item:Q794",
+ "lastrevid": 293666,
+ "modified": "2026-12-22T17:17:56Z",
+ "type": "item",
+ "id": "Q794",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pterapsis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the younger son of Conodontus, in the Gaiad (chapter 41)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a5f56ed97ebefe7ab9759db35b438ce400af0144",
+     "datavalue": {
+      "value": "6afc025b-e6e0-4c70-bc60-1a8289c93382",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q794$8260BC08-1C36-41D7-885A-DD399C608482",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cd9da492e27cb23a59ece839b1445892c065336e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 876,
+       "id": "Q876"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q794$25F0D00C-921D-4C20-9A24-CDCD28C9C32C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c1add70236b34d43d5ba95d277a2b5bbd1935fef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 792,
+       "id": "Q792"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q794$2DB59B7F-4E9A-4907-8642-7748997534A2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q794$8D7D9EEC-D56F-4E4B-9C3E-173190E3887A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9148eee5e8df050ba56c0f54eda3d15be827404f",
+     "datavalue": {
+      "value": "Q2268858",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "03d706c74b3f9ec4322c20486c744814a11e2471",
+       "datavalue": {
+        "value": "Pteraspis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "6f3e0e1c2ae530d81d904050c944a23e0a36408e",
+       "datavalue": {
+        "value": "/m/0ddfgk",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "20217c3299d2d673459e8062fd4d74d8f2b8f531",
+       "datavalue": {
+        "value": "4576680",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "cb1bc18abd024d0662733376f7ae6ebd2b0bf981",
+       "datavalue": {
+        "value": "animal/Pteraspis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "4c2af229a416b50a3e14f9dc8591e4eee4a45e89",
+       "datavalue": {
+        "value": "1347226",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "303211c3514c75c57c4bc8237903ed98e5b7718b",
+       "datavalue": {
+        "value": "34199",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "73b1255d5e4ae838abb6fb32a087318a91c639fc",
+       "datavalue": {
+        "value": "474412",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "36c2893f42f6f4c86cb25a86ca4f2a60125b468a",
+       "datavalue": {
+        "value": "2780647224",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "9998243d7a75fec5470c1792c1fc765be9154b14",
+       "datavalue": {
+        "value": "prehistoric-wiki:Pteraspis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "a199f7bb6dbc56373baa059091b4f1c2e077e776",
+       "datavalue": {
+        "value": "4950103",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P1417",
+     "P5055",
+     "P842",
+     "P3151",
+     "P6366",
+     "P6262",
+     "P9157"
+    ],
+    "id": "Q794$72F0B4AD-0717-40F1-971D-917ADAA6E80B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "eacae24adb980530fdecfffb0fcdfa16c95477b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7010,
+       "id": "Q7010"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q794$D99A4B27-6544-483F-8FB9-7036D18042A0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2cd170f2965d887284aa28b23d737ed038761bb1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7012,
+       "id": "Q7012"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q794$48857829-C375-4C95-94F2-EBC499E42110",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6230ce12a08a53ba5ebfcbece00e29c1497abb2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7012,
+       "id": "Q7012"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q794$C4D9DE17-A132-4968-B9EB-BE104EC3D105",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Pterapsis",
+   "badges": []
+  }
+ }
+}

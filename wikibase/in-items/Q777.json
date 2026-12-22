@@ -1,0 +1,453 @@
+{
+ "pageid": 29508,
+ "ns": 860,
+ "title": "Item:Q777",
+ "lastrevid": 293615,
+ "modified": "2026-12-22T17:12:53Z",
+ "type": "item",
+ "id": "Q777",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wiwaxius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 39)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2884d756b1ca066c456550c5c1201c630b2cd7f1",
+     "datavalue": {
+      "value": "369925da-99f1-4583-9cbb-e49c31010d25",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q777$738D35D0-6C9A-4F00-AD10-63FD7C5E273E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9d855b6a26d6e91ecf3256abbca636bb6577316f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 772,
+       "id": "Q772"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q777$75740E5B-09A0-43D7-B273-C32C3254014A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8ae10a5f8bf5189c27ddc2317fa00e145c396214",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 773,
+       "id": "Q773"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q777$23F9C36E-E5DB-4664-8A9A-5859B6F8EA1B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0bf88cb8b932d707257c0d3a3ede28e4e41a62f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6998,
+       "id": "Q6998"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q777$C0B17390-1E8E-46B7-BEA3-93B3B0A74AB2",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "208611552cd8f87e96a8f6ef35b68c2c03a0d9e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6999,
+       "id": "Q6999"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q777$F5128FC5-AD31-4DA8-A7E7-3597E9D0E2C5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q777$7267B63D-4ACA-4F36-B63B-FB2181BD6BBC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3810a9bef259f4b31ae3d4efb7f650df2b7253a0",
+     "datavalue": {
+      "value": "Q132565",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ed6166676d4ec032a5b13f13c63039c1d094b604",
+       "datavalue": {
+        "value": "Wiwaxia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "d87188fbd8f36f3f7e2cfde3a2f0950af7c8a2ad",
+       "datavalue": {
+        "value": "/m/03_j3k",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "64be2baeaa57c859465ebe268a7cefb9f5cd2db7",
+       "datavalue": {
+        "value": "2318801",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "5a2403c6ae1be8039b53992caa1649c28eeb35d5",
+       "datavalue": {
+        "value": "7314",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "29b9a8d7ce4585ed897a1fea65319a5099309ac5",
+       "datavalue": {
+        "value": "topic/Wiwaxia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "56c4cf592209853d6fa47c7ace4c8d566b2d3760",
+       "datavalue": {
+        "value": "1023354",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "60180360e4d80a57bfd88c8889753212c2df7446",
+       "datavalue": {
+        "value": "355982",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "b66c7e2bad1398cfda3b954b8a4e1818d5a8043a",
+       "datavalue": {
+        "value": "2778680500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "ee6840ec769431a519545a3122004e306a06f4db",
+       "datavalue": {
+        "value": "E749AE89-056D-4391-91FD-FE4418A8FAAC",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "6c1bd4f1ae6a75ea35486397028d75b38138e19d",
+       "datavalue": {
+        "value": "4987728",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "1f67c8a147367481788aeef4676a977714b6692c",
+       "datavalue": {
+        "value": "concept/b913158a-5ea8-4ef2-a94d-ffba6167f388",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "8925f6647983ab901a2370148ddaaeaf48ab9a62",
+       "datavalue": {
+        "value": "84VQX",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P1746",
+     "P9157",
+     "P13591",
+     "P10585"
+    ],
+    "id": "Q777$D83DD29E-5B97-47EE-AC25-10292697D0DC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ec453af49ab76eb44ec7c30f528cbde4be702508",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6997,
+       "id": "Q6997"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q777$2558AFBC-E992-440D-9CDF-EA4D2D4B0F79",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "40f06dd65a3a390b45babbd68916d3d1507c6add",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6997,
+       "id": "Q6997"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q777$9402837C-0F7B-41B9-9FF5-EC6864FC2EE9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Wiwaxius",
+   "badges": []
+  }
+ }
+}

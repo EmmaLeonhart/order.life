@@ -1,0 +1,79 @@
+{
+ "pageid": 36290,
+ "ns": 860,
+ "title": "Item:Q4501",
+ "lastrevid": 288417,
+ "modified": "2026-12-15T19:04:33Z",
+ "type": "item",
+ "id": "Q4501",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 1: The Yarn of Creation"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4501$B8C3742E-55B6-4D30-BF9C-DCFAFA6E273D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "2a1ced1dca90648ea7e306acbadd74fc81a10722",
+     "datavalue": {
+      "value": "1",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4501$AF2FB9AD-A787-434A-8D98-67942891658A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "390ac4a59e8b3d7a37b4a02d27dfc22e02d58416",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4502,
+       "id": "Q4502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4501$01F2EEAE-F1C1-494D-B11F-F9EE944E0B12",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

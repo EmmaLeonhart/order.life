@@ -1,0 +1,106 @@
+{
+ "pageid": 36198,
+ "ns": 860,
+ "title": "Item:Q4409",
+ "lastrevid": 288404,
+ "modified": "2026-12-15T19:03:34Z",
+ "type": "item",
+ "id": "Q4409",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Leo"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "71e71894b3bb4371905a97d8ec3ec37e02d0eed6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6700,
+       "id": "Q6700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4409$B63D5657-4E99-4885-B1FF-27708F6E901B",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a9a9c98c803f52f2debc2c74270b3bd0c1f753d9",
+     "datavalue": {
+      "value": "9",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4409$6F22605E-5607-4731-BEDC-ECA1EBE72593",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "4a9650b17d989387416c17c55127e4d5cc6f39a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4408,
+       "id": "Q4408"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4409$AA57AD7E-542B-444D-8275-E820CDF59D82",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "4ddb043afe811a43647ef3412272ffaf97aadfd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4410,
+       "id": "Q4410"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4409$7E45425B-9A05-46D6-8136-5C0F432169C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Leo",
+   "badges": []
+  }
+ }
+}

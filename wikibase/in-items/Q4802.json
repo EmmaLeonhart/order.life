@@ -1,0 +1,100 @@
+{
+ "pageid": 36591,
+ "ns": 860,
+ "title": "Item:Q4802",
+ "lastrevid": 288718,
+ "modified": "2026-12-15T19:26:53Z",
+ "type": "item",
+ "id": "Q4802",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 302: Endless Forms"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4802$54905765-3EDF-4458-B9E3-49A926120EAE",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "723da0b29fd6382518c0b6370b200a9e173d3d65",
+     "datavalue": {
+      "value": "302",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4802$A228CD04-D688-4840-844A-025EF759822D",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "13071e7fa6a2530c024d408ea207e341c9435409",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4801,
+       "id": "Q4801"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4802$8D9027AD-7CEC-4638-8FE8-E584A9C88CE7",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "54c35e11b8dca3e74ef62efe0293a632386ad60e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4803,
+       "id": "Q4803"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4802$F374BAA4-FE5C-4648-8AF3-A5513976D9C3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

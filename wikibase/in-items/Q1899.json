@@ -1,0 +1,502 @@
+{
+ "pageid": 30630,
+ "ns": 860,
+ "title": "Item:Q1899",
+ "lastrevid": 291764,
+ "modified": "2026-12-22T08:35:35Z",
+ "type": "item",
+ "id": "Q1899",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Theodora (senatrix)"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "ثيودورا"
+  },
+  "be": {
+   "language": "be",
+   "value": "Феадора"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Теодора I от Тускулум"
+  },
+  "br": {
+   "language": "br",
+   "value": "Teodora Iañ"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Teodora"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Teodora I. Tuskulská"
+  },
+  "de": {
+   "language": "de",
+   "value": "Theodora I. von Tusculum"
+  },
+  "el": {
+   "language": "el",
+   "value": "Θεοδώρα"
+  },
+  "es": {
+   "language": "es",
+   "value": "Teodora"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Theodora"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Théodora Ire"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "थियोडोरा"
+  },
+  "it": {
+   "language": "it",
+   "value": "Teodora"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "テオドラ"
+  },
+  "la": {
+   "language": "la",
+   "value": "Theodora"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Theodora"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Theodora"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Teodora"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Teodora"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Teodora"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Феодора Старшая"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Teodora I od Tuscola"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Teodora (senatorka)"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Теодора"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Theodora"
+  },
+  "tl": {
+   "language": "tl",
+   "value": "Teodora"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Theodora"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "تھیودورا"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Senatrix of Rome, Marozia's mother, in the Gaiad (chapter 209)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "20cd6c968ba541ef77eccf39842b409758a06776",
+     "datavalue": {
+      "value": "55d21772-9a77-4dea-90d0-b2371e640de5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$3F200DC8-EB6B-4C94-B9D1-F28F4BB56413",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f775a11c9d9e7f454692694f2138f89c8e268578",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1606,
+       "id": "Q1606"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1899$DFB4BA74-B49E-47A4-8BF9-39801D769D21",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "984eece7ca37c57b77a57dca7a4d02bc7abdc2e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1900,
+       "id": "Q1900"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1899$116574AB-666A-4BC5-85E4-4B8B311539D2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1899$5A8F54D5-A440-4FD4-8901-7A83CD5151BE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5ac33072f893a535cddea7cc2027274b851ea722",
+     "datavalue": {
+      "value": "Q44978",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "019b3a0e9fd4d161f0b23a841bfc6a107ea7e947",
+       "datavalue": {
+        "value": "Theodora",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1899$6DB47002-BAB1-4E11-B0A6-21037888B1C9",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "2c08be55ed0d0df9ad77f18cdad8d888b1ab1035",
+     "datavalue": {
+      "value": "/m/04tmpb",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$91C2F17C-6241-4B6D-A0DC-40AF80B13816",
+    "rank": "normal"
+   }
+  ],
+  "P1422": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1422",
+     "hash": "3daa9a395d00aa263bbd759844ba09120bc0f847",
+     "datavalue": {
+      "value": "1252",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$16326F4D-F6D7-46DA-9E87-DF0E6540DF59",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e583c90c6e0613083cb41c8b7940cff13d70a051",
+     "datavalue": {
+      "value": {
+       "time": "+0900-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1899$127B33E2-13BA-41EC-8502-05FABC1AB800",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e20bf7d4ea031ce361610f87df95bd5e05be9a41",
+     "datavalue": {
+      "value": {
+       "time": "+0916-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1899$8FF62909-DEEE-4BBC-B57E-683654598C61",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "40df6acb24b101e53d929af603cbae120bf90696",
+     "datavalue": {
+      "value": "Unknown-156260",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$29114846-53DA-4D86-93B2-853172B4C877",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "169069381d0c8b9e5a5dec66fdc5a3b4291772e8",
+     "datavalue": {
+      "value": "I00312812",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$63950709-6CD4-45AC-BBE8-56DFBFBF911C",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "9e3abc34f51f6a488b79378869453ecd33282836",
+     "datavalue": {
+      "value": "447763",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$59B8B3F1-6F22-49E3-855C-F2069B8635DD",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "3a373afa4f5aad03049bf9dd53b90b243a718cc1",
+     "datavalue": {
+      "value": "Theodora_(2)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$CC30CE58-9DBA-48F4-8437-CF676B71A639",
+    "rank": "normal"
+   }
+  ],
+  "P7929": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7929",
+     "hash": "8d3424fe784c820fee45686d8b8876a3cc5fbf3f",
+     "datavalue": {
+      "value": "p=theodora;n=n;oc=5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$7908E270-FC59-4A69-AD35-CB00EA05F7FB",
+    "rank": "normal"
+   }
+  ],
+  "P12385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12385",
+     "hash": "b5f837dc10982d3e6b165dc17eb525d10b4dae33",
+     "datavalue": {
+      "value": "teodora",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1899$36AE0DD8-4584-42DB-AAA1-3A07A515821B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Theodora (senatrix)",
+   "badges": []
+  }
+ }
+}

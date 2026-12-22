@@ -1,0 +1,100 @@
+{
+ "pageid": 36345,
+ "ns": 860,
+ "title": "Item:Q4556",
+ "lastrevid": 288472,
+ "modified": "2026-12-15T19:08:44Z",
+ "type": "item",
+ "id": "Q4556",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 56: The Settler {{c|1162|King}}"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4556$7D7A808C-6568-42C7-B57F-1348570B7FD7",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f1d4b3d47bd5dda048587bdd274e18bcd31bc894",
+     "datavalue": {
+      "value": "56",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4556$F72C142E-B0E9-4AE5-9091-C5B9E7F0BC10",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "1d33127a600e0ab29cb0404f5dc13aa6f9d2adcf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4555,
+       "id": "Q4555"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4556$A9616B2F-26B7-491F-B4DB-289745489CCB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "84a55d3a6bf6d8313dc93f9b8ada14c616531a40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4557,
+       "id": "Q4557"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4556$700BFFFB-F997-4381-83B6-8D568F2EAA98",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

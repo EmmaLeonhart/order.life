@@ -1,0 +1,376 @@
+{
+ "pageid": 29427,
+ "ns": 860,
+ "title": "Item:Q696",
+ "lastrevid": 293453,
+ "modified": "2026-12-22T16:56:38Z",
+ "type": "item",
+ "id": "Q696",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xenognath"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 33)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "923edc157626305aceb75494e7c73b394b57ff9e",
+     "datavalue": {
+      "value": "76e7db0e-1589-4b9b-bd88-077ac0a4bd51",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q696$A7E9E5AE-F4FD-45A1-B6A1-2A413311B94B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d0d93a424fe069fed3b280673a653b5f02ffb41f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 694,
+       "id": "Q694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q696$1D4733D7-E671-4CCF-866B-B4685C04605C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f815c78e6063aa4da9188302fb2ad0e00acd9b4a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 693,
+       "id": "Q693"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q696$4F7BB42F-CE0F-47B9-BD98-6AF6AA4E8B47",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q696$F2A2D698-C93E-4853-9B5B-21577ED9AF83",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "750034c208453bb1180ca8fadf3e7f18187d50c7",
+     "datavalue": {
+      "value": "Q18636218",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "030f9c25a8786c8db86df194818de9b4eb808b72",
+       "datavalue": {
+        "value": "Limnognathia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "8304f34dafe93b2b1c67f8392f33531ded345060",
+       "datavalue": {
+        "value": "195506",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "2f5bfe9bd543cf1fd41187787e3005354374ea61",
+       "datavalue": {
+        "value": "5006390",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d8ad29a400915906b0fd94d0209ee76277807916",
+       "datavalue": {
+        "value": "4632629",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "83c5630b02bcd36b8faeff523fffe1cbf68fec30",
+       "datavalue": {
+        "value": "808377",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2e14f4621f27a8d3c69cc730e8de72ff77fab4df",
+       "datavalue": {
+        "value": "1070761",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "fc23e37ecd407c7d0ed2dfaeaad25cb7538de4ee",
+       "datavalue": {
+        "value": "62YJZ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "ebb93fffadb07226d8975d1e91dc1107bd5552dd",
+       "datavalue": {
+        "value": "C1459458",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "91c845a94ceb7a03c7087ebe332d7f5b432580f9",
+       "datavalue": {
+        "value": "435979",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P830",
+     "P846",
+     "P815",
+     "P5055",
+     "P10585",
+     "P2892",
+     "P9157"
+    ],
+    "id": "Q696$648E55E9-D509-492B-B23B-CAC1839E1A32",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ff61db10b44d19424779d877ae5c56ac1cb2daa1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6954,
+       "id": "Q6954"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q696$22717563-B4A5-4717-A153-985DF7407EDB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2732536fc93600fd257623a91f01e8839980dfe5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6954,
+       "id": "Q6954"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q696$7B230C0A-BB1F-4E63-97AA-139A1C24D69A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Xenognath",
+   "badges": []
+  }
+ }
+}

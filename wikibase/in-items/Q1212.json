@@ -1,0 +1,787 @@
+{
+ "pageid": 29943,
+ "ns": 860,
+ "title": "Item:Q1212",
+ "lastrevid": 292017,
+ "modified": "2026-12-22T09:08:06Z",
+ "type": "item",
+ "id": "Q1212",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Australos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the upright ape, maker of the first tools, father of Homo, in the Gaiad (chapter 129)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ac4c8d62c837da61ed2ca519b617d4801e862237",
+     "datavalue": {
+      "value": "4fb17e0f-3e05-46a8-84da-8f4c6874aad1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1212$01B09F33-5C76-4838-A347-3A8A137E5361",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "adb250dcea788a8d33daef8af0f926da6edb4327",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1213,
+       "id": "Q1213"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$2EA76509-8768-4A1E-8448-103050BB942C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4893840cf1bd8767a9befbaf7e9a146b58fcc26b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6833,
+       "id": "Q6833"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$8D011095-55DC-4EC7-9564-07548E53A749",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1212$6C99779F-43B4-4135-8726-A33CB6B3A555",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "475da6e41b13c0e79fc6888de734545abd645596",
+     "datavalue": {
+      "value": "Q103237",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "049c6e7395dcbdde5b6a2238bf2b8ce910e68fa0",
+       "datavalue": {
+        "value": "Australopithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2c0d1437db3cfae6551941c43fb1f78c373c48f5",
+       "datavalue": {
+        "value": "/m/0gnvv",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "d7b28e5f1ab210d7a47f2af776db19e751054e10",
+       "datavalue": {
+        "value": "40900",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "d1209ea60cac308fbb0f4824616b8a5fc769b63f",
+       "datavalue": {
+        "value": "4827673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "85c7b45d113618081a3f0a50e0e5a5d215c9f00a",
+       "datavalue": {
+        "value": "topic/Australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "7d55b1a2ef87819b2ce1b3cdc24fb11e55191275",
+       "datavalue": {
+        "value": "300310416",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "9cf05c15fff173ea2dae24340b3bf4ff59cad6c0",
+       "datavalue": {
+        "value": "4518965-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "f149f894fb6a15727f51b96dc2e478ddacf1c0ec",
+       "datavalue": {
+        "value": "Australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "e506c8ab2978d56ccd5e1ba5f471169b3da21390",
+       "datavalue": {
+        "value": "australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "6ed0979c1975b2cc5387f6ac372f453b15bf3d57",
+       "datavalue": {
+        "value": "113189",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "2ac3a9a8c92177ad7ecc438ab549736af616dede",
+       "datavalue": {
+        "value": "pcrt6NStu3DASe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "419505a57140164d7a9a64a9026385ee2803ab43",
+       "datavalue": {
+        "value": "decouverte-du-premier-australopitheque",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "fc9f9cc29c7bb2b8831ed8ce6c3b85ad10caaad2",
+       "datavalue": {
+        "value": "1037597",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "ea1008ca6d7198cf054d1023ca5509b32702d3d3",
+       "datavalue": {
+        "value": "127274",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "c3c1c01011d763f1f9a79d22942f1bb2d56929ef",
+       "datavalue": {
+        "value": "2776667090",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "9a201ff187cddd5e2463944a0e920330feedfb05",
+       "datavalue": {
+        "value": "Australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b2c4fb1292f53cba7fa22765c2b984df2fa803dd",
+       "datavalue": {
+        "value": "52570091",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "e7b742ef7aaedd1a55a5c9fe5e9b3ff23292c82a",
+       "datavalue": {
+        "value": "3872473",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "7c547b9c10259508e589dce256d3653b91d68208",
+       "datavalue": {
+        "value": "biologiya/avstralopitek",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "6f36269b17a8d192dd8107a4a652086700faffc9",
+       "datavalue": {
+        "value": "4899515",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "96632cea1f041f8ef963b9722ae256a8bdf1155a",
+       "datavalue": {
+        "value": "C2776667090",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "eefdbbd95baf31938bab5444fa560893214f13a6",
+       "datavalue": {
+        "value": "Australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "5e1ed1d3efdde60200b1e751d0280e77c205499e",
+       "datavalue": {
+        "value": "Australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "289630494f6df70c0d8540e464d8c6681326d483",
+       "datavalue": {
+        "value": "32372",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "23962866ce58fc3aff148e4ff6e2c896067033ca",
+       "datavalue": {
+        "value": "22306",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "11b8b9e34c10cfb66b4e44233678b88ebe42ee82",
+       "datavalue": {
+        "value": "ph704323",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "0bcc637055f0b1ddd040c6b3f398d2cd7d5955d6",
+       "datavalue": {
+        "value": "social-sciences/australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6058": [
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "2f7cc28aba4643ba6ea2287d9de1e7fc4faa9a33",
+       "datavalue": {
+        "value": "divers/australopithèque/24169",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "30582133058049cb00833c79b0535c7016642086",
+       "datavalue": {
+        "value": "prehistoric-wiki:Australopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "8a36da7b5fed71b58071667a489eec131d5c5b88",
+       "datavalue": {
+        "value": "3607698",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "81a3131d1330afbf8603637cc828423b8452347a",
+       "datavalue": {
+        "value": "40900",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "65e6547b74018acb772e38d000e9bd7fc507f472",
+       "datavalue": {
+        "value": "it:Australopiteco",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "e6efd487bc340ac7720121a7474509945b245d86",
+       "datavalue": {
+        "value": "fr:Australopithèque",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8309": [
+      {
+       "snaktype": "value",
+       "property": "P8309",
+       "hash": "13a5789578117a4729148a8b8916cd078bbdf52e",
+       "datavalue": {
+        "value": "18-127960",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "849d5ac32b2b2694de2d3f57959c2453f1c27657",
+       "datavalue": {
+        "value": "i48673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "11daaf69dcebac7b0b7b4cb5fc2ebf4a99b78dbc",
+       "datavalue": {
+        "value": "concept/208cc4b3-828c-4143-bee9-d19bd2690e1e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "19ab8d9a62496f47ae68e951dfdd535e9e9bf322",
+       "datavalue": {
+        "value": "2eCjvJ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "2ba15c17d4898963ada33b61ac0c9ae0870f208a",
+       "datavalue": {
+        "value": "80794",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P1417",
+     "P1014",
+     "P227",
+     "P3417",
+     "P3827",
+     "P4746",
+     "P4212",
+     "P3219",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P8408",
+     "P830",
+     "P7305",
+     "P6385",
+     "P2924",
+     "P10283",
+     "P8313",
+     "P4342",
+     "P838",
+     "P10565",
+     "P691",
+     "P10376",
+     "P6058",
+     "P6262",
+     "P9157",
+     "P10907",
+     "P12800",
+     "P8309",
+     "P5063",
+     "P13591",
+     "P14541",
+     "P13613"
+    ],
+    "id": "Q1212$257EDDB4-B020-4B7E-8F48-AADA9D2D42D2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cf71abb220382f59c854189a033ee23fce9c53c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1211,
+       "id": "Q1211"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$DCC1B311-FB97-466C-8283-6D6B4F112CF8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9a9e1d465a8a333ccf6c4d2f1e9cf5956d3eb098",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6831,
+       "id": "Q6831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$6DAF6A07-F13D-49FB-9801-907B876FB9FE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "664ab9d53e597186861b0bb0e98e8a9b1d71543c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6832,
+       "id": "Q6832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$BE45A6BE-1F86-4D75-8C46-9A09420DDB98",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6a8fdaf5069a1a706b75c337accb9094f0658b06",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6832,
+       "id": "Q6832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$D0FFBA33-D808-45CA-9C4C-B04F102D7FFF",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "8ea72bc1696c2e4d056b2d87c505bad7f6fa3939",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3059,
+       "id": "Q3059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1212$E4F6FC8F-549E-4CC9-A994-04E74B223D7F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Australos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "pageid": 38760,
+ "ns": 860,
+ "title": "Item:Q6898",
+ "lastrevid": 292576,
+ "modified": "2026-12-22T15:28:51Z",
+ "type": "item",
+ "id": "Q6898",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Oligostracina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$A49BE248-9140-4085-913C-91DF3B816890",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d025e927cce683b2ff1de215824a42ea5932f641",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 573,
+       "id": "Q573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$D6CE92A3-4C66-4768-92F2-A7CF8BFE4178",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "62b7df17e59e91cd6c3a7603649164d7f35a9d82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 573,
+       "id": "Q573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$A5AA756B-1B5D-4B86-9E1A-324BBFEB4185",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "81cad840e5b7a127216c2c5912c84ece57af9480",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 560,
+       "id": "Q560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$870A4B54-A0F0-45DE-845C-B40D9F3A3977",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a9987312aa950d4ac70e1c51914ec246c9bab368",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6892,
+       "id": "Q6892"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$2C633189-69D4-4808-A3CD-EFA51C7DA342",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "24c707db496d1f16c98cefe9a292ee9ec66d4311",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2971,
+       "id": "Q2971"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$B3876BA4-0D37-41A1-B2FE-27F49989E896",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d9d45a8ebe0ce9519235991dcd6af3fddc443dd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 560,
+       "id": "Q560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6898$7CC78A8C-DCF9-4879-B93E-9754DED30C71",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9bc2d36a22d4944fc76b9362a7735835e6beef0e",
+     "datavalue": {
+      "value": "Q11939321",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dfeaec2ed520be85d831e1c9516232597a436dc3",
+       "datavalue": {
+        "value": "Oligostraca",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6898$442A62DA-89D2-4D9E-A100-D52D9B5474CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

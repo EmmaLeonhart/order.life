@@ -1,0 +1,415 @@
+{
+ "pageid": 14566,
+ "ns": 860,
+ "title": "Item:Q465",
+ "lastrevid": 293012,
+ "modified": "2026-12-22T16:12:42Z",
+ "type": "item",
+ "id": "Q465",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anomalos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Pambdelurion, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "151e7a611866b95d9dadad02f96d4f09a67d0688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$2A86E3D1-6FFA-4325-9BE2-6C7470F4FAFF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ca16d6ec45c46bec7348880bd4b938d3a7ddf88d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 464,
+       "id": "Q464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$8048A01B-1EA0-46CF-BC29-6BB61DD3C79A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "74d778324d06c49cff66f01e0b46ec844e4a3317",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 466,
+       "id": "Q466"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$B44A816F-856F-420D-A619-F3331C10C5FA",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1ffe368512b305f12690a8d37f431b130d1839f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6856,
+       "id": "Q6856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$D083DBC5-B549-42B2-8682-E74F10DC0EEB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "840fb9e5224f0dba1a2c0ec0298732235748dcbc",
+     "datavalue": {
+      "value": "4238ac2e-e419-44ea-a39b-5e21c59d725c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q465$8BE068A4-B988-488E-91A7-E03A33460FD3",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e3028214931d109c965a00abbe864b0d84ec787c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$B9CAE37A-F310-4B57-B711-C31AB4A31F32",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q465$84E8DB7B-C7BA-47DC-9712-3D689D52C209",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b4bc7923c967d3069ec10991e5f4ca7da3f76c20",
+     "datavalue": {
+      "value": "Q3291852",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "43b52648237eab0d5bab2fac8df4a6cc46e61a5f",
+       "datavalue": {
+        "value": "Radiodonta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0f0ef6ce1d5a0a1cb5e67dd182d036ab18cabe8b",
+       "datavalue": {
+        "value": "/m/05mx_8y",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "e46fec1d3436208d053ba3592c3e40bc5fe26371",
+       "datavalue": {
+        "value": "4327542",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "8af002c4369d238840001439de217ad228a7a0ef",
+       "datavalue": {
+        "value": "333782",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "2ab5663b6c3948e41f0e0baac88c2e56c1e90b40",
+       "datavalue": {
+        "value": "7369",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "61b7219a101f3cb3f9d37f522730187df2586a61",
+       "datavalue": {
+        "value": "10541",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "775f193b4082082f21b82ce62a56f5668e18b262",
+       "datavalue": {
+        "value": "2776072425",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "d33b80a7811a6822c089b4d1f4e5d6e81af6a2d4",
+       "datavalue": {
+        "value": "2776879277",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12789": [
+      {
+       "snaktype": "value",
+       "property": "P12789",
+       "hash": "384ddd9560903c95177f06994d9e5e0b814e6600",
+       "datavalue": {
+        "value": "10938",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P3151",
+     "P842",
+     "P5055",
+     "P6366",
+     "P12789"
+    ],
+    "id": "Q465$9805CA15-E241-4D4A-950D-53EA4B1EB521",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "0ecce96d2928477a50ba732e5a0b0160fa271582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2953,
+       "id": "Q2953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$98B0323E-18B0-4E53-BB0D-E4041B3AAFE2",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "602287c9762eccb227f63181bd98ad503c8f8f6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6854,
+       "id": "Q6854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$E581A4B7-BA1F-45D9-BF73-71EE1E755248",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "11557f88a20721d597c29486e4211f2e46b32d5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6856,
+       "id": "Q6856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q465$AD26A7D1-3DD1-4FFB-AF7C-828DCEBB2DDC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Anomalos",
+   "badges": []
+  }
+ }
+}

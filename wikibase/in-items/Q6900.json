@@ -1,0 +1,201 @@
+{
+ "pageid": 38762,
+ "ns": 860,
+ "title": "Item:Q6900",
+ "lastrevid": 292578,
+ "modified": "2026-12-22T15:29:04Z",
+ "type": "item",
+ "id": "Q6900",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Euryptera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$5064A43E-111B-406B-AAC6-3F2A32B88D19",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "80b66810387b482d47be4c586a9bfe503e038fd9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 579,
+       "id": "Q579"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$43B5C228-BF3D-48AD-BC99-DDB77B3D21A0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b493d19541d9e0e55c9b3db520433ed302bb4308",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 579,
+       "id": "Q579"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$F846221D-C5AE-4EB8-BDC0-258B478A6E8C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8289e4f1b1959cfb073400bed5e8648237c9e9ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 570,
+       "id": "Q570"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$B0ECC143-D3A5-494E-985F-FE7405842C74",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebd71e4264c24a3943ee6e54bec7c010d2f40f27",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6895,
+       "id": "Q6895"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$08CEB777-932F-4F40-B79C-0BC0C6E886EC",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "9da96f74649408c7f6d3fff73a0151ea942d4472",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2973,
+       "id": "Q2973"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$4A0EBC73-6590-4E9C-B957-53D525255521",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "8a157781754018eb9109a16e11429392a297d6d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 570,
+       "id": "Q570"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6900$1DD91103-6BFB-4D10-9D77-FE3A01078C4F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1b436d35460632d0875a477a3f6020697950f8a3",
+     "datavalue": {
+      "value": "Q2143015",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bf1c4c0f7aca99fb5e5102376a3b8f6e45926869",
+       "datavalue": {
+        "value": "Eurypterus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6900$1BA8D41C-1804-4825-8E2B-458D94B5A8F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

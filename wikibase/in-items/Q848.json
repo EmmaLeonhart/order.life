@@ -1,0 +1,401 @@
+{
+ "pageid": 29579,
+ "ns": 860,
+ "title": "Item:Q848",
+ "lastrevid": 293802,
+ "modified": "2026-12-22T17:31:29Z",
+ "type": "item",
+ "id": "Q848",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Corbiculacea"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the clam who passed from salt to fresh water, in the Gaiad (chapter 46)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "fff30247bdb8e3c63e894d00bad0206e71ef05b9",
+     "datavalue": {
+      "value": "e0de869b-f727-4422-a5c2-acacc22fc75b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q848$317170B6-C009-4EF2-A335-2FA1E169396E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q848$23E22CB9-9911-4443-9C8D-30BF127B1363",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3794612abc63d3f5c72cb9abb5207a242e7c0c47",
+     "datavalue": {
+      "value": "Q1796597",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "00f6038eb3c5106864f5db4fdee45f3c9dff6685",
+       "datavalue": {
+        "value": "Corbiculidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "5f5e0d9ef0653030ff25b404c8c8bb3ef3924b3d",
+       "datavalue": {
+        "value": "00576056",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "eaab263e74a994c733eafbd3d22c94025e89633a",
+       "datavalue": {
+        "value": "81381",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c0c88ac70f823590f96718aea556a45b6001da1f",
+       "datavalue": {
+        "value": "/m/027k2f_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "d8345c20b127472c07b2a4ddca0e7f7da379fc59",
+       "datavalue": {
+        "value": "414789",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "84303d12b232536ecd4536a1277023b6312aeb15",
+       "datavalue": {
+        "value": "59856",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "26a4b81bceae46857d381afac9413fbc0ef1124b",
+       "datavalue": {
+        "value": "11492",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "de7909e2875281141c2079656593b3b7fc2a9dc5",
+       "datavalue": {
+        "value": "3458",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "ddf1769f12757989cf07a9e1e1049ba1c320023a",
+       "datavalue": {
+        "value": "45947",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "a45c7fec3476def81e8aaf6bcfbd31f605f004bc",
+       "datavalue": {
+        "value": "1COICF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "2ce5e2b9aaaf1fb9fb676d8559992f1b407dfe14",
+       "datavalue": {
+        "value": "NHMSYS0020528152",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "ded3f0a564b49a52ce3aa24b61dc411e0ce23f36",
+       "datavalue": {
+        "value": "5ebd2faa-36a2-42ce-ae96-5eeaf90f6864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "30ea643628b71cbc478821d7a43c18069b584ede",
+       "datavalue": {
+        "value": "113628",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "52150c4bcee147228a272a4b26f1abbbeb26dac6",
+       "datavalue": {
+        "value": "64008",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "655e395caaed6fd6615393a1cdd33e2708e2de3a",
+       "datavalue": {
+        "value": "58312",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "56dc50c6bcf74d915d74fccedaacdea475afa0e0",
+       "datavalue": {
+        "value": "2776288391",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "98edd7b7be287b34a7d8c70385dec9839f42eb57",
+       "datavalue": {
+        "value": "987007546396405171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "0cb84666f9d6f28b1c9cd38936db0bedeaa67650",
+       "datavalue": {
+        "value": "concept/9e64c929-d965-4eab-907b-3280215882d3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P349",
+     "P815",
+     "P646",
+     "P850",
+     "P842",
+     "P1895",
+     "P846",
+     "P685",
+     "P3031",
+     "P3240",
+     "P4807",
+     "P5055",
+     "P3151",
+     "P7202",
+     "P6366",
+     "P8189",
+     "P13591"
+    ],
+    "id": "Q848$33BA508E-C820-4C4C-A0A4-B95D27E3E8DB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d3d8766d54d40739531f42e9551474bfba4b5a9d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7042,
+       "id": "Q7042"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q848$BC5918E9-B1B3-46B1-8811-61A310D18128",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3b0bf5ce0d2f454bde6b938cf6c35771b4cb04df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7042,
+       "id": "Q7042"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q848$198B883A-2F8A-4606-A945-19BAA26A6B24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Corbiculacea",
+   "badges": []
+  }
+ }
+}

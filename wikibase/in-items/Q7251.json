@@ -1,0 +1,117 @@
+{
+ "pageid": 39113,
+ "ns": 860,
+ "title": "Item:Q7251",
+ "lastrevid": 292929,
+ "modified": "2026-12-22T16:04:14Z",
+ "type": "item",
+ "id": "Q7251",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Callithrina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7251$8E7BD0AA-172C-48CC-B7A4-7189C59B9D14",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "34854e86efbf95e9493afa58616701aded3fbffe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1199,
+       "id": "Q1199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7251$0E785389-30EE-4611-8C62-CC5B26518EAD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6291488a55e9e9b87f8fc46cbb624c552426a829",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1199,
+       "id": "Q1199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7251$6538D552-8B58-4424-9FFD-8B3AD2D6092A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "55c26d7df3d92ddafe56e70ac43f76b49d30e380",
+     "datavalue": {
+      "value": "Q19829485",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "674825e1dabce982696c0c84e224f101711d74c9",
+       "datavalue": {
+        "value": "marmoset",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7251$47036D3C-5330-46A2-B0F2-11BBE96008C9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

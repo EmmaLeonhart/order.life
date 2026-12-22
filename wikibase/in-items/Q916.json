@@ -1,0 +1,278 @@
+{
+ "pageid": 29647,
+ "ns": 860,
+ "title": "Item:Q916",
+ "lastrevid": 293927,
+ "modified": "2026-12-22T17:44:05Z",
+ "type": "item",
+ "id": "Q916",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Petallon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Custennin's son, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "47f6fc491f919d605a8476fdfa72e097c63b11bb",
+     "datavalue": {
+      "value": "e4dbd42f-753e-4888-bdbe-3f87c92a5735",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q916$5F777BDF-C42B-4D35-B726-C67A3E79EF47",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f5448b53e80d8123005ae2651214235bc2b8c252",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 915,
+       "id": "Q915"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q916$7EE4A668-076C-4071-B552-91C2C45BD0DE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q916$B89FB911-6B40-4943-8960-8C689439B5CC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ffee7b6349c3c27fb4464169042f7b9bbce3af2f",
+     "datavalue": {
+      "value": "Q147585",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7c7639c604e97530fb637e9e28744ea18a7e4114",
+       "datavalue": {
+        "value": "Petalichthyida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "d885ad3ecb35709c9f3b069358fdaafce0ead3a6",
+       "datavalue": {
+        "value": "/m/0dynd9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "705866410165e7f021de5fde2f05e02f170948e1",
+       "datavalue": {
+        "value": "4656009",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "345c40a96a8bfbb6cfde8b3aa8f9c2363894e817",
+       "datavalue": {
+        "value": "12445",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "ccc5135dea4099b8de04e5b5ef853351e64f316e",
+       "datavalue": {
+        "value": "289",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "5e9560734c53e3cbc616646003b267319715a6fa",
+       "datavalue": {
+        "value": "2780127346",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P5055",
+     "P7346",
+     "P6366"
+    ],
+    "id": "Q916$88459295-E7F9-40CE-8ED8-9D172405D2DC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "673ed0c703a9123c0c72ea62eb2cb79277bf3603",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7073,
+       "id": "Q7073"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q916$26E16864-3D39-4F95-85F4-CC33CB2A1E6E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cf4312be824a41dec022f5b23ebc99d2526341b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7073,
+       "id": "Q7073"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q916$032E9517-5A21-4DB7-AF0D-0664CDFCBE6C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Petallon",
+   "badges": []
+  }
+ }
+}

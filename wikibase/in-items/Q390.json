@@ -1,0 +1,380 @@
+{
+ "pageid": 14491,
+ "ns": 860,
+ "title": "Item:Q390",
+ "lastrevid": 292142,
+ "modified": "2026-12-22T09:21:26Z",
+ "type": "item",
+ "id": "Q390",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Spiralius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Protos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9435a5d33c4f08148c67864c6c7fd6b1f82b983d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 398,
+       "id": "Q398"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$0386AEDA-4365-47A4-ABD6-8924036204A2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c941b61950c2ea6387526f48ec21c68bf43c7f44",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6764,
+       "id": "Q6764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$D866C1D4-14FB-4846-8CE3-CDAF231F1327",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "43f098fdcd92a90b7ae48347e0fc5329a26cdc1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 384,
+       "id": "Q384"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$A81C8AC3-F43B-4E35-AD7E-8892E1FF2393",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c25e266813969ea0c6969944629b26949a532556",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 389,
+       "id": "Q389"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$22F504C9-18B0-4B7D-9E8B-0117338B4969",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5322cc7f1a41ece62c270afc6a2d6ce087f64eb9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6760,
+       "id": "Q6760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$BF248D32-F2BE-4A53-995C-B7EEC55CB63A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "276784a33ebe98ec1ee0f68af3249d87fc05260e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6761,
+       "id": "Q6761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$C4494CF0-838A-49AA-9118-00EA133DD648",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "414b6b7796507ccf41107e35021640fb69d02dfe",
+     "datavalue": {
+      "value": "Q1211307",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f665078fbd5ade8c804d6a15b45c600dded18dbf",
+       "datavalue": {
+        "value": "Spiralia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q390$FA5CDB9A-BD79-4CC5-A233-267461A89D52",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "23a8a349ef016032adcd4da027036a6bd59ad775",
+     "datavalue": {
+      "value": "64d64fc9-1eed-49d8-900c-710266d5b9a9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q390$A5A26A2F-BDD1-4FA9-9571-B682FAEA4325",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "93cdb084b74661d963b3df1ffe6f15affd0fc538",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 384,
+       "id": "Q384"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$A89EE6E3-A6E5-451E-806E-2D28767E5AD0",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q390$B2841CF7-5B0C-4461-93BF-07CB4777DB02",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d03e026b4d24f9cbe79b5dee0b4bd27d51c4905a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6761,
+       "id": "Q6761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$AF25C0DF-2D64-403B-AC16-D111F4085B8C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "55c61a54ff23acc2cc4a98668d9c578857190618",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6759,
+       "id": "Q6759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$B25FAEFF-2B8F-43A4-8394-6B269F840CC5",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "f7fa9bdae7d7e76ba0715f0eaa20d3a9271daf9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2935,
+       "id": "Q2935"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q390$46B02B10-EFE9-4A67-80C2-296C7F22216B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Spiralius",
+   "badges": []
+  }
+ }
+}

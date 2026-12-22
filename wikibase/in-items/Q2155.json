@@ -1,0 +1,290 @@
+{
+ "pageid": 30886,
+ "ns": 860,
+ "title": "Item:Q2155",
+ "lastrevid": 282092,
+ "modified": "2026-12-15T13:54:16Z",
+ "type": "item",
+ "id": "Q2155",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Luis Ibaraki"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Louis Ibarchi"
+  },
+  "de": {
+   "language": "de",
+   "value": "Louis Ibaraki"
+  },
+  "es": {
+   "language": "es",
+   "value": "Luis Ibaraki"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Louis Ibarchi"
+  },
+  "id": {
+   "language": "id",
+   "value": "Louis Ibaraki"
+  },
+  "it": {
+   "language": "it",
+   "value": "Luis Ibaraki"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ルドヴィコ茨木"
+  },
+  "la": {
+   "language": "la",
+   "value": "Ludovicus Ibaraki"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Louis Ibarchi"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Luis Ibaraki"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Ludoviko Ibaraki"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Luis Ibaraki"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "aged twelve, crucified, in the Gaiad (chapter 265)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d81bf3cb0ac9e09fb27e9e1f673291f6d413fb8e",
+     "datavalue": {
+      "value": "1694bc89-8731-42b9-96f4-5bc16d4c2dc4",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2155$D6C4BFBC-3BC3-4BEA-83BF-ACA3138C0B56",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2155$266C47EF-6DBC-4640-9712-B631DEAD6C58",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "38cdef78553baa2691664cc1a73589e3caa537c8",
+     "datavalue": {
+      "value": "Q12900859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "972df1206a9b880e8ebc016d0222495693ae7e3b",
+       "datavalue": {
+        "value": "Luis Ibaraki",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2155$336C8EA9-9A7A-4656-91EA-184B388F80CA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5f7f0b5f1bd7a979e31bc38b254664c2ea1c061c",
+     "datavalue": {
+      "value": {
+       "time": "+1586-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2155$CAC3FC67-BBD0-4019-80FC-5016A0AC4A45",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a1688bd69036a1dfdfe1ae9379b5c13ddb96ec47",
+     "datavalue": {
+      "value": {
+       "time": "+1585-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2155$CECFFABB-CC81-4EDB-8F98-E698102DA404",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7f8d94428b7b1396ece6a5292ca479d30326c2de",
+     "datavalue": {
+      "value": {
+       "time": "+1597-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2155$2132A8F3-1EE6-4248-8FEC-FF10E4A5FCB2",
+    "rank": "normal"
+   }
+  ],
+  "P4286": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4286",
+     "hash": "3d37396c074ea0edf4996ab43d1a8056c7ee5ba4",
+     "datavalue": {
+      "value": "5599/Saint-Louis-Ibaraki",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2155$BAAEAEB4-8A6F-481D-A065-F247DCC23677",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "ba4ac1c34c1102edc132989b20d85fa5890f0bfd",
+     "datavalue": {
+      "value": "/g/11clt88_c7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2155$BECC21DD-0547-4A3D-B5B9-712521926AE3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Luis Ibaraki",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,606 @@
+{
+ "pageid": 31433,
+ "ns": 860,
+ "title": "Item:Q2702",
+ "lastrevid": 282619,
+ "modified": "2026-12-15T14:34:53Z",
+ "type": "item",
+ "id": "Q2702",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Noam Shazeer"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "نعوم شازير"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Noam Shazeer"
+  },
+  "be": {
+   "language": "be",
+   "value": "Ноам Шазір"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Noam Shazeer"
+  },
+  "da": {
+   "language": "da",
+   "value": "Noam Shazeer"
+  },
+  "de": {
+   "language": "de",
+   "value": "Noam Shazeer"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Noam Shazeer"
+  },
+  "es": {
+   "language": "es",
+   "value": "Noam Shazeer"
+  },
+  "fo": {
+   "language": "fo",
+   "value": "Noam Shazeer"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Noam Shazeer"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Noam Shazeer"
+  },
+  "he": {
+   "language": "he",
+   "value": "נועם שזיר"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Noam Shazeer"
+  },
+  "is": {
+   "language": "is",
+   "value": "Noam Shazeer"
+  },
+  "it": {
+   "language": "it",
+   "value": "Noam Shazeer"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ノーム・シャジール"
+  },
+  "kl": {
+   "language": "kl",
+   "value": "Noam Shazeer"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "노암 샤지어"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Noam Shazeer"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Noam Shazeer"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Noam Shazeer"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Шазир, Ноам"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Noam Shazeer"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Noam Shazeer"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Ноам Шазір"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "诺姆·沙泽"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "one of the eight of the transformer, in the Gaiad (chapter 353)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3602116a6b715a2ae42e952aefe355f94bb09539",
+     "datavalue": {
+      "value": "0cc7ea8b-c91b-4d5d-a753-f4baf89f0cf9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$3745975F-42B2-49A0-9364-B7C11596F870",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2702$E106E770-C3BF-43A3-BEEF-0F1C826F8655",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cadf8a13a73f8059964dc8ac42295c7bdb90db06",
+     "datavalue": {
+      "value": "Q30251943",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "078a5834f7f716a6467357fbe5b42ea238479836",
+       "datavalue": {
+        "value": "Noam Shazeer",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2702$58A3CC26-7B63-42DD-B11C-FF41E05A7EEB",
+    "rank": "normal"
+   }
+  ],
+  "P6634": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6634",
+     "hash": "36d80d746687e5ff9c179630c07eb05b1d32ee91",
+     "datavalue": {
+      "value": "noam-shazeer-3b27288",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$1D67E660-CD4F-4D45-B568-1688784CC2C0",
+    "rank": "normal"
+   }
+  ],
+  "P1960": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1960",
+     "hash": "b7959074742e06b2f2a64bb47fde049006340a61",
+     "datavalue": {
+      "value": "wsGvgA8AAAAJ",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$FB2F3AB0-EEF4-4104-B9AC-F58B4910E983",
+    "rank": "normal"
+   }
+  ],
+  "P5819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5819",
+     "hash": "12fbdcaaeb172976ef99a192e4f648a795c44533",
+     "datavalue": {
+      "value": "1144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$425D4DD1-236D-4F2F-A23B-A5D2BBE3D27F",
+    "rank": "normal"
+   }
+  ],
+  "P864": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P864",
+     "hash": "0be14ab11e9d0f09052bfc0fc725011d5a5bf397",
+     "datavalue": {
+      "value": "99659048083",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$7C539C6D-DD0F-4C78-AD84-BC8F963624FB",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "dafa2b02730a07a6b35354f08d0d29df1e7d70d5",
+     "datavalue": {
+      "value": "/g/11d_23qq4x",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$8675175D-4C58-45B6-B1EC-57E1D28A8279",
+    "rank": "normal"
+   }
+  ],
+  "P2002": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2002",
+     "hash": "61e1aa4ca88c5df3ce91b665b97ad8bad35f1d4a",
+     "datavalue": {
+      "value": "NoamShazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$EEE3FF3D-A3AA-420E-88E9-88D84FD49857",
+    "rank": "normal"
+   }
+  ],
+  "P1556": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1556",
+     "hash": "382b8168e4cbde544f5be93e05c872b496d3f9b5",
+     "datavalue": {
+      "value": "shazeer.noam",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$27726F74-8A06-481D-AB2E-B469862663D0",
+    "rank": "normal"
+   }
+  ],
+  "P2456": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2456",
+     "hash": "593ddd47f04dce2c83c7fb8f1993a95ffc5c2ade",
+     "datavalue": {
+      "value": "80/4668",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$1095A52E-FA58-40DB-A8EF-4590833F141D",
+    "rank": "normal"
+   }
+  ],
+  "P4955": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4955",
+     "hash": "1054f745b8946ec3ae506dcf73c643b0ffaae9e3",
+     "datavalue": {
+      "value": "1401832",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$66B01933-90D1-41CB-8B79-EBF9F7A16509",
+    "rank": "normal"
+   }
+  ],
+  "P1153": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1153",
+     "hash": "440b651562e3ec62f75822bba9f4b8012f643902",
+     "datavalue": {
+      "value": "6505939767",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$E088D52E-F9D8-49BA-BF4C-7886E891DE1F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d73981df02e3063e9b4f35a276a6900f871418a5",
+     "datavalue": {
+      "value": {
+       "time": "+1976-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2702$38445D51-3578-481F-B68F-4983001E7DAF",
+    "rank": "normal"
+   }
+  ],
+  "P2013": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2013",
+     "hash": "3fbf24b99cba7728d2652faf4ba3f649bca77127",
+     "datavalue": {
+      "value": "noam.shazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$666CBC7B-CD4C-4907-A4AF-E5EB3A3BE1E0",
+    "rank": "normal"
+   }
+  ],
+  "P5776": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5776",
+     "hash": "e25b733cb29f5a82593ffe9c0fd361fed1f5c585",
+     "datavalue": {
+      "value": "562c825c45cedb3398c455db",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$3C437CB4-8D8D-485F-8894-382FBD50C74E",
+    "rank": "normal"
+   }
+  ],
+  "P2087": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2087",
+     "hash": "6b12bd99e50b322ceecb93a1796a3acb1f7166cc",
+     "datavalue": {
+      "value": "noam-shazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$9DCE0EFB-DC17-4CD8-A429-A7BAC47D2133",
+    "rank": "normal"
+   }
+  ],
+  "P345": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P345",
+     "hash": "7a8e96e68405afb6bf778d58b214c426ba14d337",
+     "datavalue": {
+      "value": "nm17897561",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$96FBE098-34B2-4D86-9994-5B7B1C61D8FE",
+    "rank": "normal"
+   }
+  ],
+  "P3899": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3899",
+     "hash": "5fae58b40efc00c02b8b79711600e279e4554a54",
+     "datavalue": {
+      "value": "NoamShazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$357A01AB-8664-4DA7-B531-00BCE3653BB1",
+    "rank": "normal"
+   }
+  ],
+  "P2003": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "8137374d67987488ed228eefc9dddbaa2b288468",
+     "datavalue": {
+      "value": "noamshazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$8256EAD1-3C31-4ECA-9D6C-B202114A2C7C",
+    "rank": "normal"
+   }
+  ],
+  "P2037": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2037",
+     "hash": "af65f9038b386f98f2507a3e56b6878752868932",
+     "datavalue": {
+      "value": "noamshazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$6CCBEF52-8B19-4981-BAB2-64982F27971D",
+    "rank": "normal"
+   }
+  ],
+  "P2038": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2038",
+     "hash": "153189a10fd0fd0c743cf307ca64d43d5ae49f46",
+     "datavalue": {
+      "value": "Noam-Shazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$A58D1637-FADA-4171-B89F-1C55019536ED",
+    "rank": "normal"
+   }
+  ],
+  "P11986": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11986",
+     "hash": "adf5dc1f56e63b35fe14a4b6a3660ef3ac047a29",
+     "datavalue": {
+      "value": "noam-shazeer",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$24F3224D-40A9-4107-92AB-6A1BDF031744",
+    "rank": "normal"
+   }
+  ],
+  "P13408": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13408",
+     "hash": "6699cb333e00ba9331a71c11bcbaba29eace04ca",
+     "datavalue": {
+      "value": "347820",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2702$94A9F269-4722-43E9-BAE7-EC8D4258A20E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Noam Shazeer",
+   "badges": []
+  }
+ }
+}

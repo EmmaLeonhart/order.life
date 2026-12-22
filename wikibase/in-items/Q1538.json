@@ -1,0 +1,230 @@
+{
+ "pageid": 30269,
+ "ns": 860,
+ "title": "Item:Q1538",
+ "lastrevid": 291705,
+ "modified": "2026-12-22T08:24:22Z",
+ "type": "item",
+ "id": "Q1538",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hannibal"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Anníbal"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Hanníbal"
+  },
+  "de": {
+   "language": "de",
+   "value": "Hannibal"
+  },
+  "es": {
+   "language": "es",
+   "value": "Anníbal (250 aC)"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Hannibal"
+  },
+  "it": {
+   "language": "it",
+   "value": "Annibale"
+  },
+  "la": {
+   "language": "la",
+   "value": "Hannibal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who swore hate for Rome, in the Gaiad (chapter 176)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a8c4a2111a5adccc83a9dc60f61875c7facf59ef",
+     "datavalue": {
+      "value": "54cf3471-dd3b-4a6c-a439-81dea0a2bfd7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1538$CD9B819C-E200-4246-9DA0-37D0A0BED0F8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ab3369889b285fdcb31209bb9d183c9de216d6e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1537,
+       "id": "Q1537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1538$FF1D9D0B-5CE8-4C2E-BCED-359FBFE91FEC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1538$FAC61D2D-0FE5-4734-BEE6-E333D883C254",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "49d18b92ea7b19afc5f48755a62f263997d52a74",
+     "datavalue": {
+      "value": "Q11905677",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "99d3f83de0210e929bc59b4cc4ba7ae60afb4a5a",
+       "datavalue": {
+        "value": "Hannibal",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1538$DD9B8EA5-E68A-4908-B6A6-D2F4CD7DE244",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "011b3f607258ed61b51111f013096d6de12bcd0a",
+     "datavalue": {
+      "value": "/g/121xjvr8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1538$FFBA2A38-E946-43AD-9AC7-0149CD87C1DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hannibal",
+   "badges": []
+  }
+ }
+}

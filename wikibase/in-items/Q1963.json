@@ -1,0 +1,424 @@
+{
+ "pageid": 30694,
+ "ns": 860,
+ "title": "Item:Q1963",
+ "lastrevid": 281908,
+ "modified": "2026-12-15T13:40:31Z",
+ "type": "item",
+ "id": "Q1963",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Moctezuma I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose alliance gained, in the Gaiad (chapter 220)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b9713946ad691ed47715530eefdda6b8fc9cee85",
+     "datavalue": {
+      "value": "7b671a33-eefa-48f2-97ea-8395862cf6cc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1963$EA2C651B-5085-4D6E-A7D6-7F72900145FB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1963$1ACD5B6A-DC2C-47E9-BDD0-C896073B5C84",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "07d273885f47be8c4fb0dfcb89babb6f490af689",
+     "datavalue": {
+      "value": "Q13702",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "452db8a5e443690b1b145523090207a3738581e8",
+       "datavalue": {
+        "value": "Moctezuma I",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "8d42adb45ef54f919ba76055e8c6f66b21eac8d3",
+       "datavalue": {
+        "value": "n95054257",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "d49d2483e83f8c91402c380f17ecaf18c1538893",
+       "datavalue": {
+        "value": "6642346",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "7eab01620f88a6c7106b9ff8211a1c651b1d5967",
+       "datavalue": {
+        "value": "/m/056s7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "54ed7d0a669a7a70633835fa171d204ec47bbc5a",
+       "datavalue": {
+        "value": "0043013",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "b1edac4759aa54aec2a7b7c8d087953724c452dc",
+       "datavalue": {
+        "value": "Montezuma-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "82b248a7b0c4aa8cfd77119e97c8f72c3c3e45af",
+       "datavalue": {
+        "value": "356830",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "cff58d0b2d7a6d97d26230282df74ae8b5ece1a7",
+       "datavalue": {
+        "value": "2223190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10242": [
+      {
+       "snaktype": "value",
+       "property": "P10242",
+       "hash": "64a81c74f0d263d4a969fe4fe47e18e70665c7ad",
+       "datavalue": {
+        "value": "04240/eu_m_2856/m2856",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "1bbc1929ebd52f4dfaaef43045b013baac75354e",
+       "datavalue": {
+        "value": "istoriya/MONTESUMA.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "325df50a0b55b5990f558b7bd01e9d38cad49843",
+       "datavalue": {
+        "value": "987007453972605171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "c2a32b6525037f4f127842370251f02180ed2be5",
+       "datavalue": {
+        "value": "Moctezuma_1.",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "d3ff3144db19c0b1abe87bfc55be38e4008a03c2",
+       "datavalue": {
+        "value": "352690",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "59d5f7a6b77973abf64e5336ca0289f25a10c618",
+       "datavalue": {
+        "value": "514679",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "71dd6280992913f54c78ff50988be971f1f0aa2d",
+       "datavalue": {
+        "value": "moctezuma-i",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12582": [
+      {
+       "snaktype": "value",
+       "property": "P12582",
+       "hash": "bb89ec149267a26a1b22424c48c5b5223c402a02",
+       "datavalue": {
+        "value": "20110803100212587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10832": [
+      {
+       "snaktype": "value",
+       "property": "P10832",
+       "hash": "61536610c7780f956a03da858d21d4a2214d9470",
+       "datavalue": {
+        "value": "E39PBJbMb74C8PbhJMg9qjFBT3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2949": [
+      {
+       "snaktype": "value",
+       "property": "P2949",
+       "hash": "964533e602c7a4faae3675caad08715bb99eb05a",
+       "datavalue": {
+        "value": "Tenochtitlan-9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2600": [
+      {
+       "snaktype": "value",
+       "property": "P2600",
+       "hash": "924dce7c286ea0a3e390a4aa1761cebc77f1a207",
+       "datavalue": {
+        "value": "6000000007453766619",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "0c4a271da529fa20e38c45a0a7b5082c808df047",
+       "datavalue": {
+        "value": "person/022d2c95-d580-407c-b950-c4205c9b07e0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "d46ca20e2b5ba1e38efcfd9f495bc4a9bb7e005a",
+       "datavalue": {
+        "value": "1qqv9R",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "6a48690f10f5838503f742eb5e05d39e87c2e2c0",
+       "datavalue": {
+        "value": "Q233376",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "f4044e3f8b73e32d418fc9515d33a5d6ad66aca6",
+       "datavalue": {
+        "value": "203424",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P244",
+     "P214",
+     "P646",
+     "P1296",
+     "P3417",
+     "P2163",
+     "P2924",
+     "P10242",
+     "P6385",
+     "P8189",
+     "P4342",
+     "P1185",
+     "P10565",
+     "P12385",
+     "P12582",
+     "P10832",
+     "P2949",
+     "P2600",
+     "P13591",
+     "P14541",
+     "P11493",
+     "P13613"
+    ],
+    "id": "Q1963$FB5AD09C-6BC6-4D58-80A3-4EA8F588289B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Moctezuma I",
+   "badges": []
+  }
+ }
+}

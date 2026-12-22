@@ -1,0 +1,117 @@
+{
+ "pageid": 39109,
+ "ns": 860,
+ "title": "Item:Q7247",
+ "lastrevid": 292925,
+ "modified": "2026-12-22T16:03:51Z",
+ "type": "item",
+ "id": "Q7247",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tarsia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7247$5BC7A20A-9D81-4E64-A69B-A779D990F7F8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d026a65995a9f900f4fc019cfda8b9c547900a24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1194,
+       "id": "Q1194"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7247$5229D55C-0536-4B11-86BC-6F5E222BE228",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d633648db057c2009f2e82a7ca741f2add3d4cdd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1194,
+       "id": "Q1194"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7247$33C049BB-4C5C-4AB5-BF68-206A771BC9C5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "78fb0dbd548ef96458daf3499bae7d729368aa2f",
+     "datavalue": {
+      "value": "Q1114471",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "02f55a9d4a690e2fa80da1263e0e50a955a1fe98",
+       "datavalue": {
+        "value": "Tarsier",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7247$87960358-1939-47C9-8495-A941F8ADA12D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

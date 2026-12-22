@@ -1,0 +1,500 @@
+{
+ "pageid": 29411,
+ "ns": 860,
+ "title": "Item:Q680",
+ "lastrevid": 292505,
+ "modified": "2026-12-22T13:00:20Z",
+ "type": "item",
+ "id": "Q680",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Roscoff"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 28)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4c584d0cfda74f047f52ef27240863b55f3f6d89",
+     "datavalue": {
+      "value": "2a96697c-19af-42db-bc07-d74e9dfa0255",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q680$AE653D01-E0ED-4EF8-A175-3761A77226E7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c30d22584103b1fdaff084bd619ed6446b355a7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 681,
+       "id": "Q681"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q680$F86E1906-5947-40A1-AF8E-82F8691BF1B8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q680$78991E84-3521-452F-950D-336B269F03AA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ea566224b92f3172bf3ffbb26634f126724959b8",
+     "datavalue": {
+      "value": "Q143368",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e673e2460d23146f9c7e51cabc7af9483c0baf64",
+       "datavalue": {
+        "value": "Symsagittifera roscoffensis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2e2637b828aaadf7c255123fec0106b381e54ba4",
+       "datavalue": {
+        "value": "/m/0g3cgx",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "630cbfba26d84a44288a64fc35a804dd01e01c58",
+       "datavalue": {
+        "value": "484585",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "320762bef1a71a1015998ff84fc33ce911b5ee7b",
+       "datavalue": {
+        "value": "84072",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "20b84a21230ecf4e4be44299410f1c3dcc6ba0a6",
+       "datavalue": {
+        "value": "2499281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3186": [
+      {
+       "snaktype": "value",
+       "property": "P3186",
+       "hash": "b74e878b2adb4b990248ef678c5cea6c19630a45",
+       "datavalue": {
+        "value": "544879",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "ee0498fdb95bd21026afe919b0944570d5ba89ac",
+       "datavalue": {
+        "value": "NHMSYS0020752238",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "0ad421e5e1fceea33f5783d4fd0a26eae1252362",
+       "datavalue": {
+        "value": "1043618",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "28421931e6e8314f5718eabd427fad9918091fbd",
+       "datavalue": {
+        "value": "11719050",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "ac07855dfa880e66d851774d112d4e1cf3efb0d5",
+       "datavalue": {
+        "value": "553600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4630": [
+      {
+       "snaktype": "value",
+       "property": "P4630",
+       "hash": "253ea7651f9dbf6aae3e26830678f0853c0808be",
+       "datavalue": {
+        "value": "1027",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "e1a4f63863055414b8262bfb09ae1fbd7c19914b",
+       "datavalue": {
+        "value": "2778554286",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "dd140b49553af2c7b0db78bc14c7a101ceb8ef82",
+       "datavalue": {
+        "value": "493796",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "6e1b0cd4c806bbbed0650cf7c02981bafe2dd3e4",
+       "datavalue": {
+        "value": "208375",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6018": [
+      {
+       "snaktype": "value",
+       "property": "P6018",
+       "hash": "e8ca2129b227419ab58519dc993fc31873ce3559",
+       "datavalue": {
+        "value": "88110",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "843d6f51d452422e30641232eaf14d9057e44b0f",
+       "datavalue": {
+        "value": "C1036470",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11078": [
+      {
+       "snaktype": "value",
+       "property": "P11078",
+       "hash": "a995c1c19fcb63bc5a873247f0d40a67403b2a5f",
+       "datavalue": {
+        "value": "23891/symsagittifera-roscoffensis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6754": [
+      {
+       "snaktype": "value",
+       "property": "P6754",
+       "hash": "786488ef27219aa16990647744c401d3f742d45e",
+       "datavalue": {
+        "value": "484585",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4333": [
+      {
+       "snaktype": "value",
+       "property": "P4333",
+       "hash": "3d3e2f82ff004e328fc33265e79925272c2add1f",
+       "datavalue": {
+        "value": "GCA_025153585.1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "059693af8f9677ab8eac613e732edf556385ef4b",
+       "datavalue": {
+        "value": "675113",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P850",
+     "P685",
+     "P846",
+     "P3186",
+     "P3240",
+     "P815",
+     "P5055",
+     "P3151",
+     "P4630",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P6018",
+     "P2892",
+     "P11078",
+     "P6754",
+     "P4333",
+     "P9157"
+    ],
+    "id": "Q680$3DAE39C9-D825-413D-9719-EF97E4C381FA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d0cbc6e1945ca68f8f55b6b5296554842d4d32f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 360,
+       "id": "Q360"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q680$2D3C9A82-726C-4B7A-95D9-E6386CB3D063",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d7f01a9a14c17695eecadb35322ac6d52240ab88",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 681,
+       "id": "Q681"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q680$5DD1A17F-9805-419E-B08D-86D2945CD2A3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Roscoff",
+   "badges": []
+  }
+ }
+}

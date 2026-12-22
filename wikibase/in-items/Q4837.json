@@ -1,0 +1,100 @@
+{
+ "pageid": 36626,
+ "ns": 860,
+ "title": "Item:Q4837",
+ "lastrevid": 288753,
+ "modified": "2026-12-15T19:29:27Z",
+ "type": "item",
+ "id": "Q4837",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 337: The Middle Hour"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4837$70CFA0EA-5861-49DF-ABB6-145E4E577A39",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ddf0823db6f3d9c58ce795cd75f456372768aa05",
+     "datavalue": {
+      "value": "337",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4837$97C7DBCF-C4D0-4981-BE69-2FE2FDEF09B4",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "f7699036b47de67c8226987e3f05edbbf8f0123e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4836,
+       "id": "Q4836"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4837$45E5F67A-12BA-4780-B380-0E6FE67A552A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "cc34dd5c1045b476b7074ec024f0289c62bc5e9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4838,
+       "id": "Q4838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4837$D11D52D6-741D-4BFC-AED3-AF2A50D211A0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

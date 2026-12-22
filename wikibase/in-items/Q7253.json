@@ -1,0 +1,117 @@
+{
+ "pageid": 39115,
+ "ns": 860,
+ "title": "Item:Q7253",
+ "lastrevid": 292931,
+ "modified": "2026-12-22T16:04:26Z",
+ "type": "item",
+ "id": "Q7253",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Papia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7253$89CD87EC-1888-435A-AE7A-6B08CBD75873",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "30ceea4f7e34f096d6ea335ba4b6aebce65137e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1202,
+       "id": "Q1202"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7253$F50B4545-0520-4739-B705-D74AFCA44A21",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fe866d881ac4cd497d57f298a3bcda8f10cfe185",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1202,
+       "id": "Q1202"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7253$39DDF565-FD74-43BA-ACDD-E16E3D04DFAC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "76b8a1ace04a7b06463ee444b542fa11b704a74c",
+     "datavalue": {
+      "value": "Q159429",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c0c96783041baecdf76ff8771951d5186e098f0a",
+       "datavalue": {
+        "value": "Papio",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7253$698B2F31-6691-4967-BD78-B3B1BFEA8613",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

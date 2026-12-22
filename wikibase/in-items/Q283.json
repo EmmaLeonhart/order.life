@@ -1,0 +1,485 @@
+{
+ "pageid": 14384,
+ "ns": 860,
+ "title": "Item:Q283",
+ "lastrevid": 292116,
+ "modified": "2026-12-22T09:18:42Z",
+ "type": "item",
+ "id": "Q283",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pleodoron"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Sexagesmus and Pandorina, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3d24392e5b5310e2eb0f5ca8314fe4ca2ae55fcb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 287,
+       "id": "Q287"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$18BD7318-E85D-4908-ABD9-3FC7D4B3BCDF",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7373bb88f37dba215f45742b4cb29f7e54488b18",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 288,
+       "id": "Q288"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$C48FDD7F-7C41-4D41-810D-85878F56D1AC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "33708fbd61136a61df4aa8d1a2e738ee6ef4f1d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 278,
+       "id": "Q278"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$F0EB37D6-32AD-4F97-A839-5AEA015CE6A6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0039a6eb70b41f1a09ffdec23f22f53ea32d0f22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 279,
+       "id": "Q279"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$4DA1CD38-FD8C-44F0-9EA6-BC878F80848B",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5f233c7316f6f9d0c2589070e66624a721d339dc",
+     "datavalue": {
+      "value": "b955a789-a486-4b40-ae55-7d9bb2db4a62",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q283$B3BA29B9-CAB5-45A6-97B2-FF26293BB23C",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "9c4933e930b02244f49025fc21df3eb4afdbdafa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 278,
+       "id": "Q278"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$C02A33E9-0CC2-4B8E-BE94-558C8BE7FAF2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q283$4550387A-B0F4-424E-A0D1-BAC5B3E1451E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "301db0c9e97bd75aecd454ac3b13b320b7d67c10",
+     "datavalue": {
+      "value": "Q300542",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a7fa70cf33a5bc772c645bda991071ced688243",
+       "datavalue": {
+        "value": "Pleodorina",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b5957be5b6ad079293f94a3f62f617f379d2e9e1",
+       "datavalue": {
+        "value": "91095",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "49d8f5c4ad2b6d1596c98f9a37bee38e7d0ed784",
+       "datavalue": {
+        "value": "600825",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "ac900b60d5fc5737c4e05c98af8ba2470b786371",
+       "datavalue": {
+        "value": "2639344",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "9bb95469a653512f95033e234fbe64b9e9fb32ba",
+       "datavalue": {
+        "value": "5594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "36b5d3f39f643b59f56f846c68414f8198627d5e",
+       "datavalue": {
+        "value": "47284",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "77b9d62c0b55ac05f73f8226b19b3cbd3c39482c",
+       "datavalue": {
+        "value": "1325935",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "e1abca0500068e334c570b63183808fdc240cd86",
+       "datavalue": {
+        "value": "566248",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "fc7a084240750184d7a176790adbc55d7ca53585",
+       "datavalue": {
+        "value": "2777406964",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "36c9dd7d28e1659d97c77ca814e366d2b703a876",
+       "datavalue": {
+        "value": "/m/02z75bt",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "966c63a5c64144c4e5e89915abb3c40d34f94dd0",
+       "datavalue": {
+        "value": "485472",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "42b59f4945d495245c85942ba7d31129acdbb52a",
+       "datavalue": {
+        "value": "6SGD",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "251ad0bd524628c44ee71a68debe4ac99d71137f",
+       "datavalue": {
+        "value": "C1013193",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "c2009915191bce3913a254d0abb28b744719fa72",
+       "datavalue": {
+        "value": "FB118723",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P850",
+     "P846",
+     "P815",
+     "P685",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P646",
+     "P9157",
+     "P10585",
+     "P2892",
+     "P10701"
+    ],
+    "id": "Q283$DD6E179E-4621-497E-A83B-A72D76BFED69",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bb74e12065d2fee8084d404ea3580dd693f0d22e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6743,
+       "id": "Q6743"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$3CDA9296-9212-470C-8335-7DD2BF33C1E8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e66d830fb2a48353738df7504aaddc8531a9e647",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6743,
+       "id": "Q6743"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$DF136B05-0299-4D11-A951-29528392E370",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "d9611db6441d8341418f2ab5ca9a11e30267acc1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2899,
+       "id": "Q2899"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q283$59060482-6546-426E-B541-5696C36F1C4A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Pleodoron",
+   "badges": []
+  }
+ }
+}

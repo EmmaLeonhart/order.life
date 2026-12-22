@@ -1,0 +1,533 @@
+{
+ "pageid": 14274,
+ "ns": 860,
+ "title": "Item:Q173",
+ "lastrevid": 292044,
+ "modified": "2026-12-22T09:11:05Z",
+ "type": "item",
+ "id": "Q173",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Euglena"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Myxon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d20a871627970644f48b7e275df069990a1a7d2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 169,
+       "id": "Q169"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q173$076C05F7-B8DF-482E-AEA5-212B6472E595",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b15f0a76d81464059dda46c08c73fcfb56e8181c",
+     "datavalue": {
+      "value": "e552b397-9262-4f95-9472-4691c9222fea",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q173$72311730-1BEC-4C78-983A-4F441866AA57",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "7334f49c343adc5251ed4de447478e54894cf7a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2875,
+       "id": "Q2875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q173$5235B223-9987-4B79-8380-83D4D60F4CD0",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ab83eaadbbc21fcad75de2f4bbddaff3a9b8634b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 169,
+       "id": "Q169"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q173$DD3D872F-68DB-4154-925A-09C36D8E7EEC",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q173$0F5110FE-BEAA-4644-AE44-AFE829903578",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "45e8a18966f38eaecdef804a3f2a54f3b6e2ea70",
+     "datavalue": {
+      "value": "Q134863",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5aa099842f12688842875ad31b5e6e6fe261149d",
+       "datavalue": {
+        "value": "Euglenoidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "d3a803fddc1ba9dec87a3571959274c8e34b6698",
+       "datavalue": {
+        "value": "/m/013ywc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "ce5f321358e37275e584f5d91ee8e00732b1c43a",
+       "datavalue": {
+        "value": "science/Euglenophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "18f2be31f04da82d940a41d2b7803728cb3534a8",
+       "datavalue": {
+        "value": "1EUGLC",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "036c7ab43918a4af40b141f3518a36cca74e261d",
+       "datavalue": {
+        "value": "3035",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "ffee54950f8ab09ba6dc053aaa5c07486f94d48a",
+       "datavalue": {
+        "value": "14798",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "c99f00ada5bb1f594964eb3b4b00c3bd79685d52",
+       "datavalue": {
+        "value": "4934382",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "9795a6aadfe33bc78c2fa4e90011703d9c7454ba",
+       "datavalue": {
+        "value": "582177",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "16d947eabcbad7450d079332299d9d1d8ca2d857",
+       "datavalue": {
+        "value": "1d6b1086-92d8-455e-90d7-9d0ca01a16aa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "5bc6d773631927e1f19875b50613bec36b6b7749",
+       "datavalue": {
+        "value": "0231168",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4d86962bf1e3f29ad72b95f04adcc4865a328bea",
+       "datavalue": {
+        "value": "2776770380",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "8e9f86836427487959161e422f9cf301658e148a",
+       "datavalue": {
+        "value": "Euglenid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "cd2c860c190e4fe27cb44b6300c14b5af78a1252",
+       "datavalue": {
+        "value": "1083",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "219701e03b7fda96843a3f03adc8ed97c76b2608",
+       "datavalue": {
+        "value": "7391750",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "0b0f996e88cd18eea7204d8b807cadea94eccbbd",
+       "datavalue": {
+        "value": "2491578",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "52784640ec911128f9f1711839a6df3a7b1ae2f2",
+       "datavalue": {
+        "value": "Euglenoidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "25cdb5cf58159a98b7a7b19461f4f46227d59d70",
+       "datavalue": {
+        "value": "01409545-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "510786272b480c30c41de75dce12b5fec244adfd",
+       "datavalue": {
+        "value": "ph323372",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "023986faf5ab6a6ff02f766f7e3f5a22216f5738",
+       "datavalue": {
+        "value": "euglenoficia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "8149da6d14b4bab128fa63a7fe3e8d0e4a6fa9c5",
+       "datavalue": {
+        "value": "5924052",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "90457ed9428fc554830278d2def096062efd795c",
+       "datavalue": {
+        "value": "6137181",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "f8310272a7fba8c21fa8724e0288f78a76b8ca7f",
+       "datavalue": {
+        "value": "concept/f6a8d9df-f774-4b1f-bb31-68208937a1d1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "3d04123da1deea2aa635ab6d8ef5f7639c6e808a",
+       "datavalue": {
+        "value": "NHMSYS0020788077",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P1417",
+     "P3031",
+     "P685",
+     "P838",
+     "P4728",
+     "P850",
+     "P2752",
+     "P1296",
+     "P6366",
+     "P8408",
+     "P5055",
+     "P846",
+     "P830",
+     "P6039",
+     "P8814",
+     "P691",
+     "P12385",
+     "P9157",
+     "P13591",
+     "P3240"
+    ],
+    "id": "Q173$83A71AD0-4610-425B-B432-434B311F3FB6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "aaa3090d5b202c8f9181f2971440a3f57b7be3cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6709,
+       "id": "Q6709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q173$48F873F5-7C49-4BAB-829F-747F2C6FF761",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d110ef886a84f16ca21cda79aeceef632b8629ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6709,
+       "id": "Q6709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q173$C5EC6A86-FEB8-4624-A53F-5D1772D710F3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bfa43ba9678218300a79fa9e2e1f5605ed9455bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6708,
+       "id": "Q6708"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q173$3392A0BF-F57C-4535-B649-BF190A572168",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Euglena",
+   "badges": []
+  }
+ }
+}

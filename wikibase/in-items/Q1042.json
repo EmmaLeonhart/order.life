@@ -1,0 +1,318 @@
+{
+ "pageid": 29773,
+ "ns": 860,
+ "title": "Item:Q1042",
+ "lastrevid": 294121,
+ "modified": "2026-12-22T18:03:56Z",
+ "type": "item",
+ "id": "Q1042",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Crassigar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Watcher's son, who went back to the sea, in the Gaiad (chapter 61)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "441209e9fcfeb36e7cae0ec9ad97f1cce060ca8d",
+     "datavalue": {
+      "value": "4142717e-6db0-4b6f-966f-022b17502fbc",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1042$68A9D522-40FB-46D8-BB9B-0D17C8EDF697",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ff6a69cdc182002d3d2008dae3266eec6d3d6e46",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1041,
+       "id": "Q1041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1042$DD8B3B74-C526-4D01-A39D-1D3B342992C0",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1042$C9B49B45-856C-4E69-BBAE-7E236487AE5E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7d0e8735fd688869052c97a4e17d9da310dbff37",
+     "datavalue": {
+      "value": "Q134235",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8fba27ece155d7eb201d10b294312a7cb10b4594",
+       "datavalue": {
+        "value": "Crassigyrinus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "93fbd3423c5240cde20387d600af81c1f0c8c430",
+       "datavalue": {
+        "value": "/m/0df_y8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "beeb5cecf654640a03ef2acde3030f25a1b86eaf",
+       "datavalue": {
+        "value": "4816226",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "d29df835f03c61d002b486650e94c7d791303997",
+       "datavalue": {
+        "value": "36967",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "729597b6e99e38a33b004f54307fb5f9ed2da544",
+       "datavalue": {
+        "value": "1092320",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "9f06c5bfb585210336eca4b9902bc036cf236c5d",
+       "datavalue": {
+        "value": "2776741721",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "2ee1a12e7ab03ea563f28d2ccb843baa658a3887",
+       "datavalue": {
+        "value": "3621209",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "512d691ce4a96966afadd2621813a63a74d813d8",
+       "datavalue": {
+        "value": "크라시기리누스",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P846",
+     "P842",
+     "P5055",
+     "P6366",
+     "P9157",
+     "P8885"
+    ],
+    "id": "Q1042$95EDFD72-6FBD-4459-8A32-0D80DDFCA19B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6b1a95732f13046e7b41f3b7ef537e674fdf513f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7116,
+       "id": "Q7116"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1042$764E8B9A-F2F9-44BA-83CB-55264E94C185",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a34a1b81965ef5ce1fdbc9573007c8b20ad72a10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7116,
+       "id": "Q7116"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1042$18277CA3-814E-44F3-A77C-95AB2BDC851A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Crassigar",
+   "badges": []
+  }
+ }
+}

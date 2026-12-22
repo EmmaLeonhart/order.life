@@ -1,0 +1,159 @@
+{
+ "pageid": 38897,
+ "ns": 860,
+ "title": "Item:Q7035",
+ "lastrevid": 292713,
+ "modified": "2026-12-22T15:42:26Z",
+ "type": "item",
+ "id": "Q7035",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cocklos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7035$F90F7BEA-CAED-4540-ADCD-6EF191BB6057",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5f84a6de68b5c467b08a140e9f773c14de6adb89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 839,
+       "id": "Q839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7035$C0266F9B-B2F0-4F9D-895C-1F7AF604783D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ece73fd16e48c224c3c8e8dd617ea5fc8a1ff4a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 839,
+       "id": "Q839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7035$19AF17B6-B187-410E-9ECF-BD3DFCB3AF12",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09ae88e834b77a8d8844ec78472ae57266aa0621",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 838,
+       "id": "Q838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7035$70EF4213-8A4F-43C2-A58F-CC03716ABC23",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d2f0d59b41f3b21696fee0c98c8095f15e8f2541",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7034,
+       "id": "Q7034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7035$52AD26C4-2900-489B-AE2C-DCFEF1DF4FF6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e62ace307da6228abf312b4ee790afee9238c8bf",
+     "datavalue": {
+      "value": "Q860002",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9281f736eb24f0da13137830a8172905dd5a1b0e",
+       "datavalue": {
+        "value": "Cardiidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7035$CB5CFDDA-15DD-4F9F-AACF-D021A8D34AB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

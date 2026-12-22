@@ -1,0 +1,276 @@
+{
+ "pageid": 14431,
+ "ns": 860,
+ "title": "Item:Q330",
+ "lastrevid": 292126,
+ "modified": "2026-12-22T09:19:45Z",
+ "type": "item",
+ "id": "Q330",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Demos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Spongius, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8a4c628dca9c98579080ba519fac8ef0f836583e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 325,
+       "id": "Q325"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q330$8A094E91-6814-43F1-9845-520BD9914CD8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e4588669ad1e22807b2159aeaf19519eac11e6ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 329,
+       "id": "Q329"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q330$F4910C2A-8731-4947-84D3-CD3EB06493B5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "58b2c8c443b360492559958388c43efa75da43bb",
+     "datavalue": {
+      "value": "Q248530",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "24676a62ed16b4d42d16c489e8ab8da269a4ecda",
+       "datavalue": {
+        "value": "Demospongiae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q330$D3423CCB-4850-4576-B8AF-AF39A68E87CF",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0216e53be5b54bd26e2a341749a845b0c8932bba",
+     "datavalue": {
+      "value": "29950e64-bcbf-4e63-9083-11498cb3ab93",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q330$C5796F23-2BCC-452C-BCD0-4329C6AFF1CF",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "20fb872a78b22d489da11cae81d2120d23d6f288",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 325,
+       "id": "Q325"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q330$C1B75863-5BD0-4CD4-83C0-1331966E5EC1",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q330$DFAB85D9-53FE-4857-A084-100671810227",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d17e57b4cb8878911afe6dda9bb3f0169e7bdbc6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 329,
+       "id": "Q329"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q330$46CD4A37-D813-4487-A3AD-2A4E8D577D4F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ca3bfac2c2e501a8bc8ecf8b310a2c6fa985e908",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 324,
+       "id": "Q324"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q330$D6BDF7AB-CD5B-4CAD-B98B-36436B57B46F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "5a472a4f51f4c9046e6c72d659719f640778e4ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2917,
+       "id": "Q2917"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q330$C58D9BAE-73D5-4CB1-BB12-2827E9C5E62B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Demos",
+   "badges": []
+  }
+ }
+}

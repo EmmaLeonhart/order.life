@@ -1,0 +1,151 @@
+{
+ "pageid": 30353,
+ "ns": 860,
+ "title": "Item:Q1622",
+ "lastrevid": 281590,
+ "modified": "2026-12-15T13:15:57Z",
+ "type": "item",
+ "id": "Q1622",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Guan Yu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the sworn brother, in the Gaiad (chapter 182)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "595c8c5838c3c8fc5c275141073a9a8a8d5bfdb2",
+     "datavalue": {
+      "value": "a125db21-a3a9-41e5-b537-efb0a6c56176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1622$42A722DA-F439-4E73-AEF2-5A5046270CEE",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1622$780DF38B-6F33-4F2A-8EC6-E939F3CCD3D6",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "d3237044efb7c5d9381d48637cd8d2cbf8d06c1b",
+     "datavalue": {
+      "value": "Q5291753",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "48fbee67e7f2a4065b6f0245a2b36574e8b4154f",
+       "datavalue": {
+        "value": "Guan Yu",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "3090c183ae1af854bd09b3a31eada39e751ccbb7",
+       "datavalue": {
+        "value": "/g/155r2p00",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2671"
+    ],
+    "id": "Q1622$F54DF997-0CA5-4A64-B435-04427C9F0EC0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Guan Yu",
+   "badges": []
+  }
+ }
+}

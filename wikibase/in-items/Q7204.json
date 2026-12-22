@@ -1,0 +1,117 @@
+{
+ "pageid": 39066,
+ "ns": 860,
+ "title": "Item:Q7204",
+ "lastrevid": 292882,
+ "modified": "2026-12-22T15:59:34Z",
+ "type": "item",
+ "id": "Q7204",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Centrosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7204$D36312A7-0131-40D7-8653-2766402B871E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d62f10a7f1672c1015b5eb475d3e35e30902483d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1147,
+       "id": "Q1147"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7204$AD1B28AC-64AB-4EB5-A40D-731C9B61F54F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "27d51c9f693570e82b0a2f382cd24449cef04bbf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1147,
+       "id": "Q1147"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7204$9E96A559-BE57-4192-A9FB-EBF56E8ED47C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5649196dba25cb0bcd5fa14233e3adfe4fee5d36",
+     "datavalue": {
+      "value": "Q131589",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "554c4e5b3e6c9a3c03a0a5c745bde477958db42a",
+       "datavalue": {
+        "value": "Centrosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7204$F54A3325-D5CB-4341-A8BE-22372AC45660",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

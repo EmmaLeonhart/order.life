@@ -1,0 +1,117 @@
+{
+ "pageid": 38865,
+ "ns": 860,
+ "title": "Item:Q7003",
+ "lastrevid": 292681,
+ "modified": "2026-12-22T15:39:23Z",
+ "type": "item",
+ "id": "Q7003",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chytra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7003$2E4D1C8E-2F8A-4A8E-9AD4-5CD55AA81B84",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "19359d7e68fc16c708ff9c194385b4d05e3672c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 779,
+       "id": "Q779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7003$ECDDD976-9A30-4B49-99EE-BF401EC4E232",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "70fab22c98772aa779615984b0d0ae6e55b74c30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 779,
+       "id": "Q779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7003$5941F70A-A638-44A5-9DF9-86BAB94AEA27",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "41df4dcb11fe4b7be19daad643bd53b3ee5a764b",
+     "datavalue": {
+      "value": "Q473747",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3c81fbccbff51c6ed3e7e6d16e5a663c6babf60b",
+       "datavalue": {
+        "value": "Chytridiomycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7003$A0182D5B-C5EF-4151-82A9-8020591AE125",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

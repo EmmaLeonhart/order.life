@@ -1,0 +1,212 @@
+{
+ "pageid": 30821,
+ "ns": 860,
+ "title": "Item:Q2090",
+ "lastrevid": 282030,
+ "modified": "2026-12-15T13:49:38Z",
+ "type": "item",
+ "id": "Q2090",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Enrique"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Enrique"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Enrique"
+  },
+  "es": {
+   "language": "es",
+   "value": "Enrique"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Enrique"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the slave of Melaka who spoke, in the Gaiad (chapter 254)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e3201efaab30314cc6913bb682e96ca4f6d4aa33",
+     "datavalue": {
+      "value": "092a1f77-afca-4ce7-9c05-de6c26ad6cc8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2090$9B1AEB6F-726B-49D9-B70B-01E702BB9143",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2090$4A8B6BAB-7C00-4CAB-B0C3-225611B11DE5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "aef51d79fed98b315cc2dc1c73cb520a70e7e5b4",
+     "datavalue": {
+      "value": "Q25412828",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a6bc804aa9b6c0439f72157b9269e2ed0e107bff",
+       "datavalue": {
+        "value": "Enrique",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2090$F26E9732-1A9A-48D3-B269-30976145D0DA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0ffe48b5e27d4833068a2333731f36b2b23d41c9",
+     "datavalue": {
+      "value": {
+       "time": "+1488-10-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2090$E8F53F79-63F0-4C5F-8F1A-3744950908CB",
+    "rank": "normal"
+   }
+  ],
+  "P6412": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6412",
+     "hash": "69f1fa90726c6beee7e4245597961e477a8e99ca",
+     "datavalue": {
+      "value": "15998",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2090$C9B568E7-C0D0-4776-A675-9FA5B560142D",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "12625aa7a668682e61a464d48d3e41eef4d0d7cc",
+     "datavalue": {
+      "value": "/g/11bxfv__cm",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2090$6AC4E157-FE1D-4902-86B0-36369CB7E116",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Enrique",
+   "badges": []
+  }
+ }
+}

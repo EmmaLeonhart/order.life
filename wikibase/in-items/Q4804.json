@@ -1,0 +1,100 @@
+{
+ "pageid": 36593,
+ "ns": 860,
+ "title": "Item:Q4804",
+ "lastrevid": 288720,
+ "modified": "2026-12-15T19:27:02Z",
+ "type": "item",
+ "id": "Q4804",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 304: The Precinct Divided"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4804$781D5D73-44A0-46AD-9B07-C951A924D3D9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "17be3e41abdc9bda267ff7545dd08380b0cffc6c",
+     "datavalue": {
+      "value": "304",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4804$3914D5C6-5BC9-4503-B4B0-9920CAA46B0B",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "292947fca904cbf30c821ef397906fd16b624150",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4803,
+       "id": "Q4803"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4804$71E97AFE-A05E-458B-8862-A832AA11DD4B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "fd9131bef510f7c8e4fe29b89394da1370da9ff7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4805,
+       "id": "Q4805"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4804$95B6EE6F-9367-44BA-A9A3-C17217E0E427",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

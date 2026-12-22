@@ -1,0 +1,369 @@
+{
+ "pageid": 29852,
+ "ns": 860,
+ "title": "Item:Q1121",
+ "lastrevid": 294375,
+ "modified": "2026-12-22T18:29:23Z",
+ "type": "item",
+ "id": "Q1121",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Herrerasauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "with the sliding jaw, in the Gaiad (chapter 88)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b98133d937c89474a8d3926383dd36960ae8ba97",
+     "datavalue": {
+      "value": "ef7471f4-a46f-4d02-a563-1cf480afc88f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1121$97FBF96B-E7B6-4F8D-99F8-24935457820E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1121$E26291E6-2C79-4B15-A920-0BE30C2B7AF4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f46f2007f69b72f2286eb5a132c5f93241ff376b",
+     "datavalue": {
+      "value": "Q131014",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a50b0c64ea994861a4d750be5028c524f81b304a",
+       "datavalue": {
+        "value": "Herrerasaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "8b800a4bcb92d5423066a86f915558d0bd11bfa6",
+       "datavalue": {
+        "value": "4531444",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1a9ca58f1c71dc7d7527acd6127ef2ce65ee9875",
+       "datavalue": {
+        "value": "/m/064y64",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "8462fc323d7e9c02d8598be3ac482729fa93ea60",
+       "datavalue": {
+        "value": "38511",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8dd6ee358650d4a18060dbea717959b6e69c32b3",
+       "datavalue": {
+        "value": "4822914",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "0c14de6ec6819e86dd72437529a32cef270263ae",
+       "datavalue": {
+        "value": "animal/Herrerasaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9043d32f6e839c1e7d25a92e5396ac4bfcd467c8",
+       "datavalue": {
+        "value": "1038535",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "36c9b4f3ca86660cb83c462b1fbb3ceac62478c0",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Herrerasaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "43f6a53a9aaa040e474567fc9a39f11d944c3eeb",
+       "datavalue": {
+        "value": "2778354964",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "ec9ea3106caeeb5e419181d77f85b950493de1ad",
+       "datavalue": {
+        "value": "01717484-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "d08a1c217335c20876a8f47b9be10c0e11de4cf3",
+       "datavalue": {
+        "value": "Herrerasaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "13b283e4d5f1d12989f71008deb5397cb5cf7516",
+       "datavalue": {
+        "value": "prehistoric-wiki:Herrerasaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "873d5bc5fee9d23f51404beb5ce964e892b53b7a",
+       "datavalue": {
+        "value": "4946936",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "8c832ba9d3cb2d83813785c6274e54d3e6c24d60",
+       "datavalue": {
+        "value": "en:Herrerasaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "aadcd04d2f337dc233b64c1d6b46fda5ce215cdc",
+       "datavalue": {
+        "value": "eu:Herrerasauro",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "777e564b16c47b3b655f052a5329b961477d14a5",
+       "datavalue": {
+        "value": "fr:Herrérasaure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P646",
+     "P842",
+     "P846",
+     "P1417",
+     "P5055",
+     "P4839",
+     "P6366",
+     "P8814",
+     "P4342",
+     "P6262",
+     "P9157",
+     "P12800"
+    ],
+    "id": "Q1121$F2187408-7B9C-466B-AD6A-108A45FD54D2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "14b93b2f7c72ac6592f42e2b2f1238ed54d7bcff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7179,
+       "id": "Q7179"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1121$5C6D2C6E-D178-4B9F-8BA3-D9E1E0C9CB22",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d7c20aa2e5d1f862925364a26334d11df9280a71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7179,
+       "id": "Q7179"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1121$2B2C3F47-0FFF-4793-BAD0-04B06E396E08",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Herrerasauros",
+   "badges": []
+  }
+ }
+}

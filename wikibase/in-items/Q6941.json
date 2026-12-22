@@ -1,0 +1,117 @@
+{
+ "pageid": 38803,
+ "ns": 860,
+ "title": "Item:Q6941",
+ "lastrevid": 292619,
+ "modified": "2026-12-22T15:33:09Z",
+ "type": "item",
+ "id": "Q6941",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Myxina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6941$67A4753D-8F3B-49DF-B274-AB825BA59A3B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "41fec9d39ffdae89fc455f8168e7bbaefd022abd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 672,
+       "id": "Q672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6941$69F08583-0B0E-488E-B715-32B1E4E4A79F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2dfeed033cd4069af26cb0724e5e78e8655a266e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 672,
+       "id": "Q672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6941$43B4CB40-391A-40D8-86CD-C24025E56413",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "15de5332c318ee930c375b46c726d53310c8d94a",
+     "datavalue": {
+      "value": "Q134882",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "319a5c75f7a0208d4a0b3b6ff650024d6f2dfe59",
+       "datavalue": {
+        "value": "Myxozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6941$A08CD891-AD11-44F3-B731-14FFFB83745F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

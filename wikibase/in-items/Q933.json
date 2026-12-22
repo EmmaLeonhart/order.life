@@ -1,0 +1,104 @@
+{
+ "pageid": 29664,
+ "ns": 860,
+ "title": "Item:Q933",
+ "lastrevid": 274242,
+ "modified": "2026-12-14T09:12:15Z",
+ "type": "item",
+ "id": "Q933",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Menses"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the ammonite who gave Paguros his shell, in the Gaiad (chapter 55)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "727cf604c1633c4cb5e0757fc3581b1b09b2c0c7",
+     "datavalue": {
+      "value": "ec032d28-af30-49d4-b13b-d6a7679b6423",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q933$68C5C6B5-FE28-494D-9161-33D6B7EC5889",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q933$C420C28E-53DE-435B-8661-942E963EC2FA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Menses",
+   "badges": []
+  }
+ }
+}

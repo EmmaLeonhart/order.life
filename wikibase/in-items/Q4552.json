@@ -1,0 +1,100 @@
+{
+ "pageid": 36341,
+ "ns": 860,
+ "title": "Item:Q4552",
+ "lastrevid": 288468,
+ "modified": "2026-12-15T19:08:24Z",
+ "type": "item",
+ "id": "Q4552",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 52: The Great Ancestor"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4552$9F929946-4A25-42DD-888E-59EFEAFE94A9",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "bb6e3e31e89b5953bc3ac053cdafdeddcf17802e",
+     "datavalue": {
+      "value": "52",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4552$10B22BE9-05E5-489F-B18E-FC82A2046AAE",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c95dc1ea0c9521c5443645e194747766dac723bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4551,
+       "id": "Q4551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4552$14A2D44C-5B1A-463B-B12B-D406A558A871",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "5b536a65c432e125ac9ca1ce748507c66f212cb2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4553,
+       "id": "Q4553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4552$7A57276E-F3DE-4D32-8CD8-984EEFD39A94",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

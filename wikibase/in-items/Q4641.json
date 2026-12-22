@@ -1,0 +1,100 @@
+{
+ "pageid": 36430,
+ "ns": 860,
+ "title": "Item:Q4641",
+ "lastrevid": 288557,
+ "modified": "2026-12-15T19:15:01Z",
+ "type": "item",
+ "id": "Q4641",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 141: P at Baikal — Paikal"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4641$83753566-716D-4498-9E07-DB1AF1B027E2",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "7784198da6c2e2f633f3c1c868bff6d887f5dc95",
+     "datavalue": {
+      "value": "141",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4641$8A00A3F6-BC28-4C0D-9BED-1E0166E655CB",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "7cb59e00d7ab1d4b055d98ce64344abf842cf31f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4640,
+       "id": "Q4640"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4641$818DA2C1-BD80-4891-9231-85079AD8DF5A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7d3f3d76bef0b0a100a6d19c0e37ed8a1b2bebbb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4642,
+       "id": "Q4642"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4641$4DFAA056-749F-4136-A9E5-DEF6BC475853",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

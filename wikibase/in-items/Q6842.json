@@ -1,0 +1,180 @@
+{
+ "pageid": 38704,
+ "ns": 860,
+ "title": "Item:Q6842",
+ "lastrevid": 292520,
+ "modified": "2026-12-22T15:22:46Z",
+ "type": "item",
+ "id": "Q6842",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Salpa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6842$04094E0B-4EAA-439F-B7F6-981BF4868C29",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c378527ead6ebfaee06362526616bd0a68912216",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 143,
+       "id": "Q143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6842$8669B625-82EA-4F0F-A59C-C3CF428DA647",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8c87c37fc18a9b5b5d1b6dd587ea097ff3f1ce21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 143,
+       "id": "Q143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6842$9CB5C18E-714F-4C90-BD74-83038DAFCA64",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "704d68bbef8f385021ddc44a8ee9e0f080d2addc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6842$27F5DEB0-693D-490B-8570-B2890C4C5245",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6842$2805B8FA-F26D-469C-BF06-518CD719DB5B",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2de9098762a78049e161544a1e98f6b964a22545",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 140,
+       "id": "Q140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6842$46047DC3-413A-4174-9C3C-FEA67620891F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6a7448dfe5b1bc2a38019883266395877a46b658",
+     "datavalue": {
+      "value": "Q1068611",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f4b5be6f692ef534cdbd177c937b089a6e37372f",
+       "datavalue": {
+        "value": "Salpidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6842$D34D21BD-A6EB-488A-AA74-2ADDDF939D0A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

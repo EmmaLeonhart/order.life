@@ -1,0 +1,180 @@
+{
+ "pageid": 38773,
+ "ns": 860,
+ "title": "Item:Q6911",
+ "lastrevid": 292589,
+ "modified": "2026-12-22T15:30:11Z",
+ "type": "item",
+ "id": "Q6911",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Discinida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6911$693A5F75-96DB-43CD-947A-BE8D3B1F24FF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cd73b8c6c5ef271c858ac218ee12a53f560a08e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 598,
+       "id": "Q598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6911$EABC01C6-88C9-4983-8D25-BABAC5D45F0A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4d797651e9b9f2ae0acaaa595a7c38ad076b835a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 598,
+       "id": "Q598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6911$3B4356DC-442B-4E40-8827-414A3248E3FA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "547517f1d9b335e61699ca74fa01ed162ed88072",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 586,
+       "id": "Q586"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6911$36809ACF-13E0-41B6-8D69-CC8371A58AF5",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6911$EA61562E-EAE2-4294-8BCB-4359758F92D9",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e1db5384fa734c7df9cca45c38245b38e5ed6056",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 586,
+       "id": "Q586"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6911$618DF0CE-5CAE-4312-B8C2-EC11B266C8A4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0508694bf628eaf10538692c1921eae98c5a9136",
+     "datavalue": {
+      "value": "Q3269358",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "31b6e86d94e407868dbd0963148aeb61e4885aa4",
+       "datavalue": {
+        "value": "Discinidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6911$4C447175-840D-49C0-A86A-D03A5D53AC85",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

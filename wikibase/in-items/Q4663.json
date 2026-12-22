@@ -1,0 +1,100 @@
+{
+ "pageid": 36452,
+ "ns": 860,
+ "title": "Item:Q4663",
+ "lastrevid": 288579,
+ "modified": "2026-12-15T19:16:36Z",
+ "type": "item",
+ "id": "Q4663",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 163: Zarathustra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4663$966B0DBD-61F3-40FD-9CB2-CBDB85412B7F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "166c69f73d95efd3261685de3b82d440c5c53d6c",
+     "datavalue": {
+      "value": "163",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4663$7E3639C9-BD7A-49B7-9086-AEF72B0B346C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c7328fdd4bd39bd80f249a1e39331ebace2164ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4662,
+       "id": "Q4662"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4663$0069A293-8B53-42AC-9FAF-088D0BF5F4BE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0ba2d497fadad12ae665220be29f62cd9292299f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4664,
+       "id": "Q4664"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4663$828FAC2F-081D-474D-96DF-3153F73F5BFD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

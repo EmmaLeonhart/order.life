@@ -1,0 +1,100 @@
+{
+ "pageid": 36409,
+ "ns": 860,
+ "title": "Item:Q4620",
+ "lastrevid": 288536,
+ "modified": "2026-12-15T19:13:30Z",
+ "type": "item",
+ "id": "Q4620",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 120: The Carnivorans"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4620$E1E512A5-99FE-4934-B4B7-C707079DE813",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c0d5db1635fbf119357fb496780c25d75d16d0a4",
+     "datavalue": {
+      "value": "120",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4620$56827C39-9D8D-4D64-8D55-EC1391098C99",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "49a3794dec88d54d8a327e0f3dbb430049cbb75a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4619,
+       "id": "Q4619"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4620$CDE13D30-4847-4272-B8D5-155D1BF40009",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "5f8db27fea8cb7aa96e010a589000ad211055d70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4621,
+       "id": "Q4621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4620$91920ACD-5D14-4630-A2FA-DE049C49AB7E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

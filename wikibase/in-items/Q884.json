@@ -1,0 +1,305 @@
+{
+ "pageid": 29615,
+ "ns": 860,
+ "title": "Item:Q884",
+ "lastrevid": 293893,
+ "modified": "2026-12-22T17:40:44Z",
+ "type": "item",
+ "id": "Q884",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Galeas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cephalus' son, in the Gaiad (chapter 52)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "864036d358cba65ff577e4e8ec7a81df4b243fd0",
+     "datavalue": {
+      "value": "98eda7ae-85a8-498e-8413-27202687ef6d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q884$0D3182C4-6A94-422F-AB3E-8FEEFD39CE26",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "97192f5e77d3c6330d0b8f0bdc29a3c9cafd7560",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 875,
+       "id": "Q875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q884$DFE3D8B6-1D7F-4023-BC06-6A7138B551E3",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q884$7BCB1787-04AA-49F9-A1C7-696EE0BAEE45",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7eec697a6757196661e04ec40ff78a54fa2d0b10",
+     "datavalue": {
+      "value": "Q134311",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e7a9dfa8b80ac7fbb0667c5a449b31178454c0fe",
+       "datavalue": {
+        "value": "Galeaspida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "26f2e84f208844b5126b28b56e27779ea8f1a656",
+       "datavalue": {
+        "value": "/m/073_98",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "02e1d4aa1212e163f910b229b4c89122cbdac752",
+       "datavalue": {
+        "value": "3014434",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "7fd275cdb97a369dbd2536796467981fa16eba27",
+       "datavalue": {
+        "value": "topic/Galeaspida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "870169543d0b5b885ea7fd7e9a1176d46d22e7bb",
+       "datavalue": {
+        "value": "204602",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "a472857d8af12c64ae808074f0286ca6d5fcc8cc",
+       "datavalue": {
+        "value": "286",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "63cef6ab8da9e3d2809b7c8e0bb1fdb80bc5e06d",
+       "datavalue": {
+        "value": "2779401399",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P1417",
+     "P842",
+     "P7346",
+     "P6366"
+    ],
+    "id": "Q884$C3333F02-3902-4C1F-8655-E9691F639308",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c0d75352f28cb8ef7a94cd84ceb5eb85a35c922b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7064,
+       "id": "Q7064"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q884$63ABACAD-006E-47F1-A238-E8CD5E7CE527",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4cf7deb4a076df9a1879aab680de88a9c8bf9cdd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7064,
+       "id": "Q7064"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q884$F3F3B180-AA10-49DE-92E9-ECCB405BD4DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Galeas",
+   "badges": []
+  }
+ }
+}

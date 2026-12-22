@@ -1,0 +1,138 @@
+{
+ "pageid": 39083,
+ "ns": 860,
+ "title": "Item:Q7221",
+ "lastrevid": 292899,
+ "modified": "2026-12-22T16:01:16Z",
+ "type": "item",
+ "id": "Q7221",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xenarthrina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7221$18D1B824-BEA0-45BB-AC11-5D46B79E04FF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ee1076f5019c20bd215c69b966e1eb7b6c9b1044",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1165,
+       "id": "Q1165"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7221$5601239E-B6B3-4B45-A940-FA6A5FE8F237",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4fca151ac1241855b120097313fc292774d8e05d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1165,
+       "id": "Q1165"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7221$B57B5D38-8A37-416E-95BA-4FDB41183703",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b03512c31ee652752448ca809f462eb4e0b0efeb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1159,
+       "id": "Q1159"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7221$366C2B55-F370-44F9-8AC3-B8815E396B93",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1823ce004c9ca9f9fb1e8f8b6773803176403e86",
+     "datavalue": {
+      "value": "Q173612",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e5f596928bc952c9663d71c409fa0071a43dd134",
+       "datavalue": {
+        "value": "Xenarthra",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7221$EBDB85B3-1CBF-442C-BE9F-E5AA706AB4DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,540 @@
+{
+ "pageid": 30870,
+ "ns": 860,
+ "title": "Item:Q2139",
+ "lastrevid": 282077,
+ "modified": "2026-12-15T13:53:10Z",
+ "type": "item",
+ "id": "Q2139",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ōuchi"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "اوشى يوشيتاكا"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Jošitaka Óuči"
+  },
+  "de": {
+   "language": "de",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "es": {
+   "language": "es",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "اوئوچی یوشیتاکا"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "he": {
+   "language": "he",
+   "value": "אוצ'י יושיטאקה"
+  },
+  "it": {
+   "language": "it",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "大内義隆"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "오우치 요시타카"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Оути Ёситака"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Ouchi Yoshitaka"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Ōuchi Yoshitaka"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Оуті Йосітака"
+  },
+  "wuu": {
+   "language": "wuu",
+   "value": "大内义隆"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "大內義隆"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "大内义隆"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "大內義隆"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "大內義隆"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who gave Xavier a temple, in the Gaiad (chapter 262)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "18fe17539de840c02be2faa54f80d14226756551",
+     "datavalue": {
+      "value": "75e8c969-6570-493a-9cf6-faf7dd7df546",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$E56BB689-A52B-47AF-8229-C1F8DF00D00F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2139$3787C8AC-8510-4FCF-BAE0-5A88C9F9F336",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "45cd202fd1727fbf8659a903281ce06223d43410",
+     "datavalue": {
+      "value": "Q1065163",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a2148e34468152329e59f295371a144cdacc0f00",
+       "datavalue": {
+        "value": "Ōuchi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2139$0444CF9E-77FB-4BA6-9411-5111AE8B4913",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "74798a68517593494d312c4729c4693355018de3",
+     "datavalue": {
+      "value": {
+       "time": "+1507-12-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2139$6E557800-7A3D-4DD7-B156-C3A94669F69C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c0bc6248b3158054dfeb1404c9ffc8435dd35976",
+     "datavalue": {
+      "value": {
+       "time": "+1551-09-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2139$90197289-47B3-48D5-AC09-9DE3FFA53AFF",
+    "rank": "normal"
+   }
+  ],
+  "P349": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P349",
+     "hash": "5caefb6ad61848552255a9e6bc7b9028a8b03bc7",
+     "datavalue": {
+      "value": "00625155",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$5CA0CBC2-968C-41D4-A55B-D55446C1EC07",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "7f3afc845a6b49429802ee4a5b8829609810aee8",
+     "datavalue": {
+      "value": "/m/04fzgt",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$4BD1E6EE-0D3B-43D3-A694-82979775D6DE",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "dc7e57ea132f30e09c2fb12552bde89790064bdf",
+     "datavalue": {
+      "value": "53233683",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$792FFC66-C925-40CF-930B-423F8265BBF8",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "a7cfe4eccdb761f67605e2144a26e61b255600a4",
+     "datavalue": {
+      "value": "242509",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$87A76F9A-33D0-43CA-8E32-04369A2DAD2E",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "a1d4f4549ab8d9baf36f9f3142f56ecd91c47f81",
+     "datavalue": {
+      "value": "n88062020",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$88D73B81-55E2-4C49-A654-40C8DC469260",
+    "rank": "normal"
+   }
+  ],
+  "P949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P949",
+     "hash": "e575974a3ce53a9320ab00d1ad7adbe05b357b65",
+     "datavalue": {
+      "value": "000492607",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$EA53D008-1ED1-4F5B-AA0D-A0E12F939D38",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "c5d970f79ae075845696b1255033c6e7d75c6dd8",
+     "datavalue": {
+      "value": "000000008234419X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$87D234E3-647C-43C8-9868-6EB51A08FD72",
+    "rank": "normal"
+   }
+  ],
+  "P1711": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1711",
+     "hash": "e89d0f1fbf5ddb6f7d7a504d3a35b98554b89c21",
+     "datavalue": {
+      "value": "190970",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$C9C5AFAB-1E80-4509-8B88-392C32594726",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "98b011f4b3f8a2aefe7c55893e27bc467a389e44",
+     "datavalue": {
+      "value": "987007277536305171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$6BEF15FE-D05E-46FA-9F3F-61B05F576681",
+    "rank": "normal"
+   }
+  ],
+  "P6698": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6698",
+     "hash": "a69a1be48dc5780851b4a8037f59dda1c09ac258",
+     "datavalue": {
+      "value": "大内義隆",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$7CFADA5C-0EEE-4F54-A385-62BF46163159",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "986125c55227d8861052177a663457eb81c7b6de",
+     "datavalue": {
+      "value": "250714744",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$BF60A5A4-2C0F-48FA-820C-E2AA1DB4B903",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "aaf59fd24d5c47fa727db4be71661c4a8318911c",
+     "datavalue": {
+      "value": "E39PBJth4xbqHxg8hXTC3dtFrq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$72EFAF53-D54D-42AC-844A-5DC31EFC3A9E",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "ff9504c9485c4858c364b4dd16b7774d51a2e985",
+     "datavalue": {
+      "value": "person/65af233a-7a65-45c1-ba8e-a783a058d69b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$CABE47C2-F7DF-4944-A476-923037ADAD27",
+    "rank": "normal"
+   }
+  ],
+  "P5909": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5909",
+     "hash": "e65840c0045c4ac6596ff3d2dd18a12e44917b5f",
+     "datavalue": {
+      "value": "9812273137003406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$307F88A5-CE50-4FCC-984D-172B7FCE4801",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "c6590f938769d5d263b068548b5d0a6b28e6fd50",
+     "datavalue": {
+      "value": "1739759",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$B5CBC973-4A16-45A2-BDFC-25D75BD3038C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "9f603a0f19b352f896524538cc2b0fef4d079a57",
+     "datavalue": {
+      "value": "1717000",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2139$794E58FC-D977-4A06-B467-E3A4CD10197B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ōuchi",
+   "badges": []
+  }
+ }
+}

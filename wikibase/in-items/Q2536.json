@@ -1,0 +1,328 @@
+{
+ "pageid": 31267,
+ "ns": 860,
+ "title": "Item:Q2536",
+ "lastrevid": 282456,
+ "modified": "2026-12-15T14:22:18Z",
+ "type": "item",
+ "id": "Q2536",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Koskinen"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "جون كوسكينين"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "John Koskinen"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "John Koskinen"
+  },
+  "es": {
+   "language": "es",
+   "value": "John Koskinen"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "John Koskinen"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "John Koskinen"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "John Koskinen"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "John Koskinen"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "존 코스키넌"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "John Koskinen"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "John Koskinen"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "John Koskinen"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "约翰·库什基宁"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "约翰·库什基宁"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "约翰·库什基宁"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "約翰·庫什基寧"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the bug was squashed, in the Gaiad (chapter 336)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1bf22c09ac84484a07675dfc0eb7aa4d12bf3c9f",
+     "datavalue": {
+      "value": "4fab8cfd-2bbe-4364-b65e-340e3b0526be",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$C7C67914-321B-4E78-BFCE-5D88CBB09552",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2536$38B7ADF2-D613-4A62-B1D9-CFD482C81E9D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1a9aa775dcd88c28bf8a17d49094cf4aa3efb145",
+     "datavalue": {
+      "value": "Q6243415",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ea8c7944cd53e484d6d887cc7a0698f0e6c33884",
+       "datavalue": {
+        "value": "John Koskinen",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2536$A5BE08AE-21FC-4783-BC5B-536B862D848B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9223aaff8c84080c64d47831aba2c232a80e94fb",
+     "datavalue": {
+      "value": {
+       "time": "+1939-06-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2536$A009353B-EA18-462A-93A1-0C65549EE65C",
+    "rank": "normal"
+   }
+  ],
+  "P1263": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1263",
+     "hash": "bfe865a26416a885d7d298ca0be6f427b62fc8b2",
+     "datavalue": {
+      "value": "743/000168239",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$F24E1F94-A86C-405A-86F1-A73E89033347",
+    "rank": "normal"
+   }
+  ],
+  "P2190": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2190",
+     "hash": "147068664ebebe188ba83d7e9ebccb0fabc96895",
+     "datavalue": {
+      "value": "johnkoskinen",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$D30FD58C-BDC7-46CE-9F39-52B7BC17ADC2",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "73d795f54a393d04b789e5754da7b08727e436c9",
+     "datavalue": {
+      "value": "/m/06v2j5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$278F43A8-705C-4822-80DB-23E149E3AD49",
+    "rank": "normal"
+   }
+  ],
+  "P10660": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10660",
+     "hash": "9391cfa3e36b7df00be029cda3e3f7b1538cb7c0",
+     "datavalue": {
+      "value": "41579",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$75E26DB4-A8D6-4A58-9EF3-BD0B9BB7BA57",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "05ec17c98aaa6339055ca98f66176cb3782e452d",
+     "datavalue": {
+      "value": "469188",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$FA5BBC11-1E14-4E0C-AA3F-675AA951FF0E",
+    "rank": "normal"
+   }
+  ],
+  "P6640": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6640",
+     "hash": "8c1732d4a710a84b57230ffb540f0d226eab36db",
+     "datavalue": {
+      "value": "1051109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2536$81A17D75-B2EF-4799-BD92-7BF52D5B1C24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "John Koskinen",
+   "badges": []
+  }
+ }
+}

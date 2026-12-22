@@ -1,0 +1,359 @@
+{
+ "pageid": 30080,
+ "ns": 860,
+ "title": "Item:Q1349",
+ "lastrevid": 291653,
+ "modified": "2026-12-22T08:14:15Z",
+ "type": "item",
+ "id": "Q1349",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bharata"
+  },
+  "as": {
+   "language": "as",
+   "value": "ভৰত (মহাভাৰত)"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Bharata"
+  },
+  "azb": {
+   "language": "azb",
+   "value": "بهاراتا"
+  },
+  "bho": {
+   "language": "bho",
+   "value": "भरत"
+  },
+  "bn": {
+   "language": "bn",
+   "value": "ভরত"
+  },
+  "ce": {
+   "language": "ce",
+   "value": "Бхарата"
+  },
+  "es": {
+   "language": "es",
+   "value": "Bharata"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Bharata"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "بهاراتا"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Bharata"
+  },
+  "gu": {
+   "language": "gu",
+   "value": "ભરત"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "भरत"
+  },
+  "id": {
+   "language": "id",
+   "value": "Bharata"
+  },
+  "it": {
+   "language": "it",
+   "value": "Bharata"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "バーラタ (皇帝)"
+  },
+  "kn": {
+   "language": "kn",
+   "value": "ಭರತ (ಮಹಾಭಾರತ)"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "바라타"
+  },
+  "ky": {
+   "language": "ky",
+   "value": "Бхарата"
+  },
+  "ml": {
+   "language": "ml",
+   "value": "ഭരതൻ"
+  },
+  "mr": {
+   "language": "mr",
+   "value": "भरत दौष्यंति"
+  },
+  "ms": {
+   "language": "ms",
+   "value": "bharata"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Bharata"
+  },
+  "ne": {
+   "language": "ne",
+   "value": "भरत (महाभारत)"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Bharata"
+  },
+  "nn": {
+   "language": "nn",
+   "value": "Bharata"
+  },
+  "or": {
+   "language": "or",
+   "value": "ଭରତ"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Бхарата"
+  },
+  "sat": {
+   "language": "sat",
+   "value": "ᱵᱷᱚᱨᱚᱛ"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Bharata"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Bharata"
+  },
+  "ta": {
+   "language": "ta",
+   "value": "பரதன்"
+  },
+  "th": {
+   "language": "th",
+   "value": "พระภรต"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Бгарата"
+  },
+  "ur": {
+   "language": "ur",
+   "value": "بھرت"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "杜施因德"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Dasharatha's son, in the Gaiad (chapter 159)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6aa2d740b6aa076a0471ca6cc119e3331c6127ae",
+     "datavalue": {
+      "value": "d52e963f-4786-40d4-8e79-bb35f665889d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1349$12CC7E8A-987C-4119-9384-F608A1563B98",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1740b634db7fc442a0df4ced7377fbc0bdb44b71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1347,
+       "id": "Q1347"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1349$CA8081CA-E567-45E8-96A7-64CB05849698",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1349$6846DDD8-B412-45C9-8926-0E7C3252ACE5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "93f556e9415d9e689e96566ccb65f63a4d9c4d16",
+     "datavalue": {
+      "value": "Q1377025",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f6ca1f368a26e66d92f0ebb290599cf41f172aaa",
+       "datavalue": {
+        "value": "Bharata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1349$BBF927D5-0984-41D6-8EA2-1693A1DCCA3C",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "85f985cfaae0b7b6c2bd2cdcbdf53a2778ff7cfd",
+     "datavalue": {
+      "value": "/m/097q46",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1349$5FB1C487-4A1B-458A-BA75-BFEA66248BF7",
+    "rank": "normal"
+   }
+  ],
+  "P3417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3417",
+     "hash": "2009ab1d0bb165daa3af3f2f1714f9d108037cc5",
+     "datavalue": {
+      "value": "Bharat-Varsha",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1349$F4020F34-B337-4B11-A129-B9BB8DC85F5C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bharata",
+   "badges": []
+  }
+ }
+}

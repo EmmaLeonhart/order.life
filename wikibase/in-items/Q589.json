@@ -1,0 +1,365 @@
+{
+ "pageid": 14690,
+ "ns": 860,
+ "title": "Item:Q589",
+ "lastrevid": 293261,
+ "modified": "2026-12-22T16:37:36Z",
+ "type": "item",
+ "id": "Q589",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carcinos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Diploper, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e8d5b6a96c61bd8c774486e079a6523ec7db9714",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 580,
+       "id": "Q580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q589$9DED842C-FDA4-4827-BDB5-00CB3348B170",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "38290b8ef56e3ceffbb47b4870ec95f7b26db22c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 590,
+       "id": "Q590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q589$ABBC5087-6D29-4FD4-B799-D182BC4A0CD6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7122b25750d9f11bd01b460ea77760a6028f34e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6905,
+       "id": "Q6905"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q589$7DDA838E-8A62-43EC-9035-771004856179",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ac69411bdd8323900263cc9b244cde2368570307",
+     "datavalue": {
+      "value": "07983e08-ad1d-44ec-9ede-7e36f09c1b02",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q589$C1F5BC76-B3B8-4E72-8A3F-2429F2D88161",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2c1c58b355d8ff8973016cff2fff7b3fe1961262",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 580,
+       "id": "Q580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q589$3EAE8A42-0802-4553-B22C-66EB8987151C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q589$52866ADF-843D-486A-BB1D-42C78CE7923A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7757bc809723a160110de4477745025b1fedc14e",
+     "datavalue": {
+      "value": "Q5038169",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f5b151bca354d83d527f1014609696398bb5a7d2",
+       "datavalue": {
+        "value": "Carcinosomatidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "470cc03113aa48b490458dd02098b146551b30a2",
+       "datavalue": {
+        "value": "286987",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "d405b0072ae7fbb4790cecd2c4412859fff25866",
+       "datavalue": {
+        "value": "4305738",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "f6a8359c7bd15353194ba94f25f503023bee82e4",
+       "datavalue": {
+        "value": "3255726",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "743eb85078421b109ab91c819d9034f2f3c4a28e",
+       "datavalue": {
+        "value": "101156",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f98277a2f8763b4ffe79833b1d63ceb8e122586a",
+       "datavalue": {
+        "value": "2778688653",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "5078f6b2229367bc9e83a0cd339efcc94d91b447",
+       "datavalue": {
+        "value": "/m/09gpc87",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "08d815da922ab15cea76e928e6d7d423f53eb453",
+       "datavalue": {
+        "value": "concept/deb2c827-8066-4758-8cd7-1d29a589f4f9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P830",
+     "P846",
+     "P5055",
+     "P6366",
+     "P646",
+     "P13591"
+    ],
+    "id": "Q589$62C1CB8C-4645-4AC4-93FF-5BFEA94839A3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q589$315D9C0F-78D7-46D1-8145-A8B25B755ACF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "874e1125f04cc15c7eacba3a7459686f9c434676",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6905,
+       "id": "Q6905"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q589$EEFE4FAD-CBF5-478D-A9C0-B81A65219694",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Carcinos",
+   "badges": []
+  }
+ }
+}

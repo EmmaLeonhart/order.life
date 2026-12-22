@@ -1,0 +1,291 @@
+{
+ "pageid": 14205,
+ "ns": 860,
+ "title": "Item:Q104",
+ "lastrevid": 291851,
+ "modified": "2026-12-22T08:50:25Z",
+ "type": "item",
+ "id": "Q104",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hela"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Asgarda, in the Gaiad (chapter 16)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b01a377643ed70a8cf519ee6a94dda97e8fe6d53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$D8991E79-935D-454C-954F-CA30EC1923DE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "deef869825966dc539aea07085bffcf60432bd7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 100,
+       "id": "Q100"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$D1343172-3E08-4696-8E5D-A8C5DA445F6D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5ca9f61a5311d710503ce809b0a93826d3068a43",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 101,
+       "id": "Q101"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$28650A9D-5E50-439F-94EB-F8082D066AF4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ffaf16e962f9ba5b9ce0d263fa5e97dc1b3578a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 102,
+       "id": "Q102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$F7F4F8DF-694B-4AD8-B6FE-208288C1D94D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d7eefa7c2152c82119d2cbf5bbc8379525449842",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 103,
+       "id": "Q103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$BE1A0906-8FB2-4ACC-9008-216B299D4A00",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7740aa93ce731f15d66a8223b154c3d9f72ecbb0",
+     "datavalue": {
+      "value": "Q65598611",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fca7a2d480c1843667b6505ca82c6c50646632ec",
+       "datavalue": {
+        "value": "Helarchaeota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q104$0810B634-7C12-4B83-B965-B6A8BAD10290",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "babb71300e0557a0432dca3d364539b5c18ecedc",
+     "datavalue": {
+      "value": "65332317-2114-4c1e-91ac-5165b9698173",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q104$DBA0E3E6-8588-4386-BC29-439246B83938",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$8153C25C-A328-4CF8-81B3-773E9EE2CBC5",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "5e0fee8c812085e2dbaf7fea57ac75865bc6892d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q104$331D428F-3D85-4EFD-AF7A-923027932853",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q104$1B9E0769-CED6-4A5F-86FB-214ED48CAEC0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Hela",
+   "badges": []
+  }
+ }
+}

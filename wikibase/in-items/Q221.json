@@ -1,0 +1,250 @@
+{
+ "pageid": 14322,
+ "ns": 860,
+ "title": "Item:Q221",
+ "lastrevid": 292081,
+ "modified": "2026-12-22T09:14:55Z",
+ "type": "item",
+ "id": "Q221",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mesomycetozoea"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Holozon, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "52ee1f4a9df6710cc187d5e1d61901d31bb5b822",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 205,
+       "id": "Q205"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q221$644816D2-1C4D-4EC5-B169-1E2F1DEFD2CB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "aedf86fe1450094dd04021e60a782a260ea02f6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 222,
+       "id": "Q222"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q221$071F4CAE-F353-4681-994E-3EE3E4F59C4E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "215abd7d3346741ce5cd872a1cbab771bbc72fad",
+     "datavalue": {
+      "value": "Q29405749",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "38da44320db018e3ab52c605353537087241f52f",
+       "datavalue": {
+        "value": "Ichthyosporea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q221$4181DFA7-6D2E-40DA-ADB8-F81128C6029A",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3b4414aa616d2e49fc323792523ae7385a3d2217",
+     "datavalue": {
+      "value": "e19b3137-7ef1-49e3-a037-11b3b72d70a8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q221$DF0BCCC0-8134-4108-9846-D6FC45A1687D",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "59239a8b02debfe30f4b636b2fbb14779f8e4698",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2885,
+       "id": "Q2885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q221$F5D33224-4481-4315-96B2-B135E9376AA5",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ea63b3ae1bebec6dfa81ad838e198a5742919e28",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 205,
+       "id": "Q205"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q221$5D3B1B3E-FB0A-41E7-8E40-B0CAD7F8E8A2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q221$EE88546C-EFCF-453D-ADE3-B21EBC8BD0B7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a5e10e95680e8a7534192ba4b9c96bc5a7e5b0af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 222,
+       "id": "Q222"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q221$B406BA78-EBB8-4EEB-B499-509D6AADDC49",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c3e35371eea11213010569bcbb44ea696f8bb8e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6724,
+       "id": "Q6724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q221$E0EFA9DD-FC96-4E31-8AEB-C64BBA16656F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Mesomycetozoea",
+   "badges": []
+  }
+ }
+}

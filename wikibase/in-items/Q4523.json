@@ -1,0 +1,100 @@
+{
+ "pageid": 36312,
+ "ns": 860,
+ "title": "Item:Q4523",
+ "lastrevid": 288439,
+ "modified": "2026-12-15T19:06:11Z",
+ "type": "item",
+ "id": "Q4523",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 23: The Gamma Ray Apocalypse"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4523$51B303AB-D87A-4B48-B47F-9443702B2B8F",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a921621b61855fb454e1096de9b0fc91b21bfa9b",
+     "datavalue": {
+      "value": "23",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4523$52524EFC-1475-44F2-8CF6-2699A328F28A",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "546312f5d1404b056a32a1810d89577cba0917a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4522,
+       "id": "Q4522"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4523$2153F755-A035-42F7-A6D9-2FCFAC9DC455",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "afd876922691abf810a68214415a6e4300f7e7bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4524,
+       "id": "Q4524"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4523$53DB94A2-4F01-4775-AD1F-4759F199A00B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

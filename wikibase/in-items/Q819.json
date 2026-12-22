@@ -1,0 +1,1780 @@
+{
+ "pageid": 29550,
+ "ns": 860,
+ "title": "Item:Q819",
+ "lastrevid": 280947,
+ "modified": "2026-12-15T12:27:14Z",
+ "type": "item",
+ "id": "Q819",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Moses"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the biblical Moses, who led the sons of Jacob out of Egypt, in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f6c0b1a9f6c428740bbfabf2a98213f51ccc27b3",
+     "datavalue": {
+      "value": "febd7b95-72ab-4dd4-a3c4-a79ec4918a6c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q819$B19ED125-469D-430F-B00F-F22AD326B85A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q819$6BC8FBE9-6EF2-4551-B025-337F9D5D46B6",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "40626ad2b2be531f2443bc693a055f1a6789af80",
+     "datavalue": {
+      "value": "Q9077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e21817880dc2273707b1e17e959bb508f6656775",
+       "datavalue": {
+        "value": "Moses",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "d81219acde4a7e19a44993f6e85620b29fbebebd",
+       "datavalue": {
+        "value": "n79058331",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "6a698fec9e75e1fbbed48d1c5138eb9a5cd84ef0",
+       "datavalue": {
+        "value": "805492",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "a664c976c1e50ea4662dd03f989cfe261df92740",
+       "datavalue": {
+        "value": "118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P213": [
+      {
+       "snaktype": "value",
+       "property": "P213",
+       "hash": "2ec27ceb80538e93a0d9e8aaead3f7ae922f7e77",
+       "datavalue": {
+        "value": "0000000107775288",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P906": [
+      {
+       "snaktype": "value",
+       "property": "P906",
+       "hash": "a9be94bccbedb085f6cef33ae4cd03409d6dc650",
+       "datavalue": {
+        "value": "194421",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "19e99df731f150aa99072875cb8102fc545323fb",
+       "datavalue": {
+        "value": "/m/04yfh",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1422": [
+      {
+       "snaktype": "value",
+       "property": "P1422",
+       "hash": "0152ca43226ebe39146b0ebbb90f708ef2f0d5ac",
+       "datavalue": {
+        "value": "16",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P409": [
+      {
+       "snaktype": "value",
+       "property": "P409",
+       "hash": "a8f5fa86579965a3fcfbbed3bfe8fe7189a0c599",
+       "datavalue": {
+        "value": "49682355",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1438": [
+      {
+       "snaktype": "value",
+       "property": "P1438",
+       "hash": "ba7e2da1e4d5fddf116d9ec2ca80600abd3e2aff",
+       "datavalue": {
+        "value": "12813",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "93b67bf00e0d0c0d5455d0d815b0d6d3dc40e12a",
+       "datavalue": {
+        "value": "ola2002113706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1263": [
+      {
+       "snaktype": "value",
+       "property": "P1263",
+       "hash": "626f739612c5be9d3257189ba0db308f5b4a914c",
+       "datavalue": {
+        "value": "923/000163434",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2799": [
+      {
+       "snaktype": "value",
+       "property": "P2799",
+       "hash": "3d00488e5132dccaf381c7ac7923da1d63af066d",
+       "datavalue": {
+        "value": "20884",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "d1a98da00bd748c0e391452d88a44e24ccc7644b",
+       "datavalue": {
+        "value": "Moses-biblical-figure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P950": [
+      {
+       "snaktype": "value",
+       "property": "P950",
+       "hash": "be12cecb60a217a5b74ecb0d64e6d7d30c13f606",
+       "datavalue": {
+        "value": "XX1043622",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3241": [
+      {
+       "snaktype": "value",
+       "property": "P3241",
+       "hash": "f3d0a2d90e9c676d509ce3d38583c20eb2177f16",
+       "datavalue": {
+        "value": "10596a",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "1e4732219ce5371c6181ad2a9ba8eecb60fc17e9",
+       "datavalue": {
+        "value": "0043081",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3569": [
+      {
+       "snaktype": "value",
+       "property": "P3569",
+       "hash": "46143a8b1b6ebe7a24119077d1761c6cd43f15aa",
+       "datavalue": {
+        "value": "bijbel/mozes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "859152a834ead98cc99b80e5a16052d25e53b092",
+       "datavalue": {
+        "value": "moise",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "a4c6ef9539ca4d705626306381d0dafcfb5aefd3",
+       "datavalue": {
+        "value": "assomption-de-moise",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1741": [
+      {
+       "snaktype": "value",
+       "property": "P1741",
+       "hash": "3ce1b37cca5146ad19fad2f5c7931eba38db24f5",
+       "datavalue": {
+        "value": "134675",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "c16ec54e00864cb304f79abf68b34f4c5f40a03d",
+       "datavalue": {
+        "value": "36088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5587": [
+      {
+       "snaktype": "value",
+       "property": "P5587",
+       "hash": "5e366e27f959bf2a733d8703ce01ba87d6356022",
+       "datavalue": {
+        "value": "53hklwpp31dtkfd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "b7a84cfe4bfb9b563179168a9533725888c5a90b",
+       "datavalue": {
+        "value": "cnp00575574",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "3a8cabf2453eb3572711bcfe849491da14a013bb",
+       "datavalue": {
+        "value": "biography/Moses-Hebrew-prophet",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "779be011dcab0d4dd64bb5c3080cc22dbb977ba2",
+       "datavalue": {
+        "value": "Mose",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6482": [
+      {
+       "snaktype": "value",
+       "property": "P6482",
+       "hash": "3809ec52d0d767fc12bbd50fa0205dea5c1145a9",
+       "datavalue": {
+        "value": "Q9077",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6126": [
+      {
+       "snaktype": "value",
+       "property": "P6126",
+       "hash": "da1220ccfed1ee73cb4c8329d02cfa57ba8e265d",
+       "datavalue": {
+        "value": "69000",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5739": [
+      {
+       "snaktype": "value",
+       "property": "P5739",
+       "hash": "a1a3537555d30e1972aad5b51c35d4183d72f805",
+       "datavalue": {
+        "value": "113782",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5905": [
+      {
+       "snaktype": "value",
+       "property": "P5905",
+       "hash": "7c371a364885fc19c49b560fb849634c1f4b5ffc",
+       "datavalue": {
+        "value": "4005-34058",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5986": [
+      {
+       "snaktype": "value",
+       "property": "P5986",
+       "hash": "b853bba31cb4ea8f7a281ddcb3c91ab23abfb754",
+       "datavalue": {
+        "value": "901000167",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7157": [
+      {
+       "snaktype": "value",
+       "property": "P7157",
+       "hash": "a73a9dc2c7b0d9ab244cf9c785c6cb6b8b578a97",
+       "datavalue": {
+        "value": "206",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6404": [
+      {
+       "snaktype": "value",
+       "property": "P6404",
+       "hash": "1c5664801cb2d7b286b65639a61200a0f338cbd1",
+       "datavalue": {
+        "value": "mose",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1309": [
+      {
+       "snaktype": "value",
+       "property": "P1309",
+       "hash": "043b36500ff795d15ece5dfb27ac629aa0ea2965",
+       "datavalue": {
+        "value": "vtls000857866",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7902": [
+      {
+       "snaktype": "value",
+       "property": "P7902",
+       "hash": "78dac0025b969ae416e714da4f9e13c1b9fa344b",
+       "datavalue": {
+        "value": "118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "a812783a11ff66f36363053414ba2a9c5b4b63a8",
+       "datavalue": {
+        "value": "Moses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "285fea39871e80358fee0a044d47b2eb7ff30b69",
+       "datavalue": {
+        "value": "i96329",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8750": [
+      {
+       "snaktype": "value",
+       "property": "P8750",
+       "hash": "f5e3147b80d02d6f9b9fa382be9eb99f0664afa4",
+       "datavalue": {
+        "value": "5584",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8750",
+       "hash": "ef48ade33a9ebf9f1a573c23bc5a83ab285afe9a",
+       "datavalue": {
+        "value": "53328",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8636": [
+      {
+       "snaktype": "value",
+       "property": "P8636",
+       "hash": "07b1b7714956d061c981e89a27e075b81967a849",
+       "datavalue": {
+        "value": "M/moses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "2287ddefac1b5110e432769c0d3217b2a6a28796",
+       "datavalue": {
+        "value": "Mosè",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8833": [
+      {
+       "snaktype": "value",
+       "property": "P8833",
+       "hash": "ea085aabecc22aeade371ad4936b212108ba0b0f",
+       "datavalue": {
+        "value": "15113",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7293": [
+      {
+       "snaktype": "value",
+       "property": "P7293",
+       "hash": "436c00d37be94ed91d6b5d28dcd879f9fc472027",
+       "datavalue": {
+        "value": "9810533220405606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3847": [
+      {
+       "snaktype": "value",
+       "property": "P3847",
+       "hash": "a25cf76934bfd151c8222c0939658016c02af9b9",
+       "datavalue": {
+        "value": "person:moses_(biblical_leader)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9037": [
+      {
+       "snaktype": "value",
+       "property": "P9037",
+       "hash": "617563d986e6423440118104425b55b1957b1985",
+       "datavalue": {
+        "value": "14bd7260-7b45-431c-ad57-fbc601ce4a47",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "aad2f37218866830cff5d2f7018a9c54e38a3cb0",
+       "datavalue": {
+        "value": "pcrtyvTzUrQ2Q6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "4c5532d952bef2f81739258ce0728dfdfd8e9a3c",
+       "datavalue": {
+        "value": "11213382-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1711": [
+      {
+       "snaktype": "value",
+       "property": "P1711",
+       "hash": "6e0305fb0f8c2913c141fdd11f797cffe5591861",
+       "datavalue": {
+        "value": "75267",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7908": [
+      {
+       "snaktype": "value",
+       "property": "P7908",
+       "hash": "fb2e6862343792e89a5c701cb79e94a44752172b",
+       "datavalue": {
+        "value": "81F30B3CF7DA4BC9A7BA86703A338F81",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9522": [
+      {
+       "snaktype": "value",
+       "property": "P9522",
+       "hash": "bd1d058683d50d07a72b6a0e2bce9ba981d78d98",
+       "datavalue": {
+        "value": "7890",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3553": [
+      {
+       "snaktype": "value",
+       "property": "P3553",
+       "hash": "184fd2f796f13ee89b486d27c6333da99121c649",
+       "datavalue": {
+        "value": "19657582",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8826": [
+      {
+       "snaktype": "value",
+       "property": "P8826",
+       "hash": "605c75eb93dd474eb86b00c34c905375697e217f",
+       "datavalue": {
+        "value": "H0014385",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7314": [
+      {
+       "snaktype": "value",
+       "property": "P7314",
+       "hash": "45534c19e92c0c06d95ed0fb18f28819d52d2c1e",
+       "datavalue": {
+        "value": "musa--peygamber",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "4c8a47bbedd86f1da8b3ed25c5b6362d257eadf3",
+       "datavalue": {
+        "value": "kultura_i_obrazovanie/religiya/MOISE.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5002": [
+      {
+       "snaktype": "value",
+       "property": "P5002",
+       "hash": "47ad65ce3807632fca394465c03eb9630cc06263",
+       "datavalue": {
+        "value": "2563952",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "fc0fc4cbd7315baf9edb062bedec671fb9a5af66",
+       "datavalue": {
+        "value": "987007300898305171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "a75657b724f4890182d189d47f793fc77029f022",
+       "datavalue": {
+        "value": "Moses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9000": [
+      {
+       "snaktype": "value",
+       "property": "P9000",
+       "hash": "90f7730129578d50bf1924af5b843cec6e6eca7d",
+       "datavalue": {
+        "value": "Moses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8069": [
+      {
+       "snaktype": "value",
+       "property": "P8069",
+       "hash": "91c5c539a1f37f453a05cfe2e38ad64ace000303",
+       "datavalue": {
+        "value": "11035",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "2a4f8e5705e13e7e025cfd79bf03c413c54bb8ba",
+       "datavalue": {
+        "value": "079427731",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10799": [
+      {
+       "snaktype": "value",
+       "property": "P10799",
+       "hash": "50fbac697a19a5da13f19de45164dcad33c1ca71",
+       "datavalue": {
+        "value": "09/04/09-04-01--1300-mozes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "ec74a4b659bdd49eb48d4ecaaa48e886a39cd137",
+       "datavalue": {
+        "value": "79547",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10864": [
+      {
+       "snaktype": "value",
+       "property": "P10864",
+       "hash": "9d19b9bedb568f121fc68de5ef521a4a4356fa67",
+       "datavalue": {
+        "value": "735",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "5b5272ffea4c55f3b00390223e0bdc17aa7b3a64",
+       "datavalue": {
+        "value": "3942731",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "fa92eca2daf5881550bd63352f34ce97e0f6668d",
+       "datavalue": {
+        "value": "17005935g",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "e29697403de0bdf6fd386406ba52e2d0da4aa4c7",
+       "datavalue": {
+        "value": "Moses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8168": [
+      {
+       "snaktype": "value",
+       "property": "P8168",
+       "hash": "ccfdc9ef3c0ca16790b9289d8937c25db712e461",
+       "datavalue": {
+        "value": "Q168017",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "d122af6bb9f71d43a9b3221f86e8adddf1572baf",
+       "datavalue": {
+        "value": "Moses-9Z63",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "6b5e97b2865b04d64505ca25ee11f4955b836859",
+       "datavalue": {
+        "value": "81015",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "b39836fe195a4d8298bba25f23857f15f7b340e1",
+       "datavalue": {
+        "value": "361771",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "8109862a9791861e4ec17e8161b2d061d55939b1",
+       "datavalue": {
+        "value": "term/003824d8-3877-4e33-8982-4b08f0235052",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1617": [
+      {
+       "snaktype": "value",
+       "property": "P1617",
+       "hash": "26c0d7822662bebbd6216e329b39689aa9b71af2",
+       "datavalue": {
+        "value": "52dfb51b-25a5-4ec3-b89e-d280701efe40",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3788": [
+      {
+       "snaktype": "value",
+       "property": "P3788",
+       "hash": "bfc172b0e7f11684919830e2c3f3ee8f2df049f2",
+       "datavalue": {
+        "value": "000023192",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1890": [
+      {
+       "snaktype": "value",
+       "property": "P1890",
+       "hash": "92b3777a10145de1bc5604a840d46e1a3f0a726d",
+       "datavalue": {
+        "value": "000159432",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9984": [
+      {
+       "snaktype": "value",
+       "property": "P9984",
+       "hash": "7e1513a9b8bf276b4e7a85151bc519c87278f178",
+       "datavalue": {
+        "value": "981058614932006706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "262d02f8f76b5f53732cc62e94e1d86233b97121",
+       "datavalue": {
+        "value": "00621178",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P947": [
+      {
+       "snaktype": "value",
+       "property": "P947",
+       "hash": "c9c547cf796615c40f52e9ead5c9b4db5512993f",
+       "datavalue": {
+        "value": "000011685",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3430": [
+      {
+       "snaktype": "value",
+       "property": "P3430",
+       "hash": "56fc42b4da66f9965d6a308b5971ed606b47dd70",
+       "datavalue": {
+        "value": "w6rf5t56",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6900": [
+      {
+       "snaktype": "value",
+       "property": "P6900",
+       "hash": "ddc903d36cd508537e32a12b499446b97b1e21ad",
+       "datavalue": {
+        "value": "モーセ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10780": [
+      {
+       "snaktype": "value",
+       "property": "P10780",
+       "hash": "ca6c81dd1949a2ac24e18d91c92e928ed874eb5c",
+       "datavalue": {
+        "value": "moise",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6058": [
+      {
+       "snaktype": "value",
+       "property": "P6058",
+       "hash": "6308d0701d6eb4b12b12c71fe3d2aba0c25819f5",
+       "datavalue": {
+        "value": "personnage/Moïse/133575",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "9a3d0b4aff4cefd621e4742388394aa2179d46ae",
+       "datavalue": {
+        "value": "Mozes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12288": [
+      {
+       "snaktype": "value",
+       "property": "P12288",
+       "hash": "badae2998ff0ffbd09e9bfb8d93f491cf011b4a6",
+       "datavalue": {
+        "value": "Mosè",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "a9e151803ba0d9df907e4858ffd63f4d859a9dc0",
+       "datavalue": {
+        "value": "moises",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12483": [
+      {
+       "snaktype": "value",
+       "property": "P12483",
+       "hash": "596b206604aa319ff180ede9e33de9cd1a835626",
+       "datavalue": {
+        "value": "156230",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12597": [
+      {
+       "snaktype": "value",
+       "property": "P12597",
+       "hash": "8c97174eee5184248a56b172d276accb397d9fe8",
+       "datavalue": {
+        "value": "7743",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12615": [
+      {
+       "snaktype": "value",
+       "property": "P12615",
+       "hash": "15851e7da9a025af5e7c07b8655ffea73b50dcea",
+       "datavalue": {
+        "value": "1118",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "90bfeddadfaa9c106c493b9b546237fc68c79bbd",
+       "datavalue": {
+        "value": "moisei-2178c6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6214": [
+      {
+       "snaktype": "value",
+       "property": "P6214",
+       "hash": "9cccad6a7fb8a5cfee1418189738ed047bf4921e",
+       "datavalue": {
+        "value": "jmb-pers-147661",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12749": [
+      {
+       "snaktype": "value",
+       "property": "P12749",
+       "hash": "c2b03a59270a50769e4eb3abf30a924b1b822e06",
+       "datavalue": {
+        "value": "Q132225",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "d10228917ae71e58e5f040b1042c3efff6d305e1",
+       "datavalue": {
+        "value": "fr:Moïse",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10757": [
+      {
+       "snaktype": "value",
+       "property": "P10757",
+       "hash": "9c172bbc9487a0d37a7a3d3b6ed3f2779f37eb11",
+       "datavalue": {
+        "value": "14297",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13049": [
+      {
+       "snaktype": "value",
+       "property": "P13049",
+       "hash": "1438e49f00ae05d44c3c6aa96265192e0e130d52",
+       "datavalue": {
+        "value": "118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10608": [
+      {
+       "snaktype": "value",
+       "property": "P10608",
+       "hash": "d8b361b936974cd691fbfe89ed04570b8b55d6de",
+       "datavalue": {
+        "value": "agent/gnd_118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13183": [
+      {
+       "snaktype": "value",
+       "property": "P13183",
+       "hash": "7694786a0155e048a4f73254f6fb9ca1d3e0d804",
+       "datavalue": {
+        "value": "118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9964": [
+      {
+       "snaktype": "value",
+       "property": "P9964",
+       "hash": "443c36047fee3f47012571acd8325f41af83cfb1",
+       "datavalue": {
+        "value": "118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10291": [
+      {
+       "snaktype": "value",
+       "property": "P10291",
+       "hash": "e909d413e3c8ab37547f1a9e19030f5cdfbb8cd6",
+       "datavalue": {
+        "value": "29883",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8980": [
+      {
+       "snaktype": "value",
+       "property": "P8980",
+       "hash": "27e3b325d1bcc3ce84967b26a2dc347bc25a26f5",
+       "datavalue": {
+        "value": "000204455",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11924": [
+      {
+       "snaktype": "value",
+       "property": "P11924",
+       "hash": "20195f291b05eed09bf25c13e33dc85b0d6dfbe3",
+       "datavalue": {
+        "value": "reference-to-moses",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "0e1a46fa578902c5f8815ac2589f33fb67770af2",
+       "datavalue": {
+        "value": "concept/c8c4dab7-85ab-4b04-9048-1e7675883baf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12869": [
+      {
+       "snaktype": "value",
+       "property": "P12869",
+       "hash": "1ac8a32f1848b37132b7489bd7b236c2f1a3127b",
+       "datavalue": {
+        "value": "urn:cts:greekLit:lagl0440",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "bd1e7070b52ff01a0eb4bd33b342744836a9da96",
+       "datavalue": {
+        "value": "mose",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8410": [
+      {
+       "snaktype": "value",
+       "property": "P8410",
+       "hash": "0ab21beab1deba4403771c3827f2f338e3c92d5a",
+       "datavalue": {
+        "value": "9780195393361-0175",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8034": [
+      {
+       "snaktype": "value",
+       "property": "P8034",
+       "hash": "6781c7b2196a7d42cf90dc09fd40c9810cae817f",
+       "datavalue": {
+        "value": "495/29229",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4619": [
+      {
+       "snaktype": "value",
+       "property": "P4619",
+       "hash": "fec228035c2c6cf2f7c70701a5a40bd1a2f25c40",
+       "datavalue": {
+        "value": "000201229",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1048": [
+      {
+       "snaktype": "value",
+       "property": "P1048",
+       "hash": "3617d9738caa00a8a2724b720814437055a7352b",
+       "datavalue": {
+        "value": "006888405",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14177": [
+      {
+       "snaktype": "value",
+       "property": "P14177",
+       "hash": "a3641c77801c02ab08537508e8146aafe131a888",
+       "datavalue": {
+        "value": "ola2002113706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14178": [
+      {
+       "snaktype": "value",
+       "property": "P14178",
+       "hash": "8e41768bef635fe53826f9070fa4d2bffac4b939",
+       "datavalue": {
+        "value": "ola2002113706",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3348": [
+      {
+       "snaktype": "value",
+       "property": "P3348",
+       "hash": "c90fec4757bedbd464b0714d0ca8f93829688ec1",
+       "datavalue": {
+        "value": "45722",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13019": [
+      {
+       "snaktype": "value",
+       "property": "P13019",
+       "hash": "81948a542095b2dbe10ef6ad428de52e89676557",
+       "datavalue": {
+        "value": "66702",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "a6cdd6561f1dbeca9e35500e4665b123f1e0f1c0",
+       "datavalue": {
+        "value": "0258151-Mojzis-cinny-13-stoleti-pr-Kr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "ab185287dc26fae479af25c2f6708c3b7aeb0c17",
+       "datavalue": {
+        "value": "moses-biblical-leader",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14536": [
+      {
+       "snaktype": "value",
+       "property": "P14536",
+       "hash": "3093da73345b0dfdbe34f99379bd197e0a2d1f5d",
+       "datavalue": {
+        "value": "339990",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1256": [
+      {
+       "snaktype": "value",
+       "property": "P1256",
+       "hash": "dca74c03160180f7f10ca3fcd04288a752772102",
+       "datavalue": {
+        "value": "11I62(MOSES)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14608": [
+      {
+       "snaktype": "value",
+       "property": "P14608",
+       "hash": "186911c76a5ebd6d4ff25045a1502a127f5fc7a3",
+       "datavalue": {
+        "value": "118641190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "d1055b9077a847314eb2c0213ab5ac06a1503b4c",
+       "datavalue": {
+        "value": "3rDxVF",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8590": [
+      {
+       "snaktype": "value",
+       "property": "P8590",
+       "hash": "066a87c8d14b5ee6d06a17f4bda3c9c4975ef2d9",
+       "datavalue": {
+        "value": "11049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "ae603aae1a8ac3cd32d91dc353164592da0721bc",
+       "datavalue": {
+        "value": "Q17080",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14750": [
+      {
+       "snaktype": "value",
+       "property": "P14750",
+       "hash": "e22cc700c1747d77244204d30bc78fd07bc7b6a2",
+       "datavalue": {
+        "value": "D5DE-E1BB-66DE-E7B3-EA33",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12451": [
+      {
+       "snaktype": "value",
+       "property": "P12451",
+       "hash": "9148aa0781f75c91844dd36e1e8329276d41ee6f",
+       "datavalue": {
+        "value": "151060845",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "6ccd24019b7f401a8313a8d988e7ffe4e54ebce7",
+       "datavalue": {
+        "value": "00055973n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3390": [
+      {
+       "snaktype": "value",
+       "property": "P3390",
+       "hash": "867def0a058d44c791c24eb3ae569a3e237fafbd",
+       "datavalue": {
+        "value": "NLB-ar111684",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14966": [
+      {
+       "snaktype": "value",
+       "property": "P14966",
+       "hash": "d6963e1aa63596069f64bd475f6383ef5c98afc9",
+       "datavalue": {
+        "value": "9155339",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7666": [
+      {
+       "snaktype": "value",
+       "property": "P7666",
+       "hash": "cdf3734320ead1d2bc8b49a7cb3e2ae626b0ac42",
+       "datavalue": {
+        "value": "moze",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14483": [
+      {
+       "snaktype": "value",
+       "property": "P14483",
+       "hash": "c39ca8e20a848e47f79cfc321ff666b0bc4ca25d",
+       "datavalue": {
+        "value": "m/moises",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P15033": [
+      {
+       "snaktype": "value",
+       "property": "P15033",
+       "hash": "05fb48af5fe5c58bbe02589c960bdd7537546bc0",
+       "datavalue": {
+        "value": "ed_arv_xcr_dhb",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "efe6afcd5d0d1b87a11c3d086aac4f932db70043",
+       "datavalue": {
+        "value": "203620",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14983": [
+      {
+       "snaktype": "value",
+       "property": "P14983",
+       "hash": "515d0d438c1b97f3bf2a934c8d667de40152e882",
+       "datavalue": {
+        "value": "5575316",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P244",
+     "P214",
+     "P227",
+     "P213",
+     "P906",
+     "P646",
+     "P1422",
+     "P409",
+     "P1438",
+     "P691",
+     "P1263",
+     "P2799",
+     "P3417",
+     "P950",
+     "P3241",
+     "P1296",
+     "P3569",
+     "P3219",
+     "P1741",
+     "P2163",
+     "P5587",
+     "P1871",
+     "P1417",
+     "P6573",
+     "P6482",
+     "P6126",
+     "P5739",
+     "P5905",
+     "P5986",
+     "P7157",
+     "P6404",
+     "P1309",
+     "P7902",
+     "P8408",
+     "P5063",
+     "P8750",
+     "P8636",
+     "P6706",
+     "P8833",
+     "P7293",
+     "P3847",
+     "P9037",
+     "P4212",
+     "P8814",
+     "P1711",
+     "P7908",
+     "P9522",
+     "P3553",
+     "P8826",
+     "P7314",
+     "P6385",
+     "P5002",
+     "P8189",
+     "P8313",
+     "P9000",
+     "P8069",
+     "P10553",
+     "P10799",
+     "P10565",
+     "P10864",
+     "P7305",
+     "P268",
+     "P4342",
+     "P8168",
+     "P7502",
+     "P1185",
+     "P9495",
+     "P1617",
+     "P3788",
+     "P1890",
+     "P9984",
+     "P349",
+     "P947",
+     "P3430",
+     "P6900",
+     "P10780",
+     "P6058",
+     "P12086",
+     "P12288",
+     "P12385",
+     "P12483",
+     "P12597",
+     "P12615",
+     "P11514",
+     "P6214",
+     "P12749",
+     "P12800",
+     "P10757",
+     "P13049",
+     "P10608",
+     "P13183",
+     "P9964",
+     "P10291",
+     "P8980",
+     "P11924",
+     "P13591",
+     "P12869",
+     "P3222",
+     "P8410",
+     "P8034",
+     "P4619",
+     "P1048",
+     "P14177",
+     "P14178",
+     "P3348",
+     "P13019",
+     "P9322",
+     "P13772",
+     "P14536",
+     "P1256",
+     "P14608",
+     "P14541",
+     "P8590",
+     "P11493",
+     "P14750",
+     "P12451",
+     "P2581",
+     "P3390",
+     "P14966",
+     "P7666",
+     "P14483",
+     "P15033",
+     "P13613",
+     "P14983"
+    ],
+    "id": "Q819$EDCD8B89-3208-460F-88B6-8C89C838A17F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Moses (Biblical)",
+   "badges": []
+  }
+ }
+}

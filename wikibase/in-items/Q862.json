@@ -1,0 +1,1260 @@
+{
+ "pageid": 29593,
+ "ns": 860,
+ "title": "Item:Q862",
+ "lastrevid": 293838,
+ "modified": "2026-12-22T17:35:06Z",
+ "type": "item",
+ "id": "Q862",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bacchus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Orthosceros' small son, father of the multitude, in the Gaiad (chapter 47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "03db0827dba145fe7023f14d19ebf5d7703db7e0",
+     "datavalue": {
+      "value": "361610e5-b73f-4c87-bffc-b24af5ca8b7d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q862$80BCED0E-C980-4FCA-9175-541A5C8C1877",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "904b4242f7834461a1d694e137563dbb3cdc0d26",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 856,
+       "id": "Q856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q862$9F2087EA-A612-4A28-BC31-191C35291EDD",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q862$74D18D58-21E2-44A2-B772-7E0990886FB9",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "a87aadf96249f0161df04782779f2893b55f521d",
+     "datavalue": {
+      "value": "Q41680",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2d02d4212e14007a6e58b81f8d4aac3760cbf1b1",
+       "datavalue": {
+        "value": "Bacchus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "60763387e3bfee76a2833a6a72c90534d79baf1e",
+       "datavalue": {
+        "value": "118679759",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "98dcff46211737882f0dd81168ba050c4f74aa1c",
+       "datavalue": {
+        "value": "/m/0h0kv",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1422": [
+      {
+       "snaktype": "value",
+       "property": "P1422",
+       "hash": "e33d7de5f8e4422a4f5584f4f5161da2f61cfcac",
+       "datavalue": {
+        "value": "2419",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1900": [
+      {
+       "snaktype": "value",
+       "property": "P1900",
+       "hash": "f181decac07ddf76ff40ccd1244e93995acb7342",
+       "datavalue": {
+        "value": "decor/lod/45",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "4ccfb49bab4774c09ee4d6f9dbf9ecb8209821a6",
+       "datavalue": {
+        "value": "no2014014847",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "fd9e419f0545d395c49b438c0e46bf4885cdc01b",
+       "datavalue": {
+        "value": "dionysos-mythologie",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "1c6e886386b8c15b43936edf0eaa67ab71347c5b",
+       "datavalue": {
+        "value": "dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "fd7631235f1f3beea5eb7759de259113748ac6cc",
+       "datavalue": {
+        "value": "Dionysius",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "ffe8ee55cbbe4ffd2887e103c141b96576ddcfea",
+       "datavalue": {
+        "value": "Dionysus-Greek-god",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3545": [
+      {
+       "snaktype": "value",
+       "property": "P3545",
+       "hash": "1c9a890f1f073a9613b681339f106f45124b879d",
+       "datavalue": {
+        "value": "Olympios/Dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3569": [
+      {
+       "snaktype": "value",
+       "property": "P3569",
+       "hash": "17ea10c9351d4facbc8804c0daab8f9fa66f9015",
+       "datavalue": {
+        "value": "mythologie/dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "d6d2a1ceb855f008050fbdc469c8d606d053934c",
+       "datavalue": {
+        "value": "894082",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "6aff9f6b0444a6eeb062bd811658b38fcff5553d",
+       "datavalue": {
+        "value": "topic/Dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "d93316fa2acf3b1885eba5d4cdfaf663645327b9",
+       "datavalue": {
+        "value": "cnp00584700",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "e6fbf31f2106f69327dc059c106532a89d2580e7",
+       "datavalue": {
+        "value": "pcrtTfl4OjWga7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "42a74dc5626bb314cba9a06fe5d94cbe075cedbb",
+       "datavalue": {
+        "value": "10152079049807110114",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2272": [
+      {
+       "snaktype": "value",
+       "property": "P2272",
+       "hash": "6604782050d47f9b496e06e5cbc60abf0b029c94",
+       "datavalue": {
+        "value": "Diónysvs",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5247": [
+      {
+       "snaktype": "value",
+       "property": "P5247",
+       "hash": "9b1d8dc67320eb1e617325c281d7810149e31cbb",
+       "datavalue": {
+        "value": "3005-7189",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5905": [
+      {
+       "snaktype": "value",
+       "property": "P5905",
+       "hash": "3fc21ba3b7307b5542dfe9594e3f2f8a4ac03410",
+       "datavalue": {
+        "value": "4005-14561",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "792e181546b7e4ceb0aec246a38547e7ecedc84f",
+       "datavalue": {
+        "value": "0006573",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "72ad6800934eec7c2a0e9371b5a049513b003757",
+       "datavalue": {
+        "value": "0022540",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6060": [
+      {
+       "snaktype": "value",
+       "property": "P6060",
+       "hash": "9b818c2daf9b1b702d036af228dda9925401a22d",
+       "datavalue": {
+        "value": "DION4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6412": [
+      {
+       "snaktype": "value",
+       "property": "P6412",
+       "hash": "2cdfe38530221177f62f5b02cc0a22a31b3545b4",
+       "datavalue": {
+        "value": "16675",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "4b409ebb1cc19161c65e3ba0e5ee6ac2f3392b3b",
+       "datavalue": {
+        "value": "Dionysus-TheGod",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P269": [
+      {
+       "snaktype": "value",
+       "property": "P269",
+       "hash": "c2eb567158a6774ac729dc10f546179a395559cf",
+       "datavalue": {
+        "value": "02739560X",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6821": [
+      {
+       "snaktype": "value",
+       "property": "P6821",
+       "hash": "5fd23cf389d420744ddbda6e569c29cb25463d1b",
+       "datavalue": {
+        "value": "alvin-person:33540",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "ddb087fdb3171cbac0073ba7076496ab152a327e",
+       "datavalue": {
+        "value": "jo2016908745",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7293": [
+      {
+       "snaktype": "value",
+       "property": "P7293",
+       "hash": "ce5995bc53a46475542229b626304144d75b21ea",
+       "datavalue": {
+        "value": "9810533883505606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3984": [
+      {
+       "snaktype": "value",
+       "property": "P3984",
+       "hash": "c3be16a4710639861dad4f18e23addb161756815",
+       "datavalue": {
+        "value": "dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9097": [
+      {
+       "snaktype": "value",
+       "property": "P9097",
+       "hash": "1f7f36c04f0c8e1679854009fa781008ecf24797",
+       "datavalue": {
+        "value": "12387223",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "2cde5a50d7a40d16e8748e0009ae289153ce45c8",
+       "datavalue": {
+        "value": "09582027-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9164": [
+      {
+       "snaktype": "value",
+       "property": "P9164",
+       "hash": "1d33229e2988631eb9f81cd284e773d9619320c2",
+       "datavalue": {
+        "value": "102747",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8349": [
+      {
+       "snaktype": "value",
+       "property": "P8349",
+       "hash": "917f618bdbf5fe38d1b0a3081e6529ae5a37f2c4",
+       "datavalue": {
+        "value": "17873",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "1f1fa5752470e7034cab2a82f9fb9be32cea252f",
+       "datavalue": {
+        "value": "198641",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9736": [
+      {
+       "snaktype": "value",
+       "property": "P9736",
+       "hash": "c8174f929cc7327e591c24f81eed94e7ac87c80c",
+       "datavalue": {
+        "value": "8188175",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "f5c6c1db2c4347b761fe04dad6a643067f75e47c",
+       "datavalue": {
+        "value": "kultura_i_obrazovanie/religiya/DIONIS.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9466": [
+      {
+       "snaktype": "value",
+       "property": "P9466",
+       "hash": "1785ae94ee052c00be6a6a88b456caabe1bfcdce",
+       "datavalue": {
+        "value": "Dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "a4e55f2a6108fb4bf4aa4306969efd189afc3316",
+       "datavalue": {
+        "value": "hades:Dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "a737537146f22e31ea68ec3fdaf16eea614e1126",
+       "datavalue": {
+        "value": "greekmythology:Dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "a2444e2f335c60befdf072c6406e060e70a1e189",
+       "datavalue": {
+        "value": "Dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10141": [
+      {
+       "snaktype": "value",
+       "property": "P10141",
+       "hash": "d3521d86a0b8d8a7e799e76be88fac4433b1f25a",
+       "datavalue": {
+        "value": "33005",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8069": [
+      {
+       "snaktype": "value",
+       "property": "P8069",
+       "hash": "1661d5fe7bfc17a56aaa5baf66e22596a60b097f",
+       "datavalue": {
+        "value": "5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9000": [
+      {
+       "snaktype": "value",
+       "property": "P9000",
+       "hash": "9defc6d55236afeaad15a663a879051b84050d7a",
+       "datavalue": {
+        "value": "Dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "27794e8599435f04d65fa7b78357533770303935",
+       "datavalue": {
+        "value": "079462871",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "fc4bd15eeda7abbe09189f0a226926465d956def",
+       "datavalue": {
+        "value": "204885",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "ad1bf3d5a395663b92f4aba7451c4a368784af24",
+       "datavalue": {
+        "value": "3892868",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10757": [
+      {
+       "snaktype": "value",
+       "property": "P10757",
+       "hash": "dca0ecaeff33c674b5950d31b946da1d78d04a42",
+       "datavalue": {
+        "value": "198016",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10757",
+       "hash": "fed4c80e6484efb9b8da2d209b9776f21616b5f0",
+       "datavalue": {
+        "value": "5187",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10883": [
+      {
+       "snaktype": "value",
+       "property": "P10883",
+       "hash": "2bc70f2826374e583fa4b104eef851a2c5110abe",
+       "datavalue": {
+        "value": "dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "5a63690ab79162a9624729c22090f9f2f6f00a5a",
+       "datavalue": {
+        "value": "987007574637805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "afebc0d8e70cfac9f3671f50d0ded55694156e37",
+       "datavalue": {
+        "value": "Dionysos",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "6723f317231241d064c5375eedd0eaaed17648dc",
+       "datavalue": {
+        "value": "26841",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11514": [
+      {
+       "snaktype": "value",
+       "property": "P11514",
+       "hash": "c50022f2d1216a72d5e50cdfcddb281fc89f336e",
+       "datavalue": {
+        "value": "dionis-ea417d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11946": [
+      {
+       "snaktype": "value",
+       "property": "P11946",
+       "hash": "e2863c43f3145458564df022f7bae93ed8b84b83",
+       "datavalue": {
+        "value": "w149",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "d0dfc4f5cd2244f4c25a4d346d9dd269a49f1f6d",
+       "datavalue": {
+        "value": "Dionysos_(mythologie)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "bab9e8ebe4a9d7d1734d6308892a160f0e4df8ae",
+       "datavalue": {
+        "value": "bacus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12597": [
+      {
+       "snaktype": "value",
+       "property": "P12597",
+       "hash": "59b23ba560385081cf9eafdad31925b6bde5f8a0",
+       "datavalue": {
+        "value": "7197",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6706": [
+      {
+       "snaktype": "value",
+       "property": "P6706",
+       "hash": "04ac97e4b13fe2ccecf6abac6ea4f4d872b06e00",
+       "datavalue": {
+        "value": "Diòniso",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3365": [
+      {
+       "snaktype": "value",
+       "property": "P3365",
+       "hash": "2183689db393593e7fd1950c56bd0d45b6bf13da",
+       "datavalue": {
+        "value": "dioniso",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9809": [
+      {
+       "snaktype": "value",
+       "property": "P9809",
+       "hash": "e0875abec7bd4c17c01cfc156da4f2a2afba5cf7",
+       "datavalue": {
+        "value": "dioniso",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4223": [
+      {
+       "snaktype": "value",
+       "property": "P4223",
+       "hash": "e0fd99f2ef43dafac24ebdee7553f3b5d901934c",
+       "datavalue": {
+        "value": "dioniso",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12467": [
+      {
+       "snaktype": "value",
+       "property": "P12467",
+       "hash": "e97fcc456721e64a2162bf65f2b94c6c4b872ebd",
+       "datavalue": {
+        "value": "111",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2950": [
+      {
+       "snaktype": "value",
+       "property": "P2950",
+       "hash": "2f90e5b0b54ad717d6fe738749253b34ccd8571d",
+       "datavalue": {
+        "value": "dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13049": [
+      {
+       "snaktype": "value",
+       "property": "P13049",
+       "hash": "072f62c184db34933d1f62733ace0ff5fcd8b260",
+       "datavalue": {
+        "value": "118679759",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13094": [
+      {
+       "snaktype": "value",
+       "property": "P13094",
+       "hash": "2a0ec0ea9fb7e8a150de9c654d11424b50842a13",
+       "datavalue": {
+        "value": "ugz5XOC=Qq=3u4gIdwdD1QB",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10608": [
+      {
+       "snaktype": "value",
+       "property": "P10608",
+       "hash": "16a54873cf9fcb0f3bac798fa07ac4ff6f239d22",
+       "datavalue": {
+        "value": "agent/gnd_118679759",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9964": [
+      {
+       "snaktype": "value",
+       "property": "P9964",
+       "hash": "44e6bd91c8b506151fed87f1df164cc062ec3931",
+       "datavalue": {
+        "value": "118679759",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "e9969f558d8bbc9ab92d1e447d1d4711f08520fd",
+       "datavalue": {
+        "value": "i86892",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "4127a794c9395b11c1b52ef28146fdb1764367cd",
+       "datavalue": {
+        "value": "person/f318c4c8-916c-4773-9084-555cf9c87532",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9069": [
+      {
+       "snaktype": "value",
+       "property": "P9069",
+       "hash": "1bdce11f48752e8ec2e01b7954a1eb8e241a30fa",
+       "datavalue": {
+        "value": "D/dionysus-(bacchus)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8636": [
+      {
+       "snaktype": "value",
+       "property": "P8636",
+       "hash": "6e109e574efc66d6f263735632f2998411084656",
+       "datavalue": {
+        "value": "D/dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6870": [
+      {
+       "snaktype": "value",
+       "property": "P6870",
+       "hash": "963d6fcb2560be204dee74d3bf981113c222f6f6",
+       "datavalue": {
+        "value": "173430",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1617": [
+      {
+       "snaktype": "value",
+       "property": "P1617",
+       "hash": "4569c122b0afed5081149db79a025ce41964edfb",
+       "datavalue": {
+        "value": "40b8db75-96e8-4246-9af3-ea1011602d98",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14536": [
+      {
+       "snaktype": "value",
+       "property": "P14536",
+       "hash": "ee765e88616772390a736d2d9f038cf0742e5d91",
+       "datavalue": {
+        "value": "344092",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9106": [
+      {
+       "snaktype": "value",
+       "property": "P9106",
+       "hash": "14946d84fb526eff73e487c3ff0500f2ea638d01",
+       "datavalue": {
+        "value": "2226",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "16a4744753315a02ec8ea10ab00e64a349bd3b6d",
+       "datavalue": {
+        "value": "t6HJu",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "b240c037a635ee4dc612f6e474149bc5b6aec548",
+       "datavalue": {
+        "value": "Q297427",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14470": [
+      {
+       "snaktype": "value",
+       "property": "P14470",
+       "hash": "20f00366acdf1b084f0dc4c81acad4fb88f7f4b6",
+       "datavalue": {
+        "value": "Characters/Dionysus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14750": [
+      {
+       "snaktype": "value",
+       "property": "P14750",
+       "hash": "2706fe97e563618d73ff5bd04d000b4353574f7c",
+       "datavalue": {
+        "value": "6719-3810-449D-A819-027A",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10291": [
+      {
+       "snaktype": "value",
+       "property": "P10291",
+       "hash": "5482dab18dbedcc3095dfb953d17dcc29c3b3116",
+       "datavalue": {
+        "value": "31241",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8168": [
+      {
+       "snaktype": "value",
+       "property": "P8168",
+       "hash": "e6bb4771f8244913a73ab9a6af46069ba7b1e108",
+       "datavalue": {
+        "value": "Q2229292",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P15129": [
+      {
+       "snaktype": "value",
+       "property": "P15129",
+       "hash": "d848a1b9ba0e162c62e2ca5246e87db765c844f6",
+       "datavalue": {
+        "value": "CUL/デュオニュソス",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P227",
+     "P646",
+     "P1422",
+     "P1900",
+     "P244",
+     "P3219",
+     "P3222",
+     "P3417",
+     "P3545",
+     "P3569",
+     "P2163",
+     "P1417",
+     "P1871",
+     "P4212",
+     "P214",
+     "P2272",
+     "P5247",
+     "P5905",
+     "P1296",
+     "P6060",
+     "P6412",
+     "P8408",
+     "P269",
+     "P6821",
+     "P691",
+     "P7293",
+     "P3984",
+     "P9097",
+     "P8814",
+     "P9164",
+     "P8349",
+     "P9545",
+     "P9736",
+     "P6385",
+     "P9466",
+     "P6262",
+     "P8313",
+     "P10141",
+     "P8069",
+     "P9000",
+     "P10553",
+     "P10565",
+     "P7305",
+     "P10757",
+     "P10883",
+     "P8189",
+     "P4342",
+     "P1185",
+     "P11514",
+     "P11946",
+     "P12086",
+     "P12385",
+     "P12597",
+     "P6706",
+     "P3365",
+     "P9809",
+     "P4223",
+     "P12467",
+     "P2950",
+     "P13049",
+     "P13094",
+     "P10608",
+     "P9964",
+     "P5063",
+     "P13591",
+     "P9069",
+     "P8636",
+     "P6870",
+     "P1617",
+     "P14536",
+     "P9106",
+     "P14541",
+     "P11493",
+     "P14470",
+     "P14750",
+     "P10291",
+     "P8168",
+     "P15129"
+    ],
+    "id": "Q862$1CC875BA-E764-4B1E-B126-3D0F1D551CDF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "acc74314df947a43855b33a73f0bf76930cc8bbb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7049,
+       "id": "Q7049"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q862$3917200F-1C54-42FC-9CD0-EAFE7660EBE3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bacchus",
+   "badges": []
+  }
+ }
+}

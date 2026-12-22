@@ -1,0 +1,100 @@
+{
+ "pageid": 36368,
+ "ns": 860,
+ "title": "Item:Q4579",
+ "lastrevid": 288495,
+ "modified": "2026-12-15T19:10:27Z",
+ "type": "item",
+ "id": "Q4579",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 79: The Last Paleozoic Sea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4579$52DDC44F-5F38-4473-B490-AFE1B30E4FCD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "992215eadfcfb1fdf894e20549c001e3e1391d86",
+     "datavalue": {
+      "value": "79",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4579$F163F20F-1A12-4A0D-8EBA-BDEC5FA794D9",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "edb58f6412fa398d3b61b0edc654cdfc829f07dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4578,
+       "id": "Q4578"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4579$5F0EC002-1FFD-461A-BF75-AA113D1AD32D",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a396dd96ba51a05d2867b1d65cc501366100403d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4580,
+       "id": "Q4580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4579$26AAE5B4-8D38-47A0-94E3-3CDA5E617320",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38894,
+ "ns": 860,
+ "title": "Item:Q7032",
+ "lastrevid": 292710,
+ "modified": "2026-12-22T15:42:11Z",
+ "type": "item",
+ "id": "Q7032",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sandos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7032$74612D38-FA40-42FE-8110-3E47EE973EC2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bbd6698d2c3de35a90073c55dc174b506e3ea5a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 832,
+       "id": "Q832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7032$F7CD70A4-C7C0-498E-A996-211413ECCF0F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "245154ce548ddb9cf92a3f2647d75eeda42a6682",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 832,
+       "id": "Q832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7032$B29D3710-7693-40A8-A4B5-D62D26897A35",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "eb14165fb8f29a5721be9686097364c65ef5cde1",
+     "datavalue": {
+      "value": "Q1071960",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "69a67ee73ed8ab9c9182c19bb0328c69c73e1dee",
+       "datavalue": {
+        "value": "Clypeasteroida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7032$EF02124E-BE02-49C0-A61D-4BAD3EA2E68B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

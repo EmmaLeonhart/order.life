@@ -1,0 +1,284 @@
+{
+ "pageid": 29798,
+ "ns": 860,
+ "title": "Item:Q1067",
+ "lastrevid": 294191,
+ "modified": "2026-12-22T18:10:53Z",
+ "type": "item",
+ "id": "Q1067",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meganeura"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the giant griffinfly of the coal-swamp air, in the Gaiad (chapter 63)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b1083bdf1d34acfe711db65b0fb1ce2f1c1be6fb",
+     "datavalue": {
+      "value": "92b94cbd-46f3-4bb9-87ae-dc27ff0ef142",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1067$2806EFEF-E15C-48A9-824B-CC614527A812",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1067$01427C79-CAE1-4DA2-A91B-0AEF065F9E43",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a6fca42de50bc82504d566600bef02c11b7812a2",
+     "datavalue": {
+      "value": "Q283596",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d4f77a27f1adeb98ad0774447cf17017eef44d6f",
+       "datavalue": {
+        "value": "Meganeura",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0ab821c520da7dadd1c037cb774896c8d0d1dc26",
+       "datavalue": {
+        "value": "/m/035mjj",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "01d0e744a568f9c0e8ba5c954c6f1c182e18d42c",
+       "datavalue": {
+        "value": "10511703",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e7974aa5707a6b35d4f9d8de4d5485dba9dead85",
+       "datavalue": {
+        "value": "175803",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "b3817fc39855354e3673bd0f101c28d774903ca2",
+       "datavalue": {
+        "value": "4682601",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "72ffaf81ceb3a4fe40013e698bd15de2f677586d",
+       "datavalue": {
+        "value": "1305729",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "07b5042e45d528a4cc5a6be22f2c69d2c3a50348",
+       "datavalue": {
+        "value": "2776730230",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "45ac35de915968589d13e06211e3a7e2b57018b9",
+       "datavalue": {
+        "value": "prehistoric-wiki:Meganeura",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "41389f6c45b36cb27dc9898672753b051d0220db",
+       "datavalue": {
+        "value": "4664859",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P830",
+     "P842",
+     "P846",
+     "P5055",
+     "P6366",
+     "P6262",
+     "P9157"
+    ],
+    "id": "Q1067$A25957B1-2E42-4505-B768-F3A6656D43ED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "36cd37bc21b361224507c5767784a77a7ab9f2a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7133,
+       "id": "Q7133"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1067$CDB95214-A61D-4767-AA53-3B4979BCC5B3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "71a112f26c8ee4003228a403b9f6a1a71458f45e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7133,
+       "id": "Q7133"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1067$B909FC98-4CB4-4B06-A7C7-B05114CE80A1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Meganeura",
+   "badges": []
+  }
+ }
+}

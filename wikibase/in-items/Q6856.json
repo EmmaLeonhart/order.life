@@ -1,0 +1,201 @@
+{
+ "pageid": 38718,
+ "ns": 860,
+ "title": "Item:Q6856",
+ "lastrevid": 292534,
+ "modified": "2026-12-22T15:24:34Z",
+ "type": "item",
+ "id": "Q6856",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anomala"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$303BF925-BD77-4E24-BE8A-D317C96C3565",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c6bbe7f835b34272b296770d4fadbd19e5c34581",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 465,
+       "id": "Q465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$22E2CA26-0221-4589-AA8B-B8C8BB6F3036",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "168ef74c816a55728c921e765a2b0b83055cf88f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 465,
+       "id": "Q465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$0DDF9423-51C2-4AB9-8C99-AA96BDEC08A6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "151e7a611866b95d9dadad02f96d4f09a67d0688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$6A875712-7DEF-4ADA-B62D-DBD6F2532F98",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "602287c9762eccb227f63181bd98ad503c8f8f6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6854,
+       "id": "Q6854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$5D1AA91F-4604-42C6-8B99-0187E823B628",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "0ecce96d2928477a50ba732e5a0b0160fa271582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2953,
+       "id": "Q2953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$9BCC15BC-E211-4A58-A7B5-DF5DAF4693E6",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "e3028214931d109c965a00abbe864b0d84ec787c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 459,
+       "id": "Q459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6856$E35522C2-B053-498A-A211-36C419D6036A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b4bc7923c967d3069ec10991e5f4ca7da3f76c20",
+     "datavalue": {
+      "value": "Q3291852",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "43b52648237eab0d5bab2fac8df4a6cc46e61a5f",
+       "datavalue": {
+        "value": "Radiodonta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6856$E8550EFE-A8EB-49E9-B2E6-0655B85C9337",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

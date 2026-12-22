@@ -1,0 +1,138 @@
+{
+ "pageid": 38981,
+ "ns": 860,
+ "title": "Item:Q7119",
+ "lastrevid": 292797,
+ "modified": "2026-12-22T15:50:58Z",
+ "type": "item",
+ "id": "Q7119",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glacida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7119$D5B783C8-A7D5-4836-B5AA-A3A2EAE5F3F7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c4d74ab0e8406c47bc22e2d6253dc1e60f52b098",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1049,
+       "id": "Q1049"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7119$06253093-B8EA-41F6-859E-09EC7E77DB2F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dac25428c45201c53a468d334af62566db9fffe1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1049,
+       "id": "Q1049"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7119$3FFBF728-3A61-4298-848B-564AD9177C58",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "451042564040686f1ce49a6d74640ba33f5de3ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1048,
+       "id": "Q1048"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7119$AAB81048-CC08-4AF3-AE79-FFD11303B38D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bc24465f390c971cc59004bcf74f1dd665907a45",
+     "datavalue": {
+      "value": "Q3074738",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2a8eaccffaeff2e1d5b3cb3992aeb7aa1ecabba7",
+       "datavalue": {
+        "value": "Glacidorbis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7119$27A836C5-6FBA-4E90-962C-8F1237E73021",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

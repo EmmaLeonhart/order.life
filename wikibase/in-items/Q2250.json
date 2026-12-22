@@ -1,0 +1,646 @@
+{
+ "pageid": 30981,
+ "ns": 860,
+ "title": "Item:Q2250",
+ "lastrevid": 282184,
+ "modified": "2026-12-15T14:01:16Z",
+ "type": "item",
+ "id": "Q2250",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "de": {
+   "language": "de",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "es": {
+   "language": "es",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Donnchadh Bàn Mac an t-Saoir"
+  },
+  "gd": {
+   "language": "gd",
+   "value": "Donnchadh Bàn Mac an t-Saoir"
+  },
+  "it": {
+   "language": "it",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ダンカン・バン・マッキンタイア"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Дункан Бан Макинтайр"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Duncan Ban MacIntyre"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "A. Duncan Ban MacIntyre"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the hunter-poet of Ben Dorain, in the Gaiad (chapter 287)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c88ddc0700cc106496c275e5beb6e32d8f18b11b",
+     "datavalue": {
+      "value": "3035b6b4-7481-4b1e-b237-042b50ced473",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$89C6661A-CAE8-4DE8-B70D-9BF8CED360D4",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2250$1245FABC-3DED-460E-8F35-1094E8C3E680",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "880d47eaf84bdce6c056d8ec7d80a42fe1a99213",
+     "datavalue": {
+      "value": "Q979580",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bde6f7fada4c89e8d78d48ae6d04659b4476f4f8",
+       "datavalue": {
+        "value": "Duncan Ban MacIntyre",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2250$8B1B8BAE-37CE-4285-89EC-EEDE08D73798",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "590288ff8e96754dd6c46436a4af86ff8e600aa7",
+     "datavalue": {
+      "value": "61581624",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$A09168F5-49F1-4364-BF56-0DBFD75227AF",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "b803e28ebfba07b633959f71c91401d91f03bdb5",
+     "datavalue": {
+      "value": "0000000079763625",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$41B6E2E4-5182-4BFC-A8FB-CA910E800899",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3b2a4cd078c6c91ecd8b0203a8c5601ee1d8e745",
+     "datavalue": {
+      "value": {
+       "time": "+1812-05-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2250$6F9C6C8B-27F1-4E72-A353-3BBD788D0E48",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8f88398905f7d2dea25b5b43b0d474a242301aa8",
+     "datavalue": {
+      "value": {
+       "time": "+1724-03-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2250$1B709BD6-10EB-4604-968D-7782E441E15B",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "d3632e2538e23407a9cab68adf5d1f081f652b2d",
+     "datavalue": {
+      "value": "238122301",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$5309A669-0FF2-4F0F-A1B4-E558E035B397",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "27b705a9e8689507daac80c8fadd6a67533a64d6",
+     "datavalue": {
+      "value": "OL2027593A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$FEF0E12F-F4E1-4978-A84D-D7013D5D557E",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "984358f75b3518210d520bc97b18d4c67d357bde",
+     "datavalue": {
+      "value": "nr93022214",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$F306B55F-207E-44E9-969E-BFBBFE2267D1",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "011d309755e6d437d4f5fb7598774f3c3afcc1fb",
+     "datavalue": {
+      "value": "323820",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$317033DE-0985-4871-81E1-7A607EEDD011",
+    "rank": "normal"
+   }
+  ],
+  "P3430": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3430",
+     "hash": "cbacac019f0588111a9294283abd412ae6d39327",
+     "datavalue": {
+      "value": "w6b59krz",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$E39DEE84-FF97-48E6-AE86-12045598BA5F",
+    "rank": "normal"
+   }
+  ],
+  "P1415": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1415",
+     "hash": "3fe02cccf6963903a31d27f75f8564d4b685f516",
+     "datavalue": {
+      "value": "17543",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$C5B8F88A-66FA-4E12-B3BE-14FCB2F0FDB4",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "c357898d012ed585782bfb7a76e6d943e5f86c59",
+     "datavalue": {
+      "value": "biography/Duncan-Ban-Macintyre",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$06FE0268-1E27-4426-B497-C01F61883C01",
+    "rank": "normal"
+   }
+  ],
+  "P5470": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5470",
+     "hash": "c02d898ec7b1d2771dc555418d556abce9198855",
+     "datavalue": {
+      "value": "duncan-ban-macintyre",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$07032F84-B0BA-4FE6-BDF7-5563CF6E85A6",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "152a626bbefad4cb2446e312a1bee46cc8143fbb",
+     "datavalue": {
+      "value": "147577764",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$F48A89C2-6D72-4101-BB04-5D4EC0FFF11F",
+    "rank": "normal"
+   }
+  ],
+  "P268": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P268",
+     "hash": "e906a19c49b1dc72c47da22561beb6742dd869d9",
+     "datavalue": {
+      "value": "121358208",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$F29031C6-F5A2-4538-8B87-F203AB3125BF",
+    "rank": "normal"
+   }
+  ],
+  "P839": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P839",
+     "hash": "7c82f5454ff79a0c48ab19cbc0ecd36c1dbff21b",
+     "datavalue": {
+      "value": "Category:Macintyre,_Duncan",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$E0109388-3F64-449B-B023-CF869CF91BCF",
+    "rank": "normal"
+   }
+  ],
+  "P5361": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5361",
+     "hash": "3d67bb476a62df6eec2e796f475d148962cd8479",
+     "datavalue": {
+      "value": "MacIntyreDuncanBan1724-1812",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$45AD4A8C-2F01-4AE1-B432-6B06E6B15C4B",
+    "rank": "normal"
+   }
+  ],
+  "P1207": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1207",
+     "hash": "356d41c7a0a5b41c7189284c7e96b8d1058e201a",
+     "datavalue": {
+      "value": "n2017154719",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$2F602A8B-F7C0-4319-87E6-FDFC215434C6",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "9c83fe993839304bc851015829a11bb268c4a1d1",
+     "datavalue": {
+      "value": "/m/0chk_r",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$67646B28-593E-4FCA-9538-F09D7338CA81",
+    "rank": "normal"
+   }
+  ],
+  "P8902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8902",
+     "hash": "7eb82cdc599f558c75fda8dba1f68dc9160eeefe",
+     "datavalue": {
+      "value": "people/92467",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$4F806CB9-4B5F-4379-AB57-CE8A4A66C077",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "8c1adf0a7dd562ce9cf86c50c708f3473a2c6c89",
+     "datavalue": {
+      "value": "6000000118826367964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$94FBAE49-C2EE-4DA2-92E4-29D1BEA4BFA7",
+    "rank": "normal"
+   }
+  ],
+  "P8168": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8168",
+     "hash": "01a8311cedb05776412ef3f133370d591145d634",
+     "datavalue": {
+      "value": "Q387581",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$C275AF8B-3BCC-4007-BD3F-BCB8256B0F76",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "47a8f495072c3e303099c331ca973453aefdd4be",
+     "datavalue": {
+      "value": "McIntyre-365",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$9D6B5DFF-2618-47C4-A5DC-EAD708394EF5",
+    "rank": "normal"
+   }
+  ],
+  "P434": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P434",
+     "hash": "322452f2396a1abc209f24146aea362c2750ea76",
+     "datavalue": {
+      "value": "8d94dc62-1204-43a6-8847-b548ab29fb56",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$111C36AF-AEFB-4DDB-B05D-74E4AC4E1B7E",
+    "rank": "normal"
+   }
+  ],
+  "P12582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12582",
+     "hash": "d428761444ac2bb69729fcb2b3c76b6dc23d6b82",
+     "datavalue": {
+      "value": "20110803100122952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$65C3EE22-45D6-49DB-8616-ED7A279FD0D2",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "14a659956e4096d5b8830519e9e4a2d29af62c34",
+     "datavalue": {
+      "value": "E39PBJvCWJBTxBFD4xvT94vCQq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$522A39AD-27F9-47CF-A177-0FB6C69277F6",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "4c3dfcc1e73a6c0babd828dc5bc1155a2a2070fd",
+     "datavalue": {
+      "value": "person/2fab88a4-8c05-4e15-9b7b-9ea2f8405f15",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2250$2C0BE75E-CF9F-4F8E-8982-A7EBC6F9AEBB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Duncan Ban MacIntyre",
+   "badges": []
+  }
+ }
+}

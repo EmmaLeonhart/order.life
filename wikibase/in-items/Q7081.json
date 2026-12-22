@@ -1,0 +1,159 @@
+{
+ "pageid": 38943,
+ "ns": 860,
+ "title": "Item:Q7081",
+ "lastrevid": 292759,
+ "modified": "2026-12-22T15:47:05Z",
+ "type": "item",
+ "id": "Q7081",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lycopodiona"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7081$CCE9A953-44A6-46A4-ADF3-F29ABE27A7B4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e07cd13d1a38dd37df0a101ea7809b7b3327d25f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 938,
+       "id": "Q938"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7081$C134E1C9-B5BF-40C0-AA41-D7DE31EFDCF3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f4d146a710b73b5f9c6567271ce6601413740143",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 938,
+       "id": "Q938"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7081$F8B51508-C90D-4ACD-AD1B-25F0B379B429",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "182ef8a03af170e0e878a19378bd03b51bd7a43d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 936,
+       "id": "Q936"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7081$474B3580-5844-4518-8DF9-92B3152C94F9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d903ca6d08c60cb2eb9034e0f49f14d7d6fa7d62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7079,
+       "id": "Q7079"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7081$9D712BF3-B357-4B08-BB74-4E450F7D825A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7f3ee202093997e1aa2e75055a4b76c7be04bc76",
+     "datavalue": {
+      "value": "Q624488",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9de4091c29add1e5bf712b7a1f30e5aca720c2aa",
+       "datavalue": {
+        "value": "Lycopodium",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7081$38C87B7D-2E44-4DFB-AC28-A43268FB8A45",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

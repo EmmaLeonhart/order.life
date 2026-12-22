@@ -1,0 +1,187 @@
+{
+ "pageid": 33731,
+ "ns": 860,
+ "title": "Item:Q2783",
+ "lastrevid": 270599,
+ "modified": "2026-12-14T03:38:04Z",
+ "type": "item",
+ "id": "Q2783",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Generation Alpha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "generation born 2013–2024"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Gen Alpha"
+   }
+  ]
+ },
+ "claims": {
+  "P580": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P580",
+     "hash": "67d1a4ab974b916ae9f5cfb4836255945c904f34",
+     "datavalue": {
+      "value": {
+       "time": "+2013-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2783$1CC9B21A-5B87-4973-A1B6-DD05D5A27438",
+    "rank": "normal"
+   }
+  ],
+  "P582": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P582",
+     "hash": "d6ed9e84bd354c9ff69fb81a733762e5e408857e",
+     "datavalue": {
+      "value": {
+       "time": "+2024-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2783$FEA5C62F-6D63-480E-B1D0-31BD7EE815C3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b1507c32fad9cbbf56cdb866f24fcec4bf8067a5",
+     "datavalue": {
+      "value": "Q24960388",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2783$3227BDA9-57FF-4DF6-AC92-1226FB7BF46E",
+    "rank": "normal"
+   }
+  ],
+  "P82": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P82",
+     "hash": "05c6eed3c8f71a974cb5e62e6a512e01d1967f26",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2781,
+       "id": "Q2781"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2783$91DDF1EC-C09B-4DDD-8FF1-D992F3A05A94",
+    "rank": "normal"
+   }
+  ],
+  "P79": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P79",
+     "hash": "2bd267865f2a0309419cad93060161a25a1f48e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2785,
+       "id": "Q2785"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2783$42D28935-DDEC-41A5-AA01-A9B525B37030",
+    "rank": "normal"
+   }
+  ],
+  "P83": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P83",
+     "hash": "c98459d2881016e6caa3c971a92e09b536a31a4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2782,
+       "id": "Q2782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2783$DF62AAAD-65F3-4880-B0CB-9D15167AEDAE",
+    "rank": "normal"
+   }
+  ],
+  "P80": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P80",
+     "hash": "eaf156593916783d52dcd9b2d16772abda8f664b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2784,
+       "id": "Q2784"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2783$BB520EC2-87F8-48F9-8C14-9BDF4234A012",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Generation Alpha",
+   "badges": []
+  }
+ }
+}

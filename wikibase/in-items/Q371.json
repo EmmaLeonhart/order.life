@@ -1,0 +1,242 @@
+{
+ "pageid": 14472,
+ "ns": 860,
+ "title": "Item:Q371",
+ "lastrevid": 291003,
+ "modified": "2026-12-22T06:08:19Z",
+ "type": "item",
+ "id": "Q371",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Siphus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Dinomischus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8e8ec7df10fc10812aac7b3c3acb46d206b73245",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 363,
+       "id": "Q363"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q371$D19629FC-0E56-42DE-8868-D5C1B0132B67",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e080a05d092ecd211b12144f3706bb7cfbc5dfe3",
+     "datavalue": {
+      "value": "d02e40f8-6d96-48e2-8277-f8b5b831dae3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q371$B3AC7986-32E6-499B-A85F-03A151FDBBE1",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "0b38a7544dbedc87836015ff49bf6d22b16c165a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 363,
+       "id": "Q363"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q371$49D60354-863F-42DD-BD88-C089B83CC582",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q371$047F0215-A9EC-431F-97E4-95A62592154B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2008ce4a99cc4aa9ba15cdeeb0b06e3c6a6693fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6757,
+       "id": "Q6757"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q371$C1197240-083D-4881-A88F-41F5413E1FCB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3802b7ecc41df1dd8e76cfcc99e1725ffc055b9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6757,
+       "id": "Q6757"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q371$A87A68F9-BC43-41A6-9616-041EBC480F4F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7520445029957e7af7ed58fcbdd3fcd0f5c1dc48",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6753,
+       "id": "Q6753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q371$4F8F39A7-AB22-48BE-B75D-744A9D52E14E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "bd946c576372971bd2cb91a85be557d450bdd2bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2929,
+       "id": "Q2929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q371$30FC04AF-84F3-41F6-9DC8-F94234C329A2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Siphus",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "pageid": 14396,
+ "ns": 860,
+ "title": "Item:Q295",
+ "lastrevid": 292119,
+ "modified": "2026-12-22T09:19:00Z",
+ "type": "item",
+ "id": "Q295",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carcinoma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Bytos and Vala, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e6e2f4bc71a6d94b4538e7b83b132cecbf3c71aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 287,
+       "id": "Q287"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$D1A190E4-6027-4327-B9CF-DE5F7D6DD171",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "74cf235887525e87ce883cb9f51a87d4d7efa5f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 288,
+       "id": "Q288"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$CFD50FC2-FF46-4CCD-8305-6091899AB49D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a6fa2f17f976f9e508aa723079619b84b450b1ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 292,
+       "id": "Q292"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$847132F0-E9D0-46CE-ABDD-42200A3636ED",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9c1c92d7e9cbb70e4ceed340e1064b0fd6110b41",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 293,
+       "id": "Q293"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$8E332EAD-E9A6-4538-B29C-7AC0019498EE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b9e9ca4fe8c95e5d8c7f9be82d6bd0977d27602",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 294,
+       "id": "Q294"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$06E80689-5E72-4EF5-B63D-0FD505FCFA71",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0740c18612e03beac66cd0776e75b04fad2c4b5a",
+     "datavalue": {
+      "value": "Q12078",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "20b2efd594af1f0cc84558cf7404b13a6019d0a0",
+       "datavalue": {
+        "value": "cancer",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q295$AF180403-C37B-411F-A80D-A2297C8E29CE",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5b717e5756cb19c551b1ce8d0a97d50b73b92d7b",
+     "datavalue": {
+      "value": "ac665a1a-5c55-4925-b7b4-406f10493a46",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q295$84B7B947-0755-48CC-8B4C-4804B2B85A47",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "078e867f95f88fc10c214ec36901fc45485806c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 287,
+       "id": "Q287"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$AEFFCF6F-FBD0-4F74-8878-937EF5E03961",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q295$8851AA1C-7AAC-4A06-BD08-FE514971D585",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7ade10c309c94b5321680d15e51939ebaf164040",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 294,
+       "id": "Q294"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$56380A18-AFA8-481E-AB77-71D8C0D32764",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3717671cd2a285c4662e43beabf16599745fb221",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2903,
+       "id": "Q2903"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q295$96900D8B-B76E-4F84-B82D-6F97CB6F3386",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Carcinoma",
+   "badges": []
+  }
+ }
+}

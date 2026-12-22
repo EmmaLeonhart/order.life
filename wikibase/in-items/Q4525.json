@@ -1,0 +1,100 @@
+{
+ "pageid": 36314,
+ "ns": 860,
+ "title": "Item:Q4525",
+ "lastrevid": 288441,
+ "modified": "2026-12-15T19:06:19Z",
+ "type": "item",
+ "id": "Q4525",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 25: Cancer and the Birth of Animals"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4525$0750E8C7-AF15-4A7D-90A6-B20F881044AF",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "daace348f57611d02238053c33432416124ce9a9",
+     "datavalue": {
+      "value": "25",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4525$483877A5-53A9-4B10-AD83-F8D01A2A4689",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "ffe44b290b3c68f0e6a11e3a413910d1e1f03d6c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4524,
+       "id": "Q4524"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4525$FD7D077C-D68C-42FB-AAD7-2ACE0241D401",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f775b198e0c6bb4bcf700cf6315c7aab327e0664",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4526,
+       "id": "Q4526"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4525$B5930A44-F3C6-45BA-890A-ACD93CD13384",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,187 @@
+{
+ "pageid": 14225,
+ "ns": 860,
+ "title": "Item:Q124",
+ "lastrevid": 292019,
+ "modified": "2026-12-22T09:08:19Z",
+ "type": "item",
+ "id": "Q124",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yogurie"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Firmicutie, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2a0f59f806a992b7ae612fa4a3340738b352c5c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 111,
+       "id": "Q111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q124$82392A96-8009-4A5E-A334-57053E4171D1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "55dd5f8ccb9da697b5ea71d298fb562704795bcd",
+     "datavalue": {
+      "value": "Q1061596",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "55154909136593d1e135ae6af3c7b29847266a13",
+       "datavalue": {
+        "value": "Lactobacillus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q124$651E67C1-0448-495A-AC3E-FE0BA0F1BC8D",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7ba701fc1c8453179d6d79b0a83d9e5a83d0e56d",
+     "datavalue": {
+      "value": "a8535022-1e5b-40cb-b89d-708539b77762",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q124$AE34713C-6302-4AB4-9945-3B3C35AB6AF9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e9a4f1b9cc149b60f89d897eaa3986433a2462b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2857,
+       "id": "Q2857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q124$EB10A2A0-3BDC-4410-9438-2F213FD17D3D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "244d59e793eba1fa93fd8461d8d0ce3ee24e88e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 111,
+       "id": "Q111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q124$CDC69B0A-CEC5-4239-A1B5-057C933B52D8",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q124$26569C14-3989-46BE-8F97-D5CB9DC32840",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Yogurie",
+   "badges": []
+  }
+ }
+}

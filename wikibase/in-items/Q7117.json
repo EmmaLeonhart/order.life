@@ -1,0 +1,117 @@
+{
+ "pageid": 38979,
+ "ns": 860,
+ "title": "Item:Q7117",
+ "lastrevid": 292795,
+ "modified": "2026-12-22T15:50:46Z",
+ "type": "item",
+ "id": "Q7117",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Siphonara"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7117$DF7C33D1-3F77-4B90-BC8F-C060F61F4BE5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c1e46e80bcd1ae98e3103759fe7affba0c5c9150",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1045,
+       "id": "Q1045"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7117$39A78F38-FB58-4AB1-9719-3C31002B9813",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "419dcb8f2cf1a2e92cdcdb7a1f6a27d77edb1db2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1045,
+       "id": "Q1045"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7117$8A937561-C38A-4C28-93BB-76535DA03514",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c61e0d82159e7cf836283779c075ea36b0f982aa",
+     "datavalue": {
+      "value": "Q3692647",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ecb32bf47f39801bf9635062608999376b3061c6",
+       "datavalue": {
+        "value": "Siphonaria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7117$10009E99-24ED-46F5-9ABE-520AF42CAC70",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

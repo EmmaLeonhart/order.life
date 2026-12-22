@@ -1,0 +1,100 @@
+{
+ "pageid": 36543,
+ "ns": 860,
+ "title": "Item:Q4754",
+ "lastrevid": 288670,
+ "modified": "2026-12-15T19:23:18Z",
+ "type": "item",
+ "id": "Q4754",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 254: The Sea Joins the World"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4754$50E2EF8D-6278-4DC6-B3D4-F9046F09B088",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "26bd5c0addf257d4be2a6631cc52b7043b75445d",
+     "datavalue": {
+      "value": "254",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4754$531009E3-FBD6-4FD2-8B92-AD0F2B8956AA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "124ba1ff04e866cd4c571c177ab48293b30abcea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4753,
+       "id": "Q4753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4754$01251D37-73AC-473D-8C71-35F256E251D7",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "9d594a85306be7a43195c9609ee5408661bd1135",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4755,
+       "id": "Q4755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4754$A933A8D6-1E78-43E8-89DA-C12C499F50B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,310 @@
+{
+ "pageid": 29385,
+ "ns": 860,
+ "title": "Item:Q654",
+ "lastrevid": 291227,
+ "modified": "2026-12-22T06:52:54Z",
+ "type": "item",
+ "id": "Q654",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Embla"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Embla Harðardóttir"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Embla Harðardóttir"
+  },
+  "en-ca": {
+   "language": "en-ca",
+   "value": "Embla Harðardóttir"
+  },
+  "en-gb": {
+   "language": "en-gb",
+   "value": "Embla Harðardóttir"
+  },
+  "es": {
+   "language": "es",
+   "value": "Embla Harðardóttir"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Embla Harðardóttir"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Embla Harðardóttir"
+  },
+  "it": {
+   "language": "it",
+   "value": "Embla Harðardóttir"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Embla Harðardóttir"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Embla Harðardóttir"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Embla Harðardóttir"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 23)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6d1f92ec54f1c5f8457e235c5c1cd8e73c69d4c4",
+     "datavalue": {
+      "value": "4edfae9f-0ae7-4111-95e7-c4fd89f5cfd1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q654$5ADDFB03-16BD-4FA9-953C-C2F3A06700D1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c9059bdcc2e8f5b2f088a5d2dc5ebc7142832570",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 657,
+       "id": "Q657"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q654$62D6BEFA-97B5-47A7-8247-5BACAE6E659A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "943b1ba5c758183d3ee501b701db17b844628188",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 656,
+       "id": "Q656"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q654$20ABAD6B-F695-4F7D-AB6E-3BB9A04E17C8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q654$1D5BD936-E042-4B33-9B05-FBC993095592",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2f4ca1bae940fa7bf5dce1ed5d1bffc45bbcfeaa",
+     "datavalue": {
+      "value": "Q105716885",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "34533c68156916e3850c9a24560949a430433add",
+       "datavalue": {
+        "value": "Embla",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q654$5D525FBD-2993-4637-B14C-5CD115B1557A",
+    "rank": "normal"
+   }
+  ],
+  "P4381": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4381",
+     "hash": "729fd6c7bf1c12155ad3f8e721f1b4509279a8f1",
+     "datavalue": {
+      "value": "51145",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q654$11D75071-3D6E-4E39-A032-E7FADC939D3F",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "d5af240592c858a631f730537e0af69a8985342c",
+     "datavalue": {
+      "value": "/g/11r1sk1q5y",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q654$FE54D3A1-7C16-4073-8830-B691E043FE7E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Embla",
+   "badges": []
+  }
+ }
+}

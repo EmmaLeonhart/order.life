@@ -1,0 +1,166 @@
+{
+ "pageid": 31219,
+ "ns": 860,
+ "title": "Item:Q2488",
+ "lastrevid": 282413,
+ "modified": "2026-12-15T14:18:58Z",
+ "type": "item",
+ "id": "Q2488",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bill Duvall"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Bill Duvall"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "at the far end, in the Gaiad (chapter 326)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "89e6bc4f0b969ee0b7ea1f3ee55b00fed014712a",
+     "datavalue": {
+      "value": "75336850-cf57-4abd-be29-e3adad2a7053",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2488$66E279AF-F7D2-4323-B352-76A0DAD1FE63",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2488$257C4E45-211B-4869-B822-5E4AEEF40F81",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "363fee2d2ddf957c5021b1d1424160b0d8ff292e",
+     "datavalue": {
+      "value": "Q107656324",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f459d730648782b64fcee78e4f898df69ae6a6a1",
+       "datavalue": {
+        "value": "Bill Duvall",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2488$213C14A8-F0C1-4C6D-AB10-4961C532B51B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7cbe338da7fbe15405101140852de6432eacc9e5",
+     "datavalue": {
+      "value": {
+       "time": "+1941-10-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2488$DAE4F766-DF63-459A-9FF4-B412BC1273ED",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bill Duvall",
+   "badges": []
+  }
+ }
+}

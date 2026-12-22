@@ -1,0 +1,527 @@
+{
+ "pageid": 29802,
+ "ns": 860,
+ "title": "Item:Q1071",
+ "lastrevid": 291872,
+ "modified": "2026-12-22T08:52:41Z",
+ "type": "item",
+ "id": "Q1071",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Synaps"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Amnios' son, father of the synapsids, in the Gaiad (chapter 64)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "22a6afeacfc45c5139231f18fec19a45200058d2",
+     "datavalue": {
+      "value": "06da02ea-9cf6-4752-8c5c-31efb0d99b1c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1071$D4994624-3934-48F4-B2E6-B008740ADF34",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "de7a3a015b8f4bb76eeed49312fd268a0058d89f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1073,
+       "id": "Q1073"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$5BBFD4EE-7A41-43B9-B75D-42E8F5BD86A6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "64fde250bc0c4f71b723f970b404f42e59bbac2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6814,
+       "id": "Q6814"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$53CA5720-E435-46B4-9B64-D5498ABFAFD2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ef7856480fd00c05e8e9ab822526fe71d24631c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1068,
+       "id": "Q1068"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$6A465702-F391-490B-AEC9-88C48F49F138",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1071$8DE4CD52-0254-42C8-B38A-999AFDAF3870",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "be1d1c3373c4c2a2e6be3271638b6759ab5e1538",
+     "datavalue": {
+      "value": "Q189069",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bda501e399ebc9fb73d613c12de41d156395ab30",
+       "datavalue": {
+        "value": "Synapsida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "8fcf270eb847acc46f4592d66733315aedf772cb",
+       "datavalue": {
+        "value": "3014447",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P349": [
+      {
+       "snaktype": "value",
+       "property": "P349",
+       "hash": "f6c06cc7482036a8ff910e7a724f1cc14d85667e",
+       "datavalue": {
+        "value": "00710334",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "cce162d029e4534f74ab2a8109938f7aeaeda2ef",
+       "datavalue": {
+        "value": "/m/01cpv1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "5d72b29849d5cb381356e397391ac69186d9b43e",
+       "datavalue": {
+        "value": "300310231",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "789e16b6422f9ee57b186d86dea0529bbe8f539f",
+       "datavalue": {
+        "value": "99791",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "385138f6dc32f76765801355ac45f33385b64b8a",
+       "datavalue": {
+        "value": "Synapsids",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "72f917e031d59f17e51ddcbfcc20ddc22325fe43",
+       "datavalue": {
+        "value": "Synapsid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "845d240230f80e79f68ef673669793a4dfb68203",
+       "datavalue": {
+        "value": "Synapsida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "f7f7c47bc051e1586beb8e251e18b80d8ba1b62f",
+       "datavalue": {
+        "value": "1990696",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "a07dd8107ac3f050888a310dfc404cde457d4289",
+       "datavalue": {
+        "value": "0142699",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "2a2af9c6d362bf94d3228d233f3602f47d5b93c7",
+       "datavalue": {
+        "value": "2777420226",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "97a5681833f1f2fef66d7857fb63e7eaef4dc15d",
+       "datavalue": {
+        "value": "pattedyrlignende_krybdyr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "9e7f52509eba5cc9231c92b6a52e60a72db26663",
+       "datavalue": {
+        "value": "01722044-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "847cc1eec9c6994569314829f2bf8fb83de86253",
+       "datavalue": {
+        "value": "sinapsids",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "fc7dc1128d240118e9201aa554462a28b5990454",
+       "datavalue": {
+        "value": "단궁류",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P349",
+     "P646",
+     "P1014",
+     "P842",
+     "P3417",
+     "P4024",
+     "P2924",
+     "P1296",
+     "P6366",
+     "P8313",
+     "P8814",
+     "P12385",
+     "P8885"
+    ],
+    "id": "Q1071$2D521314-77E0-4A82-AA6E-7D5B31657AAB",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "214e1ff0e5a909b8b138015359f0ed598f9ab52b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6812,
+       "id": "Q6812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$DFC0158A-3936-4A03-97B6-168623AAA185",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "26c1ac8da871e51c797a6ed898ed94058c58b485",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6813,
+       "id": "Q6813"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$CAA4B758-7E73-496A-90E9-62F3B53AE941",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8214d8c5143e0b453632684047eb054a3253d4a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6813,
+       "id": "Q6813"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$77E07B2E-2190-45ED-A2EA-C11E016079B2",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6bae2b934599cfbbfe2f4b070d008babc6b9745a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3025,
+       "id": "Q3025"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1071$9D7CADE1-8467-40F0-80A2-BCD569334E43",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Synaps",
+   "badges": []
+  }
+ }
+}

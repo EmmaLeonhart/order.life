@@ -1,0 +1,100 @@
+{
+ "pageid": 36552,
+ "ns": 860,
+ "title": "Item:Q4763",
+ "lastrevid": 288679,
+ "modified": "2026-12-15T19:24:00Z",
+ "type": "item",
+ "id": "Q4763",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 263: The House of Worship"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4763$411E116D-CAD0-40D6-B8E0-D78C4423CECC",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c30e33e284afedcc346b77c32beb41cf51468457",
+     "datavalue": {
+      "value": "263",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4763$A75038E8-8CD8-458E-8724-862E9FDA716E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b976fb8e9d4d851d5977c986e07c99a827aeca6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4762,
+       "id": "Q4762"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4763$F534EF31-CA0E-4C31-B668-127D5A06789E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0a724234b527fc94b8422054fbcef773b00efc16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4764,
+       "id": "Q4764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4763$6F325C6E-8E5B-4ACA-90E3-F26C843ACE4C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

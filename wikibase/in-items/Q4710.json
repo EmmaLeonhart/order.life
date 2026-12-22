@@ -1,0 +1,100 @@
+{
+ "pageid": 36499,
+ "ns": 860,
+ "title": "Item:Q4710",
+ "lastrevid": 288626,
+ "modified": "2026-12-15T19:20:03Z",
+ "type": "item",
+ "id": "Q4710",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 210: The Kenmu Restoration"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4710$A633902E-DD8B-43DE-BD2B-5C3C72111D63",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "804b0cc167e2839bb07312712a63e7188f3cd316",
+     "datavalue": {
+      "value": "210",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4710$5A4027BF-7431-4AA7-87B5-B4413CC27AB9",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "b2dace8f24bf2e57e5fadb3bbf2349e147e81871",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4709,
+       "id": "Q4709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4710$FB105455-CC9B-4D36-8B71-1F7FBFE65DBA",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "55af7db30b317679fb5fd573b59166a8c943c21d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4711,
+       "id": "Q4711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4710$2310B31B-83C7-46C7-B1FD-2D3AA67E8191",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

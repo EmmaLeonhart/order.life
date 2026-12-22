@@ -1,0 +1,100 @@
+{
+ "pageid": 36299,
+ "ns": 860,
+ "title": "Item:Q4510",
+ "lastrevid": 288426,
+ "modified": "2026-12-15T19:05:14Z",
+ "type": "item",
+ "id": "Q4510",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 10: The Golden Age of Serenitide"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4510$91619314-B9CA-4A3A-8452-7B3BBACA0855",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "51210afb13f62d7537a51c61ba9b9586db143c24",
+     "datavalue": {
+      "value": "10",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4510$2B39807C-3833-4A6B-B323-69DB9CBBFCE8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "617ef0c81c256f20c37f6c77b47ea70a1a528e39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4509,
+       "id": "Q4509"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4510$1305247B-E6D1-4229-966B-ED703A3AB796",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "d7c69d5810661a7538675d0e20b8396707fc351f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4511,
+       "id": "Q4511"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4510$10B223C7-99A0-45AC-A286-8D01E0298FBA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

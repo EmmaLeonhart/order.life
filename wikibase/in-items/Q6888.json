@@ -1,0 +1,201 @@
+{
+ "pageid": 38750,
+ "ns": 860,
+ "title": "Item:Q6888",
+ "lastrevid": 292566,
+ "modified": "2026-12-22T15:27:51Z",
+ "type": "item",
+ "id": "Q6888",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glomera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$945DDD93-ACFF-4F16-B435-54A458C8B525",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0aecca5d170c48fe47c74ef9f191e2d59900086c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 551,
+       "id": "Q551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$42F8EDFF-6833-4D64-BA5A-B7A072B627A8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "150b9b696cd2e287f738fd47dc82023e3ad33455",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 551,
+       "id": "Q551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$95C8A38F-0583-45B9-A848-7AE14AFF8C91",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bf4fdcbcec511a28ab8c7416f9d262b081c065d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 531,
+       "id": "Q531"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$2A5F93DC-FB02-4C3A-B8D1-653E7DB0D7D5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "fce61d97263fbe697bc095e92f16396943fd0ab3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 530,
+       "id": "Q530"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$21F66FFD-39D3-412C-91F8-74E08F2BC205",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "802636c551a11cddd7c5b12abfb630a364661153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2967,
+       "id": "Q2967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$2B798BFB-F9CA-4C6A-9EC5-1EEAACF83623",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "1c60cca20f74510fb6bc6481fd60b26f736d2667",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 531,
+       "id": "Q531"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6888$B1EA49EC-9ACD-4972-8E86-E6A206D1D998",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0ac49c20d93b6faf9870d88d7d9c04bdf28f6976",
+     "datavalue": {
+      "value": "Q13389544",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "88cb173682059b7bd9aaba23e6b737a5bf4091f3",
+       "datavalue": {
+        "value": "Glomeromycetes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6888$16B5EE59-D181-4143-BA8D-106A47B93867",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

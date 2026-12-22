@@ -1,0 +1,117 @@
+{
+ "pageid": 38932,
+ "ns": 860,
+ "title": "Item:Q7070",
+ "lastrevid": 292748,
+ "modified": "2026-12-22T15:45:59Z",
+ "type": "item",
+ "id": "Q7070",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Glomerina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7070$DC19EE61-FE1A-4950-AF29-185B33FDBDAD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "43a89d46e86f7ac0b7a313f46f39873fc2a4e278",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 898,
+       "id": "Q898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7070$E6CA14C6-D106-4E2D-8DFB-D6D4C5611F53",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "74569940a1f2a3ae13c0ab971c24ed4878829564",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 898,
+       "id": "Q898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7070$4CB1DAC7-2342-4ECC-B006-D6B747E67E7D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c76434d676311aff24aeb5143db132d9d2e3ab35",
+     "datavalue": {
+      "value": "Q753723",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7d4b9309a2cfe3902858f378683454df5256f99d",
+       "datavalue": {
+        "value": "Glomeromycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7070$ABDC5A30-B5A9-46B6-8AAF-BEBDEAB7DD97",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,273 @@
+{
+ "pageid": 29728,
+ "ns": 860,
+ "title": "Item:Q997",
+ "lastrevid": 291494,
+ "modified": "2026-12-22T07:44:05Z",
+ "type": "item",
+ "id": "Q997",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Remus"
+  },
+  "de": {
+   "language": "de",
+   "value": "Remus"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Rémus"
+  },
+  "it": {
+   "language": "it",
+   "value": "Remo"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Рем"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Remus"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Remus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Rhea's son, blinded by Romulus, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "77494d90f66ab90a807eb73b49d82917e3ed43d0",
+     "datavalue": {
+      "value": "96d69531-e6eb-4d1a-9b0a-3793e296e493",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q997$DA385BE6-5F91-4998-87F7-8A3D401008C8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "574caf3f8546f4c43b4963936401450ccbbe1c94",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 995,
+       "id": "Q995"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q997$835680A6-28DB-4549-B8CB-1AC1C24BD401",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8ba97d1f12b570d67a9012895834fa8253186df9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 994,
+       "id": "Q994"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q997$53E2EB56-62AC-464F-AF88-99E6A8AEEB77",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q997$122C239D-E046-4C07-A1DF-79DA2D625DC6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d230d76d3b095fccdb8e9dc9bcff6636409136d8",
+     "datavalue": {
+      "value": "Q3932444",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c7107be46aea53fa28499db1347b959a4cac1f74",
+       "datavalue": {
+        "value": "Remus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q997$0917825E-42E1-4632-B54C-F1C962665BB5",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "1c0caec1ecafef82db61a5316a41167f11346459",
+     "datavalue": {
+      "value": "638E-3C2F-F490-FAF3-1A27",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q997$D6FFBEC0-0ADD-471D-97A2-8119E4025188",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Remus",
+   "badges": []
+  }
+ }
+}

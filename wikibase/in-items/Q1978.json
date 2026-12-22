@@ -1,0 +1,214 @@
+{
+ "pageid": 30709,
+ "ns": 860,
+ "title": "Item:Q1978",
+ "lastrevid": 291772,
+ "modified": "2026-12-22T08:37:07Z",
+ "type": "item",
+ "id": "Q1978",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Edward"
+  },
+  "bn": {
+   "language": "bn",
+   "value": "এডওয়ার্ড"
+  },
+  "ml": {
+   "language": "ml",
+   "value": "എഡ്വേർഡ്"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Edward"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Edward of York, who seized the crown, in the Gaiad (chapter 223)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7248876b74e10969837672ea4e8a0afcf1557dec",
+     "datavalue": {
+      "value": "71cceba7-90f9-46e9-ad37-4f076d25dd72",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1978$1DB5BB91-87FF-4A33-8966-A0628D137348",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7b0d570e7c2f113ed133f94d72c927279938099f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1979,
+       "id": "Q1979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1978$7C40B652-2275-4B8D-92E1-A746B5ACF612",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1978$7C130094-C571-48F9-A003-4D868F865113",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "937b9754120569cf8e61b378401e5b3b35fb0d93",
+     "datavalue": {
+      "value": "Q75382318",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8b2cd252f9b863b9a52fa6133c2d724e1083cf0d",
+       "datavalue": {
+        "value": "Edward",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1978$BDC55402-E025-4205-9E5D-372C849696A7",
+    "rank": "normal"
+   }
+  ],
+  "P4638": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4638",
+     "hash": "feae1023f4e1f5ff3d8525c0177b37ae8b6afba2",
+     "datavalue": {
+      "value": "p10240.htm#i102399",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1978$353A02E2-4F6A-4BA6-813B-D2DE6B3E5EF4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Edward",
+   "badges": []
+  }
+ }
+}

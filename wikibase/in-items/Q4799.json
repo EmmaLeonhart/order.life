@@ -1,0 +1,100 @@
+{
+ "pageid": 36588,
+ "ns": 860,
+ "title": "Item:Q4799",
+ "lastrevid": 288715,
+ "modified": "2026-12-15T19:26:41Z",
+ "type": "item",
+ "id": "Q4799",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 299: The Gate and the Glory"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4799$4C0FDBA1-09AB-4EB6-A1E1-BBBA0AA621C4",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "cf8a64cacb1744769a5fd0564fcc0d470c566a2b",
+     "datavalue": {
+      "value": "299",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4799$52ACC747-655B-48C7-B383-8F7340373AD1",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e31687b59826aa7467eaab57ddac906c41a92528",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4798,
+       "id": "Q4798"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4799$7869A037-6865-40C6-AE73-E40D9719FB3E",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "6b32df0766e55fc51255aeb68afc0e50c0651b26",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4800,
+       "id": "Q4800"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4799$618BA4BB-5A0A-49E6-953A-94B3BD4A52F6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

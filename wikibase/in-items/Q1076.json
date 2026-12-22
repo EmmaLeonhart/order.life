@@ -1,0 +1,426 @@
+{
+ "pageid": 29807,
+ "ns": 860,
+ "title": "Item:Q1076",
+ "lastrevid": 291877,
+ "modified": "2026-12-22T08:53:12Z",
+ "type": "item",
+ "id": "Q1076",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cynos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Theraps' son, the dog-toothed, warm-blooded, in the Gaiad (chapter 64)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "648d6ca34b0696ba078bc7958a4bafe9303abed5",
+     "datavalue": {
+      "value": "52406c3d-d94b-4e82-9130-9da0cc84e006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1076$70430D82-088C-472D-8AC4-64708505C708",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63bdfded0482dc3afad964293bde6e8818a20f30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1075,
+       "id": "Q1075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$54914D8E-36DB-4B26-8FE5-1E3A9659BFB2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1076$1A9548BD-F312-4BB1-83A3-7A2B2C15EA84",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2b750ab3ef3c2938fad7df3b58e0ca6b58a1ef60",
+     "datavalue": {
+      "value": "Q131801",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "36107badbca7b7db34ff578611d7b7131fab5021",
+       "datavalue": {
+        "value": "Cynodontia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "13d7a1918cde238989050c340f3b6175bf76d19a",
+       "datavalue": {
+        "value": "95363",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2bbc76e55c1c0b3955a32692b70f1a2a7f1120a9",
+       "datavalue": {
+        "value": "/m/01kslw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "5baec3cd2a36aeff1d3635b13a2b919995324a1d",
+       "datavalue": {
+        "value": "4528578",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "e4adbddf032c0947b53fef1e2e86703bc6450288",
+       "datavalue": {
+        "value": "animal/cynodont",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "547b52c6eb1fe15d5291899ce2d1b1d6d8ea0617",
+       "datavalue": {
+        "value": "cynodontes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "35eb1b1f14dda8ffa355ddb119e429c2e5c72bed",
+       "datavalue": {
+        "value": "2779845117",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "77c4a9628ba16367748c17fb94c825e68cddb7dc",
+       "datavalue": {
+        "value": "01723408-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "44d667bd0957f56fb221c40226aabad486aa2c56",
+       "datavalue": {
+        "value": "1193185",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "024d55a7e0cd7bf4d84baced735622b594c3981d",
+       "datavalue": {
+        "value": "1132171237",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P646",
+     "P830",
+     "P1417",
+     "P3219",
+     "P6366",
+     "P8814",
+     "P3151",
+     "P227"
+    ],
+    "id": "Q1076$66CCA152-7D26-4888-B24C-AF622D3596CE",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "47c9ca7fe4caa215d8f14e40d89ace62720d1699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6815,
+       "id": "Q6815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$B3FB5021-70BE-424C-8A59-ABB4DFD172CE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fbc13baabca2450ea718f5569ee6d81c38bc0752",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6816,
+       "id": "Q6816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$49ABB061-09E0-41DE-819B-BB8C352509E8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ff6f0a50d5dd55f26fbbff1175fb48b1d7f7b8c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6816,
+       "id": "Q6816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$7E6BBAC7-9FCD-459A-9EA8-CEF94F853097",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "bf42a13e377033f018dfe5a88da0c8c11729d994",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3031,
+       "id": "Q3031"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$D6A82BFA-2D1D-45B9-9D3D-262C879A0188",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bb687c8ce74302a6aa9d4f8abd6185d6dbf55329",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6817,
+       "id": "Q6817"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$CDA757F4-8544-4EB3-A803-5E87F6885F5B",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "69cb9351baa04c5935ba92ea424c9357894a1c34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6818,
+       "id": "Q6818"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1076$B51B5337-BB73-4A0F-A13F-F457297D1F68",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cynos",
+   "badges": []
+  }
+ }
+}

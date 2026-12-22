@@ -1,0 +1,291 @@
+{
+ "pageid": 14202,
+ "ns": 860,
+ "title": "Item:Q101",
+ "lastrevid": 291834,
+ "modified": "2026-12-22T08:48:34Z",
+ "type": "item",
+ "id": "Q101",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Asgarda, in the Gaiad (chapter 16)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b01a377643ed70a8cf519ee6a94dda97e8fe6d53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$59FC3E00-57E5-41A8-829A-549923120AB4",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "deef869825966dc539aea07085bffcf60432bd7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 100,
+       "id": "Q100"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$E50173B9-19B6-489D-A6CA-CFE8DA1AA917",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ffaf16e962f9ba5b9ce0d263fa5e97dc1b3578a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 102,
+       "id": "Q102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$A94DC890-526D-42E0-A07A-656D5F67C3B4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d7eefa7c2152c82119d2cbf5bbc8379525449842",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 103,
+       "id": "Q103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$E7B90433-817F-4D32-B954-2399F9D57CEB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "243b727bff0b154dd0cfc8eb49a3835a6e24d3bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 104,
+       "id": "Q104"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$0310FF28-6013-438F-9BB4-12905A988AAC",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2fbb28587d7ef1f781cf30e435674db5a2f5b392",
+     "datavalue": {
+      "value": "Q56706714",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8fe668219c376f92ff5f48df0ebc35b1e02bd513",
+       "datavalue": {
+        "value": "Odinarchaeota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q101$78E8B97A-6D83-43CF-9BE6-62E8E1E57FC4",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f945fda04ae14e7914b39012f5e48e4424ff40b3",
+     "datavalue": {
+      "value": "ffd65c5f-6b8e-4563-a744-3ac99ed80693",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q101$E4842B5D-C612-4631-8EAB-AF60CCC59A2F",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "627cf90e3c70375c8c281411eb9651aee7cfdd7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2855,
+       "id": "Q2855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$59DEA4E0-C0AE-4622-9A92-23DAB25DFD71",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "5e0fee8c812085e2dbaf7fea57ac75865bc6892d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 93,
+       "id": "Q93"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q101$3248E163-521B-4075-8F6A-22C765BE9FD3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q101$2E9C901D-5662-4CFF-951E-FB84882FA22B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Odina",
+   "badges": []
+  }
+ }
+}

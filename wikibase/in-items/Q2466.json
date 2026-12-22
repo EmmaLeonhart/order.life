@@ -1,0 +1,104 @@
+{
+ "pageid": 31197,
+ "ns": 860,
+ "title": "Item:Q2466",
+ "lastrevid": 272563,
+ "modified": "2026-12-14T07:36:42Z",
+ "type": "item",
+ "id": "Q2466",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dimitri Malashenkov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who told how Laika died, in the Gaiad (chapter 322)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "09e9616896d55c48d931398ad7e2e1aa37cb4841",
+     "datavalue": {
+      "value": "85964681-ca10-40b3-b915-0da5d318ed03",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2466$134A530F-2788-44C2-A765-28CFC4C0D7F0",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2466$C74D1C2E-6512-403B-B248-6C0A46FDBDBD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dimitri Malashenkov",
+   "badges": []
+  }
+ }
+}

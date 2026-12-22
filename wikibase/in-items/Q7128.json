@@ -1,0 +1,117 @@
+{
+ "pageid": 38990,
+ "ns": 860,
+ "title": "Item:Q7128",
+ "lastrevid": 292806,
+ "modified": "2026-12-22T15:51:53Z",
+ "type": "item",
+ "id": "Q7128",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Branchia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7128$FCD6B29D-5787-4395-9E2B-5DDD7937105E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "36abd989ad7c2f0273b0e7f0cf0d6255acb53a09",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1062,
+       "id": "Q1062"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7128$0EAFF84A-C855-478D-B6AC-B782F1B3FD02",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8c445be85336fb5407b6d01fa64805da9b3ceee8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1062,
+       "id": "Q1062"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7128$9C0A3A08-1015-4D01-96D0-1F385FD65693",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fc02deb2ced80bc675d28814aba7a3ffff5f9e62",
+     "datavalue": {
+      "value": "Q2331017",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a0757a3d7bf41d5c7d5831274e8a6d5ac910d49b",
+       "datavalue": {
+        "value": "Branchiosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7128$AD4E153D-7DAE-4ABA-8A95-DE5E77B1BC84",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

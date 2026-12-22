@@ -1,0 +1,100 @@
+{
+ "pageid": 36366,
+ "ns": 860,
+ "title": "Item:Q4577",
+ "lastrevid": 288493,
+ "modified": "2026-12-15T19:10:18Z",
+ "type": "item",
+ "id": "Q4577",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 77: The Cynodont's Secret"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4577$D6C57E62-BDEB-417E-AFA7-87032AEB0B88",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "a49f6a1ce994c44189a36dace59189185109827f",
+     "datavalue": {
+      "value": "77",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4577$59C69D43-6E4E-43A0-85B4-6CD8304C2C86",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "0bd9b9fee824db8627091ab4405e6178b5e2e00d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4576,
+       "id": "Q4576"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4577$57C4F0F4-9D49-4164-8808-A8A13EA5C2A9",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a9fc010830d009e1bd4eef3db8ba1883cbc962ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4578,
+       "id": "Q4578"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4577$8355AE8F-3C10-4493-8389-FCD35BFF4F7A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

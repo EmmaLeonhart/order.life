@@ -1,0 +1,297 @@
+{
+ "pageid": 30130,
+ "ns": 860,
+ "title": "Item:Q1399",
+ "lastrevid": 281385,
+ "modified": "2026-12-15T12:59:50Z",
+ "type": "item",
+ "id": "Q1399",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lycurgus"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Licurg (fill de Prònax)"
+  },
+  "de": {
+   "language": "de",
+   "value": "Lykurg"
+  },
+  "el": {
+   "language": "el",
+   "value": "Λυκούργος"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Likurgo"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Lycurgue"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Lükurgosz"
+  },
+  "it": {
+   "language": "it",
+   "value": "Licurgo"
+  },
+  "la": {
+   "language": "la",
+   "value": "Lycurgus"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Licurgo (filho de Pronax)"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Pronaks oğlu Lykurgos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the lawgiver of Sparta, in the Gaiad (chapter 165)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "33d577e84c8d572aa7d8352be729c457d930cc89",
+     "datavalue": {
+      "value": "c71f22d2-a79b-430c-8241-9220ac4044bd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$370F4FE1-1969-43F4-848A-3D536D3F9B2E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1399$05A57559-04CD-454E-80A2-B7202F572BF9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "176b24e8dd0133a7ec019afe5028d19bffeabaea",
+     "datavalue": {
+      "value": "Q10317982",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "57eae3b92776c74efc75a9861ac101c9ecd15b36",
+       "datavalue": {
+        "value": "Lycurgus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1399$6D84DCB7-1C7B-4D48-B85A-9C620EA9FD3C",
+    "rank": "normal"
+   }
+  ],
+  "P6706": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6706",
+     "hash": "31f46b8a56b07cba459cade9f397dbe9ed8de21f",
+     "datavalue": {
+      "value": "Licurgo+(mitologia)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$CAD57496-F995-4AAD-A4B3-3DA29B80AB2C",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "e06d7bf23f841c292914c0de77611494f6b4f613",
+     "datavalue": {
+      "value": "14042",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$86F839F0-6B1B-4341-B382-48939C3AC6FC",
+    "rank": "normal"
+   }
+  ],
+  "P9736": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9736",
+     "hash": "b3b9adfa455204f295e00e62a64c3b02dd19f22a",
+     "datavalue": {
+      "value": "8189716",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$3DCBD536-8537-4F72-A27C-AA0BA94CF534",
+    "rank": "normal"
+   }
+  ],
+  "P11946": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11946",
+     "hash": "eadf46df04e994b577222d7b639d5d5c49c6feca",
+     "datavalue": {
+      "value": "w474",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$346E1DEB-578D-4300-B685-9B862921069F",
+    "rank": "normal"
+   }
+  ],
+  "P12402": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12402",
+     "hash": "060abe1407d3c64ca235cd168bdd070d246cf416",
+     "datavalue": {
+      "value": "LYCU8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$83ADD4CE-65C2-4F9F-A8BC-D5C229187C1A",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "46aded3f0f26b15538a2db6c2363136b26961d3e",
+     "datavalue": {
+      "value": "9D08-BD0C-5541-6437-7D2F",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$4E1B3582-4C8E-4928-8D43-4E252C2DA1F1",
+    "rank": "normal"
+   }
+  ],
+  "P8168": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8168",
+     "hash": "e99ca589beb6dd044c8f1245479ad69333ab09b0",
+     "datavalue": {
+      "value": "Q2228534",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1399$4AB680A8-F4CC-4220-9695-ADAC00DDFED0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lycurgus",
+   "badges": []
+  }
+ }
+}

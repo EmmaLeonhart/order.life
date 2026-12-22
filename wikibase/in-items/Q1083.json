@@ -1,0 +1,104 @@
+{
+ "pageid": 29814,
+ "ns": 860,
+ "title": "Item:Q1083",
+ "lastrevid": 272709,
+ "modified": "2026-12-14T07:45:08Z",
+ "type": "item",
+ "id": "Q1083",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elytra"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of the shield-wings, the beetles, in the Gaiad (chapter 66)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "878e6ea64303961e3315a319b170637ff3d4476d",
+     "datavalue": {
+      "value": "67b5b26e-1c0b-44a4-816f-6185fc4db45b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1083$C546CC1D-D98E-4BB8-AF60-90BA325A64D6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1083$976D0565-8045-4B2B-97AB-9A3E0271275B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Elytra",
+   "badges": []
+  }
+ }
+}

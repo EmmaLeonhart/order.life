@@ -1,0 +1,159 @@
+{
+ "pageid": 38954,
+ "ns": 860,
+ "title": "Item:Q7092",
+ "lastrevid": 292770,
+ "modified": "2026-12-22T15:48:12Z",
+ "type": "item",
+ "id": "Q7092",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maratida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7092$126057D4-F312-41D3-8F36-4C230913C2DA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "74c9a71d07531bdf93cffb98a4b9dd90821dead9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 954,
+       "id": "Q954"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7092$C9D1D9A1-6FE7-45F7-972B-65CE3C48B352",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0fafc1ee92366fadc5794eb9bf962c4fc604aa66",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 954,
+       "id": "Q954"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7092$C089BF55-F94F-4C75-83B2-8197ED84352B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fbabe9a5039fa67abb6fa5a31880c1f81981abc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 953,
+       "id": "Q953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7092$DE223A71-AD85-4BCE-ACEF-F8258129788B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4c1c041dc9b26fa32d6ecc9f2720af8aeaa72e21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7091,
+       "id": "Q7091"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7092$941CB61C-F728-47D9-8C0C-B77DF0546B84",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2bc31da6763de061ce77ab639b3b34f8a1dd0b45",
+     "datavalue": {
+      "value": "Q15708883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2eb52260ee7c4ab4f584021f13d2adac58357b46",
+       "datavalue": {
+        "value": "Marattiales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7092$8F57E8A7-D324-412B-978D-AE81B41FE6FE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

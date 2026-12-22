@@ -1,0 +1,159 @@
+{
+ "pageid": 38884,
+ "ns": 860,
+ "title": "Item:Q7022",
+ "lastrevid": 292700,
+ "modified": "2026-12-22T15:41:11Z",
+ "type": "item",
+ "id": "Q7022",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nuda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7022$2C36137F-0947-4FA2-BD17-C2BA9B597D5A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9dcae4a3ebf16bb5b2d25f7722f02d37eecaa57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 812,
+       "id": "Q812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7022$9859A68E-4AB5-4CDF-BDBF-A641A743E8EF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fbbdd44086c50add31f8e78f2e544be7d9a2060a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 812,
+       "id": "Q812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7022$A744FDC8-12F9-4BB9-BCE2-F80EF8E4BF7A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a32c667688f068d23ff26743d729b84426ed25f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 811,
+       "id": "Q811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7022$D3CB01E2-BD54-4958-A90E-5F7012F614A9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ef8d4d8c7a127e77bfd4ccfb5a14638a6e735cac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7021,
+       "id": "Q7021"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7022$96393501-CDBD-4A1F-AD13-6C706BEFAA08",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1bcbc5be6e229ceff58410c97c2661dd186059fe",
+     "datavalue": {
+      "value": "Q733595",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "aa670a79518c55f530ed3bd2681d8b354afae71b",
+       "datavalue": {
+        "value": "Nudibranchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7022$ABD4EB4B-8F94-415F-AF2C-928387E06BE9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

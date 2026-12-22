@@ -1,0 +1,159 @@
+{
+ "pageid": 39070,
+ "ns": 860,
+ "title": "Item:Q7208",
+ "lastrevid": 292886,
+ "modified": "2026-12-22T15:59:58Z",
+ "type": "item",
+ "id": "Q7208",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neorna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7208$6912F936-86B6-4CA3-8FAB-B0C4D0C4483A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "04fe1c175c234f479ef9b6b929bf20d7db7076c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1151,
+       "id": "Q1151"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7208$91E878C3-E040-4F0F-8DFF-B0888D9B8274",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1f58a45e9d112c22d4884ad8675849da4072b2b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1151,
+       "id": "Q1151"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7208$51197706-59F0-4165-B17F-4114C3BFCDD1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "028c7e1abad68511aca3fd8b9993d8e14318a00b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1119,
+       "id": "Q1119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7208$17F87068-425D-4AF1-A47C-9D819B1C63CC",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a41dc79f062d70746b3856794ec7d74b7ad0ca7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7177,
+       "id": "Q7177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7208$F804D113-6804-4C23-8C4F-36BEF835F68B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3ff76c6cc8e4dd5ed50823448a9c7dc157b749a4",
+     "datavalue": {
+      "value": "Q19163",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "66779f9c84c75173de8101769b77576fd1080bc8",
+       "datavalue": {
+        "value": "Neornithes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7208$1781327F-23D9-4A38-B707-A7BC4DCA3305",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

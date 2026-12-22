@@ -1,0 +1,159 @@
+{
+ "pageid": 38880,
+ "ns": 860,
+ "title": "Item:Q7018",
+ "lastrevid": 292696,
+ "modified": "2026-12-22T15:40:49Z",
+ "type": "item",
+ "id": "Q7018",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trocha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7018$A0AB7BDE-6E01-452D-8835-B81752B26F0A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3d6f98497db5cf567527d006d2407aa76b593b2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 805,
+       "id": "Q805"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7018$C94A9DA8-A70F-41A1-B7D7-359381C6179C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bf24afef38ec23cdd0272f9e72fd8df7a8d16a4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 805,
+       "id": "Q805"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7018$0F21BD1F-0711-43E4-8B22-B661F9DE3D25",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "77394cd5f32e3cd1b2734dfed15d8e83537ceab0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 804,
+       "id": "Q804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7018$CDBE23CD-5B39-426C-B3DC-EEC16CA28177",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a3aa7ead2e01a6b2126400bb4b2a9ccbb2813082",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7017,
+       "id": "Q7017"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7018$E27087B4-CCD1-41E4-97D6-5C3E9DF3D5FF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "10d9a6b79bf26ad45940d50d28b303a5c0c81d1f",
+     "datavalue": {
+      "value": "Q1285916",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c9c450cff653517e0695e592ea4c56a981d684b1",
+       "datavalue": {
+        "value": "Trochidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7018$0D438445-259E-40BD-ADD7-685BEDBAD4EA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

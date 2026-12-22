@@ -1,0 +1,384 @@
+{
+ "pageid": 29652,
+ "ns": 860,
+ "title": "Item:Q921",
+ "lastrevid": 292395,
+ "modified": "2026-12-22T09:48:28Z",
+ "type": "item",
+ "id": "Q921",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Entelognathus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Qilinyu's son, whose jaw was complete, in the Gaiad (chapter 54)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "089a9f996147331bbc5786c99079db35282c8beb",
+     "datavalue": {
+      "value": "c3e4ae24-8cf8-4cc3-98da-c381e3027690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q921$3FF471C8-4C4D-47A9-9B78-336C817C30BE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "14ed035a89014b796ae6d289f6beac46999ae41e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 922,
+       "id": "Q922"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$CAD6D89E-B27E-480C-8DAC-385F8A89C5F2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "36f31776287569aeeb6b79af8787d83a97868177",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6792,
+       "id": "Q6792"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$3A88780A-8ACB-43C8-9A60-105BB30E53D8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5e7bf7e794e61e7c143d352bc7727089f84ddac4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 920,
+       "id": "Q920"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$4D7EDFB2-CBBA-42CB-812F-47F864F56391",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q921$6F91E95B-F939-4FF9-A51D-A109C6C8C61D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8cd5a2a18cbf4d51275a4ee10a446954900108a1",
+     "datavalue": {
+      "value": "Q14947364",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9794ee9b0833df6a484a6075366f326f211ad892",
+       "datavalue": {
+        "value": "Entelognathus primordialis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "e6472a2e86a9ef0e8d60783cb32516088a54cc0b",
+       "datavalue": {
+        "value": "entelognathus-primordialis",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "061d1d8ba0ea4684c3f35a81030825c7c2a70734",
+       "datavalue": {
+        "value": "2779020136",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "674f45d9fbf1df762d244717629603a02056e936",
+       "datavalue": {
+        "value": "/m/0xnq2fm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P3219",
+     "P6366",
+     "P646"
+    ],
+    "id": "Q921$4C267AFF-8111-49AD-BF8E-328D81E3A0D4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "6f7f3e804167018aadc22fe99e17850fa8d38349",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6790,
+       "id": "Q6790"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$2D6AD64C-10C0-49C2-BCFF-E6BC2FEFF2D0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d18ff539e9383be5a0b3d657e912611539e9b589",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6791,
+       "id": "Q6791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$FA2DD15D-2D1D-4529-AC56-1F212D46501D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f0d11d4a0f2be2f4dc71f9d5935656b977a2ed95",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6791,
+       "id": "Q6791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$DF4AC18F-A697-40B4-98B3-5B8BA3E3DEDC",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "378490b822924bb1a80837957dad37f3d9e9f880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2979,
+       "id": "Q2979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q921$0B2F7CF7-BB43-4B93-ADD1-F04A180F99BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Entelognathus",
+   "badges": []
+  }
+ }
+}

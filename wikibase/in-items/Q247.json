@@ -1,0 +1,276 @@
+{
+ "pageid": 14348,
+ "ns": 860,
+ "title": "Item:Q247",
+ "lastrevid": 292100,
+ "modified": "2026-12-22T09:17:01Z",
+ "type": "item",
+ "id": "Q247",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Malarius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Myzo, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "28b0de5b69689ed9f42f45fe993646b132b18226",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 232,
+       "id": "Q232"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q247$FCF656FA-A9E7-4C9F-82F6-5E8F83C7E8A6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "560b3cb133cf82404f632fb838788ffaff8101de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 246,
+       "id": "Q246"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q247$85E428EF-7957-426C-AEC2-3231C4DA552E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "974d2fa61e8430df1f08cdd4a7fbf580e7b9c6e9",
+     "datavalue": {
+      "value": "Q193030",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3b0a4a0cec1bf22ade1124233bd1b3ad7fadb282",
+       "datavalue": {
+        "value": "Apicomplexa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q247$A18C6415-5F4F-4347-8FCB-A48F399656BB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6f87e1e1725e7f3c684d52a55725b59c900c5815",
+     "datavalue": {
+      "value": "f87485fc-7d68-422a-aba3-1e282a697f5f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q247$E9BFABE8-3B95-42BC-BAD7-E2D5344C910C",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q247$E1B1C40D-DCDC-4477-834C-F8F4357C1452",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "d2894be522913fa4da5e726ee150ecd40a5a6bc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 232,
+       "id": "Q232"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q247$60C3C428-418E-4EA5-B57A-2B55FAFE5414",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q247$7C003B03-71C4-4979-ABB2-CD7E130B62BF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5c051ab0dab4158adf2bb93dc244450e9e5e5ee5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 246,
+       "id": "Q246"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q247$1DA53C74-F4B2-4007-8B21-DA9C4536E78B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8d8a46bd9eb89f695415bd9d8bfd7b05617605ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6734,
+       "id": "Q6734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q247$5F05617B-3159-4EC8-9B04-033FFC0678F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Malarius",
+   "badges": []
+  }
+ }
+}

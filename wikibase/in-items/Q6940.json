@@ -1,0 +1,117 @@
+{
+ "pageid": 38802,
+ "ns": 860,
+ "title": "Item:Q6940",
+ "lastrevid": 292618,
+ "modified": "2026-12-22T15:33:02Z",
+ "type": "item",
+ "id": "Q6940",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Calcifera"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6940$26042A30-0FC9-4983-A1C7-B40CBC58BA91",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "044a70576a3a7046375f8cc051d20ee8a8df6f9d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 669,
+       "id": "Q669"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6940$14E77D48-F37B-4F85-990C-7FA88D3BEE00",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "90338d38213de1e941d951a96614891ca51c40a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 669,
+       "id": "Q669"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6940$BE604E85-0DE5-4449-B73A-D576038DE449",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7fc6482988a4384189fe005b033deb61fdbd0766",
+     "datavalue": {
+      "value": "Q209924",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1f1075be7f836fd30e338456bce6c5953018303e",
+       "datavalue": {
+        "value": "Calcarea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6940$137E4C20-3F9C-44C9-95EC-3664C348A71C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,539 @@
+{
+ "pageid": 29577,
+ "ns": 860,
+ "title": "Item:Q846",
+ "lastrevid": 293800,
+ "modified": "2026-12-22T17:31:17Z",
+ "type": "item",
+ "id": "Q846",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Razoron"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Adapa's son, ancestor of the razor shells, in the Gaiad (chapter 46)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a06565d9778cb16c45acf93ad322d13aac07712c",
+     "datavalue": {
+      "value": "9722be31-98b9-411a-bb54-6768cca19dd3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q846$4612C1E7-4D99-4F7A-BDAA-45D9D339E778",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "564a3dd6ad8c459c7b31fc0d1cc123b76f830b1c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 844,
+       "id": "Q844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q846$B213BA71-4139-4FF4-9ED6-C342022160E7",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q846$CE8BECB7-9358-4368-B57B-0A3A3B2BECAF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "60a72ec20bf00bd6c3e1c190af28344c3dfaf5a9",
+     "datavalue": {
+      "value": "Q910699",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1b4bade4154098dcc66b0321d88a642763476515",
+       "datavalue": {
+        "value": "Solenidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "440899ac4fe34190a58f6ad2e521e441aacc9b46",
+       "datavalue": {
+        "value": "81006",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ecdec7a8453405232ba15d186bc5be5855540d86",
+       "datavalue": {
+        "value": "/m/03ckb32",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "aa6fa244eeba6f98e833331cee000c3e14aade6b",
+       "datavalue": {
+        "value": "233",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "4e4bb75d9e05ccb19610b1d27dd42e9449137dc8",
+       "datavalue": {
+        "value": "62293",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "8d24b3560e04676e1d13252ab162c5a7cba8f423",
+       "datavalue": {
+        "value": "3449",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "055854832eba53392628940f4ac6a62a5d8160a9",
+       "datavalue": {
+        "value": "6585",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "63d2402ee571969a6484c6d096c87e6db93d14c0",
+       "datavalue": {
+        "value": "137199",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "c06cb3f16ad37561c764b4bd4b7050239dab60bd",
+       "datavalue": {
+        "value": "NHMSYS0021054527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "fc6459f078e042b4eb3caab4ab511a36fc08566d",
+       "datavalue": {
+        "value": "knivmusslor",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "48ea435ee262380c38d5528533be304a704e7097",
+       "datavalue": {
+        "value": "animal/razor-clam",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "a9a316873dbae20995fede60b55a9e9afca70d3c",
+       "datavalue": {
+        "value": "114908",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "989b35e343a2b6b3ade2d3367f8b6d421bc09823",
+       "datavalue": {
+        "value": "50587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "bb2f5f91d9c2553250e42905567f7b2e58b23371",
+       "datavalue": {
+        "value": "2776835984",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "ba8e2198a0408111484707bdf1ae692fcf927cad",
+       "datavalue": {
+        "value": "106957",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "6992e29e5de5380da40f2ea9674a72870a8632a8",
+       "datavalue": {
+        "value": "108310",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "dc2f1962015ef68d9dbaf07dcf63fd5e63fbacbb",
+       "datavalue": {
+        "value": "Solenidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "8cf04ca7dfc82b08bef9d7393cb963bc8310be27",
+       "datavalue": {
+        "value": "knivskjell",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "4a24566af0c3d84ee4d3bb5da3e9c41b6edca9df",
+       "datavalue": {
+        "value": "knivmuslinger",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "b4c4c8c9b7ed2800998e61ea7dd8c4df645203a8",
+       "datavalue": {
+        "value": "7NL39",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "172e063147b622d34e9c42476ed3f2e5ed32070f",
+       "datavalue": {
+        "value": "C1187060",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "f3e4ec1feaa34886e57158dff9d38a54092f4e38",
+       "datavalue": {
+        "value": "721805",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "1aeb3f6a58821d7a169ffefc724109bd43492307",
+       "datavalue": {
+        "value": "concept/148956d8-4004-4e17-a746-898ce8d4f1c7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "cf1f9ac30a2ff12d171e2b322fa9e921c80771f8",
+       "datavalue": {
+        "value": "i45636",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "27209a853b815e8ed731d6b1e48f1af83605d23a",
+       "datavalue": {
+        "value": "01961431-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P646",
+     "P850",
+     "P842",
+     "P846",
+     "P685",
+     "P3405",
+     "P3240",
+     "P3222",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P4342",
+     "P8313",
+     "P10585",
+     "P2892",
+     "P9157",
+     "P13591",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q846$C6A4BEEF-D55E-4ED3-90E6-0DE4B9B454CB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7844bf18be993291170ab48208d8c71144f70041",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7041,
+       "id": "Q7041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q846$96C14A55-6BFC-40E9-A457-829331C31AE8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2783b12a6791a3af888e254e4469a35e4cd7e4d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7041,
+       "id": "Q7041"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q846$977D455D-296D-4210-8571-02B0E79A4909",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Razoron",
+   "badges": []
+  }
+ }
+}

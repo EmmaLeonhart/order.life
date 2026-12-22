@@ -1,0 +1,746 @@
+{
+ "pageid": 29917,
+ "ns": 860,
+ "title": "Item:Q1186",
+ "lastrevid": 294522,
+ "modified": "2026-12-22T18:44:20Z",
+ "type": "item",
+ "id": "Q1186",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odontocetos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the toothed whales, in the Gaiad (chapter 122)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "db99316169b27e10c7978d8bf92758bb165c4353",
+     "datavalue": {
+      "value": "5499af9d-6755-4670-b8d7-d8d41ae1216b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1186$4D516CB1-763A-4666-B0DF-47E199BE6EF5",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1186$A5AA2DDE-E300-485D-9E34-B485D3BC1457",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b07551ac9535b7b8823795d11be97014e0d4cf52",
+     "datavalue": {
+      "value": "Q144144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c9006ea53a8b83134d73772477084972460e304b",
+       "datavalue": {
+        "value": "Odontoceti",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "a3316a2df3fb70cf600287ae50e80f7ed041199d",
+       "datavalue": {
+        "value": "20510",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "5891063e682a0329de628d8a66186e276dea999b",
+       "datavalue": {
+        "value": "180404",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "a951e28321e11cee36d5634dbc214e2b03f18221",
+       "datavalue": {
+        "value": "9722",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "7532cd1962243bb9ed6108bee9c7002010bca860",
+       "datavalue": {
+        "value": "/m/01w7p3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P959": [
+      {
+       "snaktype": "value",
+       "property": "P959",
+       "hash": "10cf206523b0618ce3cffe68316e680ef6618d41",
+       "datavalue": {
+        "value": "14300034",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "4400c44246292c56fda58deed39550cd4b96fef3",
+       "datavalue": {
+        "value": "148723",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "1c49c16c9cfe25b127fcb5adbe245b4926a75f23",
+       "datavalue": {
+        "value": "2002160",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "574c8f0beb26a60345e93b3b1836fa6b241a9a94",
+       "datavalue": {
+        "value": "sh96004559",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "b56cc36b8a9fb81a0fba860f0d7533c484fb3e6a",
+       "datavalue": {
+        "value": "1152637",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "a59bd048b32c8b5055b47ef2e03f9fa29fa4f59b",
+       "datavalue": {
+        "value": "e155fa5d-7a6b-4b88-b937-dca94de14e38",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "4cc5185cc75c6d657a1babec12f2395f557923d3",
+       "datavalue": {
+        "value": "NHMSYS0000377015",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "b408239bfd38fca110ea66c1fafa984a703d887e",
+       "datavalue": {
+        "value": "NHMSYS0021036340",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "505efb6bfe835476be5be61a74bcaeb0d35a7c83",
+       "datavalue": {
+        "value": "Odontoceti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "71faaa65d19e79b522abd66a207f366b7922a901",
+       "datavalue": {
+        "value": "4190527-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "8407a7a332365267fc4fd6fce7d3d58997c85cec",
+       "datavalue": {
+        "value": "animal/toothed-whale",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "bfad431d8a6076bf534e36b62e741b58056f25a2",
+       "datavalue": {
+        "value": "028800",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "bbc0c750a9b4a5546ad5f6a9d7bf8269d21e6630",
+       "datavalue": {
+        "value": "Toothed-Whales-Odontoceti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "cb790683705406329c23b7462cdf77c2249f6303",
+       "datavalue": {
+        "value": "42937",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "db6c74620c956924483497e693cf31cf95d8ed8a",
+       "datavalue": {
+        "value": "424322",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "bb1c8b1eebe7042577bb88ef30228e44b2771423",
+       "datavalue": {
+        "value": "1996531",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "e45ac8ede4c0ea8c34bd87c7429cd8b29e190188",
+       "datavalue": {
+        "value": "2780979045",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "60cb76e10d80d6d09009719369457ce30795fab0",
+       "datavalue": {
+        "value": "9981",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "093d00db2afa871367b7401a6d074b91fe7e6cd5",
+       "datavalue": {
+        "value": "ToothedWhale",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "50b7292d191ba5b78cc4900571cb5261788c2f4e",
+       "datavalue": {
+        "value": "48151",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "26163614ad79107e03d3b0afacfaf3663c421ad4",
+       "datavalue": {
+        "value": "12001710x",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "13e714000da1c27e845c53abd0a892b8ad85e16d",
+       "datavalue": {
+        "value": "46559237",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "2d62c5931afa2d290993fcd79c0c41c34d5a24c1",
+       "datavalue": {
+        "value": "987007551662105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "49abf30e3c928095cc21327f2ff331e26bd73ebc",
+       "datavalue": {
+        "value": "Odontoceti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "2b3bcfb04c661ad6b002ea40a0a4570dca57c8dc",
+       "datavalue": {
+        "value": "tannhvaler",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "fe63476066c996652fc5d6bf6678e7c032e82be4",
+       "datavalue": {
+        "value": "tandhvaler",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "35564342adc3cd6a981405f4b458ec2bd100c281",
+       "datavalue": {
+        "value": "ph214617",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "1ae3a83cb291590d46e58c1552204eb1033079b5",
+       "datavalue": {
+        "value": "62397",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9495": [
+      {
+       "snaktype": "value",
+       "property": "P9495",
+       "hash": "facbf15628cdea57c18fab68f82c67864c68b562",
+       "datavalue": {
+        "value": "taxon/59CA85EA-0C1D-464A-803D-8F6B2D0D6F3D",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "eabe394a5df35f7f94892da5ce88a4e9eea8aab6",
+       "datavalue": {
+        "value": "4001188",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "5677b7f222dd1e867f248ef7155a6011e184e32d",
+       "datavalue": {
+        "value": "20766",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "11c81febf2be0b198cb88323f985ea87d8729ffa",
+       "datavalue": {
+        "value": "C0325132",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "ef0215c82d2751da55ac30824946d1b7b1d13871",
+       "datavalue": {
+        "value": "698417",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "642018edf8f30b2590169b1e2e139b312ef0dd3f",
+       "datavalue": {
+        "value": "5611",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "b33ccca43bf36eb1e58efe72b4d6dbb12e7cf8da",
+       "datavalue": {
+        "value": "5614",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "d146a89427395487189fe8c1249c0f628518917f",
+       "datavalue": {
+        "value": "42937",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "61679173369ac21d4a2624bcdf11de0357039f67",
+       "datavalue": {
+        "value": "concept/fe31f44d-681e-4285-8f3f-1e968729de10",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "cf5083730207fb32bdb671dd7013640076189820",
+       "datavalue": {
+        "value": "599.5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "769178315c65137762afb7821571877e74efe551",
+       "datavalue": {
+        "value": "toothed-whales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1368": [
+      {
+       "snaktype": "value",
+       "property": "P1368",
+       "hash": "5f1f5f9fe6c431d8836236fb4bf8a4773a951f07",
+       "datavalue": {
+        "value": "000286434",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P815",
+     "P685",
+     "P646",
+     "P959",
+     "P850",
+     "P1939",
+     "P244",
+     "P2163",
+     "P2752",
+     "P3240",
+     "P4024",
+     "P227",
+     "P1417",
+     "P4746",
+     "P3417",
+     "P842",
+     "P3151",
+     "P2924",
+     "P6366",
+     "P2347",
+     "P8408",
+     "P8707",
+     "P268",
+     "P830",
+     "P8189",
+     "P6039",
+     "P4342",
+     "P8313",
+     "P691",
+     "P10585",
+     "P9495",
+     "P7305",
+     "P838",
+     "P2892",
+     "P9157",
+     "P12596",
+     "P10907",
+     "P13591",
+     "P1036",
+     "P13772",
+     "P1368"
+    ],
+    "id": "Q1186$9DD9E23B-DCB1-4439-B612-600D3208F595",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e8487c33434823c69390903a5b2a1de1668b978d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7240,
+       "id": "Q7240"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1186$8859CCAA-CF2B-4032-9100-91D036B20445",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f915f1a4da581d3158872988e71c1b0f18e428ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7240,
+       "id": "Q7240"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1186$A2324699-8497-42FE-844E-5DC2BD10BC22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Odontocetos",
+   "badges": []
+  }
+ }
+}

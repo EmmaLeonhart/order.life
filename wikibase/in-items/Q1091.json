@@ -1,0 +1,700 @@
+{
+ "pageid": 29822,
+ "ns": 860,
+ "title": "Item:Q1091",
+ "lastrevid": 294266,
+ "modified": "2026-12-22T18:18:30Z",
+ "type": "item",
+ "id": "Q1091",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cycados"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Gymnos' child, the cycads, in the Gaiad (chapter 69)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6638f7af1dc793b5237bd7820565b07e847c4ce8",
+     "datavalue": {
+      "value": "6810274c-b6ee-422f-bfd8-da388dd55a4e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1091$5769EF52-0832-4FBF-9219-36B7B7C1665E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ce7a779d32d7b3ae3d6138bb7c3c6e9fa8a312e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 944,
+       "id": "Q944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1091$12508383-71B4-4A76-BE3B-9E61769A1E6A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1091$0005BEB7-4023-4503-BAD0-C0E07777587F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "28234bbba88985e6c9059201d9ce17b16510bc5d",
+     "datavalue": {
+      "value": "Q157114",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d2795655efe0d98e63a63e4bc1a112ff3e88b545",
+       "datavalue": {
+        "value": "Cycadales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "51bc2cfa8562d8a3b863452e21e0527ce2a89fdf",
+       "datavalue": {
+        "value": "4237",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "7ff9be379073f0cf616dfef5ee201b018319e3f9",
+       "datavalue": {
+        "value": "3297",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "2fca2d744a1ce2cd2604d6749674b3be2fa5c0e2",
+       "datavalue": {
+        "value": "18016",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "f491b1cc193f83140afdb6316cc81da61413e85c",
+       "datavalue": {
+        "value": "834",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "04a1500a01b251324626927f246fe88a78c06318",
+       "datavalue": {
+        "value": "f2b85f9e-6f44-478f-bd1f-0667289fd6f8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "d06313e0e6697edc6c383c602462a1ef282bc7f1",
+       "datavalue": {
+        "value": "1CYCO",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "168006994d64e21d2025328ec94cd82d2b70602a",
+       "datavalue": {
+        "value": "50635",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "bf756245e56c17f492338c13f30c081d8bb370ed",
+       "datavalue": {
+        "value": "55349",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "9b28c4f60c59831e4cef1c5211d7b2569932a52d",
+       "datavalue": {
+        "value": "50324775",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "568813474962eeb2105ab19d2e712735070f9cab",
+       "datavalue": {
+        "value": "plant/cycad",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "671d9d2dbc16cede2ce10babdc6b2d0d5a054612",
+       "datavalue": {
+        "value": "10996",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "55f1c36f4ea5574ee19777c3e90a0d04127b1cb7",
+       "datavalue": {
+        "value": "64620",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5984": [
+      {
+       "snaktype": "value",
+       "property": "P5984",
+       "hash": "16b55ff7d6cde385398daa5811c5f50ef06b2efd",
+       "datavalue": {
+        "value": "215527",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7715": [
+      {
+       "snaktype": "value",
+       "property": "P7715",
+       "hash": "9790e52038dec06ef1dd8d060ce8853404277b7a",
+       "datavalue": {
+        "value": "wfo-9000000149",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "c9bba7f7bb810aa31bdd6739508d2a6e25fbe165",
+       "datavalue": {
+        "value": "i98348",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "3d1962f97c68378995f1b373b405546d8679c637",
+       "datavalue": {
+        "value": "/g/120w8b8s",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "447c59dbe6c94b03aa37f3e9d19c808ea89ab154",
+       "datavalue": {
+        "value": "614464",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2eb4a27396cd2badb8c532d30a2d921e20eee2f4",
+       "datavalue": {
+        "value": "1258",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "ff11bcab0aaaaf3f70010c3cbcb89fe44a273f9f",
+       "datavalue": {
+        "value": "886443",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "58498a82f9325d4bb21b66428164fab4aaeadbcc",
+       "datavalue": {
+        "value": "12311067p",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "0edb1d5e54b6add5ae2ef4f412a343aa6f4dc21d",
+       "datavalue": {
+        "value": "sh85035049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3105": [
+      {
+       "snaktype": "value",
+       "property": "P3105",
+       "hash": "c2278de25e67db5829c2d8e742a4db0420f12af6",
+       "datavalue": {
+        "value": "102786",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9799": [
+      {
+       "snaktype": "value",
+       "property": "P9799",
+       "hash": "1cd0cae43801d144cc6b9914b6f61558cbc55e4e",
+       "datavalue": {
+        "value": "67328",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "e53e9865c4c14fd55ba03bf958d9a9966afe48e5",
+       "datavalue": {
+        "value": "147774",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "23e9b0789aaf33d7923c204e5aca24329c0ed76f",
+       "datavalue": {
+        "value": "860",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "82eb0b6d6b148a54d290b4b386c70b5dd0434698",
+       "datavalue": {
+        "value": "987007538317805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "6859080ee36dc55aeca8575b712128047e397853",
+       "datavalue": {
+        "value": "32T",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "ba19949421d6bad49823bcc5cc4c8815f0f215ac",
+       "datavalue": {
+        "value": "4173154-2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "cc7091cdb409a1408f1d9160f01e3d22b837679c",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/cycadales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6756": [
+      {
+       "snaktype": "value",
+       "property": "P6756",
+       "hash": "9e95fb305e25566a7f5e546e0694acca31e67f11",
+       "datavalue": {
+        "value": "Cycadales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12100": [
+      {
+       "snaktype": "value",
+       "property": "P12100",
+       "hash": "27862cee027addf0719dfa2d886a613f50bc9987",
+       "datavalue": {
+        "value": "Cycadales",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "5305876a3257c23dc76a5848f61266c117b12571",
+       "datavalue": {
+        "value": "12826",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "1c59d3598f733f48bf92f0fa4d3885f540a6a028",
+       "datavalue": {
+        "value": "concept/427187fd-7882-423a-969f-1ecb2e67dfbd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "e186ec0262481cad79a90ce0c5256ca88d013e8d",
+       "datavalue": {
+        "value": "585.9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "efb219f2330851c0e1469fbe6ed49c30fa04298d",
+       "datavalue": {
+        "value": "uunmfjhf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P685",
+     "P815",
+     "P846",
+     "P2752",
+     "P3031",
+     "P508",
+     "P842",
+     "P960",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P5984",
+     "P7715",
+     "P5063",
+     "P2671",
+     "P9157",
+     "P8707",
+     "P850",
+     "P268",
+     "P244",
+     "P3105",
+     "P9799",
+     "P2004",
+     "P8189",
+     "P10585",
+     "P227",
+     "P10376",
+     "P6756",
+     "P12100",
+     "P12596",
+     "P13591",
+     "P1036",
+     "P13204"
+    ],
+    "id": "Q1091$73927DF7-197B-4F64-BAF7-0DF295C94E72",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ebf60952a07c4b7b115770efa8282884d37b9af9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7086,
+       "id": "Q7086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1091$CE9790AD-5138-4D97-9BA7-26E89D39E236",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ea3d56aa90f500b950b8b5eb4b95683a8b4a3bb6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7150,
+       "id": "Q7150"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1091$92178B01-504F-4CB1-B556-4FB6A52C464D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f5c5b69eb1d632c4bac6fc102ffe8ba6067b1e92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7150,
+       "id": "Q7150"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1091$710B2806-08D5-4FFA-9CB9-D0EADD409667",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cycados",
+   "badges": []
+  }
+ }
+}

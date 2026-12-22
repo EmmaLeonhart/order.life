@@ -1,0 +1,100 @@
+{
+ "pageid": 36494,
+ "ns": 860,
+ "title": "Item:Q4705",
+ "lastrevid": 288621,
+ "modified": "2026-12-15T19:19:40Z",
+ "type": "item",
+ "id": "Q4705",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 205: The Mongols in Europe"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4705$FC9802C5-DB4E-4FEB-8820-AC56FF7093D0",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "aac5263082391f1ef81c031ea3bf9fb77e7f43a3",
+     "datavalue": {
+      "value": "205",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4705$D02D4B07-B058-4354-9EFA-1DB5BB7C732C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "5f0f3f83cdc7961c847168755e2818367a6a5bf2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4704,
+       "id": "Q4704"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4705$E6128A49-0588-4209-A280-A2ED5B2ADF4A",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "af52a82199c2dcfee84f8982b7e12ff01bdbda50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4706,
+       "id": "Q4706"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4705$A8747F01-2033-452B-B67B-702B0371222C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

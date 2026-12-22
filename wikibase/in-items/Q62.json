@@ -1,0 +1,174 @@
+{
+ "pageid": 14163,
+ "ns": 860,
+ "title": "Item:Q62",
+ "lastrevid": 271627,
+ "modified": "2026-12-14T06:42:46Z",
+ "type": "item",
+ "id": "Q62",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amaterasu's grandmother"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "2nd generation ancestor of Amaterasu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a7b4d3d192d0c68ba9fa6046232cf9242763c22c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 61,
+       "id": "Q61"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q62$097BE3EE-6CE7-43B4-AA4D-20B63D0A73FF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e70ebc34a75f5f6963f6cd942ab0c25c89371b13",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 63,
+       "id": "Q63"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q62$E85A6246-5660-4206-8090-44DCDF06AE47",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8e9fcd1c231f2fc57a18aa23e9af7dd434af6666",
+     "datavalue": {
+      "value": "d49e6e78-6b3b-4340-ac25-3ff58c8a93d0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q62$12CB594F-8317-4E0A-B22D-52F17CA1D5E9",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9581eadd95936070130f49c1d6175546f83e255",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2837,
+       "id": "Q2837"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q62$88227B3C-62C4-403E-90E8-84291900B40A",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "43fd0c5300b2e9828e9395ec4170b115c0ca3990",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 61,
+       "id": "Q61"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q62$AA928CFF-27E8-4CB0-BC71-FFF5930D6A6F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q62$71C91D4F-75F9-4D97-B78B-8AC4D3FE0E0C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Amaterasu's grandmother",
+   "badges": []
+  }
+ }
+}

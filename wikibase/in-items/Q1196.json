@@ -1,0 +1,492 @@
+{
+ "pageid": 29927,
+ "ns": 860,
+ "title": "Item:Q1196",
+ "lastrevid": 294538,
+ "modified": "2026-12-22T18:45:53Z",
+ "type": "item",
+ "id": "Q1196",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Platyrrhinos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the New World monkeys, in the Gaiad (chapter 125)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "adfcbc6f436351724729b6fcc94867ed9cd406ba",
+     "datavalue": {
+      "value": "f23f9aa6-f516-4842-bc2f-d55129cc8e72",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1196$591DFB30-8302-499F-B26F-5064CAB727C2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1196$247E6884-4859-48BB-8695-18D545D2D8A9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e8eedc8f76e8fbd463b966baef5e6c4052ec63f0",
+     "datavalue": {
+      "value": "Q237157",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "05b0fdf17ad57f6cf453a3212fe2256c3acf780f",
+       "datavalue": {
+        "value": "New World monkey",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "98904a7a590f2f9b93da6d45a7bddffd08354910",
+       "datavalue": {
+        "value": "38781",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "e765272b56f39106527fba7e75823b8b4543d3f8",
+       "datavalue": {
+        "value": "9479",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e2a4145e48259227778614cb886b118dea1d907a",
+       "datavalue": {
+        "value": "/m/01zxqd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "7648a38c0aa2c4942abdf0e95a08b5311a9dbda4",
+       "datavalue": {
+        "value": "3014454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "709079113c0468aef296d1a24c983d27f7591903",
+       "datavalue": {
+        "value": "40843",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "90e94da3ec49dc0e6f0541b75ad254de8d346a10",
+       "datavalue": {
+        "value": "Platyrrhini",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "bc6181ed761c9f7bd85cea219054fb96eb783e27",
+       "datavalue": {
+        "value": "animal/New-World-monkey",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "ecdad15c9722b9f6b764d5ab3871323a8463c875",
+       "datavalue": {
+        "value": "D051078",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "3154b079f6757f085417046dbdc87bef0ad9d384",
+       "datavalue": {
+        "value": "4943364",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f469c02780389a10da6eaec292beb9bffd1c8631",
+       "datavalue": {
+        "value": "2778197086",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "6ae167ee7b3489b08e1ab53e66909da3d462189d",
+       "datavalue": {
+        "value": "B01.050.150.900.649.313.988.400.600",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "c7514cdaa09376eefb92a72a3712e06343adca33",
+       "datavalue": {
+        "value": "16160007t",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "7af30c386dbf2f738aa9f323a9fadab9ce7d5409",
+       "datavalue": {
+        "value": "sh2006001552",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2004": [
+      {
+       "snaktype": "value",
+       "property": "P2004",
+       "hash": "1880fb18aedae875d204148c26603faa2fb28b82",
+       "datavalue": {
+        "value": "6854",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "0dd4e168c30ca47b57d1a13a0743f54ae57d9b8e",
+       "datavalue": {
+        "value": "987007547004905171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "aef6829057f772c44e0e574de4c6239d5770ed37",
+       "datavalue": {
+        "value": "vestaber",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "1d91fa8feb4ac70d03f744181ad92b091ee83c70",
+       "datavalue": {
+        "value": "ph1154791",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "55e5482e378fc6ae1ce5db446bb894171029c650",
+       "datavalue": {
+        "value": "C1135182",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8647": [
+      {
+       "snaktype": "value",
+       "property": "P8647",
+       "hash": "400c3534ef5dd7b36c09cdf56e3801c306e36673",
+       "datavalue": {
+        "value": "sj2023050060",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "11412071a27e96f097843879e167d0dd6f4fddb4",
+       "datavalue": {
+        "value": "40843",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "3ba010f8224683ee96a38b3703f850d8ef37b2ff",
+       "datavalue": {
+        "value": "fr:Singes_du_Nouveau_Monde",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "de5f3ca720070ddd258beb2b2b7ce6f56bffd83e",
+       "datavalue": {
+        "value": "concept/6cdc9e46-e7e3-48c3-a664-c31d014c8460",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "bb9fddbf5df54b23b1edc72b9ff378c7d6387a3e",
+       "datavalue": {
+        "value": "599.85",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "e09930843e29279dab1b87593f93940ddfabf9dd",
+       "datavalue": {
+        "value": "554251",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P685",
+     "P646",
+     "P830",
+     "P842",
+     "P4024",
+     "P1417",
+     "P486",
+     "P2924",
+     "P6366",
+     "P672",
+     "P268",
+     "P244",
+     "P2004",
+     "P8189",
+     "P8313",
+     "P691",
+     "P2892",
+     "P8647",
+     "P10907",
+     "P12800",
+     "P13591",
+     "P1036",
+     "P3151"
+    ],
+    "id": "Q1196$F47491E4-F7E5-433A-931E-7AB1F3CA2636",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7d619345e43867602b5546e1664c8c1ebcf8d0bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7248,
+       "id": "Q7248"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$EAD73986-11E4-4D63-A3C8-8EF64F650B9E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1caaffcb000df2fb89e5410c2cfb2b25eafd61ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7248,
+       "id": "Q7248"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$ED0BD9DD-C8E5-4D85-954C-8C3DD201F522",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Platyrrhinos",
+   "badges": []
+  }
+ }
+}

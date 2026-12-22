@@ -1,0 +1,100 @@
+{
+ "pageid": 36501,
+ "ns": 860,
+ "title": "Item:Q4712",
+ "lastrevid": 288628,
+ "modified": "2026-12-15T19:20:12Z",
+ "type": "item",
+ "id": "Q4712",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 212: The Ming Rises"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4712$841AFB28-622E-4604-B6D3-F61737FA9030",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "191c93acbe407e6152f71c20861ed7cd86bc5e4a",
+     "datavalue": {
+      "value": "212",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4712$546FBC3F-3EAC-4F35-B75E-0D69F8BD9AA8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "9e7159123f83abbb61938898c9655249f21738f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4711,
+       "id": "Q4711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4712$0AB518B7-6CEA-4E82-91C9-69DC30BD1BAE",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "aabd16fa669f13fe9c2d50fc69fe7d2dd91e55c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4713,
+       "id": "Q4713"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4712$C203149C-4455-490C-A3B7-4AAF92C706C9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

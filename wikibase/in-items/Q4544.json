@@ -1,0 +1,100 @@
+{
+ "pageid": 36333,
+ "ns": 860,
+ "title": "Item:Q4544",
+ "lastrevid": 288460,
+ "modified": "2026-12-15T19:07:48Z",
+ "type": "item",
+ "id": "Q4544",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 44: The Crustacean Determination"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4544$94874030-EB57-470A-9742-59667D517F33",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "5a75017e5c3dbcebd868cad9bbc22e1279b0832c",
+     "datavalue": {
+      "value": "44",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4544$F5FA8065-ACF9-4B2E-98E6-4EC29EE4BBE7",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "0478826d300740314a954bc1d0af2c07684f23bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4543,
+       "id": "Q4543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4544$53D4F711-3488-4382-A1F7-B9C59EB009DB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "72cee4a535322ec8cb0a278ebcf3d3363bdb3ee1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4545,
+       "id": "Q4545"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4544$FD37C61E-EA49-4D13-86A6-F4303B7E7159",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

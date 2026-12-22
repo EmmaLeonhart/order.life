@@ -1,0 +1,117 @@
+{
+ "pageid": 39065,
+ "ns": 860,
+ "title": "Item:Q7203",
+ "lastrevid": 292881,
+ "modified": "2026-12-22T15:59:29Z",
+ "type": "item",
+ "id": "Q7203",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Styracosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7203$88C81CE2-C58A-4087-95B3-8994FABB9097",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0580fb4fbb3966f080a174ce8ff55e7cafcd4a1a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1146,
+       "id": "Q1146"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7203$030DA512-4EDF-4B2A-9B9E-D844ACCB2FCF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2bab666bfe12083a818a52728244816450e561cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1146,
+       "id": "Q1146"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7203$BE7C3D3B-E768-4A5A-AF77-57E0700370A5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8f32e8abac4fead569380de9517b785c9ff1fa17",
+     "datavalue": {
+      "value": "Q14483",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dac7175ed02be186c674c758fc5a02a3505661bb",
+       "datavalue": {
+        "value": "Styracosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7203$FC92B774-29CE-47E2-A920-F430FAFEDF93",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

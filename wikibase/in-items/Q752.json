@@ -1,0 +1,526 @@
+{
+ "pageid": 29483,
+ "ns": 860,
+ "title": "Item:Q752",
+ "lastrevid": 293566,
+ "modified": "2026-12-22T17:08:03Z",
+ "type": "item",
+ "id": "Q752",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sabella"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d682c1421fd79b1be8429af9ecbfb0e98fca4d18",
+     "datavalue": {
+      "value": "0d2a12f9-01cf-45ee-bda7-0d5d9833a529",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q752$EA443611-8D8D-4436-9CCC-A731B502267A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d790cca9a0c60ea9baab168cd40d25d0364ce0ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 753,
+       "id": "Q753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q752$B466F93E-C6A4-4C26-897E-F64665AD44E0",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q752$798339D1-BD08-48FC-8E24-8E1C2D9F3D83",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "70904987cc6bfe4e272d297f2ebba1c5f72e73b2",
+     "datavalue": {
+      "value": "Q3890014",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9e1cd8db0e8dc43761856c84d1d56cd406599cbb",
+       "datavalue": {
+        "value": "Sabella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "9462d9f3ef43890fdb73501047baabcd1a877903",
+       "datavalue": {
+        "value": "51258",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "e39390089d3a4a64553c2eb7117402f9768fcf0e",
+       "datavalue": {
+        "value": "68138",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "5de1f8faf1d3938ed44903bd0740c6c9984ea0d0",
+       "datavalue": {
+        "value": "129549",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "c65361eebd50cdb5ca3746f541e85456213ecce7",
+       "datavalue": {
+        "value": "52365",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "aa05edf3d9647385e022d2da18b5d16d5fe76e7d",
+       "datavalue": {
+        "value": "1007644",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "388130a6fbba9ad23d5694da7de191f02060d303",
+       "datavalue": {
+        "value": "2328729",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "1204bbacffe451c800ba424a4e7f49562c930cdc",
+       "datavalue": {
+        "value": "0510111a-7427-4a87-b3da-71fff60d8ea6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "146fba8e59175396002afac3505923c7bd4529ff",
+       "datavalue": {
+        "value": "176343",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "f6b59ccbfaed106f7d8fa04a28d5060b3bbdfdb5",
+       "datavalue": {
+        "value": "NBNSYS0000177757",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "020b6de8af5625c242a0a81436c3a8fd525eede0",
+       "datavalue": {
+        "value": "Sabella",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d1e021c4a25430f109c39098c97d0d59b5b06d93",
+       "datavalue": {
+        "value": "animal/peacock-worm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "14253fd6e052b8dc24873a5b860bd09fb2b41ab5",
+       "datavalue": {
+        "value": "1050218",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "843f49f8ab7f75095db7fe357c2933527c8c04e7",
+       "datavalue": {
+        "value": "338013",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4818ea2db63573b67bebd4888bd764603ab2641a",
+       "datavalue": {
+        "value": "2776358728",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "1a061e32def55cf57cc230ad81afc35ffa65ab45",
+       "datavalue": {
+        "value": "/m/09v1ctt",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "63b857308f1d2148f24ff9892509dff0af210046",
+       "datavalue": {
+        "value": "30550",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "b17ef880a23799c37b79096f0416c6375de5de0d",
+       "datavalue": {
+        "value": "139145",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "956b006fffcc1635d9876a98e754e8ad707725ce",
+       "datavalue": {
+        "value": "Sabella",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "7a7d36e3e2bc011d6e01036ffc1380f3f9250458",
+       "datavalue": {
+        "value": "84TC9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "056776db73466e6396fd6a24156bda0c69281a04",
+       "datavalue": {
+        "value": "987007291749905171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "4b72ab166c5768a089927b0508e7da8724152203",
+       "datavalue": {
+        "value": "C1015869",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "31767c97b10e95e9cebf706d6178ef1912a84a6f",
+       "datavalue": {
+        "value": "660965",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "bb7d22b6d17af1b04a976d8eb642d8496142ffc3",
+       "datavalue": {
+        "value": "concept/ce519c8a-8d16-4ccd-a23f-f52a6a23e41e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P850",
+     "P830",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P4024",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P646",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P10585",
+     "P8189",
+     "P2892",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q752$D2D4D3DF-DF98-4135-BA2E-CC9EBE2138EC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d2aba5f077d896a32160aa852a3a7e590a1a0630",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6983,
+       "id": "Q6983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q752$60FCAB0F-CD6F-45E4-9A7F-418432341B74",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9fd12d2f5607deb565a0578c5a64cfe1d9d4b9f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6983,
+       "id": "Q6983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q752$02362D6D-5631-40F6-B10E-374F9BDDC5AA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sabella",
+   "badges": []
+  }
+ }
+}

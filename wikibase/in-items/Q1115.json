@@ -1,0 +1,284 @@
+{
+ "pageid": 29846,
+ "ns": 860,
+ "title": "Item:Q1115",
+ "lastrevid": 294351,
+ "modified": "2026-12-22T18:27:01Z",
+ "type": "item",
+ "id": "Q1115",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Plakos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the armored diver, of Paraps' clay, in the Gaiad (chapter 85)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2d13c6648d294e2345c6518e2fc344d848529633",
+     "datavalue": {
+      "value": "fe4bae27-64ff-4b53-a721-563eba252353",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1115$1CACD63E-12B4-4619-9D0A-4F4CB02E31B2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1115$3898D443-1186-407D-A6B8-8BFA343ED2B6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "88ad67419ad3f5692c64d8d1d27a1d31d9224f9e",
+     "datavalue": {
+      "value": "Q132828",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cb5844f1677bbc96327e71f648449a925a6dda2a",
+       "datavalue": {
+        "value": "Placodont",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "50f666f07f6f4aa940eec6ae8653e6869a26d0d6",
+       "datavalue": {
+        "value": "4532583",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "0caa39d8f0fcbd084aa6011412ade493112ced0f",
+       "datavalue": {
+        "value": "/m/089flw",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "515ab03e8628284f33d19d5e5902996e0db44a15",
+       "datavalue": {
+        "value": "36529",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "5a2cffb17004233e5c4df30d499a58b86b95742a",
+       "datavalue": {
+        "value": "300310271",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "bc95e971ab7ed3ec5452f1867950755457941db5",
+       "datavalue": {
+        "value": "animal/placodont",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "aac7f4b39982c67c698379d16e2adf699de75d8b",
+       "datavalue": {
+        "value": "11319",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "640cff4956b9d92a2fc7a796786a0004eede842c",
+       "datavalue": {
+        "value": "4292793-6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "2c733473850ed40e597313ede48b615353d3abf3",
+       "datavalue": {
+        "value": "2777657943",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P646",
+     "P842",
+     "P1014",
+     "P1417",
+     "P5055",
+     "P227",
+     "P6366"
+    ],
+    "id": "Q1115$E10A5C23-CC48-4576-A6DB-C1913006DF5F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "16a6751dff15ad7c598347afefe8036f5bdc6c31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7173,
+       "id": "Q7173"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1115$F31DA0F6-803C-4426-A973-3378C6DAAF62",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bd299c73c4ade3d07f8b955161f2d0a8cde1d97b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7173,
+       "id": "Q7173"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1115$E1C63AA8-F21A-4360-9D42-E7C4BC1FCFC1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Plakos",
+   "badges": []
+  }
+ }
+}

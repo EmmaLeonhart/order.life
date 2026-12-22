@@ -1,0 +1,357 @@
+{
+ "pageid": 29783,
+ "ns": 860,
+ "title": "Item:Q1052",
+ "lastrevid": 294134,
+ "modified": "2026-12-22T18:05:14Z",
+ "type": "item",
+ "id": "Q1052",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amphibius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Pyramphon's son, of the mangroves, in the Gaiad (chapter 62)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ffd6282adb93ce581615938fe3736f67697acff9",
+     "datavalue": {
+      "value": "dcf06c80-b426-4d76-be13-93bfe3f89d79",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1052$282ED1B1-9EEA-4326-A5EB-AF33DD19CF68",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "11076730c3cb34d915152944c4d570e70417e27c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1050,
+       "id": "Q1050"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1052$48B1D6AE-5F9C-4084-BE8A-43DDA6DC6B64",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1052$F38289B5-D2EF-403E-AA73-0766FF9A70F8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "34382e8ed55b4e20807af347fcd1c3b24d1a85a7",
+     "datavalue": {
+      "value": "Q872300",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fe8fdecfb872857c58f5d318d06283ba902c76fa",
+       "datavalue": {
+        "value": "Amphiboloidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "875835256d71b7975749888da7589e91d96ca819",
+       "datavalue": {
+        "value": "/m/047b252",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "5649c0d0a8661726e5d267a34b808805645b58d1",
+       "datavalue": {
+        "value": "382239",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "1d110c4998fe993427496288b0a5b9a0ae2e8c71",
+       "datavalue": {
+        "value": "216439",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "f888a5ac68e54e07c238ac9064a3e09bd6335aea",
+       "datavalue": {
+        "value": "312813",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "adca5c8acbcb96907a4349f2a1c07bab58bc7d19",
+       "datavalue": {
+        "value": "2778341102",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "4fd0c0195b72a4e52f23b91707093e6b67b40140",
+       "datavalue": {
+        "value": "Amphiboloidea",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "69da5d790d19ef76b260a2aada07ce535d17413f",
+       "datavalue": {
+        "value": "7NGG9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "55e845ddb3f94693b1ee43674cec7aecabae22c2",
+       "datavalue": {
+        "value": "52586260",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "bac64c38a8c3a3872147798766d25800c29f49ed",
+       "datavalue": {
+        "value": "C1228890",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "9506ab7a54a6831a27d05ff5cf3cc0ab6def3360",
+       "datavalue": {
+        "value": "551451",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P850",
+     "P685",
+     "P842",
+     "P6366",
+     "P6039",
+     "P10585",
+     "P830",
+     "P2892",
+     "P3151"
+    ],
+    "id": "Q1052$735FEC14-1826-4972-82D8-81DC249B3822",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4d5f8d641ba87acf7d1a4eaabbe36a834919e48c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7121,
+       "id": "Q7121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1052$D46EDA00-48AF-4D56-8755-6F42FAB88BB7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9536a11196d4927203e234eefb2e2bc554904b94",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7121,
+       "id": "Q7121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1052$20CD5552-B5B7-4266-B523-A4E938EA7185",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Amphibius",
+   "badges": []
+  }
+ }
+}

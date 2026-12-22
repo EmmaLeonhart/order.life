@@ -1,0 +1,201 @@
+{
+ "pageid": 38747,
+ "ns": 860,
+ "title": "Item:Q6885",
+ "lastrevid": 292563,
+ "modified": "2026-12-22T15:27:33Z",
+ "type": "item",
+ "id": "Q6885",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hemipterina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$81DE8831-56E1-4BE5-B890-34AB76161161",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "65292a557ddb7d8ea4845064aad64cb1c3489d71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 541,
+       "id": "Q541"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$314EA060-BE28-4436-999C-3BF5889C11C0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "26bea47f35508689ed1964c077b812d0eff28d4a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 541,
+       "id": "Q541"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$E79E1B2A-E4E3-4D3D-9D0E-D4F54F611A67",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "56c833d2703b5ebedccf236ec6fac431a4d6130e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 525,
+       "id": "Q525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$41882275-9270-4EBB-8A2D-1BCB64A81433",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f5ca70bd220b285bec119d53aefafead035ba0f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6878,
+       "id": "Q6878"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$7FD1AF94-F76C-4401-A56B-4F2E4AD89143",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "802636c551a11cddd7c5b12abfb630a364661153",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2967,
+       "id": "Q2967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$0EC80ADB-7DB2-435D-8821-DC07FC9D9C31",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "513b13f010f736839e8b26bbf2831aa6f9a94116",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 525,
+       "id": "Q525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6885$28896E2C-A6FE-4354-807B-CFEC51D55F1A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f016c692493f7b9a17350a797ca841bf65112de0",
+     "datavalue": {
+      "value": "Q26371",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "34677bf53c38882ba90b0711cbd94a5342f76cd5",
+       "datavalue": {
+        "value": "Hemiptera",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6885$8BFCE5AA-27DE-4D9D-9B68-74DC476F3BC5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

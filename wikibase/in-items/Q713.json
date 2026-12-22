@@ -1,0 +1,304 @@
+{
+ "pageid": 29444,
+ "ns": 860,
+ "title": "Item:Q713",
+ "lastrevid": 293460,
+ "modified": "2026-12-22T16:57:21Z",
+ "type": "item",
+ "id": "Q713",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Microdictyon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5a348491d8584ebdcc36b705309f569658c53554",
+     "datavalue": {
+      "value": "b3f1e374-5cfe-480c-b47f-64b89d2248c2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q713$2ECDBAC6-8FA0-465A-8886-759421E26F5F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8ccac262b4355694db134cc3b25ce0e4e3478e2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 709,
+       "id": "Q709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q713$FE319C02-1C36-43AE-A275-CE8BE4CE4572",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q713$40BC60AE-D1A3-4B29-8773-D97F76F34415",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "87cf4d70b9362f7fa6187718cdaf1472a730b0c0",
+     "datavalue": {
+      "value": "Q20818056",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fe130dd1d52965e687cf2349ee36c2c55784d59d",
+       "datavalue": {
+        "value": "Microdictyon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "b9699731f95f108fa7101f26805b77630880581e",
+       "datavalue": {
+        "value": "3237815",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1ec830ade8e8254543233200b348e78eac007183",
+       "datavalue": {
+        "value": "2776922882",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "bd2fe9bc0f728fb0958c65088ccd7c5722f3bce2",
+       "datavalue": {
+        "value": "/m/018y9t",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a2a7f4086cae2b00d51722c3cb7f659a78bf4fcb",
+       "datavalue": {
+        "value": "18886",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "f9c325e4c1b7feaa81ee2122979dc857fd3899c9",
+       "datavalue": {
+        "value": "1288352",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "1fb9685c805be04cde0bdb75382d44a3763f8664",
+       "datavalue": {
+        "value": "1340201",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "4dc04b790d238a28d05f1a728859a6f7e6d7fce4",
+       "datavalue": {
+        "value": "5279114",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P846",
+     "P6366",
+     "P646",
+     "P842",
+     "P5055",
+     "P838",
+     "P9157"
+    ],
+    "id": "Q713$9EA2D3C6-75CD-434B-93BA-BF5F63BA3B66",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "429df3a651bd5917f6dd3de0127903c9ed9526ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6957,
+       "id": "Q6957"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q713$50F1AFDE-4DFF-4E61-A0C5-9F9DC26978D0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a3a79686bcb78a5d3915d9be7f3414e5c0798dab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6957,
+       "id": "Q6957"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q713$BB08DC3D-60AD-47B7-951E-4BF043961C5B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Microdictyon",
+   "badges": []
+  }
+ }
+}

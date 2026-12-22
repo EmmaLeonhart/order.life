@@ -1,0 +1,117 @@
+{
+ "pageid": 39079,
+ "ns": 860,
+ "title": "Item:Q7217",
+ "lastrevid": 292895,
+ "modified": "2026-12-22T16:00:51Z",
+ "type": "item",
+ "id": "Q7217",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thylaca"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7217$48652768-3497-4BF7-B2C6-5A6A5B8E3B9D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e6d6496b11f12e85e9de8c559095d50a6f0d2f4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1161,
+       "id": "Q1161"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7217$0999F4BC-1D3D-40F9-ABC4-2AB67135210D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "601e490b575b083c3a7184f1cd179d5ce7cd668e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1161,
+       "id": "Q1161"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7217$E41E1BFC-F863-48AC-A323-6356D6E2BF69",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bd2ec936f42284be1148f3e8dce4bf00496f7ca9",
+     "datavalue": {
+      "value": "Q123102",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e2b5d3b9b8cde3ef1101a3b47dea09cc5d93ce0f",
+       "datavalue": {
+        "value": "Thylacine",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7217$3CED9E47-DFE0-400D-B03D-DCCD69CCF3C6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

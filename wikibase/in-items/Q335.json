@@ -1,0 +1,242 @@
+{
+ "pageid": 14436,
+ "ns": 860,
+ "title": "Item:Q335",
+ "lastrevid": 290983,
+ "modified": "2026-12-22T06:04:30Z",
+ "type": "item",
+ "id": "Q335",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Calcidoros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Aristos, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "eed13d28574f821dc3eab14c3b314d92c1a9b9a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 329,
+       "id": "Q329"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q335$CC52E315-DCB2-422E-AC4F-420B6F85F0B3",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f6b3c8c60a414c313f08ccde9f2ca379147041be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 334,
+       "id": "Q334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q335$23A62BDE-A120-42C5-8EE4-09968AFFF86E",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f0c72240183a71ca9e2ca70b5fa29081440776aa",
+     "datavalue": {
+      "value": "26e30c3e-3f55-4880-a14f-00b4ab9075c2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q335$CCDEA5E3-CE41-46FF-8C5B-2527E29EB856",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "bac6d982021e4aa2635e7bf4cd612e5cfece4194",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 329,
+       "id": "Q329"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q335$408EF289-1B74-4A5A-8AD0-513394F47A39",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q335$8BACB98A-02A3-4A2E-B056-DBF6E0531DE5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2aa6fd23da0c478962ea20aafdf20d89893cc511",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 334,
+       "id": "Q334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q335$2EA7C654-C75A-4D05-81BE-CA89CB707DC5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "fc028e4204ecc3b39118159008060bc4aea2bc5d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 330,
+       "id": "Q330"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q335$7C642209-370B-4201-942D-1AEDD5E04FC0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "592acbff04dfe4cc93cb25268fcc1e6922833715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2919,
+       "id": "Q2919"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q335$A08624A7-5B76-44E2-9A50-24C7FCF0B366",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Calcidoros",
+   "badges": []
+  }
+ }
+}

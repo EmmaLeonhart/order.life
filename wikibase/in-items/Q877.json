@@ -1,0 +1,318 @@
+{
+ "pageid": 29608,
+ "ns": 860,
+ "title": "Item:Q877",
+ "lastrevid": 293879,
+ "modified": "2026-12-22T17:39:15Z",
+ "type": "item",
+ "id": "Q877",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arandus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Vater's son, in the Gaiad (chapter 52)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "01f39745fb54b3f2d1ea261b50e8c7d6c48342fc",
+     "datavalue": {
+      "value": "59b9edfc-2197-4df0-9009-57fdf7a5d8a3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q877$FF65391F-76C2-48F1-BEA7-86F1D04650C8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a6eb536a595333637a8e87ecc5865eff86d35080",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 876,
+       "id": "Q876"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q877$F088AC1D-1C82-41E9-9941-D590400092B5",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q877$2E40052C-E3EE-4661-B05E-708E4C0C68FE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c8da604a6ac226dac8c5a18304dc12729c176a3e",
+     "datavalue": {
+      "value": "Q762648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cb6b262f4ff798fd47cfff581fa83c8762514b20",
+       "datavalue": {
+        "value": "Arandaspis prionotolepis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "477c45e7d80b9060495500092152878d4754975a",
+       "datavalue": {
+        "value": "/m/0dd799",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "2a908a0d24dd9dddd5814bdaabc1227f1c6c702d",
+       "datavalue": {
+        "value": "150088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "9a05022244b086d7ee8e7009978f753479db62b0",
+       "datavalue": {
+        "value": "4815492",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "1ceb785811142c9b6700244827d4da4d45614081",
+       "datavalue": {
+        "value": "24215605",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "7c71b4dd1177fed20cdf7b888fb134721a9b83b7",
+       "datavalue": {
+        "value": "11081634",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ba2c9a3ddba37996e5a42f7b91b2fee5abd491ba",
+       "datavalue": {
+        "value": "2777923803",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "7fa5e4c2de99e41031352f071207b04243520f17",
+       "datavalue": {
+        "value": "4142155",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P830",
+     "P5055",
+     "P6366",
+     "P9157"
+    ],
+    "id": "Q877$B6C4926E-0869-4FE1-8DCA-4B47A8C020DC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "112231caf14fe13bed66cac98712b36762f1ed8c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7060,
+       "id": "Q7060"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q877$4B70F577-F823-467B-B577-1DDB24D50814",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cb178115b2ce3746df1b117fac9a870fa5c42353",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7060,
+       "id": "Q7060"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q877$132F5205-C913-465A-A301-8EF7C2EBFAB5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Arandus",
+   "badges": []
+  }
+ }
+}

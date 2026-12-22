@@ -1,0 +1,159 @@
+{
+ "pageid": 38951,
+ "ns": 860,
+ "title": "Item:Q7089",
+ "lastrevid": 292767,
+ "modified": "2026-12-22T15:47:54Z",
+ "type": "item",
+ "id": "Q7089",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ophia"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7089$90D2571F-2FF6-48B4-A22A-D8873DD04915",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8beb915c6bf4802c552349d06597ecb1e535174d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 950,
+       "id": "Q950"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7089$70A7CF03-F1BD-49AE-9E26-0A7718697EB6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b749ca5e10795663b4286e417cc8c5de2c837849",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 950,
+       "id": "Q950"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7089$2EA7D1EA-1B21-4640-9977-0000CFC0C1CD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9114466c524cf019f69fe6ffc114ab441e7bdbae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 949,
+       "id": "Q949"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7089$5D69F04F-0847-4303-A085-A3DA52DB54FC",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5a4cb83d948b709aa93d5d169cf775016fc5d1b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7088,
+       "id": "Q7088"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7089$0CB74954-1578-499C-A721-6F979E051B0B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4f721ba2b73d4369ead3deb3ea78d427ecd4111f",
+     "datavalue": {
+      "value": "Q740217",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0c2f2ea755561ddd2574d71c47bd53060df18fea",
+       "datavalue": {
+        "value": "Ophioglossaceae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7089$B51CEE7F-7638-4972-BFD8-65D735C42B0B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

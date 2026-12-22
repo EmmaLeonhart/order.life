@@ -1,0 +1,117 @@
+{
+ "pageid": 38904,
+ "ns": 860,
+ "title": "Item:Q7042",
+ "lastrevid": 292720,
+ "modified": "2026-12-22T15:43:09Z",
+ "type": "item",
+ "id": "Q7042",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Corbiculaceos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7042$5CBE44A7-A3A6-440B-8BE7-0C195E6BF5F5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b7e7009d89ce93b133e8bf0859f2ec095f2f9244",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 848,
+       "id": "Q848"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7042$7ACFA05F-D43C-4A14-A33F-2A143CDCEA65",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1cfae18a5cbe4d27621f23eaab7587acd4ff47fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 848,
+       "id": "Q848"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7042$C68C7E79-830C-4FFD-B77E-755AAA31F888",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3794612abc63d3f5c72cb9abb5207a242e7c0c47",
+     "datavalue": {
+      "value": "Q1796597",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "00f6038eb3c5106864f5db4fdee45f3c9dff6685",
+       "datavalue": {
+        "value": "Corbiculidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7042$5901BF9C-5E0B-45B3-BA9D-8DBC9174C3F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

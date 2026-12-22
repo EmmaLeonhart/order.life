@@ -1,0 +1,465 @@
+{
+ "pageid": 30850,
+ "ns": 860,
+ "title": "Item:Q2119",
+ "lastrevid": 282059,
+ "modified": "2026-12-15T13:51:47Z",
+ "type": "item",
+ "id": "Q2119",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry VIII"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "هنرى التامن كونت فالديك"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Хайнрих VIII"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Jindřich VIII. Waldecký"
+  },
+  "de": {
+   "language": "de",
+   "value": "Heinrich VIII."
+  },
+  "es": {
+   "language": "es",
+   "value": "Henry VIII, Count of Waldeck"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Henri VIII de Waldeck"
+  },
+  "hi": {
+   "language": "hi",
+   "value": "हेनरी अष्टम, वाल्डेक के काउंट"
+  },
+  "it": {
+   "language": "it",
+   "value": "Enrico VIII di Waldeck"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "Henry VIII, Count of Waldeck"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Henry VIII av Waldeck"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Henry VIII, Count of Waldeck"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Генрих VIII фон Вальдек-Вильдунген"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the king who heard Cromwell, in the Gaiad (chapter 259)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "439e5e93e2b9b0fdf5044f59b0d681c1223b2c40",
+     "datavalue": {
+      "value": "29e9cc08-d225-489d-8d1b-6d1a441bbda6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$6E387068-ABA1-4D9A-8A1A-27A30751C59C",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2119$2258FEE5-67E1-478C-B0E4-B792E77096DC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4755dd01e845f75700e6fe044f09a06d92ebe0d9",
+     "datavalue": {
+      "value": "Q126342",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "fd15b9c4840b40985f59d7ca07e1aa0260b56502",
+       "datavalue": {
+        "value": "Henry VIII",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2119$B79D76B9-193A-4CCA-B6FA-B31390304B11",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "27767c8c711bf19ce50fd15bddf502d86a1d31f7",
+     "datavalue": {
+      "value": {
+       "time": "+1465-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2119$0A32F5AB-EAC1-47CC-9AE5-3303CCAE4D99",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a75128d66ed697481ca8ce88a9865b6b4361de1f",
+     "datavalue": {
+      "value": {
+       "time": "+1465-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2119$ED0DC454-874A-4C3A-BCA4-0885735C5C59",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f0d201ad3c8793e48bd652c8969b9579f4148ce4",
+     "datavalue": {
+      "value": {
+       "time": "+1513-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2119$B02A4165-D80C-4480-8C4E-78CC555D69C4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c64f6a910178fa0c22689186a570029319b8e4e2",
+     "datavalue": {
+      "value": {
+       "time": "+1513-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2119$491F5F67-F7CE-4BD0-9D69-EDCE35625194",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "d58ebedc19274df49d8c0da58bd435e6a4657f2f",
+     "datavalue": {
+      "value": "Henry_VIII,_Count_of_Waldeck_(1)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$41B7CDF5-DBB2-4652-843D-63C355473E32",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "ae2e5a88c105eedee034115d66452446c45a608f",
+     "datavalue": {
+      "value": "Waldeck-169",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$48909DBB-43E5-4810-805A-A4013D707C4A",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "2b11a72ec5f194bd168192d91e779d7471ed2c8e",
+     "datavalue": {
+      "value": "/m/0h_9dmn",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$ED86C157-CA1A-44B3-849D-0696A9876B58",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "e7c308d32f545935995a298661a3d88260e8285b",
+     "datavalue": {
+      "value": "I00023494",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$DB32AEF9-349C-4565-94BE-23DAC73792AE",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "065724d5178bc0f71bba032d4a06c510a092d6d0",
+     "datavalue": {
+      "value": "2346085",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$6644AF9C-4FA8-40B8-B071-319CD77E53F5",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "3d416fb0239413d89e5e454cc5c62428e6a1ed09",
+     "datavalue": {
+      "value": "615845",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$FE1A6E6F-800F-45D6-ADC0-53622CF86E1D",
+    "rank": "normal"
+   }
+  ],
+  "P7929": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7929",
+     "hash": "2138f6bc5b00dd0637c4840d2ceac7b5ec46619f",
+     "datavalue": {
+      "value": "p=heinrich;n=von waldeck wildungen",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$9B6C646C-D083-4790-9E5C-9FB4519B3E94",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "874c1128218272eafc89809114d7a8c4d5cc23ef",
+     "datavalue": {
+      "value": "1402365241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$68580076-11DE-4FB6-BAF1-EE4722E1A871",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "6bfea63977f6f6fde52d179140f2aa6618980780",
+     "datavalue": {
+      "value": "565178467190135190001",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$9AB671F8-130E-4CBB-860B-6617ED1AF769",
+    "rank": "normal"
+   }
+  ],
+  "P13226": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13226",
+     "hash": "e30d075a930b81a729d7b4f0db4bcf007351bc9b",
+     "datavalue": {
+      "value": "23041",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$E4A20EC5-6855-44E0-B1AC-D0EDC5B61EA9",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "91c7508d6d317a1dcd8fbe68fb7a5b39578a1bf6",
+     "datavalue": {
+      "value": "1402365241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2119$E3C08717-B43A-44E6-AA3B-756789506195",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Henry VIII",
+   "badges": []
+  }
+ }
+}

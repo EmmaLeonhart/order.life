@@ -1,0 +1,305 @@
+{
+ "pageid": 14183,
+ "ns": 860,
+ "title": "Item:Q82",
+ "lastrevid": 292338,
+ "modified": "2026-12-22T09:42:26Z",
+ "type": "item",
+ "id": "Q82",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dipana"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Arka, in the Gaiad (chapter 16)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ed5474963a88a5f69e7eb220e92285e56217c617",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 79,
+       "id": "Q79"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q82$9AA6C819-A443-4A7D-A053-955C5639A3A6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3f2bd48b5dcf18e652d1f8ced393a1d4ac96b5e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 83,
+       "id": "Q83"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q82$C70824CE-E628-4952-985C-D8B47970A8CD",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d4acec8f1c7f6b40af51f0f0f03d67027e22dc02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 84,
+       "id": "Q84"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q82$4A6F50C3-9B44-4CDE-81BF-E4D28F611148",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "f3d4e08dad2b4a01664cd625034ff9270db8a61d",
+     "datavalue": {
+      "value": "2ad88063-70ae-4eb7-9c08-3ceff0725629",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q82$E4D82E94-9491-4A6D-822A-236F3A2F49B1",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "c755ed7329f9c0850919fd4a8ce8faee307bdcc0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2851,
+       "id": "Q2851"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q82$2CABCB61-9312-4E6D-8AA8-434900EC064D",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ac9d5d1f41772f6965218577c28482ab2c596801",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 79,
+       "id": "Q79"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q82$C4CEBB3D-C5FF-427F-B164-FE32AD86C144",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q82$6CEE7589-5593-4015-8E10-3AF2718D6C71",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4de65b1fae7cd72a6d2544071cbd6765b5b8c1df",
+     "datavalue": {
+      "value": "Q24862848",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9fe4b7acb2f1eb7dd4184f1fb52e67e435fd3d0f",
+       "datavalue": {
+        "value": "DPANN",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "65f5e842eedeb7059a6d09a80d08b2bfeceb81e5",
+       "datavalue": {
+        "value": "51375420",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "c373f8ec6c70ab352aa8a814aa35c9e07c4da225",
+       "datavalue": {
+        "value": "/g/11bw4yclrm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "7f8a622b3c5b8ebdd0ffb7ee9f6514db5e3d4750",
+       "datavalue": {
+        "value": "C4128725",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "95bc7e7886e080c90fe3775c2bcb6d8eca508f73",
+       "datavalue": {
+        "value": "5877687",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P2671",
+     "P2892",
+     "P9157"
+    ],
+    "id": "Q82$9A903C7E-C39D-4DD5-9860-E460D123FFB3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Dipana",
+   "badges": []
+  }
+ }
+}

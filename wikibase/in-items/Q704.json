@@ -1,0 +1,841 @@
+{
+ "pageid": 29435,
+ "ns": 860,
+ "title": "Item:Q704",
+ "lastrevid": 292267,
+ "modified": "2026-12-22T09:34:59Z",
+ "type": "item",
+ "id": "Q704",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Brachios (brachiopod)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "5f5e2380a2f1981157db4e32421e06ec7d5f3505",
+     "datavalue": {
+      "value": "28ff66ec-f2d4-53af-80a1-7b8de06da9b6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q704$39324B6A-15B6-4ECD-BA2E-B2765B0690DB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e83192f123cf2bd0b310d1d737c162f44d5e7bf2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 586,
+       "id": "Q586"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q704$1239FDC1-8C6B-4F19-814F-5427DD5A43AF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0a5a9fbc01601cfbff995ee493db088d5995cc69",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 585,
+       "id": "Q585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q704$BF19689E-5CAE-4700-8C6B-89CCAD00785C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q704$153D82C6-6C00-408F-8D52-B25456C24ED9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "598e261a1f043498ccc5ccbc15f05a095ceccfc7",
+     "datavalue": {
+      "value": "Q178272",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "df80f8fa957f02f9eb0b2092403462aa6b9813ac",
+       "datavalue": {
+        "value": "Brachiopoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "73e88bcf1131acb01b090f79a1f46496348f70e6",
+       "datavalue": {
+        "value": "/m/0bvdq",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "7f9ccfab3525c67c07da9eb69529b0ccab870df4",
+       "datavalue": {
+        "value": "156755",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "2495e17574530f9fc41e7641df056b14c7ef82a2",
+       "datavalue": {
+        "value": "7568",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "6ef4b3d14d57803ed87b91c0f2c64b4c9b5a369c",
+       "datavalue": {
+        "value": "1498",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "1179aaa28f408c3bdaaaa15408ca670de50c705b",
+       "datavalue": {
+        "value": "1803",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "42eb1faa4189e62e6217a173ee97cd4eca88f86a",
+       "datavalue": {
+        "value": "4998",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "476d82789c15d96e81d46b409281e4668bcd971f",
+       "datavalue": {
+        "value": "5000027",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "daa0215517996725d73f722bb22619e9659fe171",
+       "datavalue": {
+        "value": "26322",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "d54d8579399352440d6ae88cb069eba936413361",
+       "datavalue": {
+        "value": "300265689",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "70f1ebef526958290a8d1823bbdf77d56251731e",
+       "datavalue": {
+        "value": "122158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "ebe524423f5b3f3027846e1c592a5ad82c687834",
+       "datavalue": {
+        "value": "1BRACP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "b99ed17b269e784d6bcdb1460f0cb3074d06c683",
+       "datavalue": {
+        "value": "sh85016241",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "57fc5bc5e7c90a320c428ecc689fd640de663a66",
+       "datavalue": {
+        "value": "d1f698a7-c4d1-4097-adea-c0f66d7473bc",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "5a40f0ce5654f6538228a731db0cba1df464ed23",
+       "datavalue": {
+        "value": "Brachiopoda",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "725ce1766cf9ccf0fbf1bc729a0aa05265b837bf",
+       "datavalue": {
+        "value": "4143034-7",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "29e9f903ca7e1ccd8eecc778c81b967bc8e1e09d",
+       "datavalue": {
+        "value": "animal/lamp-shell",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "36a7cd2b3364facf6d3cbf4402b0a64c1fb1b249",
+       "datavalue": {
+        "value": "230460",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "58e81798e61dc3391b10e8f9c99ed919bd6ade8b",
+       "datavalue": {
+        "value": "008782",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "e8d2037d4016449a0f502b33941bb5685efdf3bb",
+       "datavalue": {
+        "value": "brachiopodes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "13f22ed1a13da47d1f2c8e4ff9b086cd64463581",
+       "datavalue": {
+        "value": "107",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5395": [
+      {
+       "snaktype": "value",
+       "property": "P5395",
+       "hash": "bc21dfcc1659234dee0c11323a1381cb8c744831",
+       "datavalue": {
+        "value": "brachiopoda",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "9807207b04e6f77906207ddaffa4856000defc73",
+       "datavalue": {
+        "value": "3145326",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "d279a58024c8d81ff15e7fdd87607ec959d104c8",
+       "datavalue": {
+        "value": "0085950",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "097632d9f08498e30e849e7f763ef027ed2ca67c",
+       "datavalue": {
+        "value": "64",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "74e2d6d4eecf15e61f139b3b671aec2afeb348a7",
+       "datavalue": {
+        "value": "scot/14168",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "747efdaca843e4214db1ef236cded0f8e72e3b49",
+       "datavalue": {
+        "value": "110",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2347": [
+      {
+       "snaktype": "value",
+       "property": "P2347",
+       "hash": "8d1a183b89f81ea6e5e222853c9fadf53188d719",
+       "datavalue": {
+        "value": "14029",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "fa1286bde51ef712c948fe47c242aac8914c9412",
+       "datavalue": {
+        "value": "176",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8061": [
+      {
+       "snaktype": "value",
+       "property": "P8061",
+       "hash": "9bcf5992d96c3062299cf64115659bb98c67907a",
+       "datavalue": {
+        "value": "c_1046",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "1fe15dc9c69b9d171d499e60108892f2dbac339f",
+       "datavalue": {
+        "value": "9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2581": [
+      {
+       "snaktype": "value",
+       "property": "P2581",
+       "hash": "e75c79133e462c65b44f917b55dad83f8edd07f4",
+       "datavalue": {
+        "value": "00012614n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "de7f4e9ec11be9e72e5bf9a4f6b784c85d5dfd60",
+       "datavalue": {
+        "value": "19036",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "50d027d4129cb0cce2269d6767621d4df4efad5a",
+       "datavalue": {
+        "value": "120493964",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "aebcc6cb58413d00aa992a406cdebf862d2bd07f",
+       "datavalue": {
+        "value": "987007283970505171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "60398002c70d65357754394f2843564b256282bc",
+       "datavalue": {
+        "value": "Brachiopoda",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "df67598b4b45c63dacdeca1c8eed0eb8bba2bd56",
+       "datavalue": {
+        "value": "armfotinger",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "5e2bc52d9ed73840e9fd9319c00462860f979e88",
+       "datavalue": {
+        "value": "brachiopoder",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "94e699e033b85e396d98d8ceb1c6abc2e903bf77",
+       "datavalue": {
+        "value": "armfødder",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "8c2b99a5ea2d5b86cfd1565727362e36533ebd48",
+       "datavalue": {
+        "value": "ph262574",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "9b87aa767271fe37d06cb930b54dc631abce197f",
+       "datavalue": {
+        "value": "02318139-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11130": [
+      {
+       "snaktype": "value",
+       "property": "P11130",
+       "hash": "8bcfdc670cb598bde18d6a6d1b0c30a0b4aa9f5c",
+       "datavalue": {
+        "value": "brachiopod",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P11130",
+       "hash": "ae5b04934723c18df214656e26009bb0b537a10e",
+       "datavalue": {
+        "value": "lampshell",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "064831c92a62c6b783fdd6675b5ad74611ad6480",
+       "datavalue": {
+        "value": "braquiopodes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "9f53c4a0941f2f9b44c88bd0a4ca7276112196d0",
+       "datavalue": {
+        "value": "826261",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "76515deee951aef9972fa0f217eec13cc685b112",
+       "datavalue": {
+        "value": "19049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "291156253f875f84fab5192425703aa437206456",
+       "datavalue": {
+        "value": "10044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "fc127b4058cfd3bded194f56a1f4c0a1d11e34f2",
+       "datavalue": {
+        "value": "5497",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "53c41067e2181e9286bad172f9c6db473899aa09",
+       "datavalue": {
+        "value": "concept/83513af0-35d4-4201-a99f-ae74fe1aaa99",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13750": [
+      {
+       "snaktype": "value",
+       "property": "P13750",
+       "hash": "0d863d6b590ad14eb57921bc9c20c239e59db9ab",
+       "datavalue": {
+        "value": "7080",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P815",
+     "P685",
+     "P830",
+     "P850",
+     "P1051",
+     "P1939",
+     "P842",
+     "P1014",
+     "P3151",
+     "P3031",
+     "P244",
+     "P2752",
+     "P4024",
+     "P227",
+     "P1417",
+     "P4728",
+     "P4746",
+     "P3219",
+     "P5055",
+     "P5395",
+     "P2924",
+     "P1296",
+     "P7346",
+     "P7033",
+     "P846",
+     "P2347",
+     "P8707",
+     "P8061",
+     "P3606",
+     "P2581",
+     "P508",
+     "P268",
+     "P8189",
+     "P6039",
+     "P4342",
+     "P8313",
+     "P691",
+     "P8814",
+     "P11130",
+     "P12385",
+     "P9157",
+     "P12596",
+     "P13591",
+     "P13750"
+    ],
+    "id": "Q704$D65986C6-5EA3-4986-90D2-773B7335E1A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Brachios (brachiopod)",
+   "badges": []
+  }
+ }
+}

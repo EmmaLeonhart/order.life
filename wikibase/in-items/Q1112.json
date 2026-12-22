@@ -1,0 +1,297 @@
+{
+ "pageid": 29843,
+ "ns": 860,
+ "title": "Item:Q1112",
+ "lastrevid": 294345,
+ "modified": "2026-12-22T18:26:25Z",
+ "type": "item",
+ "id": "Q1112",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shonisauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the whale-sized ichthyosaur, in the Gaiad (chapter 85)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0a25c2f4a996c6200a1427d96222455cd40f8e07",
+     "datavalue": {
+      "value": "d481c6dd-c05f-48ae-916f-339c29d0af1b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1112$8EC99255-F3B0-4873-A489-0C365371B190",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1112$E7D1D98F-2EF8-4ED1-94FC-87FFD2EBF474",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ef501b74ac0859115dc3874dfe241f72738ad390",
+     "datavalue": {
+      "value": "Q132554",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ca86e5b925308cea44093b444c912461109451ab",
+       "datavalue": {
+        "value": "Shonisaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2508179f10bb2c03b9bfe56b6f81e09bf86d5955",
+       "datavalue": {
+        "value": "/m/08r9lv",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1bb563add6eb86a25ae3abbc15950019902da71a",
+       "datavalue": {
+        "value": "36572",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "9eca4dd976e063feedc14b4bd45a8003b5a9478f",
+       "datavalue": {
+        "value": "4818005",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "34db79009c3cc4edd57c29434bc50ecb516c79ac",
+       "datavalue": {
+        "value": "1295685",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "63fde6b31d638c17005884c26e392c540f192c46",
+       "datavalue": {
+        "value": "704136",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "44a0e2e1dc72e1af779fe254ddf1d4d707ea5689",
+       "datavalue": {
+        "value": "2777640933",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "371dac2b9fa15064208f33f90973eca5b2ad0c9c",
+       "datavalue": {
+        "value": "prehistoric-wiki:Shonisaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "a502b58adeddb5e11fbbeb739f9ab49fb4a3edd6",
+       "datavalue": {
+        "value": "4946526",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "e5ae0cc5440ce35bf82af30e3bc974b5f08a7fc3",
+       "datavalue": {
+        "value": "STCDD",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P6262",
+     "P9157",
+     "P10585"
+    ],
+    "id": "Q1112$820BB53B-13F3-432A-AD6F-DA378E37280E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7c46797459c2617881a61509bcbc78dc2359c303",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7170,
+       "id": "Q7170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1112$5F3772BF-BC6C-4081-97C6-7767F5079F23",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "10d4643bd485546e84333bfa8d74dd32150fea73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7170,
+       "id": "Q7170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1112$296711BF-02BE-435B-904E-E024D5E4AA5A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Shonisauros",
+   "badges": []
+  }
+ }
+}

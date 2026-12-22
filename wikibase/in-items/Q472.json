@@ -1,0 +1,474 @@
+{
+ "pageid": 14573,
+ "ns": 860,
+ "title": "Item:Q472",
+ "lastrevid": 291065,
+ "modified": "2026-12-22T06:22:22Z",
+ "type": "item",
+ "id": "Q472",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fuxi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Arthur Ironfoot, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c016325e65c6506696a0f976e3c2dace2552d4a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 464,
+       "id": "Q464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q472$B96F26F5-83B9-4984-A0F9-4B087207C861",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "90f81c1340fea362bdc66a8babf19cad350a4470",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 471,
+       "id": "Q471"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q472$E25C6CDE-14E7-43DA-942B-63778A4C979D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c1284e93bc3847ad2ab68eefb715533110c32df1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 473,
+       "id": "Q473"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q472$69B7E8AD-5346-42D7-B051-ECCFA0EA0514",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "12eeab6eb100698a504f3891eed6bb0461e089c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 474,
+       "id": "Q474"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q472$122D7283-747E-4C93-8104-CDED0921C8BE",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8237a69bc13054484612bfa7e407e2149b70dede",
+     "datavalue": {
+      "value": "97b0acf1-8014-432c-a6f3-721d5bf26827",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q472$A9A17377-A96C-4B6A-8EAE-FD1ABEB6BECC",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "eb3ae18dd8e3222bc4695eef5ead58661f371699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 464,
+       "id": "Q464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q472$0F159105-B0BE-4F4F-AAF5-805BF1DB6C3A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q472$6EAAB9BF-3178-4BD0-8878-B439BB241AFE",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "9c06e013d13d4692cbeddc5bb460ee9466a9b052",
+     "datavalue": {
+      "value": "Q236972",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8efdec6d1ec029e60bebd02c749e11e53171fc50",
+       "datavalue": {
+        "value": "Fuxi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b0d5467288c5b9ddf567851c99edae5ee467f11e",
+       "datavalue": {
+        "value": "/m/0163ww",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1187": [
+      {
+       "snaktype": "value",
+       "property": "P1187",
+       "hash": "c8174063a5ccea01bc49c22ef9d45fc91230b261",
+       "datavalue": {
+        "value": "A008910",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "39b1d98a9597e85cebdb23ac7a70dfea5b46a123",
+       "datavalue": {
+        "value": "4726552",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "77b51717dba60d9974649b7626dfdabd5c33770a",
+       "datavalue": {
+        "value": "topic/Fu-Xi",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5905": [
+      {
+       "snaktype": "value",
+       "property": "P5905",
+       "hash": "a3381baadebbf916e9c1f6410803fdf6b4882a20",
+       "datavalue": {
+        "value": "4005-128188",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3553": [
+      {
+       "snaktype": "value",
+       "property": "P3553",
+       "hash": "1d4fc368dc76988a84a44cb6dec49d9d408fccb1",
+       "datavalue": {
+        "value": "20007563",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "49288666d249fb0aac2c61510582370c602ba8ed",
+       "datavalue": {
+        "value": "3903401",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10297": [
+      {
+       "snaktype": "value",
+       "property": "P10297",
+       "hash": "4f974e92fa545d4418d44419430562cbd888e4b0",
+       "datavalue": {
+        "value": "m0163ww",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "b9acab95719e0d4a99d06e1182ae81fcd9300be2",
+       "datavalue": {
+        "value": "136554",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "07d81e2153208cff18260600e009a3221e03cd28",
+       "datavalue": {
+        "value": "535616",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8636": [
+      {
+       "snaktype": "value",
+       "property": "P8636",
+       "hash": "e60c1b2c7206a2916f3ed5f9cabf609f20f2b7c1",
+       "datavalue": {
+        "value": "F/fuhhe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "45048f47279c8611a4f9983f70cb3ec5c1fafe82",
+       "datavalue": {
+        "value": "2vluwJ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "d370e449d283d072ecc1bfb9e91604c61b182b31",
+       "datavalue": {
+        "value": "31o2AY",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "513fa1515c5cd802f158acde3a9c42735df1a790",
+       "datavalue": {
+        "value": "Q297805",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2600": [
+      {
+       "snaktype": "value",
+       "property": "P2600",
+       "hash": "216cf17629d8bb110e49782f2f3160f3b35b2998",
+       "datavalue": {
+        "value": "6000000130191678854",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P15129": [
+      {
+       "snaktype": "value",
+       "property": "P15129",
+       "hash": "386af14a4e3eb5c74193ce2ad46db621028ff5f1",
+       "datavalue": {
+        "value": "CUL/伏羲",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P1187",
+     "P2924",
+     "P1417",
+     "P5905",
+     "P3553",
+     "P7305",
+     "P10297",
+     "P10565",
+     "P8636",
+     "P14541",
+     "P11493",
+     "P2600",
+     "P15129"
+    ],
+    "id": "Q472$E3F128A2-3B54-4364-B30C-FBFDFAC70442",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "d318702138a394b58464754ef161708df7b38c08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2955,
+       "id": "Q2955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q472$E8736BFA-C07A-4FED-9053-55C28EFFDC5D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Fuxi",
+   "badges": []
+  }
+ }
+}

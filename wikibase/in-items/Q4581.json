@@ -1,0 +1,100 @@
+{
+ "pageid": 36370,
+ "ns": 860,
+ "title": "Item:Q4581",
+ "lastrevid": 288497,
+ "modified": "2026-12-15T19:10:35Z",
+ "type": "item",
+ "id": "Q4581",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 81: The Eve of the Cup"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4581$5F1E9428-482C-4464-8E2D-C7B66574A374",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0518e95b39897864fb5ed301afb76ce4489e249b",
+     "datavalue": {
+      "value": "81",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4581$024C9E36-1547-4D0D-A8AA-B516CADCF6C4",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "00c5d70da996ffe079f7b2cd01bc2c047856109d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4580,
+       "id": "Q4580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4581$413AA0FB-EACB-4FC3-B3D2-1FA5E5938237",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f5023bfa96f0d267b16bebab40cdb1b00df3118d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4582,
+       "id": "Q4582"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4581$F6A3D0FF-C068-444A-8279-A3A13D6CE560",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

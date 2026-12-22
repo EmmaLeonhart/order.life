@@ -1,0 +1,117 @@
+{
+ "pageid": 38807,
+ "ns": 860,
+ "title": "Item:Q6945",
+ "lastrevid": 292623,
+ "modified": "2026-12-22T15:33:32Z",
+ "type": "item",
+ "id": "Q6945",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tryptophana"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6945$49841347-51E6-4264-B4AF-76784696AD22",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f055d65b5aa2e7cc829d7192e9e971bc10cce0b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 677,
+       "id": "Q677"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6945$5777B88C-1CA2-4A61-9EC0-5617F0383850",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bf12a44757605ea53ae6b591db7bebbb97f18f0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 677,
+       "id": "Q677"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6945$DA0AC2A2-7E34-496C-B558-39186529D287",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0633caa51e14e2e7dd57663c909776b249c6b5d2",
+     "datavalue": {
+      "value": "Q181003",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1d900e682681abb2618b1cfe634d2cb6281c73d8",
+       "datavalue": {
+        "value": "tryptophan",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6945$92409483-C0C1-4330-BF93-122B75DB1650",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

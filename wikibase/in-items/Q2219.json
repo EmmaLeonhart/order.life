@@ -1,0 +1,1213 @@
+{
+ "pageid": 30950,
+ "ns": 860,
+ "title": "Item:Q2219",
+ "lastrevid": 282154,
+ "modified": "2026-12-15T13:58:59Z",
+ "type": "item",
+ "id": "Q2219",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Baal Shem Tov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the Master of the Good Name, in the Gaiad (chapter 283)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "541f59a255a107556c8fd6878bb1f095cd071ed0",
+     "datavalue": {
+      "value": "143c6a7b-2781-4ba9-bedb-16f09a958167",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2219$8B615DB7-22CC-4A08-89D0-26F1F299C2FC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b19c4758a5ba314e94bee75afee82d6e08438a10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2218,
+       "id": "Q2218"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2219$0688D3C3-D256-4EBE-AD72-63B6BC3E1F7A",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2219$E6F797D3-DB43-4FAA-BAE6-2913D15B3861",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "545eef954908908ff882806bc289fb042a5141ad",
+     "datavalue": {
+      "value": "Q319062",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "21afe90ddc8a4b1d67c34d603222eeafbb672572",
+       "datavalue": {
+        "value": "Baal Shem Tov",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "b5781e85d1ced8e523fe844085cd27a28f6137bb",
+       "datavalue": {
+        "value": "64812822",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "55f942a23a2484a972d4d674481c7130206cada7",
+       "datavalue": {
+        "value": "210849334",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P213": [
+      {
+       "snaktype": "value",
+       "property": "P213",
+       "hash": "cb1db5fcedfd859924602a09f9468c88a69afe46",
+       "datavalue": {
+        "value": "0000000116599183",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "ceb9337e1fa72221691b7ca2150fca26f6ec498a",
+       "datavalue": {
+        "value": "119235587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "f39ac3192aace6898376d48453355361ee53b23e",
+       "datavalue": {
+        "value": "jn19981000178",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "ccff89efe0c8cd3ce651c4677c3dfbd3bc53388c",
+       "datavalue": {
+        "value": "/m/0144jp",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "f66bdcbce2569e236002f310999f9bfb431d6d83",
+       "datavalue": {
+        "value": "12482683f",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "ede0858d9b04cd00aec5470497a81a98a0a59042",
+       "datavalue": {
+        "value": "n80067290",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1207": [
+      {
+       "snaktype": "value",
+       "property": "P1207",
+       "hash": "3e13674aa72304b644b27df13ed3f72038fff1c0",
+       "datavalue": {
+        "value": "n96205628",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P409": [
+      {
+       "snaktype": "value",
+       "property": "P409",
+       "hash": "e51bf8872e42e83e6af48651b8f463271605bf77",
+       "datavalue": {
+        "value": "36580873",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1017": [
+      {
+       "snaktype": "value",
+       "property": "P1017",
+       "hash": "c11e2c9da1e06989b38f70f3774df66036d2a2ca",
+       "datavalue": {
+        "value": "ADV10034446",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P906": [
+      {
+       "snaktype": "value",
+       "property": "P906",
+       "hash": "652d00b5bd038a1865fae0bdb05cb834808ea35f",
+       "datavalue": {
+        "value": "63711",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P269": [
+      {
+       "snaktype": "value",
+       "property": "P269",
+       "hash": "817c1129573953243687f1f60361f8ed64844b34",
+       "datavalue": {
+        "value": "027629023",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1006": [
+      {
+       "snaktype": "value",
+       "property": "P1006",
+       "hash": "bbbaadebf2bb8b7fca850c40aa2a1327e10bc907",
+       "datavalue": {
+        "value": "108111970",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1438": [
+      {
+       "snaktype": "value",
+       "property": "P1438",
+       "hash": "abf7639d1c1f7b6499e68f84db273222100b7222",
+       "datavalue": {
+        "value": "11862",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P648": [
+      {
+       "snaktype": "value",
+       "property": "P648",
+       "hash": "5d75bbd0ade2e53603194ad113e69dd7976e0cb7",
+       "datavalue": {
+        "value": "OL170830A",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "4df13659b85e9bc788be74b8bfa81742884593eb",
+       "datavalue": {
+        "value": "0034083",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "6e5c13a08f626d119e4e4c02d67e50dca552d037",
+       "datavalue": {
+        "value": "cnp01928500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "e5d23601f0994960a5e5c32b0759f539d8c7ed28",
+       "datavalue": {
+        "value": "cnp01346270",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2163": [
+      {
+       "snaktype": "value",
+       "property": "P2163",
+       "hash": "ed86aef7d40e2219d109fde406f1ca60e4465ed8",
+       "datavalue": {
+        "value": "1806072",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P949": [
+      {
+       "snaktype": "value",
+       "property": "P949",
+       "hash": "db70ca4ea2dfb984d0ce70f80267ba757d5d89a6",
+       "datavalue": {
+        "value": "000013874",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "db81b25c73d1a89a849a400179fc2d86cf6c7491",
+       "datavalue": {
+        "value": "1844220",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3710": [
+      {
+       "snaktype": "value",
+       "property": "P3710",
+       "hash": "1e5c85bfed101ee5acadebe2b762d49a3a574060",
+       "datavalue": {
+        "value": "19",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "a6ec71b7c2e872777ad763441928644b90fdeaeb",
+       "datavalue": {
+        "value": "biography/Baal-Shem-Tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "fb68bbe279119fa373c763d6f88c1efe72f097e4",
+       "datavalue": {
+        "value": "baal-shem-tov-fondateur-du-hassidisme",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "91f56e74c197ab90531cfea505bf00151d95aa84",
+       "datavalue": {
+        "value": "baal-shem-tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5587": [
+      {
+       "snaktype": "value",
+       "property": "P5587",
+       "hash": "50bd09a5d24406fcc7088b293e2daa1a529d6bc9",
+       "datavalue": {
+        "value": "53hkf1gp58thb74",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P434": [
+      {
+       "snaktype": "value",
+       "property": "P434",
+       "hash": "0ce36b594db1143400f610998d6f217129ec437b",
+       "datavalue": {
+        "value": "ab80ba0d-dc99-4599-b2ca-3c848888162d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1315": [
+      {
+       "snaktype": "value",
+       "property": "P1315",
+       "hash": "ad831b6b8bc330fcb1e2c25a844fcc68168742a5",
+       "datavalue": {
+        "value": "1304385",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3065": [
+      {
+       "snaktype": "value",
+       "property": "P3065",
+       "hash": "2771f00c53e79d0e37fc02cdc9ab8ed4a8e4870d",
+       "datavalue": {
+        "value": "A000091713",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3280": [
+      {
+       "snaktype": "value",
+       "property": "P3280",
+       "hash": "11d44ae7fcae555e56e34764e82d7e2bb7611836",
+       "datavalue": {
+        "value": "0000996456",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1015": [
+      {
+       "snaktype": "value",
+       "property": "P1015",
+       "hash": "8b476302e8c77c9e49e7f0f34a23f11087bc8fc1",
+       "datavalue": {
+        "value": "90877387",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6394": [
+      {
+       "snaktype": "value",
+       "property": "P6394",
+       "hash": "63a76d78ad7b08b1be2203454543cf429702638e",
+       "datavalue": {
+        "value": "a11430837",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1670": [
+      {
+       "snaktype": "value",
+       "property": "P1670",
+       "hash": "ab37019ec49e376520439928cdc52802e2225e69",
+       "datavalue": {
+        "value": "1005C3414",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2600": [
+      {
+       "snaktype": "value",
+       "property": "P2600",
+       "hash": "e17db913aeba0d2bb67cd9b2db0bd8b1dfc9196d",
+       "datavalue": {
+        "value": "6000000004785138002",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8034": [
+      {
+       "snaktype": "value",
+       "property": "P8034",
+       "hash": "3519f5873b84ab6b55a40ab5dc9820a0908b7332",
+       "datavalue": {
+        "value": "495/3597",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7293": [
+      {
+       "snaktype": "value",
+       "property": "P7293",
+       "hash": "6e2a65280001d10e626b8ea2f2f5ec2e0b0fd91d",
+       "datavalue": {
+        "value": "9810646850905606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9037": [
+      {
+       "snaktype": "value",
+       "property": "P9037",
+       "hash": "7dcbd23621fffe2d84fed046c5edda54141f4878",
+       "datavalue": {
+        "value": "94ee4b77-6078-42c7-b47e-fc116dd324b3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1695": [
+      {
+       "snaktype": "value",
+       "property": "P1695",
+       "hash": "b29fa4c4a73b3291c783f48cac2eae9b9b7ee0bf",
+       "datavalue": {
+        "value": "a0000001192494",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8759": [
+      {
+       "snaktype": "value",
+       "property": "P8759",
+       "hash": "b757f644a9dd92e78ce246d1f794611b9ab3efe2",
+       "datavalue": {
+        "value": "Baal_Szem_Tow",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3630": [
+      {
+       "snaktype": "value",
+       "property": "P3630",
+       "hash": "4127c67d559719784cba7f3048f9e23f8c8e084e",
+       "datavalue": {
+        "value": "359664",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8179": [
+      {
+       "snaktype": "value",
+       "property": "P8179",
+       "hash": "a231ab43480acb9b80589386a9b20ac9e6640fc6",
+       "datavalue": {
+        "value": "ncf10435088",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "81d5598867f525790754e32e3784df125d6f3e9d",
+       "datavalue": {
+        "value": "987007258044105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7699": [
+      {
+       "snaktype": "value",
+       "property": "P7699",
+       "hash": "2d0521a51c9f847d018328b7a774fc0f18c7cd8c",
+       "datavalue": {
+        "value": "LNB:QM9;=BD",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7029": [
+      {
+       "snaktype": "value",
+       "property": "P7029",
+       "hash": "a1e4a8ffa96e08e8dc83faf2c594d81cf4f29c12",
+       "datavalue": {
+        "value": "770127812",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8568": [
+      {
+       "snaktype": "value",
+       "property": "P8568",
+       "hash": "1ccf5cb4d97343e110d22b7c035180e45714c910",
+       "datavalue": {
+        "value": "rabbi-yisrael-baal-shem-tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8669": [
+      {
+       "snaktype": "value",
+       "property": "P8669",
+       "hash": "9390884b20446d4249bd0a71a9fecb5a65a45e28",
+       "datavalue": {
+        "value": "baal-sem-tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1580": [
+      {
+       "snaktype": "value",
+       "property": "P1580",
+       "hash": "0726e84cc33f21a04d50be446db5d5d97be0eb05",
+       "datavalue": {
+        "value": "a1109244",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5019": [
+      {
+       "snaktype": "value",
+       "property": "P5019",
+       "hash": "b85d55a9a69c856bdd26a2008e862a6f2ce958b6",
+       "datavalue": {
+        "value": "baal-schem-tow",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8349": [
+      {
+       "snaktype": "value",
+       "property": "P8349",
+       "hash": "c2db147e5745c072e1bc24ff61a980b16ff07938",
+       "datavalue": {
+        "value": "10207",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1150": [
+      {
+       "snaktype": "value",
+       "property": "P1150",
+       "hash": "c6a7f2f7e04f7fa32a3fd2315dc0deaa3aa777a5",
+       "datavalue": {
+        "value": "BD 5300",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5002": [
+      {
+       "snaktype": "value",
+       "property": "P5002",
+       "hash": "7dff3c6a5c478e261de0923d58449b35229c42e9",
+       "datavalue": {
+        "value": "77278",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "d2ca2f76810157a87cd03a0fd38d0dc3e13f2aed",
+       "datavalue": {
+        "value": "baal-shem-tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1375": [
+      {
+       "snaktype": "value",
+       "property": "P1375",
+       "hash": "db884ce5b37342bdfdea39275e29264c31109371",
+       "datavalue": {
+        "value": "000254343",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8569": [
+      {
+       "snaktype": "value",
+       "property": "P8569",
+       "hash": "1c0c9bd0bc93c7b33214963b224969022ff9f347",
+       "datavalue": {
+        "value": "Baal_Shem_Tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7666": [
+      {
+       "snaktype": "value",
+       "property": "P7666",
+       "hash": "809d85548fd62b1c4504a01f99e3cafa704632f7",
+       "datavalue": {
+        "value": "baal-sem-tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9534": [
+      {
+       "snaktype": "value",
+       "property": "P9534",
+       "hash": "bf785f7bd3780e751691344c4187ebefec62484b",
+       "datavalue": {
+        "value": "802",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "245cbed01a1f2d488125565f36a83c67825c5d31",
+       "datavalue": {
+        "value": "3872968",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3847": [
+      {
+       "snaktype": "value",
+       "property": "P3847",
+       "hash": "a49f4033dce8db5918dd4f5b811568a3355adf84",
+       "datavalue": {
+        "value": "person:baʻal_shem_ṭov_(ca._1700-1760)",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7400": [
+      {
+       "snaktype": "value",
+       "property": "P7400",
+       "hash": "1fc1daaab08bc0bba0384d8fc3da52be18181b78",
+       "datavalue": {
+        "value": "baalshemtov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "dc81d757d03e88c63874cd90222170c054887924",
+       "datavalue": {
+        "value": "Baal_Shem_Tov",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3368": [
+      {
+       "snaktype": "value",
+       "property": "P3368",
+       "hash": "b177ffc6e353346227a459dbe757c0ca746c1039",
+       "datavalue": {
+        "value": "1346299",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "373f4fd7b42bca74c6ccecd9a91ce2f4a014b60a",
+       "datavalue": {
+        "value": "080036228",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8172": [
+      {
+       "snaktype": "value",
+       "property": "P8172",
+       "hash": "9229f12841a283feda70199ad8aa829a6a310323",
+       "datavalue": {
+        "value": "psb.9256.1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3997": [
+      {
+       "snaktype": "value",
+       "property": "P3997",
+       "hash": "8edbe6993f56fbd7fee113f8da46c77ac341f7ce",
+       "datavalue": {
+        "value": "987007258044105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1185": [
+      {
+       "snaktype": "value",
+       "property": "P1185",
+       "hash": "5b703f56177f4d7806ce8952e2960e61c0d7dbd6",
+       "datavalue": {
+        "value": "800868",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "7bfa7ef5a188d45b9ba68767d0c10bc3c3e40dbe",
+       "datavalue": {
+        "value": "israel-ben-eliezer",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12458": [
+      {
+       "snaktype": "value",
+       "property": "P12458",
+       "hash": "3c46f53b7819fd7c0951c1c5c11e44384232dcbf",
+       "datavalue": {
+        "value": "603721",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12458",
+       "hash": "1a9d36a6156b0c68abc128e24d5095e834b4f08a",
+       "datavalue": {
+        "value": "421362",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "1fb5c6a0a04b879ba071198d624c6ce9628ef779",
+       "datavalue": {
+        "value": "492492",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12582": [
+      {
+       "snaktype": "value",
+       "property": "P12582",
+       "hash": "98742623d14c0a65e5248615b99f3566678efdcd",
+       "datavalue": {
+        "value": "20110803100013477",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2949": [
+      {
+       "snaktype": "value",
+       "property": "P2949",
+       "hash": "9d4c770076522b28ecf4f52a2056b4921e7b2551",
+       "datavalue": {
+        "value": "בן_אליעזר-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13049": [
+      {
+       "snaktype": "value",
+       "property": "P13049",
+       "hash": "1184943429afba43f3590d1e03121d4874ca8f28",
+       "datavalue": {
+        "value": "119235587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13183": [
+      {
+       "snaktype": "value",
+       "property": "P13183",
+       "hash": "cf03dae141c51208a8a8afa35c5f460948cb73a9",
+       "datavalue": {
+        "value": "119235587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9964": [
+      {
+       "snaktype": "value",
+       "property": "P9964",
+       "hash": "13ceaa00d4ab3c0eca8aea4ba817d2275802c9ed",
+       "datavalue": {
+        "value": "119235587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "b36b00df063cb620055de549a9302b558a1e66e0",
+       "datavalue": {
+        "value": "139690",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "4f1c5d7c05419a985af392dd51215c175ac3b9bf",
+       "datavalue": {
+        "value": "person/2453fe0c-ff0f-4e76-9c1a-4da44aa1ffbe",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13951": [
+      {
+       "snaktype": "value",
+       "property": "P13951",
+       "hash": "89233a1f00eab44fea8f6dae3b9e27a53986086c",
+       "datavalue": {
+        "value": "440795",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14225": [
+      {
+       "snaktype": "value",
+       "property": "P14225",
+       "hash": "ec8b2af6ea7e0135cdb432e8b5d9e92a5d08c6ad",
+       "datavalue": {
+        "value": "981005751961609366",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "9f1174bf752eb21d2e611afcb34b73c42ac2152d",
+       "datavalue": {
+        "value": "0401485-Baal-sem-Tov-asi-17001760",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "901b26145c963cbb9463d201ae8d8c0bf169b349",
+       "datavalue": {
+        "value": "31yTLd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7902": [
+      {
+       "snaktype": "value",
+       "property": "P7902",
+       "hash": "e4638cf8472aff04720d7bc5c42643e5100cd573",
+       "datavalue": {
+        "value": "119235587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P214",
+     "P213",
+     "P227",
+     "P691",
+     "P646",
+     "P268",
+     "P244",
+     "P1207",
+     "P409",
+     "P1017",
+     "P906",
+     "P269",
+     "P1006",
+     "P1438",
+     "P648",
+     "P1296",
+     "P1871",
+     "P2163",
+     "P949",
+     "P2924",
+     "P3710",
+     "P1417",
+     "P3219",
+     "P5587",
+     "P434",
+     "P1315",
+     "P3065",
+     "P3280",
+     "P1015",
+     "P6394",
+     "P1670",
+     "P2600",
+     "P8034",
+     "P7293",
+     "P9037",
+     "P1695",
+     "P8759",
+     "P3630",
+     "P8179",
+     "P8189",
+     "P7699",
+     "P7029",
+     "P8568",
+     "P8669",
+     "P1580",
+     "P5019",
+     "P8349",
+     "P1150",
+     "P5002",
+     "P3222",
+     "P1375",
+     "P8569",
+     "P7666",
+     "P9534",
+     "P7305",
+     "P3847",
+     "P7400",
+     "P8313",
+     "P3368",
+     "P10553",
+     "P8172",
+     "P3997",
+     "P1185",
+     "P12385",
+     "P12458",
+     "P10565",
+     "P12582",
+     "P2949",
+     "P13049",
+     "P13183",
+     "P9964",
+     "P13613",
+     "P13591",
+     "P13951",
+     "P14225",
+     "P9322",
+     "P14541",
+     "P7902"
+    ],
+    "id": "Q2219$ABBEEA34-80EF-4CA8-A447-2B27AFDEB59D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Baal Shem Tov",
+   "badges": []
+  }
+ }
+}

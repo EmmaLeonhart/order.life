@@ -1,0 +1,321 @@
+{
+ "pageid": 30910,
+ "ns": 860,
+ "title": "Item:Q2179",
+ "lastrevid": 282116,
+ "modified": "2026-12-15T13:56:05Z",
+ "type": "item",
+ "id": "Q2179",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Matsukura"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Matsukura Katsuie"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Kacuie Macukura"
+  },
+  "de": {
+   "language": "de",
+   "value": "Matsukura Katsuie"
+  },
+  "es": {
+   "language": "es",
+   "value": "Matsukura Katsuie"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "ماتسوکورا کاتسوایه"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Matsukura Katsuie"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "松倉勝家"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "마쓰쿠라 가쓰이에"
+  },
+  "lzh": {
+   "language": "lzh",
+   "value": "松倉勝家"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Matsukura Katsuie"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Кацуиэ Мацукура"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Matsukura Katsuie"
+  },
+  "sr": {
+   "language": "sr",
+   "value": "Мацукура Кацује"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Matsukura Katsuie"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "松倉勝家"
+  },
+  "zh-cn": {
+   "language": "zh-cn",
+   "value": "松仓胜家"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "松仓胜家"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "松倉勝家"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "松倉勝家"
+  },
+  "zh-sg": {
+   "language": "zh-sg",
+   "value": "松仓胜家"
+  },
+  "zh-tw": {
+   "language": "zh-tw",
+   "value": "松倉勝家"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the lord who squeezed Shimabara, in the Gaiad (chapter 274)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ed512996c406307fbea6c86014f343537626c6b0",
+     "datavalue": {
+      "value": "b2d8aeea-ebc2-4265-bfe7-a64eab7ac9c6",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2179$E12C78E1-D0CB-40E7-93E3-68672F9DE602",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2179$B4A70A43-5552-480B-8E95-AA7E396A265A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "11a5d196b03699c418efa2cf64e9a75bef73ce7f",
+     "datavalue": {
+      "value": "Q330123",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd5402f5b50c7effd3a39bfa9c3846dc48b154ba",
+       "datavalue": {
+        "value": "Matsukura",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2179$8A373421-5864-4E47-92D2-F6A30100E2B1",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "ee99011dfb9c565602dca4671fc15371f666d460",
+     "datavalue": {
+      "value": "/m/06tl_9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2179$FF25FA91-4F8A-4901-9856-83D4D776A652",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5fa75255f936b6b7ffa63d4af40e37c82b45f5bf",
+     "datavalue": {
+      "value": {
+       "time": "+1598-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2179$D181C03F-B336-41A2-A991-489D8D41FB25",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7cff47785183d465da5f2b4dd04cf5f2d5db9584",
+     "datavalue": {
+      "value": {
+       "time": "+1638-08-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2179$4E7C80E6-A8C7-486B-A99E-5CC2D838DC45",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "c8535841878dc5d0d49ac5440c547a7dba5b39d1",
+     "datavalue": {
+      "value": "松倉-2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2179$036DD97E-9871-45D8-BD9B-45E360D642EA",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "f2527ac4ba25a00d9321edd6d6d45a2e11c0a475",
+     "datavalue": {
+      "value": "2281005",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2179$2CA75C58-71B0-4FEF-B868-A4497D5FA198",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Matsukura",
+   "badges": []
+  }
+ }
+}

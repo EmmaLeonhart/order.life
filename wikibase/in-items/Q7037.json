@@ -1,0 +1,159 @@
+{
+ "pageid": 38899,
+ "ns": 860,
+ "title": "Item:Q7037",
+ "lastrevid": 292715,
+ "modified": "2026-12-22T15:42:37Z",
+ "type": "item",
+ "id": "Q7037",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zebros"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7037$1E4469DD-820B-42C7-AA3A-05A4EB0E2247",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9127edaffaec464a8ff2b95b01f7f95097a862c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 841,
+       "id": "Q841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7037$1F879E92-4B14-4718-AA25-7DCF46FD7627",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "806192f75250287c3b8e92fffb7adae054728eea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 841,
+       "id": "Q841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7037$82DC4008-5ED5-4C75-8317-DA3C8D31832C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6f3cfcbe5f05b65ded18d00f2bb4b2f86ed660a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 840,
+       "id": "Q840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7037$85CA26F5-A1D0-4597-A71B-730B517DAC3F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "db843b7ab003d90ec8d5430a6bf6253dc6994bfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7036,
+       "id": "Q7036"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7037$857A210E-0469-480D-ACE0-77746FAA83B2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a3bf73e1d46b68c99cf3656ee0cdfec89b7a79bf",
+     "datavalue": {
+      "value": "Q752130",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "92ca9528c1dc90ed8244eb1c4c4f1beb7456fa2b",
+       "datavalue": {
+        "value": "zebra mussel",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7037$79581296-2920-4576-8AD9-62C69B9F3C9B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

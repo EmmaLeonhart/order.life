@@ -1,0 +1,361 @@
+{
+ "pageid": 14527,
+ "ns": 860,
+ "title": "Item:Q426",
+ "lastrevid": 292955,
+ "modified": "2026-12-22T16:06:53Z",
+ "type": "item",
+ "id": "Q426",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tactopus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Lobopus, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "83c0c05b417751f2a1a34134b0b730094074db25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 435,
+       "id": "Q435"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$9D62508D-B8DC-49BE-A0E2-BB918A5EBE80",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1f9673153401ee483247a7d2fbdfc4fa4739a52a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 436,
+       "id": "Q436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$EE7BB5E1-88F7-40BD-A3D1-52E386C120B4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "45509c699531cc8223e6a0f13930ae259b46a243",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 418,
+       "id": "Q418"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$30B39FC5-B0B0-4397-B03B-AC495A3407C4",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "18cbd51bf1145a2538490d72047eb9d48cd6b4ae",
+     "datavalue": {
+      "value": "281700a7-67a9-4121-a256-879fd149577e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q426$C9D3F810-0EF6-423F-B702-F02C769F66AB",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "eb29b14eab0283e69e2e0ea96022162598940228",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 418,
+       "id": "Q418"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$A09ED91D-3596-4AE0-8FDC-2A7BA931E5E0",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q426$BD0599D5-688B-452D-9759-B98AB4EE5E8F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "59e01278451193ed7d024dd3a026cfe0d52b6f54",
+     "datavalue": {
+      "value": "Q15974773",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "34b6d654b56e29a5c7972be9a80e67e1fc04c9de",
+       "datavalue": {
+        "value": "Tactopoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "543d4276f1f45eebd892540fe96492ab29379e2d",
+       "datavalue": {
+        "value": "2776918864",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b6d6c89eb4e5edcadff46d3c9a6fc6fab0e92ddc",
+       "datavalue": {
+        "value": "/m/0wdrrl3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P6366",
+     "P646"
+    ],
+    "id": "Q426$EBB3BB5A-83D1-4A7C-87A0-D6DBE511AAF8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "719f5f3e827489bf9105e51128852ea85d5c2f47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6768,
+       "id": "Q6768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$538302AB-1026-4D4A-95CB-3FD184D2BA86",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e27b3cebd200f8013561c7a8d05e8e39e9e6cff0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2943,
+       "id": "Q2943"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$F65C8193-57AA-4203-BFED-A88D364D0811",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "50345abc0fb0d85d7fb3af997937d4cb37a7d5a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 719,
+       "id": "Q719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$829D4411-BF97-4E91-BD43-2BADBE5D100B",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e69d5b6124d4e6a447d6232d4807eb4d7b1a9a54",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6844,
+       "id": "Q6844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$2F5520CF-EAFB-480C-8849-2473E5B3BEDB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fb66970f3e17a408fd4e199e2843e20edfd3ffa2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6844,
+       "id": "Q6844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q426$7D0B007F-2570-4973-BF1D-3B427FBC3DC8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tactopus",
+   "badges": []
+  }
+ }
+}

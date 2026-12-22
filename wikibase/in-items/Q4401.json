@@ -1,0 +1,85 @@
+{
+ "pageid": 36190,
+ "ns": 860,
+ "title": "Item:Q4401",
+ "lastrevid": 288396,
+ "modified": "2026-12-15T19:02:59Z",
+ "type": "item",
+ "id": "Q4401",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sagittarius"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "71e71894b3bb4371905a97d8ec3ec37e02d0eed6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6700,
+       "id": "Q6700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4401$4FE1FB3A-F4BB-44E9-9830-C9A0128AAD91",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "2a1ced1dca90648ea7e306acbadd74fc81a10722",
+     "datavalue": {
+      "value": "1",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4401$019ED733-DDDB-47C8-952B-3FF0538ECB9C",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "2573ac92ee812bf69ba1d65b2516198e84fba231",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4402,
+       "id": "Q4402"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4401$FB55FB2C-B41D-45EA-85D3-81BF9F9E2F3D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sagittarius",
+   "badges": []
+  }
+ }
+}

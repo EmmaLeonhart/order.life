@@ -1,0 +1,100 @@
+{
+ "pageid": 36602,
+ "ns": 860,
+ "title": "Item:Q4813",
+ "lastrevid": 288729,
+ "modified": "2026-12-15T19:27:39Z",
+ "type": "item",
+ "id": "Q4813",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 313: The Caliph of the Muslims"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4813$1D26A585-6E66-4256-8925-9FADABB05286",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f516202514419a7426ac6a8f477d3c7978752346",
+     "datavalue": {
+      "value": "313",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4813$160640E3-E91F-483D-A0E0-13960D78B7B2",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "2a81e578345e89f57cad3d8f59aae6e963b22828",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4812,
+       "id": "Q4812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4813$D40BEE73-06CC-4721-911F-70B582674585",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "45952b3df3bb6bc776695e48b5c39103b192f31c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4814,
+       "id": "Q4814"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4813$566F2641-05CF-46E3-82F0-FD2CEDD5A763",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

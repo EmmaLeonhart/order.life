@@ -1,0 +1,367 @@
+{
+ "pageid": 14289,
+ "ns": 860,
+ "title": "Item:Q188",
+ "lastrevid": 292055,
+ "modified": "2026-12-22T09:12:12Z",
+ "type": "item",
+ "id": "Q188",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Podius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Ozymandias, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c76d0c52185f4441c43715c8d143f42105210358",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 195,
+       "id": "Q195"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$C1E99175-AFC1-4502-AA45-52DB495C1010",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f9d1c34f9a0c640ea793a8435e949d61a3821590",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 196,
+       "id": "Q196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$9BA0FD0E-EF25-46FE-9637-D238D8649718",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c2cd8e852b3e938a6e5bfd56f3168ea42dc1f418",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6714,
+       "id": "Q6714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$9619D9B9-3F30-4761-9A6B-A4CAE4DCC444",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "29bea1eddd0bc876760487973aa98d3b32657dc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6716,
+       "id": "Q6716"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$665DD0CB-F0D3-44C6-AA8F-ACC66C3B2D1D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ccf032b9a7325d661d274623d3ebffd02367d6ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 182,
+       "id": "Q182"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$7B7D139D-08CE-4040-AB44-09B77816EAD7",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "24c71538227c2d7833b1d595dda47456c424ca2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 189,
+       "id": "Q189"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$9957E12F-7975-4258-8135-0E7F8B536EE8",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7b33db5321fb1f5a92281002cd16ec68d587b502",
+     "datavalue": {
+      "value": "3c3008b5-50f6-4850-92f0-1ac6fd458f54",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q188$8EF5F6F6-B98C-41D0-812C-141C415F5B46",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "e56b0ef417836ea508f9ca2bac9a02907dbca5a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2879,
+       "id": "Q2879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$BDA97818-9DE3-48CE-974B-08149508C7F1",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "3690b71c8b93f70ffcdfefcb3ee623d2081021a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 182,
+       "id": "Q182"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$C0126C1C-F8C2-429F-8591-D4DC243A0164",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q188$70983673-9E13-4050-A6BC-76E0F9118C62",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "71f7a4d72847d047d05bce26e730dce16c446df7",
+     "datavalue": {
+      "value": "Q48995893",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "42bc9789208303b839ed06dad06b9f06e0c62a1b",
+       "datavalue": {
+        "value": "Podiata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "1a1c454d68b66d1380ccc5052a482b4c19e9769e",
+       "datavalue": {
+        "value": "/g/11f2gscn20",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P2671"
+    ],
+    "id": "Q188$248EF5B1-1B24-4CB1-AEF2-3D0249DAA378",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "99d2a4c1c6e118989613f220501736ac5ecbe8b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 189,
+       "id": "Q189"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$01E4DCD6-5736-4F4F-A586-D48D42337D51",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4e62c6eb910fee7edc6fa2fffa3f0b5bd156a5b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6711,
+       "id": "Q6711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q188$E313A955-FF17-42EA-9B08-D055C98013FD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Podius",
+   "badges": []
+  }
+ }
+}

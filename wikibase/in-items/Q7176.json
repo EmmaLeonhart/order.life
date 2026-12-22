@@ -1,0 +1,117 @@
+{
+ "pageid": 39038,
+ "ns": 860,
+ "title": "Item:Q7176",
+ "lastrevid": 292854,
+ "modified": "2026-12-22T15:56:43Z",
+ "type": "item",
+ "id": "Q7176",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tanystra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7176$7C30A965-D35B-43D9-B124-D64B90E6110C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "33e3215cc792762f7afd4d52f3081e326ae6e38d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1118,
+       "id": "Q1118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7176$10EA0075-3AE4-4AF1-8F05-4156BD7F16FA",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "84ab2d212ed674d0196b02b0a2e600c1810425d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1118,
+       "id": "Q1118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7176$F04339EC-8D9B-4BC1-AB4C-92D64D6B1AF4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "41adbdfb4cd8a3fb9d6169504b30d41029b10a71",
+     "datavalue": {
+      "value": "Q131782",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "43a7d28c1b4ecd38d12da4bbf95c3ce57833cae7",
+       "datavalue": {
+        "value": "Tanystropheus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7176$44EE167A-5378-40C6-A2F4-C417BDE59624",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

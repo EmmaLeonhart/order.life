@@ -1,0 +1,557 @@
+{
+ "pageid": 29820,
+ "ns": 860,
+ "title": "Item:Q1089",
+ "lastrevid": 294254,
+ "modified": "2026-12-22T18:17:18Z",
+ "type": "item",
+ "id": "Q1089",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Teleosteos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Actinus' greatest gift, the teleosts, in the Gaiad (chapter 68)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e7fb19661519822a4f0ff0b01e0cd04098833eeb",
+     "datavalue": {
+      "value": "d21b5a26-22c0-4cfb-b933-dd27fec3810b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1089$F7B73A69-06E2-4C85-85E9-38C4E397FB99",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1089$704FC246-3B2B-40E6-85DB-66757DD2160A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ae8e4331218f06bc027f0bb6754dea2d1be104bc",
+     "datavalue": {
+      "value": "Q204861",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d42f245c79c92734ad905aebb33a5b29f947bd66",
+       "datavalue": {
+        "value": "Teleostei",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "6f9554d437dd634e77b7bfa62d83ff1a5fa6e025",
+       "datavalue": {
+        "value": "3414",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "770d8100b2ce149779e8f99b8baaa4c36e2050f3",
+       "datavalue": {
+        "value": "161105",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "116a10f1dd248bb4a9353cdd6f92f91db7f88831",
+       "datavalue": {
+        "value": "32443",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "a136605a969c7a25030239b6a83b30d84449eddc",
+       "datavalue": {
+        "value": "/m/01w7h1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "9af2ad6b0fbfffc64dd0440b4fe2c9dac7846c19",
+       "datavalue": {
+        "value": "293496",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "850c6f09f50571900045539e484b7f3a2662de85",
+       "datavalue": {
+        "value": "d78e22e8-1d2c-4d55-b9c9-c023eb09d413",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "5342c4f7c84f448753e9ba0459b1724410cbf3f6",
+       "datavalue": {
+        "value": "NHMSYS0000842093",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "31f7ab3dfdc4273482af1b3f878cddb02f72f486",
+       "datavalue": {
+        "value": "animal/teleost",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "cd6fc9b4419844653d2c262dbd2dc31acc2ef94b",
+       "datavalue": {
+        "value": "Teleostei",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "57ad306b0c6e76d0901c3b166d3cf2c68e88216c",
+       "datavalue": {
+        "value": "16347",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "3c8be3f4597898f4136daddcaeae8fdf9d807fc4",
+       "datavalue": {
+        "value": "031038",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "c3939cd3820c3fc7d4112c68534c40f54b137f1e",
+       "datavalue": {
+        "value": "teleosteens-et-holosteens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "eef8536e600c867dfb5b453192fd6364e3065d21",
+       "datavalue": {
+        "value": "0212952",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "4eb75b245a2b891d24a02d3f37acf1953cc86c8c",
+       "datavalue": {
+        "value": "2780351957",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "c2234f38f0d9e451c5e28e850465acb46835f955",
+       "datavalue": {
+        "value": "2102655",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "c69179617659760a7dbdcf331f9a56a9752f7319",
+       "datavalue": {
+        "value": "46582210",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "84bac65ee026a1c00a3c0b4acdc789a25f35d8af",
+       "datavalue": {
+        "value": "11962362z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "b20a2323755373397e385ca43bfecce7d734091f",
+       "datavalue": {
+        "value": "C2780351957",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "aba1b6442494a236e266c2a41ef1c36e00ccef1f",
+       "datavalue": {
+        "value": "ph170606",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "32b4bebfd450033d25db4a0a425cc6adb454cecd",
+       "datavalue": {
+        "value": "15476",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "c68ff69801a7a20d4a53400d59e12a14d02cdbdc",
+       "datavalue": {
+        "value": "155951",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "7e5ba6674fac96d7ad2ae9779dfc0cd793face33",
+       "datavalue": {
+        "value": "133643",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "50ef6691984fd8ceb970842d8669a58ee1b35e70",
+       "datavalue": {
+        "value": "Beenvissen",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "916e316e4759a2d4ccc2841ac00fbdcadbffa65c",
+       "datavalue": {
+        "value": "teleosti",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "64a1c1e3c25220fd25a2f356ffdff20b9252eba0",
+       "datavalue": {
+        "value": "10110",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "dd6c25ec59c93a7acd35443e428d6372162e7e2d",
+       "datavalue": {
+        "value": "i48971",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1036": [
+      {
+       "snaktype": "value",
+       "property": "P1036",
+       "hash": "b84e1a2e6389573cce10814944d4915c7647b891",
+       "datavalue": {
+        "value": "597",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "0e1240f8ed9d1e7033d9b8893a5423bdef525a2d",
+       "datavalue": {
+        "value": "0267504-kostnati",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "c12d4960569dbde74b881413b8c331a3694de80d",
+       "datavalue": {
+        "value": "2RR2Ym",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P815",
+     "P685",
+     "P646",
+     "P850",
+     "P2752",
+     "P3240",
+     "P1417",
+     "P4024",
+     "P1895",
+     "P4746",
+     "P3219",
+     "P1296",
+     "P6366",
+     "P2924",
+     "P830",
+     "P268",
+     "P10283",
+     "P691",
+     "P838",
+     "P10565",
+     "P842",
+     "P12086",
+     "P12385",
+     "P12596",
+     "P5063",
+     "P1036",
+     "P9322",
+     "P14541"
+    ],
+    "id": "Q1089$E21DFBFA-EC42-4CA9-8C65-46C81978935F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1987e19c9628fb54329c257897ac53e91b190330",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7148,
+       "id": "Q7148"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1089$F0B5261F-101C-46EE-B8C4-E4280D393799",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5c8ea0229913c47f247e4e444865c377bb5b93d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7148,
+       "id": "Q7148"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1089$25F87A7B-8463-4F22-B4E5-5C961E82EA48",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Teleosteos",
+   "badges": []
+  }
+ }
+}

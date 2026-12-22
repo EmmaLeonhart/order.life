@@ -1,0 +1,159 @@
+{
+ "pageid": 38814,
+ "ns": 860,
+ "title": "Item:Q6952",
+ "lastrevid": 292630,
+ "modified": "2026-12-22T15:34:14Z",
+ "type": "item",
+ "id": "Q6952",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Acanthina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6952$CDC622DD-A5E4-416F-BABD-700A06088CD3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ef08c34ffe7560055519472a2607e63b364f72e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 691,
+       "id": "Q691"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6952$7BC2B526-7B7E-499C-9C93-48EF0429F02A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bb95330a2219d67100e2fa826a78b29fc8496ec5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 691,
+       "id": "Q691"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6952$5F9791BF-5000-449A-A4CE-D813D54C8174",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d493b9f69714460acc307fdd9dca66afcc99c1e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 695,
+       "id": "Q695"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6952$3D137E55-41E9-45EB-ADD3-1527A5F99AEE",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4a310e5dd388ab2fe17edb3b4f3634de824b8a2a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6951,
+       "id": "Q6951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6952$A586E596-AE73-438E-A471-F1D7A1E7A4F1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "26be2abfcee51dfd6d94477dc9965516a9ef2731",
+     "datavalue": {
+      "value": "Q178235",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6c9c464ec1bd2cbc1a630c12bcf94cb0d1f11438",
+       "datavalue": {
+        "value": "Acanthocephala",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6952$1E97AD29-D041-4489-8307-660D8B996DD4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

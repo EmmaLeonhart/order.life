@@ -1,0 +1,199 @@
+{
+ "pageid": 30271,
+ "ns": 860,
+ "title": "Item:Q1540",
+ "lastrevid": 281510,
+ "modified": "2026-12-15T13:09:40Z",
+ "type": "item",
+ "id": "Q1540",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Flaminius"
+  },
+  "de": {
+   "language": "de",
+   "value": "Flaminius"
+  },
+  "es": {
+   "language": "es",
+   "value": "Flaminius"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Flaminius"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Flaminius"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Flaminius"
+  },
+  "it": {
+   "language": "it",
+   "value": "Flaminius"
+  },
+  "la": {
+   "language": "la",
+   "value": "Flaminius"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Flaminius"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Flaminius"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Flaminius"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Flaminius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "slain at Trasimene, in the Gaiad (chapter 176)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "fcbce13731d910be8873b5718e124a6c93bb3e3f",
+     "datavalue": {
+      "value": "00ba85e4-00e3-4d22-8006-77d7fb37e964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$61BDA174-D87C-46F6-ADC0-2696878531F6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1540$B0EF506D-ABA0-4280-9622-62C8BDD10D74",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "611861a63f2e9fe0a6740bb6cf29de44388428fa",
+     "datavalue": {
+      "value": "Q129096969",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "90377d96b2e148f02d89a221e0642e28993e764e",
+       "datavalue": {
+        "value": "Flaminius",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1540$378D62BF-0DC2-444C-877E-16EBCCF4A15E",
+    "rank": "normal"
+   }
+  ],
+  "P6863": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6863",
+     "hash": "49e4734c3241e0691764543b4de29816f6867878",
+     "datavalue": {
+      "value": "1489",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1540$24556BCD-F331-4D6B-9E4A-73702CAB57B5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Flaminius",
+   "badges": []
+  }
+ }
+}

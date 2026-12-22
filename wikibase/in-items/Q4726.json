@@ -1,0 +1,100 @@
+{
+ "pageid": 36515,
+ "ns": 860,
+ "title": "Item:Q4726",
+ "lastrevid": 288642,
+ "modified": "2026-12-15T19:21:14Z",
+ "type": "item",
+ "id": "Q4726",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 226: Division of Tongues"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4726$DF1F571B-C8F3-4A70-B797-EB86A2CD6930",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f36d17d0b3fc553aeed9ccbfcbae61946de9b77b",
+     "datavalue": {
+      "value": "226",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4726$9874C235-5381-4099-B5C2-F7534C27699C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "79dde8357769cbd31adb3b91fca93f451f258062",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4725,
+       "id": "Q4725"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4726$B421EEB1-6A59-453E-B63C-E4287A50E34F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "f57fa43bf8071f179009adc5bd58dbabc18130e8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4727,
+       "id": "Q4727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4726$068F9666-2BAC-4180-834B-BEEC443AD6DC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

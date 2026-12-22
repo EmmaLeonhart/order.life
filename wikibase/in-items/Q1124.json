@@ -1,0 +1,632 @@
+{
+ "pageid": 29855,
+ "ns": 860,
+ "title": "Item:Q1124",
+ "lastrevid": 294393,
+ "modified": "2026-12-22T18:31:16Z",
+ "type": "item",
+ "id": "Q1124",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ornithis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Deinos, the bird-hipped (parent link to Deinos to add), in the Gaiad (chapter 88)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e6096dd75e83bcef51af7eaaafa12165a63a8a11",
+     "datavalue": {
+      "value": "13832df9-0ed9-4bc6-97d2-10c8568743c7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1124$B53B48D5-E9C8-4B1F-9137-0D2AAC20D3E4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "028c7e1abad68511aca3fd8b9993d8e14318a00b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1119,
+       "id": "Q1119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1124$537BCCDD-DCDD-4A72-B6DD-FD41B0FBB7C2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1124$1FE519CE-A7D6-4A54-8FD8-1EEA96A09CBA",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "416d648ce3d7b82418e3439340974a5e92913a53",
+     "datavalue": {
+      "value": "Q191488",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "672074dc48ab341a7a96ee1a6ec6e7b8b06d499c",
+       "datavalue": {
+        "value": "Ornithischia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "35545f42700fb5276d288093b4b0c2a635b8f99f",
+       "datavalue": {
+        "value": "29673",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "33bb3ee4f293eb43df9f043a3c4117aa0c24a687",
+       "datavalue": {
+        "value": "/m/02smbp",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "7eb3e09fc96e6a268ec466b1a6901d27ef6471bb",
+       "datavalue": {
+        "value": "436488",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "2769a46c7972db1f02e3d4900e91a4d60fa8b030",
+       "datavalue": {
+        "value": "4530715",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "bace6fc918f183ba54f5bf072e11ab75cec64605",
+       "datavalue": {
+        "value": "91973",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1014": [
+      {
+       "snaktype": "value",
+       "property": "P1014",
+       "hash": "dc95fb9d7e0c315ffce4ec510dc7c0865d719ad9",
+       "datavalue": {
+        "value": "300310269",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "83f1f8b711feedddea9667883ac4caff0a72b92a",
+       "datavalue": {
+        "value": "animal/ornithischian",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "909898bc6f3d53371986bc4ddf8c65649ef8a3d5",
+       "datavalue": {
+        "value": "ornithischiens-avipelviens",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "413befc0b1fca616013be7960c6be68649bbbaeb",
+       "datavalue": {
+        "value": "10455",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "0f045913c77fb6212cc91a4869ec7ea854c02dad",
+       "datavalue": {
+        "value": "354867",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "7305d081ede3c4888efe8f8dd35e5e7dc74952df",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Order:Ornithischia\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "7990bbfdd119c628c0c6182ba24bf224dd2407ee",
+       "datavalue": {
+        "value": "Ornithischia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "892870fa3a05c9df2fe90ae2b47214e3e6dbd014",
+       "datavalue": {
+        "value": "0198118",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "dd516601fa7d677f765e0db1023df6630da71a56",
+       "datavalue": {
+        "value": "0128248",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "e612218db5f40c49b3609a7358657ae5aab6b6f1",
+       "datavalue": {
+        "value": "2775899724",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "03aa308f1fd78e7a6d9fec0d3dd9842a25570734",
+       "datavalue": {
+        "value": "2778173827",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P268": [
+      {
+       "snaktype": "value",
+       "property": "P268",
+       "hash": "6e7e2fd9af1b7c068f087f03a6b1c2e68a734cac",
+       "datavalue": {
+        "value": "12388079t",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "64100f4db1f56bcb6202b53d47c3b913c4c9c7d9",
+       "datavalue": {
+        "value": "sh85095710",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "17a97bd99065edec0c4f9d983f24578028f5d128",
+       "datavalue": {
+        "value": "ornithischier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "d54f3cc7227ac0009058cb9854d9016c5da2dcb3",
+       "datavalue": {
+        "value": "01703111-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "20177ac93d2fec78ad64d49ded08b7987816bcb9",
+       "datavalue": {
+        "value": "animals:Ornithischia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "ad80e98823b2358e760ddb6121c66ba3a4a33406",
+       "datavalue": {
+        "value": "C2759306",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "0ee2c04fb56d1be15e176c206b7b02f78928e0bc",
+       "datavalue": {
+        "value": "ornitisqui",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d7d01450c49153a17faa65fb50e6e4d4cb25bfbe",
+       "datavalue": {
+        "value": "90224",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "5a4238b8fe25859d86402080bfab305896bc03f0",
+       "datavalue": {
+        "value": "fågelhöftade-dinosaurier",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "ff90630a478c3004606fbe0b09f08c290f93a96a",
+       "datavalue": {
+        "value": "83516",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "33140bf9bfb520cd10cbc9b6dfa485627168b5b4",
+       "datavalue": {
+        "value": "38712",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "76c01ebe6742f4a16209b0ef8da40d23326e1610",
+       "datavalue": {
+        "value": "i44244",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "9046e4f3eaa2e62704ff7553b8d41778e4643ebf",
+       "datavalue": {
+        "value": "concept/e66d505c-2a02-4dc3-9a64-8043fb687ae9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "6f1566039cd3b5e98bd018df91814a206e7fd163",
+       "datavalue": {
+        "value": "조반목",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P508",
+     "P646",
+     "P685",
+     "P830",
+     "P842",
+     "P1014",
+     "P1417",
+     "P3219",
+     "P5055",
+     "P3151",
+     "P4839",
+     "P4342",
+     "P1296",
+     "P6366",
+     "P268",
+     "P244",
+     "P8313",
+     "P8814",
+     "P6262",
+     "P2892",
+     "P12385",
+     "P9157",
+     "P3222",
+     "P7066",
+     "P10907",
+     "P5063",
+     "P13591",
+     "P8885"
+    ],
+    "id": "Q1124$F9860F32-6739-44E2-B554-D817905CBA7B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a41dc79f062d70746b3856794ec7d74b7ad0ca7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7177,
+       "id": "Q7177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1124$81DB9E38-9929-45C3-868D-D604948EC23E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cdc6d7e70d1ed82bb87f486eed3205ae78d49ae5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7182,
+       "id": "Q7182"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1124$C0B21F76-8C48-418C-9EE5-CEC9A9FAC1E2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "866f0d2d982ef8351f29f03fa07119727f84c4f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7182,
+       "id": "Q7182"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1124$14C328F1-88B4-4B3C-9979-82B4723599B8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ornithis",
+   "badges": []
+  }
+ }
+}

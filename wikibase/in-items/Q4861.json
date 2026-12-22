@@ -1,0 +1,100 @@
+{
+ "pageid": 36650,
+ "ns": 860,
+ "title": "Item:Q4861",
+ "lastrevid": 288777,
+ "modified": "2026-12-15T19:31:16Z",
+ "type": "item",
+ "id": "Q4861",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 361: The Hand That Acts"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4861$18D97AB3-5858-4A87-9A77-B3BD2FA904CC",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "b78eed05dfd1fd6ddce456fb84bc70b55fcdcba7",
+     "datavalue": {
+      "value": "361",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4861$38CF967E-7437-42CC-B22C-39A7F45E9B63",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "1c1b068db15896166f254c94d987fb6b7873fc4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4860,
+       "id": "Q4860"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4861$C8D6BE1C-81A8-437E-8B2A-A8443F14AC71",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "ac2a1913c6b343894e194343546910b24622daca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4862,
+       "id": "Q4862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4861$A2FD09E0-0709-4ADA-99A8-B5E664FD093A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

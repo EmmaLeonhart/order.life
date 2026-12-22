@@ -1,0 +1,117 @@
+{
+ "pageid": 38812,
+ "ns": 860,
+ "title": "Item:Q6950",
+ "lastrevid": 292628,
+ "modified": "2026-12-22T15:34:01Z",
+ "type": "item",
+ "id": "Q6950",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Scypha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6950$92B15000-96CF-4195-8479-BA14122A577F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0563a7c792f1d3c7b471c39bb1cdafab0259b378",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 686,
+       "id": "Q686"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6950$188780C9-7BA0-46E3-BE37-5F9AEA051CE8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3f55f05b47690274d589ca919dc1be887b1a8581",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 686,
+       "id": "Q686"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6950$D5AA9BC0-1E0D-48D2-ABAE-5C11F0DF9728",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0a442a6c66f52604a85049d29691f89f85e552d2",
+     "datavalue": {
+      "value": "Q272388",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7dfda31879d43372b20dfa41c7c6c1559454c32b",
+       "datavalue": {
+        "value": "Scyphozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6950$DB97B657-3AB6-4CDF-B931-DBA395053FDB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

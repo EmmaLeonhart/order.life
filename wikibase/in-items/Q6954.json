@@ -1,0 +1,157 @@
+{
+ "pageid": 38816,
+ "ns": 860,
+ "title": "Item:Q6954",
+ "lastrevid": 292632,
+ "modified": "2026-12-22T15:34:26Z",
+ "type": "item",
+ "id": "Q6954",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xenognatha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6954$E69BF4B8-EE08-4BEC-975E-49682C4788BB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fac37ed9c90607ee34c4a2379e12643cfa1b72b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 696,
+       "id": "Q696"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6954$4C1B6B18-E5B6-483B-9666-7479E8D5F8D0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0e28bb0ab356e3ac92dfdf137858e6035911355c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 696,
+       "id": "Q696"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6954$7CB2B30F-3561-4AAA-AD9C-F682BA648D98",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "750034c208453bb1180ca8fadf3e7f18187d50c7",
+     "datavalue": {
+      "value": "Q18636218",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "030f9c25a8786c8db86df194818de9b4eb808b72",
+       "datavalue": {
+        "value": "Limnognathia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6954$0905448C-EE1F-4BF1-A4D0-51CE7FFD45F8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f815c78e6063aa4da9188302fb2ad0e00acd9b4a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 693,
+       "id": "Q693"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6954$BB85FDEE-CCCF-484D-B336-A79C92FA3C06",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d0d93a424fe069fed3b280673a653b5f02ffb41f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 694,
+       "id": "Q694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6954$5A702DA8-E40E-4A1C-BE10-A36D5A4B40EA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

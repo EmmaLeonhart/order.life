@@ -1,0 +1,100 @@
+{
+ "pageid": 36343,
+ "ns": 860,
+ "title": "Item:Q4554",
+ "lastrevid": 288470,
+ "modified": "2026-12-15T19:08:35Z",
+ "type": "item",
+ "id": "Q4554",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 54: The Devonian Era"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4554$142C43E7-773E-4B3D-907C-5730CFCE1B4C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f4d7a53e9d51c11cc64cfb9b4435cfe6f827b934",
+     "datavalue": {
+      "value": "54",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4554$E318BC06-34C1-466E-AA96-8F5CDA664234",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "3450bd20899d6db030d57beae74bbe4c4c09466b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4553,
+       "id": "Q4553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4554$6ABF2674-4113-4CA0-A417-7630936D7073",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "ba3da9880e17fa248f97d38e55ddcfb0e92bfa14",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4555,
+       "id": "Q4555"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4554$80AAE6DD-9613-4BCF-9153-DEFC32F60308",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

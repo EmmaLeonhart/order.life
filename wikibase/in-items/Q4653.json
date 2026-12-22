@@ -1,0 +1,100 @@
+{
+ "pageid": 36442,
+ "ns": 860,
+ "title": "Item:Q4653",
+ "lastrevid": 288569,
+ "modified": "2026-12-15T19:15:53Z",
+ "type": "item",
+ "id": "Q4653",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 153: The Middle Kingdom"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4653$D6970E54-B975-49EA-B1B2-9F7E4D8EB823",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "50dd444e9675c7e6d30cb13ce6045da46f64eade",
+     "datavalue": {
+      "value": "153",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4653$7E13926D-FA68-494C-BCEE-8619E0068DF3",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "be892f3668de9fa1b481ba9e73dbf71cb90e1404",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4652,
+       "id": "Q4652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4653$F8107E7F-226C-453B-BE51-A8F4CD7C11E3",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "7f4eb1890731f52c21f67c3b86494ccf6e5ee611",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4654,
+       "id": "Q4654"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4653$08DE50EF-5D24-4002-98C2-4AA9EB96C921",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

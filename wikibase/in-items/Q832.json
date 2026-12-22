@@ -1,0 +1,570 @@
+{
+ "pageid": 29563,
+ "ns": 860,
+ "title": "Item:Q832",
+ "lastrevid": 293753,
+ "modified": "2026-12-22T17:26:37Z",
+ "type": "item",
+ "id": "Q832",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sandy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the mother of the sand dollars, in the Gaiad (chapter 45)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "cd393ca72f7c67dc42e0b3dbca8d4c11b879dc17",
+     "datavalue": {
+      "value": "54a6957a-750e-436f-abb0-6bcbbf662b3d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q832$21E88FEA-5423-45D6-91C9-542D4BE8D601",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q832$78312F27-D69D-4A97-9290-B0D1BB0E83AF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "eb14165fb8f29a5721be9686097364c65ef5cde1",
+     "datavalue": {
+      "value": "Q1071960",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "69a67ee73ed8ab9c9182c19bb0328c69c73e1dee",
+       "datavalue": {
+        "value": "Clypeasteroida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "77f4b31539773266758f82107ee7672256355b16",
+       "datavalue": {
+        "value": "31186",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "dbf20f8eb8d30803b15ab8bd9d7593f8637290d6",
+       "datavalue": {
+        "value": "157984",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "f91944cbc78defdcaf2c14dd6e1f04ff91a81326",
+       "datavalue": {
+        "value": "/m/018rk9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "c68d9b94bcc12aa6df43d60f14b6faee6597c5e8",
+       "datavalue": {
+        "value": "123100",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "26639b0a5f5f897993bf2ff0d48798eb9837d04c",
+       "datavalue": {
+        "value": "1979",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "3c3314e3539ea3929118f9a5eb9d727867599592",
+       "datavalue": {
+        "value": "3000796",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "1f8e0e2685671f0e621db600df89defce2c12514",
+       "datavalue": {
+        "value": "814",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "462a8880c8c4ddbf22ff00dbb6b776f5699fa824",
+       "datavalue": {
+        "value": "140783",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "a0b9f2fd6b3c0da55e92bb1164f523827bb86890",
+       "datavalue": {
+        "value": "249e7695-1aba-4b6c-86c0-10cdd85427bd",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "db0867be75f6610a926200de0da98dfdee404077",
+       "datavalue": {
+        "value": "NHMSYS0021054295",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "243082af71bd3cb96ca8950d57f3a99d5dcdf1a2",
+       "datavalue": {
+        "value": "Clypeasteroida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "c1920e5b113371295e57d2b4a796ab337d2fcd42",
+       "datavalue": {
+        "value": "4780242",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1f72bbec1440b754249e8b16f260bdf80f7afbc8",
+       "datavalue": {
+        "value": "33109",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9df82950c0b0332a727e006610587038c41fa014",
+       "datavalue": {
+        "value": "11231",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "ca2d4977a4192005181d8b68f4ec5fd91426c684",
+       "datavalue": {
+        "value": "296172",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c1897bcfdbf4a605b172621b2ea0c83b40be081a",
+       "datavalue": {
+        "value": "47547",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6042": [
+      {
+       "snaktype": "value",
+       "property": "P6042",
+       "hash": "cc052d3f37f8886cfaa63918e7d9061997d3f59e",
+       "datavalue": {
+        "value": "732",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "46424b5043d5a877df7544f4a2ce05991853f5d2",
+       "datavalue": {
+        "value": "animal/sand-dollar",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "7d5d768951dc1ec59dcbcd3af7d67dcd9749ac1b",
+       "datavalue": {
+        "value": "2775847712",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "738b475a5fe885a431f2975d478aab5907d9de2a",
+       "datavalue": {
+        "value": "SandDollar",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "58cd28cb3ad0951be221a5f06ac62dcf872ccd20",
+       "datavalue": {
+        "value": "84453",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "64f0e66627a660ad4a92ce1570df623a992894c1",
+       "datavalue": {
+        "value": "401",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "c0845222409bed41304805de3ff926025dbe9a0b",
+       "datavalue": {
+        "value": "6B5FE302-FFD6-FF9B-9AF1-A17FFDAFFC50",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "f9f0d8898721f68846dfe0927580ab2bef617be8",
+       "datavalue": {
+        "value": "Clypeasteroida",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "2a230656295617d200049166dc3f74227cafa315",
+       "datavalue": {
+        "value": "8ZXGM",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "fdeb615c8655e8f4d7a393d1968ca0d666d44a29",
+       "datavalue": {
+        "value": "3650797",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "6162e287a40a47cbe728a4fbc53b0d7cda964df8",
+       "datavalue": {
+        "value": "20340",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "b3422a030ce74ccaf39027766001275332a29250",
+       "datavalue": {
+        "value": "concept/32e323a3-7070-415c-8946-058ea9856c4d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "470ddcd8b8f9bc1e58fd8afe6887fe4596336065",
+       "datavalue": {
+        "value": "i47738",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "f5321bcc87acbaca7d112352bb42ef562742889c",
+       "datavalue": {
+        "value": "02322075-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P830",
+     "P1939",
+     "P846",
+     "P3405",
+     "P2752",
+     "P3240",
+     "P4024",
+     "P4728",
+     "P842",
+     "P5055",
+     "P838",
+     "P3151",
+     "P6042",
+     "P1417",
+     "P6366",
+     "P8408",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P6039",
+     "P10585",
+     "P9157",
+     "P12596",
+     "P13591",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q832$00438D5E-4219-42EB-9940-B25A2D0AC502",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1e5e76300b50794c543987494159ccaa16640057",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7032,
+       "id": "Q7032"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q832$A475947C-FA26-4615-A3EC-E95379E7454C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1bbdc1793d0a25cd92e73d5f2a1ef2404fdf5f7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7032,
+       "id": "Q7032"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q832$B11245D3-697C-4E81-8919-B2369F09C149",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sandy",
+   "badges": []
+  }
+ }
+}

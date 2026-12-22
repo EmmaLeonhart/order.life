@@ -1,0 +1,138 @@
+{
+ "pageid": 38841,
+ "ns": 860,
+ "title": "Item:Q6979",
+ "lastrevid": 292657,
+ "modified": "2026-12-22T15:36:59Z",
+ "type": "item",
+ "id": "Q6979",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Orbinidos"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6979$1512C7ED-30ED-4E27-A6A3-AD08E7D99319",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "20df5e0f0a4190fcf5917b929a927bdba3aea8b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 746,
+       "id": "Q746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6979$EB328980-E808-4FAD-8D28-270303CA9119",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8dde63802302976907c2f4b86dfe64ba3fa94d88",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 746,
+       "id": "Q746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6979$96CCC0D3-B7F1-4783-A250-468FFE54A3EF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7519ad0df0b70793ce515f2f85f9c66d7b00e08d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 764,
+       "id": "Q764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6979$51B58AFD-C466-4271-B83E-C038B66F343A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "81da4ad214ed1aeb2103b3ad6d0e2437e02e7f64",
+     "datavalue": {
+      "value": "Q3699922",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "efb7feb4a84f8e45389f813a71b417df5ecef536",
+       "datavalue": {
+        "value": "Orbiniidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6979$9AC57DE2-E5A9-4F80-9AFC-7195A926EF54",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

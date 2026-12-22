@@ -1,0 +1,544 @@
+{
+ "pageid": 29718,
+ "ns": 860,
+ "title": "Item:Q987",
+ "lastrevid": 294069,
+ "modified": "2026-12-22T17:58:36Z",
+ "type": "item",
+ "id": "Q987",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tremello"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the jellyshroom, in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "089523628769a09c030df286167f63ee27002b9a",
+     "datavalue": {
+      "value": "06e1fec3-c006-4dbd-8403-728b209c6486",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q987$D147277A-B3F5-4704-8F13-77F15B7D566B",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q987$0E982B70-55E8-4DEA-BA01-AD404CB9EAE3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "622b4499562c7bfc2a6ff7645bbd277d2acaea7c",
+     "datavalue": {
+      "value": "Q133144",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9735bc4b2fcfb683a9e6d0523a57afe05a47ae0c",
+       "datavalue": {
+        "value": "Tremellomycetes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "bc9f4f0c4322cc2a17c955f49c3bfbab384cf439",
+       "datavalue": {
+        "value": "155616",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b1c1500c11db99d12a26ad85f2a5179527bd3d9d",
+       "datavalue": {
+        "value": "/m/02vnp3b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "32ed1801526b877a8bd66fc1efbafb47a9ed6b55",
+       "datavalue": {
+        "value": "4000125",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1391": [
+      {
+       "snaktype": "value",
+       "property": "P1391",
+       "hash": "5accc7962b46c7df4d31562629d7c776c6154b09",
+       "datavalue": {
+        "value": "90764",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P962": [
+      {
+       "snaktype": "value",
+       "property": "P962",
+       "hash": "aca4e4ec889c8327814affec940ea14bc9b8d3e6",
+       "datavalue": {
+        "value": "90764",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "b71ac682f0763b0cd7f1771f89d84840b5606c48",
+       "datavalue": {
+        "value": "437249",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "362149cb7af89623c8692775aeccc26dcb92f26c",
+       "datavalue": {
+        "value": "149",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "4ac93317ab3b2c42a5c7aa1e1f95dbd9d2222809",
+       "datavalue": {
+        "value": "9b33f7ac-2fb7-4a12-a5d8-9150fbe74d24",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "1e5a4d1c85441264b5dcf5f9fccff87abd86d427",
+       "datavalue": {
+        "value": "936305",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "bacc05bb105de1c188528b8e502bcbeda328a28e",
+       "datavalue": {
+        "value": "1TREML",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "3669ef81acb1cf1f0cdc3792f0787635d9f24410",
+       "datavalue": {
+        "value": "topic/Tremellomycetes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "bbeb6612a9cc36788feb0e43d01ad0886067a756",
+       "datavalue": {
+        "value": "1023",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5698": [
+      {
+       "snaktype": "value",
+       "property": "P5698",
+       "hash": "89de15d871cd42cae8e3dab77803dd37376bda0c",
+       "datavalue": {
+        "value": "108882",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "30513c553bb0f0bc655839aa3eeee6da51648e1d",
+       "datavalue": {
+        "value": "83737",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6268": [
+      {
+       "snaktype": "value",
+       "property": "P6268",
+       "hash": "1dcdbd87f2e04859748886f2c498a5125f45c557",
+       "datavalue": {
+        "value": "66123",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "58fc874e5b02915f2eeb0c6c6d985e079ac7fa70",
+       "datavalue": {
+        "value": "2781031502",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "83643877bf5e3756e8e3b1d0caeedcb794f9f11a",
+       "datavalue": {
+        "value": "183936",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "16395605f0195f238a3ffd19f0e5b54aced615e4",
+       "datavalue": {
+        "value": "Tremellomycetes",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P960": [
+      {
+       "snaktype": "value",
+       "property": "P960",
+       "hash": "fb785213ef6e2337242415909c924dc8a26d8d3f",
+       "datavalue": {
+        "value": "100364734",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9076": [
+      {
+       "snaktype": "value",
+       "property": "P9076",
+       "hash": "9adbef6f79d15223b0674475e73deaa580860674",
+       "datavalue": {
+        "value": "60013118",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "9ebac166dfde356e22c5fccf3caf5825a34efc58",
+       "datavalue": {
+        "value": "1012689",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "7aaf6e536b7dabede4ccd72f66217ccd9ea40b36",
+       "datavalue": {
+        "value": "1071",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "9e7b15acbe26840c89365f3be583c87331c9ac54",
+       "datavalue": {
+        "value": "F14C876B-E644-25E3-2FDC-EB066EA31043",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "ac2388568e6ce8defd8d903e2f642d8ec2f231d1",
+       "datavalue": {
+        "value": "JX",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "06aa1a51eb624695edacbec22712e06fc3e41294",
+       "datavalue": {
+        "value": "C4317065",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "213b01cf05598e6019d6bfebac52492ca2565ebd",
+       "datavalue": {
+        "value": "119531",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "b1a8a2e74f3c20e00476977cac453d741722ba24",
+       "datavalue": {
+        "value": "BMSSYS0000051963",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "c36f540bc820fc50d807bca993002bcbd9bd63fb",
+       "datavalue": {
+        "value": "4VFz13",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P1939",
+     "P1391",
+     "P962",
+     "P850",
+     "P846",
+     "P2752",
+     "P815",
+     "P3031",
+     "P1417",
+     "P5055",
+     "P5698",
+     "P3151",
+     "P6268",
+     "P6366",
+     "P3405",
+     "P8408",
+     "P960",
+     "P9076",
+     "P9157",
+     "P8707",
+     "P1992",
+     "P10585",
+     "P2892",
+     "P10565",
+     "P3240",
+     "P14541"
+    ],
+    "id": "Q987$A753BB2B-2302-48CA-84EC-1F4D52ACEA38",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d4bf1d7cba4925ca83dc5f09d03547945c5583f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7102,
+       "id": "Q7102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q987$F38E09BA-9FF2-4459-860C-B398BDF039A2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5b574d1f032ba628c6ce340c10b7fff3946731c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7102,
+       "id": "Q7102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q987$EF7CCF5F-2DD4-4D0C-924C-22F085488CF4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tremello",
+   "badges": []
+  }
+ }
+}

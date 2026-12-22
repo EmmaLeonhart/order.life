@@ -1,0 +1,100 @@
+{
+ "pageid": 36450,
+ "ns": 860,
+ "title": "Item:Q4661",
+ "lastrevid": 288577,
+ "modified": "2026-12-15T19:16:29Z",
+ "type": "item",
+ "id": "Q4661",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 161: Fall of Shang"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4661$E8163D24-92EC-4AC2-A9C7-A0764C6764DD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "54638c5ef78762d6f653490f4e6b930365b39cc5",
+     "datavalue": {
+      "value": "161",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4661$2564C172-C0E1-4809-866B-44CE6E760FDD",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "136fdeac58637cc364ffaf11f538f866e0ea0e37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4660,
+       "id": "Q4660"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4661$5BCBB0EA-7051-4D89-8B1E-4026354ADBDC",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "bce84decd60971e3ae4ad8c267d714d883b5d7cc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4662,
+       "id": "Q4662"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4661$1AC4920E-9DDE-448F-AC72-4D3C0E224858",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39026,
+ "ns": 860,
+ "title": "Item:Q7164",
+ "lastrevid": 292842,
+ "modified": "2026-12-22T15:55:32Z",
+ "type": "item",
+ "id": "Q7164",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xenacantha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7164$3897BFAF-089B-405D-8545-FEEC5BB48915",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c602e6ec18a963c73ea2f2046bb3d4fe284a68ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1106,
+       "id": "Q1106"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7164$E28B57E4-BEB5-4030-89F8-AA3DC485AF2D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6b18b474b7bf2881fbdb5d527195c43b7c6eb9bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1106,
+       "id": "Q1106"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7164$4A6761A1-388B-4768-A3F0-21D08346BAD9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "db6521fe4c64eef40163871151cab6c47bad358f",
+     "datavalue": {
+      "value": "Q647507",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d981fbdfc0db93007fbfe901127d10cdf29d8a24",
+       "datavalue": {
+        "value": "Xenacanthus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7164$83154603-B720-4328-8212-47D2F43D011C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

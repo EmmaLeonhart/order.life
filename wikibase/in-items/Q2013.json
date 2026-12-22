@@ -1,0 +1,671 @@
+{
+ "pageid": 30744,
+ "ns": 860,
+ "title": "Item:Q2013",
+ "lastrevid": 291775,
+ "modified": "2026-12-22T08:37:43Z",
+ "type": "item",
+ "id": "Q2013",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Massasoit"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "ماساسويت"
+  },
+  "be": {
+   "language": "be",
+   "value": "Масасойт"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Massassoit"
+  },
+  "de": {
+   "language": "de",
+   "value": "Massasoit"
+  },
+  "es": {
+   "language": "es",
+   "value": "Massasoit"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Massasoit"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Massasoit"
+  },
+  "gl": {
+   "language": "gl",
+   "value": "Massasoit"
+  },
+  "he": {
+   "language": "he",
+   "value": "מססואיט"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "マサソイト"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "마사소이트"
+  },
+  "lv": {
+   "language": "lv",
+   "value": "Masasoits"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Massasoit"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Massasoit"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Массасойт"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Massasoit"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ousamequin, sachem of the Wampanoag, in the Gaiad (chapter 242)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ddee46ebb6a1176e5ffb5c6f7ebaad92f53d5159",
+     "datavalue": {
+      "value": "3ec6be72-625b-4046-92d7-01e6fa8f4cf2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$A3E1DEF1-1203-4F43-9705-3C03205FE863",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "432d217629f51c1db7928f00fb1c4fa71608ac04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2016,
+       "id": "Q2016"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2013$C1864BB5-AE91-4929-95B0-C7806FB7324E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2013$02A18BBE-ED17-4465-B805-CCB3BB042A65",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fa3de1dedf4954b88c02192497af71e5422789b1",
+     "datavalue": {
+      "value": "Q739194",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cb1c83a4f9f2b6a3c814f1d143b644c51a44a927",
+       "datavalue": {
+        "value": "Massasoit",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2013$7255C998-06D3-427A-8870-B6E7115A252D",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "b929dc9729768e13f599a075a3bd849833acd517",
+     "datavalue": {
+      "value": "n97112546",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$B4DDECFA-751E-4D71-89BC-F63AAC34EAF9",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "eaacddca2eedf9ef96ae9cf25cb7c6d1908b2205",
+     "datavalue": {
+      "value": "41132942",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$EEE3E984-1ED6-4AE4-9C02-71568D90A46B",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "c899b9a7c5343bf11facc17674584e62f1a95135",
+     "datavalue": {
+      "value": "/m/02r_9g",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$0EB8B528-FF3C-43D4-86B4-853AB527E49C",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "abef7eff56dfdd17abbb9d163100a84d2867d3a7",
+     "datavalue": {
+      "value": "407070",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$AA0C6BF1-D4F9-4454-9647-1A98C3DB2D14",
+    "rank": "normal"
+   }
+  ],
+  "P2401": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2401",
+     "hash": "68ae15cb3d87a1294ddec5c0a11f0f4a69ffbab6",
+     "datavalue": {
+      "value": "10013290",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$EDB340E0-8185-4EFF-A28A-336A5271AA85",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "0a992ba63b375f6ec13b67ba3627fe1ce7f45cea",
+     "datavalue": {
+      "value": "80025423",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$58D22F35-F157-4686-A233-DDA5FA916175",
+    "rank": "normal"
+   }
+  ],
+  "P1415": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1415",
+     "hash": "c952c606c96594cb770146dc48f6abc6a875316a",
+     "datavalue": {
+      "value": "71101",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$7704C73D-5C70-4F0A-80BB-E8E660698A8F",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "d486a4a3d567a5724f7c10ef3732a57dc9156414",
+     "datavalue": {
+      "value": "1153213400",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$1B5C7597-1DD2-4418-961D-3C5434DDA6E1",
+    "rank": "normal"
+   }
+  ],
+  "P1417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1417",
+     "hash": "83978b7797b77d0db87cbacd2695f3d7babfee10",
+     "datavalue": {
+      "value": "biography/Massasoit",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$C68E395E-71E6-4DAD-9830-80FF482F6152",
+    "rank": "normal"
+   }
+  ],
+  "P4823": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4823",
+     "hash": "3fc8146fdeab8f99c474357341d2a2fa6e482a7a",
+     "datavalue": {
+      "value": "2000645",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$65EF8085-452A-40BA-A2C3-26755992390F",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "f4c47b88f7ec16d34efeacc64338a9d2db697a86",
+     "datavalue": {
+      "value": "6000000082237960018",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$5D08FA3A-5C50-41C0-938E-818AC9B82D3F",
+    "rank": "normal"
+   }
+  ],
+  "P5063": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5063",
+     "hash": "bb87fa62cc953b46472a052fd7e12a84bc4387a0",
+     "datavalue": {
+      "value": "i96156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$F2B616AC-6B56-48DA-A2E1-A23153A3096E",
+    "rank": "normal"
+   }
+  ],
+  "P8814": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8814",
+     "hash": "b12f9d6dd762f822685c23811bd0151a6cf789bb",
+     "datavalue": {
+      "value": "11183572-n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$16B331B1-83F4-425F-9DDF-F32CDCEB836F",
+    "rank": "normal"
+   }
+  ],
+  "P9000": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9000",
+     "hash": "959bbe40106c581d7b80e2156aaccebc646c058c",
+     "datavalue": {
+      "value": "Massasoit",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$D90F1583-7095-4EF4-B451-B7322F08CC56",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "a22f9d26064df43a725913027315cec5411a8aca",
+     "datavalue": {
+      "value": "987007375477105171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$49DE54C5-BD19-4EEB-B8C7-AD586277E32F",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "c98d9eb05454598b06db63fe78fcfb1bbeee9d93",
+     "datavalue": {
+      "value": "236552201",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$CF52E14A-C5D8-4251-A9C5-88E1B4DF832E",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "6ef2a425d43cdf9e775fbc7bb9fbcb5a8fd28652",
+     "datavalue": {
+      "value": "Wampanoag-3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$6E8DA004-C141-4205-9BA9-5BC10B8EF7CA",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "ae563fd3e8f3ef2fd53e696f8bb15ca278b094e8",
+     "datavalue": {
+      "value": "E39PBJhhp6kgXmxxpJ3B9MpF8C",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$D8BBD2D6-24D8-4777-8750-0650008531C2",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "47ea124c91b8ac1d1ebd516e83f9d357b6491c67",
+     "datavalue": {
+      "value": "person/d701a8b4-3525-4262-850b-d73c4075e327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$4F5DF5C7-3C82-44FC-9A9B-5D083A4991D2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "855824a9513429222bce3ab1d54a0cae8b06e774",
+     "datavalue": {
+      "value": {
+       "time": "+1662-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2013$70F2B7B1-D13D-4DBF-B61A-70108C3B78C9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "63e46473344426205beedc82f601440335d42766",
+     "datavalue": {
+      "value": {
+       "time": "+1580-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2013$A5515B6C-AD02-4E32-8A38-4E25BF526CAB",
+    "rank": "normal"
+   }
+  ],
+  "P1871": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1871",
+     "hash": "1ad618293cb57874bac136062a87e0eb8c8774f3",
+     "datavalue": {
+      "value": "cnp02207746",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$B0AFD99A-4142-4053-8856-E9EF8F49F173",
+    "rank": "normal"
+   }
+  ],
+  "P12451": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12451",
+     "hash": "6e440b5bc8f21a4b2196a1ec0d330c214edbb6bb",
+     "datavalue": {
+      "value": "151060672",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$6A9CB119-101A-4914-8339-F121F62AE42B",
+    "rank": "normal"
+   }
+  ],
+  "P2581": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2581",
+     "hash": "34ae7cad031743b2748b623c0e0f419cc13faa16",
+     "datavalue": {
+      "value": "00053697n",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2013$DAF3C30D-5C07-4A22-AE9F-D7C608A919FA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Massasoit",
+   "badges": []
+  }
+ }
+}

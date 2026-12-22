@@ -1,0 +1,406 @@
+{
+ "pageid": 30248,
+ "ns": 860,
+ "title": "Item:Q1517",
+ "lastrevid": 281490,
+ "modified": "2026-12-15T13:08:07Z",
+ "type": "item",
+ "id": "Q1517",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cleitus"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "كليتوس الابيض"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Clit"
+  },
+  "bg": {
+   "language": "bg",
+   "value": "Клит"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Clitos el Blanc"
+  },
+  "de": {
+   "language": "de",
+   "value": "Kleitos der Weiße"
+  },
+  "de-ch": {
+   "language": "de-ch",
+   "value": "Kleitos der Weisse"
+  },
+  "el": {
+   "language": "el",
+   "value": "Κλείτος"
+  },
+  "es": {
+   "language": "es",
+   "value": "Clito el Blanco"
+  },
+  "fi": {
+   "language": "fi",
+   "value": "Kleitos Valkoinen"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Cleitos le Blanc"
+  },
+  "he": {
+   "language": "he",
+   "value": "קלייטוס הלבן"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Fehér Kleitosz"
+  },
+  "it": {
+   "language": "it",
+   "value": "Clito il Bianco"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "白のクレイトス"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Клит Белый"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Ak Kleitos"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Cleitos Trắng"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "克利圖斯"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "克利图斯"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "克利圖斯"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "克利圖斯"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who saved Alexander, killed by him while drunk, in the Gaiad (chapter 174)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6045deeafb65a2bcc2074206ac51c54cd7818b82",
+     "datavalue": {
+      "value": "7a26961a-e8ed-482e-b8cf-fbfa9d5062e9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$49C916A6-5E3B-44CC-A702-4E091BDFB380",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1517$48DDB561-12F8-4454-A9D5-5556EA53DF99",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fc56d86b77df3bbf642f74a9110a8cc9ca2c894c",
+     "datavalue": {
+      "value": "Q983668",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b57aea6ad7e15b9da3ae6f264919e9816de8eb85",
+       "datavalue": {
+        "value": "Cleitus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1517$2A8A6093-3A8B-4CE1-903E-08E6F9387AA5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "884992d52edda897aa97c1b78b7869a09490a2b2",
+     "datavalue": {
+      "value": {
+       "time": "-0318-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1517$D18F8190-332A-4F9D-9451-CB13E82DA024",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "637af8c65f41a4cf9f4cc005c3eadd2d441516a0",
+     "datavalue": {
+      "value": "/m/0860g7",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$045B8882-7CA3-4DF7-A634-AC6394B39B83",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d03ad56f45d915048bce18250bd2fd5a6f50d269",
+     "datavalue": {
+      "value": {
+       "time": "-0400-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1517$C3473221-38F1-4761-97B9-1DFC4E696781",
+    "rank": "normal"
+   }
+  ],
+  "P1296": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1296",
+     "hash": "a656024ab61db025a07aeb9c6a89eb95e78e71e8",
+     "datavalue": {
+      "value": "0018262",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$D8C367B6-162E-4D91-A040-3A810A5AE1D2",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "f71371dffc6c5fff4bb7e1a07fffc2577ddfd18a",
+     "datavalue": {
+      "value": "16284",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$C0459819-F5B4-4AE6-B6AB-767D4134F9EC",
+    "rank": "normal"
+   }
+  ],
+  "P9106": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9106",
+     "hash": "e9ef0c96355aacfbb90d2fd5da8d887fca90e269",
+     "datavalue": {
+      "value": "1658",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$E92D6944-FBCA-4AD0-96DF-441367B838F3",
+    "rank": "normal"
+   }
+  ],
+  "P6706": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6706",
+     "hash": "f86a674cf63c43c31feab1f013fc1e212a139f38",
+     "datavalue": {
+      "value": "Clito+il+Bianco",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$B5707873-C2B7-4B77-BC2A-D2908E35689D",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "e63295b3a9df1515612e997dac48be19e975d077",
+     "datavalue": {
+      "value": "2514181",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$38D0DBAC-4D7F-4939-8ACB-0CA89478BB55",
+    "rank": "normal"
+   }
+  ],
+  "P5019": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P5019",
+     "hash": "03f7357d27274ed7776d6aaa34d82ad40ba48f1b",
+     "datavalue": {
+      "value": "kleitos-kleitos",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$9B65712C-AA6A-4183-A5E5-295FD1594615",
+    "rank": "normal"
+   }
+  ],
+  "P12385": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12385",
+     "hash": "d1e39ad803a7cec8fe152c6563a31e7a9efe6e4c",
+     "datavalue": {
+      "value": "clit-0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1517$4D57090D-020E-46F3-9196-B5FE321A6C5E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cleitus",
+   "badges": []
+  }
+ }
+}

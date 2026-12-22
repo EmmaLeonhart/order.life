@@ -1,0 +1,117 @@
+{
+ "pageid": 39059,
+ "ns": 860,
+ "title": "Item:Q7197",
+ "lastrevid": 292875,
+ "modified": "2026-12-22T15:58:53Z",
+ "type": "item",
+ "id": "Q7197",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Spinosaura"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7197$AB85EE5B-7556-45B3-8A8E-BC5CD876C314",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "91f475c3890257b59682ec67898e3e1fbfd831e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1140,
+       "id": "Q1140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7197$15B3141C-D5BA-49CF-816A-AC985EBBE162",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "23ce51e64dd12c3b6769d408d2912ca754e5cb5b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1140,
+       "id": "Q1140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7197$160D37AF-64D0-486F-A13B-678AF3F920AB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9482e86b14595ee63d52a476258661e0227375f7",
+     "datavalue": {
+      "value": "Q130966",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ea172da4025807d51c0ee97127971ef290fd938f",
+       "datavalue": {
+        "value": "Spinosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7197$83FDA6F8-E9A1-4C31-A4D4-511866CF64E3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

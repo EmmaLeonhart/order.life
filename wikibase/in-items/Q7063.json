@@ -1,0 +1,138 @@
+{
+ "pageid": 38925,
+ "ns": 860,
+ "title": "Item:Q7063",
+ "lastrevid": 292741,
+ "modified": "2026-12-22T15:45:14Z",
+ "type": "item",
+ "id": "Q7063",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thela"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7063$5B5E02DB-FBEC-4BAE-8EDE-739ED00FCA2D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fe9f79d48510d4334b120d8c39e478688258052e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 883,
+       "id": "Q883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7063$61D9B7AA-771D-4AF4-8777-309DBA7C9D34",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0a1e054781004a69dd1155464d0b8fb8667b3d4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 883,
+       "id": "Q883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7063$82AC5829-F884-4CA2-91EB-FF89F9A7ABE4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63fa284aedaef4166e3dd6ca3b514dd7d76636e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 882,
+       "id": "Q882"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7063$0C4BF102-BD50-4DE8-AFB1-9A3D4A69F8FD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "500c329b168ec2ce79fbfe52a533a9546c8729b6",
+     "datavalue": {
+      "value": "Q138088",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd445fe0c0c8480a7ce4efc338808a02f70f6328",
+       "datavalue": {
+        "value": "Thelodonti",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7063$5D0AF8F0-F2ED-4CE2-9CDB-F06FA084EDF4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

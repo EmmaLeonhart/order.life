@@ -1,0 +1,100 @@
+{
+ "pageid": 36391,
+ "ns": 860,
+ "title": "Item:Q4602",
+ "lastrevid": 288518,
+ "modified": "2026-12-15T19:12:09Z",
+ "type": "item",
+ "id": "Q4602",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 102: Teeth and Claws"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4602$2FF2F0C5-8053-4337-B84C-DB4E646445AD",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "8097f86b156a1dcad36126b3fde47dc33723eec5",
+     "datavalue": {
+      "value": "102",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4602$0E875FD5-1094-47F3-A0A5-16E2F020FB4B",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "196c133b1c661cbf45ee72cb6131d40a39eaaec0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4601,
+       "id": "Q4601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4602$0B037FCC-15C1-4556-BEC2-B5CD1C0972E0",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "e3a6639d9aeb2509ba242a18712a3252dbf2efcb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4603,
+       "id": "Q4603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4602$C4CCF390-A91B-4F74-9B68-54C303D295E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

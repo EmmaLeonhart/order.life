@@ -1,0 +1,497 @@
+{
+ "pageid": 14479,
+ "ns": 860,
+ "title": "Item:Q378",
+ "lastrevid": 292139,
+ "modified": "2026-12-22T09:21:07Z",
+ "type": "item",
+ "id": "Q378",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Pompom, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b196528a38ff7f1c2017e1b96fd09c0138934c3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 369,
+       "id": "Q369"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q378$9CEFB4BC-3359-462A-B490-0293990A0CAC",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4dc10ac8bc600d8f1ebc8384c397ca02ea9b27c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 377,
+       "id": "Q377"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q378$139CF36B-E70F-4172-A2BB-80E7F1E9373F",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7662301c8df7996b893a203c172902290289db73",
+     "datavalue": {
+      "value": "def9d1ce-33da-40b6-b6bb-25eb2ea9541d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q378$A5EC191F-3FC4-43C1-937C-E380B57EE245",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2e609b2cca7d229715519ea43799c7ea49638e05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 369,
+       "id": "Q369"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q378$CCC9A8D2-2DBD-4EC4-AFC8-C2B1DEF14B74",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q378$10F372BC-9FDE-46DF-B4C1-756FB03A3702",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "3c137ece48ca3da4567ca295ed1420b32b46ff4f",
+     "datavalue": {
+      "value": "Q4050073",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7c5f34d38e64077b35a4192accb64365e7b1cb45",
+       "datavalue": {
+        "value": "Staurozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "f6428b7f8c110af08307cb3258f427de6c859a0b",
+       "datavalue": {
+        "value": "718921",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "36a2ac469beb2cc9c445cfb44849bcdaee6b422e",
+       "datavalue": {
+        "value": "6601",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "6b377b24c3d7965bbcdac03ac726a935745324db",
+       "datavalue": {
+        "value": "265044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c33be49af7c23e6013f7319b44e295a303f6b92e",
+       "datavalue": {
+        "value": "309",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "c5142181640aa7c184a3178e1edce17b60895b28",
+       "datavalue": {
+        "value": "1927913",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "ca58b1b1c410ffd66cece514dca0abbead71405a",
+       "datavalue": {
+        "value": "145cac06-5bdb-404b-b4a5-41e63797c83b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "f2346b168c49d1c9e176426156814c78f54aefe7",
+       "datavalue": {
+        "value": "6009733",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "691c06e79ceabc052e3491a25be7ffea13e2cc18",
+       "datavalue": {
+        "value": "51018",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e9ccac2d06c0a877436ebaca00248ed873592f6e",
+       "datavalue": {
+        "value": "/m/07thg1x",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "044f32a988234ca848688ade3e6bda80f1b8a28f",
+       "datavalue": {
+        "value": "307154",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "04cb29e71d5c22b59a0dc41370aca5148ace7ed4",
+       "datavalue": {
+        "value": "5602019",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "a04d0679668296108f53039c25f8a7d3b99f51b2",
+       "datavalue": {
+        "value": "369",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "eca6bb7c463cdbc6597b99008c996946f55bc578",
+       "datavalue": {
+        "value": "Staurozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "76f0af874464e908c00e86ee13a49abe3a62b97c",
+       "datavalue": {
+        "value": "J8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "5953b28d52f0240c723fed5f86d8cd210e02e3da",
+       "datavalue": {
+        "value": "C4443003",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "7f8d544067b5f1934d9daead8470f9d04595c275",
+       "datavalue": {
+        "value": "Staurozoa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "f9a32e291eb323b287af0e1504f1e7c87aca9e5c",
+       "datavalue": {
+        "value": "concept/c677fb66-4bc7-4a81-8137-a39276b1ee2c",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P830",
+     "P850",
+     "P846",
+     "P685",
+     "P2752",
+     "P1939",
+     "P3151",
+     "P646",
+     "P3606",
+     "P9157",
+     "P8707",
+     "P6039",
+     "P10585",
+     "P2892",
+     "P12086",
+     "P13591"
+    ],
+    "id": "Q378$B3C6CC4B-A258-4DAF-A873-8EAF033C00C0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1fb96b69b6b58b42ac9c0566c2f68e19b046ba33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 377,
+       "id": "Q377"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q378$AECC2FFA-44CA-4899-86F9-A92224688D12",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "dbad7041345968da9f92432bce0d84981c5d63b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6756,
+       "id": "Q6756"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q378$EDCCF44D-7237-483A-A2C2-4461EDE38043",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "6c80915db0edc894c3f803444d084811ee9b19db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2931,
+       "id": "Q2931"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q378$76149C16-1F32-4B95-92E5-901BC33FF301",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Stauros",
+   "badges": []
+  }
+ }
+}

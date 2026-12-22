@@ -1,0 +1,349 @@
+{
+ "pageid": 29867,
+ "ns": 860,
+ "title": "Item:Q1136",
+ "lastrevid": 294415,
+ "modified": "2026-12-22T18:33:28Z",
+ "type": "item",
+ "id": "Q1136",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Argentinosauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the largest of them all, in the Gaiad (chapter 100)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b0c0290e5fbeffdec3bfcc0131f5c6b5e55a7113",
+     "datavalue": {
+      "value": "0f12add7-3b86-4540-b72c-f61cee87f7b8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1136$E5DDE4AC-D0FC-4E7E-A50F-6A82B859B1EB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1136$2BB2704C-FFBD-4F15-9048-E2E353D99E90",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bb48f5f11146f931efe56fe8cff7d11898b51cc3",
+     "datavalue": {
+      "value": "Q130859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5917f631d05687bc9bce48af38015ae78038c244",
+       "datavalue": {
+        "value": "Argentinosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c8be03c39ef2f1f97c263b17b3dbc6ad6e131740",
+       "datavalue": {
+        "value": "/m/02sl25",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "bb05c3ed76d3e6a81a61f609a6de93f2cea52042",
+       "datavalue": {
+        "value": "66645",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b5444922e6d9d6472032106b69ddab9c427a9ed0",
+       "datavalue": {
+        "value": "4658415",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "fcd299701d313f859af3c0e4a621864ff20b3a24",
+       "datavalue": {
+        "value": "4822770",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P508": [
+      {
+       "snaktype": "value",
+       "property": "P508",
+       "hash": "9e908a40d8d4d42f0f158d4578c965e8cf9e7b80",
+       "datavalue": {
+        "value": "39650",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "2e215a513176c6045756bdb3b1f30ae78d2f845d",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Argentinosaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "1cc69d99f4db54f35b7e80590a6a4b363263c114",
+       "datavalue": {
+        "value": "2780423766",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "bf81a6918e849158813bc79cf80636e731c2c847",
+       "datavalue": {
+        "value": "01713801-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "cc5377efb0ea2d7f241ed499fbff42edcdce3c27",
+       "datavalue": {
+        "value": "prehistoric-wiki:Argentinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "ea305979109d60d10e8f29c6046863e16af51860",
+       "datavalue": {
+        "value": "4129245",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12721": [
+      {
+       "snaktype": "value",
+       "property": "P12721",
+       "hash": "3f63d67835e34442afa1195313b97300559649d5",
+       "datavalue": {
+        "value": "Argentinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "0db4082d0e79611a9043cc26584e403c67e87e7e",
+       "datavalue": {
+        "value": "argentinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8885": [
+      {
+       "snaktype": "value",
+       "property": "P8885",
+       "hash": "7c60a1993853296482e60326881a7f0357fd094e",
+       "datavalue": {
+        "value": "아르헨티노사우루스",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P508",
+     "P4839",
+     "P6366",
+     "P8814",
+     "P6262",
+     "P9157",
+     "P12721",
+     "P11137",
+     "P8885"
+    ],
+    "id": "Q1136$61549715-3E2F-4AEA-8C24-17A39AEEAC1B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "91212575ed4850edc44980bbcfe1000d68a1ed1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7193,
+       "id": "Q7193"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1136$838A1317-E175-4F69-B9D8-B0F0A4FA4746",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2acdcdcf26509b47cba0bd0215a1595e63863d2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7193,
+       "id": "Q7193"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1136$9AE5611D-E783-46F8-843A-93492091FABC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Argentinosauros",
+   "badges": []
+  }
+ }
+}

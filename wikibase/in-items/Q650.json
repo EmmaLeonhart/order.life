@@ -1,0 +1,638 @@
+{
+ "pageid": 29381,
+ "ns": 860,
+ "title": "Item:Q650",
+ "lastrevid": 293407,
+ "modified": "2026-12-22T16:51:57Z",
+ "type": "item",
+ "id": "Q650",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Haptos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 22)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a68a3f9da54bcbb8b5f7b64b6026c93761eb9755",
+     "datavalue": {
+      "value": "79f2f777-a944-488a-a5cd-70af450a1374",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q650$52290ACD-1729-442E-B96A-51687F1F9833",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5cf8a6549e3c5affb1bcf7351a988967431770f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 652,
+       "id": "Q652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q650$1E68A000-FF4C-4F67-B956-E7FCCC124702",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q650$3325B9AB-74C4-4F0C-94F5-2B8D5E917E2B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1754a099a6de51b266b1240d928e47273f0d74fd",
+     "datavalue": {
+      "value": "Q500531",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0af39ed4408bce6fd7e5c1b16875e8ad1a497073",
+       "datavalue": {
+        "value": "Haptophyta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "9f1398524879dbfbea156e5c52f75b6c528b699d",
+       "datavalue": {
+        "value": "87644",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "eba309dd98dd2523ada62cea68c5839a03fd535c",
+       "datavalue": {
+        "value": "2134",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "297e1d21d1342ac76393502eec14096fba6abf5a",
+       "datavalue": {
+        "value": "/m/0csj4",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "82461bd55f6145089171a7a0b428fb069994cbe8",
+       "datavalue": {
+        "value": "46701288",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "944dd9d5ba5e350a3900225a4055f33ea9ecf22c",
+       "datavalue": {
+        "value": "369190",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "44135df6fd5790eccbecc937d1d3317a139e3227",
+       "datavalue": {
+        "value": "science/Haptophyta",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "d1a01e7c735c7f08488a3a552a0fada3f4a95af5",
+       "datavalue": {
+        "value": "d5aef5f4-3abd-4a21-b537-74f14b96a0c5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "a962836d19d4da7e97ecbed25a78b3a9098a6815",
+       "datavalue": {
+        "value": "1HAPTP",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "40401d37e91e82bde64ad40990c04d1753564332",
+       "datavalue": {
+        "value": "D058087",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "5c6972f8dc5170233bab09ed9ad24e1fd857d91a",
+       "datavalue": {
+        "value": "427463",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "2a5a25471d8e3147839d62eb7a0f16dbbb7742db",
+       "datavalue": {
+        "value": "2344455",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "cdc5d76395cd4105483050dc3974860d3d1df8fc",
+       "datavalue": {
+        "value": "243",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "2894fad1ba45422cdf0129d0458caebdb4d5b119",
+       "datavalue": {
+        "value": "51845",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "0b511d9856af86fe622bd21539e24b2f2bdfe950",
+       "datavalue": {
+        "value": "70",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "a46dae6a1c9b327949d4fc63cb843592d8282608",
+       "datavalue": {
+        "value": "0273358",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7033": [
+      {
+       "snaktype": "value",
+       "property": "P7033",
+       "hash": "27e9f30e8f8162dc81d86fa440714e9eadab5b41",
+       "datavalue": {
+        "value": "scot/969",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "27ac4c64cb092dfbbc9eeb807156f89925a6ad8b",
+       "datavalue": {
+        "value": "2776159046",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "97b6b3c0f4ad31ca0cc7e41a74038a947e084301",
+       "datavalue": {
+        "value": "Haptophyte",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2a072cf4cd32e63726ab503fd8f736dcbff81531",
+       "datavalue": {
+        "value": "826",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "271a9e90618276753559510537d8fa0fb89f1bfc",
+       "datavalue": {
+        "value": "5000056",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "bde77dfb1f9b3fd80a2a9d3fb55be45d827b07fb",
+       "datavalue": {
+        "value": "B01.400",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "8d5d9e9dfe80d3231b31bd3f92bc655eca867903",
+       "datavalue": {
+        "value": "svepeflagellater",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "cab4d79b540c2c164e47fc76d7953017fc3bc076",
+       "datavalue": {
+        "value": "C2776159046",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "a41dacbe66390ba1f85e03c55afd6be74bd1ff68",
+       "datavalue": {
+        "value": "2830",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4212": [
+      {
+       "snaktype": "value",
+       "property": "P4212",
+       "hash": "73cb1c7b8089f75e61cb07a8078a0262c51497ed",
+       "datavalue": {
+        "value": "pcrt99qxxgtcx1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "7679a1522c533254052b31e67eb4defafbf7cb77",
+       "datavalue": {
+        "value": "haptoficies",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "88b588125b81b507dbcbffae6593c0a55149cd42",
+       "datavalue": {
+        "value": "151014",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "2a813fa074cdc4b02fefc13ea3bb2e377e0c2834",
+       "datavalue": {
+        "value": "NHMSYS0021057624",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P815",
+     "P646",
+     "P830",
+     "P850",
+     "P1417",
+     "P2752",
+     "P3031",
+     "P486",
+     "P4728",
+     "P2924",
+     "P5055",
+     "P3151",
+     "P846",
+     "P1296",
+     "P7033",
+     "P6366",
+     "P8408",
+     "P8707",
+     "P1939",
+     "P672",
+     "P4342",
+     "P10283",
+     "P685",
+     "P4212",
+     "P12385",
+     "P9157",
+     "P3240"
+    ],
+    "id": "Q650$7AEE11A4-40FC-4FFD-A1F7-FD6A567AD4AD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4e68a2bcbb1275fb06a6df7dac13ef3d9c72fd0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 187,
+       "id": "Q187"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q650$8E54B402-E37F-445A-8C99-A03D5BC6309F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9dcbafaa540f462e47aead42c0c4f4c62d357071",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6936,
+       "id": "Q6936"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q650$C0D2039C-B1F3-4B1D-AAE9-1D82CD10EF42",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0b53f7cb46fe3c03303bdc53f24c79c5940e9009",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6936,
+       "id": "Q6936"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q650$2968083A-A6C7-4DF6-A971-3F6DB8DA014C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Haptos",
+   "badges": []
+  }
+ }
+}

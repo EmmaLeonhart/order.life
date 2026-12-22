@@ -1,0 +1,352 @@
+{
+ "pageid": 29791,
+ "ns": 860,
+ "title": "Item:Q1060",
+ "lastrevid": 294157,
+ "modified": "2026-12-22T18:07:29Z",
+ "type": "item",
+ "id": "Q1060",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eryops"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "of Temna's dynasty, the barrel-chested hunter (parent link to Temna to add), in the Gaiad (chapter 63)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "61d3331be1a9d103ec830a13fedf67b417dafe30",
+     "datavalue": {
+      "value": "61d6a7c2-7263-417a-a931-dc57a5df6a2e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1060$26019DF9-EE23-4B87-9B8C-E55B98926A9D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "36c7f64cdd48ef8b8ca9ba8eedb62386ba2ceb8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1059,
+       "id": "Q1059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1060$E94ECCF3-9B6B-47E4-B5BA-146BA9C08BA3",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1060$FA1BA47C-1B86-4622-B188-D503E7FC0A35",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f386f9e44d8bc56b14bcae4add855b2358f8cdc7",
+     "datavalue": {
+      "value": "Q18577880",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd4646f21e839f93a0a2be916f96bd4e4dd0d9b5",
+       "datavalue": {
+        "value": "Eryops",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e1aced1e6500e8bb3e79d36e795b97fdd0b684bd",
+       "datavalue": {
+        "value": "37011",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d171d4345e8a985dfc1d384007b060e232d97971",
+       "datavalue": {
+        "value": "animal/Eryops",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "165e609921e4c1c44e2b1d8cd60cee25ca33a4fb",
+       "datavalue": {
+        "value": "3241135",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "e97866e56bb0f366f4924660d1fe35c02bf0eada",
+       "datavalue": {
+        "value": "/m/02bcg1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "74b5361b212372b39c749281a8848e3d23605b0b",
+       "datavalue": {
+        "value": "1341508",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "30b7338780072069456ec0517d831ae26aa43665",
+       "datavalue": {
+        "value": "428099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "90c3aff746fcdbdc717e4b7cfa965d1dc0c4f54c",
+       "datavalue": {
+        "value": "4948428",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "30c52be21e325df0645022dd327c67f1c73f8ee2",
+       "datavalue": {
+        "value": "concept/be505b15-54a0-43d8-a5e3-993cfc4bfb91",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P1417",
+     "P846",
+     "P646",
+     "P5055",
+     "P838",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q1060$7B044334-7A57-4D42-8511-26D46EFC5647",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e89d4efae884dde31964e2a5997e07cb013355dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7125,
+       "id": "Q7125"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1060$B7C6D66B-F89A-4436-BC08-EEB787599706",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f01f13d8c5c295316220be0cbe211dafe8907b16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7126,
+       "id": "Q7126"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1060$52F4B388-EAAC-4334-9A19-8FEB06FFBFE9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "29199ab6c852d3e9e6984b20ab12579c86ffdb7c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7126,
+       "id": "Q7126"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1060$8510E201-1DBC-423B-A7C8-9225E5A76163",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Eryops",
+   "badges": []
+  }
+ }
+}

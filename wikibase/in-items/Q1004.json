@@ -1,0 +1,644 @@
+{
+ "pageid": 29735,
+ "ns": 860,
+ "title": "Item:Q1004",
+ "lastrevid": 294093,
+ "modified": "2026-12-22T18:00:59Z",
+ "type": "item",
+ "id": "Q1004",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Archegnos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ectognus' son, of the jumping bristletails, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "848778379ac50bc2dc9cf6244e307624adce999e",
+     "datavalue": {
+      "value": "31348791-a99d-4cb4-9ad8-789a12017713",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1004$76B3E60C-0156-4E23-A404-4B7E0F12978F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b38a353ea0bcc3f1073252a6e3460c6326c3f575",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1003,
+       "id": "Q1003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1004$35A71D30-F8ED-4241-B183-9A32560B28D9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1004$809BB062-D102-4D46-A19A-7929A5638158",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fae45c71e4bae11e9f424e3c13fc3c854119b991",
+     "datavalue": {
+      "value": "Q637179",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7f2dc60206b3e2f7b7e7da1826e810d18c649805",
+       "datavalue": {
+        "value": "Archaeognatha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "56347e6d93f75771d70c3a3cd14cd248b8162ba5",
+       "datavalue": {
+        "value": "29994",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "24fa0ce61f4751b8ccdd03426a9f37f0fa4f3cc5",
+       "datavalue": {
+        "value": "/m/06qpl1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "e0efffda6aedab2e149a0ed4c989b0d447cbf4ba",
+       "datavalue": {
+        "value": "624281",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "bbf218e01c0b929fee85407c857a99f2ee239b45",
+       "datavalue": {
+        "value": "563887",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "f33af7886ef68e4b040718df75fff934a2d82bb5",
+       "datavalue": {
+        "value": "1099",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "819d685d03ca9b261cf71f782522ae06052bd965",
+       "datavalue": {
+        "value": "3000169",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "4db71b5f427c708c036c51571072fd4601fff722",
+       "datavalue": {
+        "value": "118084",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "70ea458c5d8b3a7a1c5f162f14145c98026332c2",
+       "datavalue": {
+        "value": "1187",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "b944970cef895f9207d4390964bbee665b7dfaa7",
+       "datavalue": {
+        "value": "d15905e3-cf20-42ce-aafc-d20b9423b104",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "04ab8d80ace99e633b4dcda93c0575416076faa8",
+       "datavalue": {
+        "value": "1ARGNO",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "0e0e9d6c5e9bc9b9e5027f36d03efe1e5813312d",
+       "datavalue": {
+        "value": "4659757-8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "8470938f2c870aea0178016c714cd4fe3f58405d",
+       "datavalue": {
+        "value": "171293",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "638a1f3348a7ba913997b9b4b2d04b7a9808ab10",
+       "datavalue": {
+        "value": "NBNSYS0100001628",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "a3b19576d2351de85c63c6fcbc4573fbf28f4996",
+       "datavalue": {
+        "value": "183851",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "54568b1d2e8905cfc4baeb7916255a1a2f788834",
+       "datavalue": {
+        "value": "Archaeognatha",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "f79967e69c6489490bd361a46fb71bfa806ea684",
+       "datavalue": {
+        "value": "10216",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "f2431af2740d6acef7596e69d75ed34930c4371f",
+       "datavalue": {
+        "value": "461443",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "df4fdf46bb42c149d7f1b7a0db0291b2fff9bf9a",
+       "datavalue": {
+        "value": "2777701234",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "10cf9e469214eb61330ad2b20384ab938b7e7596",
+       "datavalue": {
+        "value": "Archaeognatha",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "81af4c7ccf6ce73335b64bc7891ab25fbcffe1d8",
+       "datavalue": {
+        "value": "87070",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "a38d52860885f1a1dbbe0f28ece72ad33814a29f",
+       "datavalue": {
+        "value": "90",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "71e5f8084875e20e8685d608f61be1d9906c292f",
+       "datavalue": {
+        "value": "0394A359-2F66-8E1F-017E-FD6FFBF8FCED",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "561ff662d1d24da24a7d411444a6e6afd5bdff13",
+       "datavalue": {
+        "value": "Archaeognatha",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "5b0ecb459603df845ca36bb3884fd1f931c207fc",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/archaeognatha",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "499989ad656e1499a6dc550bba6a09e508c1e19c",
+       "datavalue": {
+        "value": "B6MTR",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b23348c06b2d2d4c449f15ad08864af90afe787f",
+       "datavalue": {
+        "value": "987007539843405171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "ef5d5d2c389d0ac0bf9e5911faefc9756dd38fd1",
+       "datavalue": {
+        "value": "C1002949",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "f5f48323ba1c373b01aea4fd2ba273922191fc62",
+       "datavalue": {
+        "value": "53ae396a-5cf4-4797-8401-e5e848a9c2b9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "c88474394270b66ff1467bc84aebe62a79b5582d",
+       "datavalue": {
+        "value": "388213",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "369d61c5403f6d4196d0744b47ab6d4edf5b4350",
+       "datavalue": {
+        "value": "concept/81ed7f74-793b-46e9-9e93-c75d6bd65f2b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7224": [
+      {
+       "snaktype": "value",
+       "property": "P7224",
+       "hash": "de64303284e38137c9940561b6c5af819c312eb6",
+       "datavalue": {
+        "value": "955620",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P7224",
+       "hash": "05e3cb9d24468a20555447bee8ba1a23358c83da",
+       "datavalue": {
+        "value": "955619",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P646",
+     "P815",
+     "P830",
+     "P1939",
+     "P850",
+     "P846",
+     "P2752",
+     "P3031",
+     "P227",
+     "P3405",
+     "P3240",
+     "P842",
+     "P4024",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P8408",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P6039",
+     "P10376",
+     "P10585",
+     "P8189",
+     "P2892",
+     "P12292",
+     "P9157",
+     "P13591",
+     "P7224"
+    ],
+    "id": "Q1004$3F0BF28B-5937-416A-A245-B48BE177C2CD",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a7667fc321f1a8c1ccf3542b3ba376b9c52332f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7107,
+       "id": "Q7107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1004$92927299-DE47-4EFA-84F7-3508B33D3FA1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3a34b964740d97e16c9c8cb5ff650aa95f8edcd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7108,
+       "id": "Q7108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1004$7B46746F-8B70-4BC8-977C-8E66C4691B27",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2952387b86aa8e41e7ac1dc39af74582bcc845fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7108,
+       "id": "Q7108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1004$65F91F94-3185-4187-A895-28C3714792A6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Archegnos",
+   "badges": []
+  }
+ }
+}

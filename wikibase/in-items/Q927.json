@@ -1,0 +1,406 @@
+{
+ "pageid": 29658,
+ "ns": 860,
+ "title": "Item:Q927",
+ "lastrevid": 291434,
+ "modified": "2026-12-22T07:32:51Z",
+ "type": "item",
+ "id": "Q927",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ammon"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "زيوس آمون"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Zeus Ammon"
+  },
+  "de": {
+   "language": "de",
+   "value": "Ammon"
+  },
+  "es": {
+   "language": "es",
+   "value": "Zeus Ammon"
+  },
+  "eu": {
+   "language": "eu",
+   "value": "Zeus Ammon"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Zeus Ammon"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Séas Amón"
+  },
+  "it": {
+   "language": "it",
+   "value": "Ammone"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Zeus Ammon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Neo's son, the ammonites, in the Gaiad (chapter 55)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "d7ac3c9c2986047cd4ed2a5dc0fea4f848d7e792",
+     "datavalue": {
+      "value": "31900c58-1412-48ae-966c-cf59dc3b161f",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$ED7237CF-66C3-448E-9EA6-53B02F41DC18",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "20b74d29df759ef52bba3006874c7ab7b5ec07e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 926,
+       "id": "Q926"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q927$285E64DB-A6E7-49AD-BE47-15A924488736",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q927$89E24F24-20E7-4431-99D7-B5F3C438AC40",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "480a4f8162b7d03731e8aff687107a6e10601c1e",
+     "datavalue": {
+      "value": "Q3575327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c63d947d35e8a14f97c5562e88ca5337a7d57f40",
+       "datavalue": {
+        "value": "Ammon",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q927$7D27B1C7-4DAD-44CF-8CE0-D20BD988044C",
+    "rank": "normal"
+   }
+  ],
+  "P4212": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4212",
+     "hash": "c6739cc24dddb107017e0e6f8c7f73f0675b689d",
+     "datavalue": {
+      "value": "pcrtSPI8fdfvTQ",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$9C74087B-9792-486C-A70F-DB741144B66D",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "b8a95ebc20390b35f5fc4c82ad9ea14ea2f187e7",
+     "datavalue": {
+      "value": "59157641183738222622",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$8D635B7E-ABDF-4F04-AE31-2B5D33408B69",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "26738b089faa7b4caaa2c2bc21623945070bfa8f",
+     "datavalue": {
+      "value": "242175082",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$026A23AE-E247-431D-BDC5-6F1252F94530",
+    "rank": "normal"
+   }
+  ],
+  "P9000": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9000",
+     "hash": "644a816be2ef8bdf4de8957f21744d7ab4f1dbb7",
+     "datavalue": {
+      "value": "Ammon_(Deity)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$7D8855D6-25B3-429B-B033-7AE83C9D308D",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "068d082f3fec0d4160dc377919ce0e6f81e5080f",
+     "datavalue": {
+      "value": "/g/1223wszg",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$CA735EE9-E21E-41AD-B324-D598423F3A69",
+    "rank": "normal"
+   }
+  ],
+  "P9736": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9736",
+     "hash": "2cc47730005a8f24a703f26e2021226345279ce9",
+     "datavalue": {
+      "value": "8182139",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$51EC6432-F525-480F-8866-D7972E6D1047",
+    "rank": "normal"
+   }
+  ],
+  "P8069": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8069",
+     "hash": "ae621754a358c203fa42f5f62f9116fd1e0b287b",
+     "datavalue": {
+      "value": "14417",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$2B1ACB07-441B-4F75-8EB1-CFA8B15E0F0E",
+    "rank": "normal"
+   }
+  ],
+  "P2950": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2950",
+     "hash": "2059a7ca8c300af1fd93ea975b289067bc28580e",
+     "datavalue": {
+      "value": "zeus-ammon",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$E89FF1DC-D8A0-411C-8E11-28B61D3E6869",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2950",
+     "hash": "6494a5761b966a646e9600b5fde28cd2e6d70c1f",
+     "datavalue": {
+      "value": "jupiter-ammon",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$0395422D-5432-4CDE-81D4-933308891616",
+    "rank": "normal"
+   }
+  ],
+  "P13094": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13094",
+     "hash": "10294cb385c127977a77acb843044c841e307728",
+     "datavalue": {
+      "value": "DaYceTy0T6Cf=L3fHEJUdwi",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$F99E7958-3052-4D0A-96A0-5C3573C360E6",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "95f8eff11d52ad85abd862a444ee9676d72f0689",
+     "datavalue": {
+      "value": "102E-076A-FBF1-4B89-D838",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q927$4F03E9A4-CDA1-48E4-B0D6-E23682DCAF52",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Ammon",
+   "badges": []
+  }
+ }
+}

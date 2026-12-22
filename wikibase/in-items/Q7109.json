@@ -1,0 +1,138 @@
+{
+ "pageid": 38971,
+ "ns": 860,
+ "title": "Item:Q7109",
+ "lastrevid": 292787,
+ "modified": "2026-12-22T15:49:58Z",
+ "type": "item",
+ "id": "Q7109",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zygenta"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7109$85BF26BD-784F-4980-836D-096E883DC823",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e4c9b015f41227914af2bd824f34e85c1c3de74f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1006,
+       "id": "Q1006"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7109$CAED5EB0-C6D0-4420-85A7-1C72115C292F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c34a6e4586715b5c38a8f45bdd2287d10a7b27ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1006,
+       "id": "Q1006"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7109$ED3E3331-5798-4AFC-B060-562D42AF4125",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c898f54c26c019acd49bfa84703f0644ad35b53a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1005,
+       "id": "Q1005"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7109$401D9ED6-7EB0-4A97-BFDB-48209A8625E3",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a24976a3aeb6a75ef00f6d0620c307c647ecd03e",
+     "datavalue": {
+      "value": "Q30111",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "07bc3f61af6769db2e02e152f2e213154ea85cee",
+       "datavalue": {
+        "value": "Zygentoma",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7109$D34C168D-A691-43B8-8DA1-A92998420271",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

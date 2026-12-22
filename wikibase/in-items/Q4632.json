@@ -1,0 +1,100 @@
+{
+ "pageid": 36421,
+ "ns": 860,
+ "title": "Item:Q4632",
+ "lastrevid": 288548,
+ "modified": "2026-12-15T19:14:23Z",
+ "type": "item",
+ "id": "Q4632",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 132: Noah and the Crossing"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4632$322E296C-E0FD-49EE-9EB7-9341AA893706",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "1302a8e7c6f37e1287650e6b3c02b33e3d354007",
+     "datavalue": {
+      "value": "132",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4632$AE8AFCBA-2501-4C01-A00B-D679EDDEB128",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "9b87fa4c00e951ff33455193093bf2100802284d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4631,
+       "id": "Q4631"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4632$8C321F87-58D1-4115-A507-CF0414748178",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "76fc7b13db59bf6b308c19584bb381b2ea476beb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4633,
+       "id": "Q4633"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4632$B24DE3DA-AD06-4D15-893D-D2635DC436B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

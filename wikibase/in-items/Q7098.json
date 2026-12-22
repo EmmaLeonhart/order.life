@@ -1,0 +1,199 @@
+{
+ "pageid": 38960,
+ "ns": 860,
+ "title": "Item:Q7098",
+ "lastrevid": 292776,
+ "modified": "2026-12-22T15:48:49Z",
+ "type": "item",
+ "id": "Q7098",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Peziza"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$893BA97A-BA46-498F-9A07-5EEBA3D05717",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fafa59196cc5f27e44f4db065f4999c4b811349d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 969,
+       "id": "Q969"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$0392B070-AF50-42D1-9F18-09F02098F8AE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c50c4593a42f30606d594d20528964ea52b499b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 969,
+       "id": "Q969"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$DB62C4FA-3A67-4B4F-86ED-BCB9E6D68D51",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fc57136bd1bcee26c2aa42ea588ef31b9615f642",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 967,
+       "id": "Q967"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$0E7497A8-3879-4ADD-B200-AE077F67C0B6",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "97f93de815ab4f7d63af3cac2467d02caaa2a566",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7097,
+       "id": "Q7097"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$189B16AF-B0BA-4D19-B650-9644EE2A1DF5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d1f239323417a8743385d015e4cbeb7957c5b331",
+     "datavalue": {
+      "value": "Q843232",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "4fbe7cf536e5bf8310ea4d0cddff85d4590c26fa",
+       "datavalue": {
+        "value": "Pezizomycetes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7098$13A8A833-06E9-44DD-9CD2-F34A8893ACAE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "82fa226ee9c218f230ef4099344ed8d183d6ca27",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 970,
+       "id": "Q970"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$FC9A7FF8-A9EB-48DD-8AD8-AB47B7AD16BA",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cceca7dad508dcc5395fb11f3e2781f7d8d0eb72",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 971,
+       "id": "Q971"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7098$ED4E2BA2-6438-41D5-B680-9AF5FBF80E06",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

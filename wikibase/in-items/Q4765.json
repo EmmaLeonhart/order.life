@@ -1,0 +1,100 @@
+{
+ "pageid": 36554,
+ "ns": 860,
+ "title": "Item:Q4765",
+ "lastrevid": 288681,
+ "modified": "2026-12-15T19:24:08Z",
+ "type": "item",
+ "id": "Q4765",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 265: The Monkey and the Hill of Crosses"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4765$B81E1AAC-24AA-47E0-B0C8-EF85DE5BDE2E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "cb4ab73658c3fe0df1da1ca5972556c76e9b762a",
+     "datavalue": {
+      "value": "265",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4765$6893D27F-DAF9-4878-930A-559DA67697EE",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "a8ea0dbb6a16824aefb47d06c68a0ce4c8d6840c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4764,
+       "id": "Q4764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4765$432BB48F-4C74-4975-995B-6951AA058792",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "b86189243f052422474aab6fc8f4805ba1048eb3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4766,
+       "id": "Q4766"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4765$10630280-0F8A-4FB2-9E68-EA48506ECD63",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

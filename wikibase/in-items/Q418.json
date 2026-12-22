@@ -1,0 +1,503 @@
+{
+ "pageid": 14519,
+ "ns": 860,
+ "title": "Item:Q418",
+ "lastrevid": 292950,
+ "modified": "2026-12-22T16:06:23Z",
+ "type": "item",
+ "id": "Q418",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lobopus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Rhineheart, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "63042a05dc918814f5585cc4e0865faa9dd65c6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 426,
+       "id": "Q426"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$3FF4DFA4-56A5-4C5F-A0E5-529A37FC180A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a15097e9703f3945fc4b2fe047ef2426ee211f66",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 719,
+       "id": "Q719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$84F6ADAF-6C70-4911-B507-CA6F06306927",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "96cd13d0001fe8ffa19605a90d8ad5f6362602c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6844,
+       "id": "Q6844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$F3EE7100-7D60-4C8D-A0AC-EB7D685E1256",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "862831b10fb6c5f31cfbefd274c1b542dd2cc18d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 405,
+       "id": "Q405"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$DF75A805-8552-40F9-B5AB-D8DB772D69AE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5bf81e027bf00f2afe1cafc6007c344ee460e424",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 416,
+       "id": "Q416"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$48B1C04F-7E47-4584-9659-7E9929B4C534",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b3d5e61f9db363f7616c3c3d6a7203f00096d205",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 417,
+       "id": "Q417"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$19156447-31D4-45D4-B0B6-7361231F405A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fd52214ff1b82b1b211a60c2e31e7e8482f54d32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6768,
+       "id": "Q6768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$392A3F65-F880-49E8-A8A1-F21D7059EC46",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a48815974b80e53f6d1f9d12adce47cf12bc92fa",
+     "datavalue": {
+      "value": "721eb72b-27f5-4eda-b8c7-88e6b05ca698",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q418$21CCF8FA-529A-40BA-A868-A94AC0ADE39F",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "172c2a026914e88907c2ce33ed53ef786d2026ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 405,
+       "id": "Q405"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$AB14C2A6-A781-44DE-8122-8775930577C2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q418$9EA09D3D-811D-485E-9072-4402D4337B62",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fa3eebe7e36230a86a97cf1c7bfc1a1bb0903f62",
+     "datavalue": {
+      "value": "Q5189",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6a3af3da50226b71d84c16c594b66aeded60cc91",
+       "datavalue": {
+        "value": "Lobopodia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "812c2c1e1af6e0550159837a5b7f6d9f1a8d4225",
+       "datavalue": {
+        "value": "/m/0bvcx",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "3913c75ebc306f6b96aff249538c60c1eea0eff0",
+       "datavalue": {
+        "value": "0120487",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "494c188bd3c6630a9f3d418fd0907dc3685383cb",
+       "datavalue": {
+        "value": "67136",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "0baada8a8ddfee56fa1b73e5a18a34f5f7ce54da",
+       "datavalue": {
+        "value": "Lobopodia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "b5c2e0ebf4c462f6f6d42c8e7f3329622c3bf122",
+       "datavalue": {
+        "value": "animal/lobopod",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "dc36acb0cbf1e90579ef97463ce76c467a66b65e",
+       "datavalue": {
+        "value": "2775882103",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "6a8f4a5b14819e1f6f2a75cda43e4a6f28727697",
+       "datavalue": {
+        "value": "lobopodi-0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12596": [
+      {
+       "snaktype": "value",
+       "property": "P12596",
+       "hash": "801059de8ef1dc1594f40867d8ce9ce127927540",
+       "datavalue": {
+        "value": "23970",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P1296",
+     "P842",
+     "P3417",
+     "P1417",
+     "P6366",
+     "P12385",
+     "P12596"
+    ],
+    "id": "Q418$4D4DA92D-AE08-4097-8999-B129D3EA5929",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3d656940963d4a24743713ef1a675f07971032a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6768,
+       "id": "Q6768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$26A8C3AF-BF2F-4F04-824A-38EAA7235E4B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2e9fc1a6e4f55235eb68e6704f732872da66ec73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6767,
+       "id": "Q6767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$55AE8A18-4C74-46D0-9C4D-83C934EA0A05",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "800044dea19395dadcbe1514bd5db7e4b0d05ac8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2941,
+       "id": "Q2941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q418$DE08D85D-8DEA-4535-BEDD-3D33100E6BEB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lobopus",
+   "badges": []
+  }
+ }
+}

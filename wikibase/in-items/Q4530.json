@@ -1,0 +1,100 @@
+{
+ "pageid": 36319,
+ "ns": 860,
+ "title": "Item:Q4530",
+ "lastrevid": 288446,
+ "modified": "2026-12-15T19:06:43Z",
+ "type": "item",
+ "id": "Q4530",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 30: Snowball Earth Begins"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4530$2C4D08F6-A498-4624-B5DE-D6CB74233829",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "dfd52bdc81a7260948d24cb40c1622eb67f5629b",
+     "datavalue": {
+      "value": "30",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4530$6E33BD93-D3A6-4CED-AC96-0F84C9BC62C0",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "0b848c3b5a6cac9d0e348db65b5b026f395b80c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4529,
+       "id": "Q4529"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4530$2A7A9DD0-C9CF-45CF-A5AA-FEFC48279BCF",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "5e68552818bfd57c679171a0cc2b74fcad583824",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4531,
+       "id": "Q4531"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4530$1BC45EE8-0FF3-42A6-9F60-6E2B491F1A6B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

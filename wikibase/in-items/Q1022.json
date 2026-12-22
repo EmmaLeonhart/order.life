@@ -1,0 +1,305 @@
+{
+ "pageid": 29753,
+ "ns": 860,
+ "title": "Item:Q1022",
+ "lastrevid": 294112,
+ "modified": "2026-12-22T18:02:56Z",
+ "type": "item",
+ "id": "Q1022",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rhizodon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Kenicthus' son, in the Gaiad (chapter 61)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4ac5d895765a4dfdb0cf4a19f4734f1032eee944",
+     "datavalue": {
+      "value": "678c5785-61f4-4b4a-93f1-8fa920ccfddf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1022$F424BE38-3DE4-40A7-ABF1-FA862FCD36F5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1fbc32c767d943953628e6939a180ffbf4ed9d1f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1021,
+       "id": "Q1021"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1022$6ADCAF6C-37D9-45E0-9E20-B4559DD64849",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1022$176FA27F-A1FC-4A17-95B2-6A0DF9BE5617",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "503d01a65b624bdb5c9539b0efecb4998169f49b",
+     "datavalue": {
+      "value": "Q3934109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9df529e5c36aaa6743a0e544c64978759b7e6982",
+       "datavalue": {
+        "value": "Rhizodontiformes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "bf9ad228883eb51b60615986f102c6f75a26ca85",
+       "datavalue": {
+        "value": "149976",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "acccc4658320b4ab9d641867b0d6cd0bba081902",
+       "datavalue": {
+        "value": "2777592698",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2671": [
+      {
+       "snaktype": "value",
+       "property": "P2671",
+       "hash": "18a720639b93411a1a13cb1b305c20093e0c3072",
+       "datavalue": {
+        "value": "/g/1214mg4l",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "ec9553b7546b745f902be513939aadbddb01c34b",
+       "datavalue": {
+        "value": "65423236",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "e1c25722ec88d21b2ecc3f005c1544eb2da20b28",
+       "datavalue": {
+        "value": "1677690",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "c48bf8035ec6fb1aa66d586b8962740745e13a78",
+       "datavalue": {
+        "value": "149976",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P6366",
+     "P2671",
+     "P830",
+     "P7066",
+     "P10907"
+    ],
+    "id": "Q1022$3E51E9BE-002B-4CB9-9060-D637919CE32A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "abb2979a67c64a21578368b162c5ea977819b0c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7113,
+       "id": "Q7113"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1022$09F3778B-B8F9-4F64-BAF6-DC496D1A1702",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "48f85be27b0b9e4af562c16a8f2a7c3f3dc2641a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7113,
+       "id": "Q7113"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1022$35ED262D-9927-419C-ADBA-DCEF3F4548B4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rhizodon",
+   "badges": []
+  }
+ }
+}

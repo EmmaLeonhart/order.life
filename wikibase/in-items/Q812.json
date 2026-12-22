@@ -1,0 +1,729 @@
+{
+ "pageid": 29543,
+ "ns": 860,
+ "title": "Item:Q812",
+ "lastrevid": 293709,
+ "modified": "2026-12-22T17:22:14Z",
+ "type": "item",
+ "id": "Q812",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nudos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Heterobran's elder son, father of the nudibranchs, in the Gaiad (chapter 44)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9980635f41724860c4333cd910dfb588d42f1442",
+     "datavalue": {
+      "value": "2103c98f-9593-47bb-858d-db7bfb7edd8e",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q812$317B2EBE-7300-4FDB-A75E-F3B72C6E551D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a32c667688f068d23ff26743d729b84426ed25f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 811,
+       "id": "Q811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q812$FCF19684-49E2-42F3-8702-EBA274BE9B0C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q812$A60FF6D0-DDA3-49A1-A187-DA4F9C2B6F41",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1bcbc5be6e229ceff58410c97c2661dd186059fe",
+     "datavalue": {
+      "value": "Q733595",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "aa670a79518c55f530ed3bd2681d8b354afae71b",
+       "datavalue": {
+        "value": "Nudibranchia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "7cdc4bd9f7becc49a77aefe0d04a0ba1b4c03947",
+       "datavalue": {
+        "value": "70849",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "bac61706d3d1aa29bd767f42123cd8f0205c0b3c",
+       "datavalue": {
+        "value": "78156",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "c3ebdbe25d44a39e8efaddbde93930448dd4782d",
+       "datavalue": {
+        "value": "/m/01zwml",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "536e22f187a25ce63694058e6c8f16ea3fee9a4b",
+       "datavalue": {
+        "value": "1762",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "3bfafac53df897d6490fbd08515e3b5cdcf53dc6",
+       "datavalue": {
+        "value": "3000128",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "e097526953db242301fdb072513f66f074483ec3",
+       "datavalue": {
+        "value": "980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "556f1648430b99eeb06fa53569201243333916ba",
+       "datavalue": {
+        "value": "53d00e53-98c8-489c-ab56-ac2edf787b27",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "360ac60502ef6cdacf34c497bd52b686f986d9a9",
+       "datavalue": {
+        "value": "177500",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "f74c1b19076a61415d6bfdbf01f07a38cff51b82",
+       "datavalue": {
+        "value": "NHMSYS0021056110",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "af8c198b903646dc664dcc10a084f9f3928d9adc",
+       "datavalue": {
+        "value": "61455",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "a79745ebc792c2d4095951cb6f35cf5c87af743a",
+       "datavalue": {
+        "value": "Nudibranchia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "949ebb2747672c25c5ca54411606549135573002",
+       "datavalue": {
+        "value": "animal/nudibranch",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "fd5cf15985da84129ffc5e2b938dfe46b67a0a8a",
+       "datavalue": {
+        "value": "028727",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "3f9889e2ac8630c71039c3b39864b90ae755ec08",
+       "datavalue": {
+        "value": "2367715",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "ab37570df487c59197821cdd3f8ab2adc44e4496",
+       "datavalue": {
+        "value": "11926",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "c2517026d9128e8b0672227ae78964d14715da1e",
+       "datavalue": {
+        "value": "47113",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "4aafc2cf4574fca9c3eb36c4f7f82efc102e145f",
+       "datavalue": {
+        "value": "sh85093172",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "be28e500b028247c1f00d651bba25fc69beb1718",
+       "datavalue": {
+        "value": "2777626736",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "84e6947775c2aff7c7b248e803490f80f4d417ff",
+       "datavalue": {
+        "value": "46449083",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "4451665e87c8bc0ed7dfa363c711eae336efd797",
+       "datavalue": {
+        "value": "84976",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2a53e40508d7877630433095ab6be7504152857d",
+       "datavalue": {
+        "value": "495",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "52e2ac36d87cb7daf5fc650c3deeae74f900046f",
+       "datavalue": {
+        "value": "E27E87C0-FFB3-FFA9-FF0D-FB510C59D02B",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "e01b637b0895f74f35325ec08fb9522e97576254",
+       "datavalue": {
+        "value": "Nudibranchia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "8cfeae37e5199fccbaa9379bed9a03e42008d892",
+       "datavalue": {
+        "value": "C2777626736",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "dbea1dfea9574710a755140ab9d274fa8b70fc8c",
+       "datavalue": {
+        "value": "nøgensnegle",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "e179fcd38aec861eb98749aa9df9cf948f942863",
+       "datavalue": {
+        "value": "nakensnegler",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "09f3de22a5b8619bb240b6ec817acd72b9c67c66",
+       "datavalue": {
+        "value": "ph332173",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "eef83012fc6a39373daccd7c40be3484ebd4f378",
+       "datavalue": {
+        "value": "7NFD5",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "c7e8be30498455b815ccbf574a9746f90007a102",
+       "datavalue": {
+        "value": "C1085158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "1c7d2d8533219b7069d95fa24d420141320bb8f8",
+       "datavalue": {
+        "value": "76753",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "2661e79225222e9d2b067df07f51e116dac4ba83",
+       "datavalue": {
+        "value": "987012440946105171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "8434a3f87845063e11b07d8b2283555fb460560d",
+       "datavalue": {
+        "value": "concept/9e3183ab-f05c-403f-ad8a-58af90851347",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "be7e3acabe270ec1e710c9a8bfc1e39bdd7dea1c",
+       "datavalue": {
+        "value": "m4zzyp3z",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "42da124f561b6bd8b12b02eb6abe0490e3c5e3f4",
+       "datavalue": {
+        "value": "i45590",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "59ab245c0a8c4346fcd5086f28ebdbc357e46ff2",
+       "datavalue": {
+        "value": "01953098-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "a34c4675b872915c2e22a6ddb0d0b337cf885866",
+       "datavalue": {
+        "value": "nudibranchia",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4802": [
+      {
+       "snaktype": "value",
+       "property": "P4802",
+       "hash": "8eeceb1ccfc1b5c2f2291d7fe27d11cd46947a9b",
+       "datavalue": {
+        "value": "108010",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P842",
+     "P4024",
+     "P1417",
+     "P4746",
+     "P2924",
+     "P5055",
+     "P3151",
+     "P244",
+     "P6366",
+     "P830",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P6039",
+     "P10283",
+     "P8313",
+     "P4342",
+     "P691",
+     "P10585",
+     "P2892",
+     "P9157",
+     "P8189",
+     "P13591",
+     "P13204",
+     "P5063",
+     "P8814",
+     "P13772",
+     "P4802"
+    ],
+    "id": "Q812$67A72FB0-B8D9-4A80-ACAB-07F5DA7A4C8F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ef8d4d8c7a127e77bfd4ccfb5a14638a6e735cac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7021,
+       "id": "Q7021"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q812$D9AE6B99-C5CF-4650-A095-8E8233E70FD7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f72b9d1b46882f42f48f5b33a389f5bc7e494423",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7022,
+       "id": "Q7022"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q812$4E2054CD-07E5-4B52-BF55-A3EA3237CA9F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "de917dc7c22c227e3ef466f5b63958aa3d776533",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7022,
+       "id": "Q7022"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q812$88B918DE-9E21-4C35-8035-C6880C3E49B3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nudos",
+   "badges": []
+  }
+ }
+}

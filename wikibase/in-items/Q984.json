@@ -1,0 +1,172 @@
+{
+ "pageid": 29715,
+ "ns": 860,
+ "title": "Item:Q984",
+ "lastrevid": 294063,
+ "modified": "2026-12-22T17:57:58Z",
+ "type": "item",
+ "id": "Q984",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bartholomew (ch 58)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Agaricus' son, in the Gaiad (chapter 58)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0ca422a1bececc748a2f249fecb5f2dbe7877d85",
+     "datavalue": {
+      "value": "696423b2-6ba3-454a-81a1-cb1f4f0e0b23",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q984$CF8BEA7C-3659-40C8-A37C-F87447A25E61",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8b40a0fa97ee7e59e0dda13be6b24c4dc9db12d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 982,
+       "id": "Q982"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q984$28F916E4-0DCB-4AE6-80BC-88FD5109FD81",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q984$C2DA13FC-0782-4C44-8FF2-8801DFBDF336",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7731a8e417c8e6142ceeba160fe6c14a6701de5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7101,
+       "id": "Q7101"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q984$0CB843DD-E7E0-4DA1-90CF-29B5C93152B5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Bartholomew (ch 58)",
+   "badges": []
+  }
+ }
+}

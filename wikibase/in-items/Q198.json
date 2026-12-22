@@ -1,0 +1,235 @@
+{
+ "pageid": 14299,
+ "ns": 860,
+ "title": "Item:Q198",
+ "lastrevid": 289754,
+ "modified": "2026-12-20T09:22:56Z",
+ "type": "item",
+ "id": "Q198",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chlorar's wife's mother"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Vert, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bddb5616c146004b65343f0a134545d6eee889e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 217,
+       "id": "Q217"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$187CE48A-08B1-4B7F-B969-AF258A6D5E06",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a17251716fc1ce0fbdccee32cfaec75ef3585990",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 194,
+       "id": "Q194"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$AE4A8EAD-A2DF-478E-BF94-7B73095E6E0D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ecac9164c5f144b2d8a7e8e63fb3ec05b74b1132",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 208,
+       "id": "Q208"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$74B6E206-CDF3-4C9B-BE18-C64CE03A99C4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ff1b53e12c5e57fd203173828fdfae819f1dc50b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 209,
+       "id": "Q209"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$EA0C7AEC-F92E-431E-BD4C-6D280E274AFB",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0fb1a22ede80a3f15ae3aa748d04fb47091279c3",
+     "datavalue": {
+      "value": "ea84efca-e6ad-4ac6-9f3d-77e714b4513d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q198$B5B8CDD4-4307-4C44-9329-550D7731FC38",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "a9450741a2e18940a09e213ce250ba7be361bdca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2883,
+       "id": "Q2883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$5A723EB5-868A-4834-8022-BAB06566C6BB",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "f226a94e317b3677f9e105bab576e0615282bd1d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 194,
+       "id": "Q194"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$A77427EB-BA62-43CC-B27B-BB8E8A264F58",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q198$175F420A-5CDF-4197-986C-C8D5F22CFE4D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "859e7f4a880fb8288366a368af3f1aaaa8205a3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6719,
+       "id": "Q6719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q198$4504AF84-4D6E-4465-8848-2EE62598DD09",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Chlorar's wife's mother",
+   "badges": []
+  }
+ }
+}

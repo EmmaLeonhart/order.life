@@ -1,0 +1,395 @@
+{
+ "pageid": 14410,
+ "ns": 860,
+ "title": "Item:Q309",
+ "lastrevid": 290972,
+ "modified": "2026-12-22T06:02:27Z",
+ "type": "item",
+ "id": "Q309",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wallas"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Wallas"
+  },
+  "es": {
+   "language": "es",
+   "value": "Wallas"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Wallas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Porifer, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9dc3d349f5194aaaba4fc1101da601d0f8d4f7f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 315,
+       "id": "Q315"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$67086ACD-C323-49AC-A71D-42F6CCE47236",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6712b9a3e7a281c43ec0ffa19505fef8b4049974",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6748,
+       "id": "Q6748"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$22D9380E-90CC-4E36-B0CF-B588B45C492F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1496b0c3160d5358ba04d3728238f6744755117e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 303,
+       "id": "Q303"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$E013F0A9-A59D-4416-B706-A4D317FEBFC6",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e0253f6ef1f044d9887a6bab3597432584c56fb8",
+     "datavalue": {
+      "value": "738f584a-c5f9-4c8c-bdfb-ab0733376d09",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q309$9FDA0D67-5F73-4DED-BBE2-92A4DE048B85",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "35ef50af257888bd2c91a68a95775655c3f518be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 303,
+       "id": "Q303"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$607D94B5-8084-4D86-A56C-85247F282A35",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q309$EE0D2936-D117-4624-83A6-52B671FB81B7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2deb20b533286b1adfbb6e8c46a008a561efc9fc",
+     "datavalue": {
+      "value": "Q43394849",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "26ff4ff62436385c6709b60d5dbd208f171cf93f",
+       "datavalue": {
+        "value": "Wallas",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q309$8463AE79-1FAF-440F-8AE7-9F4016570D6C",
+    "rank": "normal"
+   }
+  ],
+  "P4478": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4478",
+     "hash": "875bc59ce4d1962efbb84d0cf92b85ab74579d37",
+     "datavalue": {
+      "value": "A/EGD/292",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q309$DFDFFFBD-28B7-42DC-A9F6-1747C9D071D2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "77fd9a56e2b85f05f0f6acfd0f207ebd997de161",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6746,
+       "id": "Q6746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$32702EC3-7E16-488C-A943-A7FA0A555A9D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "976727a0eff9965cceb1aee61977aa68f08689f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6746,
+       "id": "Q6746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$64895F52-ABAC-4A23-8D54-33D9E31AE518",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bcc305327bf06d54c8e4b8482ec41ee8795ab756",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6745,
+       "id": "Q6745"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$B843C4D7-29B3-4553-9394-0201004EB248",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "590d0985c9ae675fdf381e8b76ba17d18e816e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2909,
+       "id": "Q2909"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q309$22FD0F25-825E-4602-A636-81A421358F91",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Wallas",
+   "badges": []
+  }
+ }
+}

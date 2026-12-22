@@ -1,0 +1,100 @@
+{
+ "pageid": 36413,
+ "ns": 860,
+ "title": "Item:Q4624",
+ "lastrevid": 288540,
+ "modified": "2026-12-15T19:13:47Z",
+ "type": "item",
+ "id": "Q4624",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 124: The First Primates"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4624$68EC35F8-28CB-4EB4-9EAF-6327AF56C2E7",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "0db7be72583279b48af6f96fc314825cc1ee664b",
+     "datavalue": {
+      "value": "124",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4624$C2C5CC25-5B06-49F6-BDD0-8C0E9F9D259B",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "ac94093ce492fa2e4fd8b1f2dac56e03be7297e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4623,
+       "id": "Q4623"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4624$408D7DEF-5C25-428B-9B98-47093D18C581",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "c86bd1e4eb55b3fb72eaaf21cf8bac9a83805b7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4625,
+       "id": "Q4625"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4624$769808E1-DB98-4844-87EF-CBC0B557940F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

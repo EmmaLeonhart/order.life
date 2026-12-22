@@ -1,0 +1,314 @@
+{
+ "pageid": 14343,
+ "ns": 860,
+ "title": "Item:Q242",
+ "lastrevid": 292097,
+ "modified": "2026-12-22T09:16:41Z",
+ "type": "item",
+ "id": "Q242",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Acanthar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Radios, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3487b5f6c73e9e4b935c61b41f5bafcbcffa52d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 229,
+       "id": "Q229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$F85835C5-27DD-48FC-8719-2F83F2B7B1F7",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8f480763aedf171bf2867babd3c7cb790dcda0ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 243,
+       "id": "Q243"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$60E7C2E3-AB09-48EE-A634-1A14359634E0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8df2fb2d5bab98e10f0b03f5ef1198e76222c701",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 244,
+       "id": "Q244"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$6F0B9620-5ED7-4A1C-8ABC-E3C09521A357",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "138470998365f2fc82d1f4b8805826e34041e005",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 245,
+       "id": "Q245"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$9C99F140-4CDF-4C50-A150-2036FECEDBE0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d6e358783efb3ac683c0b35d470a7082dc6a8b28",
+     "datavalue": {
+      "value": "Q135584",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "78f1376bc00aabe6807ccf36a851898f3b303d9e",
+       "datavalue": {
+        "value": "Acantharia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q242$9215344C-AFF7-4226-8C6B-B4DA74830269",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c7fb2b6a31ce03245b1e4f1a14279099a0099bd3",
+     "datavalue": {
+      "value": "45b5e4c7-0063-4418-b05b-df98163780bf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q242$4E337497-591B-4476-BD5B-AA252E52A464",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "3960488acb7bbb18f9f622cce86d1dff23b3f017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2889,
+       "id": "Q2889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$7F19223D-F730-4C3F-A7BC-841B2407AA2F",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "2ded58b67804ac6d2357377f866b34e051165c4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 229,
+       "id": "Q229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$8F56A936-47B9-4FAE-8F20-A39BBE7A85AB",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q242$F2F78247-947E-437D-9B7A-16D08A955C92",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b59a79eff0c5fcce2e04fa4f66bf5d886780a4a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 244,
+       "id": "Q244"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$C00B736B-5271-4DC5-895C-D2A300D19EBB",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e26129bdaa8a9b5dc01a21c8dd949e61eb1307d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 230,
+       "id": "Q230"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q242$7C939163-83D6-4939-96AA-64C1E0B7B0B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Acanthar",
+   "badges": []
+  }
+ }
+}

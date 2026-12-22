@@ -1,0 +1,100 @@
+{
+ "pageid": 36335,
+ "ns": 860,
+ "title": "Item:Q4546",
+ "lastrevid": 288462,
+ "modified": "2026-12-15T19:07:58Z",
+ "type": "item",
+ "id": "Q4546",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 46: Great Ordovician Diversification"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4546$EED4211C-5C7D-4BA7-AD9D-9707BD25469D",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c7116609d645be4615eca7bd8846ad509b43e65e",
+     "datavalue": {
+      "value": "46",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4546$585C0A87-1144-431C-BA48-5D94B4E1FE2C",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "bc1f225651435c9335406e7f5ab05ac91ad70018",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4545,
+       "id": "Q4545"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4546$B68E8EF3-A7E1-4412-846F-0D8ECC6BF121",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "628752dd8d9c5bae2e5d5028aa135ad1592fca33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4547,
+       "id": "Q4547"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4546$B11E3792-98D7-46BD-99D9-13106905117A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

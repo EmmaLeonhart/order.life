@@ -1,0 +1,549 @@
+{
+ "pageid": 29477,
+ "ns": 860,
+ "title": "Item:Q746",
+ "lastrevid": 293552,
+ "modified": "2026-12-22T17:06:39Z",
+ "type": "item",
+ "id": "Q746",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Orbinida"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "4a0e023df16e4433ce01abbb98fe54f5cfc2dec4",
+     "datavalue": {
+      "value": "fda435c3-6eb1-43cd-a0e4-65a3084db401",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q746$F5F785B1-70C5-456F-B954-E2A5806F2A38",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7519ad0df0b70793ce515f2f85f9c66d7b00e08d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 764,
+       "id": "Q764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q746$7F21CB4E-4DE9-471D-9D54-C89AE1771BBB",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q746$2D757064-6534-4C91-A4EE-03EE5E4623DF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "81da4ad214ed1aeb2103b3ad6d0e2437e02e7f64",
+     "datavalue": {
+      "value": "Q3699922",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "efb7feb4a84f8e45389f813a71b417df5ecef536",
+       "datavalue": {
+        "value": "Orbiniidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "b58edeb98f67bbd3c773365ae2b943a249e62bb5",
+       "datavalue": {
+        "value": "66570",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "2763baa90144b9371d95e411aef4a4e70d47f760",
+       "datavalue": {
+        "value": "902",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "2ff71623cbd9c9ef31a52aec10f2090b8be6c874",
+       "datavalue": {
+        "value": "157",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "9024f2d0b174172b92284ecf0e9d8cc4e8836cc2",
+       "datavalue": {
+        "value": "2000514",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "2998b03cc23b684fdf5f200066c5b58f5ebd657b",
+       "datavalue": {
+        "value": "1980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "dc5b10a1aed701f8b6d708af93ff50fd1b0f08e8",
+       "datavalue": {
+        "value": "08d1e657-2bc8-444f-a623-cef35ae4e264",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "f269266851dfeb6f0091a5d5fad00ea16f246e1d",
+       "datavalue": {
+        "value": "46603",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "6789ad61c8235e3a4c47b1f7426c9afe5186ec8c",
+       "datavalue": {
+        "value": "208366",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "882e0f5044f1e4969304d0f3c60613eb3323b543",
+       "datavalue": {
+        "value": "176171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "9111ebcd6c071ce62fcb8b63ba1f054ec5ad5774",
+       "datavalue": {
+        "value": "NHMSYS0021049403",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "ac9e4be6b4221894d6e3733e6b8a10dd005d1762",
+       "datavalue": {
+        "value": "Orbiniidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "58a0f70295b2f1bbb878b403f2bff7e2d2b21bf3",
+       "datavalue": {
+        "value": "354940",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "30ffaf622f8104d4460ae0a005d26764be3f8922",
+       "datavalue": {
+        "value": "108454",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ea6e5a866453687259895d7b84db9eeb67d6010c",
+       "datavalue": {
+        "value": "2778718400",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "2d764f4e4bdeed9d70ad3adb7b933937329606e0",
+       "datavalue": {
+        "value": "/m/0fp9y0_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "36b934df2ccfe9bfd4b594eccaccc89f64285bbf",
+       "datavalue": {
+        "value": "29417",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2a83e2bf4f20cc17172eb95d09189b505da34b84",
+       "datavalue": {
+        "value": "135944",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "83969985e43bb548119c83d48ba1e2eaad88fba1",
+       "datavalue": {
+        "value": "8F2387DD-0612-0905-FF31-F997FBBBFBD0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "b6d7e33de54aed3a65785e78a3a42ad87b324333",
+       "datavalue": {
+        "value": "757F0D3E-967A-2306-D8C0-FC79FB13FA9B",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "f88de1cefa591705fc828c07ff5d486fac97b405",
+       "datavalue": {
+        "value": "Orbiniidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "4bb768a9c3824e2284cec059f65c5f03b9c545c2",
+       "datavalue": {
+        "value": "84KKZ",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "8d3d471cc3a333ca4d310121efd1d447c0c37f71",
+       "datavalue": {
+        "value": "987007550833205171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "6b0ecf422e4d824159316f8b24232fd3fdcca9ac",
+       "datavalue": {
+        "value": "C1082927",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "ad14b0448f24ee2e2f63310d40b0dfedb1d6ab9b",
+       "datavalue": {
+        "value": "918309",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "7bdc1bcb26c1f74cb980b3b9104b63772c6c47ac",
+       "datavalue": {
+        "value": "concept/cb102768-a61d-4e39-825f-380b51e37e2b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P850",
+     "P830",
+     "P1939",
+     "P846",
+     "P2752",
+     "P685",
+     "P3151",
+     "P3405",
+     "P3240",
+     "P4024",
+     "P842",
+     "P5055",
+     "P6366",
+     "P646",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P6039",
+     "P10585",
+     "P8189",
+     "P2892",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q746$70867EB1-D377-4516-AFCC-5A7135D5F0E5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "22251fb1b0ee1f2045b80abc74281b7da7a49fa6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6979,
+       "id": "Q6979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q746$94DEF714-FB90-4FBD-A4E8-2F3F0C65BD9A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d1c479be63f663d1f58e9830311d03bf7b067aa3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6979,
+       "id": "Q6979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q746$68D3EA86-225F-45F8-A23F-927C3C462351",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Orbinida",
+   "badges": []
+  }
+ }
+}

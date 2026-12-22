@@ -1,0 +1,138 @@
+{
+ "pageid": 38842,
+ "ns": 860,
+ "title": "Item:Q6980",
+ "lastrevid": 292658,
+ "modified": "2026-12-22T15:37:05Z",
+ "type": "item",
+ "id": "Q6980",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Phylla"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6980$5DD7B11E-3D44-4F17-8BC6-325ADDBB9558",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f98ed0cfa1ee0f16a3c713ec56595e39a352e29b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 747,
+       "id": "Q747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6980$E0099448-5DAB-4C31-B146-7915031E5D56",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bd805c0dda3b051132ceb8c9526bc18d170202c1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 747,
+       "id": "Q747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6980$296FECD9-4CDA-4CB4-9DDE-4461D943EDB1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e5cb3fa0a27ec1340898bd20b354b4daf2fa053c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 742,
+       "id": "Q742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6980$EB769EA9-CA89-4E7D-B7D3-A9BD64A9A4A1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0f7d6fa568d2af04450fa9346b6da78238753c8e",
+     "datavalue": {
+      "value": "Q733080",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6b20bf19d4bbb347874376e507668eaaa0c0d496",
+       "datavalue": {
+        "value": "Phyllodocida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6980$E87BF864-382D-4AE4-8F75-A6694CD8BC66",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,710 @@
+{
+ "pageid": 29515,
+ "ns": 860,
+ "title": "Item:Q784",
+ "lastrevid": 293643,
+ "modified": "2026-12-22T17:15:40Z",
+ "type": "item",
+ "id": "Q784",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sargassos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 40)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "73f9717108ab40268a21459c2fa566480f79e760",
+     "datavalue": {
+      "value": "413fdc4e-ecb7-4572-a722-0e09e6f5b8d0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q784$ABCEE618-3BF1-4BD5-8B90-B4CB81F74FB3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q784$92BA4857-1C87-4D54-AE2F-06E2F92D464D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "bf62b1502275dce8fd10ddeef6a4ff3f1b8f8dd4",
+     "datavalue": {
+      "value": "Q865061",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c1f6fd21221b8e00af7ea86daa1dfba8e31b3a18",
+       "datavalue": {
+        "value": "Sargassum",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "b67b3fe264573c215b287337ca9dc93d8540edf7",
+       "datavalue": {
+        "value": "3015",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "9d729365070da69ee8aaacf68657a94a7a611dbc",
+       "datavalue": {
+        "value": "11389",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4e109428955f602e950cace8b91ec62e2158fa0f",
+       "datavalue": {
+        "value": "/m/04glm9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "0fedb9e8de5e22a009f42cb2f78e940dab017b89",
+       "datavalue": {
+        "value": "9680",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "a38f1ec46db80c6eb5777b29b891aad62b70b0fc",
+       "datavalue": {
+        "value": "144132",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "297a4851e16d4cb97e03d7544325733bdb4149a5",
+       "datavalue": {
+        "value": "130178",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "a456e6520c8032d70a68e87f26fa027b1a404fc9",
+       "datavalue": {
+        "value": "1SARGG",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "c92b7f8e1cbf012222291747d9bf2d4ceaed3607",
+       "datavalue": {
+        "value": "117116",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "e4d7fdcb969bce1a65bf2896de98fa6abbc438f8",
+       "datavalue": {
+        "value": "624053d2-29dd-43d7-8ad1-abcb33ebc3ff",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3827": [
+      {
+       "snaktype": "value",
+       "property": "P3827",
+       "hash": "49f0be8dcec490c2062389927f1b78ebd90951fd",
+       "datavalue": {
+        "value": "sargassum",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "ba3ea622b300b03ac54bd9346593300756d786ce",
+       "datavalue": {
+        "value": "3196548",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P486": [
+      {
+       "snaktype": "value",
+       "property": "P486",
+       "hash": "9cbc901e98f8c156b2ea5ff5390776a297db8f5f",
+       "datavalue": {
+        "value": "D044647",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "70ec7ee81f704f9c91e61287a651e7c979d809ba",
+       "datavalue": {
+        "value": "science/Sargassum",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "6fef4e5e0c81d9cad2e9e7984d3662220117edb1",
+       "datavalue": {
+        "value": "science/sargassum-weed",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "cd5da387e6abd8335599f0ccaab629faf0062ae1",
+       "datavalue": {
+        "value": "7201657",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "08bfc14fd77bfd4fe465741dc77649dc3fd1c1f2",
+       "datavalue": {
+        "value": "030462",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "365160e99d313d672707d294ae278c638478d845",
+       "datavalue": {
+        "value": "1072816",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "a5520a83dc685448befb9c5c9dd9bbef952ad539",
+       "datavalue": {
+        "value": "127896",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3101": [
+      {
+       "snaktype": "value",
+       "property": "P3101",
+       "hash": "450c3d7dba6ce037d28ab983168893c7e9a618e0",
+       "datavalue": {
+        "value": "26371",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6933": [
+      {
+       "snaktype": "value",
+       "property": "P6933",
+       "hash": "805556bcf8c60f70c3decd32bc65ad1c3a21ea0a",
+       "datavalue": {
+        "value": "Sargassum",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "9a6a1eea4f00c74b14d13853f00abb2d8c596c27",
+       "datavalue": {
+        "value": "2778760044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7090": [
+      {
+       "snaktype": "value",
+       "property": "P7090",
+       "hash": "3efd6d988bc24cd3661c1cea17794f9d4a405a03",
+       "datavalue": {
+        "value": "365",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "f5e028e8953a0128e0c9b10b063c439a4cf0802d",
+       "datavalue": {
+        "value": "NHMSYS0021058665",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "7e1264347e028b07608c53c8e69dcf0e1321a387",
+       "datavalue": {
+        "value": "107221",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "312ba7bebaeddf228e245fcdcd5d430da007c7cc",
+       "datavalue": {
+        "value": "1008547",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8468": [
+      {
+       "snaktype": "value",
+       "property": "P8468",
+       "hash": "633f324c84caa6bd8de2cdb54d618663e7c2fc2d",
+       "datavalue": {
+        "value": "7843",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9799": [
+      {
+       "snaktype": "value",
+       "property": "P9799",
+       "hash": "9f6342d9848515a052ac04972947ae018bd88dbf",
+       "datavalue": {
+        "value": "21744",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "b0bea8d02a687a9e57f95689b504de4caf4555da",
+       "datavalue": {
+        "value": "sargassotang",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10283": [
+      {
+       "snaktype": "value",
+       "property": "P10283",
+       "hash": "41a3910df7ce41755454f392190ee70c9a20bb04",
+       "datavalue": {
+        "value": "C2778760044",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "f539e8381d3c00faeeffe8864e6ac9d2d1e54544",
+       "datavalue": {
+        "value": "7PYQ2",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "3d335a76a0769534c93d8c1eea9ed41bfe1f7c19",
+       "datavalue": {
+        "value": "01408499-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "90222c19d495f018e96fb4b075572a0a06355d83",
+       "datavalue": {
+        "value": "987007530076005171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "52dccf6a91465efc011e710440f16e1dc52f13d5",
+       "datavalue": {
+        "value": "C0996396",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "ea4a28ad3df134d54daec759a8b7a7e42b8bd9cd",
+       "datavalue": {
+        "value": "302213",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "692ec96b1dde1188dc8bad3335de9d2fbcf08f41",
+       "datavalue": {
+        "value": "1022964",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P672": [
+      {
+       "snaktype": "value",
+       "property": "P672",
+       "hash": "0aad6424acbf4d25c97910216807d990f7640a3c",
+       "datavalue": {
+        "value": "B01.750.600.725",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "2810bd10950ec5810100a5a9fe5d5b8d85298756",
+       "datavalue": {
+        "value": "concept/58e9702c-6e0f-4fe0-ab46-1ef08a0f2040",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10701": [
+      {
+       "snaktype": "value",
+       "property": "P10701",
+       "hash": "82eb9072dd541c60d533835cee36fae7045d7fc9",
+       "datavalue": {
+        "value": "FB99563",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9475": [
+      {
+       "snaktype": "value",
+       "property": "P9475",
+       "hash": "b00fc1e3d09d8fc037f3eb9d95bc3047df1509b9",
+       "datavalue": {
+        "value": "E0018541",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12292": [
+      {
+       "snaktype": "value",
+       "property": "P12292",
+       "hash": "c3c339f6fc2c2483c7e8fe18b6525d020c784ca0",
+       "datavalue": {
+        "value": "ffd98659-9a24-417d-a257-0becc1957063",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14541": [
+      {
+       "snaktype": "value",
+       "property": "P14541",
+       "hash": "5a02f41d6a4e923233b13f216ba44790cd53ec81",
+       "datavalue": {
+        "value": "38bN1b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P830",
+     "P850",
+     "P3151",
+     "P3031",
+     "P3405",
+     "P2752",
+     "P3827",
+     "P846",
+     "P486",
+     "P1417",
+     "P4728",
+     "P4746",
+     "P5055",
+     "P838",
+     "P3101",
+     "P6933",
+     "P6366",
+     "P7090",
+     "P3240",
+     "P8707",
+     "P1939",
+     "P8468",
+     "P9799",
+     "P4342",
+     "P10283",
+     "P10585",
+     "P8814",
+     "P8189",
+     "P2892",
+     "P10565",
+     "P9157",
+     "P672",
+     "P13591",
+     "P10701",
+     "P9475",
+     "P12292",
+     "P14541"
+    ],
+    "id": "Q784$00FC4F42-32B0-4441-BD06-4FF502BB7281",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8b63d44cd03f477ad2f3f8dc066734e002e2722d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7007,
+       "id": "Q7007"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q784$04875EE7-1731-408F-94F1-0A3F5ABDC86D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "30e10de3d0a2f1248ba3315443e65f79b80bbcc0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7007,
+       "id": "Q7007"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q784$7EFBC98B-73B2-4541-AB7A-C12529C86D46",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sargassos",
+   "badges": []
+  }
+ }
+}

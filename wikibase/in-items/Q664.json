@@ -1,0 +1,111 @@
+{
+ "pageid": 29395,
+ "ns": 860,
+ "title": "Item:Q664",
+ "lastrevid": 290743,
+ "modified": "2026-12-22T05:11:43Z",
+ "type": "item",
+ "id": "Q664",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Loricus the Strong"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 24)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "7034e6376b886c75a4fd42b92b08aba2e747cae3",
+     "datavalue": {
+      "value": "f378b857-f672-4ea0-b4d1-08aa14b58824",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q664$616C5103-A443-4061-925F-7AD45DF67087",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "643827e7c1bfaadd49e2453e8f1f072a641e14d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 662,
+       "id": "Q662"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q664$8455536A-5EF0-4567-BC04-6F7189620404",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "32f9235ba8369b5744becf51a5d118fc873551ac",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3550,
+         "id": "Q3550"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q664$C2A6E40C-F045-4188-8C29-BC8195254162",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Loricus the Strong",
+   "badges": []
+  }
+ }
+}

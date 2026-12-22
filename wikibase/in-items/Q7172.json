@@ -1,0 +1,117 @@
+{
+ "pageid": 39034,
+ "ns": 860,
+ "title": "Item:Q7172",
+ "lastrevid": 292850,
+ "modified": "2026-12-22T15:56:19Z",
+ "type": "item",
+ "id": "Q7172",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nothra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7172$B0DD2F07-7316-4686-904F-4AABA46337BB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "37db9759ea3e2e84357bd2c34b97cadec34e8a84",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1114,
+       "id": "Q1114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7172$D302BFE1-30DB-4FF2-9874-08034219ED9B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "96a343624581dd35727b7772e24094285064c3ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1114,
+       "id": "Q1114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7172$3B6B88ED-F349-4233-B910-D506D06DF519",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4974425d6a342a429d4e65382e588aa1f20a6c04",
+     "datavalue": {
+      "value": "Q910989",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "16d0492e2795d2b9e227c8ca08804f023b7d263a",
+       "datavalue": {
+        "value": "Nothosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7172$E7AD2D3C-0585-49CF-9AB3-72FF77D64CF1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

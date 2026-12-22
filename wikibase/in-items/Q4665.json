@@ -1,0 +1,100 @@
+{
+ "pageid": 36454,
+ "ns": 860,
+ "title": "Item:Q4665",
+ "lastrevid": 288581,
+ "modified": "2026-12-15T19:16:45Z",
+ "type": "item",
+ "id": "Q4665",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 165: Classical Greece, Part One"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4665$85F22817-69FD-4CBF-A119-5BAF54E0D138",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "e51db5ea7e1cb1a0b3228faeb8fc8783895628d1",
+     "datavalue": {
+      "value": "165",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4665$C318DB76-B138-4DF2-B990-6D6EF7861B7E",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "6a1244771e8b23ffab437a292aba98fe27fb1e7c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4664,
+       "id": "Q4664"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4665$1A41486B-1AB7-4791-93B1-7F8A129672EC",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "8a7b5f8b6b5b816d2aa4ec4aee177ed328e53f7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4666,
+       "id": "Q4666"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4665$BF44A410-9D0E-4217-91A6-4CFEA897EFEC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

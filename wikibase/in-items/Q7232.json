@@ -1,0 +1,117 @@
+{
+ "pageid": 39094,
+ "ns": 860,
+ "title": "Item:Q7232",
+ "lastrevid": 292910,
+ "modified": "2026-12-22T16:02:19Z",
+ "type": "item",
+ "id": "Q7232",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pinnipeda"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7232$B800E388-1160-4C11-9849-5E9339D550EF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "12171265c7656e396fa913a1835777fa5d5b7b22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1178,
+       "id": "Q1178"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7232$BE238474-9CC0-4A59-A294-1A94B09A6DD2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2495e3fe96ab1ba794d0f583422c9b487539cba5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1178,
+       "id": "Q1178"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7232$3A808CE3-CAAB-48D4-A06B-1B3447E66E3C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2acd89d892411d4b8c93ce3789368d404393b007",
+     "datavalue": {
+      "value": "Q30263",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "12c20d8f65cc032c97c67a0eb7a632e7ac42f04b",
+       "datavalue": {
+        "value": "Pinnipedia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7232$5675E5FB-CDCC-4175-A19E-0D7452DB754D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

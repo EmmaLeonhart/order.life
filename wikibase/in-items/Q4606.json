@@ -1,0 +1,100 @@
+{
+ "pageid": 36395,
+ "ns": 860,
+ "title": "Item:Q4606",
+ "lastrevid": 288522,
+ "modified": "2026-12-15T19:12:27Z",
+ "type": "item",
+ "id": "Q4606",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 106: Horns and Crests"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4606$B68616DC-604C-47C9-8D22-4C1C57B0FC76",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "393c53966b5d39632cb2178ea306d192d55801ba",
+     "datavalue": {
+      "value": "106",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4606$28B1B89B-BC60-4E7A-8033-29C9EF0F8318",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "1d1ff94776b316fbda41c794b30eac78310ef041",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4605,
+       "id": "Q4605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4606$B0C8315D-23AC-488C-9318-3BCB69E3575F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "6d652706354b89b810b53259855b418d6c74e1c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4607,
+       "id": "Q4607"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4606$DE7480A1-59BE-4E5E-8AC1-CFC21791C1F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

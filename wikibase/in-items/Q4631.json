@@ -1,0 +1,100 @@
+{
+ "pageid": 36420,
+ "ns": 860,
+ "title": "Item:Q4631",
+ "lastrevid": 288547,
+ "modified": "2026-12-15T19:14:19Z",
+ "type": "item",
+ "id": "Q4631",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 131: Cain, Abel, and Seth"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4631$D23A4A74-4402-430D-B02F-4A6593233F3C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "edd3456a55209ab8005999ce27ee9567f541d6ef",
+     "datavalue": {
+      "value": "131",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4631$227C29BB-D8AC-4BFF-944A-425CB046A8B9",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "010b0f7fff2f3ea5d22140975b0072a844a25b5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4630,
+       "id": "Q4630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4631$914D6654-D7E9-4305-80CD-DA53E639D7EA",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "295e332c75679aef28b80aa35ae7214dc85347e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4632,
+       "id": "Q4632"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4631$C2DC4716-2508-4069-AF17-1DAD9210E3F7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

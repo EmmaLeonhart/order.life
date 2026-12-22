@@ -1,0 +1,100 @@
+{
+ "pageid": 36418,
+ "ns": 860,
+ "title": "Item:Q4629",
+ "lastrevid": 288545,
+ "modified": "2026-12-15T19:14:10Z",
+ "type": "item",
+ "id": "Q4629",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 129: The Dawn of Humanity"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4629$C92D07C6-88B3-499D-823D-347A147D6D5E",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "5c1398643d9952f46b9ac44685b68836121b2c6e",
+     "datavalue": {
+      "value": "129",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4629$E2424ACC-3A36-4BEA-A213-79B0FF31CFEA",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "c12d099028c32ea6b1f0731148ecbbe4c2d60071",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4628,
+       "id": "Q4628"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4629$8F36898B-95BE-4A65-9C55-BF4DFF65FB49",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "328edd11a4b06084e408a21853a3b26537069c5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4630,
+       "id": "Q4630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4629$B1374730-CD58-4B84-B0C8-72B19B39F7B9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

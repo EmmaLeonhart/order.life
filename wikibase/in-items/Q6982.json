@@ -1,0 +1,117 @@
+{
+ "pageid": 38844,
+ "ns": 860,
+ "title": "Item:Q6982",
+ "lastrevid": 292660,
+ "modified": "2026-12-22T15:37:19Z",
+ "type": "item",
+ "id": "Q6982",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Riftios"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6982$5CA36CD0-FC6B-4D48-ADC9-2717CF4C3D55",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b7442289205594dcfda31730338872cb5ee787b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 751,
+       "id": "Q751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6982$CB4F1C41-4D25-481D-92BA-19B05F2483FF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "daf1031fe6e308ed98e5e0500c7e364f50235288",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 751,
+       "id": "Q751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6982$A7F88F2D-5620-4E9E-978D-75EAA618C823",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2bb4a03edfec5701c0408c35c371c1c0603b7097",
+     "datavalue": {
+      "value": "Q133020",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ad9aded215ca846f7fb46992a37d451e34292fd9",
+       "datavalue": {
+        "value": "Giant tube worm",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6982$88D1828A-92A4-4A22-9797-270FD770667C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

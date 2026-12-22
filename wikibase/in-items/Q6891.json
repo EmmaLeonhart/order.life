@@ -1,0 +1,180 @@
+{
+ "pageid": 38753,
+ "ns": 860,
+ "title": "Item:Q6891",
+ "lastrevid": 292569,
+ "modified": "2026-12-22T15:28:12Z",
+ "type": "item",
+ "id": "Q6891",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cephalocaridina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6891$B7ADC535-0A69-4449-B3EC-C647580D3927",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4e422b985f5737c06e9704ef49669aa833231d65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 559,
+       "id": "Q559"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6891$56C9FB27-A245-4BA3-9670-E336E3AB65F1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b7582a11fd3c913e06666c12e87642e5b1ecaa9b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 559,
+       "id": "Q559"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6891$F93BFD6C-6C40-4D28-92E2-9D9FB59892E7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7ce57a4500ee7a161f24f77ecda37b6036758e47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 544,
+       "id": "Q544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6891$A32F2D60-0B74-4EBD-8F64-C1A7B8C474AF",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "37745a317c3d584634733ea4dccbd35475dfe8d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2969,
+       "id": "Q2969"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6891$EE8CFA63-8FD5-416E-A4C6-AF4023DA22DE",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "265c72acb97ac02bba6496771aa59b0fc931f804",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 544,
+       "id": "Q544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6891$B9602C81-7347-49AD-971D-BA7525DC8426",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "791a1766aefe31abf59b94f99e3eea882f6ce518",
+     "datavalue": {
+      "value": "Q132649",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2eb811450cc62f678da8f4fc6702ec5dae72f9f5",
+       "datavalue": {
+        "value": "Cephalocarida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6891$32714EBB-12CE-4BA5-A74E-5C38197CFB41",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,839 @@
+{
+ "pageid": 31374,
+ "ns": 860,
+ "title": "Item:Q2643",
+ "lastrevid": 282562,
+ "modified": "2026-12-15T14:30:27Z",
+ "type": "item",
+ "id": "Q2643",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trayvon Martin"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Trayvon Martin"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Trayvon Martin"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Trayvon Martin"
+  },
+  "de": {
+   "language": "de",
+   "value": "Trayvon Martin"
+  },
+  "es": {
+   "language": "es",
+   "value": "Trayvon Martin"
+  },
+  "et": {
+   "language": "et",
+   "value": "Trayvon Martin"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Trayvon Martin"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Trayvon Martin"
+  },
+  "id": {
+   "language": "id",
+   "value": "Trayvon Martin"
+  },
+  "it": {
+   "language": "it",
+   "value": "Trayvon Martin"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "トレイボン・マーティン"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Trayvon Martin"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Trayvon Martin"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Trayvon Martin"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Trayvon Martin"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Trayvon Martin"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Трейвон Бенджамин Мартин"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Trayvon Martin"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Trayvon Martin"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Трейвон Мартін"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "特拉伊冯·马丁"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "特拉伊冯·马丁"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "特拉伊馮·馬丁"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "walking in Sanford, in the Gaiad (chapter 348)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "c6b4ecb2f46eacc0fd2fb33054b99240eba6b681",
+     "datavalue": {
+      "value": "e46681f6-d53a-44b9-abc2-320627d5a577",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$F0BF8235-D822-443A-B931-FE7EA49B7B6E",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2643$4E2272FA-1F7C-4F2B-9898-F983B103EB4F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0dfb84f2928bc484b4343740ff9cf6d26a1cfbec",
+     "datavalue": {
+      "value": "Q13864562",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ab36c2bcd2d6cb500387489b9bd04638916d0b6b",
+       "datavalue": {
+        "value": "Trayvon Martin",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2643$413E7A4B-1E76-4063-9694-DC332DEDB65E",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "deac042b7164551fe1c493cae2b5663f321bc715",
+     "datavalue": {
+      "value": "n2012059194",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$21B5E2F6-8DCB-4E20-9BE0-8CFFCFFE64D8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3975ba12f725a334bb1235ba2f89efa35dd24ba6",
+     "datavalue": {
+      "value": {
+       "time": "+1995-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2643$35271911-A59B-46A9-ABC5-6A5E7E46253F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5bfa0411f8e7bf1353957a34ccd63eabfc3953dc",
+     "datavalue": {
+      "value": {
+       "time": "+2012-02-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2643$DCD83419-F2AA-43F8-BCC3-813974C64757",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "fd265a4705097de029d914de8a61b820eb6b7632",
+     "datavalue": {
+      "value": "265198683",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$D7800FC3-5846-4D2E-B6BA-014D37826353",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "3f4c12a14266ed3baa2caa42a5ead4e3b9631976",
+     "datavalue": {
+      "value": "1915190",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$AB5BA653-08CC-4CC4-9E36-CA4E20F1E78A",
+    "rank": "normal"
+   }
+  ],
+  "P1263": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1263",
+     "hash": "a65f2cd3f7fcbc9a0729d1cd2f2976ac14cf4062",
+     "datavalue": {
+      "value": "682/000345644",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$77A11E41-7450-4400-8135-EE5E9FCDB2AB",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "1096bea43adfe893e4fe763ba001fdad97a15085",
+     "datavalue": {
+      "value": "/m/0j5hpv8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$BDA06980-0A7A-4954-ADC2-E3F85FE116C2",
+    "rank": "normal"
+   }
+  ],
+  "P535": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P535",
+     "hash": "110ad8722273267e84d7a8730196d411b5856592",
+     "datavalue": {
+      "value": "86298494",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$01379482-137C-4EED-B73D-D0AFFC1D4855",
+    "rank": "normal"
+   }
+  ],
+  "P3183": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3183",
+     "hash": "562211df5f05ec76393b0c655e84a4eef2b3f710",
+     "datavalue": {
+      "value": "person/M/trayvon-martin/6906",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$814E2610-6F00-4035-BF71-5581B85EF162",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "a11299643a62636cbaefeaae049563c86a328341",
+     "datavalue": {
+      "value": "0000000382487395",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$2C1DD22E-63B8-4437-9B1C-56D24EADEDFD",
+    "rank": "normal"
+   }
+  ],
+  "P269": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P269",
+     "hash": "eabfb3b9e52fb77512d3eb3beabe4d54d83b5928",
+     "datavalue": {
+      "value": "189709049",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$999BF810-DAD2-4131-B087-09DAF024EBBD",
+    "rank": "normal"
+   }
+  ],
+  "P2949": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2949",
+     "hash": "7883bc4b63777e08513f2ec1ad6adb14fc2e8c94",
+     "datavalue": {
+      "value": "Martin-46686",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$A185886D-6BB2-4507-8859-33408E952640",
+    "rank": "normal"
+   }
+  ],
+  "P6723": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6723",
+     "hash": "be34ae0f5f1c19409fd3549313101379717f93e6",
+     "datavalue": {
+      "value": "african-american-history/martin-trayvon-benjamin-1995-2012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$4FF9E75C-443B-4C71-A21E-BA4291269A7C",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "cfdbdea9d78560673d25c208198f28f7811381c5",
+     "datavalue": {
+      "value": "1213100518",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$8C3A0F44-7436-41FC-A37C-728D1C0FAC4B",
+    "rank": "normal"
+   }
+  ],
+  "P9251": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9251",
+     "hash": "514f637955e6d128f8959bee3781aadc362c8389",
+     "datavalue": {
+      "value": "98046",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$CE6C1DE6-4B17-4056-AC58-026E405B25A9",
+    "rank": "normal"
+   }
+  ],
+  "P3417": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3417",
+     "hash": "21d55894e3c1882e796b4ba5d1e7741d12c8cdf0",
+     "datavalue": {
+      "value": "Trayvon-Martin-2",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$641B891E-D41E-4E61-93D0-8FD6262CA604",
+    "rank": "normal"
+   }
+  ],
+  "P8179": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8179",
+     "hash": "01976fa7046c0b948a94ea1467fe233c975b3d8d",
+     "datavalue": {
+      "value": "ncf11702192",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$8B665E73-D400-4B12-B669-992E9811BF40",
+    "rank": "normal"
+   }
+  ],
+  "P8189": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8189",
+     "hash": "82b7a3545ce205c1497c6e3595ea80b2f74ccf80",
+     "datavalue": {
+      "value": "987007382727705171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$FB76398A-5EC9-4D4E-85A5-A41481D46414",
+    "rank": "normal"
+   }
+  ],
+  "P7400": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7400",
+     "hash": "ba1ab1352e1c1ece317bcbe8d24b60094b734c61",
+     "datavalue": {
+      "value": "martintrayvon",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$DD5E884A-CA4F-45E1-844D-99016C8174F9",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "cba8b000cef0551853b018af9fe8c05f8947a220",
+     "datavalue": {
+      "value": "6000000139686251900",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$7102B142-ECE7-41A8-8F97-DDAAA19D25AF",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "59c5ea1711c4d915c7a9359d0b3272864ab30ea7",
+     "datavalue": {
+      "value": "E39PBJbtwgHbKb3fXrh9FRy8G3",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$362F1439-9D68-4068-9054-6C0358AB4ED0",
+    "rank": "normal"
+   }
+  ],
+  "P9346": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9346",
+     "hash": "2adbf0891d42a122ecfc60551e7bba04a57adf4d",
+     "datavalue": {
+      "value": "trayvon-martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$0001C6FD-4234-4E77-B6CC-7C221398DED2",
+    "rank": "normal"
+   }
+  ],
+  "P6640": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6640",
+     "hash": "7cd979250ef9a6939d0c7946fe656e9fe0bbb6d9",
+     "datavalue": {
+      "value": "1542084",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$982BFA28-E197-4192-B130-B644DCB709FB",
+    "rank": "normal"
+   }
+  ],
+  "P13591": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13591",
+     "hash": "3ba9f24e6b3370585ccf270441752517e5a68af2",
+     "datavalue": {
+      "value": "person/dff6142c-e40b-4ee4-879d-fb5fb3574040",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$C888FCFC-F8ED-4DA1-B2C2-F4B7E1B54A11",
+    "rank": "normal"
+   }
+  ],
+  "P4666": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4666",
+     "hash": "12acb73f175c993d4654c09c14e1b5b7b7f60547",
+     "datavalue": {
+      "value": "1838761",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$DEB4EFFD-E84E-4357-982D-98DDB22960D8",
+    "rank": "normal"
+   }
+  ],
+  "P9937": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P9937",
+     "hash": "cd1ee4d62d45ba615b0776ff60b5da746083a9f7",
+     "datavalue": {
+      "value": "352270",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$3C95575B-7341-4E42-8B57-C17691EC7CBA",
+    "rank": "normal"
+   }
+  ],
+  "P8309": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8309",
+     "hash": "f072d9f7064f0d4e45b052714bb8799a3bf30e0a",
+     "datavalue": {
+      "value": "18-51582",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$BC39D1A1-A9F3-4A6A-948B-91B57253E08E",
+    "rank": "normal"
+   }
+  ],
+  "P3479": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3479",
+     "hash": "6ff4b07e0f55aa04d28feecf477d14f9c7c03a3c",
+     "datavalue": {
+      "value": "35a4df13452326ccce1db12e9efc67b6ee033a99",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$E05FC1E3-8AE3-4D2F-8A52-BF05C069975A",
+    "rank": "normal"
+   }
+  ],
+  "P13300": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13300",
+     "hash": "79625c712aaf5ea020d3ed1f6527a61727b9882b",
+     "datavalue": {
+      "value": "trayvon-martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$5123B2C8-67E7-4489-9443-A2A46E9F13AA",
+    "rank": "normal"
+   }
+  ],
+  "P3106": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3106",
+     "hash": "f1831cba578ace8bf4eb32644d5a2f94e7a2e4f1",
+     "datavalue": {
+      "value": "us-news/trayvon-martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$3977AF07-5A52-41A5-9E8A-6729E6A786C8",
+    "rank": "normal"
+   }
+  ],
+  "P2011": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2011",
+     "hash": "673a774e3a81b2b2e2aae7e811b11f5469b2752e",
+     "datavalue": {
+      "value": "2318812871",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$B9CADC8E-690D-4D7F-8FD3-2AED1B1A8AF3",
+    "rank": "normal"
+   }
+  ],
+  "P10234": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10234",
+     "hash": "e9b8c43bc1932fc32d09e804e1dc9e5e16ebb436",
+     "datavalue": {
+      "value": "trayvon_martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$E52E60EA-0EEA-494B-862F-CA68C5CD4C5B",
+    "rank": "normal"
+   }
+  ],
+  "P13661": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13661",
+     "hash": "c3b7fb2d87380e381e107824b9f66c9afebfff77",
+     "datavalue": {
+      "value": "trayvon-martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$3B3B52AD-06D9-47F4-B21B-C46A320ADEB8",
+    "rank": "normal"
+   }
+  ],
+  "P7284": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7284",
+     "hash": "f2ba8fe776d0620cd27498a1effcb071d2e41a15",
+     "datavalue": {
+      "value": "trayvon-martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$2D14BB97-9CCF-417C-B88A-B20A2BA37FE3",
+    "rank": "normal"
+   }
+  ],
+  "P13974": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13974",
+     "hash": "f444d5ae20538f291e0473cb9f71fa3ee56c7268",
+     "datavalue": {
+      "value": "trayvon-martin",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2643$8B75BE72-4024-4FA9-9D7E-BE2C8AB3148D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Trayvon Martin",
+   "badges": []
+  }
+ }
+}

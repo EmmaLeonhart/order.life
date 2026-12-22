@@ -1,0 +1,324 @@
+{
+ "pageid": 30330,
+ "ns": 860,
+ "title": "Item:Q1599",
+ "lastrevid": 281567,
+ "modified": "2026-12-15T13:14:06Z",
+ "type": "item",
+ "id": "Q1599",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jairus"
+  },
+  "de": {
+   "language": "de",
+   "value": "Jaïrus"
+  },
+  "eo": {
+   "language": "eo",
+   "value": "Jairo"
+  },
+  "es": {
+   "language": "es",
+   "value": "Jairo"
+  },
+  "fy": {
+   "language": "fy",
+   "value": "Jaïrus"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "Iáras"
+  },
+  "he": {
+   "language": "he",
+   "value": "יאיר ראש הכנסת"
+  },
+  "it": {
+   "language": "it",
+   "value": "Giairo"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Jairus"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Jaïrus"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Jair"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Яир"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Jairos"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Yairo"
+  },
+  "tr": {
+   "language": "tr",
+   "value": "Yair"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Яір"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "whose daughter Jesus raised, in the Gaiad (chapter 180)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b624026a1f1c808cd7066c2b9d5653895f942ea9",
+     "datavalue": {
+      "value": "a7b29901-8202-4047-b2d3-2ad04843c23d",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$0CB922C3-55A9-4AEB-B942-12B6789052EC",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1599$886A3BB5-B1EA-4C3E-B5EB-AF223E0EF961",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8919e65f7bf3d016dbcf8628d2e04b45af70f55c",
+     "datavalue": {
+      "value": "Q325476",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c8abb9d2da9c7bfca76456c8d00bf0ba1d9e4e3a",
+       "datavalue": {
+        "value": "Jairus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1599$776507F9-7835-4040-91C0-E5AC9D4AC456",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d8497d2eecec66b8c3bc7b25ebd7be04b845308b",
+     "datavalue": {
+      "value": {
+       "time": "+0100-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1599$5CA7359E-F5A9-4AFF-9300-C692FD81E2F0",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "d6c17ffe72d82fad7b17d74379fa3aa2b9b1bccc",
+     "datavalue": {
+      "value": "/g/122sgn2c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$8527B587-A8CF-44C5-B8EA-01BB7C5A573E",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "32a62d81a69bcfdee853da6e023df3124a1e5cf8",
+     "datavalue": {
+      "value": "1222681951",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$CAAAE0A4-92D0-4585-9D7A-A5480E0337BE",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "93d818960ca0b952964dbe536be81bfe36ed6e1e",
+     "datavalue": {
+      "value": "18160725538910180920",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$4F2FE62A-927C-408B-AEAD-7E38FF8C8A68",
+    "rank": "normal"
+   }
+  ],
+  "P10553": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10553",
+     "hash": "654d642b0343ea4c308be2a3b35c39bd073a0a67",
+     "datavalue": {
+      "value": "1741845645",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$200BEB92-9A28-4190-824F-871DBB4F874C",
+    "rank": "normal"
+   }
+  ],
+  "P14750": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14750",
+     "hash": "29977db1b3642a7499b2a2ddbfdd7830660c48e1",
+     "datavalue": {
+      "value": "90B3-C7BB-3847-BF56-7CCA",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$CBDC8561-272D-4AB2-87CA-30EA54508CEF",
+    "rank": "normal"
+   }
+  ],
+  "P14483": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P14483",
+     "hash": "9797dc503e4e7004d792627ceecd1a26778565a2",
+     "datavalue": {
+      "value": "j/jairo",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1599$BE938D29-1B4F-4D90-9273-0244A129E870",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jairus",
+   "badges": []
+  }
+ }
+}

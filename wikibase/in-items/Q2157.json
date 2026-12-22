@@ -1,0 +1,182 @@
+{
+ "pageid": 30888,
+ "ns": 860,
+ "title": "Item:Q2157",
+ "lastrevid": 282094,
+ "modified": "2026-12-15T13:54:25Z",
+ "type": "item",
+ "id": "Q2157",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Kozaki"
+  },
+  "de": {
+   "language": "de",
+   "value": "Thomas Kozaki"
+  },
+  "es": {
+   "language": "es",
+   "value": "Santo Tomás Kozaki"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "トマス小崎"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Saint Thomas Kozaki"
+  },
+  "sw": {
+   "language": "sw",
+   "value": "Tomaso Kozaki"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "fourteen, crucified, in the Gaiad (chapter 265)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e7796df60b6355e3b6b086c776fca582d232affc",
+     "datavalue": {
+      "value": "6b196d55-fe3d-4294-8d81-a1943a021e5a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2157$95A05C00-2480-4E83-B67A-992F6676A9BD",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2157$90F6C339-42FF-4066-946F-5FC4732C3D05",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "272967edce0037fcf2ddd4bc0bc87c859f10c895",
+     "datavalue": {
+      "value": "Q20606086",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b49ecef3ec5ade7b367f871d788571a85c2dca17",
+       "datavalue": {
+        "value": "Thomas Kozaki",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2157$C5C60410-EE3E-4BAD-B502-AC9A79E38457",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7f8d94428b7b1396ece6a5292ca479d30326c2de",
+     "datavalue": {
+      "value": {
+       "time": "+1597-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2157$3D3F2532-67C4-41D5-BA06-D369CD2D1A70",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Thomas Kozaki",
+   "badges": []
+  }
+ }
+}

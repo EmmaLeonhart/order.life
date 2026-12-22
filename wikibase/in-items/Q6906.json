@@ -1,0 +1,201 @@
+{
+ "pageid": 38768,
+ "ns": 860,
+ "title": "Item:Q6906",
+ "lastrevid": 292584,
+ "modified": "2026-12-22T15:29:40Z",
+ "type": "item",
+ "id": "Q6906",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Goosa"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$3F47B658-EDF4-4356-A146-A355BA9B918F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a883abae9905e8756dc811a1300d73141c15ec31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 593,
+       "id": "Q593"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$2937AB5B-F911-4D12-84E0-D11E60D2922F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c3cade12d3d52e7dce824979f19a8ae7c1a19f28",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 593,
+       "id": "Q593"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$1B462345-C341-444E-A51A-438406B1E835",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "59776eb143a6163ec9be3d4849e0eeea94ac3ba6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 583,
+       "id": "Q583"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$6A88F444-6FB5-4CC0-BD6F-C8BF9AC4A3B3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3db8cac065b56aaa5893403d5d5d13cbd569c6d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6902,
+       "id": "Q6902"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$199EC154-1FB6-428B-B673-0AE83A96F99E",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$E56C2077-1B09-4708-BF9D-942E7A171A46",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "4515fcf27c65ef4ce7b6d020b5b6698a81e5f81c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 583,
+       "id": "Q583"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6906$A132DC3C-B250-46C4-823F-E3FBDB081D19",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1eb024c9c6bb039acf56540fa98e32be4a8642c3",
+     "datavalue": {
+      "value": "Q3689",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ea0039e96f883ffb2d0e52806198d8bc89f5bb24",
+       "datavalue": {
+        "value": "Pedunculata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6906$A23F47D9-2CDD-4291-8442-F02769F1FCE7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

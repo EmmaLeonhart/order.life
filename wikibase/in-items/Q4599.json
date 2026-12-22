@@ -1,0 +1,100 @@
+{
+ "pageid": 36388,
+ "ns": 860,
+ "title": "Item:Q4599",
+ "lastrevid": 288515,
+ "modified": "2026-12-15T19:11:56Z",
+ "type": "item",
+ "id": "Q4599",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 99: The River Dragons at Sea"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4599$44FEEF36-C50E-4BBF-8898-00480921C9A3",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ab0a7c11798aeef97f2e08f0181bcb71aa2fb50c",
+     "datavalue": {
+      "value": "99",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4599$AD90FEDE-2B2D-4D65-97DF-B7EB9B5BEDA2",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "93771a7175164489af180369c7fcda9f257d569a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4598,
+       "id": "Q4598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4599$F546E740-4FF8-4DD3-B57B-0E124D65444B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "00159ec2c87e8671fe23c2bdc62f57d88c8e501a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4600,
+       "id": "Q4600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4599$2A1C00B1-B6FF-4F1B-BD96-6426A612E99B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,541 @@
+{
+ "pageid": 29869,
+ "ns": 860,
+ "title": "Item:Q1138",
+ "lastrevid": 294419,
+ "modified": "2026-12-22T18:33:51Z",
+ "type": "item",
+ "id": "Q1138",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Allos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the lion of the late Jurassic, in the Gaiad (chapter 102)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "661a5a1ebcbec275a60ce548826be88f4cb75769",
+     "datavalue": {
+      "value": "6939136b-4ae0-4f0f-a29c-2c06d04084ed",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1138$F706CD7B-60EC-4170-9EE3-2A93B47130F2",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1138$12F01995-CD02-48E0-B4C5-86A6F0AF68D7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ba0e40543f9ad708cc9f69cd74de4bc63abf6386",
+     "datavalue": {
+      "value": "Q14400",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1608e34121888b0e24c6b0e84ce5c60f4878d6bf",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "8fb043de4d63a9858ea6d389c4375bb7647af624",
+       "datavalue": {
+        "value": "/m/0p0v",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "e2e6481dcf9b78afbf375f35e6e6428331e1b252",
+       "datavalue": {
+        "value": "38590",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "5cbe9a36caf94435cfbfafe027d68ef9a18db283",
+       "datavalue": {
+        "value": "4433671",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "626c5e23fd1f5af519d06a0d38bf45ed11b62bb2",
+       "datavalue": {
+        "value": "4822587",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "a06995f4f9d26631db955ba940bd62a0d14c2c8e",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "4f31cfda874dda6c0a7110a86ab77a36506bb18c",
+       "datavalue": {
+        "value": "animal/Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "11b43285c6bb37ce54c4a2a3c7d7c7379b06491a",
+       "datavalue": {
+        "value": "allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "f05b99f00caf2b0bda0e9837eab06d76587fd780",
+       "datavalue": {
+        "value": "4677482-8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "1f4f443e3075a8cf182e618ce331975056c6f83d",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Allosaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "7c5c785ab2bca932c58f151129cdd0ac0cc3e017",
+       "datavalue": {
+        "value": "496371",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "091cb58ba07f9b20e4f91a1b25e70d40382a2c9f",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "f08714fb217cb82df814c4441ada8d617abc63c4",
+       "datavalue": {
+        "value": "2778343567",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "6a438903ef7115077167afdbaf1f59767758066d",
+       "datavalue": {
+        "value": "2778408284",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3222": [
+      {
+       "snaktype": "value",
+       "property": "P3222",
+       "hash": "f118f102e42597e94b61802145b30a2d909694e5",
+       "datavalue": {
+        "value": "allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "f33e370eb01ad4a6da138b837f3f85c4f06f4be2",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "19263702c79d22812306bd0e490ccab88229ccf2",
+       "datavalue": {
+        "value": "i44318",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "6f585b05e9ec684319ee4f1dd39da255abb2e893",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "fba34717f9c5f5c89f8bcdc21968bebaaa0aeb85",
+       "datavalue": {
+        "value": "01716872-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "d13ac6257dbcec9eccaf1bb5e58923dbf5631dad",
+       "datavalue": {
+        "value": "Allosaurus-39V3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "0fa77d1199bc926b422bd3b25b66cffc8aeafe7f",
+       "datavalue": {
+        "value": "prehistoric-wiki:Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d43f6497c91c2bf0cb3537f38cc7f5301b453c81",
+       "datavalue": {
+        "value": "4127029",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12721": [
+      {
+       "snaktype": "value",
+       "property": "P12721",
+       "hash": "368c3882ac9a09e93caf0c7fc11722612ec1e9a1",
+       "datavalue": {
+        "value": "Allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "a96a7b9bad472f8225000a20730c83f0dac0a783",
+       "datavalue": {
+        "value": "fr:Allosaure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11137": [
+      {
+       "snaktype": "value",
+       "property": "P11137",
+       "hash": "f7d68260eeb5612c57c58f120ed6d04029fe25f3",
+       "datavalue": {
+        "value": "allosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "7d119e1c6d78de0fa22db3034b72b495bca8afca",
+       "datavalue": {
+        "value": "concept/3e7a8e6b-62e1-433d-9b29-b86b6cc9f1f6",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "3a60689562a003cdb7143b0c19477ec9b180d77b",
+       "datavalue": {
+        "value": "38590",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "7a20d76e7a031ee128386346ab27d7908ab7e9a2",
+       "datavalue": {
+        "value": "50820",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "2b02793774902a9a6c98e383e5713e9fdca3fb8a",
+       "datavalue": {
+        "value": "3DCFDE6A-EDB6-4436-B2DD-A65C44D22112",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P3417",
+     "P1417",
+     "P3219",
+     "P227",
+     "P4839",
+     "P3151",
+     "P6573",
+     "P6366",
+     "P3222",
+     "P8408",
+     "P5063",
+     "P8313",
+     "P8814",
+     "P7502",
+     "P6262",
+     "P9157",
+     "P12721",
+     "P12800",
+     "P11137",
+     "P13591",
+     "P10907",
+     "P7066",
+     "P1746"
+    ],
+    "id": "Q1138$FFD7BAED-AD7B-4B12-B9B9-0C4F2062918F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3c19ff1aceea4ce6abaa02f9fadb044e6bacde5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7195,
+       "id": "Q7195"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1138$A335F1E9-BF31-4286-A7D3-2357EE8AB67B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "143a7a5f40df440b46751d957db8842ee466bca6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7195,
+       "id": "Q7195"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1138$CB2507E6-6C4D-4316-9401-AC373593396C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Allos",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "pageid": 29840,
+ "ns": 860,
+ "title": "Item:Q1109",
+ "lastrevid": 294339,
+ "modified": "2026-12-22T18:25:51Z",
+ "type": "item",
+ "id": "Q1109",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lystro"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the dicynodont who outlived the Great Dying, in the Gaiad (chapter 83)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a14e72f869551826af2ed51380a0c95cc7682a0d",
+     "datavalue": {
+      "value": "e620da59-6126-4bbe-a20c-04488a31bf28",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1109$26787522-83F3-4A99-A34D-B6EBA099EF5F",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1109$C3809CE8-2ABC-4FFB-8559-0BC50397DC23",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5d04c6d0a89240982954b460b82b57110fe0cfcd",
+     "datavalue": {
+      "value": "Q131680",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cf02d7df28c20e4e7a70f3f1f8c036a8047ed42c",
+       "datavalue": {
+        "value": "Lystrosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "df53647ecda311b7552f1462fc960f6961929040",
+       "datavalue": {
+        "value": "/m/06x2d_",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "14bbabfc0a5082bde14ffd344047ab113382dfd9",
+       "datavalue": {
+        "value": "39049",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "4d598255b37af8583b4498ca558eddf0bac821f1",
+       "datavalue": {
+        "value": "4529455",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "81f02d514e16c8b2ae287c8ecdc2e43d4545facc",
+       "datavalue": {
+        "value": "4817808",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "8c3a0819c6a3440a1010c236b8fdd0870aea34f9",
+       "datavalue": {
+        "value": "animal/Lystrosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "abed4c69ae9d3dc6b79f6ddd736665878cefdd14",
+       "datavalue": {
+        "value": "1195743",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "097d515786080eaef9536d0157582e1d2970e280",
+       "datavalue": {
+        "value": "2776478962",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "c4014af0961d6fab42bda5ede1844a2817624881",
+       "datavalue": {
+        "value": "417226",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4728": [
+      {
+       "snaktype": "value",
+       "property": "P4728",
+       "hash": "64f0d42ac3047b72206f63ce16360595a0e414e5",
+       "datavalue": {
+        "value": "4228169",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "a5eb5a1b4bafde847039b486adbb377fe66a3787",
+       "datavalue": {
+        "value": "Lystrosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9799": [
+      {
+       "snaktype": "value",
+       "property": "P9799",
+       "hash": "67ccb0507b1a7198d6ed37169684fa33fed6d9ac",
+       "datavalue": {
+        "value": "4608",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "cdb8079ff10522c017ec5aed3f42fc9f45344a1d",
+       "datavalue": {
+        "value": "Lystrosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "d40b69b69ffcb729b868b87086f0d679446cab87",
+       "datavalue": {
+        "value": "prehistoric-wiki:Lystrosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "d3720b924684b2b199225307af511757254aaa8b",
+       "datavalue": {
+        "value": "4126421",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "2b0588a78ef0ef7f6e598b161100a6394393f8fe",
+       "datavalue": {
+        "value": "concept/05ff817b-d72e-4a8f-97d7-51644059eb2e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P830",
+     "P846",
+     "P1417",
+     "P5055",
+     "P6366",
+     "P838",
+     "P4728",
+     "P4342",
+     "P9799",
+     "P12086",
+     "P6262",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q1109$293CF88F-4F6E-46D9-B9B5-05AC618A82C9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "53b311813f918682bfa1830650ddbbed3f7cb47b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7167,
+       "id": "Q7167"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1109$690D9095-ECD2-4374-BBC8-1F9D652257C2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b933b5f4af34f068786b2830b18bb4a69c6d2cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7167,
+       "id": "Q7167"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1109$3A902094-4E81-44FC-AF8C-9903AD348C83",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Lystro",
+   "badges": []
+  }
+ }
+}

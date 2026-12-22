@@ -1,0 +1,395 @@
+{
+ "pageid": 30342,
+ "ns": 860,
+ "title": "Item:Q1611",
+ "lastrevid": 291715,
+ "modified": "2026-12-22T08:26:21Z",
+ "type": "item",
+ "id": "Q1611",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "King Suro"
+  },
+  "azb": {
+   "language": "azb",
+   "value": "پادشاه سورو از قیم قوان قایا"
+  },
+  "ckb": {
+   "language": "ckb",
+   "value": "سورۆی گیمگوان گایا"
+  },
+  "de": {
+   "language": "de",
+   "value": "Suro"
+  },
+  "fa": {
+   "language": "fa",
+   "value": "پادشاه سورو از گیم گوان گایا"
+  },
+  "he": {
+   "language": "he",
+   "value": "סורו"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Szuro kumgvan kajai király"
+  },
+  "id": {
+   "language": "id",
+   "value": "Suro dari Geumgwan Gaya"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "首露王"
+  },
+  "ko": {
+   "language": "ko",
+   "value": "수로왕"
+  },
+  "nan": {
+   "language": "nan",
+   "value": "Siú-lō͘-ông"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "Suro"
+  },
+  "ro": {
+   "language": "ro",
+   "value": "Suro din Geumgwan Gaya"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Суро"
+  },
+  "sh": {
+   "language": "sh",
+   "value": "Suro od Geumgwan Gaye"
+  },
+  "th": {
+   "language": "th",
+   "value": "พระเจ้าซูโร"
+  },
+  "uk": {
+   "language": "uk",
+   "value": "Суро"
+  },
+  "vi": {
+   "language": "vi",
+   "value": "Thủ Lộ Vương"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "金首露"
+  },
+  "zh-hans": {
+   "language": "zh-hans",
+   "value": "金首露"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "金首露"
+  },
+  "zh-hk": {
+   "language": "zh-hk",
+   "value": "金首露"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of Gaya, in the Gaiad (chapter 181)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "0cf46d7cf843751b7b61d397ac78df7ff415c2a4",
+     "datavalue": {
+      "value": "fc230dbb-3fe6-42ef-a888-bb183f3bde9b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$7C20C376-E603-4708-AAC0-8725E3C1C1B1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bc350e31330d2d45ed5b4d2f85182148522a54dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1610,
+       "id": "Q1610"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1611$0996C370-5C0B-48D3-A765-19C5AAC29B95",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1611$0FF28484-411A-4950-9258-598FEC74888A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "800554d847ed3ad6f2fd4eabcc8ad6f5aea97dfa",
+     "datavalue": {
+      "value": "Q496836",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "021f03f56fb2cbdc3f9b50bd3b78e9768d97ae61",
+       "datavalue": {
+        "value": "King Suro",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1611$0F53D07F-2CD6-4865-875B-3D74D68D81DB",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "bce1d332fc5c504f6d001f19d557dcbe1f78d954",
+     "datavalue": {
+      "value": "/m/04k3nf",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$25E3B932-BE7D-4CCB-9B6C-22E707321D2B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "78ad5a07b0146162df97c9a6b46f0661b4b390f4",
+     "datavalue": {
+      "value": {
+       "time": "+0199-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q1611$CE65C814-BB23-4CFE-BAF5-0B6D93C8A65F",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "7c97751c2d31509dc6aa191e4d5e27da5e9daff5",
+     "datavalue": {
+      "value": "311829599",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$2257384B-9158-49B4-A861-3CA19F5F75D5",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "80826ae97c7abeb0c589cadb8631e2bdad118dab",
+     "datavalue": {
+      "value": "nr96027628",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$9A6DAFFD-7021-4BB2-8069-F0C7D38D72A8",
+    "rank": "normal"
+   }
+  ],
+  "P2163": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2163",
+     "hash": "73c5d9ec670af5126c6313a86cdbdc46a93bdaa8",
+     "datavalue": {
+      "value": "1828726",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$D4CF2822-34E2-49AB-A6B1-5DDAD144AE80",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "0a710f9da3c58e3835a8ec54a4fafe3a3404e48c",
+     "datavalue": {
+      "value": "0000000049613685",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$F4BD373A-8CA8-47AF-BCAC-7ECBB9A21A13",
+    "rank": "normal"
+   }
+  ],
+  "P1006": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1006",
+     "hash": "16c3ac29f9bc75c6443ba7bb1a2402e2de92d9cb",
+     "datavalue": {
+      "value": "38299700X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1611$15B1C474-59DF-425B-9A0A-3868C99F7173",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "King Suro",
+   "badges": []
+  }
+ }
+}

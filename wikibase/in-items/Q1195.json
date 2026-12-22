@@ -1,0 +1,426 @@
+{
+ "pageid": 29926,
+ "ns": 860,
+ "title": "Item:Q1195",
+ "lastrevid": 291998,
+ "modified": "2026-12-22T09:06:05Z",
+ "type": "item",
+ "id": "Q1195",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aegyptopithos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the first higher primate, in the Gaiad (chapter 124)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "65edb92f4656cec1a62460ccf07e4d86a2261b71",
+     "datavalue": {
+      "value": "d8ba7bf9-3a6b-4de1-855e-f1a64d0ecab9",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1195$C1A9E201-382A-49AA-A118-86C25FCEC918",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1195$AE03413B-33C4-4DB1-8EA0-7C26393D08EB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "623f5e133861722f5354cb8f2a05e32ce2bdff68",
+     "datavalue": {
+      "value": "Q18604603",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "84c1cc51253d819e91f5c4a51dc6f55ff482fe55",
+       "datavalue": {
+        "value": "Aegyptopithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "30b0bc5f8913bd21482f13313cbaa381ec30732b",
+       "datavalue": {
+        "value": "92594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "a30ecd6d0df28380783d60e63ed1ca543a50b943",
+       "datavalue": {
+        "value": "4528463",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "74ea81ab5d6de24ef6d2ea6e15e9abdb05a5343e",
+       "datavalue": {
+        "value": "4827090",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "e474140dbb5f4b9e0a44c0966ae37476f784f7bc",
+       "datavalue": {
+        "value": "animal/Aegyptopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "fad5536c87019be9b033d67b920c065bd0f43878",
+       "datavalue": {
+        "value": "1024828",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "e320662e9d8483df22759dcdd1f89aa90d3c4d96",
+       "datavalue": {
+        "value": "Aegyptopithecus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "a2bdba9720156c0dada86dbd4699b4dfc5196193",
+       "datavalue": {
+        "value": "4941645",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "b39b35243534db48846210292e01d17099c6a88b",
+       "datavalue": {
+        "value": "92594",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "051359298cdb6bbe5fdbc6db980819890ed6c3ea",
+       "datavalue": {
+        "value": "concept/edef1a4d-c04c-487c-81f4-859d60eb3d59",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "bc80a107d6daa60edba5aa76dbe271cfe2394e0f",
+       "datavalue": {
+        "value": "i48693",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "10b8f7b6b212d9c2b690f6a3234b0151f17eb8bf",
+       "datavalue": {
+        "value": "02481836-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P842",
+     "P830",
+     "P846",
+     "P1417",
+     "P5055",
+     "P4342",
+     "P9157",
+     "P10907",
+     "P13591",
+     "P5063",
+     "P8814"
+    ],
+    "id": "Q1195$9AFDA0BE-0AC2-4DA8-9339-39B30A16FD1F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1716bcd35dbd3cdf7e1e2be8ef5fe8839edc6759",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1192,
+       "id": "Q1192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$E360120C-4CC2-44E3-A47F-096AA04B4D37",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "cabd9af6c88e3c90dd09cdabc219f97203efb8bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6825,
+       "id": "Q6825"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$6E15700B-8E94-41DD-A67C-8FC5FB8ACEAB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f8c3b26789e6f16738061aec37fcce76b425441f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6826,
+       "id": "Q6826"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$71FCA16C-110D-4551-AB5B-C9522C78201C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "570c67f36eb8d86cf1f78225a103c635f50ac460",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6826,
+       "id": "Q6826"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$6E92C67B-0CBB-4C83-94FE-B9D3FAF099F0",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "7c69a0e60bae335deeba7bd8477a92d52f7464a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3047,
+       "id": "Q3047"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$3681D312-422D-4F27-B484-B1C10F2529EE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "29226d2b75923bc1dcbd34c231ccc5af9129f70e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1200,
+       "id": "Q1200"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$4839636E-B823-4A87-A3D6-3EC99390548F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "45aa7c6e3f4cac6dfe56e0fde41b8b54c2b2dabf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6827,
+       "id": "Q6827"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1195$FBAA7AA3-A341-43FC-BF4F-CCE071D52625",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Aegyptopithos",
+   "badges": []
+  }
+ }
+}

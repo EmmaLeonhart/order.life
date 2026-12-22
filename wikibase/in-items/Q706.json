@@ -1,0 +1,323 @@
+{
+ "pageid": 29437,
+ "ns": 860,
+ "title": "Item:Q706",
+ "lastrevid": 293457,
+ "modified": "2026-12-22T16:57:02Z",
+ "type": "item",
+ "id": "Q706",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cyath"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "1b2da3eb0c43570641d4e22c2ae36bec2258f016",
+     "datavalue": {
+      "value": "bcfe4c32-024f-46d6-91dc-a87171d24163",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q706$4BCAC545-3D0C-462D-B82E-75835074AE90",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q706$A9BF872F-F8FE-4905-83B2-9E767987F3AD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c5b278833cc923c44d01425474c487bcf83df9e7",
+     "datavalue": {
+      "value": "Q510821",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b5050133da0cb869b2a0e9f65c805b62cae91d17",
+       "datavalue": {
+        "value": "Archaeocyatha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "b4774b597af2aa267837658e1426e4cf9ee1f6b9",
+       "datavalue": {
+        "value": "/m/0bvd8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "3a17f02ca057145a0b297cfdd24dc1dea8544470",
+       "datavalue": {
+        "value": "189980",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "698a17101613b627f8d15a919587019c2ad1c675",
+       "datavalue": {
+        "value": "animal/archaeocyathid",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1051": [
+      {
+       "snaktype": "value",
+       "property": "P1051",
+       "hash": "379eaac726f65b04182df06bca9b04b0ea2e4166",
+       "datavalue": {
+        "value": "4997",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "5e44558b915d511febffce2b527d78349c88a714",
+       "datavalue": {
+        "value": "1833066",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "2db0debfec73e7a2ce6e6dc2cbcb4db8d3b07517",
+       "datavalue": {
+        "value": "40",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "738e6f303871a24d50a46a1ae783647a217d6a3d",
+       "datavalue": {
+        "value": "0268766",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "dd0015a6ff9d2f880c3124438e231d8dd016be1a",
+       "datavalue": {
+        "value": "2777662782",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "fc175e76727db9bd4a3026477e37e009bb323a11",
+       "datavalue": {
+        "value": "132",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "ad4b91c6360eb8d3c406a24ef08bfed0c99289fc",
+       "datavalue": {
+        "value": "arqueociats",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "68686b3116c18871ab9178387dc1f5d1e50f6514",
+       "datavalue": {
+        "value": "465785",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P1417",
+     "P1051",
+     "P2924",
+     "P7346",
+     "P1296",
+     "P6366",
+     "P5055",
+     "P12385",
+     "P10907"
+    ],
+    "id": "Q706$BDF9AED7-87AC-4A44-AAFB-57E7A0133F5A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5a5ff1e503b6d93783d43d2a6744389608eacfc4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6956,
+       "id": "Q6956"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q706$4BC0F16A-0079-4EDB-9A0B-B5232AE693D9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8ea4bc20d0057391fa8820361fddfba557098136",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6956,
+       "id": "Q6956"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q706$2F3BB74C-C9CF-4FA4-8651-64300E82CE77",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Cyath",
+   "badges": []
+  }
+ }
+}

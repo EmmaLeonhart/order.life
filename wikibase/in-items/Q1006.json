@@ -1,0 +1,642 @@
+{
+ "pageid": 29737,
+ "ns": 860,
+ "title": "Item:Q1006",
+ "lastrevid": 294096,
+ "modified": "2026-12-22T18:01:17Z",
+ "type": "item",
+ "id": "Q1006",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zygentos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Zerygos' son, the explorer, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "18449de4de93a420d087dcb972d13c671206223e",
+     "datavalue": {
+      "value": "7fec7e85-35a5-4e8b-8d04-06f695ff9200",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1006$899C5386-DF06-4681-9B96-9BB2F930B4CC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c898f54c26c019acd49bfa84703f0644ad35b53a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1005,
+       "id": "Q1005"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1006$50C6B454-00BC-432C-BFB2-77FA9526E880",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1006$90F688B1-55E4-4B8B-AF34-66CEBB924309",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a24976a3aeb6a75ef00f6d0620c307c647ecd03e",
+     "datavalue": {
+      "value": "Q30111",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "07bc3f61af6769db2e02e152f2e213154ea85cee",
+       "datavalue": {
+        "value": "Zygentoma",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "7a333233524b6146df11c08dff522e3bec1c8c98",
+       "datavalue": {
+        "value": "685008",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "eaec259411aad0cd0a19727523e4afc88f15fcd0",
+       "datavalue": {
+        "value": "1097",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1895": [
+      {
+       "snaktype": "value",
+       "property": "P1895",
+       "hash": "429bbb654a5b977bf1776e691f14f8c282a102dc",
+       "datavalue": {
+        "value": "13901",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "6e50bbab97f48ae36a19dff1c35687720166b108",
+       "datavalue": {
+        "value": "3000170",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "c03d4f8164d0dffbcc2b78cc723857684d3c3d55",
+       "datavalue": {
+        "value": "1004",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3031": [
+      {
+       "snaktype": "value",
+       "property": "P3031",
+       "hash": "eb375b810216885b6485bda270d3fcd7cfe3b7a4",
+       "datavalue": {
+        "value": "1ZYGEO",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2464": [
+      {
+       "snaktype": "value",
+       "property": "P2464",
+       "hash": "7ee858fc2f8c6a280c80b0aa362b275e43c3f1db",
+       "datavalue": {
+        "value": "79",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "b803c3d5c267fc193bbc18e2426fa96a89ead82a",
+       "datavalue": {
+        "value": "171177",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "b720c0a11f708a794aa5a50c45b112036c64ad56",
+       "datavalue": {
+        "value": "NHMSYS0001386484",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4807": [
+      {
+       "snaktype": "value",
+       "property": "P4807",
+       "hash": "7ec292e7731b1ae93cb665b0dfd4f8273575ac74",
+       "datavalue": {
+        "value": "fa2f239d-d6a0-4501-9bd9-6f87dfe958de",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "70535b97c0c07cedbd73f4fade18c7db40475bd1",
+       "datavalue": {
+        "value": "30264",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "5999355c81666fbe4a18097b18cbdbefb8f46b2c",
+       "datavalue": {
+        "value": "12377",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "4908e66b7690549edbf58ad0e72f104034265899",
+       "datavalue": {
+        "value": "177848",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "357b756db26fb889a14e5dbb63043c3474a9b5af",
+       "datavalue": {
+        "value": "48301",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7202": [
+      {
+       "snaktype": "value",
+       "property": "P7202",
+       "hash": "fd36bf191716a467ee6f63d9325f6629b05be9c1",
+       "datavalue": {
+        "value": "58989",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "ee9e7c4c30ecb1c66f94daf5f908c6e2aab05201",
+       "datavalue": {
+        "value": "2777190579",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "6c9776e961a1decff6591cc2b7d777a2af5f406a",
+       "datavalue": {
+        "value": "Zygentoma",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8854": [
+      {
+       "snaktype": "value",
+       "property": "P8854",
+       "hash": "d1f69d4e199b08be23d1172f24c6b98a3b336bb3",
+       "datavalue": {
+        "value": "33262",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "eb17901de04318f6282a0255e0ee0c1a2ec9a5bd",
+       "datavalue": {
+        "value": "/m/01hx8h",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "d566622683bca1b67601dc8e9e5ad13e0243fc60",
+       "datavalue": {
+        "value": "770869",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "f1588100ebfe2e7e5274900bc4472ca71a9b3a71",
+       "datavalue": {
+        "value": "119",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1992": [
+      {
+       "snaktype": "value",
+       "property": "P1992",
+       "hash": "a406cd578d720c81a8049e1e99302f10e996255d",
+       "datavalue": {
+        "value": "0394A359-2F66-8E1F-017E-FCBAFB11FB99",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9545": [
+      {
+       "snaktype": "value",
+       "property": "P9545",
+       "hash": "f15cd5ed9da8724afd71e9293019bf07e2415792",
+       "datavalue": {
+        "value": "242490",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "ce089649896febe97503dd5ad7f339f30f7cd437",
+       "datavalue": {
+        "value": "3970306",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "62c2a9f68f981d708554faee76f0685d960ee3a8",
+       "datavalue": {
+        "value": "Zygentoma",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "446997fc0aaa991ae10859b7aa6d0ba18c65f584",
+       "datavalue": {
+        "value": "børstehaler",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10376": [
+      {
+       "snaktype": "value",
+       "property": "P10376",
+       "hash": "2ba042514bba2e9f457592e4a2ee5a5206a85e1c",
+       "datavalue": {
+        "value": "agricultural-and-biological-sciences/zygentoma",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "17ff5b2383a05250dcf39831e058029219971e57",
+       "datavalue": {
+        "value": "4C8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "5532b65a56fc99c117afd564a8f9e2eedb604382",
+       "datavalue": {
+        "value": "C1003140",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "9cc2613d939b05c3972aa78f7e9773ddca118340",
+       "datavalue": {
+        "value": "159370",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12789": [
+      {
+       "snaktype": "value",
+       "property": "P12789",
+       "hash": "f297f4a622491ba5bba0b3679c540957f54f53cd",
+       "datavalue": {
+        "value": "11083",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "818897817be8aec12a8f889a338f35da3639ea0d",
+       "datavalue": {
+        "value": "concept/c2ac58fc-caa0-4983-be8d-8c5d24ce3d27",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7224": [
+      {
+       "snaktype": "value",
+       "property": "P7224",
+       "hash": "a9e8afa1d5721c3288c772827572d77553f58b9c",
+       "datavalue": {
+        "value": "955680",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P815",
+     "P830",
+     "P1895",
+     "P1939",
+     "P846",
+     "P3031",
+     "P2464",
+     "P3405",
+     "P3240",
+     "P4807",
+     "P685",
+     "P5055",
+     "P842",
+     "P3151",
+     "P7202",
+     "P6366",
+     "P8408",
+     "P8854",
+     "P646",
+     "P3606",
+     "P8707",
+     "P1992",
+     "P9545",
+     "P7305",
+     "P6039",
+     "P4342",
+     "P10376",
+     "P10585",
+     "P2892",
+     "P9157",
+     "P12789",
+     "P13591",
+     "P7224"
+    ],
+    "id": "Q1006$A14C737B-035F-4967-B843-CCDD43B8C8F3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "50f8c550eb16b11c426e679fd9ff2f3891fca320",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7109,
+       "id": "Q7109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1006$08864CAE-A7EA-45E3-A508-882A3D2E35F9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3003620d09e0e48a9bfd707cc885e1e181942ea5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7109,
+       "id": "Q7109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1006$52AD9108-E80C-4633-ACBF-AEAC79A9B78D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Zygentos",
+   "badges": []
+  }
+ }
+}

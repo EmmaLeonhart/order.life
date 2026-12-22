@@ -1,0 +1,100 @@
+{
+ "pageid": 36625,
+ "ns": 860,
+ "title": "Item:Q4836",
+ "lastrevid": 288752,
+ "modified": "2026-12-15T19:29:23Z",
+ "type": "item",
+ "id": "Q4836",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 336: The Two Digits"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4836$0BA9B4DE-E5FA-4C25-9A84-D4F33BD93ACC",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "138c0234e0641e267c9e87f6469e10720849c9d1",
+     "datavalue": {
+      "value": "336",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4836$DFDDAF08-2D97-4100-942B-0DDB9EACFC92",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "49adbbe3635049d73b41236a32c488ae16e211d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4835,
+       "id": "Q4835"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4836$6DA40901-4529-414F-BE6A-33074B7E1E7B",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "09631b3d01f2823e28320b15bf3cb3bfe74d7078",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4837,
+       "id": "Q4837"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4836$376EF107-776E-4C20-BE89-83F31DCEF469",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

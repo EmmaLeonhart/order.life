@@ -1,0 +1,117 @@
+{
+ "pageid": 39085,
+ "ns": 860,
+ "title": "Item:Q7223",
+ "lastrevid": 292901,
+ "modified": "2026-12-22T16:01:28Z",
+ "type": "item",
+ "id": "Q7223",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Proboscida"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7223$CFFA3080-DD2E-4BCF-90C6-252EE61482C7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5ed129a4e38ff5505d9f0ee3450709f4fc9751f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1169,
+       "id": "Q1169"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7223$566AF95E-B48D-45B3-8D68-42AB28E41F24",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "053fbb418892a66456c5e1ec96b222a54e322fb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1169,
+       "id": "Q1169"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7223$C96745DC-4F68-4DB7-A01A-0E0C1E3B7131",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "734513307a6a6e4bf9fde2ea45042506a8fb2f2c",
+     "datavalue": {
+      "value": "Q26308",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8c8d83ec163c84d49e75a839efe61c11221181dc",
+       "datavalue": {
+        "value": "Proboscidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7223$4F3D3F21-959E-42A1-B3A5-85DFEE983FFB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

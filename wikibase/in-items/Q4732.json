@@ -1,0 +1,100 @@
+{
+ "pageid": 36521,
+ "ns": 860,
+ "title": "Item:Q4732",
+ "lastrevid": 288648,
+ "modified": "2026-12-15T19:21:41Z",
+ "type": "item",
+ "id": "Q4732",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 232: Oaxaca's Lords"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4732$A93285E9-99F5-4DAA-8CB0-3638D775520C",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "c8906ff63fbc36abe71bed538a5c26bb2e867ca7",
+     "datavalue": {
+      "value": "232",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4732$D5D3194B-4D0F-4353-B6CE-43777AAEC557",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "81e94a04aadab897b0ef8ab138ad069043d74fe5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4731,
+       "id": "Q4731"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4732$AC5C95C6-B34D-40D1-9523-B9019E3A9BEB",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "bbeec4f999d4edf2a1705d2a8a3da73b42420340",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4733,
+       "id": "Q4733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4732$C0C734A1-507D-4F95-B811-DA339EB6120C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

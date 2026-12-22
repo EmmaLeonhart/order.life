@@ -1,0 +1,436 @@
+{
+ "pageid": 30785,
+ "ns": 860,
+ "title": "Item:Q2054",
+ "lastrevid": 281994,
+ "modified": "2026-12-15T13:46:53Z",
+ "type": "item",
+ "id": "Q2054",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jesup"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "Henry Griswold Jesup"
+  },
+  "de": {
+   "language": "de",
+   "value": "Henry Griswold Jesup"
+  },
+  "es": {
+   "language": "es",
+   "value": "Henry Griswold Jesup"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Henry Griswold Jesup"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Henry Griswold Jesup"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who seized Osceola under truce, in the Gaiad (chapter 251)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "6ab159d5f328401c1ded535141a06043803dae87",
+     "datavalue": {
+      "value": "c5f294b4-e4bf-4e11-9696-73c1c4bb9d48",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$FC68C0FB-8E17-485B-A21D-8D080C947820",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2054$399094B0-EEC4-42D0-AB72-C3F2EABCE959",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1a9dceb74828e923969e3fb6fb4e59b79e5cc1f0",
+     "datavalue": {
+      "value": "Q21517016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9a8a70c880e7ea47aff7a9e19375eec2c314f6d2",
+       "datavalue": {
+        "value": "Jesup",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2054$B4919A4F-9C93-4924-87C8-B275889F802B",
+    "rank": "normal"
+   }
+  ],
+  "P428": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P428",
+     "hash": "ee698ff417ea3a85be34f26c61e817c88bc55b76",
+     "datavalue": {
+      "value": "Jesup",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$7A97C833-8734-40D0-AE72-161D3A547722",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "26a9ce70a62fcbddf4126dc8b3764d46a0e5adb2",
+     "datavalue": {
+      "value": {
+       "time": "+1826-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2054$05DF1E75-C67A-4073-A4C0-400B4BE88556",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "88c831084848313f112d616dfb8ab8185ddf8b6f",
+     "datavalue": {
+      "value": {
+       "time": "+1903-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2054$6D77EF75-C83B-4585-9DB5-E883892F4211",
+    "rank": "normal"
+   }
+  ],
+  "P648": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "5f2c199b7c6b053115bb4b582ee94070757995a6",
+     "datavalue": {
+      "value": "OL1274364A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$44D52494-C6A0-4B95-9AAA-EC0EB2E0A33A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P648",
+     "hash": "eeb16bd0818e13df61d09e2d9f26d05af86fb94d",
+     "datavalue": {
+      "value": "OL6797988A",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$E4C59A28-1572-45C1-89B1-780D911C4F16",
+    "rank": "normal"
+   }
+  ],
+  "P586": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P586",
+     "hash": "e95b21086564cf167ab4bb6eea05cba3da559299",
+     "datavalue": {
+      "value": "4483-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$F8A3033C-425F-48B4-B0AB-7845E33B9010",
+    "rank": "normal"
+   }
+  ],
+  "P4081": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4081",
+     "hash": "5134925207c72d6561f62d970ef5a87f9e0e73c7",
+     "datavalue": {
+      "value": "43952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$E7E12A23-C4ED-4F13-B5EF-AB6918222AA3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4081",
+     "hash": "2655a73c1c798f007e44bb4bc7fbb4f5b73f94ef",
+     "datavalue": {
+      "value": "212356",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$AC6C0423-A952-44AA-AC4F-E88B2299523C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4081",
+     "hash": "cf686c927dd63dc96207b61174ec62a4bc41b9f8",
+     "datavalue": {
+      "value": "128674",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$5F7D7359-0C71-4C3C-A906-FF2846237536",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4081",
+     "hash": "70a64e9ae93c7a4f75a9526f05efdb2a52368044",
+     "datavalue": {
+      "value": "7092",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$BD79243D-80F7-4502-ABDD-FA00BF103222",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "596fec13eefa3791d48c75b4a86c14a58efdd737",
+     "datavalue": {
+      "value": "317121199",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$1885EFE0-BC45-4D47-8DE6-9AEB856E674A",
+    "rank": "normal"
+   }
+  ],
+  "P244": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P244",
+     "hash": "395e49c441107556363d4893cce01fbfca370c15",
+     "datavalue": {
+      "value": "no2015117194",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$26EAF02D-5182-4E93-855B-027FE1C05161",
+    "rank": "normal"
+   }
+  ],
+  "P6264": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6264",
+     "hash": "19803d5349eae50043bcbc218db6ad5edb8a8f14",
+     "datavalue": {
+      "value": "1091",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$83C48299-ED4A-4CD6-A967-562EE2605E62",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "22d39cdf0dd1220f089499a153d5c16ae407ed7a",
+     "datavalue": {
+      "value": "1098012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$4BB915E9-4347-4181-85B8-62498567EE94",
+    "rank": "normal"
+   }
+  ],
+  "P10832": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P10832",
+     "hash": "aa80e977920ca145154b1bd45e62fdfa9baf0e2d",
+     "datavalue": {
+      "value": "E39PBJrwTcQXT6Bpx4XqqP3JDq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$5EC4B308-DF65-432B-B5B7-3655670078D8",
+    "rank": "normal"
+   }
+  ],
+  "P6944": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6944",
+     "hash": "35f5df8f17c7fb58580bc5f78215860c5fed6f3b",
+     "datavalue": {
+      "value": "Q21517016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2054$8B0EA23D-520C-428D-81C7-0E0B30902B8B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Jesup",
+   "badges": []
+  }
+ }
+}

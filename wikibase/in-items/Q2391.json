@@ -1,0 +1,552 @@
+{
+ "pageid": 31122,
+ "ns": 860,
+ "title": "Item:Q2391",
+ "lastrevid": 282319,
+ "modified": "2026-12-15T14:11:42Z",
+ "type": "item",
+ "id": "Q2391",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olga"
+  },
+  "ar": {
+   "language": "ar",
+   "value": "أولغا أميرة هانوفر"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "Princess Olga of Hanover"
+  },
+  "cs": {
+   "language": "cs",
+   "value": "Olga Hannoverská"
+  },
+  "de": {
+   "language": "de",
+   "value": "Olga Adelaide Louise Marie Alexandrina Agnes Prinzessin von Hannover und Cumberland"
+  },
+  "el": {
+   "language": "el",
+   "value": "Όλγα του Ανοβέρου"
+  },
+  "es": {
+   "language": "es",
+   "value": "Olga de Hannover"
+  },
+  "et": {
+   "language": "et",
+   "value": "Olga von Hannover"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "Olga de Hanovre"
+  },
+  "hu": {
+   "language": "hu",
+   "value": "Princess Olga of Hanover"
+  },
+  "it": {
+   "language": "it",
+   "value": "Olga di Hannover"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "オルガ・フォン・ハノーファー (1884–1958)"
+  },
+  "nb": {
+   "language": "nb",
+   "value": "Prinsesse Olga av Hannover"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Olga van Hannover-Cumberland"
+  },
+  "pt": {
+   "language": "pt",
+   "value": "Olga de Hanôver"
+  },
+  "pt-br": {
+   "language": "pt-br",
+   "value": "Olga de Hanôver"
+  },
+  "ru": {
+   "language": "ru",
+   "value": "Ольга Ганноверская"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "Princess Olga of Hanover"
+  },
+  "sv": {
+   "language": "sv",
+   "value": "Olga av Hannover"
+  },
+  "th": {
+   "language": "th",
+   "value": "เจ้าหญิงโอลกาแห่งฮันโนเฟอร์"
+  },
+  "zh": {
+   "language": "zh",
+   "value": "漢諾威的奧爾加"
+  },
+  "zh-hant": {
+   "language": "zh-hant",
+   "value": "漢諾威的奧爾加"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of the tsar, in the Gaiad (chapter 312)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "cb2b6de0da9fb838b2a562f516187c16110c3931",
+     "datavalue": {
+      "value": "d9de5fd1-beed-4554-a203-194591148689",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$ADEFB3BA-9953-49B1-AD57-044B74BB8D70",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2391$003A7FC1-CFFF-4B1D-8322-172482A456F6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "749896938108c7df83dc07acd7d69698838e3603",
+     "datavalue": {
+      "value": "Q1986544",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "63b25d9c4724ac25e7bebb8464dcc24f15865166",
+       "datavalue": {
+        "value": "Olga",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2391$EF6F77E9-496B-4990-AD59-CBDA518A8D06",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3a42e803375e4eb978458e8b73054775c4bad1f3",
+     "datavalue": {
+      "value": {
+       "time": "+1884-07-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2391$D33E9E66-B56B-4B6C-8131-EF9F363646FF",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ec1e9414572f180d034858a6e68bb9f6356161e1",
+     "datavalue": {
+      "value": {
+       "time": "+1884-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2391$3F369C18-C173-4F03-8059-82A01295F5C8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9a0d508bb4a506b0b4a7635540f31588ddce8032",
+     "datavalue": {
+      "value": {
+       "time": "+1958-09-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2391$B791040A-FE2B-43B3-A773-F0D90B3E4141",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0cea7f7a3f1c55a33d0a3f8d84522a8047fdb699",
+     "datavalue": {
+      "value": {
+       "time": "+1958-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2391$CC9A1A9F-BE77-4B4B-9EDD-34C8F904611D",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "106def873a32e6682dd1a26ff6d8c9e107e4ac61",
+     "datavalue": {
+      "value": "/m/04dy_wq",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$6EDA709B-4789-4C97-BBC4-80302123EDD5",
+    "rank": "normal"
+   }
+  ],
+  "P214": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P214",
+     "hash": "5553497dd191b94e400bc41b917750b1c368de8e",
+     "datavalue": {
+      "value": "302801579",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$5885959B-08E7-4CD0-B181-EF5ECD2E49B7",
+    "rank": "normal"
+   }
+  ],
+  "P1816": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1816",
+     "hash": "4c4568500ddc506935d022b0d8f086e21b94da8a",
+     "datavalue": {
+      "value": "mp140350",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$DB7D729D-4E93-41F4-89E7-C349E2047DA2",
+    "rank": "normal"
+   }
+  ],
+  "P4159": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4159",
+     "hash": "01b20eb4e2ab35afff407aa535d980995f454371",
+     "datavalue": {
+      "value": "Princess_Olga_of_Hanover_(1884–1958)_(1)",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$3D59B564-894F-496D-875E-91CCF9E6C010",
+    "rank": "normal"
+   }
+  ],
+  "P213": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P213",
+     "hash": "af2181f73e7e3c8b70e9509e722b92827f4ff060",
+     "datavalue": {
+      "value": "0000000409333020",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$8B1C88D2-C638-40DB-914A-5413C97F0658",
+    "rank": "normal"
+   }
+  ],
+  "P4638": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P4638",
+     "hash": "4789ac33e91ea21665681d7f661ad46df1d74905",
+     "datavalue": {
+      "value": "p10091.htm#i100905",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$29DC378F-20AA-42CA-95AD-591619A4302F",
+    "rank": "normal"
+   }
+  ],
+  "P1819": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1819",
+     "hash": "9bcdc416d6a5857ebe3e8ff5b56c2c049eb9ca6b",
+     "datavalue": {
+      "value": "I00007844",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$3193A28F-6002-4BD6-B50D-E09864F03265",
+    "rank": "normal"
+   }
+  ],
+  "P7902": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7902",
+     "hash": "2512af486496226cd81712ade86240c518982c52",
+     "datavalue": {
+      "value": "103548868X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$EA72118C-D2EB-4FC2-A5A0-C8DCA4DE67E7",
+    "rank": "normal"
+   }
+  ],
+  "P227": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P227",
+     "hash": "9851e88f6a6174c6dbebecfaa2cbc7d862e78868",
+     "datavalue": {
+      "value": "103548868X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$97EC4A15-E253-4F48-83CE-6F8F71F8CCE5",
+    "rank": "normal"
+   }
+  ],
+  "P2600": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2600",
+     "hash": "df9b9281b4034071cf1243bee0faa23f1e09a2dc",
+     "datavalue": {
+      "value": "6000000002188445518",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$E8A7E051-A9D6-4AAC-B41B-7A1E2460BC3C",
+    "rank": "normal"
+   }
+  ],
+  "P3368": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3368",
+     "hash": "92560a60859a92deff50652d892afed8242c9dfe",
+     "datavalue": {
+      "value": "1963451",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$6563A885-8F3D-4006-AEA0-F2531B99AD81",
+    "rank": "normal"
+   }
+  ],
+  "P13049": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P13049",
+     "hash": "c0dd1e9b2f492637177ac72cd81b19b7f188aff7",
+     "datavalue": {
+      "value": "103548868X",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$BA12EC05-310D-4245-B7D0-721ACC1B0BEA",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "8aeb09c76ef37b45c023f1bed207436c4e3b8d3b",
+     "datavalue": {
+      "value": "259408",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$5E64A015-D4CE-4F48-8969-946DF7BEC7B2",
+    "rank": "normal"
+   }
+  ],
+  "P7929": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P7929",
+     "hash": "9dfef15736b874c4f318d7d2b7da9562efdc6790",
+     "datavalue": {
+      "value": "p=olga;n=von hannover",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2391$40533193-8E4D-482B-8DC7-58EA5845F007",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Olga",
+   "badges": []
+  }
+ }
+}

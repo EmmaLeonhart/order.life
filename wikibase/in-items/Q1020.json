@@ -1,0 +1,413 @@
+{
+ "pageid": 29751,
+ "ns": 860,
+ "title": "Item:Q1020",
+ "lastrevid": 291839,
+ "modified": "2026-12-22T08:49:07Z",
+ "type": "item",
+ "id": "Q1020",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tetram"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Rhipidistius' son, who breathed through his ears, in the Gaiad (chapter 61)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "2ca048bb4a52bd6c7a03e45c1b0ab335d0984d4d",
+     "datavalue": {
+      "value": "43d6809d-b364-4736-b244-bb2f174dd5d8",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1020$AA28ACEC-92D5-4E8E-86B7-23FEF1D09DAB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b34544759d9c5347f5e98b3a344846e3bde4de2a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1021,
+       "id": "Q1021"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$63CF34CF-CAE2-402C-858B-77E5EE3A7490",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "54672b2a2948fb9f80c6bd1c423925f3bb175e23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6798,
+       "id": "Q6798"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$69240126-C206-46F8-9596-7E7E129FE793",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "72c0d888d7dd0aa1c0e181eec1067780a1c5fe38",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1018,
+       "id": "Q1018"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$1FC2B07B-0197-4190-8770-CDEA88AFB5A1",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1020$0A346C2E-F0C0-4653-80FA-39183C180460",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c6781e6ac736818812f0eca78cf8acaf36c05ed6",
+     "datavalue": {
+      "value": "Q1209254",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a23e097c5117f8437c11f25433c0fbdcf6e56f82",
+       "datavalue": {
+        "value": "Tetrapodomorpha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "df0e06edba667831f8da30ca9b39395d65558a55",
+       "datavalue": {
+        "value": "/m/0cflpf",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "94ee5d37942669b078f1470522303bfa8545b9ee",
+       "datavalue": {
+        "value": "266402",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "85f4c09d5c9871bfc81d8c92f434931a4d6c0919",
+       "datavalue": {
+        "value": "2776793859",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7346": [
+      {
+       "snaktype": "value",
+       "property": "P7346",
+       "hash": "77ed71bf3a2bca044716f5418f924a23114cd87a",
+       "datavalue": {
+        "value": "11158",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10565": [
+      {
+       "snaktype": "value",
+       "property": "P10565",
+       "hash": "821c81dc0aa8e98adff575449cabd6727d193c17",
+       "datavalue": {
+        "value": "155891",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "361aeaac70e17d2e9fccb1fee51cc122f4378556",
+       "datavalue": {
+        "value": "167012",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P6366",
+     "P7346",
+     "P10565",
+     "P838"
+    ],
+    "id": "Q1020$3EF38E25-1B95-4B46-B43F-998268CE80FF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1963ee786a6eba7a69c458ccf15949d75f864376",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6796,
+       "id": "Q6796"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$A9AC159B-3161-4539-A1FB-2289C7F4DDF3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7652dc7410c67c2852493db1bb3e843ee5ee7ce4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6797,
+       "id": "Q6797"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$B43EC6BB-8A5D-4763-8287-819F7D7FB96E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d0e647e29bd4bdd6802a004a4c38c2dbd596c1a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6797,
+       "id": "Q6797"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$1372EB3E-5E93-436F-8D11-8E44D7531D41",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "39d130d3ffce0cad2939b730cc800435d59f4586",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2991,
+       "id": "Q2991"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1020$6C00A586-3D0C-4278-868E-F8D105ACE4D3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Tetram",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 39062,
+ "ns": 860,
+ "title": "Item:Q7200",
+ "lastrevid": 292878,
+ "modified": "2026-12-22T15:59:11Z",
+ "type": "item",
+ "id": "Q7200",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tyranna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7200$01FC94BE-4991-4DCB-99A0-60D8B3FC2C42",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "20514f1182c6da1f2023867ad02def5ac8e47182",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1143,
+       "id": "Q1143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7200$E84788D9-6461-46E3-A64C-A3DA7BC81CE1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8010b878488ddb9b64cb90ebec7aaba02b90cd0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1143,
+       "id": "Q1143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7200$F2309CC6-629B-4175-B22A-6F2AD6EA1BB2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cac2203fe751a64fe195a84de0426d6e82d7a47d",
+     "datavalue": {
+      "value": "Q14332",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a66935f88ea828b875a6ab7c567411b4ce10161e",
+       "datavalue": {
+        "value": "Tyrannosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7200$E8216F3B-F14C-444F-B037-91C74B80CD18",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,117 @@
+{
+ "pageid": 38870,
+ "ns": 860,
+ "title": "Item:Q7008",
+ "lastrevid": 292686,
+ "modified": "2026-12-22T15:39:52Z",
+ "type": "item",
+ "id": "Q7008",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xantha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7008$40409131-FB51-48C3-962A-B762C6257F97",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2d0c4a16c8697318a44f0616c9e9a9786d54450f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 785,
+       "id": "Q785"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7008$E0061C8A-E31D-4C50-BCDD-4E2FD15D24B2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8aa49e2943964d631bd3b1c733dac4c39dbf806c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 785,
+       "id": "Q785"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7008$6D780176-82AA-44B4-814A-E6B127412154",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8eb1a6aa233e70a702a6a83a11bd79a68cc1c4c4",
+     "datavalue": {
+      "value": "Q220392",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b4244953714fecea09d0f1c4fa1f9fc8544e4fbd",
+       "datavalue": {
+        "value": "Zooxanthellae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7008$575F635B-EA3A-481F-B962-ECEE6FA0286B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

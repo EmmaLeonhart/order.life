@@ -1,0 +1,809 @@
+{
+ "pageid": 30079,
+ "ns": 860,
+ "title": "Item:Q1348",
+ "lastrevid": 291652,
+ "modified": "2026-12-22T08:14:04Z",
+ "type": "item",
+ "id": "Q1348",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rama"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Dasharatha's eldest, the seventh of Vishnu's comings, in the Gaiad (chapter 159)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "e3da8530481c02d47d84a06171515b538dda6291",
+     "datavalue": {
+      "value": "ea979fb9-78ba-4a10-8377-02ca84abf330",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1348$69ABE240-7E5A-41DC-8541-D7DB32B2FCD7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9bab1d93d402e16e287898ac62db503ae0a313ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1354,
+       "id": "Q1354"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1348$4D378CE9-D152-4D18-8FB8-E22ECD9AD92A",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e4376d6c2948ff84b7f01fcda7ba44ad728200f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1364,
+       "id": "Q1364"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1348$5EE809B9-ADDB-465F-A23B-04DD85A27495",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1740b634db7fc442a0df4ced7377fbc0bdb44b71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1347,
+       "id": "Q1347"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1348$92008598-7983-443A-BFE8-FB494C82B58E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1348$76F02B04-750A-4445-AAE7-FCE362BA053A",
+    "rank": "normal"
+   }
+  ],
+  "P93": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P93",
+     "hash": "8f294163a479be28df25c8a8f806e252e712985f",
+     "datavalue": {
+      "value": "Q160213",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3723278fbd6135eba168350e29f8217c38998103",
+       "datavalue": {
+        "value": "Rama",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "cf7f68b7fbb86af269bf6ab8795fcc6016db8a94",
+       "datavalue": {
+        "value": "/m/0cd_s",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P227": [
+      {
+       "snaktype": "value",
+       "property": "P227",
+       "hash": "3ac6f478c3458a1c9b014f9275b1bced6d86251f",
+       "datavalue": {
+        "value": "118881477",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P214": [
+      {
+       "snaktype": "value",
+       "property": "P214",
+       "hash": "9512a85ea07fde4157864f599203fdf8e66293e9",
+       "datavalue": {
+        "value": "98149414860989550105",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "3e78fe0ee5a98e46b0e85d020ead2745143e8624",
+       "datavalue": {
+        "value": "topic/Rama-Hindu-deity",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "7b12840efadcb29e4f8bb67ac642c5367a28b85a",
+       "datavalue": {
+        "value": "rama",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "a6c26f33cff62322f69e5beb960ad8d9ab67b41d",
+       "datavalue": {
+        "value": "3492992",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1871": [
+      {
+       "snaktype": "value",
+       "property": "P1871",
+       "hash": "c3746696675010325c4bb64d048944beb2eea562",
+       "datavalue": {
+        "value": "cnp00541194",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P244": [
+      {
+       "snaktype": "value",
+       "property": "P244",
+       "hash": "7806dc3276e3f6048d60dfc93bb137a355e6ed33",
+       "datavalue": {
+        "value": "n2017241692",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7157": [
+      {
+       "snaktype": "value",
+       "property": "P7157",
+       "hash": "a596d5e199df53c8eb26615f78bd259bdbcd1367",
+       "datavalue": {
+        "value": "207",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "df15d3364035e08fcb74123bd229df1af4aee2b4",
+       "datavalue": {
+        "value": "0054066",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7012": [
+      {
+       "snaktype": "value",
+       "property": "P7012",
+       "hash": "9f48fd5c4c0300ae9fd6c55c57576c77ea90e75e",
+       "datavalue": {
+        "value": "rama",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5063": [
+      {
+       "snaktype": "value",
+       "property": "P5063",
+       "hash": "97c63e2ed43869bd6f2707cfbbe143b32d7eaa52",
+       "datavalue": {
+        "value": "i86734",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P691": [
+      {
+       "snaktype": "value",
+       "property": "P691",
+       "hash": "bfbecc4ca14b4a1c946b4ac21c6a2576bb09e782",
+       "datavalue": {
+        "value": "jo2016908744",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9037": [
+      {
+       "snaktype": "value",
+       "property": "P9037",
+       "hash": "c440ff8a1b55813bab03e29081780bc07a0b53fb",
+       "datavalue": {
+        "value": "8d81893d-4662-4dba-80d4-33be8438abda",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7314": [
+      {
+       "snaktype": "value",
+       "property": "P7314",
+       "hash": "ab4890eb06bf74474826cfa87a6c17e273aa2ac8",
+       "datavalue": {
+        "value": "rahma",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8814": [
+      {
+       "snaktype": "value",
+       "property": "P8814",
+       "hash": "f614f946018bab63a77cb3d59cb0086bcbdaaa86",
+       "datavalue": {
+        "value": "09553999-n",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "3441d8a11aae9087228206902ead0c91e6d51ac7",
+       "datavalue": {
+        "value": "Rama-Hindu-god",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6385": [
+      {
+       "snaktype": "value",
+       "property": "P6385",
+       "hash": "dfda234751f75fa47b8344da59cac29223a490b7",
+       "datavalue": {
+        "value": "kultura_i_obrazovanie/religiya/RAMA.html",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1368": [
+      {
+       "snaktype": "value",
+       "property": "P1368",
+       "hash": "4f0cc33f2016eea86525882ff78c1a8adc965886",
+       "datavalue": {
+        "value": "000061871",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8313": [
+      {
+       "snaktype": "value",
+       "property": "P8313",
+       "hash": "87e14c581faa781488208ec20ae7c68d2a8e4f2f",
+       "datavalue": {
+        "value": "rama",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9000": [
+      {
+       "snaktype": "value",
+       "property": "P9000",
+       "hash": "59778d55d9e5ce3f74f8eb2aac0c5a1f8af51cba",
+       "datavalue": {
+        "value": "Rama",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10553": [
+      {
+       "snaktype": "value",
+       "property": "P10553",
+       "hash": "d8e18193fef17ea2f36fde784af65ff29eb4bb39",
+       "datavalue": {
+        "value": "695020943",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "6f783cdf392768dfabeee99accaae6069274de27",
+       "datavalue": {
+        "value": "987007413896805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7305": [
+      {
+       "snaktype": "value",
+       "property": "P7305",
+       "hash": "3ddfc59ea8475ff1b2b0b4c623d2a5642d68bff7",
+       "datavalue": {
+        "value": "3965905",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "7b518ddf845d96eed76f90274e346baf6639652a",
+       "datavalue": {
+        "value": "Rama",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "2110ea5343c674b7fb9584605ca41e2644f2ce47",
+       "datavalue": {
+        "value": "rama-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12597": [
+      {
+       "snaktype": "value",
+       "property": "P12597",
+       "hash": "a47433e2cce9935bee6a4ace41fcdde06907f6ff",
+       "datavalue": {
+        "value": "67743",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10832": [
+      {
+       "snaktype": "value",
+       "property": "P10832",
+       "hash": "c4d82d1317da2613177c8ce9fbc2093060168b1d",
+       "datavalue": {
+        "value": "E39PCjKF9fvtj3XG9fcf8ffb7d",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13049": [
+      {
+       "snaktype": "value",
+       "property": "P13049",
+       "hash": "d75ee29105fd93594da25caba61dab6222a66009",
+       "datavalue": {
+        "value": "118881477",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10608": [
+      {
+       "snaktype": "value",
+       "property": "P10608",
+       "hash": "eb69f9bdb247b3205915d5ae97b4b57f47fa10a4",
+       "datavalue": {
+        "value": "agent/gnd_118881477",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5002": [
+      {
+       "snaktype": "value",
+       "property": "P5002",
+       "hash": "6c5e0c244d530ad5d4b9f552f1f3157d669075fe",
+       "datavalue": {
+        "value": "2661378",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "0e94a1d1d3fc75edc6594d8a8e26075014d2d23b",
+       "datavalue": {
+        "value": "person/a7cd4200-c304-4fd2-a888-6566e917d7a9",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10757": [
+      {
+       "snaktype": "value",
+       "property": "P10757",
+       "hash": "bb567587f8eff083295265f1f2069723e4d9d042",
+       "datavalue": {
+        "value": "105850",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13204": [
+      {
+       "snaktype": "value",
+       "property": "P13204",
+       "hash": "109b2414f3c68f5e3218d4d6f672d19fa0f7a993",
+       "datavalue": {
+        "value": "ea4kgpep",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9322": [
+      {
+       "snaktype": "value",
+       "property": "P9322",
+       "hash": "dac9b3a6eefc7fea7538126997304c410febcc2c",
+       "datavalue": {
+        "value": "0226892-Rama",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13772": [
+      {
+       "snaktype": "value",
+       "property": "P13772",
+       "hash": "e815f2ee2691c15e9c5a12927c1253bd3d69b21b",
+       "datavalue": {
+        "value": "ram",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P11493": [
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "e7aa1d623fdb98f9cbba6ad2e51d2882572b0dc1",
+       "datavalue": {
+        "value": "Q297758",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P11493",
+       "hash": "3dc8018aecb973634581e425be43716b62544f5b",
+       "datavalue": {
+        "value": "Q297761",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P14750": [
+      {
+       "snaktype": "value",
+       "property": "P14750",
+       "hash": "b95c7b160141c7d7489288062dc17a15ef5bcc9e",
+       "datavalue": {
+        "value": "E26A-1A74-89FA-BE5F-69A3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2600": [
+      {
+       "snaktype": "value",
+       "property": "P2600",
+       "hash": "25a1eb1e877d5d45bdd7f5589ac954f92853eb8d",
+       "datavalue": {
+        "value": "6000000009704869636",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7666": [
+      {
+       "snaktype": "value",
+       "property": "P7666",
+       "hash": "c9997526356cbd57aa3c09576480758cb6196d9f",
+       "datavalue": {
+        "value": "rama-1",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P227",
+     "P214",
+     "P1417",
+     "P3219",
+     "P2924",
+     "P1871",
+     "P244",
+     "P7157",
+     "P1296",
+     "P7012",
+     "P5063",
+     "P691",
+     "P9037",
+     "P7314",
+     "P8814",
+     "P3417",
+     "P6385",
+     "P1368",
+     "P8313",
+     "P9000",
+     "P10553",
+     "P8189",
+     "P7305",
+     "P4342",
+     "P12385",
+     "P12597",
+     "P10832",
+     "P13049",
+     "P10608",
+     "P5002",
+     "P13591",
+     "P10757",
+     "P13204",
+     "P9322",
+     "P13772",
+     "P11493",
+     "P14750",
+     "P2600",
+     "P7666"
+    ],
+    "id": "Q1348$14F8AB16-D081-410C-BB16-5C73AD568B60",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Rama",
+   "badges": []
+  }
+ }
+}

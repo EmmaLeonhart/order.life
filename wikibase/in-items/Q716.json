@@ -1,0 +1,221 @@
+{
+ "pageid": 29447,
+ "ns": 860,
+ "title": "Item:Q716",
+ "lastrevid": 291256,
+ "modified": "2026-12-22T06:58:36Z",
+ "type": "item",
+ "id": "Q716",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sparsa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 35)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9a8f55566b915d46d06bee8f1f9575e9500e65a9",
+     "datavalue": {
+      "value": "711cb31d-6022-4fed-ac51-e949b8d3c0fd",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q716$40AE97DC-B498-4B00-A335-C4BB5AC37F1B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "47ffbc772e5e0743dd4df6d73964e8610b23ebe0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 710,
+       "id": "Q710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q716$D885FD4D-6FAF-44EC-8C81-E926433E3653",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "aa5b77e3418b097e9f8c961c9edf95096a5d2a7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 710,
+       "id": "Q710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q716$C97925C3-06A7-400C-ACC0-A7BEF3F04F38",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q716$D981A9A4-7E69-4481-9B71-0C14CBE42DBE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b23c518c3a23348aeb2d352ebdaff62b5c2f05d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 708,
+       "id": "Q708"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q716$137E8889-A484-4837-A88B-4EF58F51F554",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2c7a6cf3dc0e8cdc89067350828c3276d92b48ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 705,
+       "id": "Q705"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q716$1BCCE291-BFBE-4665-B4E5-B22462ABC5D3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "590d0985c9ae675fdf381e8b76ba17d18e816e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2909,
+       "id": "Q2909"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q716$B90B4818-E000-454F-83EE-1C25D2E04AC4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sparsa",
+   "badges": []
+  }
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "pageid": 31177,
+ "ns": 860,
+ "title": "Item:Q2446",
+ "lastrevid": 282373,
+ "modified": "2026-12-15T14:15:51Z",
+ "type": "item",
+ "id": "Q2446",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Humphrey"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "جون هومفرى"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "John Humphrey"
+  },
+  "ca": {
+   "language": "ca",
+   "value": "John Humphrey"
+  },
+  "es": {
+   "language": "es",
+   "value": "John Humphrey"
+  },
+  "fr": {
+   "language": "fr",
+   "value": "John Humphrey"
+  },
+  "ga": {
+   "language": "ga",
+   "value": "John Humphrey"
+  },
+  "it": {
+   "language": "it",
+   "value": "John Humphrey"
+  },
+  "ja": {
+   "language": "ja",
+   "value": "ジョン・ハンフリー"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "John Humphrey"
+  },
+  "pl": {
+   "language": "pl",
+   "value": "John Humphrey"
+  },
+  "sl": {
+   "language": "sl",
+   "value": "John Humphrey"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "John Humphrey"
+  },
+  "yo": {
+   "language": "yo",
+   "value": "John Humphrey"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "who wrote the first full draft, in the Gaiad (chapter 319)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "a54d13b4726e8b45af98e75b91b3460ea2827812",
+     "datavalue": {
+      "value": "b03034be-0672-460b-bb86-dfdc454ea10a",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$32459810-6095-4909-AE64-B82AC5AD9DE3",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2446$20DC044A-1F58-4BE8-9166-B7BF8D6495DC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "838ca82eb2f99b2a22afa21c0f4a563424f2845d",
+     "datavalue": {
+      "value": "Q11310772",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "99954c56ee89551bfd71620b4124cb76f34cb709",
+       "datavalue": {
+        "value": "John Humphrey",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2446$3E96B313-5338-4A0E-81C7-F7C55265C361",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "718f68d8d34b16ad67787bd4ceffa0f5f7ed5dc2",
+     "datavalue": {
+      "value": {
+       "time": "+1980-09-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q2446$B7E5FE63-4ECB-4C2E-B6FC-69396BF30503",
+    "rank": "normal"
+   }
+  ],
+  "P2002": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2002",
+     "hash": "52be51b407437280a6a55f2892880305de3f7c6c",
+     "datavalue": {
+      "value": "252helicopter35",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$3CADF0DE-691B-430E-AB6B-C6AC61C5F1EF",
+    "rank": "normal"
+   }
+  ],
+  "P2003": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2003",
+     "hash": "a2220f296f4e429deecf3d3845da15b6ad9157e1",
+     "datavalue": {
+      "value": "helicopter35",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$1A2944ED-F738-46F6-BFCE-20E233BF2BC4",
+    "rank": "normal"
+   }
+  ],
+  "P2013": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2013",
+     "hash": "621af6590b0f03a3e8ce648a93782128ec9e2dee",
+     "datavalue": {
+      "value": "noblejohnhelicopter.humphrey",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$058AD481-277B-49AA-B521-AD587E4E570E",
+    "rank": "normal"
+   }
+  ],
+  "P2671": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2671",
+     "hash": "6722037565119e2e392228e57c84f999d4c121e8",
+     "datavalue": {
+      "value": "/g/120wx6w5",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$31AADE91-3F10-41A0-B5CE-C96A81919D4C",
+    "rank": "normal"
+   }
+  ],
+  "P8548": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P8548",
+     "hash": "39422701334424ff1887a3343afe4c4ce77723fa",
+     "datavalue": {
+      "value": "12805",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$AC5EC30A-A71A-4A6E-B850-35D47DDCA452",
+    "rank": "normal"
+   }
+  ],
+  "P3696": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3696",
+     "hash": "2860ef65148c578c8953f72e355ca55da9fe3c58",
+     "datavalue": {
+      "value": "john-humphrey-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$4D40D23C-2F8D-42CF-B089-CE5ED6F548F9",
+    "rank": "normal"
+   }
+  ],
+  "P12338": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P12338",
+     "hash": "d76e491f6254c1db8f5f3fb74be19281dd9e9cc4",
+     "datavalue": {
+      "value": "194327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$4E0B343C-8382-4F49-894D-F608514AC8EF",
+    "rank": "normal"
+   }
+  ],
+  "P3957": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3957",
+     "hash": "ee6972661aa5c5cc5dbdca01409136cb3dbd7aa6",
+     "datavalue": {
+      "value": "20156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$C7CDFF29-1EB4-430F-B01F-FF53227219D1",
+    "rank": "normal"
+   }
+  ],
+  "P3527": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3527",
+     "hash": "3bbe7df87393c3bbffab2aed40b911f30cfcad73",
+     "datavalue": {
+      "value": "46594",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$1A2CA4F2-B54D-44B3-A212-1BCD1F9D0585",
+    "rank": "normal"
+   }
+  ],
+  "P11892": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P11892",
+     "hash": "28a73a23d6a7548ead00e3e7e5abec87faa91518",
+     "datavalue": {
+      "value": "helicopter35",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2446$6BBE8ECB-7E2F-4347-A98C-7A21D918F79B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "John Humphrey",
+   "badges": []
+  }
+ }
+}

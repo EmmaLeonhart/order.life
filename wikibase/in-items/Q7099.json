@@ -1,0 +1,138 @@
+{
+ "pageid": 38961,
+ "ns": 860,
+ "title": "Item:Q7099",
+ "lastrevid": 292777,
+ "modified": "2026-12-22T15:48:56Z",
+ "type": "item",
+ "id": "Q7099",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pyrena"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7099$8903D711-E2CE-4EFF-99B5-E80372F48D87",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2786fd74dfa372bed376c3e044d68296ca9b7d02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 974,
+       "id": "Q974"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7099$050B83C3-4A5D-4E42-B97E-FD19DDA87A3E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "48f0e6f382aa661064af353b9ef7356b4396e39e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 974,
+       "id": "Q974"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7099$F300CC73-1315-457B-8AD6-B2B161A59752",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f03ef8173e5f082db9096c28e4deca68f8f3eb1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 973,
+       "id": "Q973"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7099$471B60E7-3F36-49AD-9739-56FC2D7E19D4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9924f3048e0591f6c776aabf3dbf710ed3679c04",
+     "datavalue": {
+      "value": "Q133607",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a7dd5d12e647f95f3c0e5f7e053c130bd0c72e19",
+       "datavalue": {
+        "value": "Sordariomycetes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7099$F59733BA-B3D9-48FE-A343-9889AA7FE32A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

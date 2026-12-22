@@ -1,0 +1,117 @@
+{
+ "pageid": 39071,
+ "ns": 860,
+ "title": "Item:Q7209",
+ "lastrevid": 292887,
+ "modified": "2026-12-22T16:00:03Z",
+ "type": "item",
+ "id": "Q7209",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gastorna"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7209$BBABA531-6794-4D83-9703-A3ACAF220E69",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1f70b383cf81b8da89417eed754b21929718ba25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1152,
+       "id": "Q1152"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7209$06A28BF7-DC91-4259-AB1B-74F1486A0F55",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "eb6fceb3a457bc4b46e6e0264163c422e05df524",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1152,
+       "id": "Q1152"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7209$828CCA64-9D9A-4D62-93C9-2030876FF4C7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c161694f7bf610136d806e22347fb4c3bdcf5cfa",
+     "datavalue": {
+      "value": "Q131477",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "967ea90b307602f3fe82636c820154a58a417e4a",
+       "datavalue": {
+        "value": "Gastornis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7209$C9115295-9209-4B58-89FA-339E6AB0DF5B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

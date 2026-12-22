@@ -1,0 +1,117 @@
+{
+ "pageid": 39029,
+ "ns": 860,
+ "title": "Item:Q7167",
+ "lastrevid": 292845,
+ "modified": "2026-12-22T15:55:50Z",
+ "type": "item",
+ "id": "Q7167",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lystra"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7167$4A73D7FE-210A-414A-9F70-9B88027D594F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "793c78f49dfde2079f9d32365bae5c5b06f6b923",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1109,
+       "id": "Q1109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7167$B7C09C99-4ABC-4580-B672-254514A39CE9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4f64702094514e1c8f46d4fa188c82a40e8cd702",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1109,
+       "id": "Q1109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7167$E5BD67E4-5AE1-4E77-BB90-CC9BE0A7F224",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5d04c6d0a89240982954b460b82b57110fe0cfcd",
+     "datavalue": {
+      "value": "Q131680",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cf02d7df28c20e4e7a70f3f1f8c036a8047ed42c",
+       "datavalue": {
+        "value": "Lystrosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7167$FFE89550-1E73-4DFA-96E1-8A734D785A8E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

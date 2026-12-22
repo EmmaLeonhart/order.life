@@ -1,0 +1,539 @@
+{
+ "pageid": 29463,
+ "ns": 860,
+ "title": "Item:Q732",
+ "lastrevid": 293512,
+ "modified": "2026-12-22T17:02:38Z",
+ "type": "item",
+ "id": "Q732",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amphinos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Gaiad (chapter 37)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "97dd16b07bd89b8ccc5bf25b160e88dd922cfdfd",
+     "datavalue": {
+      "value": "314a40ec-048e-4c42-add2-df64dffc9e54",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q732$C0F902CA-8598-4F66-B290-B3CAE7EDE037",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d1a2814ec4cbfbac03b6b07bc848a3836654eb9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 733,
+       "id": "Q733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q732$69898C34-6431-4E16-A0A5-CB3D9FD6EAE9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q732$17E2400A-D151-4A2C-965C-279A1C0F8DB1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4368f9883e099d1e5d332b551fbac17a4f9675db",
+     "datavalue": {
+      "value": "Q696598",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8e8b01f12477f8f0c3a4efc24ff843a1b41c7571",
+       "datavalue": {
+        "value": "Amphinomidae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b632f9dc3ef1211666f3dece25c1b8949d7537d7",
+       "datavalue": {
+        "value": "89",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "000e391e6dc2e6ba3e1ad351de8fcab9b073622d",
+       "datavalue": {
+        "value": "104701",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "452e0743a46cbf6818839db133886a16cc0dae8e",
+       "datavalue": {
+        "value": "65164",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "20c099fb22a3928e5ccd4ab574b155b1836abd47",
+       "datavalue": {
+        "value": "/m/0k95__b",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "232b945343aedad79257835382d9aea47e93b427",
+       "datavalue": {
+        "value": "960",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "67c9aecd6d8803d760602dff4cc000e7c8b6accf",
+       "datavalue": {
+        "value": "2000503",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "4a72d37ad339b29fe4b2d917c2031a4773d0ca29",
+       "datavalue": {
+        "value": "5771",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "fab10d60920f1ea8b46e2e5195044af3183c9783",
+       "datavalue": {
+        "value": "8af71964-6cc7-4676-b40d-9fece1e336ed",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "e3a8131c939f5254dbefe91a2a3584d064a90de8",
+       "datavalue": {
+        "value": "175769",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "fe553575ebeb4c4996ac56376278d3f9aca2a2f3",
+       "datavalue": {
+        "value": "NHMSYS0021048497",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "d6a2893c0a9ab4fe47ba160821a9d7174e9adc22",
+       "datavalue": {
+        "value": "Amphinomidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1549322119ff4df078ace832ee0b5d3e5768c569",
+       "datavalue": {
+        "value": "354955",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "2e42ba1bb9293b819ca398b87a75dedcb021dca5",
+       "datavalue": {
+        "value": "108202",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "b069b8c1d8f5dedfe8974590c87c4bf54faf6b2e",
+       "datavalue": {
+        "value": "49522",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "51eb93b22dd3463d9728611e28545f797292921d",
+       "datavalue": {
+        "value": "animal/fireworm",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "a547025b1cc0c1d34c3334b8a57c21e31bf2899d",
+       "datavalue": {
+        "value": "2779634108",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "d97ba4747cfd80a0822738332b7606cf24936239",
+       "datavalue": {
+        "value": "81501",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "2d29dce4d187da2f5d254ce0aee985bf745b87df",
+       "datavalue": {
+        "value": "135948",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "5c6ee651180914f36a90b2152cf65cbcc701b957",
+       "datavalue": {
+        "value": "Amphinomidae",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10585": [
+      {
+       "snaktype": "value",
+       "property": "P10585",
+       "hash": "d21c68a21491bf9a5c192d81499da7a162433a73",
+       "datavalue": {
+        "value": "84JVK",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "02a8af12322a17e64ee51fed677aaacc02bedbb5",
+       "datavalue": {
+        "value": "987007294060805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "f8e4e11144c461acf4e62907c8a666f97be2b92e",
+       "datavalue": {
+        "value": "C1048478",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "f6da388b7fc11baaf77698640788f2d8038a8476",
+       "datavalue": {
+        "value": "884677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "9dc39d6c0019e8ca2ed106374ccf5cf1a51d216b",
+       "datavalue": {
+        "value": "concept/f527c3c7-b855-4697-abbf-781844fb2b50",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P4024",
+     "P842",
+     "P5055",
+     "P3151",
+     "P1417",
+     "P6366",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P10585",
+     "P8189",
+     "P2892",
+     "P9157",
+     "P13591"
+    ],
+    "id": "Q732$CA8D84CD-D5A2-4DA6-8CFF-46AD9FC5E8F1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7a38f33e39e56d4ee11af346c34af84d53c9f896",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6970,
+       "id": "Q6970"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q732$F3D451BA-1598-49E7-BB91-55F89033121D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b72daf86de37915d2f641091d33ee46538a11f34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6970,
+       "id": "Q6970"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q732$87EDEAA7-ED4F-466E-ABFD-FDEED1701638",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Amphinos",
+   "badges": []
+  }
+ }
+}

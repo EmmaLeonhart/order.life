@@ -1,0 +1,209 @@
+{
+ "pageid": 30908,
+ "ns": 860,
+ "title": "Item:Q2177",
+ "lastrevid": 282114,
+ "modified": "2026-12-15T13:55:56Z",
+ "type": "item",
+ "id": "Q2177",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Morozova"
+  },
+  "ast": {
+   "language": "ast",
+   "value": "A.A. Morozova"
+  },
+  "de": {
+   "language": "de",
+   "value": "A.A. Morozova"
+  },
+  "es": {
+   "language": "es",
+   "value": "A.A. Morozova"
+  },
+  "nl": {
+   "language": "nl",
+   "value": "Alla Anatolievna Morozova"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "A.A. Morozova"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the noblewoman starved, in the Gaiad (chapter 271)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "02f7ea4cfc3d1bfe3149388bc70aa8e2dd0f5cda",
+     "datavalue": {
+      "value": "dc9cc115-fb9e-4cec-8e54-29605e43af86",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2177$C6603E6B-6997-425F-9400-6CCDD7D92418",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2177$7F62F403-DFA5-4C49-AF28-B9D9BEC3AD9F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8a6cbacdce65b06ff17425c62cbc1bce0877ebf6",
+     "datavalue": {
+      "value": "Q33685574",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cf220bebd0d069e2a68fe559ce0ed2ef66e5adba",
+       "datavalue": {
+        "value": "Morozova",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q2177$7DF22934-461B-4881-865A-C0C3D3E1AB98",
+    "rank": "normal"
+   }
+  ],
+  "P428": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P428",
+     "hash": "8fe05f449dec8a296c906153fe9548eee59c9763",
+     "datavalue": {
+      "value": "Morozova",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2177$66004587-40B7-429C-BF5F-670591FFCD8F",
+    "rank": "normal"
+   }
+  ],
+  "P586": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P586",
+     "hash": "9816701c819d6ca70f446ef26ff79c5272ebf0b8",
+     "datavalue": {
+      "value": "32181-1",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2177$B51330CE-57E0-463B-B68B-35EA53E423B6",
+    "rank": "normal"
+   }
+  ],
+  "P6264": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P6264",
+     "hash": "6f9030bb7c63f894e51be64c220fb7cc3f27f41a",
+     "datavalue": {
+      "value": "66898",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2177$5778ABCE-EA85-4ED5-8EBD-73BB1E9F6553",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Morozova",
+   "badges": []
+  }
+ }
+}

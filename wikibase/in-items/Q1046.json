@@ -1,0 +1,479 @@
+{
+ "pageid": 29777,
+ "ns": 860,
+ "title": "Item:Q1046",
+ "lastrevid": 294125,
+ "modified": "2026-12-22T18:04:20Z",
+ "type": "item",
+ "id": "Q1046",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sacos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Siphon Oceanus, the solar-powered slug (parent link to Oceanus to add), in the Gaiad (chapter 62)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "df5df04f10b81597b8486576cf11eb3a7380f9dc",
+     "datavalue": {
+      "value": "f24d1096-1685-4513-a6ab-2ffbe40b405c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1046$B25C0DC0-ADC8-4800-BFFF-1E5515281AE9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1046$1EEC4C52-4301-4932-807F-EC7F8FCB5293",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "71dc9cbd7ee892110ff66d26930ce83fe203a166",
+     "datavalue": {
+      "value": "Q1339464",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "aaa63c32dca40846be36668f4269321377735d8a",
+       "datavalue": {
+        "value": "Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P685": [
+      {
+       "snaktype": "value",
+       "property": "P685",
+       "hash": "af5f19cb962af9f406bd8bc46b2fcb29fcd53283",
+       "datavalue": {
+        "value": "71490",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P815": [
+      {
+       "snaktype": "value",
+       "property": "P815",
+       "hash": "bf40c897057658c07058334d0ea8788f8e0ea51f",
+       "datavalue": {
+        "value": "77931",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "4531c711a63a1ba361f7ae68d8be65f902f3ab9c",
+       "datavalue": {
+        "value": "/m/039hxh",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P850": [
+      {
+       "snaktype": "value",
+       "property": "P850",
+       "hash": "bbb041e6122451076ea20ac53828dcefec495929",
+       "datavalue": {
+        "value": "167",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1939": [
+      {
+       "snaktype": "value",
+       "property": "P1939",
+       "hash": "09f5097d739d64216ecf155acc95f523f622ecb9",
+       "datavalue": {
+        "value": "3000123",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "87512c4acae705bc8b327fbcba0f9c2efa5aa5c0",
+       "datavalue": {
+        "value": "449",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2752": [
+      {
+       "snaktype": "value",
+       "property": "P2752",
+       "hash": "11d37553b8dc2a1d47fa6253c51f76aa54cf701c",
+       "datavalue": {
+        "value": "034cc137-8770-4aed-a116-b5ad44060493",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3405": [
+      {
+       "snaktype": "value",
+       "property": "P3405",
+       "hash": "fdb8972f5a07c739852f381bbe321908982a99c5",
+       "datavalue": {
+        "value": "177497",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3240": [
+      {
+       "snaktype": "value",
+       "property": "P3240",
+       "hash": "8d22cd1334cdec025798b0711779f3e574cb44f0",
+       "datavalue": {
+        "value": "NHMSYS0021056278",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "70b07b1c0362d3259bbeb12c05e6ab53ecb76e12",
+       "datavalue": {
+        "value": "12259",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4024": [
+      {
+       "snaktype": "value",
+       "property": "P4024",
+       "hash": "101c92383eccdc7737112566bfcc59d3972a2d3d",
+       "datavalue": {
+        "value": "Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "ea7c1e141997c93fdf616785410cfcb3f6c27f66",
+       "datavalue": {
+        "value": "animal/Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "82143dde3650fac7c3c98f87028d46be6cbfc02c",
+       "datavalue": {
+        "value": "12259",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "94199d3ec1a82ed19a92c8a342e4881e6e41ef65",
+       "datavalue": {
+        "value": "47801",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "9a39bcb7b250bfd82a8bc1b4d755f60eaa916e67",
+       "datavalue": {
+        "value": "2776929368",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8408": [
+      {
+       "snaktype": "value",
+       "property": "P8408",
+       "hash": "324b9bcc17eba816862a22020daf0398dc309644",
+       "datavalue": {
+        "value": "Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3606": [
+      {
+       "snaktype": "value",
+       "property": "P3606",
+       "hash": "8aa0bb4a5740c25feebe33bebb653fa14586ca69",
+       "datavalue": {
+        "value": "84913",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8707": [
+      {
+       "snaktype": "value",
+       "property": "P8707",
+       "hash": "c5b9357aad1b0d508b5b11fe9105e335b47583ff",
+       "datavalue": {
+        "value": "499",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6039": [
+      {
+       "snaktype": "value",
+       "property": "P6039",
+       "hash": "f9da7dc5ab54b54ed765a8da96fd8c1705c37942",
+       "datavalue": {
+        "value": "Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "29a811b756af32d979d8ec2f1779b0777b29b5b4",
+       "datavalue": {
+        "value": "Sacoglossa",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "2e91944eb3b765e1c6fe5d59d06ee0d5bf767dc2",
+       "datavalue": {
+        "value": "46448596",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P8189": [
+      {
+       "snaktype": "value",
+       "property": "P8189",
+       "hash": "b58848280c10d233473e243776164b8afc68063b",
+       "datavalue": {
+        "value": "987007544178805171",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2892": [
+      {
+       "snaktype": "value",
+       "property": "P2892",
+       "hash": "d7b08bbd468c9693971badf5db0f0b45654e376c",
+       "datavalue": {
+        "value": "C1093960",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P685",
+     "P815",
+     "P646",
+     "P850",
+     "P1939",
+     "P846",
+     "P2752",
+     "P3405",
+     "P3240",
+     "P842",
+     "P4024",
+     "P1417",
+     "P5055",
+     "P3151",
+     "P6366",
+     "P8408",
+     "P3606",
+     "P8707",
+     "P6039",
+     "P4342",
+     "P830",
+     "P8189",
+     "P2892"
+    ],
+    "id": "Q1046$8A7B45A8-2B68-426F-87D3-04B3BECEA2A1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9fb7b0397ba2a498584d7ec447a90ef139cd80cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7118,
+       "id": "Q7118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1046$3256E97A-D374-4FF7-81A3-FD9BEAC2D276",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ec854910252c54cd0db6fee76fa79625b3691945",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7118,
+       "id": "Q7118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1046$4F2CEE7A-CCD3-43CF-A7F7-102D0623CE22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Sacos",
+   "badges": []
+  }
+ }
+}

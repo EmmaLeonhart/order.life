@@ -1,0 +1,100 @@
+{
+ "pageid": 36605,
+ "ns": 860,
+ "title": "Item:Q4816",
+ "lastrevid": 288732,
+ "modified": "2026-12-15T19:27:53Z",
+ "type": "item",
+ "id": "Q4816",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 316: The Covenant of Peace"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4816$579018A1-5AA0-4AE8-ABD4-C9A0651B6331",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "14030b568f9a817c36aa69402bef257e7536743d",
+     "datavalue": {
+      "value": "316",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4816$2DD09DCF-5975-4DB2-A62A-DCDE21880765",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "4ed82a6485e106497923ff7bc5f6fd2da3c6f589",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4815,
+       "id": "Q4815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4816$2726EA9A-C431-409A-AB4B-3C7ED7827D0F",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "592091ba54057942c12a5cc3acd8f3df6fed6902",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4817,
+       "id": "Q4817"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4816$EFEDC187-62B5-4EF8-B3C2-6A25A7A44683",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

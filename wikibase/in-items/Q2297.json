@@ -1,0 +1,104 @@
+{
+ "pageid": 31028,
+ "ns": 860,
+ "title": "Item:Q2297",
+ "lastrevid": 272782,
+ "modified": "2026-12-14T07:49:15Z",
+ "type": "item",
+ "id": "Q2297",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Esmet-Akhom"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the last carver of hieroglyphs, in the Gaiad (chapter 297)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "8bd3ad9aee2af8c0ff18f8754c7b63ba586a8094",
+     "datavalue": {
+      "value": "4cf5bb9a-8cb5-4b58-a1b8-55d23fc69321",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q2297$AF070AF0-5B04-4EC1-8526-8F73EB471CC6",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "2d63078396d0800ca8676760713e36d7b65cef43",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3546,
+         "id": "Q3546"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q2297$92629A99-71B5-4FB3-83F7-C52BF11D53D6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Esmet-Akhom",
+   "badges": []
+  }
+ }
+}

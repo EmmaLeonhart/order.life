@@ -1,0 +1,117 @@
+{
+ "pageid": 39040,
+ "ns": 860,
+ "title": "Item:Q7178",
+ "lastrevid": 292856,
+ "modified": "2026-12-22T15:56:55Z",
+ "type": "item",
+ "id": "Q7178",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eoraptora"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7178$2A6A3F1E-501A-49D2-9EB6-8220ED7B10D9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5f9b595c409d275a3ffd26c302ee51c0620d131b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1120,
+       "id": "Q1120"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7178$9898797F-B3C6-408A-9BEF-67160003C1B3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0aad6dd3108c478b48c94d7519414193497d6e10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1120,
+       "id": "Q1120"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7178$87F851B1-6980-4427-8478-CADD3FC35B0D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ac139346bd6b2a96818b39d682bf90766192c96a",
+     "datavalue": {
+      "value": "Q130988",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1d39021a8482b17a1b6535cd90378a0544b598c1",
+       "datavalue": {
+        "value": "Eoraptor",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7178$AD741434-DCB1-40CF-80B4-642FC4B526FE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

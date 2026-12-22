@@ -1,0 +1,100 @@
+{
+ "pageid": 36311,
+ "ns": 860,
+ "title": "Item:Q4522",
+ "lastrevid": 288438,
+ "modified": "2026-12-15T19:06:07Z",
+ "type": "item",
+ "id": "Q4522",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 22: Kingdom Diversification"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4522$139B2821-6357-4762-B351-B8B9213D4616",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "f5a226ebb11ff3cb8c41370357acdc8ede4a3224",
+     "datavalue": {
+      "value": "22",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4522$FCE850C5-00F8-4420-B11E-F75862E28152",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "1360232533acd9e8a33fd55686173d3aa3a1b743",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4521,
+       "id": "Q4521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4522$03209E37-6E96-4892-8649-5C5C1B044E38",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "a162361d4f7ac440b7c016514ee92f284af5cf06",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4523,
+       "id": "Q4523"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4522$70022177-F1F6-43A7-9842-12F149B1FA21",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

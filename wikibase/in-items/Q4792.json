@@ -1,0 +1,100 @@
+{
+ "pageid": 36581,
+ "ns": 860,
+ "title": "Item:Q4792",
+ "lastrevid": 288708,
+ "modified": "2026-12-15T19:26:08Z",
+ "type": "item",
+ "id": "Q4792",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 292: The Year One"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4792$56CD3FD6-C3DD-4FE6-A108-2E5DD75951A2",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "ee2b520bb17a3d878462faba52333a43034d3830",
+     "datavalue": {
+      "value": "292",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4792$AF859A65-197D-4F4E-9A15-F69F45DAD4D8",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "902b513d4ba936cfdd76cd265ce1bd5ed7325d7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4791,
+       "id": "Q4791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4792$58082DC0-4244-4E5F-A46F-17A760C9DDBD",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "aaedc0ce8aa526b401b2c1e8d7fcb0802509b99c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4793,
+       "id": "Q4793"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4792$5D07578D-80E6-4A38-AA35-7094CA70AAB8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

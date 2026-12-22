@@ -1,0 +1,100 @@
+{
+ "pageid": 36614,
+ "ns": 860,
+ "title": "Item:Q4825",
+ "lastrevid": 288741,
+ "modified": "2026-12-15T19:28:34Z",
+ "type": "item",
+ "id": "Q4825",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chapter 325: Left as a Museum"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "4c47e3f59b3f3fd7a1db73f749626146f8e9bcaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6702,
+       "id": "Q6702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4825$369A054A-CE18-4C18-B1E2-BD1232623867",
+    "rank": "normal"
+   }
+  ],
+  "P1545": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1545",
+     "hash": "785b44318fce5d1a5534a9b85a633d0f9d78a951",
+     "datavalue": {
+      "value": "325",
+      "type": "string"
+     },
+     "datatype": "string"
+    },
+    "type": "statement",
+    "id": "Q4825$DF888995-F76C-45D1-8A95-95006CD8E488",
+    "rank": "normal"
+   }
+  ],
+  "P155": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P155",
+     "hash": "e4223959f9767b5f702f6b9a3be5d9eb0b31b10a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4824,
+       "id": "Q4824"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4825$062BB7FB-CB37-451D-BA23-95B44A6D5660",
+    "rank": "normal"
+   }
+  ],
+  "P156": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P156",
+     "hash": "0d8e69e6835c8177338ca4c8c42c3fdbedd1ed7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 4826,
+       "id": "Q4826"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q4825$3A8641BB-29EB-4FE1-9CBA-D63F42BDB319",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

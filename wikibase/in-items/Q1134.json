@@ -1,0 +1,528 @@
+{
+ "pageid": 29865,
+ "ns": 860,
+ "title": "Item:Q1134",
+ "lastrevid": 294411,
+ "modified": "2026-12-22T18:33:03Z",
+ "type": "item",
+ "id": "Q1134",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Brachio"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the tallest sauropod, in the Gaiad (chapter 100)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "9152599ae76d4d1f2319b276167a4a07d25ea821",
+     "datavalue": {
+      "value": "92693840-b525-4b03-98ab-7722431c4102",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1134$B469978C-A966-44E6-8913-8C7D231D3FFF",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1134$205DAD66-6150-4614-B905-CB213F78F68F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1f46f8d7211c7b7db75a61f670203e8cfc5ec0f9",
+     "datavalue": {
+      "value": "Q14397",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd404c655d4202e3f0d03ce6d963ac79aa8ff5ff",
+       "datavalue": {
+        "value": "Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "f03551d7b9c7470907234de2e16f8904b7b5e200",
+       "datavalue": {
+        "value": "/m/02_kq3",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "1665910bd20da418391cb6a7fb4aafa91950e36a",
+       "datavalue": {
+        "value": "38677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "4fb209ee7d1497d20725ce2391fe8002c9e1198f",
+       "datavalue": {
+        "value": "4822846",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3417": [
+      {
+       "snaktype": "value",
+       "property": "P3417",
+       "hash": "bb8ee93baaa258cc653a06eb852982c11d6a318e",
+       "datavalue": {
+        "value": "Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "1959bd381d6e613d6e2433a9fa217b03e3a05979",
+       "datavalue": {
+        "value": "4531362",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "d0aa583d685002b51fc885d4d2e314193ab11238",
+       "datavalue": {
+        "value": "animal/brachiosaur",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3219": [
+      {
+       "snaktype": "value",
+       "property": "P3219",
+       "hash": "5a80fef3c64d58a8e7f95dc1437660bb82c0fb09",
+       "datavalue": {
+        "value": "brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4746": [
+      {
+       "snaktype": "value",
+       "property": "P4746",
+       "hash": "8de7852a8a39d7b7672500956ecde78fff385de2",
+       "datavalue": {
+        "value": "132553",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P2924": [
+      {
+       "snaktype": "value",
+       "property": "P2924",
+       "hash": "a912147d1fc466075177e7886a034dd8d98d0896",
+       "datavalue": {
+        "value": "1882675",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P5055": [
+      {
+       "snaktype": "value",
+       "property": "P5055",
+       "hash": "9eceb42a4b4b82d6f4acb4ec41bb888d5e80f340",
+       "datavalue": {
+        "value": "1202244",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "83ee0da5241401ea659562ff33072ff48cece551",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Brachiosaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "f923d1a1b76bb3e094e2bb6393d7b548a9b77b7e",
+       "datavalue": {
+        "value": "542623",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6573": [
+      {
+       "snaktype": "value",
+       "property": "P6573",
+       "hash": "f993d99a10df2b0301d0048ff1163cb165833e06",
+       "datavalue": {
+        "value": "Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1296": [
+      {
+       "snaktype": "value",
+       "property": "P1296",
+       "hash": "d1373d66a2cb3fff9b4cb78f683465b7b5edb73d",
+       "datavalue": {
+        "value": "0250687",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "73655fa63ee112a20131e519a6b218019d15ded2",
+       "datavalue": {
+        "value": "2776596720",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "f0c17c8d23383e299dd94fa2537e7b79d7d54595",
+       "datavalue": {
+        "value": "Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "8248650165210e619340ec22291aa688b23aecf8",
+       "datavalue": {
+        "value": "Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12385": [
+      {
+       "snaktype": "value",
+       "property": "P12385",
+       "hash": "ca61265478e8ed26c1c6a0100b648bbef2ac538c",
+       "datavalue": {
+        "value": "braquiosaure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "a74b8be7021fb99397ec00c86548f8bfe18be89a",
+       "datavalue": {
+        "value": "prehistoric-wiki:Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "2640f5a4094744d84575119324a5c3853947fafb",
+       "datavalue": {
+        "value": "4946680",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "cc707e4391816a09618ace6c8ca54b9e2ab16ea7",
+       "datavalue": {
+        "value": "es:Brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "296f2ced52be5199e4928d819f35574e4cdf9f8f",
+       "datavalue": {
+        "value": "fr:Brachiosaure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "6a116fcc58f78e159d4d26ba25d548620849bba3",
+       "datavalue": {
+        "value": "concept/a9c97d0c-bcc9-450a-9c8f-6e51925bd35e",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "ad35d2691ff6a62a0cc6b0bcc79a9730835ef601",
+       "datavalue": {
+        "value": "50880",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "865c0560f9d4af6a32f259d4b91b6459e99a09a0",
+       "datavalue": {
+        "value": "38677",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13797": [
+      {
+       "snaktype": "value",
+       "property": "P13797",
+       "hash": "39f23507e4d053008c9eafc3be91218929345c59",
+       "datavalue": {
+        "value": "brachiosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "2bb72b3b04b97c68530c2f05d392bdccea14b654",
+       "datavalue": {
+        "value": "89356",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P646",
+     "P842",
+     "P846",
+     "P3417",
+     "P830",
+     "P1417",
+     "P3219",
+     "P4746",
+     "P2924",
+     "P5055",
+     "P4839",
+     "P3151",
+     "P6573",
+     "P1296",
+     "P6366",
+     "P4342",
+     "P12086",
+     "P12385",
+     "P6262",
+     "P9157",
+     "P12800",
+     "P13591",
+     "P7066",
+     "P10907",
+     "P13797",
+     "P13613"
+    ],
+    "id": "Q1134$FEC15A11-E6B9-4222-9446-19DBE854DC5C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "18a8c57457536221936667201bf1ac2138579171",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7191,
+       "id": "Q7191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1134$B292B4C5-EFB3-4E81-8A01-3872AD4B37C4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "73a5f78ae2edbc75777021b4614678d58bc91be3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7191,
+       "id": "Q7191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1134$39A4036D-A573-4078-965F-318F2A8433B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Brachio",
+   "badges": []
+  }
+ }
+}

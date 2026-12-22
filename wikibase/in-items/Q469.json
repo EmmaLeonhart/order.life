@@ -1,0 +1,174 @@
+{
+ "pageid": 14570,
+ "ns": 860,
+ "title": "Item:Q469",
+ "lastrevid": 272215,
+ "modified": "2026-12-14T07:16:51Z",
+ "type": "item",
+ "id": "Q469",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charina-Planta's 3rd great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Charina-Planta's 4th great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1167703b928d722a74b325b5cea19aa175f17f67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 477,
+       "id": "Q477"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q469$42318967-4D40-44F9-B4B2-515909B7FD9F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "15d020671728b34f34b6476b8bef2385aaa94eed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 462,
+       "id": "Q462"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q469$F114B844-FAA5-4CB7-82DE-E9E12FF09E25",
+    "rank": "normal"
+   }
+  ],
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "3fe41447892826415fcf09a0259012768a07c039",
+     "datavalue": {
+      "value": "4f432321-857b-45cb-8049-b029f0f5449b",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q469$52319BA4-F490-445E-99E4-1D47ACBF53C3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "0ecce96d2928477a50ba732e5a0b0160fa271582",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2953,
+       "id": "Q2953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q469$0876734C-A42B-4478-B30B-21A621845829",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "ffd9821ffda05e022585492c73ab6984f233097d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 462,
+       "id": "Q462"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q469$426A100B-EACC-4F12-9C27-AA3004382BF9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "8be551fb9475c779a2a01bfb0a6bae2088dd3600",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3548,
+         "id": "Q3548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q469$B9FF5EA5-291F-49A0-81DE-54996D5CF08F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Charina-Planta's 3rd great-grandparent",
+   "badges": []
+  }
+ }
+}

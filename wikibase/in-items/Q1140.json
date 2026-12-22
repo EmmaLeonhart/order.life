@@ -1,0 +1,463 @@
+{
+ "pageid": 29871,
+ "ns": 860,
+ "title": "Item:Q1140",
+ "lastrevid": 294423,
+ "modified": "2026-12-22T18:34:17Z",
+ "type": "item",
+ "id": "Q1140",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Spinosauros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the sail-backed fish-eater, in the Gaiad (chapter 102)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "096cd58a2b789ddd2b892234895596f97049aea0",
+     "datavalue": {
+      "value": "bc63c4f4-af83-49e8-b547-7bcc86da69f0",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1140$3A3C5194-C771-4067-A819-66746A9CF0A9",
+    "rank": "normal"
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "1686b9dcd71e187af75398b7e6290ebad5c476eb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3549,
+         "id": "Q3549"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1140$7391E606-07C1-4E64-9338-67357E21AB57",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9482e86b14595ee63d52a476258661e0227375f7",
+     "datavalue": {
+      "value": "Q130966",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ea172da4025807d51c0ee97127971ef290fd938f",
+       "datavalue": {
+        "value": "Spinosaurus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ],
+     "P830": [
+      {
+       "snaktype": "value",
+       "property": "P830",
+       "hash": "b008f44a53e884c30eaece2846bd5a1160b101a6",
+       "datavalue": {
+        "value": "4531253",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P646": [
+      {
+       "snaktype": "value",
+       "property": "P646",
+       "hash": "45788bc7af7cbdf5440644563d31ea15647d5304",
+       "datavalue": {
+        "value": "/m/037yqr",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P842": [
+      {
+       "snaktype": "value",
+       "property": "P842",
+       "hash": "798e08f22b9f46329cfa8610177affe11df52cc0",
+       "datavalue": {
+        "value": "38598",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P846": [
+      {
+       "snaktype": "value",
+       "property": "P846",
+       "hash": "521e8d6ccb6ca2ab6d062706deb33a71281077cd",
+       "datavalue": {
+        "value": "4822933",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1417": [
+      {
+       "snaktype": "value",
+       "property": "P1417",
+       "hash": "9f820f4e359dfbf4e449d5c1878d803e10290e9e",
+       "datavalue": {
+        "value": "animal/Spinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4839": [
+      {
+       "snaktype": "value",
+       "property": "P4839",
+       "hash": "c2cbfa817bb2e6ab476c0c78586409bab2360b64",
+       "datavalue": {
+        "value": "Entity[\"Dinosaur\", \"Genus:Spinosaurus\"]",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P3151": [
+      {
+       "snaktype": "value",
+       "property": "P3151",
+       "hash": "e930032840f4888aef5f1c21a3c3d9f5ec830588",
+       "datavalue": {
+        "value": "558832",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P4342": [
+      {
+       "snaktype": "value",
+       "property": "P4342",
+       "hash": "f08b5731492aa282f598091f4081295c986bc8af",
+       "datavalue": {
+        "value": "spinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6366": [
+      {
+       "snaktype": "value",
+       "property": "P6366",
+       "hash": "3b7074952b61c49841e04c6273bed7ce461feb84",
+       "datavalue": {
+        "value": "2777596284",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P6262": [
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "60fb89cc75a8d5795a19ca1d733d1609470ff44b",
+       "datavalue": {
+        "value": "dinopedia:Spinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      },
+      {
+       "snaktype": "value",
+       "property": "P6262",
+       "hash": "e0a1c82598f00072c5f8525b7fca6e9f27ae475b",
+       "datavalue": {
+        "value": "prehistoric-wiki:Spinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7502": [
+      {
+       "snaktype": "value",
+       "property": "P7502",
+       "hash": "b90cefa5cd5029df8248bd331fba9dcaafebbb85",
+       "datavalue": {
+        "value": "Spinosaurus-4NAXE8",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P838": [
+      {
+       "snaktype": "value",
+       "property": "P838",
+       "hash": "89cd0ad88bb2f9fa48c358df491fecc0e3edb702",
+       "datavalue": {
+        "value": "125803",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12086": [
+      {
+       "snaktype": "value",
+       "property": "P12086",
+       "hash": "1870a60c408f88b6a1f6e8fd8f11c54cf390a3d2",
+       "datavalue": {
+        "value": "Spinosaurus",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12444": [
+      {
+       "snaktype": "value",
+       "property": "P12444",
+       "hash": "ef9fa1a740f163edb797342a2f8a0b937d61c9b0",
+       "datavalue": {
+        "value": "4822933",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P9157": [
+      {
+       "snaktype": "value",
+       "property": "P9157",
+       "hash": "53f65f5cdbd060940d98607c5d01e91b2ca85a3b",
+       "datavalue": {
+        "value": "4130097",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P12800": [
+      {
+       "snaktype": "value",
+       "property": "P12800",
+       "hash": "95d011d951fc0e1ceb51d721c97cd9def96df41c",
+       "datavalue": {
+        "value": "fr:Spinosaure",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P10907": [
+      {
+       "snaktype": "value",
+       "property": "P10907",
+       "hash": "80c53934a5f8a3dd2a60022de7869b4ebb2d6228",
+       "datavalue": {
+        "value": "38598",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P7066": [
+      {
+       "snaktype": "value",
+       "property": "P7066",
+       "hash": "7e4337b9f1fa848e6d2009593c3580cb48bf74b1",
+       "datavalue": {
+        "value": "50828",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P1746": [
+      {
+       "snaktype": "value",
+       "property": "P1746",
+       "hash": "5bd3e2ecd2420499160ff5a204a571f6ef0e1a3c",
+       "datavalue": {
+        "value": "D702D3E3-8A17-450A-AE2A-998C53C58E48",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13591": [
+      {
+       "snaktype": "value",
+       "property": "P13591",
+       "hash": "0dd76505f9d1a8caf02e7dcbcac787257327f36b",
+       "datavalue": {
+        "value": "concept/f9fa6195-63b6-490e-806c-e07e674205a0",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ],
+     "P13613": [
+      {
+       "snaktype": "value",
+       "property": "P13613",
+       "hash": "78e2c5bbd9d673b69ef330441cc7f9af452919ab",
+       "datavalue": {
+        "value": "122413",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810",
+     "P830",
+     "P646",
+     "P842",
+     "P846",
+     "P1417",
+     "P4839",
+     "P3151",
+     "P4342",
+     "P6366",
+     "P6262",
+     "P7502",
+     "P838",
+     "P12086",
+     "P12444",
+     "P9157",
+     "P12800",
+     "P10907",
+     "P7066",
+     "P1746",
+     "P13591",
+     "P13613"
+    ],
+    "id": "Q1140$A1F1DE4B-894A-49D8-802D-0AAAC7F95A83",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b0eb532c1febc9739d4b50dbb28c51abaf64913e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7197,
+       "id": "Q7197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1140$D30CE3F9-44E0-49EC-AB1A-1F8A5EDE0CFD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3e5c37d6a3a5ab448dc2ef3a18c24c583432d026",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7197,
+       "id": "Q7197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1140$977ADDF0-7F11-49AA-9C0D-3146C204B627",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Spinosauros",
+   "badges": []
+  }
+ }
+}

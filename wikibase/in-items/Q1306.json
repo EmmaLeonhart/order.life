@@ -1,0 +1,243 @@
+{
+ "pageid": 30037,
+ "ns": 860,
+ "title": "Item:Q1306",
+ "lastrevid": 291646,
+ "modified": "2026-12-22T08:12:53Z",
+ "type": "item",
+ "id": "Q1306",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Manasseh"
+  },
+  "arz": {
+   "language": "arz",
+   "value": "منسى (الكاهن الاعظم)"
+  },
+  "es": {
+   "language": "es",
+   "value": "Manasés"
+  },
+  "he": {
+   "language": "he",
+   "value": "מנשה הכהן הגדול"
+  },
+  "it": {
+   "language": "it",
+   "value": "Manasse"
+  },
+  "la": {
+   "language": "la",
+   "value": "Manasses"
+  },
+  "sq": {
+   "language": "sq",
+   "value": "Manasseh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Joseph's son, a tribe, in the Gaiad (chapter 154)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "b2522d23e4901b83784f0588ed64d45370e60509",
+     "datavalue": {
+      "value": "5df35771-4af9-4dfe-83ea-d8855179a19c",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$2A080D9D-0022-43EF-A5A3-7B85E5498461",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a3f50a724a46a9d67d10848e02e5ed9d38596d85",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1292,
+       "id": "Q1292"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1306$2DFDA968-98CB-46B4-AD0C-8E54CCE2BF43",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "30ea708be6dc48583ebd8a48834cfa75e99eff69",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3547,
+         "id": "Q3547"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1306$A2327B5B-17B2-4185-A784-9767840D23D5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "03d2a4ddeb1cf932cf64ccb88ef0ef636f3293a5",
+     "datavalue": {
+      "value": "Q6747024",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8247b22779582b55faf5ead8976ea565469804e6",
+       "datavalue": {
+        "value": "Manasseh",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q1306$08EB186D-ED6D-4150-8E4A-0C950C112D03",
+    "rank": "normal"
+   }
+  ],
+  "P646": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P646",
+     "hash": "d22d8d43c34f4663e68cd38e03fd80d61a16040c",
+     "datavalue": {
+      "value": "/m/0p8_03w",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$F96A3E71-132B-4E4B-9D41-E453190B95E5",
+    "rank": "normal"
+   }
+  ],
+  "P1185": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1185",
+     "hash": "90e628ad33fb0664a5c6c2b86792eaca618663f8",
+     "datavalue": {
+      "value": "970883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1306$6F9CE8F0-BD53-4825-8B55-2E8FC63D529C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Manasseh",
+   "badges": []
+  }
+ }
+}
