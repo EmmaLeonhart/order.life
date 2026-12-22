@@ -286,11 +286,11 @@ And {{c|1394|Uther}} saw each single labor through;
 And {{c|1395|Petallon}} would fill the world with sight.
 
 And {{c|1394|Uther}} then begat two children, men,
-{{c|726|Arthur}}, and {{c|1396|Maxil}}, who was also strong,
+{{c|90941|Arthur}}, and {{c|1396|Maxil}}, who was also strong,
 Whose greatness went beyond all mortal ken,
 And both of them lived on through ages long.
 
-And {{c|726|Arthur}}, when his time had come, bore two,
+And {{c|90941|Arthur}}, when his time had come, bore two,
 A son and daughter, fine and fair, and good:
 {{c|1397|Arthur the Younger}}, son, who'd come to do
 Much more than ever any other could,
@@ -415,7 +415,7 @@ When power was the one and only law,
 Within that age, which was an age of fire,
 That everyone throughout the whole world saw.
 
-But {{c|1396|Maxil}}, who was {{c|726|Arthur}}'s brother, bore
+But {{c|1396|Maxil}}, who was {{c|90941|Arthur}}'s brother, bore
 {{c|1419|Qilinyu}}, and that would be the child's name,
 A child unlike all others gone before,
 The one who would win an eternal fame.

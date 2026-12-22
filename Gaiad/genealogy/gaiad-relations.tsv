@@ -816,10 +816,10 @@ chapter	line	a	relation	b	words
 54	268	1388|Cynfawr	parent	1393|Custennin	His son was Custennin (his: Cynfawr, lines 262-267)
 54	283	1393|Custennin	parent	1394|Uther	Custennin bore two: Uther ... and Petallon
 54	283	1393|Custennin	parent	1395|Petallon	Custennin bore two: Uther ... and Petallon
-54	288	1394|Uther	parent	726|Arthur	And Uther then begat two children ... Arthur, and Maxil (tag 726 is also ch 35's Arthur Ironfoot)
-54	288	1394|Uther	parent	1396|Maxil	And Uther then begat two children ... Arthur, and Maxil (tag 726 is also ch 35's Arthur Ironfoot)
-54	293	726|Arthur	parent	1397|Arthur the Younger	And Arthur ... bore two, / A son and daughter ... Arthur the Younger ... Ptycho
-54	293	726|Arthur	parent	1398|Ptycho	And Arthur ... bore two, / A son and daughter ... Arthur the Younger ... Ptycho
+54	288	1394|Uther	parent	90941|Arthur	And Uther then begat two children ... Arthur, and Maxil
+54	288	1394|Uther	parent	1396|Maxil	And Uther then begat two children ... Arthur, and Maxil
+54	293	90941|Arthur	parent	1397|Arthur the Younger	And Arthur ... bore two, / A son and daughter ... Arthur the Younger ... Ptycho
+54	293	90941|Arthur	parent	1398|Ptycho	And Arthur ... bore two, / A son and daughter ... Arthur the Younger ... Ptycho
 54	303	1399|Mary	descendant	1398|Ptycho	The daughters of fair Ptycho ... one of them ... Mary was she
 54	313	1399|Mary	parent	1400|Icthys	Mary, the Mother of Icthys
 54	328	1402|Arthrodires	descendant	1397|Arthur the Younger	the sons of Arthur (The Younger) ... Of the Arthrodires' far-spreading line
@@ -837,7 +837,7 @@ chapter	line	a	relation	b	words
 54	378	1411|Eubar	parent	1415|Coccos	And Eubar begat two sons: Pachos ... Coccos
 54	383	1414|Pachos	parent	1416|Dunkella	Pachos begat two children then ... Dunkella ... Aspino
 54	383	1414|Pachos	parent	1417|Aspino	Pachos begat two children then ... Dunkella ... Aspino
-54	418	726|Arthur	sibling	1396|Maxil	But Maxil, who was Arthur's brother
+54	418	90941|Arthur	sibling	1396|Maxil	But Maxil, who was Arthur's brother
 54	418	1396|Maxil	parent	1419|Qilinyu	Maxil ... bore / Qilinyu
 54	423	1419|Qilinyu	parent	1420|Entelognathus	Qilinyu begat a son ... Entelognathus
 54	428	1420|Entelognathus	parent	1421|Janusicthus	Entelognathus bore a son ... Janusicthus
@@ -957,12 +957,12 @@ chapter	line	a	relation	b	words
 60	250	1592|Duzapter	line	1593|Decapter	Quatorzapter begat Duzapter then ... Then followed by Decapter
 60	253	1593|Decapter	parent	1594|Octapter	Decapter begat Octapter the strong
 60	255	1594|Octapter	line	1595|Hexapter	Then came Hexapter
-60	283	1595|Hexapter	parent	745|Insectus	Great Hexapter begat a noble son: / Insectus (tag 745 is also ch 36's Insectus, son of Euthyphro)
-60	293	745|Insectus	parent	1596|Ephemeros	Insectus bore two sons ... Ephemeros ... and Draco (tag 640 is also ch 32's Draco, brother of Priapus)
-60	293	745|Insectus	parent	640|Draco	Insectus bore two sons ... Ephemeros ... and Draco (tag 640 is also ch 32's Draco, brother of Priapus)
+60	283	1595|Hexapter	parent	90942|Insectus	Great Hexapter begat a noble son: / Insectus
+60	293	90942|Insectus	parent	1596|Ephemeros	Insectus bore two sons ... Ephemeros ... and Draco
+60	293	90942|Insectus	parent	90943|Draco	Insectus bore two sons ... Ephemeros ... and Draco
 60	308	1597|Mayflies	descendant	1596|Ephemeros	The sons of Ephemeros ... The Mayflies
-60	343	640|Draco	parent	1598|Neopter	Draco bore two sons ... Neopter ... And Odonatos
-60	343	640|Draco	parent	1599|Odonatos	Draco bore two sons ... Neopter ... And Odonatos
+60	343	90943|Draco	parent	1598|Neopter	Draco bore two sons ... Neopter ... And Odonatos
+60	343	90943|Draco	parent	1599|Odonatos	Draco bore two sons ... Neopter ... And Odonatos
 61	13	1606|Rhipidistius	parent	1607|Dipnos	Rhipidistius then bore two sons ... Dipnos and Tetram
 61	13	1606|Rhipidistius	parent	1608|Tetram	Rhipidistius then bore two sons ... Dipnos and Tetram
 61	68	1608|Tetram	parent	1610|Kenicthus	Tetram bore a son ... Kenicthus
