@@ -23,7 +23,8 @@ jobs:
         with:
           python-version: "3.13"
       - run: python -m pip install build twine pytest
-      - run: python -m build python/gaiad --outdir dist
+      - run: python -m build --outdir ../../dist   # from the package folder: the root has the site's own build.py
+        working-directory: python/gaiad
       - run: twine check --strict dist/*
       - run: python -m pip install dist/*.whl && pytest -q python/gaiad/tests && gaiad date
       - uses: actions/upload-artifact@v4
