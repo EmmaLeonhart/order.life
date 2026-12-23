@@ -2,8 +2,8 @@
  "pageid": 30426,
  "ns": 860,
  "title": "Item:Q1695",
- "lastrevid": 294806,
- "modified": "2026-12-22T20:52:52Z",
+ "lastrevid": 295291,
+ "modified": "2026-12-23T00:44:56Z",
  "type": "item",
  "id": "Q1695",
  "labels": {
@@ -1659,6 +1659,53 @@
     },
     "type": "statement",
     "id": "Q1695$DB14A5FD-1B16-4C06-8CB1-E6220663B2BF",
+    "rank": "normal"
+   }
+  ],
+  "P2889": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "c9b6f24dcf769c19fd9d446e576775de44b2245c",
+     "datavalue": {
+      "value": "GC4N-8ZS",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1695$F02C514C-86E5-4845-899E-B150E49E990C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "59333d447ee75e3b6c56684cc50887a973c17f3b",
+     "datavalue": {
+      "value": "GTZ3-KFG",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1695$F97F8F7D-3A42-414B-8D95-185CB8162B30",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P2889",
+     "hash": "f6f8b28a997f92275d7630b843d0ba828bc21888",
+     "datavalue": {
+      "value": "PSLC-KGV",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1695$E89777B8-CFA0-43D9-A90E-D49A6FE9F7FC",
     "rank": "normal"
    }
   ]
