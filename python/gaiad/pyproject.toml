@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaiad"
+version = "0.0.1"
+description = "Tools for the Gaiad and the Gaian calendar. This first release only tells you today's Gaian date."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Emma Leonhart" }]
+dependencies = ["GaianCalendar>=0.1.0"]
+classifiers = [
+  "Development Status :: 1 - Planning",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://order.life"
+Source = "https://github.com/EmmaLeonhart/order.life/tree/master/python/gaiad"
+
+[project.scripts]
+gaiad = "gaiad.cli:main"
