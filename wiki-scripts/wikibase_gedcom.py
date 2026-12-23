@@ -235,7 +235,7 @@ def possibly_living(own, fam):
     est, todo = dict(born), collections.deque(born)
     while todo:
         x = todo.popleft()
-        for y, d in near[x]:
+        for y, d in sorted(near[x]):
             if y not in est:
                 est[y] = est[x] + d; todo.append(y)
     dead = lambda b: re.search(r"^1 (?:DEAT|BURI)\b.*(?:\n[2-9].*)*?\n2 (?:DATE|PLAC) ", "\n".join(b), re.M)
