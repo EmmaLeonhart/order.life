@@ -1953,13 +1953,14 @@ def generate_gedcom7(out_path):
     Like generate_gedcom, a failure here must not take the site down.
     """
     try:
-        sys.path.insert(0, str(SCRIPT_DIR / "wiki-scripts"))
-        # The one /gaiad.ged: the Gaiad's individuals by first appearance, then her ancestry.
-        from build_gaiad_ged import build as build_gaiad_ged, next_free
-
-        stats = build_gaiad_ged(next_free(out_path))
-        print(f"  {stats['text individuals']:,} text individuals, {stats['ancestry individuals']:,} ancestry individuals, "
-              f"{stats['bytes'] / 1048576:.1f} MB")
+        # The one /gaiad.ged: the current Wikibase down to Adam and Eve, then the family trees joined below them (Emma, 2026-12-23).
+        import subprocess
+        subprocess.run([sys.executable, "-X", "utf8", str(SCRIPT_DIR / "wiki-scripts" / "wikibase_gedcom.py"), "--out", str(Path(out_path).resolve())], check=True)
+        ged = Path(out_path).read_text(encoding="utf-8")
+        people, wiki = len(re.findall(r"^0 @[^@]+@ INDI$", ged, re.M)), len(re.findall(r"^0 @I\d+@ INDI$", ged, re.M))
+        stats = {"text individuals": wiki, "ancestry individuals": people - wiki, "families": len(re.findall(r"^0 @[^@]+@ FAM$", ged, re.M)),
+                 "bytes": Path(out_path).stat().st_size}
+        print(f"  {wiki:,} people from the Wikibase, {people - wiki:,} from the family trees, {stats['bytes'] / 1048576:.1f} MB")
         return stats
     except Exception as e:
         print(f"  ERROR exporting GEDCOM 7: {e}")

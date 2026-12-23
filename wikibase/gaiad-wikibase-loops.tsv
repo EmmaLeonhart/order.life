@@ -1,41 +1,389 @@
 loop	person	name	parents_in_loop
-1	PG9GXPHX	Suppone I di Spoleto	PGHHBTY5
-1	PGHHBTY5	Mauringo di Spoleto	PG9GXPHX
-2	PKL62HKQ	Ceionius Rufius Albinus Of Roman Empire	PKLLRGF2
-2	PKLLRGF2	Ceionius Rufius Volusianus Lampadius	PKL62HKQ
-3	PG261Q71	Septy Jebusite	PG2HXH9N
-3	PG2HXH9N	Tahir Amorite	PGGD2SDK
-3	PGGD2SDK	Amitzur Amorite	PG261Q71
-4	PG84NMBT	Galindo "Belascotenes" Velásquez Caudillo Vascón	PPHTYWPZ
-4	PPHTYWPZ	Velasco Galindez de Biscaye	PPZ1X6N9
-4	PPZ1X6N9	Velazco de Pampelune 	PG84NMBT
-5	PG5WL4FC	عمرو بن معاوية الحميري 	PPN992C4
-5	PG8P5MWN	ማክዳ ንግሥተ ሳእ	PPWKYHQ7
-5	PP3Y2NHG	عمرو بن غالب بن السياب الحميري 	PPN992C4
-5	PP6PJZZ2	هامر بن سبأ بن يشجب 	PG8P5MWN
-5	PPFMWQ8L	الحارث بن حمير 	PP6PJZZ2
-5	PPN992C4	معاوية بن شرححيل الحميري 	PPN9LTR7
-5	PPN9LTR7	شرححيل بن الحارث الحميري 	PPFMWQ8L
-5	PPN9S4YC	شرحبيل شرحبيل شرح بن عمرو 	PG5WL4FC PP3Y2NHG
-5	PPWKYHQ7	الهدهاد الهدهة بن شرحبيل بن سرح 	PPN9S4YC
-6	P94BJLCT	Muršili II , 23rd King of the Hittites	PLYRBBZK PPCLZPP7
-6	P9C42HB7	Arnuwanda I , 19th King of the Hittite	P9C42HBK
-6	P9C42HBK	Nikkal-Mati 	PGXLZW93
-6	PGKVBPJM	Tudḫaliya III , 20th King of the Hittite	P9C42HB7 PGXLZT3R
-6	PGQ1HGHX	Murshillish III Ourhitechoud DES HITTITES-.	PL2NHF4Q
-6	PGXLZT3R	Ašmu-nikal  Queen of the Hittites	P9C42HBK
-6	PGXLZW93	Alluwanna 	PGQ1HGHX
-6	PL2NHF4Q	Muwatalli II , 24th King of the Hittites	P94BJLCT
-6	PLYRBBZK	Šuppiluliuma I , 21st King of the Hittites	PGKVBPJM
-6	PPCLZPP7	Henti,  Queen of the Hittites	PGKVBPJM
-7	PG7M7B4M	Asurnasirpal II de Asiria	PL2T26SM
-7	PG7M7BCN	Ashur-Rabi II 	PL2BVWSQ
-7	PGKHZ6TN	Assur-resh-ishi II 	PG7M7BCN
-7	PGPX1GJS	Adad Nirari II 	PLR89MYQ
-7	PGQB2BX8	Adad-shuma-usur 	PGW6RKJQ
-7	PGW6RKJQ	Shalmaneser III 	PL2BVHGB
-7	PL2BVHGB	Salmanasar III de Asiria	PG7M7B4M
-7	PL2BVWSQ	Desconocida 	PGQB2BX8
-7	PL2T26SM	Tukulti-Ninurta II, 	PGPX1GJS
-7	PL5VF6BN	Tiglat-Pileser II de Asiria	PGKHZ6TN
-7	PLR89MYQ	Ashur-dan II 	PL5VF6BN
+1	S1459863	Halldor Arnesson Holar	S1459895
+1	S1459895	Arne Holar	S1459863
+2	S17895	Alain IV "Fergent " et comte de Cornouaille, de Rennes et de Nantes. 	S19064
+2	S19064	Havoise de Bretagne	S17895
+3	S21139	Heinrich I. der Kahle Graf im Heilangau 	S25577
+3	S25577	Lothar Udo I 	S21139
+4	S2394069	Judith von Öhningen	S25357
+4	S25357	Konrad von Öhningen Herzog von Schwaben	S2394069
+5	S24581	Geoffroi Ier dit de Chateau-Landon DE JOIGNY D'AMIENS-DE JOIGNY	S24680
+5	S24680	Mainfraida DE SENS-DE NOGENT	S24581
+6	S27435	Richeveride 	S27436
+6	S27436	Seigneur De L'aigle Engenulf	S27435
+7	S32211	Suppone I 	S34061
+7	S34061	Mauringo di Spoleto	S32211
+8	S44686	Ceionius Rufius Albinus Of Roman Empire	S45177
+8	S45177	Ceionius Rufius Volusianus Lampadius	S44686
+9	S5650	Jon Olofsson Bure	S7041
+9	S7041	Olof Olofsson Bure	S5650
+10	PG261Q71	Septy Jebusite	PG2HXH9N
+10	PG2HXH9N	Tahir Amorite	PGGD2SDK
+10	PGGD2SDK	Amitzur Amorite	PG261Q71
+11	S2334899	Takeihikatsu-no-Mikoto	S3821206
+11	S3821205		S2334899
+11	S3821206		S3821205
+12	S38329	Velasco Galindez de Biscaye	S39137
+12	S39133	Galindo "Belascotenes" Velásquez Caudillo Vascón	S38329
+12	S39137	Velazco de Pampelune 	S39133
+13	S459023	Marcus Livius Drusus	S459321
+13	S459318	Gaius Livius Drusus Consul of the Roman Republic	S459023
+13	S459321	Marcus Livius Salinator Drusus Drusus Salinator	S459318
+14	S49252	الحارث بن حمير 	S49660
+14	S49660	هامر بن سبأ بن يشجب 	S51775
+14	S49661	شرححيل بن الحارث الحميري 	S49252
+14	S51775	ማክዳ ንግሥተ ሳእ	S52094
+14	S52094	الهدهاد الهدهة بن شرحبيل بن سرح 	S52375
+14	S52375	شرحبيل شرحبيل شرح بن عمرو 	S52599
+14	S52599	عمرو بن معاوية الحميري 	S52840
+14	S52840	معاوية بن شرححيل الحميري 	S49661
+15	S3980735		S4105407
+15	S4058326		S4107825
+15	S4073763		S4779302
+15	S4081099		S4073763
+15	S4105407		S4081099
+15	S4107825		S4788558
+15	S4108098		S3980735
+15	S4779302		S4058326
+15	S4788558		S4789589
+15	S4789589		S4108098
+16	S43655	Ashur-Rabi II 	S44193
+16	S44193	Desconocida 	S44690
+16	S44199	Assur-resh-ishi II 	S43655
+16	S44690	Adad-shuma-usur 	S45185
+16	S45185	Shalmaneser III 	S45653
+16	S45653	Salmanasar III 	S46108
+16	S46108	Asurnasirpal II 	S46582
+16	S46582	Tukulti-Ninurta II, 	S47094
+16	S47094	Adad Nirari II 	S47584
+16	S47584	Ashur-dan II 	S48098
+16	S48098	Tiglat-Pileser II 	S44199
+17	I1259	Huangdi	S366492 S366517
+17	S366492	啟昆 姬	S366496
+17	S366496	依盧 姬	S366499
+17	S366499	封胥 姬	S366502
+17	S366502	赫胡 姬	S366505
+17	S366505	节 姬	S366508
+17	S366508	柏堅 姬	S366511
+17	S366511	Generation 5世 姬	S366515
+17	S366515	Generation 4世 姬	S366519
+17	S366517	少典 (Shǎo Diǎn)	I1259
+17	S366519	Generation 3世 姬	S366522
+17	S366522	Generation 2世 姬	S366517
+18	S2330821	Xuanyuan 有熊氏	S2332107
+18	S2332100	赫胡 姬	S2332105
+18	S2332101	柏堅 姬	S2332109
+18	S2332102	依盧 姬	S2332103
+18	S2332103	封胥 姬	S2332100
+18	S2332104	Generation 4世 姬	S2332108
+18	S2332105	节 姬	S2332101
+18	S2332106	Generation 2世 姬	S2332110
+18	S2332107	啟昆 姬	S2332102
+18	S2332108	Generation 3世 姬	S2332106
+18	S2332109	Generation 5世 姬	S2332104
+18	S2332110	少典 (Shǎo Diǎn) 	S2330821
+19	S2371490	Quintus Caecilius Metellus Macedonicus	S2371544
+19	S2371544	Quintus Caecilius Metellus	S461739
+19	S2371825	Lucius Caecilius Metellus	S2406929
+19	S2406751	Gaius Caecilius Metellus Caprarius	S2371490
+19	S2406929	Lucius Caecilius Metellus	S2406751 S462155
+19	S2412055	Marcus Caecilius Metellus	S461739
+19	S461738	Lucius Caecilius Metellus Denter Consul (284 BCE)	S462249
+19	S461739	Lucius Caecilius Metellus	S461738
+19	S462155	Lucius Caecilius Metellus Dalmaticus	S462188
+19	S462179	Quintus Caecilius Metellus Consul (206 BCE)	S461739
+19	S462188	Lucius Caecilius Metellus Calvus Consul (142 BCE)	S2371544 S2412055 S462179
+19	S462249	Gaius Caecilius Metellus	S2371825
+20	S2372610	Neaera	S2372629
+20	S2372623	Deimachus	S2372640
+20	S2372629	Pereus	S2372654
+20	S2372640	Cleon	S2399512
+20	S2372654	Laodike	S2372676
+20	S2372676	Cinyras	S2372701
+20	S2372701	Sandocus	S2372729
+20	S2372729	Astynous	S2372742
+20	S2372742	Phaethon	S2399257 S2399258
+20	S2380576	Hiscilla	S2380624
+20	S2380577	Erysichthon	S2380576
+20	S2380612	Actaeus	S2380577
+20	S2380624	Pisidice	S2399445
+20	S2399257	Cephalus	S2399793
+20	S2399258	Cephalus	S2400428
+20	S2399445	Enarete	S2372623
+20	S2399512	Pelops	S2400762
+20	S2399793	Deioneus	S2399445
+20	S2400428	Herse	S2400996
+20	S2400762	Klytia	S2401495
+20	S2400996	Aglauros	S2380612
+20	S2401495	Amphidamas	S2372610
+21	S2372532	Danaus	S2380654 S2398685
+21	S2372611	Metope	S2372630
+21	S2372612	Asopus	S2372532 S2398218
+21	S2372630	Ladon	S2372532
+21	S2372734	Niobe	S2372748 S2380570
+21	S2372748	Phoroneus	S2372761 S2372763 S2398238
+21	S2372761	Melia	S2372532
+21	S2372763	Inachus	S2372532
+21	S2380570	Phoroneus	S2372761 S2372763
+21	S2380654	Belus	S2399477
+21	S2398218	Eurynome	S2372532
+21	S2398221	Nilus	S2372532
+21	S2398230	Strymon	S2372532
+21	S2398238	Argeia	S2372532
+21	S2398685	Anchiroe	S2398221
+21	S2398688	Memphis	S2398221
+21	S2398735	Evadne	S2398230
+21	S2398777	Ismene	S2372611 S2372612
+21	S2399003	Argus	S2372734
+21	S2399036	Epaphus	S4063738
+21	S2399477	Libya	S2398688 S2399036
+21	S2399482	Peirasus	S2398735 S2399003
+21	S2399483	Iasus	S2372748 S2398777 S2399003 S2400747
+21	S2399578	Criasus	S2398735 S2399003
+21	S2400034	Phorbas	S2399003 S2399578
+21	S2400747	Triopas	S2399482 S2400034
+21	S4063738		S2372763 S2398238 S2399482 S2399483
+22	P93BR9XQ	Emma de Provence comtesse de Toulouse	S25412
+22	S1510354	Theodbald von Dillingen	S2395639
+22	S15915	Heilwig von Froburg	S711040
+22	S15929	Berthold IV. 	S16825 S16827
+22	S16825	Clémence de Namur	S17749 S17758
+22	S16827	Konrad I. 	S17753 S17761
+22	S16829	Kunigunde Von Urach	S18881
+22	S17184	Judith de Flandre	S18180 S18193
+22	S17749	Ermesinde de Luxembourg	S18860 S18863
+22	S17753	Agnes von Rheinfelden, Herzogin von Schwaben.	S18872 S18881
+22	S17755	Udalhid von Urach	S16829
+22	S17758	Godefroi de Namur	S18894
+22	S17761	Berthold II. 	S18896
+22	S18180	Éléonore de Normandie	S19459
+22	S18185	Welf I.  Herzog von Bayern	S2394287 S24695
+22	S18193	Baudouin IV 'le Barbu'  comte de Flandre	S19469
+22	S18222	Kazimierz I Odnowiciel Książę Polski 	S19454 S2392467
+22	S18230	Vratislav II 	S19506 S2394735
+22	S18860	Clémence d'Aquitaine	S20244 S2389636 S2431254
+22	S18863	Conrad Ier de Luxembourg	S20243
+22	S18872	Adelaide di Savoia Herzogin von Schwaben	S20251
+22	S18881	Rudolf von Rheinfelden, Herzog von Schwaben und Gegenkönig	S20272
+22	S18894	Albert III 	S20294 S20309 S2394042 S2394209 S2429984
+22	S18896	Richwara Herzogin von Kärnten	S20301
+22	S19454	Richeza von Lothringen	S21046 S21047
+22	S19459	Judith de Bretagne	S21051
+22	S19469	Rozala d'Ivrea Regina Consort de France	S21071
+22	S19506	Břetislav I.  Herzog von Böhmen	S21110
+22	S20206	Ryksa Piast	S19454 S2392467
+22	S20228	Árpád-házi Zsófía	S20206
+22	S20243	Gräfin im Zülpichgau	S21978 S21980
+22	S20244	Pierre-Guillaume VII 'Aigret' comte de Poitiers 	S21986 S21991
+22	S20251	Adelaide di Susa comitissa et marchioness di Savoia et Turin.	S2392470 S2431169 S324798
+22	S20253	Frédéric Ier de Montbéliard	S20480 S20481
+22	S20272	Kuno von Rheinfelden	S326467
+22	S20288	Gräfin von Braunschweig	S22039
+22	S20289	Thiemo II. 	S22033
+22	S20294	Régelinde de Verdun	S21059
+22	S20301	Konrad II.  Herzog von Kärnten	S22060
+22	S20309	Albert II 	S22076
+22	S20341	Mathilde von Reinhausen	S22101
+22	S20342	Meginhard IV. Graf von Windberg 	S20288 S20289 S22033
+22	S20474	Gérard II 	S22037 S22261
+22	S20480	Ermentrude de Bourgogne	S20668
+22	S20481	Thierry Ier de Montbéliard, comte de Bar	S22270 S22271 S25672
+22	S20668	Guillaume Ier 'le Grand' de Bourgogne comte de Mâcon	S21048 S22520 S2390329
+22	S21046	Mathilde von Sachsen	S22967
+22	S21047	Ezzo,  Pfalzgraf von Lothringen	S22968 S2396344 S568227
+22	S21048	Adélaïde de Normandie	S19459
+22	S21051	Ermengarde d'Anjou Régente de Bretagne Comtesse d'Angoulême	S22973
+22	S21059	Urraca d'Ivrea	S21071
+22	S21071	Willa Regina d'Italia, Princess of Tuscany 	S22997
+22	S21086	Gerberge de Basse-Lotharingie	S23025
+22	S21110	Oldřich Přemyslovec Vévoda Ceský	S23059
+22	S21322	Albrecht III. 	S23309 S23311 S25583 S4162455
+22	S21345	Heilwig von Kyburg	S2394901 S2397489 S710473 S711047
+22	S21495	Meginhard von Sponheim	S22097
+22	S21499	Mechthild von Mörsberg	S22264
+22	S21978	Tochter von Kärnten	S22060
+22	S21980	Hezzelin von Lothringen, Graf im Zülpichgau	S22968 S568227
+22	S21986	Agnès de Bourgogne	S23166 S2389906 S24083
+22	S21991	Guillaume  , V "le Grand", Duc d'Aquitaine et Comte de Poitiers	P93BR9XQ
+22	S22033	Himiltrud van Quinzigau	S22039
+22	S22037	Hedwig Hadewide de Namur	S20294 S20309 S22076
+22	S22039	Gisela von Schwaben	S23290
+22	S22060	Mathilde von Schwaben	S23290
+22	S22076	Ermengarde de Basse-Lotharingie	S23025
+22	S22097	Sophia Von Formbach	S20341 S20342
+22	S22101	Mathilde von Brauweiler de Lorraine	S22964
+22	S22105	Wulfhilde Billung von Sachsen	S20228
+22	S22254	Étiennette de Vaudémont	S20474
+22	S22261	Gérard Ier de Lorraine comte de Metz	S24390
+22	S22264	Mathilde de Mousson	S20480 S20481
+22	S22270	Louis de Montbéliard-Mousson	S24398
+22	S22271	Sophie de Lorraine Comtesse de Bar	S22060 S2391333 S24146 S2429997
+22	S22520	Renaud Ier de Mâcon, comte palatin de Bourgogne	S23166 S2389906 S24083
+22	S22964	Liudolf von Brauweiler Herr von Zutphen	S21046 S21047
+22	S22967	Otto II. 'der Rote' 	S25141
+22	S22968	Hermann I. 'Pusillus',  Pfalzgraf von Lothringen	S25137
+22	S22973	Adèle de Vermandois-Meaux	S25142
+22	S22992	Godefroid II 'le Barbu',  duc de Basse-Lotharingie	S21059
+22	S22997	Willa de Bourgogne	S25183
+22	S23004	Adalberto II co-Re d'Italia 	S21071
+22	S23025	Adelaïs de Troyes-Vermandois	S25142
+22	S23026	Mathilde 	S21086
+22	S23059	Emma Queen of West Francia 	S25141
+22	S23164	Boson II 	S25177
+22	S23166	Otte-Guillaume Ier d'Ivrée-Bourgogne, comte de Mâcon	S23004 S25195
+22	S23290	Gerberge de Bourgogne Ducissa et Comitissa consortis	S25560
+22	S23309	Ita von Starkenberg	S25582
+22	S23311	Werner II. 	S25587
+22	S23358	Heinrich IX. 'der Schwarze',  Herzog von Bayern	S17184 S18185
+22	S23528	Welf VI. Herzog von Spoleto 	S22105 S23358 S2394549
+22	S2389636	William VII, Duke of Aquitaine	S21986 S21991
+22	S2389906	Otto-William, Count of Burgundy	S23004
+22	S2390329	Alice of Normandy	S19459
+22	S2390345	Rudolf of Rheinfelden	S2391422
+22	S2390346	Agnes von Rheinfelden	S2390345 S2391365
+22	S2390349	Conrad I, Count of Luxembourg	S2391435
+22	S2390352	Ermesinde of Luxembourg, Countess of Namur	S18860 S2390349
+22	S2391333	Matilda of Swabia	S23290
+22	S2391365	Adelaide of Savoy	S20251
+22	S2391402	Świętosława of Poland	S18222
+22	S2391422	Kuno Graf von Rheinfelden	S27985 S326467
+22	S2391427	Conrad I, Duke of Zähringen	S2390346
+22	S2391429	Luitgard of Swabia	S2390346
+22	S2391435	Gerberga of Boulogne	S23026
+22	S2391442	Clemence de Namur	S17758 S2390352
+22	S2392190	Otto II , Duke of Lower Lorraine	S23025
+22	S2392192	Ermengarde of Lower Lotharingia	S2392190
+22	S2392212	Matilda of Germany, Countess Palatine of Lotharingia	S22967
+22	S2392458	Immilla of Turin	S2392470
+22	S2392467	Richeza of Lotharingia	S21047 S2392212
+22	S2392470	Bertha of Milan	S2394457
+22	S2392587	Judita Grojčská	S18230 S2391402
+22	S2392644	Berthold IV, Duke of Zähringen	S2391427 S2391442
+22	S2392647	Gottfried von Calw	S2394905
+22	S2392648	Uta of Schauenburg	S2391429 S2392647
+22	S2394042	Albert II of Namur	S2392192
+22	S2394064	Otto II, Duke of Swabia	S21047 S2392212
+22	S2394065	Liudolf of Lotharingia	S21047 S2392212
+22	S2394167	Sophie of Mousson	S22271
+22	S2394209	Regelindis of Lower-Lorraine	S21059
+22	S2394287	Albert Azzo II, Margrave of Milan	S2394459
+22	S2394390	Vaglia	S2394064
+22	S2394415	Gisela of Schweinfurt	S2392458
+22	S2394457	Otbert II of Milan	S325285
+22	S2394459	Albert Azzo I, Margrave of Milan	S2394457
+22	S2394549	Wulfhilde of Saxony	S20228
+22	S2394634	Ida von Nordheim	S2394390 S4791109
+22	S2394635	Dedo IV. von Wettin	S2394634
+22	S2394735	Bretislaus I	S21110
+22	S2394773	Bertha von Groitzsch	S2392587
+22	S2394882	Wolfhilde of Bavaria	S23358 S2394549
+22	S2394884	Elisabeth von Bregenz	S2394882 S28043
+22	S2394886	Rudolf von Pfullendorf	S25579
+22	S2394898	Heilwig of Friburg	S2396476 S2397479
+22	S2394900	Agnes von Zähringen	S2392644 S2394898
+22	S2394901	Anna of Zähringen	S2392644 S2394898
+22	S2394905	Wiltrude of Lorraine	S22992
+22	S2394907	Elisabeth of Tuscany	S23528 S2392648
+22	S2395639	Dietbirg von Thurgau	S2405269
+22	S2396344	Heylwig of Dillingen	S1510354 S2395639
+22	S2396350	Irmintrud von Waldenburg	S2394065
+22	S2396476	Hermann I von Frohburg	S2394167
+22	S2396477	Adalbero I von Frohburg	S2394167
+22	S2396796	Gebhard I Graf von Dießen	S2394415
+22	S2397136	Maud von Brehna	S2394635 S2394773
+22	S2397461	Hugh II of Tübingen	S2411581
+22	S2397464	Hugo I, Count of Montfort	S2394884 S2397461
+22	S2397466	Ita of Pfullendorf	S2394886 S2394907
+22	S2397479	Volmar II von Frohburg	S2396477
+22	S2397482	Egino IV.	S2411508
+22	S2397484	Egino V.	S2394900 S2397482
+22	S2397489	Count Ulrich III of Kyburg	S4161249
+22	S2397676	Guda von Zütphen	S2396350
+22	S2397680	Gemma von Arnstein	S2397676
+22	S2405269	Burgkart Graf von Nellenburg-Veringen	S2406692
+22	S2406692	Elisabeth of Montfort	S2397464
+22	S24083	Ermentrude de Roucy	S2429770
+22	S2408610	Engelbert von Attel und Reichenhall	S2396796
+22	S2411508	Kunigunde von Wasserburg	S2408610
+22	S2411564	Rudolph II, Count of Habsburg	S21322 S2397466
+22	S2411581	Hugh I of Tübingen	S2397680
+22	S24146	Frédéric II duc de Haute-Lotharingie 	S24505
+22	S2429770	Ragenold (Renaud) I de Rheims 1st conde palatin, Comte de Roucy and de Rheims	S25183
+22	S2429814	Rudolf de Bourgogne IV	S2429815
+22	S2429815	Rudolph de Bourgogne III	S324683
+22	S2429817	Chuno I, Graf von Rheinfelden	S2429814
+22	S2429872	Oberto II conte di Luni	S2432370
+22	S2429948	Adelaide de Maurienne (de Savoie, di Susa)	S20251
+22	S2429984	Albert II comte de Namur	S2431215
+22	S2429997	Матильда Швабская	S23290
+22	S2430607	Rudolf of Rheinfelden, King of Germany	S2429817
+22	S2431169	Berta degli Obertenghi di Milano	S2429872
+22	S2431215	Ermengarde	S23025
+22	S2431254	Pierre Guillaume 'l'Aigret' ou 'le Hardi' d'Aquitaine, VII Duc d'Aquitaine, V Comte de Poitou	S21986 S21991
+22	S2431359	Waldradam Burgundiae	S25183
+22	S2432370	Guilla de Spoleto	S2431359
+22	S24390	Gisela de Haute-Lorraine	S24505
+22	S24398	Richwin von Mousson	S24429 S26795
+22	S24429	Adélaïde von Lützelburg	S26817
+22	S24505	Richilde von Metz	S26914
+22	S24695	Alberto Azzo II 	S325510
+22	S25137	Erenfried II.  Graf im Zülpichgau	S27576
+22	S25141	Adélaïde Impératrice du Saint-Empire, Reine d'Italie et de Germanie 	S27596 S324683
+22	S25142	Adélaïde 'Werra' de Bourgogne	S33042
+22	S25177	Rotbald Ier de Provence	S22997
+22	S25183	Rodolphe Ier de Bourgogne roi de Haute-Bourgogne	S324316
+22	S25195	Gerberge de Mâcon-Chalon	S28835
+22	S25412	Rotbold II Comte et Margrave de Provence 	S23164
+22	S25560	Conrad  I 'le Pacifique', roi des Deux Bourgognes	S27596 S324683
+22	S25579	Adelheid von Bregenz	S28003
+22	S25582	Comtes von Homberg von Hohenzollern	S17755
+22	S25583	Gottfried Graf von Marstetten	S25587
+22	S25587	Hilla von Pfirt	S20253 S22254
+22	S25672	Ludwig II 	S24398
+22	S26795	Louis I 	S24505
+22	S26817	Arnold II 	S29178
+22	S26914	Folmar I 	S29273
+22	S27576	Eberhard Graf Im Keldachgau Und Bonngau  I	S29922
+22	S27596	Rodolphe II Roi de Haute-Bourgogne, Basse-Bourgogne, Deux-Bourgogne et d'Italie 	S25183
+22	S27621	Waldrada de Bourgogne	S25183
+22	S27985	Mathilde de Bourgogne	S25560
+22	S28003	Bertha von Rheinfelden	S18872 S18881 S2390345 S2391365 S2429948 S2430607
+22	S28043	Rudolf I, Graf (Count) of Bregenz, Chur & Lower Raetia 	S28003
+22	S28835	Lambert de Chalon, vicomte de Dijon	S31066
+22	S29178	Anna von Laurenbourg	S31355
+22	S29273	Gerard I de 	S31455
+22	S29922	Adelgunde d'Auxerre von Maasgau de Bourgogne	S324316
+22	S29930	Everhard III 	S27576
+22	S31066	Ingeltrude de Bourgogne	S33042
+22	S31355	Ebberhardt III 	S27576
+22	S31455	Odoacre DE BLIESGAU DE MAASGAU-D'AUXERRE	S29922
+22	S324316	Conrad II "the Younger" Duke of Upper Burgundy 	S3958220
+22	S324317	Adelaide van Boergondië	S324316
+22	S324683	Rudolph	S25183
+22	S324798	Bertha of the Obertenghi of Milan of Luni	S325287
+22	S325285	Guilla de Spoleto	S27621
+22	S325287	Oberto II count of Luni	S325285
+22	S325307	Rudolph III 	S324683
+22	S325510	Alberto Azzo I count of Luni 	S325287
+22	S326467	Rudolf IV 	S325307
+22	S33042	Himiltrude De Bourgogne	S324317
+22	S3844702		S2397136
+22	S3958220		S4063664 S4209008
+22	S4063664		S2397484
+22	S4152500		S710160
+22	S4161249		S4162456
+22	S4162455		S25582
+22	S4162456		S22264
+22	S4175359		S4152500 S4208980
+22	S4177815		S2411564
+22	S4208980		S3844702
+22	S4209008		S4175359 S4257957
+22	S4257957		S21345 S4177815
+22	S4791109		S2394064
+22	S568227	Herman Count Palatine of Lotharingia	S29930
+22	S710160	Friedrich II Graf von Zollern und Hohenberg 	S17755
+22	S710473	Anna von Zähringen	S15915 S15929
+22	S711025	Hartmann III von Dillingen	S21495 S21499
+22	S711040	Hermann 1, von Frohberg	S712144
+22	S711047	Ulrich III Graf von Kyburg 	S711025
+22	S712144	Sophie de Montbelliard	S22271 S25672
