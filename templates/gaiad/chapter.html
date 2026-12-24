@@ -35,6 +35,9 @@
     {% if chapter_stanzas %}
     <div class="chapter-text chapter-stanzas">
       {%- for s in chapter_stanzas %}
+      {%- for p in chapter_pictures.get(loop.index0, []) %}
+      <figure class="verse-picture"><a href="{{ p.source }}" target="_blank" rel="noopener"><img src="/static/gaiad-pictures/{{ p.file }}" alt="{{ p.caption }}" loading="lazy"></a>{% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}</figure>
+      {%- endfor %}
       <div class="stanza" id="s{{ loop.index }}"><a class="stanza-num" href="#s{{ loop.index }}" title="Gaiad {{ chapter_num }}.{{ loop.index }}">{{ loop.index }}</a>{{ s }}</div>
       {%- endfor %}
     </div>
@@ -44,6 +47,9 @@
       <li id="fn-{{ loop.index }}">{{ n }} <a class="fn-back" href="#fnref-{{ loop.index }}" title="Back to the verse">↩</a></li>
       {%- endfor %}
     </ol>
+    {% endif %}
+    {% if chapter_pictures %}
+    <p class="cite-note picture-credits">Pictures: {% for ps in chapter_pictures.values() %}{% set last = loop.last %}{% for p in ps %}<a href="{{ p.source }}" target="_blank" rel="noopener">{{ p.caption or "untitled" }}</a> by {{ p.author }} ({{ p.licence }}){% if not (last and loop.last) %}; {% endif %}{% endfor %}{% endfor %}.</p>
     {% endif %}
     <p class="cite-note">Cite a stanza as <em>Gaiad {{ chapter_num }}.1</em>, <em>Gaiad {{ chapter_num }}.2</em> and so on (chapter, stanza); each number links to its stanza.</p>
     {% elif chapter_text %}

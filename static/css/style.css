@@ -586,6 +586,13 @@ a:hover { color: var(--link-hover); }
   text-decoration: none;
   vertical-align: 0.3em;
 }
+/* Pictures beside the verse: a margin of a manuscript, not an encyclopedia's boxed thumbnail (Gaiad/PICTURES.md). */
+.chapter-stanzas::after { content: ""; display: block; clear: both; }
+.verse-picture { float: right; clear: right; width: 32%; max-width: 280px; margin: 0.3em 0 1.4em 1.2em; text-align: center; white-space: normal; }
+.verse-picture img { display: block; width: 100%; height: auto; border-radius: 3px; }
+.verse-picture figcaption { margin-top: 0.5em; font-style: italic; font-size: 0.85em; line-height: 1.4; }
+.picture-credits { clear: both; }
+@media (max-width: 600px) { .verse-picture { float: none; width: 75%; margin: 0.5em auto 1.4em; } }
 .cite-note { font-size: 0.85em; color: var(--text-muted); margin-top: 1em; }
 
 .further-reading {

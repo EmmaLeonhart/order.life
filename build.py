@@ -54,6 +54,8 @@ except ImportError:
     md = None
 
 from markupsafe import Markup, escape
+sys.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
+from gaiad_pictures import load_pictures, place as place_pictures   # Gaiad/PICTURES.md
 
 # ── Calendar Data ──────────────────────────────────────────────────────────
 
@@ -2702,6 +2704,7 @@ def build_site():
         (gaiad_dir / "pdf").mkdir(parents=True, exist_ok=True)
         render_page(env, "gaiad/pdf.html", gaiad_dir / "pdf" / "index.html", ctx)
 
+        gaiad_pictures = load_pictures()
         for ch_num in range(1, 365):
             ch_dir = gaiad_dir / f"{ch_num:03d}"
             ch_dir.mkdir(parents=True, exist_ok=True)
@@ -2711,8 +2714,10 @@ def build_site():
             ch_notes = []
             # Stanzas, numbered from 1, so a passage can be cited as Gaiad N.S and linked as #sS.
             # Each tagged name links to its character page (so names in the verse link somewhere); the tagged text splits into the same stanzas as the plain one.
-            ch_stanzas = [link_stanza(s.strip("\n"), genealogy, ch_notes)
-                          for s in re.split(r"\n\s*\n", ch_data[2].replace("\r", "")) if s.strip()] if ch_data and ch_data[1] else []
+            raw_stanzas = [s for s in re.split(r"\n\s*\n", ch_data[2].replace("\r", "")) if s.strip()] if ch_data and ch_data[1] else []
+            ch_stanzas = [link_stanza(s.strip("\n"), genealogy, ch_notes) for s in raw_stanzas]
+            # Pictures beside the verse (Gaiad/PICTURES.md): {stanza index: [picture, ...]}
+            ch_pictures = place_pictures(gaiad_pictures.get(ch_num, []), raw_stanzas)
             ch_ctx = {
                 **ctx,
                 "chapter_num": ch_num,
@@ -2720,6 +2725,7 @@ def build_site():
                 "chapter_text": ch_data[1] if ch_data else None,
                 "chapter_stanzas": ch_stanzas,
                 "chapter_notes": ch_notes,
+                "chapter_pictures": ch_pictures,
                 "chapter_month": MONTHS[ch_month - 1] if ch_month <= 14 else None,
                 "chapter_day": ch_day,
                 "prev_chapter": ch_num - 1 if ch_num > 1 else 364,  # the year is a cycle: ch 1 follows ch 364

@@ -72,7 +72,8 @@ jobs:
           # The other formats: Word, OpenDocument and plain text beside PDF and EPUB.
           pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks --toc --toc-depth=2 -o site/gaiad.docx
           pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks --toc --toc-depth=2 -o site/gaiad.odt
-          pandoc /tmp/gaiad_book.md -f markdown+hard_line_breaks -t plain -s --wrap=none -o site/gaiad.txt
+          python scripts/build_book.py --no-pictures /tmp/gaiad_text.md
+          pandoc /tmp/gaiad_text.md -f markdown+hard_line_breaks -t plain -s --wrap=none -o site/gaiad.txt
           mkdir -p /tmp/gaiad-zip
           # the one GEDCOM, packaged with the books, with everyone's coat of arms in media/arms/ (wiki-scripts/gedcom_arms.py)
           python wiki-scripts/gedcom_arms.py site/gaiad.ged /tmp/gaiad-zip/gedcom.ged /tmp/gaiad-zip

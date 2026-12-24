@@ -21,6 +21,9 @@ ROOT = Path(__file__).resolve().parent.parent
 import json
 SIGNS = json.loads((ROOT / "content" / "month_signs.json").read_text(encoding="utf-8"))
 EPIC = ROOT / "Gaiad" / "epic"
+sys.path.insert(0, str(ROOT / "scripts"))
+from gaiad_pictures import FILES, load_pictures, place   # pictures beside the verse (Gaiad/PICTURES.md)
+PICTURES = load_pictures()
 MONTHS = ["Sagittarius", "Capricorn", "Aquarius", "Pisces", "Aries", "Taurus", "Gemini",
           "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Ophiuchus"]
 # Each month is a book, with its book name as the subheading (Leo's is the Book of Lehi). The names of 10-20 came
@@ -58,7 +61,24 @@ def chapter(n):
         lines = lines[1:]
     # Inner headings would break the month > chapter outline: keep them as bold lines.
     body = "\n".join(("**" + l.lstrip("#").strip() + "**") if l.startswith("#") else l for l in lines)
-    return title, body.strip()
+    return title, with_pictures(n, body.strip())
+
+
+def with_pictures(n, body):
+    """The body with each picture after its stanza, and the credits at the end of the chapter."""
+    if not PICTURES.get(n):
+        return body
+    stanzas = re.split(r"\n\s*\n", body)
+    placed = place(PICTURES[n], stanzas)
+    out, credits = [], []
+    for i, s in enumerate(stanzas):
+        out.append(s)
+        for r in placed.get(i, []):
+            out.append(f"![{r['caption']}]({(FILES / r['file']).as_posix()}){{width=55%}}" + ("" if r["caption"] else "\\"))
+            credits.append(f"[{r['caption'] or 'untitled'}]({r['source']}) by {r['author']} ({r['licence']})")
+    if credits:
+        out.append("*Pictures: " + "; ".join(credits) + ".*")
+    return "\n\n".join(out)
 
 
 def gaian_today():
@@ -75,7 +95,9 @@ def gaian_today():
     return f"{month} {day}, {year + 10000} GE"
 
 
-def main(out, volume=None):
+def main(out, volume=None, pictures=True):
+    if not pictures:   # the plain-text book
+        PICTURES.clear()
     # A volume is one month-book on its own, for Amazon (Emma, 2026-11-10: "I want to publish each book of the Gaiad
     # independently on Amazon as like The Gaiad: Sagittarius: Book of Yarn").
     months = [volume] if volume else MONTHS
@@ -116,6 +138,8 @@ if __name__ == "__main__":
         if sys.argv[2] not in MONTHS:
             sys.exit(f"no month {sys.argv[2]!r}; one of {', '.join(MONTHS)}")
         main(sys.argv[3], volume=sys.argv[2])
+    elif sys.argv[1:2] == ["--no-pictures"]:   # --no-pictures out.md
+        main(sys.argv[2], pictures=False)
     elif sys.argv[1:] == ["--months"]:
         print(" ".join(MONTHS))
     else:
