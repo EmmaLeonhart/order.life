@@ -88,7 +88,9 @@ function Pandoc(doc)
         end
         after_month = false
       end
-      if verse_picture(b) and out[#out].t == "Para" then
+      if verse_picture(b) and out[#out].t == "RawBlock" and out[#out].text == "])]" then
+        table.insert(out, #out, full_width(b))   -- a second picture of the same stanza goes under the first
+      elseif verse_picture(b) and out[#out].t == "Para" then
         -- The stanza on the left, its picture on the right, kept together on one page.
         local stanza = table.remove(out)
         out[#out + 1] = typst("#block(breakable: false)[#grid(columns: (1fr, 38%), column-gutter: 1em, [")
