@@ -2,9 +2,8 @@
 
 import argparse
 
-from gaian_calendar import GaianDate
-
 from . import __version__
+from .calendar import GaianDate
 
 
 def main(argv=None):

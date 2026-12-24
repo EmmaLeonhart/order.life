@@ -1,3 +1,3 @@
 """Tools for the Gaiad and the Gaian calendar."""
 
-__version__ = "0.0.1"
+__version__ = "0.0.2"
