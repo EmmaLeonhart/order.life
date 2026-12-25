@@ -125,6 +125,11 @@ def when(v):
 
 
 NAMES = {}
+# given names, family names and patronymics from Wikidata (Emma, 2026-12-25: yes), used only while the item still has that Wikidata id
+for l in open(SRC + "wikidata-names.tsv", encoding="utf-8").read().splitlines()[1:]:
+    q, _, w, given, family_, patr = l.removeprefix("in:").split("\t")
+    if q in W and w.removeprefix("wd:") in values(W[q], "P1"):
+        NAMES[q] = (given, family_, patr, "")
 NAMES["Q2"] = ("Emma", "Leonhart", "", "")                                         # her own name: her Wikidata item is never read for this
 
 
