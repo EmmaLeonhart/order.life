@@ -2,8 +2,8 @@
  "pageid": 38654,
  "ns": 860,
  "title": "Item:Q6793",
- "lastrevid": 290647,
- "modified": "2026-12-22T04:53:18Z",
+ "lastrevid": 304059,
+ "modified": "2026-12-25T10:42:30Z",
  "type": "item",
  "id": "Q6793",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6793$DCDC32A3-6E27-4603-8C68-DEF0173A44D2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "cd57e265224a8c7c7cbc56198c79da4dd9327cc3",
+     "datavalue": {
+      "value": "Q160830",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a9e858973f1b45c1fc6d575bc14ebc0a526fc2ce",
+       "datavalue": {
+        "value": "Sarcopterygii",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6793$25CD5677-6492-4752-B561-A1C45E0E7FDC",
     "rank": "normal"
    }
   ]

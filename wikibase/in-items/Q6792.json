@@ -2,8 +2,8 @@
  "pageid": 38653,
  "ns": 860,
  "title": "Item:Q6792",
- "lastrevid": 290643,
- "modified": "2026-12-22T04:52:26Z",
+ "lastrevid": 304058,
+ "modified": "2026-12-25T10:41:59Z",
  "type": "item",
  "id": "Q6792",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6792$2550721F-AD70-4E1A-BBBA-7B7DEE389E3F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d71b518903ea959b1bfe597ea601a241a0f95533",
+     "datavalue": {
+      "value": "Q18761590",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7e265478f4d61620a0628d2845575f21ae931d5c",
+       "datavalue": {
+        "value": "Janusiscus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6792$DC5C395E-B56A-44BA-8F00-5F930430AA6B",
     "rank": "normal"
    }
   ]

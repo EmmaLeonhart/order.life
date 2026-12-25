@@ -2,8 +2,8 @@
  "pageid": 38987,
  "ns": 860,
  "title": "Item:Q7125",
- "lastrevid": 294160,
- "modified": "2026-12-22T18:07:46Z",
+ "lastrevid": 303366,
+ "modified": "2026-12-25T08:00:32Z",
  "type": "item",
  "id": "Q7125",
  "labels": {
@@ -229,6 +229,44 @@
     },
     "type": "statement",
     "id": "Q7125$8834C86C-F161-4447-8573-0C45F55F5E79",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eda856f7e2f690542f6c0fddb6f6954d99d9d092",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1062,
+       "id": "Q1062"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$00CFA780-33B3-4E98-974B-C1403CF90E21",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2de624a57aa87d0f34a302dd445ea754bfd77019",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7128,
+       "id": "Q7128"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7125$9FDB101E-0020-476B-B18A-2CA8EB3D1559",
     "rank": "normal"
    }
   ]

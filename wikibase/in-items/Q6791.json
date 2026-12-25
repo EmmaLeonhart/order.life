@@ -2,8 +2,8 @@
  "pageid": 38652,
  "ns": 860,
  "title": "Item:Q6791",
- "lastrevid": 290641,
- "modified": "2026-12-22T04:52:03Z",
+ "lastrevid": 304057,
+ "modified": "2026-12-25T10:41:33Z",
  "type": "item",
  "id": "Q6791",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6791$546397CD-829B-4DC7-9488-F47B6F045B6E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8cd5a2a18cbf4d51275a4ee10a446954900108a1",
+     "datavalue": {
+      "value": "Q14947364",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9794ee9b0833df6a484a6075366f326f211ad892",
+       "datavalue": {
+        "value": "Entelognathus primordialis",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6791$0BF4B25B-E97F-43EB-970D-4AE9636C73EA",
     "rank": "normal"
    }
   ]

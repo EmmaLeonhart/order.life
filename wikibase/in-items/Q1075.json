@@ -2,8 +2,8 @@
  "pageid": 29806,
  "ns": 860,
  "title": "Item:Q1075",
- "lastrevid": 294333,
- "modified": "2026-12-22T18:25:14Z",
+ "lastrevid": 303911,
+ "modified": "2026-12-25T10:06:49Z",
  "type": "item",
  "id": "Q1075",
  "labels": {
@@ -15,7 +15,7 @@
  "descriptions": {
   "en": {
    "language": "en",
-   "value": "of Pelyon, father of Gorgo and Cynos (parent link to Pelyon to add), in the Gaiad (chapter 64)"
+   "value": "of Pelyon, father of Gorgo and Cynos, in the Gaiad (chapter 64)"
   }
  },
  "aliases": {},
@@ -165,6 +165,44 @@
     "type": "statement",
     "id": "Q1075$B6DAF684-56EF-4A7F-B989-539B96EBCB75",
     "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5ba071a54838aa0878ef0fbdb8ab0bef710f0825",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1108,
+       "id": "Q1108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1075$F579C15E-7268-426D-9022-132447FE3DFC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5d9c262e04b8a0059ca51589c12d6aa3adcf8ee2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7166,
+       "id": "Q7166"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1075$E3F61676-F30C-4AD8-BD56-C5E32996A091",
+    "rank": "normal"
    }
   ],
   "P22": [
@@ -242,20 +280,6 @@
          "entity-type": "item",
          "numeric-id": 3549,
          "id": "Q3549"
-        },
-        "type": "wikibase-entityid"
-       },
-       "datatype": "wikibase-item"
-      },
-      {
-       "snaktype": "value",
-       "property": "P2868",
-       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
-       "datavalue": {
-        "value": {
-         "entity-type": "item",
-         "numeric-id": 3552,
-         "id": "Q3552"
         },
         "type": "wikibase-entityid"
        },

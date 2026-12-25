@@ -2,8 +2,8 @@
  "pageid": 38540,
  "ns": 860,
  "title": "Item:Q6747",
- "lastrevid": 290183,
- "modified": "2026-12-20T10:44:58Z",
+ "lastrevid": 304078,
+ "modified": "2026-12-25T10:46:38Z",
  "type": "item",
  "id": "Q6747",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6747$2985746D-B411-44EB-A731-1D8C1A8C068F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f411c0505987064894062b025eab46a12c599605",
+     "datavalue": {
+      "value": "Q21368797",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "503a5d1f9ac256d6b3aaa2059762f9c6058cc566",
+       "datavalue": {
+        "value": "Luolishania",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6747$AEC7EEAF-73FE-4482-BE14-2FAEA31239AE",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "49129606523c0a0216da3206c53caabafc77bd37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 703,
+       "id": "Q703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6747$1C45D03F-44FF-4BF0-9419-FCE060017F72",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 29853,
  "ns": 860,
  "title": "Item:Q1122",
- "lastrevid": 303075,
- "modified": "2026-12-25T06:53:49Z",
+ "lastrevid": 303947,
+ "modified": "2026-12-25T10:15:05Z",
  "type": "item",
  "id": "Q1122",
  "labels": {
@@ -15,7 +15,7 @@
  "descriptions": {
   "en": {
    "language": "en",
-   "value": "of Deinos, the meat-eaters (parent link to Deinos to add), in the Gaiad (chapter 88)"
+   "value": "of Deinos, the meat-eaters, in the Gaiad (chapter 88)"
   }
  },
  "aliases": {},
@@ -112,20 +112,6 @@
          "entity-type": "item",
          "numeric-id": 3549,
          "id": "Q3549"
-        },
-        "type": "wikibase-entityid"
-       },
-       "datatype": "wikibase-item"
-      },
-      {
-       "snaktype": "value",
-       "property": "P2868",
-       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
-       "datavalue": {
-        "value": {
-         "entity-type": "item",
-         "numeric-id": 3552,
-         "id": "Q3552"
         },
         "type": "wikibase-entityid"
        },
@@ -726,6 +712,82 @@
     },
     "type": "statement",
     "id": "Q1122$13F3D856-739B-496D-AED2-101E0B232A7B",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "af6038aa1c0e0afdae1b0150728abebef014f6c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1139,
+       "id": "Q1139"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1122$B36C2887-622D-43A2-8E5D-1ECF5F3FE394",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "acf9886d6a0857da4549c8eb0b6c186b775a299f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7196,
+       "id": "Q7196"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1122$777BEFF2-D2B3-4AF4-80B5-B864AC12DAB2",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cbf54395a9fd15dc650ace0bc1c6e0303eea4d1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1140,
+       "id": "Q1140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1122$8506FADC-B466-462F-A2D9-6122186B51E5",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "efde980c9fcd760e6db9ec66dd9580ede32cf9ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7197,
+       "id": "Q7197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1122$FDDCCFB3-14AF-48D5-A94B-01D3683CE730",
     "rank": "normal"
    }
   ]

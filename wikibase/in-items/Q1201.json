@@ -2,8 +2,8 @@
  "pageid": 29932,
  "ns": 860,
  "title": "Item:Q1201",
- "lastrevid": 302686,
- "modified": "2026-12-25T05:48:21Z",
+ "lastrevid": 304026,
+ "modified": "2026-12-25T10:33:18Z",
  "type": "item",
  "id": "Q1201",
  "labels": {
@@ -65,20 +65,6 @@
          "entity-type": "item",
          "numeric-id": 3549,
          "id": "Q3549"
-        },
-        "type": "wikibase-entityid"
-       },
-       "datatype": "wikibase-item"
-      },
-      {
-       "snaktype": "value",
-       "property": "P2868",
-       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
-       "datavalue": {
-        "value": {
-         "entity-type": "item",
-         "numeric-id": 3552,
-         "id": "Q3552"
         },
         "type": "wikibase-entityid"
        },
@@ -897,6 +883,143 @@
       ]
      }
     ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b9ffc847389febba85f1d79321bf97d8de0a69d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6827,
+       "id": "Q6827"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$2BDA65AD-6048-4A64-A363-FA1FBBB33A82",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3025680c59e47075b6c85006330f382dea69a16a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1202,
+       "id": "Q1202"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$50512192-C745-4AE4-B7DC-3681A771C609",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26f8963541f7abbb81e88ab0b4950bc2bde9c499",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7253,
+       "id": "Q7253"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$C7F7AC34-5F1A-4DA5-B160-B24911F6606C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dca3d57547caf97667c676d8a15e93eca5f5cffe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1203,
+       "id": "Q1203"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$0A11EA7C-0E4A-430F-A180-BF5AFADC096F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "82cede729a5fac983adfe8d7086dc819d1d8775e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7254,
+       "id": "Q7254"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$2D5068A1-4EEC-419E-A8F5-DB605376E5E4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "415677a31ddcab03cce2092203d2d419e042bb27",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1204,
+       "id": "Q1204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$4759B85B-384E-4BA3-9098-83FA9DB902E3",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c5943668ab627e4438a4609119bad1341446a64a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7255,
+       "id": "Q7255"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1201$27388C9A-898D-4AA4-B4F5-FB014E6F5A9B",
+    "rank": "normal"
    }
   ]
  },

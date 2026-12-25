@@ -2,8 +2,8 @@
  "pageid": 29927,
  "ns": 860,
  "title": "Item:Q1196",
- "lastrevid": 302801,
- "modified": "2026-12-25T06:02:11Z",
+ "lastrevid": 304021,
+ "modified": "2026-12-25T10:32:17Z",
  "type": "item",
  "id": "Q1196",
  "labels": {
@@ -65,20 +65,6 @@
          "entity-type": "item",
          "numeric-id": 3549,
          "id": "Q3549"
-        },
-        "type": "wikibase-entityid"
-       },
-       "datatype": "wikibase-item"
-      },
-      {
-       "snaktype": "value",
-       "property": "P2868",
-       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
-       "datavalue": {
-        "value": {
-         "entity-type": "item",
-         "numeric-id": 3552,
-         "id": "Q3552"
         },
         "type": "wikibase-entityid"
        },
@@ -499,6 +485,143 @@
     },
     "type": "statement",
     "id": "Q1196$72988C4D-7091-4B6B-BB50-BC21365A4693",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "cabd9af6c88e3c90dd09cdabc219f97203efb8bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6825,
+       "id": "Q6825"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$D13B441C-DEF3-48D3-8528-4A73174C04DF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e0c78594a0cf88af6911211e1cc5afa4324409c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1197,
+       "id": "Q1197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$C473C5FE-60BA-42C7-953C-98967565DD5A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "70b386d8b1fb5997ef2759130219611d481e60ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7249,
+       "id": "Q7249"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$5174FF59-4D19-4B2F-A691-2A98D2B553F6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ca88c8513f6cd4a8ad7c28bd0082ca23e362bc5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1198,
+       "id": "Q1198"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$B7438439-29D2-4E81-84F0-314912064F14",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c0299404279e79d24c11d3ee384e155628a984bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7250,
+       "id": "Q7250"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$D6CA376F-23F7-48A1-9BF6-F27B657D84D7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8c3d5f48b653d9391440e6f813d34ff18381a87f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1199,
+       "id": "Q1199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$1F846433-C411-4D41-BD4E-DA0E15C07F9C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "91fda74b99f12289e405b9d7de894445b4a8836c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7251,
+       "id": "Q7251"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1196$535EB702-8E6D-4FC0-8204-CF3CA2DEEB77",
     "rank": "normal"
    }
   ]

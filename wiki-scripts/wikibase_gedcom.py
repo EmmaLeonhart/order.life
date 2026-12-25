@@ -18,10 +18,13 @@ would rebuild the gedcom file"; below Adam the tree the site already had is "muc
    on the permanent id (P48).
 3. Whoever the tree gives Adam and Eve as parents or ancestors is left out: above them the Wikibase is the authority.
 4. Someone who may be living is written as "Living", with sex and links only (Emma's own record excepted): this repo is public.
+5. --keys writes the keys table (Emma, 2026-12-24: "you have to build a keys table thing"): one row per person of the finished
+   file, with the GEDCOM id, the Wikibase item, the permanent id and the Wikidata, FamilySearch, Geni and old Wikibase ids. It is
+   read off the finished records, so it is what the joins really did. People written as "Living" are not in it.
 Reads files in this repo only. The run stops if a link is broken. People who come out as their own ancestor are listed in
 the --loops file, and nothing is cut to hide them.
 """
-import argparse, collections, datetime, glob, json, os, re, sys
+import argparse, collections, datetime, glob, itertools, json, os, re, sys
 from concurrent.futures import ThreadPoolExecutor
 sys.stdout.reconfigure(encoding="utf-8")
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -30,6 +33,8 @@ EXPORTS = ["Gaiad/ancestry/emma-ancestry.ged", SRC + "adam-descendants.ged"]    
 ap = argparse.ArgumentParser()
 ap.add_argument("--items", default="wikibase/in-items"); ap.add_argument("--out", default="site/gaiad.ged")
 ap.add_argument("--loops", help="also list the people who come out as their own ancestor in this file")
+ap.add_argument("--keys", help="also write the keys table: one row per person, every id that person carries")
+ap.add_argument("--key-clashes", help="also list the ids that two different people carry in this file")
 a = ap.parse_args()
 os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
 
@@ -245,6 +250,8 @@ def possibly_living(own, fam):
 if "Q2" in W and label("Q2") == "Emma Leonhart":                                  # her own record in the export of her ancestors
     fsid["PFR5-LDS"] = "I2"
 taken = collections.Counter()
+SAME = [l.split("\t")[:2] for l in open(SRC + "same-person.tsv", encoding="utf-8").read().splitlines()[1:]]      # wd:Qn, the other id
+SAME = [(w.removeprefix("wd:"), y) for w, y in SAME]
 TOP = {x for x in ("I1214", "I1215") if x in records}                              # Adam and Eve
 assert len(TOP) == 2 and label("Q1214") == "Adam" and label("Q1215") == "Eve", "Adam and Eve are not where they were"
 for path in EXPORTS:
@@ -263,9 +270,25 @@ for path in EXPORTS:
         else:
             g = lambda t: [re.search(r"@([^@]+)@", l)[1] for l in b if l.startswith(f"1 {t} ")]
             fam[m[1]] = (g("HUSB")[:1], g("WIFE")[:1], g("CHIL"))
+    # one person written twice in a tree, once under each id: pairs checked on dates and relatives (same-person.tsv)
+    at = {}
+    for x, b in own.items():
+        for l, n in zip(b, b[1:]):
+            if l.startswith("1 EXID "):
+                at.setdefault(l[7:].strip(), x)
+    twin = {}                                                                     # tree id -> the tree id of the copy it joins
+    for w, y in SAME:
+        g, h = at.get(w), at.get(y)
+        if g and h and who[g] != who[h]:
+            keep, drop = (h, g) if re.match(r"I\d+$", who[h]) and who[h] in records else (g, h)
+            twin[drop] = keep
     # RootsMagic writes "nobody" as person 0
     fam = {f: tuple([x for x in side if x in who] for side in sides) for f, sides in fam.items()}
     living = possibly_living(own, fam)
+    for d, k in twin.items():
+        if d not in living and k not in living:
+            old, new = who[d], who[k]; taken["written twice, joined"] += 1
+            who.update({x: new for x, v in who.items() if v == old})
     # above Adam and Eve: every ancestor an export gives them, unless also a descendant of theirs
     up, down = collections.defaultdict(set), collections.defaultdict(set)
     for h, w, c in fam.values():
@@ -301,6 +324,19 @@ for path in EXPORTS:
             records[i].append("1 SOUR @TREES@")
         elif i in records:
             taken["in both trees"] += 1
+            if (x in twin or x in twin.values()) and "1 NAME Living" not in records[i]:                   # the copy read second brings its ids, its name, and dates the first lacks
+                r = records[i]; first = r[0][7:].replace("/", "").strip() if r[0].startswith("1 NAME") else ""
+                got = [l for l in block if l.startswith("1 NAME ")][:1]
+                if got and got[0] not in r:
+                    if first.upper() in ("", "NN", "N.N.", "UNKNOWN") or first.startswith("NN "):      # a real name goes before a placeholder
+                        r[:0] = got
+                    else:
+                        r += [got[0], "2 TYPE AKA"]
+                for j, l in enumerate(block):
+                    if l.startswith(("1 EXID ", "1 REFN old:", "1 UID ")) and l not in r:
+                        r += block[j:j + 2]
+                    elif re.match(r"1 (?:BIRT|DEAT)\b", l) and not any(z.startswith(l[:6]) for z in r):
+                        r += [l] + list(itertools.takewhile(lambda z: z[0] != "1", block[j + 1:]))
         else:
             if x in living:                                              # order.life is a public repo
                 block = ["1 NAME Living"] + [l for l in block if l.startswith("1 SEX ")]; taken["written as Living"] += 1
@@ -388,6 +424,38 @@ with open(a.loops or os.devnull, "w", encoding="utf-8", newline="\n") as fh:
     for j, ring in enumerate(sorted(loops, key=lambda r: (len(r), r)), 1):
         for i in ring:
             fh.write(f"{j}\t{i}\t{name(i)}\t{' '.join(sorted(parentsof[i] & set(ring)))}\n")
+
+KINDS = (("wikidata", "wikidata.org", "wd:"), ("familysearch", "familysearch.org", ""), ("geni", "geni.com", ""))
+holders = collections.defaultdict(set)                                            # (kind, id) -> the people who carry it
+table = []
+for i, r in records.items():
+    if "1 NAME Living" in r:
+        continue
+    k = collections.defaultdict(dict)                                             # dicts keep the order and drop repeats
+    for l, n in zip(r, r[1:] + [""]):
+        if l.startswith("1 EXID "):
+            for kind, site, ns in KINDS:
+                if site in n:
+                    k[kind][ns + l[7:].strip().removeprefix("wd:")] = 1
+        elif l.startswith("1 REFN old:"):
+            k["old_wikibase"][l[7:].strip()] = 1
+        elif l.startswith("1 UID "):
+            k["permanent_id"][l[6:].strip()] = 1
+    if i[1:].isdigit() and "Q" + i[1:] in W and i[0] == "I":
+        k["wikibase"]["in:Q" + i[1:]] = 1
+        for u in values(W["Q" + i[1:]], "P48"):
+            k["permanent_id"][u] = 1
+    for kind in ("wikidata", "familysearch", "geni", "permanent_id"):
+        for x in k[kind]:
+            holders[kind, x].add(i)
+    table.append([i, name(i).strip()] + [" ".join(k[c]) for c in ("wikibase", "permanent_id", "wikidata", "familysearch", "geni", "old_wikibase")])
+clashes = sorted((kind, x, sorted(v)) for (kind, x), v in holders.items() if len(v) > 1)
+for path, rows in ((a.keys, [["gedcom_id", "name", "wikibase", "permanent_id", "wikidata", "familysearch", "geni", "old_wikibase"]] + table),
+                   (a.key_clashes, [["kind", "id", "people", "names"]] + [[kind, x, " ".join(v), " | ".join(map(name, v))] for kind, x, v in clashes])):
+    if path:
+        with open(path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.writelines("\t".join(c.replace("\t", " ") for c in row) + "\n" for row in rows)
+print(f"keys table: {len(table)} people;", "ids carried by two people:", dict(collections.Counter(c[0] for c in clashes)) or "none")
 
 now = datetime.datetime.now()
 out = ["0 HEAD", "1 GEDC", "2 VERS 7.0", "1 SCHMA", "2 TAG _FSFTID https://order.life/gedcom/_FSFTID", "1 SOUR ORDERLIFE", "2 NAME The Gaiad - order.life",
