@@ -1,0 +1,114 @@
+{
+ "pageid": 40282,
+ "ns": 860,
+ "title": "Item:Q7327",
+ "lastrevid": 302875,
+ "modified": "2026-12-25T06:11:12Z",
+ "type": "item",
+ "id": "Q7327",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sandy's grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "unnamed child of Aristotle, in the Gaiad (chapter 45)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7327$C4FD12B1-41DB-4745-A50D-BF64DDA13E1C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "96b0129e17a7cf3fecd8e9cfdf439a9548fc32a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7326,
+       "id": "Q7326"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7327$551E116E-5202-420E-AC6E-928B3CF69CEF",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e26eec303ce3920fe52a973cb493d61427eeb5f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7328,
+       "id": "Q7328"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7327$28EE8C9D-4AA9-4FF7-9BC0-88B81F3547D4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -2,8 +2,8 @@
  "pageid": 38506,
  "ns": 860,
  "title": "Item:Q6713",
- "lastrevid": 289672,
- "modified": "2026-12-20T09:13:56Z",
+ "lastrevid": 302282,
+ "modified": "2026-12-24T09:09:15Z",
  "type": "item",
  "id": "Q6713",
  "labels": {
@@ -181,6 +181,61 @@
     },
     "type": "statement",
     "id": "Q6713$90A19177-40AF-443F-899D-97EC54020662",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4996d2332e8fefc18baf3580ae874fb40a07bdaa",
+     "datavalue": {
+      "value": "Q448746",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e2c5f37979d50e28bd51ff0825b40fe7ac98f2ab",
+       "datavalue": {
+        "value": "Alveolate",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6713$2C909AD6-A21D-4992-A2FE-1865159C3516",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5b0f8e65a5f36fc1c41c17c46f786992ae871d96",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 187,
+       "id": "Q187"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6713$9398535B-228C-478E-B9D1-E1A9D856A360",
     "rank": "normal"
    }
   ]

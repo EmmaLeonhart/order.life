@@ -1,0 +1,135 @@
+{
+ "pageid": 40281,
+ "ns": 860,
+ "title": "Item:Q7326",
+ "lastrevid": 302874,
+ "modified": "2026-12-25T06:11:04Z",
+ "type": "item",
+ "id": "Q7326",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aristotle (ch 45)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Echinos' elder son, the sea urchin of the lantern, in the Gaiad (chapter 45)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7326$69A7E2D8-0D82-4C22-951D-1BD390073E6B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "67d186c5479a29ea2f45e5df1e91938d7411713c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 825,
+       "id": "Q825"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7326$C42ECFF8-242B-4881-A1C5-3929B8B5F8CE",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1f62c0c6a9b48f8bec3572fa0c558374c66559bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7030,
+       "id": "Q7030"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7326$FD861025-B740-4659-82E3-C31D3701E5E6",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4b0cf4eb9c5744bdef95a4d33f6bc4fff2a7a5a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7327,
+       "id": "Q7327"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7326$D02558FB-D0C7-43A0-8293-AC66598395A6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

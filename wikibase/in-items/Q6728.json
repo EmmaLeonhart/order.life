@@ -2,8 +2,8 @@
  "pageid": 38521,
  "ns": 860,
  "title": "Item:Q6728",
- "lastrevid": 289687,
- "modified": "2026-12-20T09:15:33Z",
+ "lastrevid": 302296,
+ "modified": "2026-12-24T09:10:54Z",
  "type": "item",
  "id": "Q6728",
  "labels": {
@@ -181,6 +181,61 @@
     },
     "type": "statement",
     "id": "Q6728$C415609D-28F0-4A2F-A48F-4A083F15B1BB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ca88e2e9bd8151aeb3cc9abb51f0d71da36cd397",
+     "datavalue": {
+      "value": "Q15129670",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ecb85a084c5630ff4cd67e0ef83b3ca7923bd7fd",
+       "datavalue": {
+        "value": "Cristidiscoidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6728$FB4D22BB-7C84-471D-86A8-A06A5AA3F8F0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "763974baf552e8f85a5db0b0260cb235e630c949",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6723,
+       "id": "Q6723"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6728$F71A5992-4882-4BDD-9582-85DC2140DB12",
     "rank": "normal"
    }
   ]

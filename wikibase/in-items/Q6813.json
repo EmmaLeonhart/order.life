@@ -2,8 +2,8 @@
  "pageid": 38674,
  "ns": 860,
  "title": "Item:Q6813",
- "lastrevid": 290687,
- "modified": "2026-12-22T05:01:06Z",
+ "lastrevid": 302212,
+ "modified": "2026-12-24T08:55:31Z",
  "type": "item",
  "id": "Q6813",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6813$1F785732-3A30-4E2F-A13F-F6D3AA5A8707",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "be1d1c3373c4c2a2e6be3271638b6759ab5e1538",
+     "datavalue": {
+      "value": "Q189069",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "bda501e399ebc9fb73d613c12de41d156395ab30",
+       "datavalue": {
+        "value": "Synapsida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6813$706764D8-06F7-42AC-A5DA-EDA089B8D22C",
     "rank": "normal"
    }
   ]

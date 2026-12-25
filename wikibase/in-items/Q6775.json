@@ -2,8 +2,8 @@
  "pageid": 38636,
  "ns": 860,
  "title": "Item:Q6775",
- "lastrevid": 290609,
- "modified": "2026-12-22T04:45:54Z",
+ "lastrevid": 302277,
+ "modified": "2026-12-24T09:08:24Z",
  "type": "item",
  "id": "Q6775",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6775$E8663A37-C089-4462-8511-AC5788F2FB6F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c4c2936338ba210a0196c7948afd9cc4fe780a64",
+     "datavalue": {
+      "value": "Q285132",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "07c10cf0959464e2a9d7357a229daf3a18e2c1ec",
+       "datavalue": {
+        "value": "Haikouichthys",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6775$74B74636-F1B1-4B77-8B8A-F4870D8E701E",
     "rank": "normal"
    }
   ]

@@ -1,0 +1,114 @@
+{
+ "pageid": 40238,
+ "ns": 860,
+ "title": "Item:Q7283",
+ "lastrevid": 302539,
+ "modified": "2026-12-25T05:29:22Z",
+ "type": "item",
+ "id": "Q7283",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neo's grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Neo's great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7283$99627EBF-5265-4A27-A54B-4770A89D0AD7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c4b697d48ef8e4af9612d0ccfc55470c491c5071",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7282,
+       "id": "Q7282"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7283$1974BA8B-D416-4191-B968-87F1B52E2437",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7688399542a6d7eee061ca63cfc09e97242cdf09",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7284,
+       "id": "Q7284"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7283$E8EEFA80-BE2F-4B32-BCED-071BD40A1E00",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

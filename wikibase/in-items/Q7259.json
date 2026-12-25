@@ -1,0 +1,280 @@
+{
+ "pageid": 40214,
+ "ns": 860,
+ "title": "Item:Q7259",
+ "lastrevid": 302419,
+ "modified": "2026-12-25T05:11:33Z",
+ "type": "item",
+ "id": "Q7259",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kimberella (king)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Spiralius, a king whose tomb is still visited, in the Gaiad (chapter 33)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$0F90C639-05F3-4C9C-9C7C-ED7BD54C9B02",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "373b7b4befb27e76f78682245ef91ec92bf26f7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 390,
+       "id": "Q390"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$7DA2FFE2-95C5-4F8E-85C7-916564DA0EE8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "450b990f3c6c3608335de04b1e0885c428db532d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6761,
+       "id": "Q6761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$E87C464D-3D9B-4797-ACB0-BB86BBD8188F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "63831b62e04c776da3cb08e0e0dc5f6b8d14dd9b",
+     "datavalue": {
+      "value": "Q135367",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "eb3dc23a6f627ad9cd24f3dcb6f59b6cff4225cf",
+       "datavalue": {
+        "value": "Kimberella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7259$78D873E5-1D09-4618-9D9A-A8C0EAE07FB5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b757205fe10d024250b67f7372bc7811b1d5e6e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7261,
+       "id": "Q7261"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$CE6126C5-945D-4353-8A76-B67179B19EE8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "41c01b0471ee2d75dd58d9022363abccd10e4f14",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7262,
+       "id": "Q7262"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$07D3FC0C-0A2B-4981-92A8-8D114CE32C3F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4c74ec4578dabad1faa4d1e668846ae26534fdba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7260,
+       "id": "Q7260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$9BE42C94-1234-437A-95FE-CF747F65D682",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5a2c370f1ac3d5bd8b7f26ba21cc54adc9b4b6eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7260,
+       "id": "Q7260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7259$20765B30-A2BA-46E4-B814-FC3A3DD81763",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -2,8 +2,8 @@
  "pageid": 39074,
  "ns": 860,
  "title": "Item:Q7212",
- "lastrevid": 292890,
- "modified": "2026-12-22T16:00:22Z",
+ "lastrevid": 303119,
+ "modified": "2026-12-25T07:03:58Z",
  "type": "item",
  "id": "Q7212",
  "labels": {
@@ -130,6 +130,84 @@
      "P1810"
     ],
     "id": "Q7212$8B521DA3-FAE1-4AEF-9E5E-FFD0289D6F3F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b8d3de39d6fe0828c6525915bbf44ec95f07ef08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1156,
+       "id": "Q1156"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7212$DB5CA204-3AB3-4822-B3B6-A785B6888040",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "74babfe4bef00370173deda3ddb9dac570b6f71d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7213,
+       "id": "Q7213"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7212$4A21763D-5211-4BC4-AEF9-F759867AF6CF",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4256e93dabc04b6950247964bd86b54aa93fea6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1157,
+       "id": "Q1157"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7212$37207F18-7A7E-4F3C-BCDE-A8E48572AD61",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "86064227896209054f97cdb768eb5e2bae57e68f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7214,
+       "id": "Q7214"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7212$BA363B08-109C-42B1-802B-3A2BE58F35CC",
     "rank": "normal"
    }
   ]

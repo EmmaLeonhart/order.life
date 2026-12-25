@@ -2,8 +2,8 @@
  "pageid": 38525,
  "ns": 860,
  "title": "Item:Q6732",
- "lastrevid": 289691,
- "modified": "2026-12-20T09:16:14Z",
+ "lastrevid": 302300,
+ "modified": "2026-12-24T09:11:24Z",
  "type": "item",
  "id": "Q6732",
  "labels": {
@@ -181,6 +181,61 @@
     },
     "type": "statement",
     "id": "Q6732$27B32DAA-0D75-49A8-A19D-5D6ADBAB06B4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8853fbd7ad3822e12b798b5ce2939275b67dfcca",
+     "datavalue": {
+      "value": "Q853084",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0d175f2e4d59406e2f561db98041eafab30e597c",
+       "datavalue": {
+        "value": "Filasterea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6732$15A56C58-5855-4C86-B85A-DB1B9FAB0045",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c732f8cdeaad22590bb1cfd9f9f65715504380e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 221,
+       "id": "Q221"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6732$1A27E002-37B4-4BD3-9C03-D9F191E33390",
     "rank": "normal"
    }
   ]

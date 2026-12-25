@@ -2,8 +2,8 @@
  "pageid": 38524,
  "ns": 860,
  "title": "Item:Q6731",
- "lastrevid": 289690,
- "modified": "2026-12-20T09:16:08Z",
+ "lastrevid": 302254,
+ "modified": "2026-12-24T09:03:55Z",
  "type": "item",
  "id": "Q6731",
  "labels": {
@@ -143,6 +143,40 @@
     },
     "type": "statement",
     "id": "Q6731$DCAC5D05-BE9B-4A7D-A1ED-BD99311AAA11",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "465259a8da239165543d13a0e976596f6f6ee8a8",
+     "datavalue": {
+      "value": "Q133219",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "182a04a47101facbe0fc1056045badbbdf81da9d",
+       "datavalue": {
+        "value": "Charophyta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6731$E4B56EA6-858C-4091-99E3-7B2A4AEE8380",
     "rank": "normal"
    }
   ]

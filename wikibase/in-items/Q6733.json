@@ -2,8 +2,8 @@
  "pageid": 38526,
  "ns": 860,
  "title": "Item:Q6733",
- "lastrevid": 289692,
- "modified": "2026-12-20T09:16:20Z",
+ "lastrevid": 302931,
+ "modified": "2026-12-25T06:18:07Z",
  "type": "item",
  "id": "Q6733",
  "labels": {
@@ -181,6 +181,80 @@
     },
     "type": "statement",
     "id": "Q6733$8E9E8571-564C-418D-ADE3-DF42C0F8BDEF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "4059f348e7bff9d54a44f636f9528555ff75a3d4",
+     "datavalue": {
+      "value": "Q764",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3ca6f013456c54d3798de18aa0fdc8ce7d738805",
+       "datavalue": {
+        "value": "fungi",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6733$CA36780D-EFD3-4B23-8F6F-7B61B9C05B5E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1930441e2b57ef73211ff35597c52ae5f097fae7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 898,
+       "id": "Q898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6733$F1DC0AF8-705D-41BA-80CC-420AECE30DD2",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4d21881e2e293a532ab72af4c2fdcd9acbcd07a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7070,
+       "id": "Q7070"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6733$04B440D8-B069-4AF2-9C96-DAC54E93D5FE",
     "rank": "normal"
    }
   ]

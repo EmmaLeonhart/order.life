@@ -1,0 +1,230 @@
+{
+ "pageid": 40277,
+ "ns": 860,
+ "title": "Item:Q7322",
+ "lastrevid": 302879,
+ "modified": "2026-12-25T06:11:44Z",
+ "type": "item",
+ "id": "Q7322",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chlorophyceus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Utico and father of Volvox, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$2773BBA1-8DF4-4D2E-9007-3A90551B14A6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9eecf097ca573bd132c341b1e6964477f57628c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 241,
+       "id": "Q241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$C91D9FC1-711A-460C-9AAB-639B44D5EF0F",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ca205da2c8773b6e7dacc2dc544f3ab6705a006f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6738,
+       "id": "Q6738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$D341A566-B0E8-4B66-B49D-4D4D5769F59E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d0fcf749bf6edace7d49ae5bb00ab22b31a3f2b5",
+     "datavalue": {
+      "value": "Q132609",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "ea52be496d4a1386dbe65c45c9a6c8bf8c2899a0",
+       "datavalue": {
+        "value": "Chlorophyceae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7322$B4664C88-FCB5-43FD-B4EC-2C63443AC0E2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9095f99ee7d09d0e34faa55b415fa74ac264d7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7323,
+       "id": "Q7323"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$81F35A0D-FBC4-4B3F-BC4A-33990438983C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e3bb991f6f7aa4dc0f13f1c2b32716336ec9fde5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7323,
+       "id": "Q7323"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$2902E12F-D87A-4234-9904-F6FFB5EB4C99",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4cc359ecaf46d9d1682a2fce5e4a5d1214fa7d6b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 667,
+       "id": "Q667"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$624BE832-2C7D-4224-89E7-4632B3628E14",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d7f8a38fdb32791033041596f66cf63f6e12f1c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6939,
+       "id": "Q6939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7322$82FA0AE1-5952-46BE-9940-472E1FDE32B9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

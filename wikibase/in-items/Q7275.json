@@ -1,0 +1,154 @@
+{
+ "pageid": 40230,
+ "ns": 860,
+ "title": "Item:Q7275",
+ "lastrevid": 302465,
+ "modified": "2026-12-25T05:17:26Z",
+ "type": "item",
+ "id": "Q7275",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cochaeus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cookson's son, father of Tracheus, in the old Gaiad family tree"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7275$B2D37C1D-CF4E-47F8-95E1-D735E17FA686",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "224a277276118fc001765d01657820b37b5ba7a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 896,
+       "id": "Q896"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7275$CC0AA7FF-8E48-4043-AF67-B01D4A59234B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "f219725c89f7c8475e05e13cea6672ee1338208e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7068,
+       "id": "Q7068"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7275$A182A4DF-99C1-4233-BC24-305E133E3137",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ab17ac1f2ee69af2c450680b8b8490b2c58f302e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 897,
+       "id": "Q897"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7275$93BC6760-DB71-4257-9C42-0CC88E53EA85",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "51e5219d3231ea4180019c7ee6614d56e2b4933d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7069,
+       "id": "Q7069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7275$F5B07FDE-0A73-4A31-A301-3051FD70C475",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -2,8 +2,8 @@
  "pageid": 38509,
  "ns": 860,
  "title": "Item:Q6716",
- "lastrevid": 290783,
- "modified": "2026-12-22T05:21:54Z",
+ "lastrevid": 302291,
+ "modified": "2026-12-24T09:10:18Z",
  "type": "item",
  "id": "Q6716",
  "labels": {
@@ -204,6 +204,59 @@
     },
     "type": "statement",
     "id": "Q6716$C58CB2CF-9862-4996-A0F3-A95BE33ED730",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "09d6c193879e308b8daa2b4fe62feb2054cb04d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6723,
+       "id": "Q6723"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6716$6C0DFA40-4F3A-4E02-A2E4-03F3A3C83FED",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b377357fa558292eab45b681be3b39ade2b41a19",
+     "datavalue": {
+      "value": "Q129021",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2e85a19c789cfb042f190df93a0509fa8a27b7ea",
+       "datavalue": {
+        "value": "Opisthokonta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6716$B811CF00-9A57-48CD-9292-EBE718EDD24A",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38563,
  "ns": 860,
  "title": "Item:Q6770",
- "lastrevid": 290768,
- "modified": "2026-12-22T05:18:48Z",
+ "lastrevid": 302276,
+ "modified": "2026-12-24T09:08:12Z",
  "type": "item",
  "id": "Q6770",
  "labels": {
@@ -223,6 +223,40 @@
     },
     "type": "statement",
     "id": "Q6770$3FD8DD54-41F2-4A08-BC49-41A0F9BC1D12",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e8541b4c178bf80a4775a32f86ca4de5425bc8c0",
+     "datavalue": {
+      "value": "Q25241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "3fa705c58ed00843c535c366489105341a28a0ff",
+       "datavalue": {
+        "value": "Vertebrata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6770$742D0AD2-B9FC-46C7-9CE9-5431A6CB6AB6",
     "rank": "normal"
    }
   ]

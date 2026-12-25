@@ -2,8 +2,8 @@
  "pageid": 38515,
  "ns": 860,
  "title": "Item:Q6722",
- "lastrevid": 289681,
- "modified": "2026-12-20T09:14:56Z",
+ "lastrevid": 302288,
+ "modified": "2026-12-24T09:09:58Z",
  "type": "item",
  "id": "Q6722",
  "labels": {
@@ -162,6 +162,61 @@
     },
     "type": "statement",
     "id": "Q6722$59B73876-E3ED-49A1-851C-DA4D85C36F9A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "48995125037756990eb6f80f5e8a386fb15faf86",
+     "datavalue": {
+      "value": "Q1415459",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c2f869a3398c2babb60931da5ea43afa450f6e42",
+       "datavalue": {
+        "value": "Filosa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6722$6E23501C-B7DD-4BEA-B9AD-FC57D4900E67",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "eaa528d6e3686b55f71a7b7de414484cac6d5095",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6717,
+       "id": "Q6717"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6722$E7C09117-4C35-477B-98B3-B624CABA1D09",
     "rank": "normal"
    }
   ]

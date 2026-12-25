@@ -2,8 +2,8 @@
  "pageid": 38693,
  "ns": 860,
  "title": "Item:Q6832",
- "lastrevid": 290724,
- "modified": "2026-12-22T05:07:54Z",
+ "lastrevid": 302227,
+ "modified": "2026-12-24T08:58:31Z",
  "type": "item",
  "id": "Q6832",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6832$8B5995D9-35D5-4B12-BD10-557CAF9B6043",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "475da6e41b13c0e79fc6888de734545abd645596",
+     "datavalue": {
+      "value": "Q103237",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "049c6e7395dcbdde5b6a2238bf2b8ce910e68fa0",
+       "datavalue": {
+        "value": "Australopithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6832$584DBD44-7092-46D8-B427-8FE1DF00DD66",
     "rank": "normal"
    }
   ]

@@ -1,0 +1,256 @@
+{
+ "pageid": 40216,
+ "ns": 860,
+ "title": "Item:Q7261",
+ "lastrevid": 302420,
+ "modified": "2026-12-25T05:11:42Z",
+ "type": "item",
+ "id": "Q7261",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odontogriphus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Kimberella the king, in the old Gaiad family tree"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$9D5C7CD3-AA02-4FB0-92DC-88755BD24F7D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "39942b2e95cb022f95911f551d9ddf2fadf60c2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7259,
+       "id": "Q7259"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$11C55204-BF56-4BA6-B912-061E9DB87D13",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "24b4825dcfa860c25c59fe754ab7fe68a16170be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7260,
+       "id": "Q7260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$5EB92E76-66CE-47B2-821D-8E58A62B5CC4",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "747225a499ce0371fc3dcc4bb4670bac9d81ab7b",
+     "datavalue": {
+      "value": "Q20672324",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "18f9799568926574a948b8d19f30b312af96d9f5",
+       "datavalue": {
+        "value": "Odontogriphus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7261$7560CB30-4963-4191-9C71-EF1875224AB5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "94e4af30b6b9ef3b01c393e96c19a8d59731cd70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7263,
+       "id": "Q7263"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$7B05A836-E2DA-422E-A06D-B24416B828A8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ef636375ba93268e40b458ae00b123c20885dbcb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7264,
+       "id": "Q7264"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$F91E3F99-EB0E-4DC1-96CB-7F6F9FD33FAA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d6bd2057da9f77db5d511f502959c14d56b36433",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7262,
+       "id": "Q7262"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$D8368BEA-B563-4450-95EA-8DE02BE5A280",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ab24caeb4b10e38f904bec02252c76e85bc17d78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7262,
+       "id": "Q7262"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7261$5EB58E75-E6D8-41A2-BEE7-3C9087B4EBF6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

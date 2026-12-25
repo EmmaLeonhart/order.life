@@ -2,8 +2,8 @@
  "pageid": 38505,
  "ns": 860,
  "title": "Item:Q6712",
- "lastrevid": 289671,
- "modified": "2026-12-20T09:13:50Z",
+ "lastrevid": 302233,
+ "modified": "2026-12-24T08:59:43Z",
  "type": "item",
  "id": "Q6712",
  "labels": {
@@ -202,6 +202,40 @@
     },
     "type": "statement",
     "id": "Q6712$40F9D2E9-29DA-465B-B5EA-210FBB0238AD",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "980b6f9fef3ae97c011630625502464ca3a664d5",
+     "datavalue": {
+      "value": "Q131116",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "9ce9b10f8f7f2a34a553813ff5fc5595a98a8b0e",
+       "datavalue": {
+        "value": "Glaucophyta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6712$7857248E-AACA-4407-BA8A-7C2894CC04E0",
     "rank": "normal"
    }
   ]

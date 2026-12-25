@@ -1,0 +1,107 @@
+{
+ "pageid": 40283,
+ "ns": 860,
+ "title": "Item:Q7328",
+ "lastrevid": 302889,
+ "modified": "2026-12-25T06:12:57Z",
+ "type": "item",
+ "id": "Q7328",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sandy's parent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "unnamed grandchild of Aristotle, in the Gaiad (chapter 45)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7328$892EF44E-A2A5-4205-9E58-8EC6E7070D12",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4621170893804524ae7af7ba82a4b10da9d5db78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7327,
+       "id": "Q7327"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7328$F5ADEA37-553B-4909-9E83-67A6B1B56F75",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c8bac1b9b2811e90b5908a821d06de4264d8fb76",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 832,
+       "id": "Q832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7328$F7AE79B6-A3BB-48EC-AFB5-B1517A83022A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cc1d7dab9f931146d3245af20997f0a8aef45608",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7032,
+       "id": "Q7032"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7328$EC36A0CF-E5A0-46C8-B199-573D45DF2341",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

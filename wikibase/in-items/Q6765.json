@@ -2,8 +2,8 @@
  "pageid": 38558,
  "ns": 860,
  "title": "Item:Q6765",
- "lastrevid": 290254,
- "modified": "2026-12-20T10:52:12Z",
+ "lastrevid": 302320,
+ "modified": "2026-12-24T09:13:48Z",
  "type": "item",
  "id": "Q6765",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6765$48D16124-2DE6-4677-B19D-2016E860B481",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "10e785f02801855c281f015dd0a56c16ea59267a",
+     "datavalue": {
+      "value": "Q174301",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "c6284e242512a775bedd96699656fb42819c2591",
+       "datavalue": {
+        "value": "Hemichordata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6765$2E51CF1D-566D-4FE8-A84F-920B0DAF4B17",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "518d5919adbd27a82d28638d15d7f9fdaedd5706",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6762,
+       "id": "Q6762"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6765$6709DE2E-C827-4CED-8E7A-41BC9F82227F",
     "rank": "normal"
    }
   ]

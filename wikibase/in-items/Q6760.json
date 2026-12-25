@@ -2,8 +2,8 @@
  "pageid": 38553,
  "ns": 860,
  "title": "Item:Q6760",
- "lastrevid": 290237,
- "modified": "2026-12-20T10:50:29Z",
+ "lastrevid": 302312,
+ "modified": "2026-12-24T09:12:51Z",
  "type": "item",
  "id": "Q6760",
  "labels": {
@@ -162,6 +162,61 @@
     },
     "type": "statement",
     "id": "Q6760$0EDC7277-A581-4816-8BF5-33702FA36A95",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5b70e24102a9ae51af847f005460707aa2b78f42",
+     "datavalue": {
+      "value": "Q5176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "62a96c66623144c1899091ca82e9be0502c025b5",
+       "datavalue": {
+        "value": "Ecdysozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6760$D64CF8C1-EBDD-403A-8845-9DB754F44008",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "55c61a54ff23acc2cc4a98668d9c578857190618",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6759,
+       "id": "Q6759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6760$F96EABA2-1523-4190-BC4C-4BDC296EFD40",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38668,
  "ns": 860,
  "title": "Item:Q6807",
- "lastrevid": 290675,
- "modified": "2026-12-22T04:58:47Z",
+ "lastrevid": 302207,
+ "modified": "2026-12-24T08:54:28Z",
  "type": "item",
  "id": "Q6807",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6807$3BCC93A2-BCC6-4FF5-ADBC-7D4221793E3E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "61606a5250f4db66d16a075e2a73bc440e4a8bcf",
+     "datavalue": {
+      "value": "Q2323606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0a084808535cb9ce1dc149aec5ea0ebfeaa747ab",
+       "datavalue": {
+        "value": "Ventastega curonica",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6807$167D4F35-54B7-4A2C-8865-A11ADCA00493",
     "rank": "normal"
    }
   ]

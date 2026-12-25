@@ -2,8 +2,8 @@
  "pageid": 38559,
  "ns": 860,
  "title": "Item:Q6766",
- "lastrevid": 290255,
- "modified": "2026-12-20T10:52:19Z",
+ "lastrevid": 302272,
+ "modified": "2026-12-24T09:07:25Z",
  "type": "item",
  "id": "Q6766",
  "labels": {
@@ -162,6 +162,40 @@
     },
     "type": "statement",
     "id": "Q6766$2C68F212-BFD2-40D7-8EB2-B09179AB38A1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9e95dd321aecaed5b25423b86d8a3df73631416c",
+     "datavalue": {
+      "value": "Q5185",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "b8dd37cbb97b37b256eaee021ba640804b11b1ed",
+       "datavalue": {
+        "value": "Nematoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6766$74286F33-54FE-4122-9192-B483DF824CEC",
     "rank": "normal"
    }
   ]

@@ -1,0 +1,114 @@
+{
+ "pageid": 40235,
+ "ns": 860,
+ "title": "Item:Q7280",
+ "lastrevid": 302536,
+ "modified": "2026-12-25T05:29:02Z",
+ "type": "item",
+ "id": "Q7280",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neo's 3rd great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Neo's 4th great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7280$65C1BCDF-FDFD-4232-B473-37071C4AF6F7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e4fbb66a55bfe68ace73e7d9371e0d058decd01f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7279,
+       "id": "Q7279"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7280$860FEA62-B355-4120-A6EA-9B49A3DFC5F2",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d8e66b859d4c939f7df22060094495374441dbbd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7281,
+       "id": "Q7281"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7280$5FD233BD-EE2F-43B7-BA71-EB37A0B12942",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

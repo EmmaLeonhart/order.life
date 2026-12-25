@@ -1,0 +1,133 @@
+{
+ "pageid": 40279,
+ "ns": 860,
+ "title": "Item:Q7324",
+ "lastrevid": 302883,
+ "modified": "2026-12-25T06:12:13Z",
+ "type": "item",
+ "id": "Q7324",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paras (jellyfish)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Diplos and father of Myxo, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7324$3ED683B8-0557-4F8F-87A9-2C646C53C356",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7e8c74df5bbfa380817a36770bb9829cab7c35ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 379,
+       "id": "Q379"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7324$9497409D-79C7-4202-9756-84E583F22F9B",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bb69e9bf587baca2fc48c6b667771061d564a088",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 672,
+       "id": "Q672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7324$756C279B-4B85-44F2-A738-95D432AB3965",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fe2fc16962f8b443fd1ad6d2c2cd78ce53304c2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6941,
+       "id": "Q6941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7324$8F563CB7-ABD3-405B-B7A4-AB4EE82D866B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,114 @@
+{
+ "pageid": 40248,
+ "ns": 860,
+ "title": "Item:Q7293",
+ "lastrevid": 302550,
+ "modified": "2026-12-25T05:30:41Z",
+ "type": "item",
+ "id": "Q7293",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meiuron's parent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Meiuron's grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7293$F989A410-F79D-4EE4-BA7A-0F50B1B73B72",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "159ec38417bd6ec10866ad967fcbfd07abf906a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7292,
+       "id": "Q7292"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7293$DF09FA26-A2A7-4C4A-BB2E-03D8DD9C23A9",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ee4f87d8bc22add867cb1f6a0339d5acc6c3786e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 929,
+       "id": "Q929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7293$08172BE4-830F-469E-B815-A4D0196677FE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

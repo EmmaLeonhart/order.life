@@ -2,8 +2,8 @@
  "pageid": 38517,
  "ns": 860,
  "title": "Item:Q6724",
- "lastrevid": 290774,
- "modified": "2026-12-22T05:20:00Z",
+ "lastrevid": 302242,
+ "modified": "2026-12-24T09:01:31Z",
  "type": "item",
  "id": "Q6724",
  "labels": {
@@ -183,6 +183,40 @@
     },
     "type": "statement",
     "id": "Q6724$782F0473-0F7C-407D-A1D7-B3286C7217FF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "83182e34fb1efdeaa3d262571a225ddfa81c7ff5",
+     "datavalue": {
+      "value": "Q1205110",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "96dfa414281d15c28b5694eac8244a20da80a63b",
+       "datavalue": {
+        "value": "Holozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6724$F2DE5AE3-9421-48A8-9D6B-CD36FB3C4B45",
     "rank": "normal"
    }
   ]

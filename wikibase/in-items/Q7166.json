@@ -2,8 +2,8 @@
  "pageid": 39028,
  "ns": 860,
  "title": "Item:Q7166",
- "lastrevid": 292844,
- "modified": "2026-12-22T15:55:44Z",
+ "lastrevid": 303005,
+ "modified": "2026-12-25T06:27:09Z",
  "type": "item",
  "id": "Q7166",
  "labels": {
@@ -109,6 +109,67 @@
      "P1810"
     ],
     "id": "Q7166$92FFEDEB-657B-4F3D-9F88-0E609DDF84E7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63bdfded0482dc3afad964293bde6e8818a20f30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1075,
+       "id": "Q1075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7166$B76F1DA2-D327-4982-8F91-BF2233CEE874",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e39ca6c2483a851a8f64e060fd85f94d07119ba0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1109,
+       "id": "Q1109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7166$1BA04CF8-FEF2-48FF-9A86-2A79B87E8E41",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c903952115a6c076db93376c12a23bd30925047",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7167,
+       "id": "Q7167"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7166$8828B5DD-B765-4015-BD03-4EAE9ED665CE",
     "rank": "normal"
    }
   ]

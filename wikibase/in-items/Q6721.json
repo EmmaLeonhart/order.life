@@ -2,8 +2,8 @@
  "pageid": 38514,
  "ns": 860,
  "title": "Item:Q6721",
- "lastrevid": 289680,
- "modified": "2026-12-20T09:14:48Z",
+ "lastrevid": 302299,
+ "modified": "2026-12-24T09:11:16Z",
  "type": "item",
  "id": "Q6721",
  "labels": {
@@ -143,6 +143,82 @@
     },
     "type": "statement",
     "id": "Q6721$F332F5EE-3B5F-42A9-92F3-F24976A7CB2A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "dc65c7075da243dab3b1edb3c47963785c3ad606",
+     "datavalue": {
+      "value": "Q21381627",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a253f4e145f7f2395bcb7b55a57d400abed473c5",
+       "datavalue": {
+        "value": "Chlorophytina",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6721$A0163FFD-64BB-4EC8-809D-58630A52970B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "859e7f4a880fb8288366a368af3f1aaaa8205a3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6719,
+       "id": "Q6719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6721$01F8FF82-192F-4CE0-BA2D-DD02B1CEE84F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "06138c9f8407da43ae42b079753b2114e28f849b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6727,
+       "id": "Q6727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6721$0EB8C108-B721-498E-A4DE-30CA6A0A53D1",
     "rank": "normal"
    }
   ]

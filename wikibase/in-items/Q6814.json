@@ -2,8 +2,8 @@
  "pageid": 38675,
  "ns": 860,
  "title": "Item:Q6814",
- "lastrevid": 290689,
- "modified": "2026-12-22T05:01:28Z",
+ "lastrevid": 302213,
+ "modified": "2026-12-24T08:55:43Z",
  "type": "item",
  "id": "Q6814",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6814$66FD39AA-B588-47A3-AEE2-2EB65486CA22",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1e0f2060a33091b3e37fb02dc35d7cb934500b8a",
+     "datavalue": {
+      "value": "Q319520",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "d7988c5355b5b666f4a3004bfae3070ac28cb1bd",
+       "datavalue": {
+        "value": "Pelycosaur",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6814$64133A79-06F3-48AD-926D-994ADB37F0B3",
     "rank": "normal"
    }
   ]

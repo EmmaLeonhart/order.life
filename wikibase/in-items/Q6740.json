@@ -2,8 +2,8 @@
  "pageid": 38533,
  "ns": 860,
  "title": "Item:Q6740",
- "lastrevid": 290749,
- "modified": "2026-12-22T05:12:51Z",
+ "lastrevid": 302255,
+ "modified": "2026-12-24T09:04:06Z",
  "type": "item",
  "id": "Q6740",
  "labels": {
@@ -242,6 +242,40 @@
     },
     "type": "statement",
     "id": "Q6740$0B1E9596-296C-436A-BE07-71BD995BA0DF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "6eb28fc7df6cb301f0f1562b627cb63380d0f6e8",
+     "datavalue": {
+      "value": "Q151542",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1a2334a2d0a91e11c6519075c650e835ad17e585",
+       "datavalue": {
+        "value": "Metazoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6740$365C4E81-68FE-4B06-AC8B-9278D0A176D3",
     "rank": "normal"
    }
   ]

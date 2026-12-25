@@ -2,8 +2,8 @@
  "pageid": 38529,
  "ns": 860,
  "title": "Item:Q6736",
- "lastrevid": 289695,
- "modified": "2026-12-20T09:16:36Z",
+ "lastrevid": 302252,
+ "modified": "2026-12-24T09:03:33Z",
  "type": "item",
  "id": "Q6736",
  "labels": {
@@ -181,6 +181,40 @@
     },
     "type": "statement",
     "id": "Q6736$E0BF67BF-F548-4141-83CF-942D4C4CE2A9",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c95d0ba9079a1633dc14778af0b192807e8befe4",
+     "datavalue": {
+      "value": "Q148740",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "2b9b083d5ed19cd8271108c501395744d0cb060a",
+       "datavalue": {
+        "value": "Rozella",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6736$1261CBEE-B6BA-41BB-BD27-71DEA42A4FDD",
     "rank": "normal"
    }
   ]

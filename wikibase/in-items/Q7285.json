@@ -1,0 +1,114 @@
+{
+ "pageid": 40240,
+ "ns": 860,
+ "title": "Item:Q7285",
+ "lastrevid": 302542,
+ "modified": "2026-12-25T05:29:43Z",
+ "type": "item",
+ "id": "Q7285",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meiuron's 7th great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Thalasson, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7285$30CCD7B1-9E36-4AEF-8781-7777B795A5B7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "83780e367761228dcd38b5466c1529fb2bf61b16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 634,
+       "id": "Q634"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7285$95F62A1D-FF42-4DB0-849D-B44EC63A7C67",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "89a18187ac7961bcf321ca37b794e9916fc10c61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7286,
+       "id": "Q7286"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7285$256EF5B6-6A21-4DCC-ACE0-CCF0CB41247C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

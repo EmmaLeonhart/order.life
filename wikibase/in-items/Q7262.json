@@ -1,0 +1,199 @@
+{
+ "pageid": 40217,
+ "ns": 860,
+ "title": "Item:Q7262",
+ "lastrevid": 302366,
+ "modified": "2026-12-25T05:05:11Z",
+ "type": "item",
+ "id": "Q7262",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odontogripha"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$11F164B8-854F-4528-93AC-7D3EEE14E27E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4fa22809061908bbd7a1489eca3c7dedebdd7ef7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7261,
+       "id": "Q7261"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$32CF3902-23DC-40A3-893E-403059A83D58",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a362f0f33f8dc1951c2d3f2c8a7e9b47fab5fc4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7261,
+       "id": "Q7261"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$9B4E90ED-A9C1-4188-8E34-430D417AEC3E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "39942b2e95cb022f95911f551d9ddf2fadf60c2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7259,
+       "id": "Q7259"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$DD845198-4312-463D-A570-0A8D1DAEEC1A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "24b4825dcfa860c25c59fe754ab7fe68a16170be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7260,
+       "id": "Q7260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$9F3D7A14-6F8E-4D0E-BBB5-2220FC0C43EE",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "747225a499ce0371fc3dcc4bb4670bac9d81ab7b",
+     "datavalue": {
+      "value": "Q20672324",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "18f9799568926574a948b8d19f30b312af96d9f5",
+       "datavalue": {
+        "value": "Odontogriphus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7262$A8F1B46E-F96B-4806-930B-FF8A113C3FEF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "94e4af30b6b9ef3b01c393e96c19a8d59731cd70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7263,
+       "id": "Q7263"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$AED14C48-66B9-4EAE-B251-58700BADD1DD",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ef636375ba93268e40b458ae00b123c20885dbcb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7264,
+       "id": "Q7264"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7262$DCF87D57-21BA-4F06-9181-FFA696265C12",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

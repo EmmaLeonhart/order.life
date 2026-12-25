@@ -2,8 +2,8 @@
  "pageid": 38691,
  "ns": 860,
  "title": "Item:Q6830",
- "lastrevid": 290720,
- "modified": "2026-12-22T05:07:07Z",
+ "lastrevid": 302225,
+ "modified": "2026-12-24T08:58:07Z",
  "type": "item",
  "id": "Q6830",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6830$A6E55E85-C7D0-4036-A013-D0D4E2750711",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "46fef0525dc45670598140117b763d9aacfaac2c",
+     "datavalue": {
+      "value": "Q15103944",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6af184ff681173ea008371c7197e7b5d6010b70a",
+       "datavalue": {
+        "value": "Sahelanthropus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6830$D454C062-FD18-4C45-8027-9591C588BE71",
     "rank": "normal"
    }
   ]

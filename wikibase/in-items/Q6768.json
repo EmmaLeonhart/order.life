@@ -2,8 +2,8 @@
  "pageid": 38561,
  "ns": 860,
  "title": "Item:Q6768",
- "lastrevid": 292951,
- "modified": "2026-12-22T16:06:28Z",
+ "lastrevid": 302969,
+ "modified": "2026-12-25T06:22:47Z",
  "type": "item",
  "id": "Q6768",
  "labels": {
@@ -202,6 +202,99 @@
     },
     "type": "statement",
     "id": "Q6768$19ADD571-CE22-4C99-AAD1-95CAEDFB401C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "44c81d23ee685ae784f8c1928dc541b388fa1afe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 714,
+       "id": "Q714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6768$3DDDB350-E06C-48FB-818F-3FDA45640B0F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "602595e26c18ff0ad605840eac147847c27704d4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6958,
+       "id": "Q6958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6768$B514C056-B0BA-4D25-924A-3AF97043174E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fa3eebe7e36230a86a97cf1c7bfc1a1bb0903f62",
+     "datavalue": {
+      "value": "Q5189",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6a3af3da50226b71d84c16c594b66aeded60cc91",
+       "datavalue": {
+        "value": "Lobopodia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6768$111FC705-D798-4288-AAC6-C5E4A24CF63F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2e9fc1a6e4f55235eb68e6704f732872da66ec73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6767,
+       "id": "Q6767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6768$0E590348-8D50-4E58-8BDD-E7F0724B12BE",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38672,
  "ns": 860,
  "title": "Item:Q6811",
- "lastrevid": 290683,
- "modified": "2026-12-22T05:00:19Z",
+ "lastrevid": 302210,
+ "modified": "2026-12-24T08:55:07Z",
  "type": "item",
  "id": "Q6811",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6811$9F67F2F3-9220-481A-84A3-7FED7F0E5C46",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d5b9497fa2c0e8a35c468cc6a446bab7ce434924",
+     "datavalue": {
+      "value": "Q19159",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a3af110d157d67434a6697f5d03e3c39dc914ca5",
+       "datavalue": {
+        "value": "Tetrapoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6811$5BC7AE1B-E385-4893-8AA8-53058E4F87DE",
     "rank": "normal"
    }
   ]

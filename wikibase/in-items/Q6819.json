@@ -2,8 +2,8 @@
  "pageid": 38680,
  "ns": 860,
  "title": "Item:Q6819",
- "lastrevid": 290697,
- "modified": "2026-12-22T05:03:10Z",
+ "lastrevid": 302216,
+ "modified": "2026-12-24T08:56:22Z",
  "type": "item",
  "id": "Q6819",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6819$937A9617-3E5C-46E3-99C4-C19F98A3DCB7",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b975aa0d8da4db27ad0c3a529c12337418c3ca41",
+     "datavalue": {
+      "value": "Q7377",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "6ea9c09c23325f83712048385bb5edb46071ed21",
+       "datavalue": {
+        "value": "mammal",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6819$73579FA8-16CD-4692-966A-B1AFF0304DFB",
     "rank": "normal"
    }
   ]

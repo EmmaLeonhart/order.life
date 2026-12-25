@@ -2,8 +2,8 @@
  "pageid": 38683,
  "ns": 860,
  "title": "Item:Q6822",
- "lastrevid": 290703,
- "modified": "2026-12-22T05:04:20Z",
+ "lastrevid": 302219,
+ "modified": "2026-12-24T08:56:56Z",
  "type": "item",
  "id": "Q6822",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6822$335AC1AD-F359-4E77-8088-CC226B1BA6F8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ce2089e334a7639dc037ceca88af8d8078722342",
+     "datavalue": {
+      "value": "Q471797",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0ee94ff28304eac58a64925423eab75511f6e1f4",
+       "datavalue": {
+        "value": "Euarchontoglires",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6822$011C46FC-D70E-4C38-BE85-016F415306A3",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38688,
  "ns": 860,
  "title": "Item:Q6827",
- "lastrevid": 290714,
- "modified": "2026-12-22T05:05:54Z",
+ "lastrevid": 302222,
+ "modified": "2026-12-24T08:57:35Z",
  "type": "item",
  "id": "Q6827",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6827$9A6E8CC8-16F6-4CE9-B6EC-CFF0F1A1867C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "52398d998efa206d69471f7d92ec219f23f73950",
+     "datavalue": {
+      "value": "Q206930",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f12b8bbd9e0af12c390f408c5eee5b611dec4d9d",
+       "datavalue": {
+        "value": "Catarrhini",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6827$A70A9662-9245-45A5-868F-44F79EFCD5D1",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38536,
  "ns": 860,
  "title": "Item:Q6743",
- "lastrevid": 289977,
- "modified": "2026-12-20T10:42:33Z",
+ "lastrevid": 302259,
+ "modified": "2026-12-24T09:04:55Z",
  "type": "item",
  "id": "Q6743",
  "labels": {
@@ -164,6 +164,40 @@
     },
     "type": "statement",
     "id": "Q6743$D3AAF917-71D3-43B7-B9DE-D1B57A5CB98C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "301db0c9e97bd75aecd454ac3b13b320b7d67c10",
+     "datavalue": {
+      "value": "Q300542",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "7a7fa70cf33a5bc772c645bda991071ced688243",
+       "datavalue": {
+        "value": "Pleodorina",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6743$82E62562-6921-423D-9295-E6614E6FB6D2",
     "rank": "normal"
    }
   ]

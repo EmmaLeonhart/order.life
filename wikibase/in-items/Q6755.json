@@ -2,8 +2,8 @@
  "pageid": 38548,
  "ns": 860,
  "title": "Item:Q6755",
- "lastrevid": 290220,
- "modified": "2026-12-20T10:48:45Z",
+ "lastrevid": 302310,
+ "modified": "2026-12-24T09:12:36Z",
  "type": "item",
  "id": "Q6755",
  "labels": {
@@ -162,6 +162,61 @@
     },
     "type": "statement",
     "id": "Q6755$2CD60452-EE48-457E-AA8D-8AF3F74CEB83",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fb122af97fb9b2746259776b2c77188de117cc23",
+     "datavalue": {
+      "value": "Q6596143",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "af697ce77e2178de7ba51cf33ae6deefcc789555",
+       "datavalue": {
+        "value": "Medusozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6755$5D198B9A-2F95-48B8-BD91-0F2627999B64",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c5a337f8e971dd53e638f7836e87f73ffd04cd47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 361,
+       "id": "Q361"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6755$72ADB9DA-22AB-4E08-A93A-3845C0321AC3",
     "rank": "normal"
    }
   ]

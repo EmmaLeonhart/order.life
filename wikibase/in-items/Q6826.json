@@ -2,8 +2,8 @@
  "pageid": 38687,
  "ns": 860,
  "title": "Item:Q6826",
- "lastrevid": 290712,
- "modified": "2026-12-22T05:05:29Z",
+ "lastrevid": 302221,
+ "modified": "2026-12-24T08:57:23Z",
  "type": "item",
  "id": "Q6826",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6826$4C94B765-3063-44B1-98A8-F66AC8EAB8D8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "623f5e133861722f5354cb8f2a05e32ce2bdff68",
+     "datavalue": {
+      "value": "Q18604603",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "84c1cc51253d819e91f5c4a51dc6f55ff482fe55",
+       "datavalue": {
+        "value": "Aegyptopithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6826$21672A4C-CF78-4A76-AF34-75F1BB523E65",
     "rank": "normal"
    }
   ]

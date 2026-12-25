@@ -2,8 +2,8 @@
  "pageid": 38676,
  "ns": 860,
  "title": "Item:Q6815",
- "lastrevid": 290691,
- "modified": "2026-12-22T05:01:53Z",
+ "lastrevid": 302214,
+ "modified": "2026-12-24T08:55:56Z",
  "type": "item",
  "id": "Q6815",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6815$1E386B6A-32F4-4F58-9D07-36B21828475F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c3e694212d8229954591ff740446a9927a289e21",
+     "datavalue": {
+      "value": "Q322241",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f828626562ef3d11ebd63832202df99cb79d10d6",
+       "datavalue": {
+        "value": "Therapsida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6815$84979103-C9F0-443D-AC51-06CD7CA8B98A",
     "rank": "normal"
    }
   ]

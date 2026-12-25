@@ -2,8 +2,8 @@
  "pageid": 38532,
  "ns": 860,
  "title": "Item:Q6739",
- "lastrevid": 289698,
- "modified": "2026-12-20T09:16:54Z",
+ "lastrevid": 302253,
+ "modified": "2026-12-24T09:03:44Z",
  "type": "item",
  "id": "Q6739",
  "labels": {
@@ -181,6 +181,40 @@
     },
     "type": "statement",
     "id": "Q6739$717D31F0-C137-4BA5-B392-1250333EB50E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "dd3c0c8ea3908291aeca9e102307895e34205425",
+     "datavalue": {
+      "value": "Q215384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "07bc4b2bfce357f714da230b18c5790d5213986d",
+       "datavalue": {
+        "value": "Zygomycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6739$5DBB697F-DDD9-46F9-A885-47BE7851DC68",
     "rank": "normal"
    }
   ]

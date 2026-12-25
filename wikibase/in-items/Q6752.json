@@ -2,8 +2,8 @@
  "pageid": 38545,
  "ns": 860,
  "title": "Item:Q6752",
- "lastrevid": 290206,
- "modified": "2026-12-20T10:47:23Z",
+ "lastrevid": 302306,
+ "modified": "2026-12-24T09:12:05Z",
  "type": "item",
  "id": "Q6752",
  "labels": {
@@ -219,6 +219,61 @@
     },
     "type": "statement",
     "id": "Q6752$4A072725-5F94-4223-B9AE-FD32B302BB85",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ad327fc5c94e5f72fa5554e40d8a04707096da8c",
+     "datavalue": {
+      "value": "Q131040",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "36b9c89487472908ec7034c957a476c8928fcb8b",
+       "datavalue": {
+        "value": "Placozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6752$66A9081E-6A37-40E3-B363-B876135E9251",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1a662af460b96866c4b6bb78b019afbae583af23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6749,
+       "id": "Q6749"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6752$49B1AEF6-0462-4695-AE80-7F9263DF84A3",
     "rank": "normal"
    }
   ]

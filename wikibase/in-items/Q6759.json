@@ -2,8 +2,8 @@
  "pageid": 38552,
  "ns": 860,
  "title": "Item:Q6759",
- "lastrevid": 290232,
- "modified": "2026-12-20T10:50:00Z",
+ "lastrevid": 302315,
+ "modified": "2026-12-24T09:13:13Z",
  "type": "item",
  "id": "Q6759",
  "labels": {
@@ -183,6 +183,80 @@
     },
     "type": "statement",
     "id": "Q6759$C552C248-8EC0-466C-BC52-6E8A191ECE9E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "82ed03fd0d3e2c24af2b1da87c9a143ff38c24eb",
+     "datavalue": {
+      "value": "Q5171",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "54b6f874ee8c9cd4c4c9a415aa983e06f8437e26",
+       "datavalue": {
+        "value": "protostome",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6759$07ACD660-988A-4696-A523-30AE89FC10A1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0665256ae2b342bf87f653fb70b90e780d8e066e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6760,
+       "id": "Q6760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6759$ABBB31CC-D919-4C06-9D90-CABE67C0F370",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e05cb0a6e4cad1eea9715a3bbf0142a231c91cd2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6761,
+       "id": "Q6761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6759$98E34A44-204E-47F6-8D38-AB861B458EF8",
     "rank": "normal"
    }
   ]

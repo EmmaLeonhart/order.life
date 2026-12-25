@@ -2,8 +2,8 @@
  "pageid": 38542,
  "ns": 860,
  "title": "Item:Q6749",
- "lastrevid": 290770,
- "modified": "2026-12-22T05:19:12Z",
+ "lastrevid": 302307,
+ "modified": "2026-12-24T09:12:14Z",
  "type": "item",
  "id": "Q6749",
  "labels": {
@@ -183,6 +183,61 @@
     },
     "type": "statement",
     "id": "Q6749$B1FA70E5-CDAA-4CDB-ADA1-3C2C033E59E5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "996d8655138e35ad0dd63710f105ed4b9d1a5626",
+     "datavalue": {
+      "value": "Q16976127",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "72ef56ae99de625cde65edf5d365d6824cd07a86",
+       "datavalue": {
+        "value": "Parahoxozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6749$2F578C20-F9DF-435C-9A15-F40912AD85E9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e56189a15c34e8c042c4f9a95d0f491d35bc5358",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6752,
+       "id": "Q6752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6749$D448E91C-EECA-4365-A39F-5881C992C18D",
     "rank": "normal"
    }
   ]

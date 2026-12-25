@@ -2,8 +2,8 @@
  "pageid": 38682,
  "ns": 860,
  "title": "Item:Q6821",
- "lastrevid": 290701,
- "modified": "2026-12-22T05:03:58Z",
+ "lastrevid": 302218,
+ "modified": "2026-12-24T08:56:46Z",
  "type": "item",
  "id": "Q6821",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6821$6FCD355B-607D-4520-A88F-704E11CC0FF5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fe3c194ae729a1948fe3e71f59e9b73551de5ec6",
+     "datavalue": {
+      "value": "Q132666",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "868eecde1e5fb485e20634a55dde43adfa2bc833",
+       "datavalue": {
+        "value": "Boreoeutheria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6821$98FE699D-7660-42CD-8E62-2E38C6A88393",
     "rank": "normal"
    }
   ]

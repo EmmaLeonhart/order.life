@@ -2,8 +2,8 @@
  "pageid": 38557,
  "ns": 860,
  "title": "Item:Q6764",
- "lastrevid": 290246,
- "modified": "2026-12-20T10:51:26Z",
+ "lastrevid": 302478,
+ "modified": "2026-12-25T05:19:52Z",
  "type": "item",
  "id": "Q6764",
  "labels": {
@@ -143,6 +143,101 @@
     },
     "type": "statement",
     "id": "Q6764$9F01DEE0-80AB-459B-8B9A-C8340DFCCC85",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7f1fd844cbb4ac7cd27ec498f7046d1d30c184a7",
+     "datavalue": {
+      "value": "Q1135987",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "609e809ea2c1a7b9a22204a472de058116ad9639",
+       "datavalue": {
+        "value": "Gnathifera",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6764$FD8441D3-7C59-40B9-A2E4-4541E33FCD72",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "450b990f3c6c3608335de04b1e0885c428db532d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6761,
+       "id": "Q6761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6764$00D4B463-472A-40E8-A303-849CC8A9E0C9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "052ed218b94859c387db6e803364048195944a79",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 696,
+       "id": "Q696"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6764$843C5610-8411-408B-A928-916694863AFC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e8232c8d9b6c786131c932d40f998356ee60675",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6954,
+       "id": "Q6954"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6764$A992E5C6-87DA-4C3A-9C8F-353142388CBB",
     "rank": "normal"
    }
   ]

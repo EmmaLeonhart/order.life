@@ -2,8 +2,8 @@
  "pageid": 38669,
  "ns": 860,
  "title": "Item:Q6808",
- "lastrevid": 290677,
- "modified": "2026-12-22T04:59:10Z",
+ "lastrevid": 302208,
+ "modified": "2026-12-24T08:54:41Z",
  "type": "item",
  "id": "Q6808",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6808$CBC424C1-EE3E-433E-A013-C110B966137A",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "5683311f9eb136c0b3cdd68236a6a02d81823bdf",
+     "datavalue": {
+      "value": "Q131763",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "577d558ffa4222f6ff2ddf4355aa3bd06a6368e7",
+       "datavalue": {
+        "value": "Acanthostega",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6808$253B7D97-ECFA-4C39-9FA2-8415C7B32321",
     "rank": "normal"
    }
   ]

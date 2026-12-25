@@ -1,0 +1,256 @@
+{
+ "pageid": 40220,
+ "ns": 860,
+ "title": "Item:Q7265",
+ "lastrevid": 302422,
+ "modified": "2026-12-25T05:11:58Z",
+ "type": "item",
+ "id": "Q7265",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Halwaxidus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Halwax and father of Wiwaxius, in the old Gaiad (chapter 24)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$3447C90D-B2CF-40F6-9D51-5154CC6D2F60",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1c42b5a9b4fa72692e65a588b2d84843c7f7f48e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7263,
+       "id": "Q7263"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$6B6A62EE-60EB-4B72-9F4F-98153B53FB50",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e9cfae53ccac52fff7c8cb5f4b5c827eb6b4f4f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7264,
+       "id": "Q7264"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$399342D6-9167-49EF-AA05-B91DA059B5F6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9260e3e9db16a2a0022fd88c7e374c0f88c2723d",
+     "datavalue": {
+      "value": "Q5643790",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a3a419e89b7c35df02bdd840a40bdcc44e44d205",
+       "datavalue": {
+        "value": "Halwaxiida",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7265$F6F8D86D-729E-482B-AA70-AE86AD87D97C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7d1f359b2b47428e2a523b04f457af784cba27fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 777,
+       "id": "Q777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$7CBCC688-25DB-46C6-9D29-2ECC89389CD8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cc905ee7b55acc2c00e85dbfd8726809165bafa3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6997,
+       "id": "Q6997"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$104C2E40-24ED-4897-A8AA-02A0DFF0B9E4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5ecc958c852d618e5524ab6245cc468750f00086",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7266,
+       "id": "Q7266"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$E1303164-300A-4776-B19A-11AEE7C5A309",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8b6775cd7c1e4373c6619568bc6d3c37b74db5af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7266,
+       "id": "Q7266"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7265$F6505176-AFD4-4FF6-B40E-52FED5801F7F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

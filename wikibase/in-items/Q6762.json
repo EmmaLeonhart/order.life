@@ -2,8 +2,8 @@
  "pageid": 38555,
  "ns": 860,
  "title": "Item:Q6762",
- "lastrevid": 290244,
- "modified": "2026-12-20T10:51:12Z",
+ "lastrevid": 302321,
+ "modified": "2026-12-24T09:13:55Z",
  "type": "item",
  "id": "Q6762",
  "labels": {
@@ -162,6 +162,82 @@
     },
     "type": "statement",
     "id": "Q6762$60C757A3-E36F-478D-82ED-49BC4B8245D0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "f265bad7e95b8a155f4b39f6b3067b13c655c233",
+     "datavalue": {
+      "value": "Q136956",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "cdf38a678102e7aae4ba09e30ae34c217c17868a",
+       "datavalue": {
+        "value": "Ambulacraria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6762$D674D1E9-0078-4FE6-AE17-0E90DC584DAD",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0a179ed4ca63e954bcd726473579033eb1fe4b9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 392,
+       "id": "Q392"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6762$C626E564-2082-42AA-BF9D-28921FDC57F1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "36074d144039fa1cdf2223922afd4faaacfebf60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6765,
+       "id": "Q6765"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6762$BBCB9C3D-2ACC-4130-8806-0C0CE5BAD866",
     "rank": "normal"
    }
   ]

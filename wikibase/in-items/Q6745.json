@@ -2,8 +2,8 @@
  "pageid": 38538,
  "ns": 860,
  "title": "Item:Q6745",
- "lastrevid": 292490,
- "modified": "2026-12-22T12:56:18Z",
+ "lastrevid": 302260,
+ "modified": "2026-12-24T09:05:07Z",
  "type": "item",
  "id": "Q6745",
  "labels": {
@@ -223,6 +223,40 @@
     },
     "type": "statement",
     "id": "Q6745$F798F6D3-DBF5-4E47-882F-30E35755908C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ea0168abb8423379667067e5742a6794b42b534e",
+     "datavalue": {
+      "value": "Q18960",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e762b07c14ee648f4d6d71e2a20fcd415a2e8f1d",
+       "datavalue": {
+        "value": "Porifera",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6745$AA6EF40A-B7FE-497B-8A0D-AF54B5F8D00F",
     "rank": "normal"
    }
   ]

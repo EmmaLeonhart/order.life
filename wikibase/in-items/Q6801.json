@@ -2,8 +2,8 @@
  "pageid": 38662,
  "ns": 860,
  "title": "Item:Q6801",
- "lastrevid": 290661,
- "modified": "2026-12-22T04:56:05Z",
+ "lastrevid": 302205,
+ "modified": "2026-12-24T08:54:05Z",
  "type": "item",
  "id": "Q6801",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6801$E05455D8-2136-4834-9644-3D109D906273",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7eb1147d55f61896e70d42ae812295637bdc8430",
+     "datavalue": {
+      "value": "Q5381965",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "adc25e6c79d3b0e9e1f1863c3d7111666fc300f9",
+       "datavalue": {
+        "value": "Eotetrapodiformes",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6801$924F1EF2-C1EC-4C33-943E-BBF67A5BE611",
     "rank": "normal"
    }
   ]

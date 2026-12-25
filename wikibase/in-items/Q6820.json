@@ -2,8 +2,8 @@
  "pageid": 38681,
  "ns": 860,
  "title": "Item:Q6820",
- "lastrevid": 290699,
- "modified": "2026-12-22T05:03:34Z",
+ "lastrevid": 302217,
+ "modified": "2026-12-24T08:56:33Z",
  "type": "item",
  "id": "Q6820",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6820$98E0C4DF-D0A3-426D-BD45-63EF15391CA2",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "fae50d5aacf192a6d6398cd27f7db5f34c5ada2f",
+     "datavalue": {
+      "value": "Q25833",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "839c1c45634b396364c5c6e0a477a4427ead3bf5",
+       "datavalue": {
+        "value": "Placentalia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6820$5034BAAB-879B-4263-9BB6-85E25AAEC2C5",
     "rank": "normal"
    }
   ]

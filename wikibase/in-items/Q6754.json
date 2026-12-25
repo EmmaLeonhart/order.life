@@ -2,8 +2,8 @@
  "pageid": 38547,
  "ns": 860,
  "title": "Item:Q6754",
- "lastrevid": 290214,
- "modified": "2026-12-20T10:48:10Z",
+ "lastrevid": 302263,
+ "modified": "2026-12-24T09:05:40Z",
  "type": "item",
  "id": "Q6754",
  "labels": {
@@ -202,6 +202,40 @@
     },
     "type": "statement",
     "id": "Q6754$ACF6E702-D419-44E0-95A1-86FCD1B7779C",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9f49e14754e738e8fd8610705c217bd8c184c3c9",
+     "datavalue": {
+      "value": "Q3570860",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "50421be02ab7a279e429376c31adc586ae8ef749",
+       "datavalue": {
+        "value": "Xenacoelomorpha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6754$568F3DF8-0F6D-4EC8-BBD5-A8AA71D9E67B",
     "rank": "normal"
    }
   ]

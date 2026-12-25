@@ -1,0 +1,135 @@
+{
+ "pageid": 40228,
+ "ns": 860,
+ "title": "Item:Q7273",
+ "lastrevid": 302459,
+ "modified": "2026-12-25T05:16:38Z",
+ "type": "item",
+ "id": "Q7273",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carlos's father"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "unnamed son of Monos, in the Gaiad (chapter 39)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7273$61684C56-9F52-4113-BD92-148396996FC3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b3991ae22cf150cbec919e7cdfb2502b48c24b48",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 774,
+       "id": "Q774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7273$FAC8F86A-0019-44DD-8B57-4DBA061C1844",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c709f23cd02f7f6e21fab186de15c13747458bea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7000,
+       "id": "Q7000"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7273$E5F91C6A-5172-437C-9173-77D7983FF0B5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "73c4ff9614f8b96ea66286aa5f12f644f7a1bb71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 766,
+       "id": "Q766"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7273$B81571B0-6920-47D9-9706-BDD2BFD170C0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

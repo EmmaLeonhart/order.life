@@ -2,8 +2,8 @@
  "pageid": 38503,
  "ns": 860,
  "title": "Item:Q6710",
- "lastrevid": 289669,
- "modified": "2026-12-20T09:13:39Z",
+ "lastrevid": 302232,
+ "modified": "2026-12-24T08:59:30Z",
  "type": "item",
  "id": "Q6710",
  "labels": {
@@ -183,6 +183,40 @@
     },
     "type": "statement",
     "id": "Q6710$5156B553-C540-4836-BC2E-E7EB8EE077BF",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a8911052ffa09cbbf9d9d7c2e6a901963d0da6ca",
+     "datavalue": {
+      "value": "Q1044732",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "32dfedc4efd29b2f7d487f478ded739a23b4fa30",
+       "datavalue": {
+        "value": "Hacrobia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6710$742C5874-DA00-477D-8945-DBFE9E016E2B",
     "rank": "normal"
    }
   ]

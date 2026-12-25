@@ -2,8 +2,8 @@
  "pageid": 38670,
  "ns": 860,
  "title": "Item:Q6809",
- "lastrevid": 290679,
- "modified": "2026-12-22T04:59:33Z",
+ "lastrevid": 302209,
+ "modified": "2026-12-24T08:54:53Z",
  "type": "item",
  "id": "Q6809",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6809$AC18AD36-645C-4DBC-A5F6-9FC972D7D1AB",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "e32fb8426e870be9b50e54f55242099ee23d8713",
+     "datavalue": {
+      "value": "Q131475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "caeb2fcc44562713fff597d7dbeec488a50ffb42",
+       "datavalue": {
+        "value": "Ichthyostega",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6809$9D454F78-B0F8-45E2-B2FB-8B859E63EC53",
     "rank": "normal"
    }
   ]

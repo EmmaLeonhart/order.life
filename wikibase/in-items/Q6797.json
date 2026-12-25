@@ -2,8 +2,8 @@
  "pageid": 38658,
  "ns": 860,
  "title": "Item:Q6797",
- "lastrevid": 290653,
- "modified": "2026-12-22T04:54:32Z",
+ "lastrevid": 302203,
+ "modified": "2026-12-24T08:53:40Z",
  "type": "item",
  "id": "Q6797",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6797$FE76C2D8-1415-4FD1-9EE9-337272794344",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c6781e6ac736818812f0eca78cf8acaf36c05ed6",
+     "datavalue": {
+      "value": "Q1209254",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a23e097c5117f8437c11f25433c0fbdcf6e56f82",
+       "datavalue": {
+        "value": "Tetrapodomorpha",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6797$E7A0975D-51E2-43B3-A612-C5661DA8523E",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38919,
  "ns": 860,
  "title": "Item:Q7057",
- "lastrevid": 292735,
- "modified": "2026-12-22T15:44:38Z",
+ "lastrevid": 302924,
+ "modified": "2026-12-25T06:17:14Z",
  "type": "item",
  "id": "Q7057",
  "labels": {
@@ -83,9 +83,9 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P74",
-     "hash": "4ade861f3b76343c2d66bd3f376075d475ccc9c6",
+     "hash": "4c63c6c4579ce3266339a7d7d8502ebc86434f61",
      "datavalue": {
-      "value": "Q1365864",
+      "value": "Q80855",
       "type": "string"
      },
      "datatype": "external-id"
@@ -96,9 +96,9 @@
       {
        "snaktype": "value",
        "property": "P1810",
-       "hash": "8ef4ef623005b4f829d63d5989cd2a28aa873d4a",
+       "hash": "73caa5b1d61b8381726fd8042bee3006db6399a6",
        "datavalue": {
-        "value": "Pill millipede",
+        "value": "Glomus",
         "type": "string"
        },
        "datatype": "string"
@@ -109,6 +109,48 @@
      "P1810"
     ],
     "id": "Q7057$3A4C92A6-C823-4946-B212-D7F418818C13",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fda18c85b31c190ae4da9c408d9daa519af38dd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 551,
+       "id": "Q551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7057$BD23F1BB-B21D-49E7-970A-7D9DC3A059D8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "df5f6f00ef875860325726fadd4f3e8f5fdc07d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6888,
+       "id": "Q6888"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7057$0809EAA7-CDCF-48F9-A298-A53FBDF76A46",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38534,
  "ns": 860,
  "title": "Item:Q6741",
- "lastrevid": 289700,
- "modified": "2026-12-20T09:17:07Z",
+ "lastrevid": 302302,
+ "modified": "2026-12-24T09:11:39Z",
  "type": "item",
  "id": "Q6741",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6741$5DD82746-D37C-4E33-B10D-4826BCC4AC58",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "ba26b3f99cdbd503240018d85617ebc97473a152",
+     "datavalue": {
+      "value": "Q132016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "0a946a31c881665f9d10a88c47297e3c34a7de89",
+       "datavalue": {
+        "value": "Ulvophyceae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6741$BC611B61-942B-499B-9714-D8ABB613D486",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ca205da2c8773b6e7dacc2dc544f3ab6705a006f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6738,
+       "id": "Q6738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6741$91A41B58-9599-413F-9A19-132467A4CD90",
     "rank": "normal"
    }
   ]

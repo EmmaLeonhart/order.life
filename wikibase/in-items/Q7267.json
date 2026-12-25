@@ -1,0 +1,263 @@
+{
+ "pageid": 40222,
+ "ns": 860,
+ "title": "Item:Q7267",
+ "lastrevid": 302423,
+ "modified": "2026-12-25T05:12:05Z",
+ "type": "item",
+ "id": "Q7267",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lophophoros"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Halwax, in the old Gaiad family tree"
+  }
+ },
+ "aliases": {
+  "en": [
+   {
+    "language": "en",
+    "value": "Lophophorata"
+   }
+  ]
+ },
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$C2F300AB-8C4B-4605-8259-0C8290C256E5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1c42b5a9b4fa72692e65a588b2d84843c7f7f48e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7263,
+       "id": "Q7263"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$A0A0F6B0-CCEE-49FC-98BF-E1DB11E13C1E",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e9cfae53ccac52fff7c8cb5f4b5c827eb6b4f4f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7264,
+       "id": "Q7264"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$424E3346-98E9-4D29-B79A-C78BBF3FD426",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "27c6ce262bda1e74ec49135199e4fa5fc7986b90",
+     "datavalue": {
+      "value": "Q777853",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "66969c65d4de18ea71210847ab5f6655f81e133f",
+       "datavalue": {
+        "value": "Lophophorata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7267$588E6DF5-4F42-4FC0-898B-35602E0A5B3E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bdad447256cb8fcfb2a775d047d7420676c61822",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 704,
+       "id": "Q704"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$F178309C-7714-4C88-988F-EF5761FD213C",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cd4eaeaaaff3fc6fe1c32946e869845800263ee7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7269,
+       "id": "Q7269"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$855426BB-7E1F-4ACF-BD63-1452CBA5307E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c7286e96f262438a29972221253f3e1925605539",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7268,
+       "id": "Q7268"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$D1426BE0-56CD-4C58-AD55-D351E3EE329D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f362d0ba16b6524baa017919fedbf5b595c1ff47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7268,
+       "id": "Q7268"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7267$D3A8D43F-5535-42E8-81A3-C9C421254F44",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

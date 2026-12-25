@@ -2,8 +2,8 @@
  "pageid": 38690,
  "ns": 860,
  "title": "Item:Q6829",
- "lastrevid": 290718,
- "modified": "2026-12-22T05:06:43Z",
+ "lastrevid": 302224,
+ "modified": "2026-12-24T08:57:56Z",
  "type": "item",
  "id": "Q6829",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6829$3E88A3CF-C428-4B4E-9F85-30B6390237B5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "1f7a75a437399afec4227482363550ab9bd53875",
+     "datavalue": {
+      "value": "Q131637",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "1942a0cf2a2ae09cf2548a50cad36c3c7ece5a26",
+       "datavalue": {
+        "value": "Dryopithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6829$22581F47-C5F5-4C0C-B36B-4850478C35CD",
     "rank": "normal"
    }
   ]

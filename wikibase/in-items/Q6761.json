@@ -2,8 +2,8 @@
  "pageid": 38554,
  "ns": 860,
  "title": "Item:Q6761",
- "lastrevid": 290238,
- "modified": "2026-12-20T10:50:35Z",
+ "lastrevid": 302356,
+ "modified": "2026-12-25T05:04:00Z",
  "type": "item",
  "id": "Q6761",
  "labels": {
@@ -162,6 +162,120 @@
     },
     "type": "statement",
     "id": "Q6761$EA4515CE-16F8-470D-A362-0E00BE6C7BB0",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "414b6b7796507ccf41107e35021640fb69d02dfe",
+     "datavalue": {
+      "value": "Q1211307",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "f665078fbd5ade8c804d6a15b45c600dded18dbf",
+       "datavalue": {
+        "value": "Spiralia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6761$1D7CFDDC-2A15-4F19-8352-440F87A8FF50",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "55c61a54ff23acc2cc4a98668d9c578857190618",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6759,
+       "id": "Q6759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6761$4B759995-FDB9-4BB6-868B-B48E450E99EA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c941b61950c2ea6387526f48ec21c68bf43c7f44",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6764,
+       "id": "Q6764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6761$E45EC807-6CD3-4755-9A04-37989088294A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "30e3fda7829a9459b21cadeee29136a6d36df699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7259,
+       "id": "Q7259"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6761$A78F258D-DAE6-44DD-B336-787D55DBE291",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9f50f3c7187fa25758d34b07d72982e6e27a1463",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7260,
+       "id": "Q7260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6761$679AC376-5E20-4011-9C5F-9D6BCF6A7FA4",
     "rank": "normal"
    }
   ]

@@ -2,8 +2,8 @@
  "pageid": 38692,
  "ns": 860,
  "title": "Item:Q6831",
- "lastrevid": 290722,
- "modified": "2026-12-22T05:07:29Z",
+ "lastrevid": 302226,
+ "modified": "2026-12-24T08:58:18Z",
  "type": "item",
  "id": "Q6831",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6831$BE59DEC1-CC32-4CFC-9D90-79C8F09ED707",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "8decba38fc1d3521aa6bb42c95b9be83807ea9ac",
+     "datavalue": {
+      "value": "Q106565",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "67473f457838c9c005e45ce64227dcef95db317a",
+       "datavalue": {
+        "value": "Ardipithecus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6831$51974FE5-61CE-4F5B-BADC-72D873B12811",
     "rank": "normal"
    }
   ]

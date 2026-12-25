@@ -1,0 +1,114 @@
+{
+ "pageid": 40256,
+ "ns": 860,
+ "title": "Item:Q7301",
+ "lastrevid": 302559,
+ "modified": "2026-12-25T05:31:49Z",
+ "type": "item",
+ "id": "Q7301",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rhea's 10th great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Rhea's 11th great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7301$252265C9-89BC-43B1-B305-1AD01E55C5A7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "085688d1639b3047f9c067c9b8ad4fc32cabe63c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7300,
+       "id": "Q7300"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7301$33E15E8F-CC66-4F53-9FB7-AA14468A1B0D",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "957290b2b935846e5aff7afefb011dd790b041a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7302,
+       "id": "Q7302"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7301$2D26A895-5675-4DB7-A2AD-68276C331E39",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

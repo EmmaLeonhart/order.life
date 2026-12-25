@@ -2,8 +2,8 @@
  "pageid": 38516,
  "ns": 860,
  "title": "Item:Q6723",
- "lastrevid": 289682,
- "modified": "2026-12-20T09:15:02Z",
+ "lastrevid": 302297,
+ "modified": "2026-12-24T09:11:00Z",
  "type": "item",
  "id": "Q6723",
  "labels": {
@@ -162,6 +162,82 @@
     },
     "type": "statement",
     "id": "Q6723$F2A0BEC9-5F6B-47E0-BD8E-04762A073F11",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b9763c6136dba46a1ab9e69d35790b366dd0d6f0",
+     "datavalue": {
+      "value": "Q2943473",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8307bafb29c34f85b86612357fc55b1fbc3abe18",
+       "datavalue": {
+        "value": "Holomycota",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6723$E3DE75E7-C0C9-4DCC-B7C2-C3AE48E8846A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a62752bfc0fbc885434958a9109f9708366770bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6716,
+       "id": "Q6716"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6723$95D82532-BF40-4167-B126-5B567D13B467",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f7fbd2667e37ea35ca842407e90ec3b159389ff3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6728,
+       "id": "Q6728"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6723$B3D8755A-030B-4BF3-9F5F-03EEE639284B",
     "rank": "normal"
    }
   ]

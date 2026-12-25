@@ -2,8 +2,8 @@
  "pageid": 39031,
  "ns": 860,
  "title": "Item:Q7169",
- "lastrevid": 292847,
- "modified": "2026-12-22T15:56:01Z",
+ "lastrevid": 302919,
+ "modified": "2026-12-25T06:16:39Z",
  "type": "item",
  "id": "Q7169",
  "labels": {
@@ -83,9 +83,9 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P74",
-     "hash": "e32fb8426e870be9b50e54f55242099ee23d8713",
+     "hash": "a58fe3647065469953213f7c51b56bc8bf8ad0bb",
      "datavalue": {
-      "value": "Q131475",
+      "value": "Q194515",
       "type": "string"
      },
      "datatype": "external-id"
@@ -96,9 +96,9 @@
       {
        "snaktype": "value",
        "property": "P1810",
-       "hash": "caeb2fcc44562713fff597d7dbeec488a50ffb42",
+       "hash": "fd3b3a442c3b421fd89b92d450970fafb7abb705",
        "datavalue": {
-        "value": "Ichthyostega",
+        "value": "Ichthyosauria",
         "type": "string"
        },
        "datatype": "string"
@@ -109,6 +109,88 @@
      "P1810"
     ],
     "id": "Q7169$6AA932FE-D60E-4A5E-ABD3-C27ED3FB0AA6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "264011a6e385361f353588e2e175deac33306b35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1079,
+       "id": "Q1079"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$CB72DA2F-1512-490C-A58F-9654C09DF385",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "fb10d38a701839a3c9bb2a1fc4e81934eee5ee82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7140,
+       "id": "Q7140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$6BE96222-C1C6-409B-939C-C37824F52BD2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "97ee73375ea9ace5630ddfaa5ee5f8abacc52f32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1112,
+       "id": "Q1112"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$58749DAF-21D8-440F-9631-0087E3FF8C24",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e2e96cb0630194bbdf5564e81eea826843e9da57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7170,
+       "id": "Q7170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7169$D4C12485-EA2A-423A-9FA2-40F923B124AC",
     "rank": "normal"
    }
   ]

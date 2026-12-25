@@ -1,0 +1,138 @@
+{
+ "pageid": 40225,
+ "ns": 860,
+ "title": "Item:Q7270",
+ "lastrevid": 302337,
+ "modified": "2026-12-25T05:00:18Z",
+ "type": "item",
+ "id": "Q7270",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Branchina"
+  }
+ },
+ "descriptions": {},
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7270$9BACC339-DA58-4BA9-A0A9-AFCC89148CD9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "76c7170b9d42e222c1cd92a858ff967a19c05f78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 576,
+       "id": "Q576"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7270$15E105F2-938B-4CB4-B75B-670008E2D07D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b237db966b547b40cbaee48d0e2bdff82ffadd3e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 576,
+       "id": "Q576"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7270$4E8F38EE-DA6A-4142-9383-FF655CECE66E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f3ec9e2590560ee8024b2f2d88b2104881100e8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 562,
+       "id": "Q562"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7270$1B8EB276-562D-4BCA-8645-31859AC53639",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "72b2c740f195e85510208a1ae2041126d95dcb1d",
+     "datavalue": {
+      "value": "Q188360",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "db871b7a05963773a8cc316a356e65d4f28087dd",
+       "datavalue": {
+        "value": "Branchiopoda",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q7270$04F34C47-9E59-4842-B9CA-C812F1397F5E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

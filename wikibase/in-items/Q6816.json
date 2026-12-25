@@ -2,8 +2,8 @@
  "pageid": 38677,
  "ns": 860,
  "title": "Item:Q6816",
- "lastrevid": 290693,
- "modified": "2026-12-22T05:02:19Z",
+ "lastrevid": 302215,
+ "modified": "2026-12-24T08:56:09Z",
  "type": "item",
  "id": "Q6816",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6816$A87D3799-20E6-46A7-9400-AEDCCC396008",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "2b750ab3ef3c2938fad7df3b58e0ca6b58a1ef60",
+     "datavalue": {
+      "value": "Q131801",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "36107badbca7b7db34ff578611d7b7131fab5021",
+       "datavalue": {
+        "value": "Cynodontia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6816$ACEA280F-0964-4287-8142-53EF03147A38",
     "rank": "normal"
    }
   ]

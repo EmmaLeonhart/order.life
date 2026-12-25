@@ -2,8 +2,8 @@
  "pageid": 38511,
  "ns": 860,
  "title": "Item:Q6718",
- "lastrevid": 289677,
- "modified": "2026-12-20T09:14:28Z",
+ "lastrevid": 302237,
+ "modified": "2026-12-24T09:00:30Z",
  "type": "item",
  "id": "Q6718",
  "labels": {
@@ -183,6 +183,40 @@
     },
     "type": "statement",
     "id": "Q6718$991E2ABC-92CC-4143-906B-15C9B1433AE1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "07cfef06f39da80be9156f8c02e38662e4fc5e44",
+     "datavalue": {
+      "value": "Q103169",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5a55a167efe512edd5b8578848c819cacb1bfed6",
+       "datavalue": {
+        "value": "Rhodophyta",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6718$AC26A5A8-C044-489A-A182-539750745263",
     "rank": "normal"
    }
   ]

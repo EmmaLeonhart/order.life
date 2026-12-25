@@ -2,8 +2,8 @@
  "pageid": 38497,
  "ns": 860,
  "title": "Item:Q6704",
- "lastrevid": 289663,
- "modified": "2026-12-20T09:13:00Z",
+ "lastrevid": 302229,
+ "modified": "2026-12-24T08:58:54Z",
  "type": "item",
  "id": "Q6704",
  "labels": {
@@ -143,6 +143,40 @@
     },
     "type": "statement",
     "id": "Q6704$DB55C7FC-FEEB-4C31-A2B7-9A34219E865D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "9682919683d1fc8d833a20bb3402675db0abd9fd",
+     "datavalue": {
+      "value": "Q136644",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "65a4bb60ef25acc5430aa2113b96174031827e25",
+       "datavalue": {
+        "value": "Rickettsiales",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6704$997ED1A7-C1F0-4CB2-9983-E92F07F50545",
     "rank": "normal"
    }
   ]

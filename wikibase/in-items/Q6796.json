@@ -2,8 +2,8 @@
  "pageid": 38657,
  "ns": 860,
  "title": "Item:Q6796",
- "lastrevid": 290651,
- "modified": "2026-12-22T04:54:07Z",
+ "lastrevid": 302202,
+ "modified": "2026-12-24T08:53:27Z",
  "type": "item",
  "id": "Q6796",
  "labels": {
@@ -204,6 +204,40 @@
     },
     "type": "statement",
     "id": "Q6796$9CC2CE92-7F20-4CB7-B12B-A9E392338B7E",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "a784b7de488be56cec07d1d16c0fee3b6a9c4c45",
+     "datavalue": {
+      "value": "Q150598",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "30082e946d953debb2e1a6f538bc314b4014776f",
+       "datavalue": {
+        "value": "Rhipidistia",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6796$D5BF1636-0C1F-463A-AF89-5621DA822308",
     "rank": "normal"
    }
   ]

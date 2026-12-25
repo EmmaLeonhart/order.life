@@ -2,8 +2,8 @@
  "pageid": 38562,
  "ns": 860,
  "title": "Item:Q6769",
- "lastrevid": 292966,
- "modified": "2026-12-22T16:07:58Z",
+ "lastrevid": 302324,
+ "modified": "2026-12-24T09:14:17Z",
  "type": "item",
  "id": "Q6769",
  "labels": {
@@ -202,6 +202,61 @@
     },
     "type": "statement",
     "id": "Q6769$549A97F1-78C0-4368-BDEE-F4ECE15B40A8",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "904141579d58c9bd50224e99480a9aee46813562",
+     "datavalue": {
+      "value": "Q165118",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e03c4faed39011ea9d3c497f1acbc13ca7c4dfe8",
+       "datavalue": {
+        "value": "Tunicata",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6769$38283425-1473-4B4D-9275-29E0ECCEFC6C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "91e66d83b17d64567368198e80f1271d39815c0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 410,
+       "id": "Q410"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6769$CECE596F-2243-4ACC-AF46-B69EF2E6FBC1",
     "rank": "normal"
    }
   ]

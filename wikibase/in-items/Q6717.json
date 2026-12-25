@@ -2,8 +2,8 @@
  "pageid": 38510,
  "ns": 860,
  "title": "Item:Q6717",
- "lastrevid": 289676,
- "modified": "2026-12-20T09:14:21Z",
+ "lastrevid": 302289,
+ "modified": "2026-12-24T09:10:05Z",
  "type": "item",
  "id": "Q6717",
  "labels": {
@@ -181,6 +181,82 @@
     },
     "type": "statement",
     "id": "Q6717$59E6AF51-C2CB-4F8C-8592-A17E6B7E319D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "b0dc8b78128a34d6ca35f3c3d5ae66e182f31ff5",
+     "datavalue": {
+      "value": "Q855740",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a5e8369af00b5754c709943cd2112a09bcc7c9e1",
+       "datavalue": {
+        "value": "Rhizaria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6717$F00F0BC6-DD76-467B-88E2-CD5F1B27BE7E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5b0f8e65a5f36fc1c41c17c46f786992ae871d96",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 187,
+       "id": "Q187"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6717$6D5EA159-962F-408A-AE06-33CF2A24AE6E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5e4ec08c04e268ea62b3561c40f581ca2da6d52b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6722,
+       "id": "Q6722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6717$9DAA8CAE-BA3F-4AAB-908A-C96F1BA59894",
     "rank": "normal"
    }
   ]

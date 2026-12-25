@@ -2,8 +2,8 @@
  "pageid": 38512,
  "ns": 860,
  "title": "Item:Q6719",
- "lastrevid": 289678,
- "modified": "2026-12-20T09:14:35Z",
+ "lastrevid": 302295,
+ "modified": "2026-12-24T09:10:46Z",
  "type": "item",
  "id": "Q6719",
  "labels": {
@@ -183,6 +183,61 @@
     },
     "type": "statement",
     "id": "Q6719$6A13A1EC-486E-4AE2-8C5E-6A91153B7FC6",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "236fb6f3ac35bf6202f068c2058ecd9d66e92adc",
+     "datavalue": {
+      "value": "Q11973077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "32bcf0423f764d5b162fb3b73a2b5c5a19af1c45",
+       "datavalue": {
+        "value": "Viridiplantae",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6719$387E7F6D-1245-44BB-A7EB-735C590ED787",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "68b957327ecdaa1520d6209a015e318ef2c526bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6721,
+       "id": "Q6721"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6719$B400B0D7-F574-4439-A475-3711C9BF7785",
     "rank": "normal"
    }
   ]

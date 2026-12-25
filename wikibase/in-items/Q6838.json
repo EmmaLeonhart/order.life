@@ -2,8 +2,8 @@
  "pageid": 38699,
  "ns": 860,
  "title": "Item:Q6838",
- "lastrevid": 290596,
- "modified": "2026-12-22T04:43:16Z",
+ "lastrevid": 302258,
+ "modified": "2026-12-24T09:04:43Z",
  "type": "item",
  "id": "Q6838",
  "labels": {
@@ -185,6 +185,40 @@
     },
     "type": "statement",
     "id": "Q6838$BA9434CF-A8AD-4867-9AEF-0F89A2B76FF1",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "c78060b194d06788c6855a083e56cadfcc0e6c63",
+     "datavalue": {
+      "value": "Q1205126",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "e761f6beb891c52be629bb6e38c61f38bee65f82",
+       "datavalue": {
+        "value": "Choanozoa",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6838$4C554510-8FBC-44B7-A7AD-17A59E128A52",
     "rank": "normal"
    }
   ]

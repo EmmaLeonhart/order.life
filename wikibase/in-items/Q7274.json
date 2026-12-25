@@ -1,0 +1,195 @@
+{
+ "pageid": 40229,
+ "ns": 860,
+ "title": "Item:Q7274",
+ "lastrevid": 302463,
+ "modified": "2026-12-25T05:17:10Z",
+ "type": "item",
+ "id": "Q7274",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tails"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Vernus' son, father of Dipluron and Ectognus, in the Gaiad (chapter 60)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7274$AA21039F-E0BA-4B05-AA2B-D72811728B2E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9eeb70fa634275956febb9f038970922823c18ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1000,
+       "id": "Q1000"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7274$325D2227-EE5C-4135-8E8D-642FAEE94176",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     },
+     {
+      "hash": "641b73f8d8016e11c8bcdef45126d3fe44646ff3",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "20d8f1d37fb9d152fcecded73832947a438bf629",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6771,
+           "id": "Q6771"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7e50945294b2420666c4fa371aaaf90cbc0e851e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1002,
+       "id": "Q1002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7274$7E9EA54B-94A7-4156-8E2C-4C0D8BCA53B7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b031e5ead51d54cde0d87332c4a162b969a5d7e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7106,
+       "id": "Q7106"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7274$FCD3179E-8954-4851-931C-9337254E597A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4d9c24fad81c199023c2740688c76f557df6c0cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1003,
+       "id": "Q1003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7274$E88402DF-2F80-4E10-9F6B-43BA728CBA61",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "28025e3f09ee19cdb2e6323adae8ce888fb39ba7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7107,
+       "id": "Q7107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7274$F11EEB2F-7C38-4867-A35E-6E415CC34241",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

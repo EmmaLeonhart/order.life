@@ -2,8 +2,8 @@
  "pageid": 38520,
  "ns": 860,
  "title": "Item:Q6727",
- "lastrevid": 289686,
- "modified": "2026-12-20T09:15:27Z",
+ "lastrevid": 302298,
+ "modified": "2026-12-24T09:11:07Z",
  "type": "item",
  "id": "Q6727",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6727$B9EA07D2-93BD-47D7-B478-E7EE28899E8D",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "7b0cb2ac52841d3a9342ab43c3a1473460499864",
+     "datavalue": {
+      "value": "Q18822090",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "dd4f99075bbff72cfad9224010b13fb743f54efb",
+       "datavalue": {
+        "value": "Chlorovirus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6727$DF4CC429-790A-46DE-BA8F-CF7D470CD7E9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "acadca63103308d08f81af509d9c533b2ff766de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6721,
+       "id": "Q6721"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6727$6242117E-87FF-422E-ADC7-04EDDE0D5110",
     "rank": "normal"
    }
   ]

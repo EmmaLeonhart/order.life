@@ -1,0 +1,114 @@
+{
+ "pageid": 40271,
+ "ns": 860,
+ "title": "Item:Q7316",
+ "lastrevid": 302575,
+ "modified": "2026-12-25T05:33:45Z",
+ "type": "item",
+ "id": "Q7316",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Clytemnestra's 4th great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Clytemnestra's 5th great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7316$F02D99C4-76BB-44CB-A36E-06C5DDFC3CA4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1f26de8f2f7d8e16b513c4e353c3d9e5d4f8e4e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7315,
+       "id": "Q7315"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7316$60BC0DB6-183D-4E7C-99E1-946238011EF8",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a9a6e54a4fc28aa197f339d10d8a0e374c302847",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7317,
+       "id": "Q7317"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7316$D87678C3-176A-46E2-8D9C-53000FC41A8D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

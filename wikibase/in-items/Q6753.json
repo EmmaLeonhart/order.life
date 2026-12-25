@@ -2,8 +2,8 @@
  "pageid": 38546,
  "ns": 860,
  "title": "Item:Q6753",
- "lastrevid": 290213,
- "modified": "2026-12-20T10:48:03Z",
+ "lastrevid": 302308,
+ "modified": "2026-12-24T09:12:21Z",
  "type": "item",
  "id": "Q6753",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6753$594CDDD9-AC2E-49B7-B8D0-AEEDDBED055F",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "d8ea2071bbd75f31fa7ea46639c77c7de0b25657",
+     "datavalue": {
+      "value": "Q2315261",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "8302dec4a3eb765703f4197df3f7e3e338d05058",
+       "datavalue": {
+        "value": "Dinomischus",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6753$89310DFB-E66D-404E-8BAD-5E9D045E3B85",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fd929d39431c65cea3e00a0a42ccc3b70a37377a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6751,
+       "id": "Q6751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6753$2B6B903E-EE8E-45EA-8867-771EADED955D",
     "rank": "normal"
    }
   ]

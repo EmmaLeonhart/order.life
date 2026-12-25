@@ -1,0 +1,114 @@
+{
+ "pageid": 40244,
+ "ns": 860,
+ "title": "Item:Q7289",
+ "lastrevid": 302546,
+ "modified": "2026-12-25T05:30:12Z",
+ "type": "item",
+ "id": "Q7289",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meiuron's 3rd great-grandparent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Meiuron's 4th great-grandparent, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7289$3A55DA22-FA87-4010-811B-6D08CCA2680B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f93aab15b2922c28b8c631fac465daca321ceca7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7288,
+       "id": "Q7288"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7289$72EB9B1B-B004-418A-9DB9-617FC1C47305",
+    "rank": "normal",
+    "references": [
+     {
+      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
+      "snaks": {
+       "P248": [
+        {
+         "snaktype": "value",
+         "property": "P248",
+         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 6772,
+           "id": "Q6772"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "snaks-order": [
+       "P248"
+      ]
+     }
+    ]
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1525bda82260a683f97785ed4e100c5055513357",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7290,
+       "id": "Q7290"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7289$5878EBFF-35EE-48F9-A0DD-3341FB6D76FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

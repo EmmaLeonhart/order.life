@@ -2,8 +2,8 @@
  "pageid": 38518,
  "ns": 860,
  "title": "Item:Q6725",
- "lastrevid": 289684,
- "modified": "2026-12-20T09:15:15Z",
+ "lastrevid": 302292,
+ "modified": "2026-12-24T09:10:24Z",
  "type": "item",
  "id": "Q6725",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6725$B2F2531B-8964-4983-8A1E-719886DBCA7B",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "0bdc1715174420e710ef8e88dc05c42a99e2ae89",
+     "datavalue": {
+      "value": "Q46309",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "a3cf330980c3e0d380c4408efded30c33daad4a5",
+       "datavalue": {
+        "value": "Myxogastria",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6725$3A54C076-7D24-4BF3-A9AC-AC97CB65BF33",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a55514249e477d5ded95c18219ca434396f71fd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6714,
+       "id": "Q6714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6725$A40E47B3-393F-4C6B-B0D8-47C4BD69ED76",
     "rank": "normal"
    }
   ]

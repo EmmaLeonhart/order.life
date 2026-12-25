@@ -2,8 +2,8 @@
  "pageid": 38502,
  "ns": 860,
  "title": "Item:Q6709",
- "lastrevid": 289668,
- "modified": "2026-12-20T09:13:33Z",
+ "lastrevid": 302278,
+ "modified": "2026-12-24T09:08:45Z",
  "type": "item",
  "id": "Q6709",
  "labels": {
@@ -143,6 +143,61 @@
     },
     "type": "statement",
     "id": "Q6709$59301460-BCB3-4BE7-9E4A-66289B1647B5",
+    "rank": "normal"
+   }
+  ],
+  "P74": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P74",
+     "hash": "45e8a18966f38eaecdef804a3f2a54f3b6e2ea70",
+     "datavalue": {
+      "value": "Q134863",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P1810": [
+      {
+       "snaktype": "value",
+       "property": "P1810",
+       "hash": "5aa099842f12688842875ad31b5e6e6fe261149d",
+       "datavalue": {
+        "value": "Euglenoidea",
+        "type": "string"
+       },
+       "datatype": "string"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P1810"
+    ],
+    "id": "Q6709$36F11666-DE31-4BFC-A214-995A560763E0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bfa43ba9678218300a79fa9e2e1f5605ed9455bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 6708,
+       "id": "Q6708"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q6709$8A7ED0F2-8F84-4D8A-90AA-1EFCD1ADDE5C",
     "rank": "normal"
    }
   ]
