@@ -184,6 +184,11 @@ long-term. Old Wikibase numbers are never identity. The genealogy rules above ar
 is in git history only. gaiad.ged's features come from `wikibase/analysis/person_features_by_authority.tsv` and the
 verse resolution from `Gaiad/genealogy/_resolution.tsv`, both final.
 
+**Which properties the old files use (settled 2026-12-27).** Their properties are "renamed to their current-Wikibase IDs"
+(Emma, 2026-12-04), so family links are P22 father, P25 mother, P26 spouse and P40 child, and every script reads those.
+They cannot be mixed up with the current wiki's own links, because every id in the files is `old:Qn`. Instance-of is P29,
+"instance of (old wiki.order.life)", because it points at the old wiki's own classes. P34, P43, P33 and P28 are not used.
+
 Full policy and a worked example (the `Tros` Q74698 merge, which caused four mythic cycles
 at once) in **`wikibase/analysis/cycle_policy.md`**.
 
