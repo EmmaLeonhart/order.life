@@ -577,6 +577,7 @@ a:hover { color: var(--link-hover); }
 
 .chapter-stanzas { white-space: normal; }
 .chapter-stanzas .stanza { white-space: pre-wrap; margin: 0 0 1.2em; scroll-margin-top: 80px; }
+.chapter-stanzas .chapter-section { font-size: 1.2em; margin: 1.8em 0 0.9em; scroll-margin-top: 80px; }
 .chapter-stanzas .stanza:target { background: var(--bg-card, rgba(127,127,127,0.08)); }
 .stanza-num {
   display: inline-block;

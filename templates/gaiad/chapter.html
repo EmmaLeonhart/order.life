@@ -38,7 +38,12 @@
       {%- for p in chapter_pictures.get(loop.index0, []) %}
       <figure class="verse-picture"><a href="{{ p.source }}" target="_blank" rel="noopener"><img src="/static/gaiad-pictures/{{ p.file }}" alt="{{ p.caption }}" loading="lazy"></a>{% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}</figure>
       {%- endfor %}
+      {#- a "## " section heading keeps its place in the count, so the numbers cited for the stanzas never move #}
+      {%- if s.startswith('## ') %}
+      <h2 class="chapter-section" id="s{{ loop.index }}">{{ s[3:] }}</h2>
+      {%- else %}
       <div class="stanza" id="s{{ loop.index }}"><a class="stanza-num" href="#s{{ loop.index }}" title="Gaiad {{ chapter_num }}.{{ loop.index }}">{{ loop.index }}</a>{{ s }}</div>
+      {%- endif %}
       {%- endfor %}
     </div>
     {% if chapter_notes %}
