@@ -48474,6 +48474,23 @@ Organizers of revolutions; kids,
 Queer kids in small towns, through friends of friends, of
 Others like them; a good no book forbids.
 
+## The cube of friends
+
+That year, on {{p|Vancouver Island}}, a boy
+Left school at {{p|Oak Bay}}, Graeme Kilshaw, and took
+One thought away with him: not yet a toy,
+Nor yet a stone, nor written in a book:
+
+A cube; and what the cube would come to say^[The Friendship Cube, of Victoria, British Columbia. The year 2004 is its maker's own account.]
+Took twenty years, he tells it, to unfold;
+One book of faces opened in its day,
+One cube of faces waited, to be told.
+
+Both would ask friends to bring a friend along:
+The one by millions, and the one by three;
+The one so loud, the other like a song
+Sung by one man beside the western sea.
+
 ## The mail and the books
 
 April the first, {{x|Google}}'s {{x|Gmail}}: a gig,
@@ -49519,6 +49536,28 @@ More than any film. The genesis block,
 The game's block, and the film: the year's own seed,
 At thirteen, at the hinge, the decade's lock.
 
+## The cube
+
+Another block, that year, was shown by mail:
+Graeme Kilshaw's cube; its code, its letters, sent^[The Friendship Cube. By its maker's account, he sent the code to the United Nations in Geneva in 2009.]
+To the {{x|United Nations}}; on a scale
+So small, to carry everything it meant.
+
+Six faces, turned, make two and twenty signs,
+Each one a switch, for every sound, to press;
+A nought is space, a one is where the lines
+Are cut; and so a stone can answer yes.
+
+And he has told what stone his cube repeats:
+The {{x|Black Stone}}, borne by Adam, and passed down
+Through prophets, to the Kaaba, where there meets
+A walking world, around it, gown by gown.^[This is the maker's own telling. He calls the stone the Cosmic Ashlar.]
+
+A stone, he says, is how a soul is shown:
+Cut square, and true, and given to a friend;
+The year's coin was a block, to hoard alone;
+This block was made for giving, without end.
+
 ## The year held
 
 A headline in a block; president, warm,
@@ -50099,6 +50138,25 @@ Off {{p|Giglio}}; its captain fled before
 His passengers; in April, {{x|Facebook}} bought
 {{x|Instagram}}; and the {{p|London}} games; the score
 {{x|Gangnam Style}}: a billion views, the first caught;
+
+## The alphabet on the cube
+
+December twelfth, the twelfth month, in the year
+Twelve: in {{p|Victoria}}, a student sheet,
+{{x|The Martlet}}, wrote: an alphabet made clear,^[The student newspaper of the University of Victoria, British Columbia: "Former UVic student creates new alphabet", 12 December 2012.]
+By Graeme Kilshaw; cut on a cube, complete.
+
+The cube's own house, that year, was on the net;
+A promise was its price: who took one swore
+To be a friend, do kindness planned, and let
+Three others learn the signs; and those, three more.^[The Friendship Cube Group. The promise is given as its site had it in 2013.]
+
+So one made three, made nine: a network, too,
+Of friends, not weights; and every sign a bit;
+The year's one numbered thing that asked of you
+A kindness, as the cost of holding it.
+
+## The long count
 
 September, {{x|Tinder}}: strangers swiped; and, then,
 December twenty-first, the {{x|Maya}}'s turn,
