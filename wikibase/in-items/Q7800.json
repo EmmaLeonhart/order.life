@@ -1,0 +1,129 @@
+{
+ "pageid": 40756,
+ "ns": 860,
+ "title": "Item:Q7800",
+ "lastrevid": 306076,
+ "modified": "2026-12-27T05:04:39Z",
+ "type": "item",
+ "id": "Q7800",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Margaret Louisa Marshall"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Wife of Reginald Dykes Marshall"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7800$152532D3-0074-48C3-8115-CCA6271947CC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "32f3bc0568032d17eb25bb0f7028a053ddc9b158",
+     "datavalue": {
+      "value": "Q21600794",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7800$F60945C5-6F87-4A42-92C7-45003F451575",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "939f24cf7c46cc2f3ae15410a86d736db960fe2e",
+     "datavalue": {
+      "value": {
+       "time": "+1834-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7800$CFEF890C-7185-4430-A93B-2B8BDE01A2AE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6a291566a8637c5dbf8217af259d1e6b6e3fb9ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2304,
+       "id": "Q2304"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7800$DEEB7B91-E456-4B94-82A1-2CF9A19503EB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1904e3028a8d3304b34e3adc8412a9d7131504d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7834,
+       "id": "Q7834"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7800$A3BB369B-EDDB-4EA8-ACF7-699121B42248",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

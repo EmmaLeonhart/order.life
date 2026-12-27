@@ -1,0 +1,129 @@
+{
+ "pageid": 41146,
+ "ns": 860,
+ "title": "Item:Q8190",
+ "lastrevid": 306948,
+ "modified": "2026-12-27T06:51:51Z",
+ "type": "item",
+ "id": "Q8190",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry William Gordon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British army officer (c.1786–1865)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8190$9B36BDB4-C14A-4327-9E73-6A28E52B044C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7efec1145a4590c5e031308ca8da5f307f4b4dc4",
+     "datavalue": {
+      "value": "Q47078593",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8190$647CD4DE-44FE-4CB9-97DA-846F511157EC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d4c76041e47a93f80f0c009a61f26ffdaea79d75",
+     "datavalue": {
+      "value": {
+       "time": "+1865-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8190$500FA0C7-9923-49BB-943F-D983414EA10F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f55c13de3c4cba0abb015dcf20fe4aedded8f344",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2322,
+       "id": "Q2322"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8190$D0985980-83F9-4F1D-9544-7593C4882B39",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "dd85badf8b580c9c7209246b0fec15f2d9356b57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8218,
+       "id": "Q8218"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8190$F375EBFD-103C-4E0F-9EB9-7CF62356449C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

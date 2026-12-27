@@ -1,0 +1,129 @@
+{
+ "pageid": 40343,
+ "ns": 860,
+ "title": "Item:Q7387",
+ "lastrevid": 305412,
+ "modified": "2026-12-27T03:42:13Z",
+ "type": "item",
+ "id": "Q7387",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tiy-Merenese"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Egyptian queen consort"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7387$9DA8CF72-CC43-4B7D-BC0F-A624D7233305",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2b3a0e527691a8303583814793747cc3594d6d50",
+     "datavalue": {
+      "value": "Q1321008",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7387$FE4515D9-7F2F-48FF-B5DE-6331BCB3C71E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f9f78fcbf5c53765d39392dfc9ac7a0dbc70ea68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1331,
+       "id": "Q1331"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7387$445FDF5E-DB36-4007-9859-7B34AAB71073",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e30e5e5e62edfbc862f5f07aad8dc83173219eaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1366,
+       "id": "Q1366"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7387$5705ACE2-A675-4B28-8138-AA7DD775A5AF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f8ebd263c51ab7b8217e255bcf34c65d66329ae5",
+     "datavalue": {
+      "value": {
+       "time": "-1250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7387$066E92CA-67B6-4AD8-AC81-1891033540D8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

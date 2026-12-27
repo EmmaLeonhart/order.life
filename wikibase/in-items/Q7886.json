@@ -1,0 +1,105 @@
+{
+ "pageid": 40842,
+ "ns": 860,
+ "title": "Item:Q7886",
+ "lastrevid": 305737,
+ "modified": "2026-12-27T04:23:03Z",
+ "type": "item",
+ "id": "Q7886",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fernando de Toledo, Señor de Villorias, Grand Falconer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Est 1461 - 1532"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7886$4860014D-8DE0-4FD4-BF81-478CE900BF18",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bcb9b3e6a356bcc11a2b9b2814b3d50108b2ff15",
+     "datavalue": {
+      "value": "Q110935132",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7886$3B91AFD2-0FA2-49D5-BB8B-EB285E3EFD4E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ee844e4b644e627059506ec3fe7162ed198fae6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7687,
+       "id": "Q7687"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7886$D7B01B75-B3AA-4BD4-A276-B3B38A4F36AA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b785ea286b95b3f82b45ffbdfb8af6a65c36250d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7823,
+       "id": "Q7823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7886$7DDAF887-39B4-43A0-9D96-A7CAF811A6FC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

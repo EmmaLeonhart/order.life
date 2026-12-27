@@ -1,0 +1,153 @@
+{
+ "pageid": 40802,
+ "ns": 860,
+ "title": "Item:Q7846",
+ "lastrevid": 305697,
+ "modified": "2026-12-27T04:18:12Z",
+ "type": "item",
+ "id": "Q7846",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marie-Anne d'Arenberg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Philippe Charles d'Arenberg and mother of Maria Henriette de La Tour d'Auvergne"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7846$AEDD1532-08F3-4BA2-B77C-FA46F9DFF48D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e3d693140da25cb3f223868e5e857351c65313d9",
+     "datavalue": {
+      "value": "Q76263168",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7846$38F3CFEA-A9D5-4151-9DA5-5F48E1C9C77C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "30ad41e9884cd1b2e85f42c36d20eebaa5f18710",
+     "datavalue": {
+      "value": {
+       "time": "+1689-08-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7846$82551278-9561-4198-B1A7-07488551B641",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "63090dc1117dc21341122945ea64669fc314f45c",
+     "datavalue": {
+      "value": {
+       "time": "+1736-04-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7846$D8AF585F-248B-4D3C-B298-ED277C4FB880",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1f096833d8c70cf12f5fcf7e9b6d089509e1852f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7652,
+       "id": "Q7652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7846$7C802F23-B0B0-42F8-BDAF-43595CAE01E7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8736d2477d368273871b44004048c76db42244ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7705,
+       "id": "Q7705"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7846$CA40DBE3-6CA1-4CC8-AED9-87A2863AD2AD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

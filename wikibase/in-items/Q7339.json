@@ -1,0 +1,153 @@
+{
+ "pageid": 40295,
+ "ns": 860,
+ "title": "Item:Q7339",
+ "lastrevid": 305373,
+ "modified": "2026-12-27T03:34:26Z",
+ "type": "item",
+ "id": "Q7339",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jahangir I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the fourth Mughal Emperor from 1605 to 1627"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7339$0BF2CC32-98FF-405B-918A-2936B2659B8B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "961c04982498b73c2ccd5e8ea0591d6a50cc1a92",
+     "datavalue": {
+      "value": "Q83653",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7339$623B1A73-A3E6-4432-90B3-ED08C9474F07",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "208662776b0a0494810c8d29d924a1adf639ded0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2140,
+       "id": "Q2140"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7339$3F5FFB96-1714-4160-95F8-FC51D627241D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "35a8c412f72979193dc44cecade757569b8628e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2191,
+       "id": "Q2191"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7339$DFABA69D-E7EA-4447-AF9C-CD868FCB57C6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "df9684689e248b20042413950441192ac5bf60f8",
+     "datavalue": {
+      "value": {
+       "time": "+1569-08-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7339$D37D948B-D8CF-439F-AF29-67B1C69104CD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bec131b11f5c407004b622fae19283ec7651631e",
+     "datavalue": {
+      "value": {
+       "time": "+1627-10-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7339$84F69499-4C1D-4F00-BE36-95AC1DF830E1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

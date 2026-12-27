@@ -1,0 +1,84 @@
+{
+ "pageid": 41227,
+ "ns": 860,
+ "title": "Item:Q8271",
+ "lastrevid": 306526,
+ "modified": "2026-12-27T06:00:06Z",
+ "type": "item",
+ "id": "Q8271",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Francesca di Neri del Miniato Siena"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Michelangelo"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8271$6CF195EF-7852-488D-9162-30C969A3C38B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3959053f238167986e1fce22566a005584df7202",
+     "datavalue": {
+      "value": "Q111456913",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8271$836AD652-909C-4ABD-A6AC-2807F2DE5F3F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7cafd3ec40b0d936781988e608c30c013b159439",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1939,
+       "id": "Q1939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8271$23836419-7A9B-4289-961F-CC78CCD28116",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

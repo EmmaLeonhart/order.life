@@ -1,0 +1,153 @@
+{
+ "pageid": 40796,
+ "ns": 860,
+ "title": "Item:Q7840",
+ "lastrevid": 305691,
+ "modified": "2026-12-27T04:17:28Z",
+ "type": "item",
+ "id": "Q7840",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Enid Levita"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Stephanie Cooper and mother of Ian Donald Cameron"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7840$DBC537C9-B252-4674-AFE7-F59AE15A3689",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f1105a2c135291b010e0e7d58f90e11f2d45b049",
+     "datavalue": {
+      "value": "Q75499391",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7840$CD1B072C-A41C-4491-8C25-D37AB5BC32AA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d7815c96ec7a4dfedfd080db4497634397bee509",
+     "datavalue": {
+      "value": {
+       "time": "+1908-02-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7840$DD8136A3-07DD-4F81-967A-C6F922177F91",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "eaf3fcc7c836edf47369cfc9fee4816b8a90ed52",
+     "datavalue": {
+      "value": {
+       "time": "+1993-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7840$80951B1E-E1E4-4476-98E1-82D8F0D29001",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "371c54df8cd535861f2ba6938b08f0a955cf2a93",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7810,
+       "id": "Q7810"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7840$39DE6246-6787-429B-AC55-EC61B3111AA3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3e0bcf8f249daf98291a0d82e229cef8e09e0b6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7831,
+       "id": "Q7831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7840$A11B3847-7825-42CF-BC8D-D51D62F2AEEE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

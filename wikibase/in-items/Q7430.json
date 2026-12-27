@@ -1,0 +1,129 @@
+{
+ "pageid": 40386,
+ "ns": 860,
+ "title": "Item:Q7430",
+ "lastrevid": 305145,
+ "modified": "2026-12-27T03:05:25Z",
+ "type": "item",
+ "id": "Q7430",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gertrude of Merania"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen consort of Hungary (*1185-†1213)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7430$99998AFA-C7E2-47ED-B949-907E1605853D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8280fa2011a5f98c38db018005601673e4c17abb",
+     "datavalue": {
+      "value": "Q61491",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7430$B8CF4B22-328A-41EA-8186-4613ED76F39F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2c09836a35486ef9de3da131a704133ac6135c0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1876,
+       "id": "Q1876"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7430$3B0E5770-6C8A-49CE-AF2A-B817C99BE463",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f900116eac4cd3b255fc7c8682c38231ad784a38",
+     "datavalue": {
+      "value": {
+       "time": "+1185-09-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7430$E191C1C1-1704-4E0F-B200-ACD682C4A0B1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9e7251c580b80cfdcd6ee756252b6d647ad0cdda",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7431,
+       "id": "Q7431"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7430$D28BBF4E-7EFA-4D57-8D19-7B9B1E378F95",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

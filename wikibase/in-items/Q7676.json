@@ -1,0 +1,129 @@
+{
+ "pageid": 40632,
+ "ns": 860,
+ "title": "Item:Q7676",
+ "lastrevid": 305922,
+ "modified": "2026-12-27T04:45:51Z",
+ "type": "item",
+ "id": "Q7676",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "St. Nerses I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Armenian Catholicos (335–373)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7676$ECD00179-1FC8-4953-9161-740769B8B411",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f6e5e0d72c7e5aa2cfb7fe02cc89de0b925fcd96",
+     "datavalue": {
+      "value": "Q983502",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7676$ADBF4319-A00A-400D-B051-F79FA573DD7F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5cd1563eacf8bb486ba8d3670f34d61163ab317c",
+     "datavalue": {
+      "value": {
+       "time": "+0373-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7676$5AEC9DC2-5636-4D9E-A193-38D65630B899",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bea94630e6c309cdf404436c7f56114acd4e8abc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7600,
+       "id": "Q7600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7676$72FF9A2A-9886-4B60-898C-DAF02660A207",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "63b0346e4c944d40aa541f739bdef77e894099ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7777,
+       "id": "Q7777"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7676$059C9C51-2508-43B2-B1B2-61C6F77D3900",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

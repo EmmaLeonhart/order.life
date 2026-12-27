@@ -1,0 +1,153 @@
+{
+ "pageid": 40726,
+ "ns": 860,
+ "title": "Item:Q7770",
+ "lastrevid": 305621,
+ "modified": "2026-12-27T04:09:02Z",
+ "type": "item",
+ "id": "Q7770",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mauno Manninen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Finnish poet, painter and theatre director (1915-1969)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7770$FC6F1221-C5E7-42B7-B4D3-C1AA9A1F6E49",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7cbf77a5bef83b2f347ffb812f86a676ceedf865",
+     "datavalue": {
+      "value": "Q11881782",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7770$A2B5765B-A8D3-44ED-9D6E-74CC8F46B60A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "94ea7b2f142150a708bc083b3cb1527c13b61afa",
+     "datavalue": {
+      "value": {
+       "time": "+1915-06-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7770$2A01ED43-0B26-4C05-A94B-16F574B8F9F0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0c92f5cd669f4d4b9b245015f8a2351ec14fb172",
+     "datavalue": {
+      "value": {
+       "time": "+1969-09-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7770$6DD7E882-96B3-44B3-AC8F-859D9504233B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "28ae50344932e68618687f2421d8f3e118e4f587",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7698,
+       "id": "Q7698"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7770$AA6C7409-DC6E-49FD-889B-34E6567CD857",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4664301ae7b1014924ebc6fcb3d89da135f4e17c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7718,
+       "id": "Q7718"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7770$8295202C-A229-4E1B-9F35-7DA8DB73AD3C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

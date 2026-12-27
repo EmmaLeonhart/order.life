@@ -1,0 +1,105 @@
+{
+ "pageid": 40342,
+ "ns": 860,
+ "title": "Item:Q7386",
+ "lastrevid": 304742,
+ "modified": "2026-12-27T02:15:14Z",
+ "type": "item",
+ "id": "Q7386",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Haran"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Biblical figure; son of Terah and brother of Abraham and Nahor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7386$4808F838-166C-4A34-9E2A-4FBDE3AC903D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4e4717987248658ff54d45f3a1c4be37823a4a7a",
+     "datavalue": {
+      "value": "Q1199156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7386$C61E2EBD-C9CC-40D7-8E8E-6AB7F695E35D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0682b7653349e9ccaa27032edeaeeba009e9117f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1269,
+       "id": "Q1269"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7386$410FC255-F3FE-470F-92FB-5CA51134A08A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f7970d86eff03568378b6f9889e3ab7584f8a6bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1272,
+       "id": "Q1272"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7386$907843D5-C827-438D-B399-12E36F6DDD74",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

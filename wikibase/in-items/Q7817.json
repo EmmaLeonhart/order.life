@@ -1,0 +1,153 @@
+{
+ "pageid": 40773,
+ "ns": 860,
+ "title": "Item:Q7817",
+ "lastrevid": 306099,
+ "modified": "2026-12-27T05:07:28Z",
+ "type": "item",
+ "id": "Q7817",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Berthe de Cambrai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Raoul of Flanders and mother of Judith de Cambrai"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7817$F40533BC-DD54-4EB0-9085-D1D8AADF778E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "069848f0bcecd11068f3b640abee0e2ec7ff8ae2",
+     "datavalue": {
+      "value": "Q56682549",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7817$340822FB-17DF-4CF1-9D72-E1674AA5E4C0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ffe8a960cec0c095cb67b0cebb34179f8268fbd1",
+     "datavalue": {
+      "value": {
+       "time": "+0900-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7817$98CD2F42-35EA-4A66-8D25-C7EDB873B8D8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f851e66e907cd453e27848fc4259fd541d50136d",
+     "datavalue": {
+      "value": {
+       "time": "+0967-07-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7817$4886B829-0344-4AAF-A24C-0D19BDBF4818",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a3187cd2f679886305f421e514c375c6148167b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7690,
+       "id": "Q7690"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7817$3A8579A3-7B0B-4F7C-A017-F7931A4050D2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "53932ba1a5ded1287c7145498ac4117614062188",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7818,
+       "id": "Q7818"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7817$913BA7B7-AC19-40D6-99B3-B8668D816CE6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

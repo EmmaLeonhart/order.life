@@ -1,0 +1,153 @@
+{
+ "pageid": 40701,
+ "ns": 860,
+ "title": "Item:Q7745",
+ "lastrevid": 306017,
+ "modified": "2026-12-27T04:57:22Z",
+ "type": "item",
+ "id": "Q7745",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Randolph"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "politician in colonial Virginia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7745$B0C4161F-7E3F-43AA-90FC-C45E9A5A01C8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "03c3929e4cdbb99f650c78e675a53a005e880438",
+     "datavalue": {
+      "value": "Q7793407",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7745$BF9E0ED4-053A-49A4-89DE-70F9C7069FA7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1b899e0a7f027914e70ae4be6ad1f90c48175aca",
+     "datavalue": {
+      "value": {
+       "time": "+1683-06-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7745$EA055FAE-B1B8-443B-B92F-DA52B9864D96",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ca778f5a383800c321dd2ce13d50a643d1da240c",
+     "datavalue": {
+      "value": {
+       "time": "+1729-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7745$75DB5C57-575C-4A57-AD89-8374676F5AB1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d67036c1167988bd9d1d43f17fabac3d87be93eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7850,
+       "id": "Q7850"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7745$19D9FAC4-4FF6-4E03-B30B-D79EA05CA159",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b3dac8c3ccac4f7d2ae0766e188870de601c68fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7788,
+       "id": "Q7788"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7745$D931BAA6-32F3-40E7-90B6-4C49BC53CA76",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

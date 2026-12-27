@@ -1,0 +1,153 @@
+{
+ "pageid": 40971,
+ "ns": 860,
+ "title": "Item:Q8015",
+ "lastrevid": 306742,
+ "modified": "2026-12-27T06:26:31Z",
+ "type": "item",
+ "id": "Q8015",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabelle Romée"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French noble and mother of Joan of Arc"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8015$DF2D37A6-5005-45BB-A0D6-D176299DF50C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "47dd1fa7f1b55c5223eaf61c97f14fb01fb7cd3e",
+     "datavalue": {
+      "value": "Q3154911",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8015$0A501D42-71E2-4608-9D49-D6AAE0763A19",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "14f50337cfea1787a33c8d96175a2a41f66067c4",
+     "datavalue": {
+      "value": {
+       "time": "+1377-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8015$F64A75D4-6177-4844-97D6-04F8DF715119",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4565497d9fa0cebc674f67a13fbdcf2c7316d9e7",
+     "datavalue": {
+      "value": {
+       "time": "+1458-11-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8015$2AA041BE-6EC0-4DEC-A0D1-F46FA12271D1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2aa8df24f86dc0c6dc51858c316c20446f334d23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1953,
+       "id": "Q1953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8015$CEA67C25-0A9D-40BC-B7B8-5AC1AA592565",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0e10bd4acf9c8d1602ffb98c15e5a93631d601cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8016,
+       "id": "Q8016"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8015$A0449D81-D24C-441B-964F-7FD56A8DC78D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

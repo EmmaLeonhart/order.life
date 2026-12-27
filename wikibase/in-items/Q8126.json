@@ -1,0 +1,132 @@
+{
+ "pageid": 41082,
+ "ns": 860,
+ "title": "Item:Q8126",
+ "lastrevid": 306381,
+ "modified": "2026-12-27T05:42:34Z",
+ "type": "item",
+ "id": "Q8126",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hussein 'Abid al-Majid"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Iraqi writer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8126$4F933AA9-51B2-4F63-A157-64141AA6523A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4e4600cd6198d8f889c5d06047a3d487aa2e427b",
+     "datavalue": {
+      "value": "Q16051068",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8126$4225B655-51F1-42FB-B6B2-4C99C3C68A37",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8b288265fe1fdb9e40c3254e03b8f3087845c8a4",
+     "datavalue": {
+      "value": {
+       "time": "+1870-07-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8126$9A231504-97C4-4698-8A62-367B0B0F4ED5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1c144eca96f7631a66c5a7be326b8f93ee574d9e",
+     "datavalue": {
+      "value": {
+       "time": "+1936-09-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8126$05DCE529-E2A9-42A0-8F85-AF73DEF1448D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26c9a795a3f8db2d334990e4d30f00bd510d0891",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2554,
+       "id": "Q2554"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8126$E420E6A4-BE5A-42A8-80DF-A4EA7C07F495",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

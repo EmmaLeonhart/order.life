@@ -1,0 +1,150 @@
+{
+ "pageid": 40574,
+ "ns": 860,
+ "title": "Item:Q7618",
+ "lastrevid": 305827,
+ "modified": "2026-12-27T04:34:09Z",
+ "type": "item",
+ "id": "Q7618",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abbas ibn Abd al-Muttalib"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Paternal uncle of Muhammad (c.565–c.653)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7618$4E28F900-F06B-4396-B717-57AE13E3D2A6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "89964093584606fc8479f309f96753d51c63bd7e",
+     "datavalue": {
+      "value": "Q293599",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7618$894B6E60-7A7C-493C-A9BD-56BB384D3378",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1d26188612a3e6450740bc937be6975e92e01b94",
+     "datavalue": {
+      "value": {
+       "time": "+0653-02-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7618$A643E3C9-9FEB-4956-9CAC-6AB693AECAB8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d02b5cb00a0766806c9e3525c7b89ea553441de9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1722,
+       "id": "Q1722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7618$AB8E5D0C-4981-42DF-BF16-4FF2EE43AB79",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "62188e4cd886a55a6dec55cc8bce1710e774380c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1723,
+       "id": "Q1723"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7618$CF2FF1A2-5E9B-41ED-B9FC-59C995905F2A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "27c5e7a54a1826e3195ddeb6919892b718a5b02f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7641,
+       "id": "Q7641"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7618$77613419-4737-47DE-B939-11EDB77F5449",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,108 @@
+{
+ "pageid": 40527,
+ "ns": 860,
+ "title": "Item:Q7571",
+ "lastrevid": 305116,
+ "modified": "2026-12-27T03:01:51Z",
+ "type": "item",
+ "id": "Q7571",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles-Louis-Jules David"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French hellenist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7571$D5A7AC1B-F633-4803-A942-1C0C3A817A3E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fdbafda2eb66888ee4c0dc063dc97dda8fb998d3",
+     "datavalue": {
+      "value": "Q20605355",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7571$55110224-3D0B-4465-9315-B89F03FE3052",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c7058b4f7f82045dc79126540cc600163f38611e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2277,
+       "id": "Q2277"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7571$72DF34D7-76DC-446E-8304-FCF8AFB17A19",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f24fd9b5c8adf8cd96c8a02b52b80feb435b1c26",
+     "datavalue": {
+      "value": {
+       "time": "+1854-01-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7571$85C8507B-18D7-4FFD-867C-AA0FE87B8588",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

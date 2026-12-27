@@ -1,0 +1,84 @@
+{
+ "pageid": 41056,
+ "ns": 860,
+ "title": "Item:Q8100",
+ "lastrevid": 306355,
+ "modified": "2026-12-27T05:39:16Z",
+ "type": "item",
+ "id": "Q8100",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kusunoki Masatoyo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Kusunoki Masashige"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8100$CD97AD5D-551D-489A-9841-65441BEAAF52",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "61058ea339cb68e3a0db2fe3d544d0fcc541cd94",
+     "datavalue": {
+      "value": "Q11541204",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8100$F8667566-5C7F-4FD2-BF01-2BB9FC2FA1A5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a49a9c3ca8b59040266085c3f1964ccbde964f78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1914,
+       "id": "Q1914"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8100$89FDE4E7-0A94-488A-87A9-FD993F505559",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

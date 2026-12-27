@@ -1,0 +1,153 @@
+{
+ "pageid": 40959,
+ "ns": 860,
+ "title": "Item:Q8003",
+ "lastrevid": 306258,
+ "modified": "2026-12-27T05:27:17Z",
+ "type": "item",
+ "id": "Q8003",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sophroniscus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sculptor and father of Socrates"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8003$FCA1ACDE-B242-42B7-B3E2-5B99128E1218",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72b21f9938e07ec7969dadedaf7fe9f6d54e78cd",
+     "datavalue": {
+      "value": "Q2303035",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8003$C9EEA549-6712-4928-B2F8-F7EFEAF4CD76",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d5b5e6de8b9bc8284ca15a0742ff22394f47263d",
+     "datavalue": {
+      "value": {
+       "time": "-0500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 6,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8003$2585F9F1-4081-40B8-A49F-41FF74668E1C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "016c34777266f7f4b5090046dfc9583dc4c2eee8",
+     "datavalue": {
+      "value": {
+       "time": "-0500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8003$5941B941-CFD6-41A5-B552-DB4CF491DEDD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ea4150bdeb86d96b6cee799ad559f60459e246aa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8002,
+       "id": "Q8002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8003$0750B0FC-CCDC-46C8-92A8-A92D968CCFAB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d1902abc20dfb6ad6327c41159136e820fde9d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1415,
+       "id": "Q1415"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8003$D7CC20E4-93D9-450A-B07B-B7C41D9A5456",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

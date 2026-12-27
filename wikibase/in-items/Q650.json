@@ -2,8 +2,8 @@
  "pageid": 29381,
  "ns": 860,
  "title": "Item:Q650",
- "lastrevid": 303615,
- "modified": "2026-12-25T08:58:35Z",
+ "lastrevid": 304411,
+ "modified": "2026-12-27T01:24:26Z",
  "type": "item",
  "id": "Q650",
  "labels": {
@@ -82,6 +82,25 @@
       ]
      }
     ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "19351690146c24c57f3a9d034cec58511d2ed3d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 651,
+       "id": "Q651"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q650$189CDB35-611D-4EB2-82B7-20EBF2979B06",
+    "rank": "normal"
    }
   ],
   "P31": [

@@ -1,0 +1,153 @@
+{
+ "pageid": 40639,
+ "ns": 860,
+ "title": "Item:Q7683",
+ "lastrevid": 305932,
+ "modified": "2026-12-27T04:47:01Z",
+ "type": "item",
+ "id": "Q7683",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Beatriz Pimentel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Lady of Sogorb (Segorbe), Countess consort of Empúries"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7683$8497A540-1191-4179-A2E2-1F5E100D4987",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "43ecc399fc108eb7d9e0ed6aa5c817a7d0f4a3e3",
+     "datavalue": {
+      "value": "Q1236120",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7683$74B7AAFA-BECA-438F-9EF9-6CDFD4B5AAAB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b96c4cbb97c9193d923f1264a7ca9e92477f26a2",
+     "datavalue": {
+      "value": {
+       "time": "+1416-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7683$67BEEE0C-1FD9-4EC8-A01B-99141BE60E7E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "676bbb25950415babea306562c30c3ab59e1b65b",
+     "datavalue": {
+      "value": {
+       "time": "+1490-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7683$8C78DA94-22AF-4BF3-B217-CA13C38BA7CE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "38f83fce5b2649e0a226e7af2b5a74859c762fb7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7653,
+       "id": "Q7653"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7683$1273E1E2-A00E-4290-AD0C-8B3067F1F3FC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cb483bc454d49ab261f8b5c5ddebac28f485389e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7730,
+       "id": "Q7730"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7683$80B02732-4AC7-4990-AF51-5350BE2F3B1B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

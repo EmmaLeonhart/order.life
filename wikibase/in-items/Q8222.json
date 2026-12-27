@@ -1,0 +1,84 @@
+{
+ "pageid": 41178,
+ "ns": 860,
+ "title": "Item:Q8222",
+ "lastrevid": 306477,
+ "modified": "2026-12-27T05:54:15Z",
+ "type": "item",
+ "id": "Q8222",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Masruq ibn Abraha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ethiopian ruler of Yemen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8222$D5874FFC-7AC2-45F2-BB30-83E1D829542B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5886912d8d342e12c407e5dff8af33bdc2ede0e7",
+     "datavalue": {
+      "value": "Q85851387",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8222$6F5D22AD-454C-44DE-93C9-2330DE0BA46B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "68e4a06da428d86befd8c42195d001c84965da65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1721,
+       "id": "Q1721"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8222$D6FFBD7D-E11F-4E9B-BF63-C4698F5F9FFF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

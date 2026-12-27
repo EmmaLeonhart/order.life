@@ -1,0 +1,153 @@
+{
+ "pageid": 40513,
+ "ns": 860,
+ "title": "Item:Q7557",
+ "lastrevid": 305102,
+ "modified": "2026-12-27T03:00:06Z",
+ "type": "item",
+ "id": "Q7557",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sobe"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sister of Saint Anne, mother Saint Elizabeth"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7557$9FCB7F5B-C9F0-4D9F-BFBB-625CA0DA633F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ba355b960292d84d3a3985c5f8b0fbde428c7e04",
+     "datavalue": {
+      "value": "Q7549904",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7557$FA8C50B3-DD3B-42C4-AF49-DD1697D4D3C1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6d4517d8d43dd0784b8e6909a2712403c38c4cf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7463,
+       "id": "Q7463"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7557$A1022F30-736E-4E85-AFA1-386E48097FCF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ae2421069c817046590ef4cf2c9052525a628063",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2105,
+       "id": "Q2105"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7557$146B10AD-2125-4ACA-B0A6-4075FDF1D184",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bfbed8ccf9747eafa7fb3f78329157a62ceda11c",
+     "datavalue": {
+      "value": {
+       "time": "-0001-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7557$659EBC1E-26FF-4F13-9B8D-0985B7C5E2E2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bd8e3532dd896baaa7dd45676927e34f04128ce6",
+     "datavalue": {
+      "value": {
+       "time": "+0100-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7557$4EE2F1C1-EC8F-4E8A-AF41-EB914A60D67A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

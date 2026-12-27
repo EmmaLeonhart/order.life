@@ -1,0 +1,174 @@
+{
+ "pageid": 40504,
+ "ns": 860,
+ "title": "Item:Q7548",
+ "lastrevid": 306109,
+ "modified": "2026-12-27T05:08:39Z",
+ "type": "item",
+ "id": "Q7548",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Killigrew, Viscountess Shannon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British viscountess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7548$0AE4B82A-E1F4-42E0-884D-B11F262C9ABE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "284a935d78c18a4fc6ab9293e3ce6157943935cd",
+     "datavalue": {
+      "value": "Q5363074",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7548$CD2FCBCE-349A-4FCD-AAB4-3D94DAE0E832",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "45819294763f5a4c9b134ce3b95498744ca9c547",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7547,
+       "id": "Q7547"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7548$CEF66D1E-1F76-473B-9D69-0A2C11CA708E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8edd0f089c2b7e4953ef0cdff827ce61f14c883f",
+     "datavalue": {
+      "value": {
+       "time": "+1622-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7548$86C00E67-2244-4E85-ABE5-11101C2E4FFC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ab7dcce15f760d543d08ea90267a37892252817c",
+     "datavalue": {
+      "value": {
+       "time": "+1680-12-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7548$AC4900B0-5E11-4817-A947-6D2AE89E6825",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "08e1e23d5843e44ccbbe5567007fce7b273b810e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7567,
+       "id": "Q7567"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7548$253AFD0E-200E-43D1-B237-2F232E10A329",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8d45fb519c2d1d89bfcbf02754f1eccc6783c2ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7826,
+       "id": "Q7826"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7548$BF0FDCE4-B92B-4C36-98BE-1FC7AE6D10FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

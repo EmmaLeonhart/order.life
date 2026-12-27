@@ -1,0 +1,153 @@
+{
+ "pageid": 41099,
+ "ns": 860,
+ "title": "Item:Q8143",
+ "lastrevid": 306892,
+ "modified": "2026-12-27T06:44:53Z",
+ "type": "item",
+ "id": "Q8143",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julius Mathison Turing"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Alan Turing, English mathematician (1873-1947)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8143$B845D68E-0AFA-4889-96FA-8B3F16A9DEE2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "753bda4c1df7364d3ae78511f3eb92e85e647fc7",
+     "datavalue": {
+      "value": "Q20895930",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8143$5BB7C7D0-1B13-4D3F-905D-6369FE1609F9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9a223c702a95638b2bfc35146076f955dcdb31e7",
+     "datavalue": {
+      "value": {
+       "time": "+1873-11-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8143$811777A8-F577-4DE6-BB20-2035327FE070",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "244c6663dd19c99bff54cf173ab34917fc77566e",
+     "datavalue": {
+      "value": {
+       "time": "+1947-08-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8143$ADA932A6-4268-46DD-A93D-7C09C89F2D23",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26743e23877d4405079cc52103cbb3a02c3aad5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2309,
+       "id": "Q2309"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8143$E7F5D225-866F-49F2-ADC4-4BE165E412D9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7805f26fd6139ccd4a630450e390d16edb74a0a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8144,
+       "id": "Q8144"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8143$2DC14008-7E00-4FCC-974D-A4688E064B60",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

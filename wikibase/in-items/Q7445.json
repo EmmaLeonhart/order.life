@@ -1,0 +1,174 @@
+{
+ "pageid": 40401,
+ "ns": 860,
+ "title": "Item:Q7445",
+ "lastrevid": 305867,
+ "modified": "2026-12-27T04:39:12Z",
+ "type": "item",
+ "id": "Q7445",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Louis the Stammerer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of West Francia from 877 to 879"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7445$3ED2BE9D-D8C1-4D89-A8A9-D5F6EF6F3066",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d146e7edae28193b3429e1d89f47002d16892417",
+     "datavalue": {
+      "value": "Q182840",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7445$23CD931A-743D-44B3-8524-6736BD0A8D8E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "57e6bac10e7df1704eb116d8ae17ca34558f2afe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1823,
+       "id": "Q1823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7445$64BBC9F8-60A6-460F-A8D7-F7206888A5E3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ac72084dfcbccf7007cf476f9d791469542971e7",
+     "datavalue": {
+      "value": {
+       "time": "+0846-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7445$E3CAB054-C597-4AF1-A650-C4D143FF937D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d60a2dc66a551dbeecb52ed3a0ef55c5a0796682",
+     "datavalue": {
+      "value": {
+       "time": "+0879-04-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7445$54B5BA10-9199-4A52-B59F-152A5EA73074",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1c0b4ba50f82441e18013876633a041224240e07",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7448,
+       "id": "Q7448"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7445$DEF84DB1-360A-4FE7-A229-7124EA6A7BD0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cff7360c3b6f39375faa083cc934e267aea5786f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7642,
+       "id": "Q7642"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7445$1D7130FC-31A9-4D9B-AD21-C474F077A2AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

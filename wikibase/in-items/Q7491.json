@@ -1,0 +1,153 @@
+{
+ "pageid": 40447,
+ "ns": 860,
+ "title": "Item:Q7491",
+ "lastrevid": 305036,
+ "modified": "2026-12-27T02:51:59Z",
+ "type": "item",
+ "id": "Q7491",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laodice"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Greek princess and queen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7491$2A0B3FB5-156F-4F8C-A6C3-7107B404FC51",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2525241ef4e286e1c9d64df989ad15e2f4e6575c",
+     "datavalue": {
+      "value": "Q450841",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7491$6C50D421-136C-40EC-BD30-3BA17DF77D8F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1990cdb22a742876d75ff25d45e5c5162b3f52db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7456,
+       "id": "Q7456"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7491$44DCCFA5-9C37-41A3-A649-A953D1EF12F8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0fb9e6b78e1fa1afa41ab961c8b50740eb961701",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7464,
+       "id": "Q7464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7491$ED095E44-EF4E-4CC3-AC7E-B87E90CEBA5E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ce3926514f273db5bc2958cd76852e040c7134c7",
+     "datavalue": {
+      "value": {
+       "time": "-0270-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7491$5530D190-06C3-4F83-A0B9-6E2C237B3286",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d274e4c821119bb3eb1cad727dd28d0f0a4a4f13",
+     "datavalue": {
+      "value": {
+       "time": "-0240-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7491$D909BBAE-3FA1-4AB1-AC9A-FBE851F56B78",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

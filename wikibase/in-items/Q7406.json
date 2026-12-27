@@ -1,0 +1,153 @@
+{
+ "pageid": 40362,
+ "ns": 860,
+ "title": "Item:Q7406",
+ "lastrevid": 305427,
+ "modified": "2026-12-27T03:45:05Z",
+ "type": "item",
+ "id": "Q7406",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sannomarudono"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Oda Nobunaga, of the household of Toyotomi Hideyoshi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7406$3AC5AE6B-3D42-4971-8986-1B9829A87443",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "afd4ecfeb16171a2296a8d23d84b9ebd0e428cca",
+     "datavalue": {
+      "value": "Q9379175",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7406$FB027CE1-31A2-4C24-B929-6FC67F586EAA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "95fefafcd2f7e0ce50f0aca0d81f1980fe9c0add",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1973,
+       "id": "Q1973"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7406$389C109F-8622-43F4-8243-6EDB2F0803DF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ccd47cc0bdb265a6eba3eaaaa7cf412705197f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2152,
+       "id": "Q2152"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7406$28B006E3-C8BA-42B6-A073-DE97550A4EFC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d62b49066ef81171dcf0ad96183d8140532e6d43",
+     "datavalue": {
+      "value": {
+       "time": "+1550-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7406$CB3C61A0-3E76-412E-9720-BDDFF19911BD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bd28f224c919a2078c8da4150443423d9fcd0591",
+     "datavalue": {
+      "value": {
+       "time": "+1603-03-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7406$66A691B7-A2C4-4A09-928A-CBB6DE15EED7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

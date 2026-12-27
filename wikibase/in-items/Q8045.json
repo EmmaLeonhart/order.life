@@ -1,0 +1,132 @@
+{
+ "pageid": 41001,
+ "ns": 860,
+ "title": "Item:Q8045",
+ "lastrevid": 306300,
+ "modified": "2026-12-27T05:32:28Z",
+ "type": "item",
+ "id": "Q8045",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rimma Yurovskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Yurovsky"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8045$FEA168FE-442E-4EC3-8B45-35BA7BA691FE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "befd6a255fc21f82290ca4a7f29c0e836c969c26",
+     "datavalue": {
+      "value": "Q4535108",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8045$2639D7D0-D272-4F84-A9EA-8C1473A0F65A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ab91d59d504ea710574efe4575e77cc377bb3272",
+     "datavalue": {
+      "value": {
+       "time": "+1898-09-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8045$21F1563E-850F-49C5-AF6C-88BFFC349420",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d8ee4d957aecda78e14117a0aa9c5976bd94e6d5",
+     "datavalue": {
+      "value": {
+       "time": "+1980-07-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8045$CF08CFBD-6F5E-441C-9AE7-4563244A1714",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "997c8a67d454b2149d0d9133eec8c9524a7b2f18",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2400,
+       "id": "Q2400"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8045$FB2F7C9B-AFA7-4DD2-B0A9-BD07A8DF8185",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

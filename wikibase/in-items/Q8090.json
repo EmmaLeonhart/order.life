@@ -1,0 +1,132 @@
+{
+ "pageid": 41046,
+ "ns": 860,
+ "title": "Item:Q8090",
+ "lastrevid": 306345,
+ "modified": "2026-12-27T05:38:04Z",
+ "type": "item",
+ "id": "Q8090",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pengzi Yao"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese poet"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8090$833F5B32-A7AF-46F6-82D7-3649E99939FD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ee2f0d48773530f7e28a99660b7e3097b9d2432c",
+     "datavalue": {
+      "value": "Q8462806",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8090$334D7AE7-6427-457A-A126-0B3943848038",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1f7ceb2451583833c8d90f1f1a0b53e5366ecda0",
+     "datavalue": {
+      "value": {
+       "time": "+1905-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8090$0F43F297-8B79-47ED-BCC9-04D8B99578AA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "68fb592db8a31cce3be55b924562981d64fa12d6",
+     "datavalue": {
+      "value": {
+       "time": "+1969-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8090$92190F6C-6815-4520-9BA7-BC74AE654D3F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b718f2db490160530ca9560121ef01d4f007653a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2480,
+       "id": "Q2480"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8090$A2154E9B-DF20-45CF-9573-1DAD5A7B3AC3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

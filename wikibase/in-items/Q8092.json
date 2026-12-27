@@ -1,0 +1,108 @@
+{
+ "pageid": 41048,
+ "ns": 860,
+ "title": "Item:Q8092",
+ "lastrevid": 306347,
+ "modified": "2026-12-27T05:38:20Z",
+ "type": "item",
+ "id": "Q8092",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caterina di Meo Lippi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Leonardo da Vinci"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8092$7CCEF8BA-E559-4B3C-B5F2-47416EE50012",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "acc324853bb6c9479655270287934ee8be0a16cc",
+     "datavalue": {
+      "value": "Q9185238",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8092$925D18B1-AC93-48F2-A41F-018121E20062",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "505ebfcaa665a5562836f42fcf153a1266d8b88b",
+     "datavalue": {
+      "value": {
+       "time": "+1495-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8092$7F1BF1A8-2157-4DF0-9E3E-4C8B1CA9EBE3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "80f4d21d408b8a3fef82ec745044fdddd9c08d83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1938,
+       "id": "Q1938"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8092$38ED0263-DAA3-4344-9637-57F58842BE6D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

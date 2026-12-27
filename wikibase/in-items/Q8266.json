@@ -1,0 +1,108 @@
+{
+ "pageid": 41222,
+ "ns": 860,
+ "title": "Item:Q8266",
+ "lastrevid": 306521,
+ "modified": "2026-12-27T05:59:31Z",
+ "type": "item",
+ "id": "Q8266",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ruth Wheelock"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Eleazar Wheelock"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8266$FD4432C3-96CC-4B58-97E4-696C9F8A7DB6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d0de79de5f139644f61cede80fc20610d36ef382",
+     "datavalue": {
+      "value": "Q109809559",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8266$3064F283-B97D-4595-8624-D04DAEA32D39",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "385ef51a43bd22f30086aa51c66a4ba82dd7d805",
+     "datavalue": {
+      "value": {
+       "time": "+1682-11-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8266$6D2371A1-9CCA-48D9-BC76-178DFB15DBDD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "da8e99d453b888ee954b9e3b3370c757c9bf0c1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2029,
+       "id": "Q2029"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8266$41C66B41-E0DA-4959-A061-705731E12292",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40563,
+ "ns": 860,
+ "title": "Item:Q7607",
+ "lastrevid": 305458,
+ "modified": "2026-12-27T03:49:08Z",
+ "type": "item",
+ "id": "Q7607",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Philippa of Lancaster"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English noblewoman and Portuguese queen consort"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7607$DDF0DAD6-85B8-46EC-935F-B3DE68ED9059",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "907284a9f593406dd2031be0cf2215cabc95d397",
+     "datavalue": {
+      "value": "Q236911",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7607$7258ED75-F227-41C7-827C-720F9A323686",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1d32c61ce13d6c4c1c0f474d3a75168914bf4764",
+     "datavalue": {
+      "value": {
+       "time": "+1360-03-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7607$9142218E-CE3F-4F07-B5DC-485BE8D5A1BF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7eceb96e6826b09cb60f1ebb7386b99b6e52b46a",
+     "datavalue": {
+      "value": {
+       "time": "+1415-07-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7607$91746457-6DF5-4AB5-9A0F-B97CD48C8B3C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0d291180668be5716052b053f346e79ff2768ae2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7604,
+       "id": "Q7604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7607$50B613B5-3745-40A5-BB69-4BC968D2D51D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "04cc7344c7df2a956dd132d4ce33ddf696b70b4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1948,
+       "id": "Q1948"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7607$04D7EB16-ED9B-4EB4-8574-764802B744AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

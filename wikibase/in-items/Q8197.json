@@ -1,0 +1,84 @@
+{
+ "pageid": 41153,
+ "ns": 860,
+ "title": "Item:Q8197",
+ "lastrevid": 306452,
+ "modified": "2026-12-27T05:51:14Z",
+ "type": "item",
+ "id": "Q8197",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hajir"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "slave concubine to Al-Mustansir I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8197$E89854BE-E17B-4C40-BC13-3624F2D58184",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4b4bfaf83b03cae98fbadf52d1ea1236c8b6a81f",
+     "datavalue": {
+      "value": "Q56816566",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8197$5AF56FC3-8563-4CE2-8D78-9F5E53BBBA11",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2ca15bec21cd47296eee18ad5cf1a86c4052d636",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1879,
+       "id": "Q1879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8197$1B97A153-8195-486B-A91D-826E49C2838D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

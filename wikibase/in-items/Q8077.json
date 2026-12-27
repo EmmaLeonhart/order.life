@@ -1,0 +1,153 @@
+{
+ "pageid": 41033,
+ "ns": 860,
+ "title": "Item:Q8077",
+ "lastrevid": 306332,
+ "modified": "2026-12-27T05:36:25Z",
+ "type": "item",
+ "id": "Q8077",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lillian Gordy Carter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of U.S. president Jimmy Carter"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8077$9BFC0081-1414-4ECD-84B5-469A4BA95DBC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1cafb90f69f2a0beee778f26d08d41bc90755729",
+     "datavalue": {
+      "value": "Q6548136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8077$E3E7D54B-AAD9-4B5A-9015-60437655BED2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "058f19983109ad4ee95cb6cf5bbd47e22916ca56",
+     "datavalue": {
+      "value": {
+       "time": "+1898-08-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8077$80DFFA52-F5B4-4E22-818C-331B15ABA26E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5142594fd110c53e2b70de20a3093785ee50c7a5",
+     "datavalue": {
+      "value": {
+       "time": "+1983-10-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8077$C5453499-4B50-4E57-BB80-996849019137",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f12d379fb29955fb05e4b9b419b50ad21879d1f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8067,
+       "id": "Q8067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8077$2F016939-B6CC-4118-B509-639E4AC9265B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "79c9c1c50cbb85f3ad183f8beb2334389ce51804",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2498,
+       "id": "Q2498"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8077$419B7E37-65DB-4471-8F0C-4F572FC63B9C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

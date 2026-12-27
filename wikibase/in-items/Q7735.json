@@ -1,0 +1,153 @@
+{
+ "pageid": 40691,
+ "ns": 860,
+ "title": "Item:Q7735",
+ "lastrevid": 305586,
+ "modified": "2026-12-27T04:04:44Z",
+ "type": "item",
+ "id": "Q7735",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kujō Ninshi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Empress consort of Japan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7735$78BE5F93-3F02-400D-92FD-07A4E841C598",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "902007817f9684b311800e1101cbf1f6348b7546",
+     "datavalue": {
+      "value": "Q6442369",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7735$27B3DAFD-7795-432C-8D45-09BE4F3CDDAC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fbefcc0536ce5a4ef6d4ba44135a22929e9ac5b7",
+     "datavalue": {
+      "value": {
+       "time": "+1173-10-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7735$62E8766D-5488-49D5-81B3-0FD00487AC3C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6194cc6479916a46030fec2c9f927bd8e09521da",
+     "datavalue": {
+      "value": {
+       "time": "+1239-02-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7735$D1F93361-B6FF-47A0-943A-5E1F10EF2F2D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f475e39abb43591ff7387ec0e716b34e57b29c20",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7629,
+       "id": "Q7629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7735$D5D895B5-5ADC-4AE0-8DC9-E7BDF66A9E39",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5df9deab5c49f67abae580e442a862e009b58d4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7664,
+       "id": "Q7664"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7735$3DFEFFCB-4E2F-4A29-9473-553C119C9191",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

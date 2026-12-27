@@ -1,0 +1,153 @@
+{
+ "pageid": 40413,
+ "ns": 860,
+ "title": "Item:Q7457",
+ "lastrevid": 305002,
+ "modified": "2026-12-27T02:47:45Z",
+ "type": "item",
+ "id": "Q7457",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abaqa Khan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the second Ilkhan of Mongol Ilkhanate (1265–1282)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7457$E311F899-F37B-490C-A3DA-E32A355564AB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d057d54e3c36ffd031fd9aa333e3c511fe00fe20",
+     "datavalue": {
+      "value": "Q223239",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7457$244B189D-19CD-4223-B3EE-E86D07AABB1E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e1bd5da1885e52d55110b635e97d291063007d43",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7442,
+       "id": "Q7442"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7457$D560337B-D06F-44CA-93FC-F2878D9B8330",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0078b4fa552d531ee47bfd9acff4b572ca024f98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7455,
+       "id": "Q7455"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7457$43AB536A-3B1A-4D78-86AC-5F296C44C8B2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f1d5b0a737fd04f8b5b62bc67f245f8cee857ab0",
+     "datavalue": {
+      "value": {
+       "time": "+1234-02-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7457$803B2084-BFBB-4B50-B132-A47D33A8ADF9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "129704d4e35d8f7f0b225435e39040dbb67b6dfc",
+     "datavalue": {
+      "value": {
+       "time": "+1282-04-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7457$E1CD470E-1573-445D-8462-37208714F2BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

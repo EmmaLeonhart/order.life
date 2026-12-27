@@ -1,0 +1,84 @@
+{
+ "pageid": 40964,
+ "ns": 860,
+ "title": "Item:Q8008",
+ "lastrevid": 306263,
+ "modified": "2026-12-27T05:27:53Z",
+ "type": "item",
+ "id": "Q8008",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mnesarchus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pythagoras"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8008$4F73A31A-5FBF-4076-8832-82309D6AEAF0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7f04e537c290a1a3bd4b7707825b2ccb7a6a9169",
+     "datavalue": {
+      "value": "Q2565673",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8008$AFB889E6-867A-453D-9C2F-1668191EE20B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "27751ff523d088eabf910a2f50457de738393b0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1419,
+       "id": "Q1419"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8008$8AD9A635-D629-4D4E-8BFD-48ED4CEE58DB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40614,
+ "ns": 860,
+ "title": "Item:Q7658",
+ "lastrevid": 305509,
+ "modified": "2026-12-27T03:55:23Z",
+ "type": "item",
+ "id": "Q7658",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Léopold Philippe d'Arenberg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Austrian field marshal (1690-1754)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7658$762D0D9E-CC44-48CA-A4E1-B4AA41F71599",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e413c0eff1e2c876c6fd5e354c1c1ef8c71a99e0",
+     "datavalue": {
+      "value": "Q569405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7658$77A400B6-E870-415C-826E-606C6D89993E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5937f724866275e64a8edfad03d1f195df91ed60",
+     "datavalue": {
+      "value": {
+       "time": "+1690-10-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7658$21C31550-18F3-415E-BE43-0E19316B814D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7a221249e580fbfa187addfd0b8aa32be200f210",
+     "datavalue": {
+      "value": {
+       "time": "+1754-03-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7658$97CF56EA-2B42-4622-96A8-5F73A381D311",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1f096833d8c70cf12f5fcf7e9b6d089509e1852f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7652,
+       "id": "Q7652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7658$3CB1EA1F-B668-44D0-85D5-2F09EE22566C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f9c4d9fce1831bd3e382c84e812e1cd3b9d6d041",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2236,
+       "id": "Q2236"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7658$59634276-6A5C-4776-B4F6-288722909401",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

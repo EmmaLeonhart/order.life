@@ -1,0 +1,84 @@
+{
+ "pageid": 41279,
+ "ns": 860,
+ "title": "Item:Q8323",
+ "lastrevid": 306578,
+ "modified": "2026-12-27T06:06:19Z",
+ "type": "item",
+ "id": "Q8323",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pyres"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Parmenides"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8323$BFBDDD70-4F0F-410F-8A7E-4C6436270E59",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c1850d707f2e4a9534d2bedf45ad6ce65e540aca",
+     "datavalue": {
+      "value": "Q138782422",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8323$24988D04-468E-440E-9BE4-E93421FA16BB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "edd6f77983be7d9f859f4f1ed2b3c3c057aa8edb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1421,
+       "id": "Q1421"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8323$A3606725-6583-4DFD-ADC4-37F20813D8FF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

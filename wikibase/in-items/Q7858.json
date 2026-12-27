@@ -1,0 +1,153 @@
+{
+ "pageid": 40814,
+ "ns": 860,
+ "title": "Item:Q7858",
+ "lastrevid": 305709,
+ "modified": "2026-12-27T04:19:41Z",
+ "type": "item",
+ "id": "Q7858",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Juana de Aragón y Gurrea"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Aragonese lady, grandaughter of Ferdinand II of Aragon and V of Castile, duchess consort of Gandía (1494-1521)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7858$625B6138-B3AA-40BB-8262-5CA8A29902CF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1f57960c4ea346daa0c524f6b1b3eb53c8422906",
+     "datavalue": {
+      "value": "Q94695610",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7858$D74A5C00-6207-4D14-83E9-096DA8337758",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9512c4a3875c22db08ff8ed279eed7d23f693902",
+     "datavalue": {
+      "value": {
+       "time": "+1494-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7858$AF481B1E-E272-4C3B-A7A7-097956D4ACAC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6e098d35cccb93f882dc83bf56ef43d192ca40cc",
+     "datavalue": {
+      "value": {
+       "time": "+1521-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7858$F566929A-50D5-4F7D-9208-35F80F5B6EE7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "36663f0060733da5fc7fc4dc88eb2c71d02a720d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7638,
+       "id": "Q7638"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7858$77C7FC3C-E969-490C-91A9-538BF08F27E3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c70650331b0ed83dcbd1c735cf55dadd3216bf7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7695,
+       "id": "Q7695"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7858$949C3E30-1437-48FF-A977-4BB07DD063B8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

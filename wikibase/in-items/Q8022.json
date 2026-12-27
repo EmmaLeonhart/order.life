@@ -1,0 +1,103 @@
+{
+ "pageid": 40978,
+ "ns": 860,
+ "title": "Item:Q8022",
+ "lastrevid": 306752,
+ "modified": "2026-12-27T06:27:48Z",
+ "type": "item",
+ "id": "Q8022",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nicolas Perrault"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French theologian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8022$93BB25A6-CE2F-4B9E-8FAD-8B17D56AE8A0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "38db3cc750f61bbcbd9cf1b21a0ccb8ae936dea7",
+     "datavalue": {
+      "value": "Q3340654",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8022$765EFA94-E529-49A8-B443-5714584B855B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "951bb429b83e900c8118db9824df299d2d2849e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2291,
+       "id": "Q2291"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8022$95CEEB97-A28E-429A-AD35-E2090709B6B6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6c48005e9f5dcf91cfa524f394ee2a78f5c695cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8024,
+       "id": "Q8024"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8022$0F323239-EB7A-486B-ABD7-4B54E59422B5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

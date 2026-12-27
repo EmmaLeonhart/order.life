@@ -1,0 +1,153 @@
+{
+ "pageid": 40650,
+ "ns": 860,
+ "title": "Item:Q7694",
+ "lastrevid": 305949,
+ "modified": "2026-12-27T04:49:09Z",
+ "type": "item",
+ "id": "Q7694",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shaykh Junayd"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the fifth leader of the Safavid order (1447–1460)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7694$4EC41643-827F-45AA-BA52-7F9F17DF219E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c4d965ee6187458d81110812614cfad5ea941ea2",
+     "datavalue": {
+      "value": "Q2634811",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7694$47344D45-4026-4E0C-AA6B-BC9B7C8AE0A1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "eae272364b81633bc95fc8f5ea2170a895acb9f8",
+     "datavalue": {
+      "value": {
+       "time": "+1429-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7694$1EAEE40C-016F-42F8-B713-842A049DDF84",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c577fbe2c7ea734f1a6d69a4277a91fd0a3cb6bc",
+     "datavalue": {
+      "value": {
+       "time": "+1460-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7694$581E5406-F41D-4616-86B7-F43C44D2A4B2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2032a3b8e600ee8053a37297af93f3907ab51882",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7802,
+       "id": "Q7802"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7694$0A2665F8-DF44-4DF6-A8DC-365BAD49BEFA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "051115ef6b40a766ac1dcfa801f1e4ceee6fe6ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7700,
+       "id": "Q7700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7694$4523B1EB-3C90-4B49-BB68-2E50BCC073A0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

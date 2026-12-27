@@ -1,0 +1,105 @@
+{
+ "pageid": 40947,
+ "ns": 860,
+ "title": "Item:Q7991",
+ "lastrevid": 306246,
+ "modified": "2026-12-27T05:25:51Z",
+ "type": "item",
+ "id": "Q7991",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Johann Caspar Goethe"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German lawyer and father of Johann Wolfgang Goethe"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7991$6CD4EAD6-0488-4057-A5F8-C92247F6EA28",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f3803cfa8e3c02acc339436ad18266dd5d0411f6",
+     "datavalue": {
+      "value": "Q1585819",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7991$8B98B09E-539D-41F7-A524-1F77A06C1C65",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b0f88afdf6c5e2b27f9cf99b2201d7b9ac8e7847",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7913,
+       "id": "Q7913"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7991$C99EBCF0-0CEC-4C98-96BE-CCD8C62FC197",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2b0c8ee23a0b62dfc39f1b5113990f80c13d0333",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2247,
+       "id": "Q2247"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7991$5EF1519F-0D61-478D-8AC5-BE4992235BE9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

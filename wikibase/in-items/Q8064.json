@@ -1,0 +1,132 @@
+{
+ "pageid": 41020,
+ "ns": 860,
+ "title": "Item:Q8064",
+ "lastrevid": 306319,
+ "modified": "2026-12-27T05:34:50Z",
+ "type": "item",
+ "id": "Q8064",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ömer İnönü"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Turkish businessperson (1924–2004)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8064$0FD52452-376B-43FF-8F3C-7E7B8F5084F3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2258e1887092531d55412a1603129f7e180f1983",
+     "datavalue": {
+      "value": "Q6034350",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8064$198BE9BC-90FA-4D4C-B1B2-67787748E41D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c4cf591fec5e280e270564d6eb6d21e0224d45a9",
+     "datavalue": {
+      "value": {
+       "time": "+1924-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8064$33EF8BB4-C888-4D62-81C9-8EC9B61AD86D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "54d49d636520f406441e6deb50f4dfe2eaf04034",
+     "datavalue": {
+      "value": {
+       "time": "+2004-03-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8064$2317D66F-AFBD-4FEE-9DA6-04B7C90238D3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "593374b66217e5201bccf22e4deff5c49717d074",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2409,
+       "id": "Q2409"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8064$DE9B0A76-8814-453C-9BC0-ED13C34CA1D5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

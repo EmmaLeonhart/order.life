@@ -1,0 +1,153 @@
+{
+ "pageid": 40757,
+ "ns": 860,
+ "title": "Item:Q7801",
+ "lastrevid": 306078,
+ "modified": "2026-12-27T05:04:54Z",
+ "type": "item",
+ "id": "Q7801",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Jefferson Coolidge"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American businessman and diplomat"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7801$690196F8-2B9D-4FC1-8C09-3DD3BE57909B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "afc64722516a988e86f590ac826a919a99ed680a",
+     "datavalue": {
+      "value": "Q23035106",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7801$98F9A693-F160-4995-9DFC-1590645A6EB8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "31f2dbc5f4a2f88d1bace1f258e4ead19a01e80d",
+     "datavalue": {
+      "value": {
+       "time": "+1831-08-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7801$77D21FF5-7407-4F0F-9498-5B165E58BF36",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e673ec9d5deabe272084e1f061ef46006507cf2d",
+     "datavalue": {
+      "value": {
+       "time": "+1920-11-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7801$F0A8020B-DBD6-48FD-AC3A-08ED4BC68984",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "077cae9fce59c1bcbcb43b31b458ea705203fcd9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7820,
+       "id": "Q7820"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7801$F9D9A1DB-1117-422A-902C-A4A6C3DF5E51",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cae837de873a33c6ee3d559e9cf6f3f7c8034c63",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7859,
+       "id": "Q7859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7801$E76DD19F-0CC7-4D2D-9EC9-3C41EA9BBC30",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

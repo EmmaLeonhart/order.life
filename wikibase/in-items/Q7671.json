@@ -1,0 +1,174 @@
+{
+ "pageid": 40627,
+ "ns": 860,
+ "title": "Item:Q7671",
+ "lastrevid": 305912,
+ "modified": "2026-12-27T04:44:38Z",
+ "type": "item",
+ "id": "Q7671",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Demetrius I of Georgia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Kings of Georgia from 1125 to 1156"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7671$932725CE-91D4-4FD9-BB91-30143BF1219A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b45d34fdf573f3d914f48c1d2371980c6c9c11dc",
+     "datavalue": {
+      "value": "Q887038",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7671$F784012E-3D26-4F94-9D8E-1956F6F0E72A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9c7028fd2a7107958ddfb5a1782733af32b34102",
+     "datavalue": {
+      "value": {
+       "time": "+1093-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7671$F029A659-ACE7-4F1E-94DE-CEC4A9E09A63",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3f7969571affbf745adfd7fd75ffd052f043fbbe",
+     "datavalue": {
+      "value": {
+       "time": "+1156-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7671$C4D01985-C377-4D70-9A76-AFCD1771279F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b1d2b739e6a0c78f8fd1454f7db8baec88d7647d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1840,
+       "id": "Q1840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7671$B8B34DA4-CBD0-46F7-969B-B7F725894CD3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3e66523506023b85f7c91bc37d4b874834d36574",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7539,
+       "id": "Q7539"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7671$4AC5EB8C-9992-4846-9731-F196F24D25DE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1331300e90e0b27bcbecbaf9b6e30f39c37ee61e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7697,
+       "id": "Q7697"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7671$D0E28618-237F-4DB8-A0A4-DE9D75082B2A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

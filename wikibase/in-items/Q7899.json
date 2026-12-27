@@ -1,0 +1,153 @@
+{
+ "pageid": 40855,
+ "ns": 860,
+ "title": "Item:Q7899",
+ "lastrevid": 305750,
+ "modified": "2026-12-27T04:24:40Z",
+ "type": "item",
+ "id": "Q7899",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yulia Bobrinskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Aleksey Bobrinsky"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7899$92104063-DF8E-4967-9594-B5E14EAC0806",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d26943a16f206c1337895d05b08b167ef13cbc9a",
+     "datavalue": {
+      "value": "Q133522079",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7899$5550631A-D246-4CB3-AB96-85ADBE3BE380",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d97014c85282ae3cfdae750eb1b90d9675248382",
+     "datavalue": {
+      "value": {
+       "time": "+1867-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7899$2515A9C6-2F81-459F-BCE9-83A54FA1042C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bde54959eb4b7b9f463bd2071adc7dcf314b0a64",
+     "datavalue": {
+      "value": {
+       "time": "+1903-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7899$7FED7198-B40B-4AC0-9CB4-F38F42704630",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c3f9cb640cb29a07998a9440abb4737b2c024ab8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7706,
+       "id": "Q7706"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7899$566234D4-57D0-40E1-B290-C00E080E39CB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "05f9b6d1c56d8edc9a49c6f69d0452f21c2a70f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2402,
+       "id": "Q2402"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7899$265E9454-4338-444A-A142-970CF2ADD382",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

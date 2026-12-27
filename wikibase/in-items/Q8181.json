@@ -1,0 +1,132 @@
+{
+ "pageid": 41137,
+ "ns": 860,
+ "title": "Item:Q8181",
+ "lastrevid": 306436,
+ "modified": "2026-12-27T05:49:16Z",
+ "type": "item",
+ "id": "Q8181",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shao Gu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Shao Yong"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8181$FD57A344-2691-4972-8603-2A21D149DA64",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "08ef365568abf0baf2573f51638e16b12b1fc031",
+     "datavalue": {
+      "value": "Q45396577",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8181$829F78D5-FAE5-498F-BB05-7AD8A7B229C0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6c165f523c65db243016bfe426a8ac5555f9803c",
+     "datavalue": {
+      "value": {
+       "time": "+0986-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8181$12C3BDC1-82D2-4BC2-9879-33302037606E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ae8660cb523690ae685bc2ce34e2926c57e0b413",
+     "datavalue": {
+      "value": {
+       "time": "+1064-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8181$8A1A392F-F649-418F-89C9-B326AEAE98D3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0811b14369c8adb146824c3eae0907dc8cd8ec35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2212,
+       "id": "Q2212"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8181$0811F994-63D8-4F74-8A2D-5C03448E9DF3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

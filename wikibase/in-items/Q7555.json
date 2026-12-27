@@ -1,0 +1,151 @@
+{
+ "pageid": 40511,
+ "ns": 860,
+ "title": "Item:Q7555",
+ "lastrevid": 305100,
+ "modified": "2026-12-27T02:59:52Z",
+ "type": "item",
+ "id": "Q7555",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tokugawa Sadako"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sister of Tokugawa Masako"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7555$E5FA7ACF-F18F-4236-9C84-A43DD526764D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "75835c1f383cc373e67fc463f6255cec6b94a1ff",
+     "datavalue": {
+      "value": "Q6997477",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7555$0E0C7866-C9BA-4AFC-9275-82E29A9ED15E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "371fcc71266f81ea86bd9875946b2aa2e0e9644e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7512,
+       "id": "Q7512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7555$25355F1D-881F-4CD5-B74B-88108755E9D9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bcce3a3b9d98c4d8ed77cf3b3f80a9489f0c448c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2337,
+       "id": "Q2337"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7555$2CE029C9-7223-42F6-874B-DAD421B908EC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "dae9ba200e26e2dfdaa7921a26d6bd2305bc2043",
+     "datavalue": {
+      "value": {
+       "time": "+1850-11-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7555$CE4C89B4-2F06-4D97-9DD1-747F3A6F08C8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "24d8dddf0bcb1fdf002c0e5eccf50640b0d60b3e",
+     "datavalue": {
+      "value": {
+       "time": "+1872-02-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7555$D8DCD9F4-56ED-4C37-BFC4-2333416FB5BA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

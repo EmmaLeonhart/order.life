@@ -1,0 +1,129 @@
+{
+ "pageid": 40526,
+ "ns": 860,
+ "title": "Item:Q7570",
+ "lastrevid": 305354,
+ "modified": "2026-12-27T03:30:48Z",
+ "type": "item",
+ "id": "Q7570",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Seraiah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the last High Priest until destruction of Jerusalem by Nebuchadnezzar (2 Kings 25)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7570$8C9FEE2A-41AC-4E38-A3A7-D0F6C0B79C7A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1c171a686938e5a5d0debbd163f8413b25ebf3c6",
+     "datavalue": {
+      "value": "Q18192237",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7570$8F0F2FA7-D249-498C-948E-D9B530E06C66",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9e74ca8f338032bf6eb7b9d85182e11f4aad0d47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1446,
+       "id": "Q1446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7570$B8DB95A4-C612-4083-8BD7-F78C7EE560D8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "05c8dadf470816d909a4ef0b88b16275725247bd",
+     "datavalue": {
+      "value": {
+       "time": "-0586-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7570$74280469-C665-461D-A626-610219F6594B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0176b55484949febe18946d1c14cc0fef12a2426",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7578,
+       "id": "Q7578"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7570$DADCFE3C-6C78-483B-995F-F950CBC2F1E3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

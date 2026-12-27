@@ -1,0 +1,129 @@
+{
+ "pageid": 40769,
+ "ns": 860,
+ "title": "Item:Q7813",
+ "lastrevid": 306092,
+ "modified": "2026-12-27T05:06:37Z",
+ "type": "item",
+ "id": "Q7813",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anne Bacon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Mary Woodhouse"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7813$1328952E-9A2B-494F-B5CB-D06AF2812A5C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ef358298844cccff1b368928693a7f5dc11af739",
+     "datavalue": {
+      "value": "Q56085905",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7813$8C851CDF-5CB8-4E18-8495-1B42D154065A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2e1c2f3605aad60d8e28f86f43a45742b10889e5",
+     "datavalue": {
+      "value": {
+       "time": "+1580-01-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7813$0FA40698-A89D-4154-9B2C-C40132CFECC8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d9fbe9312bb6c3b857b35555b1e56b0ad15ddda8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2237,
+       "id": "Q2237"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7813$8C76E6F2-E177-4022-B21D-79BA65113730",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b91b5db2f6a711d624e726faaabc4dffa8d97d8c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7826,
+       "id": "Q7826"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7813$19433F7D-7E9E-4DD3-8738-C7C04A78C8DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

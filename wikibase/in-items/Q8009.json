@@ -1,0 +1,84 @@
+{
+ "pageid": 40965,
+ "ns": 860,
+ "title": "Item:Q8009",
+ "lastrevid": 306264,
+ "modified": "2026-12-27T05:27:59Z",
+ "type": "item",
+ "id": "Q8009",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Avraham HaMalakh Friedman"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "18th-century Hasidic Rabbi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8009$D7F50DAB-1BE9-4E29-99A2-4C6C167BAAE5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8801e0951df21f4fab69ea60aa295a211077a07b",
+     "datavalue": {
+      "value": "Q2874500",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8009$8172F7B5-B3A7-45FF-B85D-119615776493",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "75697870a40dc02e74705194001aa5ca7941fe53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2220,
+       "id": "Q2220"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8009$977507AD-7848-46B5-8D35-C7D6CD27FAA3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

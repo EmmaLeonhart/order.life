@@ -1,0 +1,151 @@
+{
+ "pageid": 40654,
+ "ns": 860,
+ "title": "Item:Q7698",
+ "lastrevid": 305953,
+ "modified": "2026-12-27T04:49:35Z",
+ "type": "item",
+ "id": "Q7698",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lina Heydrich"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German writer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7698$F95F7389-9B0D-46DE-8F9F-6E5F52EB124D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7eec2e9ca3c7964b8163ff8f9d244c9ad3065d4c",
+     "datavalue": {
+      "value": "Q3069251",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7698$99BC5BFB-B160-4016-80DA-2F47972E6025",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ec01facf03d9aea2466e735f90a16f865638ee2e",
+     "datavalue": {
+      "value": {
+       "time": "+1911-06-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7698$8C11FB67-F06C-4913-A223-2849598CEDEC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "498192d9c5f3cd0494b7594afba0d5bf7f60e73a",
+     "datavalue": {
+      "value": {
+       "time": "+1985-08-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7698$0D4E306D-7241-4B39-A40E-1E06B89DB598",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3554db8fb1936d5ba833c0e8a44ad2bc3cfadb0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2423,
+       "id": "Q2423"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7698$FBF5D1B5-3C38-436F-9EF9-C4B3B436EB1E",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8061eaf3c5161dfc742c84115b0bbf506b309b8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7770,
+       "id": "Q7770"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7698$F234AD9A-F2C8-4FE1-BCF0-8EE73B3719A6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

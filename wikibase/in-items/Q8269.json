@@ -1,0 +1,153 @@
+{
+ "pageid": 41225,
+ "ns": 860,
+ "title": "Item:Q8269",
+ "lastrevid": 306524,
+ "modified": "2026-12-27T05:59:52Z",
+ "type": "item",
+ "id": "Q8269",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Claudia Vasilievna Jeltsina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Boris Yeltsin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8269$DFC0DB96-F39E-4E9B-8A42-40F80FBCA804",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e9b32309747ebdbf20e86bc4ac6eac752ca74d50",
+     "datavalue": {
+      "value": "Q110594463",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8269$B83A6320-056F-4AF1-B529-7E8FC11C55CD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5b2a658592387ea242f34fdcadcebe506523ccea",
+     "datavalue": {
+      "value": {
+       "time": "+1908-05-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8269$490A9041-A823-491E-829F-D33D905EF481",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "db0180b800727866040059b373ed21cb7c72ce47",
+     "datavalue": {
+      "value": {
+       "time": "+1993-03-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8269$1A39753C-0968-4ADB-8DB9-DED30EC5EA78",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "490c1f2f1e69c7ba7ce3876c8773d735b77f7758",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8236,
+       "id": "Q8236"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8269$8DEAC8E2-C158-49A8-B6CD-6FD50F16AE2A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a8b61baaaf36b204f89081fe0486b829943e0de0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2507,
+       "id": "Q2507"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8269$826A30F4-329B-4241-B472-10037F253574",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

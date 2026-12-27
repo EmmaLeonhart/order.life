@@ -1,0 +1,108 @@
+{
+ "pageid": 40515,
+ "ns": 860,
+ "title": "Item:Q7559",
+ "lastrevid": 305104,
+ "modified": "2026-12-27T03:00:22Z",
+ "type": "item",
+ "id": "Q7559",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mate-hime"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "adopted daughter of Tokugawa Ieyasu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7559$F74D4849-8DA4-4575-908A-00A223DBF421",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "be9605b3624e199cd4ff14bf1332960006fa0994",
+     "datavalue": {
+      "value": "Q10345259",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7559$ACD24383-FE8B-4A16-8B8C-F4472E04F4C2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9251336190346c9074ec37f5b148edc89d59e1a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7508,
+       "id": "Q7508"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7559$C30746E0-3003-4809-8426-43EF856AABAA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b59c8be36254d39d96459b899f7425d245daa02a",
+     "datavalue": {
+      "value": {
+       "time": "+1638-05-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7559$92AE144C-B909-486F-B5F5-91B66AD84068",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

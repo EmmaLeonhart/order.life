@@ -1,0 +1,153 @@
+{
+ "pageid": 40689,
+ "ns": 860,
+ "title": "Item:Q7733",
+ "lastrevid": 306001,
+ "modified": "2026-12-27T04:55:26Z",
+ "type": "item",
+ "id": "Q7733",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mehmed Ziyaeddin Efendi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ottoman noble (1873–1938)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7733$CA92B282-FCC4-4EB9-AE00-2D1BFA6A0220",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4ab5b775b03eaf5806a8173f660541b3a47a1910",
+     "datavalue": {
+      "value": "Q6102686",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7733$04BF2C35-960E-4974-B00C-B7B165990B48",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3a814161686cd63b02ca98705e5bb64c726d82ad",
+     "datavalue": {
+      "value": {
+       "time": "+1873-08-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7733$FB19C961-1ABF-47E3-861C-E34820739C58",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dd8daf7792870300167a25bd708437dea3cf4c33",
+     "datavalue": {
+      "value": {
+       "time": "+1938-01-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7733$B6AB1B38-502B-4E11-8AB5-C84BF46E1153",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8605b201709bde21bab32f93963c55c60e0e7ba9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7590,
+       "id": "Q7590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7733$BD4EDDDE-0E08-423E-8965-FF8601CE2342",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dce163ddc351f971662e5317a864fb524d5ff170",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7860,
+       "id": "Q7860"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7733$8B2F817B-F308-44C6-904A-A1CA763BDCB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

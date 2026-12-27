@@ -1,0 +1,84 @@
+{
+ "pageid": 41060,
+ "ns": 860,
+ "title": "Item:Q8104",
+ "lastrevid": 306359,
+ "modified": "2026-12-27T05:39:47Z",
+ "type": "item",
+ "id": "Q8104",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ariston"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Greek tragic poet, son of Sophocles"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8104$EF291AE7-11FC-4E12-85D5-B12F81C4372F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "074fba1e7a6ec2d15157769cfd10eb87fca446ee",
+     "datavalue": {
+      "value": "Q11906545",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8104$CD2CDD91-1548-48B4-AC75-1F375B188759",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d0aa0ccc59c1ef006afd93a5b663151d59d93fb2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1406,
+       "id": "Q1406"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8104$F49AAEDC-18D3-4BD1-969F-19C897FEBBF2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

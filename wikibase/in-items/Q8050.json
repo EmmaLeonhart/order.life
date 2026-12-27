@@ -1,0 +1,132 @@
+{
+ "pageid": 41006,
+ "ns": 860,
+ "title": "Item:Q8050",
+ "lastrevid": 306305,
+ "modified": "2026-12-27T05:33:07Z",
+ "type": "item",
+ "id": "Q8050",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles Gould"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Geological surveyor of Tasmania"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8050$2318FF6F-3DD5-4F2D-BA26-4232C15ECD19",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7c8b42ca74444b91f5525794d740ceb471e067d1",
+     "datavalue": {
+      "value": "Q5078346",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8050$24ABF5FB-9E3A-41E7-AD5C-25F0F3295A88",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1dd03f837abff137d18a1dc7a0326661bc8e4864",
+     "datavalue": {
+      "value": {
+       "time": "+1834-06-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8050$453535D6-DB89-4A8C-B605-4A51A8F269A9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b75e3c19c1b7a43faf35f93425f7988ae401425e",
+     "datavalue": {
+      "value": {
+       "time": "+1893-04-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8050$4DB5F6C8-8E1F-409A-9A8A-0BDC4FEADB75",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "71d7ab817771990b20a6b839fdb256b02a1ab887",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2328,
+       "id": "Q2328"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8050$6B0AA67B-805A-4685-B655-B7B30AA8534C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

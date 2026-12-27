@@ -1,0 +1,105 @@
+{
+ "pageid": 40372,
+ "ns": 860,
+ "title": "Item:Q7416",
+ "lastrevid": 304772,
+ "modified": "2026-12-27T02:18:50Z",
+ "type": "item",
+ "id": "Q7416",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mudar ibn Nizar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "eponymous ancestor of Mudar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7416$B26B3D26-DEF0-411F-B4A0-B6889AFFD276",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d6e5b176dac3fc4ab157ef39d858c33104a2d34c",
+     "datavalue": {
+      "value": "Q81191766",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7416$BE525FA7-AB33-4DCA-9322-AA4F4EE4895D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fb33b395975a7aacb148d6803c514aa86ec9a3b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1711,
+       "id": "Q1711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7416$ED3C5CA8-12F7-4588-9ADE-2C12F7D8837D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "234c5fa2b0d67c052763869b1aa7cdcd6a1486ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1713,
+       "id": "Q1713"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7416$6FFFC87A-9110-410B-AD1F-05B33301FB36",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

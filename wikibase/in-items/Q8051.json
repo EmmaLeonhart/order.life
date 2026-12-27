@@ -1,0 +1,132 @@
+{
+ "pageid": 41007,
+ "ns": 860,
+ "title": "Item:Q8051",
+ "lastrevid": 306306,
+ "modified": "2026-12-27T05:33:15Z",
+ "type": "item",
+ "id": "Q8051",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles Russell Bardeen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American physician and anatomist (1871–1935)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8051$69B35FDF-23F2-4176-8284-03B1CE4D1DC8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d08ac6e464b2ec9efac0ad6368cdbc278327d743",
+     "datavalue": {
+      "value": "Q5082226",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8051$8414E843-0C30-4D98-A113-C994AB08AFA4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8429cc10d25c3cb1ad5cf05fc7bd5352a08ed69f",
+     "datavalue": {
+      "value": {
+       "time": "+1871-02-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8051$1292562E-DCB5-42DA-92C5-9502F912CDF8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7fced35af8152c0d9d1d94540e9e03905214a642",
+     "datavalue": {
+      "value": {
+       "time": "+1935-06-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8051$A86C9891-3B36-4AD7-AE58-1301445E4D65",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cf032712da9eafa56a381aecf1452eb3592c04e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2439,
+       "id": "Q2439"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8051$82EDB971-FAD5-4C98-BA99-324069B039E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

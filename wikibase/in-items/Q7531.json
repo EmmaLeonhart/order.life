@@ -1,0 +1,153 @@
+{
+ "pageid": 40487,
+ "ns": 860,
+ "title": "Item:Q7531",
+ "lastrevid": 305076,
+ "modified": "2026-12-27T02:56:49Z",
+ "type": "item",
+ "id": "Q7531",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rupilia Faustina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of empress Faustina the Elder"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7531$EE78FBD6-382A-45EB-B274-1EF7FE6D232C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cb73ceda830ce73bfa17e838457a3fd841e118d0",
+     "datavalue": {
+      "value": "Q2068391",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7531$7C58FED3-1C9F-442B-A67C-8660DF56C958",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5b3fdc74f01847917f913ec72e0ea11f10d373a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7460,
+       "id": "Q7460"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7531$291837B1-DD5C-48B0-95CE-DA712243F513",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "11e36f3a6e4dd3be275463eb95b9487e7605f0c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7525,
+       "id": "Q7525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7531$DBFF3369-0FCC-41AA-853A-0AD76DB31AAE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cf676e15facf022cd3a5b0c6e264a510a7cffbc1",
+     "datavalue": {
+      "value": {
+       "time": "+0087-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7531$2DE4A1C6-3B11-4BC8-B8F1-EB02728D0443",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "86cee3a8a3bc6073d7851f94daf590d1729a630e",
+     "datavalue": {
+      "value": {
+       "time": "+0101-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7531$B9D8E28A-4D2E-467B-955D-B0E8AF1E668D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

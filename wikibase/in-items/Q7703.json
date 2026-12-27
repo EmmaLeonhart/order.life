@@ -1,0 +1,153 @@
+{
+ "pageid": 40659,
+ "ns": 860,
+ "title": "Item:Q7703",
+ "lastrevid": 305962,
+ "modified": "2026-12-27T04:50:43Z",
+ "type": "item",
+ "id": "Q7703",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cleofa Malatesta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Despoina consort of the Morea, lady of Pesaro"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7703$ECE0AE75-46FF-41AF-839D-8750B1E2E6FF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5d6fd6dafefba816eae376bf1fa7955fd14a171e",
+     "datavalue": {
+      "value": "Q3656644",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7703$A1AFF2E9-ED15-49AC-9028-8C96499C535A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7bbf807fc55db0160ab1fd4e9da8f0b2cc5c42a4",
+     "datavalue": {
+      "value": {
+       "time": "+1405-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7703$B778A323-19DD-48FC-BFC1-1C65B44E50F9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "10107ca230a3a8c59e6c9438304a357c3f31d03a",
+     "datavalue": {
+      "value": {
+       "time": "+1433-04-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7703$5B0BF78D-1315-4BB3-A9DC-882A4F26DBF8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7e5fece0b322eb5e37ecd6fe1c382e75902e4cef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7663,
+       "id": "Q7663"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7703$5762D35C-CE0E-467F-85C0-484E29DE4B37",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1ab8a40c1451eff01e1bf44cc442cbae94273bb1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7704,
+       "id": "Q7704"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7703$E8BB1F99-04CE-4628-86BF-7F75B925E1BD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

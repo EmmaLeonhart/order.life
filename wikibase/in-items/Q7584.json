@@ -1,0 +1,153 @@
+{
+ "pageid": 40540,
+ "ns": 860,
+ "title": "Item:Q7584",
+ "lastrevid": 305765,
+ "modified": "2026-12-27T04:26:38Z",
+ "type": "item",
+ "id": "Q7584",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emperor Muzong of Tang"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of the Tang Dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7584$FB179852-7528-46D9-8A10-8C458AD1D414",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2b6fb8a2147265e274246700dfa3eace293d9555",
+     "datavalue": {
+      "value": "Q9763",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7584$4537470D-D768-4DC9-8699-B437615C8C25",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "311c7fa3658d8d34b181ccd78e924a47881f63f5",
+     "datavalue": {
+      "value": {
+       "time": "+0795-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7584$F5D3EBB8-8EF0-42BE-B25A-C9F5FDBF0928",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8760029cc4d3963d4e826eb9b9c51092d8f69dba",
+     "datavalue": {
+      "value": {
+       "time": "+0824-02-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7584$7047119D-BD9B-4C3F-8782-41823EDC6A11",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c79b4006cf27339df7b3e2281ecbe9bfd7effe8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1816,
+       "id": "Q1816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7584$3CEF6513-79A3-403A-AAFB-228AD53F436F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "001ffc7ab3a8c684bbd41d9aded89e7c45939d50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7726,
+       "id": "Q7726"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7584$774945B6-F674-4476-A7DC-B27EF921B357",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

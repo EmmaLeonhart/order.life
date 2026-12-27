@@ -1,0 +1,153 @@
+{
+ "pageid": 40665,
+ "ns": 860,
+ "title": "Item:Q7709",
+ "lastrevid": 305560,
+ "modified": "2026-12-27T04:01:29Z",
+ "type": "item",
+ "id": "Q7709",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lord Augustus FitzRoy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Royal Navy officer (1716-1741)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7709$4BC0B516-047C-40A1-B21C-6DFC1CF64F01",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4c46126e5a52f5f640e6dbf97b08ca0db9a02234",
+     "datavalue": {
+      "value": "Q4297162",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7709$D50F008B-B865-4268-98B9-3EE3E40B464C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "af25b617d228b83f61dafa2faf6d0815fc9e728b",
+     "datavalue": {
+      "value": {
+       "time": "+1716-10-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7709$4C1FDF5A-EEC8-4A93-9364-CBC5547CFE05",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ae37394ec1498e83e4aa3ea141747245c944bf91",
+     "datavalue": {
+      "value": {
+       "time": "+1741-05-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7709$CE1D3B88-C89B-43C9-B6A4-948C2819BE5E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0bcb0a7a5400dacf7ee38eeb571abd3a501b39da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7625,
+       "id": "Q7625"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7709$63FDEBD3-27BA-40C8-8CBF-0A238A24A1A8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "440a6fb8e5cbbbe15b4edc8948180fb47a792a87",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7677,
+       "id": "Q7677"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7709$33261466-9F07-4F9C-8BA7-B318BFCB3034",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

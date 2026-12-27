@@ -1,0 +1,132 @@
+{
+ "pageid": 40520,
+ "ns": 860,
+ "title": "Item:Q7564",
+ "lastrevid": 305109,
+ "modified": "2026-12-27T03:01:00Z",
+ "type": "item",
+ "id": "Q7564",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chōshin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese monk of the Heian period; son of Fujiwara no Michinaga"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7564$61E06F07-8F94-4743-B68C-7397A56BABFB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4ca5892539161dbcc03a716e83db60aae94c3cc2",
+     "datavalue": {
+      "value": "Q11651502",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7564$CE42DE5B-D6AE-444B-B8E8-7E1777ED1676",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ce3b0d13bf06fb535e1879c16381b9a50d87de9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1791,
+       "id": "Q1791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7564$EEB81258-B24E-4394-9D04-4CAF3587B605",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "07bb7b80cc346094ae286b840a99c05bc3e138a2",
+     "datavalue": {
+      "value": {
+       "time": "+1014-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7564$27949330-CE8B-4E2D-8F4B-D2392A2C9E04",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2883b85bb4db5c6d7d5e9b9678abe7d6fff15011",
+     "datavalue": {
+      "value": {
+       "time": "+1072-11-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7564$12ECA8D6-C3A7-40A8-BD00-F953993871E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

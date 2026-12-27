@@ -1,0 +1,153 @@
+{
+ "pageid": 40698,
+ "ns": 860,
+ "title": "Item:Q7742",
+ "lastrevid": 306013,
+ "modified": "2026-12-27T04:56:57Z",
+ "type": "item",
+ "id": "Q7742",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Myōkōin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Matsudaira Nobuyasu and mother of Eijuin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7742$A5881AEF-CB77-43C5-BB9A-F8477E1C883E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3ae59b46e6d3c0054059ed372796496bbb002a2f",
+     "datavalue": {
+      "value": "Q7005005",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7742$17C02201-4E93-4F1F-921C-0AC0C1A6F652",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d84fec16405b9df845239a74c5114f29260ba100",
+     "datavalue": {
+      "value": {
+       "time": "+1577-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7742$1C4B54A3-249A-4444-B086-A01A4A5A695B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a8270d6e264ebff9e9b02e13dcafb3eba93e5db1",
+     "datavalue": {
+      "value": {
+       "time": "+1626-08-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7742$C463348A-3F63-48B2-8B09-574602E82806",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8d117924841a9174fb09fe7d8d29dfb880ae8577",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7681,
+       "id": "Q7681"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7742$4D99FAD2-D57E-4322-8FFD-20F1211C936C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "91cabf5ab4df4fe5a48ab859206ff61342bb0a5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7755,
+       "id": "Q7755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7742$19F0EF09-8F7B-4FB1-A235-31BF042C832A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40653,
+ "ns": 860,
+ "title": "Item:Q7697",
+ "lastrevid": 305548,
+ "modified": "2026-12-27T04:00:07Z",
+ "type": "item",
+ "id": "Q7697",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rusudan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Georgian princess, daughter of Demetrius I of Georgia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7697$3ACB4A9C-5701-42EB-940D-2F9EDB4C1698",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9542447efbc17b180bf34b0c91b76b5d4fa5138e",
+     "datavalue": {
+      "value": "Q2905992",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7697$805AF8EB-44A4-46D1-8EC8-1FD9C7D32518",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9bb2c1bc85cd053e0bb2b9977e756bb0a8ce9a9d",
+     "datavalue": {
+      "value": {
+       "time": "+1101-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7697$20E833DB-D9DF-4947-8D99-5C0C3DF38300",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3b2ae0f12e106fc6688e8b69ef7d8017b9a04fd3",
+     "datavalue": {
+      "value": {
+       "time": "+1201-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7697$559C6E2C-2002-45A0-B38F-649506E3F2E7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9160b3ade4c17ee6aff8bea262dda3eeac489884",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7633,
+       "id": "Q7633"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7697$BB391FD1-062A-4D67-AFFA-2108B52381EB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b5a3ea26aa1f4692f491cf623bd94e75e780efdd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7671,
+       "id": "Q7671"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7697$83CF534D-4CFF-4D99-B689-BDD46274D606",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

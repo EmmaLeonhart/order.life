@@ -1,0 +1,153 @@
+{
+ "pageid": 40779,
+ "ns": 860,
+ "title": "Item:Q7823",
+ "lastrevid": 306104,
+ "modified": "2026-12-27T05:08:03Z",
+ "type": "item",
+ "id": "Q7823",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "María Enríquez de Quiñones y Toledo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Fadrique Enríquez de Mendoza and mother of Fernando de Toledo, Señor de Villorias, Grand Falconer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7823$292F4297-608A-418F-9C08-DB800FD60574",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6ae200d04efe84c9942c821d7dd9f94ae0739d99",
+     "datavalue": {
+      "value": "Q61777426",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7823$41A3EB99-02FF-468A-846D-0F09FB99BCD5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d6e69f306bfccbb2b34a12e79ac90f1c2f810cff",
+     "datavalue": {
+      "value": {
+       "time": "+1430-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7823$F909072A-5B38-4260-AB1E-B3375B81B2CE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "672efb03c89aeab24355f9e8ba5e27933b049ddc",
+     "datavalue": {
+      "value": {
+       "time": "+1486-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7823$FD9738FC-4BCB-46A1-9786-2E2C79EA94DF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c37f270f7eb4fe627de160edfed977ab7ccba774",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7689,
+       "id": "Q7689"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7823$E68C2EBD-BFD9-46CF-BA8D-B73674F5D075",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "82fbbd1bcb705ac6b4811175922fcfde69500de7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7886,
+       "id": "Q7886"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7823$94186787-76D7-4A78-A63C-6B7263355396",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

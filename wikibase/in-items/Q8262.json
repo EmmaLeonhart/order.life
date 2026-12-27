@@ -1,0 +1,132 @@
+{
+ "pageid": 41218,
+ "ns": 860,
+ "title": "Item:Q8262",
+ "lastrevid": 306517,
+ "modified": "2026-12-27T05:58:59Z",
+ "type": "item",
+ "id": "Q8262",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Anne Greenell"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Alfred Russel Wallace"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8262$DA9EFE75-E8E2-4961-84DE-0A3BB269ABE5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4a3c7986c6cdbfc3220f72517a8034ff4d0b726f",
+     "datavalue": {
+      "value": "Q108840466",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8262$A43D2D6D-757C-41D8-9D7E-0F6D460ADFD5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5dbf5176c5fa15543ff7a96b6ea4bd93a8527d5d",
+     "datavalue": {
+      "value": {
+       "time": "+1788-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8262$33AEF02C-87A8-46F8-8373-198DA96ACB3E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "742d12ec4338472af2bf853d59dce7b0cbbb9304",
+     "datavalue": {
+      "value": {
+       "time": "+1868-11-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8262$9CD5DFA0-D5F3-4E9C-978B-37AB5C48DF64",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a0c5c4e9028f94dcb6bf159a1f722a4750668439",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2330,
+       "id": "Q2330"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8262$D4C6CE9B-6033-49BF-9103-7652E16D3ACD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

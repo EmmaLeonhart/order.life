@@ -1,0 +1,153 @@
+{
+ "pageid": 40292,
+ "ns": 860,
+ "title": "Item:Q7336",
+ "lastrevid": 305370,
+ "modified": "2026-12-27T03:33:50Z",
+ "type": "item",
+ "id": "Q7336",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Taichang Emperor"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "15th Emperor of the Ming dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7336$BFC6013A-B0DB-4D34-ACB0-5722C74E364A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "08f8bbff4df14bc1b6f6d75d4e3c5e913678b9b4",
+     "datavalue": {
+      "value": "Q10065",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7336$93A9A73A-CCAA-4A5D-B494-097B45FA56F3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1c6370a8548c2934f3b4915e6afcd3c2e8a15693",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2149,
+       "id": "Q2149"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7336$CA0D74C1-54C1-4C70-8111-2A1D5E7AF090",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ee62bfe281c6312cc73fbf75e5046cb01faf02e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2184,
+       "id": "Q2184"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7336$895AFD2C-A4AE-47B9-989C-6BAC6401EE62",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "18a78359c6e0a6964b570b38287cbf9717f5ea1a",
+     "datavalue": {
+      "value": {
+       "time": "+1582-08-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7336$E355DCED-5763-479E-966A-E0F9B852E22F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "96a1f306202256710622e3c5a1b51b62a45668a3",
+     "datavalue": {
+      "value": {
+       "time": "+1620-09-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7336$FC7ABF3E-BA4D-4F5F-9D7A-83CACC38295B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

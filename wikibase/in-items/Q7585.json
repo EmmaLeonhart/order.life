@@ -1,0 +1,174 @@
+{
+ "pageid": 40541,
+ "ns": 860,
+ "title": "Item:Q7585",
+ "lastrevid": 305768,
+ "modified": "2026-12-27T04:27:00Z",
+ "type": "item",
+ "id": "Q7585",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Edward VII"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of the United Kingdom from 1901 to 1910"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7585$CCBC27C6-9DBC-470D-BDBF-F5A83D92C9E6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1c7d7743e42f4bf7863d80097fd368f13930430b",
+     "datavalue": {
+      "value": "Q20875",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7585$E7765C5E-58BC-47AD-9F08-1A97EFBC0FB3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "566e218cc8529c0a7400a0f4db1cbd5013e7685d",
+     "datavalue": {
+      "value": {
+       "time": "+1841-11-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7585$DE3E8B20-C2FB-4319-B7F7-41DC883AFB57",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d61e85fdbb8675aa5afe10927c17d181bfc4762c",
+     "datavalue": {
+      "value": {
+       "time": "+1910-05-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7585$11F4CCE0-21EC-4BFF-B597-44737FE4C48F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "51af485066cb7d592f57e56afe0bdd85eae35d63",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2314,
+       "id": "Q2314"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7585$903F80C1-A9E2-4D1F-AB37-3F9E5036F1D0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "69f87b8bd9f26b8106f271b4aae9f7840059eb96",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7343,
+       "id": "Q7343"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7585$909E1520-BC91-46DC-AD31-62BBA9748289",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "40212a2e9abe8d808d54e8f0f5096745c246476f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7605,
+       "id": "Q7605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7585$A96BE373-7976-4CB2-8D1C-00C5395744D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

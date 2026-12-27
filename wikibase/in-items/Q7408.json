@@ -1,0 +1,105 @@
+{
+ "pageid": 40364,
+ "ns": 860,
+ "title": "Item:Q7408",
+ "lastrevid": 304764,
+ "modified": "2026-12-27T02:17:53Z",
+ "type": "item",
+ "id": "Q7408",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ma'ad ibn Adnan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancestor of Qusai ibn Kilab and Islamic prophet Muhammad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7408$E8E6984D-667E-45CE-8C42-74D0BE24DF34",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5cfc1ac750c82c171798afc9e68096ef3d42c333",
+     "datavalue": {
+      "value": "Q12244037",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7408$F90543C0-64A6-43DA-B96C-6185DAE718D2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "41022d309739f8f292cbbbdeba09cb1e7c6b2714",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1710,
+       "id": "Q1710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7408$EFB41199-D1DA-4133-8908-A17D46447190",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f524eb3869dcfe1cbf76731ce20be3551e4fde36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1711,
+       "id": "Q1711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7408$11451C32-8440-431F-884D-971200D13F16",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

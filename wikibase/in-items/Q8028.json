@@ -1,0 +1,153 @@
+{
+ "pageid": 40984,
+ "ns": 860,
+ "title": "Item:Q8028",
+ "lastrevid": 306283,
+ "modified": "2026-12-27T05:30:21Z",
+ "type": "item",
+ "id": "Q8028",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Peter Hahn"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8028$6CBD06A3-AF10-49A8-8AD9-56BC80345087",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1ff15c8c712ba42ce380752b2e35f4901e73c731",
+     "datavalue": {
+      "value": "Q3443883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8028$FF289E20-14C7-4CD8-82D6-F2EF2DF8BA47",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a581cbb10ea9d9fb3f1c6e006baa1a4814601e9e",
+     "datavalue": {
+      "value": {
+       "time": "+1798-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8028$47910837-1671-4886-848C-608B535CFF9A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3a91d5cefc3a083fa1b8b0f46b2d4431a3fba203",
+     "datavalue": {
+      "value": {
+       "time": "+1873-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8028$42B79D9E-E740-45C7-BC6A-DEE25B26C0C6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "82bf1df76bdb2c6f96746253899104ef98f44f5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7996,
+       "id": "Q7996"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8028$5808A475-FFC2-4FD8-BB64-794ABFEC6C5B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5008ca0c5aec0d3d693e96789c392f2604c47e81",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2340,
+       "id": "Q2340"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8028$81F6FF49-484F-430F-AC2E-75817A2D9DB4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

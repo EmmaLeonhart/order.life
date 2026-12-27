@@ -1,0 +1,153 @@
+{
+ "pageid": 40728,
+ "ns": 860,
+ "title": "Item:Q7772",
+ "lastrevid": 305623,
+ "modified": "2026-12-27T04:09:16Z",
+ "type": "item",
+ "id": "Q7772",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alí ibn Abd-Al·lah ibn al-Abbàs"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Grandson of al-Abbas ibn Abd al-Muttalib (c.661-c.736)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7772$3D87EB2D-745B-469A-AF47-9E44B30EBE99",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "37a892e0bcf3caca6d5ec12923abb9779d5de942",
+     "datavalue": {
+      "value": "Q11905211",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7772$46CFD10C-026F-4018-BD7B-68AF6C6318AE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b851ca02b05a3535983bcda3a8e629aa7400d4f3",
+     "datavalue": {
+      "value": {
+       "time": "+0661-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7772$9E6D9AAB-E38C-4E2A-9FF6-269B2BFB4FDC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e984c80e0b2ac3f6603c13ebbc03624f923043a9",
+     "datavalue": {
+      "value": {
+       "time": "+0736-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7772$16D5649B-76E4-49B9-A509-86DF2999B3E9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "dad0cd8ed26b08723e3f05f4afbb0d653f278c24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7641,
+       "id": "Q7641"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7772$FE7CAA3A-A4FB-489A-A5AA-6415A790BB50",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6efef525ceaeeb1ae6a0bf498ce986464c2bb3b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7740,
+       "id": "Q7740"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7772$A1834D38-8885-4BFF-BA26-EE5E0D41B712",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

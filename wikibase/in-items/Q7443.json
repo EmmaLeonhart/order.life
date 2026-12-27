@@ -1,0 +1,153 @@
+{
+ "pageid": 40399,
+ "ns": 860,
+ "title": "Item:Q7443",
+ "lastrevid": 305168,
+ "modified": "2026-12-27T03:08:15Z",
+ "type": "item",
+ "id": "Q7443",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Swein Forkbeard"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Denmark, England, and Norway"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7443$874646FA-A306-4209-9660-8251786296AA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "51164bbad439737e8e29cdb24d5982bb54fca83d",
+     "datavalue": {
+      "value": "Q181896",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7443$ACB19E1E-B934-4A73-A90C-A000E9FFE46F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7bfb6ccf039e4975103d0afaa95abd79b81859f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1784,
+       "id": "Q1784"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7443$82809034-97CB-47B4-BD07-03105EF149A5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bb7f94840195745f93357184f68a1306c2434fc5",
+     "datavalue": {
+      "value": {
+       "time": "+0963-04-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7443$D6F4F434-2CB3-46E9-978A-56CE8D0B78D3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "90ae6d42d0913f1470bfb7471a014540b5f383b8",
+     "datavalue": {
+      "value": {
+       "time": "+1014-02-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7443$58DC8DAD-00E8-4780-9680-0BE5273E86A7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9a4bac7e528be8ac10e0678adc7345fd82059674",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7465,
+       "id": "Q7465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7443$62AB9537-5A33-4EB4-89C8-BF6EE71D132F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

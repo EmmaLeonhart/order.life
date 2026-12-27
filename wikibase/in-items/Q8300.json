@@ -1,0 +1,108 @@
+{
+ "pageid": 41256,
+ "ns": 860,
+ "title": "Item:Q8300",
+ "lastrevid": 306555,
+ "modified": "2026-12-27T06:03:36Z",
+ "type": "item",
+ "id": "Q8300",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zahwa Abul Saud"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Yasser Arafat's mother"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8300$6DA4091C-40F0-442A-8D30-10D061B0CAB5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f0143d22142e541f5bc9c460b08d62eac5f53de8",
+     "datavalue": {
+      "value": "Q126544742",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8300$2627FDED-307D-4B76-B730-864F89AD7C9B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b2bda4dc17ea1b3042c7dc00257ef4325fd91411",
+     "datavalue": {
+      "value": {
+       "time": "+1933-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8300$7E70505A-3BC6-47C4-B004-E88F72B8302A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4748263076c3fb0dff6aac495e46c5821e546e6c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2574,
+       "id": "Q2574"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8300$DB1B86DB-D116-4748-94AA-CD3D27B19D76",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

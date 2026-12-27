@@ -1,0 +1,153 @@
+{
+ "pageid": 40577,
+ "ns": 860,
+ "title": "Item:Q7621",
+ "lastrevid": 305834,
+ "modified": "2026-12-27T04:35:04Z",
+ "type": "item",
+ "id": "Q7621",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Margaret of Parma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Habsburg noble (1522-1586)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7621$4D138CBD-0F85-4FCF-A2C7-5F1921E5D95E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7e619df5f32e8de1f1747f4472f9e091f20d842b",
+     "datavalue": {
+      "value": "Q307815",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7621$6D185E90-4D39-4EA4-9672-043219153DC4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a3f5fefa98c62f007e21ae874cb464f4b70b0bde",
+     "datavalue": {
+      "value": {
+       "time": "+1522-07-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7621$054A009B-AC31-487A-BADD-C230BEF74CD5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6300b6c49a5772da404f061214278e2701c8d06f",
+     "datavalue": {
+      "value": {
+       "time": "+1586-01-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7621$40C92A87-D9DB-4965-885C-2C96CB8DE17D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "10360abd8353ccd1ea3d21391db11b785160bb3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2089,
+       "id": "Q2089"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7621$15D9C90B-858E-4E12-B644-D20841E38020",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c9b33776d06360276f7c481625071eca57d5402d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7637,
+       "id": "Q7637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7621$667567AD-2266-45F5-A429-725EAF5A73F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

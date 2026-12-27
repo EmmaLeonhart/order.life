@@ -1,0 +1,105 @@
+{
+ "pageid": 41197,
+ "ns": 860,
+ "title": "Item:Q8241",
+ "lastrevid": 306496,
+ "modified": "2026-12-27T05:56:32Z",
+ "type": "item",
+ "id": "Q8241",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Domingo Sebastián Elcano"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Elcano"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8241$035A5A21-C0F2-43C6-AD10-B23E370B95DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "aad76d519bccf06ba308c79f55a6a6b7330587d6",
+     "datavalue": {
+      "value": "Q100275979",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8241$0AAF5245-C353-4298-84DD-B0ED2726F2B3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e146340d0825b4c1bf3454b7087e0232b3ba60dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8240,
+       "id": "Q8240"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8241$44669CF3-3E13-47FD-8190-825CFBCB7FF9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ed5cdb33cbfb2d334b3e417223929cf8939c6a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2092,
+       "id": "Q2092"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8241$3756681D-BDAF-425D-A972-9A836F08FB81",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

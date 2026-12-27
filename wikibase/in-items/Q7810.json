@@ -1,0 +1,153 @@
+{
+ "pageid": 40766,
+ "ns": 860,
+ "title": "Item:Q7810",
+ "lastrevid": 306088,
+ "modified": "2026-12-27T05:06:08Z",
+ "type": "item",
+ "id": "Q7810",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ian Donald Cameron"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British stockbroker; father of David Cameron"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7810$8EC0E57E-7D68-4FB5-BD89-9DA4F99689E3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bbb67ec4d010ce7d7e2e07f3c9ec9522afeb74c3",
+     "datavalue": {
+      "value": "Q47354540",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7810$9083D191-4277-40FA-B925-D2B181DBE72B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d4a7d23a3156c4d398b8782bf2c7898afb658cf4",
+     "datavalue": {
+      "value": {
+       "time": "+1932-10-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7810$F822534B-D36B-477A-98D0-9E78F152DD0E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3dfe6709eec24f040d7aa225d2295921c1e6975f",
+     "datavalue": {
+      "value": {
+       "time": "+2010-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7810$2FF248D7-1DAC-4554-A65C-9B1AD312C14D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "300c1d8756b14e0efaf1d2e3a16847da6818bf8c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2693,
+       "id": "Q2693"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7810$2C30F8F8-63E2-4A9F-B2DC-3A8906CE9CA7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "32532b7e844de19f8daff17786e0fa9236ee0de2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7840,
+       "id": "Q7840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7810$4F72EA82-A893-4B5D-B83D-002253425E17",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

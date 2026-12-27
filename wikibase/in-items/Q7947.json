@@ -1,0 +1,132 @@
+{
+ "pageid": 40903,
+ "ns": 860,
+ "title": "Item:Q7947",
+ "lastrevid": 306202,
+ "modified": "2026-12-27T05:20:30Z",
+ "type": "item",
+ "id": "Q7947",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joe Jackson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American music manager, father of the Jackson family (1928–2018)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7947$D340E464-541F-479E-8C7E-D23030C67C06",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4cedf82d70a291bb457f2e732678db1bf2860795",
+     "datavalue": {
+      "value": "Q361297",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7947$DA542DBA-4398-4065-BC42-955BC11AB206",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2ecc839a1e5920839e8ed34e9f769c202d607e45",
+     "datavalue": {
+      "value": {
+       "time": "+1928-07-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7947$8E9371F4-33E2-4631-9E51-937292C91ACC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ea1e3f612b24f57bbdb9badc6ef440aeadce6a80",
+     "datavalue": {
+      "value": {
+       "time": "+2018-06-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7947$9501EEE7-330E-430C-B798-81D797160D08",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "acb56d1d6701afac09c4158117150ff5886298a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2616,
+       "id": "Q2616"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7947$2A9CF631-DEDE-4828-BB2D-572A3BA588C6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

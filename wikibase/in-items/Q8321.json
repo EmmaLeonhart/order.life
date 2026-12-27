@@ -1,0 +1,132 @@
+{
+ "pageid": 41277,
+ "ns": 860,
+ "title": "Item:Q8321",
+ "lastrevid": 306576,
+ "modified": "2026-12-27T06:06:05Z",
+ "type": "item",
+ "id": "Q8321",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Helgi Njálsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Njál"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8321$D8E8E0D4-F6F5-40B1-80AE-1BA71B488091",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "021049e12dca3a5cbe85149a3126431693a4e106",
+     "datavalue": {
+      "value": "Q138413137",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8321$82107193-ECDA-4A41-85BF-0ADABD298D45",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "479dd5b166012480ff2d3779f1d76db53ee05ab9",
+     "datavalue": {
+      "value": {
+       "time": "+0974-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8321$16A4CD9D-7C94-40F0-AD90-10958E19EFD5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5130b6d3768683cb97061c5506bcb7dfd17f86fa",
+     "datavalue": {
+      "value": {
+       "time": "+1011-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8321$2B95802B-A462-45D4-BED5-897C8F8B6B73",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "dbf12778342cc7532c1488a0624a1db19418e004",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1788,
+       "id": "Q1788"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8321$146438E7-28BB-490B-89DE-7B3D2F69547A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

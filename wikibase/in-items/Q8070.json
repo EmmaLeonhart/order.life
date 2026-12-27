@@ -1,0 +1,153 @@
+{
+ "pageid": 41026,
+ "ns": 860,
+ "title": "Item:Q8070",
+ "lastrevid": 306809,
+ "modified": "2026-12-27T06:34:43Z",
+ "type": "item",
+ "id": "Q8070",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John L. Nelson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American jazz musician, songwriter"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8070$A1CC07FE-3C18-46F9-A3B0-61A3C632032B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "98b705c851e9109866f10961c23b8bf3cca7c7e6",
+     "datavalue": {
+      "value": "Q6243659",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8070$D24205A5-05FB-48ED-A814-341106B233E1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "10bb3d76db065c9473d61b39e64a19608197ffaa",
+     "datavalue": {
+      "value": {
+       "time": "+1916-06-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8070$86C20B8C-FE14-4910-B326-1A9580BEDEF4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "618b0ed74a488f143a5ceeaff820b3e6c5af53cd",
+     "datavalue": {
+      "value": {
+       "time": "+2001-08-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8070$E5CFE5CD-0DF1-4C13-9AC1-89F6A99C39CF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f8f99d5d4f3bc947c2d144bd477b1a61828a7623",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2700,
+       "id": "Q2700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8070$27765952-FBB4-490F-9B4D-786DEF8DAD51",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fbc3bcf62c83f22233b2afbd67e4bf7d632fd16a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8163,
+       "id": "Q8163"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8070$C0AA3BCA-A6CD-493B-921A-CE5397D4827A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

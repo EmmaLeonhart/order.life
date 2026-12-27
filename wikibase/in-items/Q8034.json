@@ -1,0 +1,105 @@
+{
+ "pageid": 40990,
+ "ns": 860,
+ "title": "Item:Q8034",
+ "lastrevid": 306289,
+ "modified": "2026-12-27T05:31:07Z",
+ "type": "item",
+ "id": "Q8034",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "K'an Mo' Hix"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mayan nobleman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8034$CD5E5325-1AB9-4822-B87B-334A71C4B286",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "af7ad73eb39dd6361bfa74491a8ca6f8385b8791",
+     "datavalue": {
+      "value": "Q3811840",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8034$DBBC8246-7051-4CC9-A714-5CD3C08A9A09",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fc4aaf98a86c67aa82065d1f64ee683f8a025971",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7983,
+       "id": "Q7983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8034$39D48FD7-B1E0-4F63-BB6F-5A001D3B867A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "38c2b6be7f45d5f8425b3fbe9626118438fc4f24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1991,
+       "id": "Q1991"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8034$6489897F-EC89-4021-B8D6-1284A9E271D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

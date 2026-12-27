@@ -1,0 +1,153 @@
+{
+ "pageid": 40968,
+ "ns": 860,
+ "title": "Item:Q8012",
+ "lastrevid": 306737,
+ "modified": "2026-12-27T06:25:50Z",
+ "type": "item",
+ "id": "Q8012",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Guillaume de Lamoignon de Blancmesnil"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French magistrate and politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8012$8A6B3D7D-C741-4C57-80DE-7FC70D319166",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f42c77c160b38be476485f807105515efbe015b6",
+     "datavalue": {
+      "value": "Q3120376",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8012$8220BEF7-3A16-4925-A0B9-0F12CA86AAAF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d6203747aa44b7773f7740512a2dc1864b2aa84c",
+     "datavalue": {
+      "value": {
+       "time": "+1683-03-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8012$F204205C-5179-422C-A8C2-E3CBBCF44DF5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "402ef7ea76805549dd4eddde70f16432d79e400e",
+     "datavalue": {
+      "value": {
+       "time": "+1772-07-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8012$9840CBD0-930C-4FC2-AC03-7712A3B2EC14",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f752947f9219e78c1718af61026ade110c867a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2241,
+       "id": "Q2241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8012$BAA2B779-172B-4B14-92C3-634141F6AB3B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "abcb7926914c97bda8544e8f0dc9008bbbc65da6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8294,
+       "id": "Q8294"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8012$896BD9A9-B5D6-4FF9-A4D7-93E17A0695B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

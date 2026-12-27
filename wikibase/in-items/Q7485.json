@@ -1,0 +1,153 @@
+{
+ "pageid": 40441,
+ "ns": 860,
+ "title": "Item:Q7485",
+ "lastrevid": 305030,
+ "modified": "2026-12-27T02:51:12Z",
+ "type": "item",
+ "id": "Q7485",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mohammad Khodabanda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "The fourth Safavid king (1578–1587)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7485$0EC4ECEB-B81C-42A5-9A0B-5D96E0137FFF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dae0413b89b437ca58319c5021f88347637a3ba0",
+     "datavalue": {
+      "value": "Q353091",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7485$B4589119-E52A-4547-8414-66E4D3B91014",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3969bbbd907b26636ec717fdec80ce09a27052bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7476,
+       "id": "Q7476"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7485$D050B76F-CFF6-48F8-8EB5-37C92A5BF341",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bf1504d8a63ff35b3186278b3abd2701e0359315",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2101,
+       "id": "Q2101"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7485$630C4ED7-381A-46BD-BBED-D693AB74FF2B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5e884e94354f5f4cebd7c3a58d77e4fdddf433e3",
+     "datavalue": {
+      "value": {
+       "time": "+1531-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7485$3B31BC5E-53C8-40C4-94AB-342240B776F2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6b667e2ab952eaae54716ca0d9adfaa1e53f0b94",
+     "datavalue": {
+      "value": {
+       "time": "+1595-07-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7485$88C42172-CAF3-48ED-89A9-1413C59DE126",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

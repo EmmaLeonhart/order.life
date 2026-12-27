@@ -1,0 +1,153 @@
+{
+ "pageid": 40677,
+ "ns": 860,
+ "title": "Item:Q7721",
+ "lastrevid": 305989,
+ "modified": "2026-12-27T04:53:57Z",
+ "type": "item",
+ "id": "Q7721",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sadr al-Dīn Mūsā"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the second leader of the Safavid order (1334–1391)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7721$67B64F9F-0D40-475E-959C-2068175D0BAD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "875495fc36683febea6f556ad0dd2d999c3b4735",
+     "datavalue": {
+      "value": "Q4809399",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7721$F48F1F0C-FA67-4377-88D8-8F80142980AA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7264b3ddebffe0c4c3d800778c327772eddeeaac",
+     "datavalue": {
+      "value": {
+       "time": "+1305-04-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7721$5363078B-795B-49A1-A361-C1F66D9B4807",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5683ea871914651abe1edef303d1745a1fd9f1f4",
+     "datavalue": {
+      "value": {
+       "time": "+1391-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7721$BB16CDE4-644D-471B-AAC4-E0E5BC005835",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a8c068636a800343db92746be735a0a8d1536795",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2098,
+       "id": "Q2098"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7721$1DCD0845-64C2-4BD9-B748-E9F4A0146D78",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c4830f4a26f430ba2c00af5df5a5068f86275b8f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7729,
+       "id": "Q7729"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7721$89D41022-0F4E-4B77-8836-81F8AF10338D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41223,
+ "ns": 860,
+ "title": "Item:Q8267",
+ "lastrevid": 306522,
+ "modified": "2026-12-27T05:59:37Z",
+ "type": "item",
+ "id": "Q8267",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marija Princip"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gavrilo Princip"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8267$BC976DCB-22F6-425C-936A-C4AED831CC89",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8f4c8a9c86bc502181499e85be73321515844a5e",
+     "datavalue": {
+      "value": "Q110047734",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8267$CD35BA98-3184-461F-BCB5-4C01C239CE3F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0bbc624699345d430c09423e0a2e955ec6a773d8",
+     "datavalue": {
+      "value": {
+       "time": "+1860-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8267$E6B8216F-5052-4D09-A1CE-2273B16EE4E7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6fe4bff4382a6d6320c4054eb21eb1f237c4ecd6",
+     "datavalue": {
+      "value": {
+       "time": "+1945-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8267$0A906914-55C7-492B-A468-697A8A557669",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1e00747d7af6a998facf63befbe2841209e49a53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2375,
+       "id": "Q2375"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8267$669A45B8-1E89-4E9D-B776-47FBEFE52D68",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

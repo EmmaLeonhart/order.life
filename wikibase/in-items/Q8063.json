@@ -1,0 +1,105 @@
+{
+ "pageid": 41019,
+ "ns": 860,
+ "title": "Item:Q8063",
+ "lastrevid": 306318,
+ "modified": "2026-12-27T05:34:41Z",
+ "type": "item",
+ "id": "Q8063",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dohodo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mother of Zoroaster"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8063$9E5D7F3F-5167-452B-931E-9B16B8A3CC52",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "93c51308c5d0db87c0760670cd9f7de51ad2b2ff",
+     "datavalue": {
+      "value": "Q5953040",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8063$647DC370-D8DC-4503-9306-5A4C230B654D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a0be7bcedf51fc845566d63b4863f327ad1fb8f7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8059,
+       "id": "Q8059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8063$9B7591E7-CD6F-4C00-95D6-B94F219C1057",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c1dc3a69dca9f56d087b9e9d0db6ceed165e3373",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1376,
+       "id": "Q1376"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8063$54242D59-631A-49A4-82B0-784B50647758",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

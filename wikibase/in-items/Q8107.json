@@ -1,0 +1,105 @@
+{
+ "pageid": 41063,
+ "ns": 860,
+ "title": "Item:Q8107",
+ "lastrevid": 306362,
+ "modified": "2026-12-27T05:40:10Z",
+ "type": "item",
+ "id": "Q8107",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Clodia Pulchra"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Roman emperor Pupienus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8107$A7C1D7D5-88E9-4BDF-A942-85EFB4F41028",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4c2f2be523bf44059d922c5cf7556042b001c975",
+     "datavalue": {
+      "value": "Q12283222",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8107$985A8FB1-B317-435C-89B1-901764A13BCB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "68923cc190ab37680d5ea54edfe177637c9b272d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8080,
+       "id": "Q8080"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8107$FE0BFA06-57EA-4C60-9AE0-4E5965427FBA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "60688962bb3765d75366e1b2082d38f8f02c519d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1662,
+       "id": "Q1662"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8107$EE654751-1FEB-4CA4-B708-AE3A86EC1C9A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

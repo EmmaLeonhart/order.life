@@ -1,0 +1,153 @@
+{
+ "pageid": 40885,
+ "ns": 860,
+ "title": "Item:Q7929",
+ "lastrevid": 306626,
+ "modified": "2026-12-27T06:12:15Z",
+ "type": "item",
+ "id": "Q7929",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ángel Castro y Arguíz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Fidel Castro"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7929$C39280E5-C4A4-4BDA-A322-FCCE44B8F70B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "790909dd9e378f80625252418bfd015598d03a68",
+     "datavalue": {
+      "value": "Q251556",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7929$59CD81C7-A907-4F84-A075-B0910B7E3EFB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6ad125b21ea562a0e5473a84f86dbe64ea7b5f57",
+     "datavalue": {
+      "value": {
+       "time": "+1875-12-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7929$B28B34DA-48B7-4D6A-8794-8C1264D5EEDA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "764fafb6abeefaeda6449a368a68242965d6c793",
+     "datavalue": {
+      "value": {
+       "time": "+1956-10-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7929$1A152FD3-6C1C-4607-A986-FF6768C7B680",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e80f2b416f16aae60822c8fb1b33b3d97d035afe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2610,
+       "id": "Q2610"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7929$75A45551-A7F4-483A-A160-DD73832BA7F7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2704e10fa86427e4b1a8c43330967c15624cca51",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8252,
+       "id": "Q8252"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7929$AA2E843F-2336-41A9-9115-A3FC4EE5C449",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

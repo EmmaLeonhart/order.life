@@ -1,0 +1,132 @@
+{
+ "pageid": 40992,
+ "ns": 860,
+ "title": "Item:Q8036",
+ "lastrevid": 306291,
+ "modified": "2026-12-27T05:31:22Z",
+ "type": "item",
+ "id": "Q8036",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odile Crick"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British artist (1920-2007)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8036$082F58FE-6A2B-4B8D-B68C-D8A680639E66",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09973cfdd2fd17ab9d87410c79f1d4b71bfab3bd",
+     "datavalue": {
+      "value": "Q3880866",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8036$77072675-53F3-4E54-BEC2-C165D7B80796",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6e61332969866ff0f680f8d87b614559ec26a5bd",
+     "datavalue": {
+      "value": {
+       "time": "+1920-08-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8036$B394B1D9-CBA2-47B3-AA63-3E95F5D7CEF6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0c0558e03044f0cc436529df679da9f4bde1a657",
+     "datavalue": {
+      "value": {
+       "time": "+2007-07-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8036$D22EABB7-DC70-4424-B2DB-E3850F31DECE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ffd2bf117352a55fd60a04591022acdfc5711861",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2453,
+       "id": "Q2453"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8036$3C539822-3D5B-484F-8D83-87C9AAE67699",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

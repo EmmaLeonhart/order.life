@@ -1,0 +1,132 @@
+{
+ "pageid": 41168,
+ "ns": 860,
+ "title": "Item:Q8212",
+ "lastrevid": 306467,
+ "modified": "2026-12-27T05:53:02Z",
+ "type": "item",
+ "id": "Q8212",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Hutchinson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of U.S. president Andrew Jackson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8212$CB1A2CAB-31E1-453E-A8AE-3509B2104563",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "735a2ab6c5d8b3620869981726d5feb27c89bec0",
+     "datavalue": {
+      "value": "Q75766967",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8212$94D80DF2-4BA6-44C2-895D-0B96026D02DC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6bb5d2935f1b205e3e839dad9c7b4e9f8cd49fe7",
+     "datavalue": {
+      "value": {
+       "time": "+1740-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8212$E7CED985-A7CC-4EF8-9D3D-33F23FF70C12",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8a02d7109b6ddb9c70c1e89c6e03dd70a14efef8",
+     "datavalue": {
+      "value": {
+       "time": "+1781-11-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8212$E36FF67D-A8A9-4E78-99B9-4C7434EA7C26",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "628d3e03877fbf984a55dc29838cbe87eef6c8fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2046,
+       "id": "Q2046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8212$7869E3F6-26E3-4783-B3E9-3EAC1D167522",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,172 @@
+{
+ "pageid": 40549,
+ "ns": 860,
+ "title": "Item:Q7593",
+ "lastrevid": 305784,
+ "modified": "2026-12-27T04:28:53Z",
+ "type": "item",
+ "id": "Q7593",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caroline Bonaparte"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen of Naples and Sicily (1782-1839)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7593$4C70DE2B-7301-4E4E-83B7-E274EEE36012",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0b2d69cc0ccdbfcd324d521a86b36007ae082d58",
+     "datavalue": {
+      "value": "Q152782",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7593$49DDDB4E-D334-4460-9064-C20D29020056",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5b85044115629223fe985a9b1178e6dce40577b3",
+     "datavalue": {
+      "value": {
+       "time": "+1782-03-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7593$61A6502E-16A9-4217-978D-F4255AAC25F5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "675956bad9d20fcac9de4049c2856aa85a1e438d",
+     "datavalue": {
+      "value": {
+       "time": "+1839-05-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7593$F6940741-2D5C-4DC6-A587-68C27992332B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9ec500a2a23622bcfb5446bea716f5ca02a429d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2278,
+       "id": "Q2278"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7593$1B7B0DA7-0390-46B6-BD76-9DBD2647DCF0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "94c6e6deeaa6000957d82985397421258687783a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7436,
+       "id": "Q7436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7593$4F70A7F9-53C0-4A7B-A75B-F58579785AD0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "56c141c69026bcefddfc865cf6fbe7f051a08172",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7661,
+       "id": "Q7661"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7593$227CFEF0-918F-4B75-8CD9-8773AFC9FF7A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

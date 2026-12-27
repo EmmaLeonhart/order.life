@@ -1,0 +1,84 @@
+{
+ "pageid": 41216,
+ "ns": 860,
+ "title": "Item:Q8260",
+ "lastrevid": 306515,
+ "modified": "2026-12-27T05:58:45Z",
+ "type": "item",
+ "id": "Q8260",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cecily Gyles"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Abt 1600 Bradling, IoW - 1665 Newport, IoW"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8260$6E5950AC-AAF5-4CCD-A0D8-AE96C9B60E7E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "927d3e14c90f6ed5fd6a85209a354196c7375770",
+     "datavalue": {
+      "value": "Q108840459",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8260$D63D49DC-FC0F-4931-8B5D-D1EA8D82557D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2bda1e5507055e2526634f0ca7323f7df2dfa40b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2201,
+       "id": "Q2201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8260$C154E1A0-570E-4792-A0C9-CB88A0920B1D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

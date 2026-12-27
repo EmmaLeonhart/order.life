@@ -1,0 +1,105 @@
+{
+ "pageid": 41171,
+ "ns": 860,
+ "title": "Item:Q8215",
+ "lastrevid": 306979,
+ "modified": "2026-12-27T06:55:36Z",
+ "type": "item",
+ "id": "Q8215",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Feidhlimidh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Columba"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8215$20274034-AB2D-41CB-8C8F-9E8DCE668C59",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0552011f90dd75228f0bf49c9b4bfa8e35b1f783",
+     "datavalue": {
+      "value": "Q76121882",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8215$F8D0FD70-13F8-433D-A181-623EEFF2AAF3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "edb996cdbc33fc5f36f31aab947f02f38d243ec7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1818,
+       "id": "Q1818"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8215$1F682671-618F-4A5B-9B49-A25B8260E415",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2bf79fe5223e1496f65d793dcc66823e9ff376ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8216,
+       "id": "Q8216"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8215$E5639309-3EAB-4FEC-9FCF-BBE414D496F4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

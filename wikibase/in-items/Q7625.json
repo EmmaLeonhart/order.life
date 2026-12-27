@@ -1,0 +1,129 @@
+{
+ "pageid": 40581,
+ "ns": 860,
+ "title": "Item:Q7625",
+ "lastrevid": 305839,
+ "modified": "2026-12-27T04:35:43Z",
+ "type": "item",
+ "id": "Q7625",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Augustus FitzRoy, 3rd Duke of Grafton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British noble (1735-1811)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7625$E1038902-2D0A-44A8-9E2C-C4B3A712E1DB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e5e24a73701058d06266a1dfa3e8f211403dfc1a",
+     "datavalue": {
+      "value": "Q312583",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7625$252D2791-7C88-454B-9EC5-E11C7F2E3B99",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4dcd00cd8e876b6e8a3171cac36bf9c7dcb89298",
+     "datavalue": {
+      "value": {
+       "time": "+1811-03-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7625$7591A67A-E47F-416C-9A69-418C99082005",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9de1fa5df30feac85aabbc576604ba1c2c76f165",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7709,
+       "id": "Q7709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7625$7C2CE1E4-2745-4103-A5E5-90801E4BA025",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e621c68ba21e339ad8121291448fe7d9f49e880e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7736,
+       "id": "Q7736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7625$72F4104C-9AC5-42CE-8057-8F6F369B63A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

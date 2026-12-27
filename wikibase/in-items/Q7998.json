@@ -1,0 +1,132 @@
+{
+ "pageid": 40954,
+ "ns": 860,
+ "title": "Item:Q7998",
+ "lastrevid": 306253,
+ "modified": "2026-12-27T05:26:43Z",
+ "type": "item",
+ "id": "Q7998",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mohammed bin Awad bin Laden"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Saudi businessman (1908–1967)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7998$54833952-4152-4B83-B7DE-54840B01AC43",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e008761e3496c15e43451af4cf6e8f087caee23b",
+     "datavalue": {
+      "value": "Q1951898",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7998$544CC0C9-36B4-4728-82FF-56468429F4B7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4acfec182aaab794062a76ad1fd0fc51aeac3a28",
+     "datavalue": {
+      "value": {
+       "time": "+1908-12-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7998$E7CC860F-FAC6-42BD-8A51-41698652E4C3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "403d6f06cef188544833c88528b2770e7603e517",
+     "datavalue": {
+      "value": {
+       "time": "+1967-09-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7998$706BF074-39DA-49D3-A877-D391DF4AA634",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c90638f3db9fde84dc1e5dc44bcf7141b43942e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2548,
+       "id": "Q2548"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7998$B57C4DEE-8870-430D-9C55-84CA4D8DD3C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

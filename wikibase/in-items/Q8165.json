@@ -1,0 +1,129 @@
+{
+ "pageid": 41121,
+ "ns": 860,
+ "title": "Item:Q8165",
+ "lastrevid": 306920,
+ "modified": "2026-12-27T06:48:24Z",
+ "type": "item",
+ "id": "Q8165",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Calpornius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Saint Patrick"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8165$C08ACCC2-CE10-4A8C-8FFF-72FCCA9FA595",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6b919f8ae88fbd772c778bf18f3dc24b3b6e1bbc",
+     "datavalue": {
+      "value": "Q25616099",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8165$056FB183-8B6C-4110-885A-268F8C957F07",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "67d01d38464be0a2bf96a8491ea20c0fc4a350b0",
+     "datavalue": {
+      "value": {
+       "time": "+0400-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8165$F5EDAFB0-5F79-413A-9772-FF208F4586F5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c048ea080786e3c57b692e822f195f06e29d4083",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1817,
+       "id": "Q1817"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8165$10456B2B-8EFB-41CB-B5F4-09F9EB163793",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f45b6654a62b903035f55940f1be42a34ae3340e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8166,
+       "id": "Q8166"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8165$8C954829-8BF4-4E49-9F51-E5FB979664B5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

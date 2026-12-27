@@ -1,0 +1,84 @@
+{
+ "pageid": 41284,
+ "ns": 860,
+ "title": "Item:Q8328",
+ "lastrevid": 306583,
+ "modified": "2026-12-27T06:06:57Z",
+ "type": "item",
+ "id": "Q8328",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Simon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "biblical character, the father of Judas Iscariot the disciple who betrayed Jesus."
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8328$6A9406BF-6489-4660-8D9A-2E23596436A6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "57b91b969dee58d27d522f30ec3b654c6586928e",
+     "datavalue": {
+      "value": "Q139830548",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8328$E79B55F6-0E3D-44C7-8B6B-B15553A041A2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "89befb3dc9712b1d452ab5257ba0747b43f75dd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1602,
+       "id": "Q1602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8328$707D2D5E-5173-4A46-916D-7EC4E173003A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

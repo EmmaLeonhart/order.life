@@ -1,0 +1,153 @@
+{
+ "pageid": 40523,
+ "ns": 860,
+ "title": "Item:Q7567",
+ "lastrevid": 305112,
+ "modified": "2026-12-27T03:01:23Z",
+ "type": "item",
+ "id": "Q7567",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Francis Boyle, 1st Viscount Shannon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English army officer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7567$85E4BDE9-7607-4A6E-BC31-841256C6F81D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f20de16287b1aa0e48950faff5475e40ce3f9dce",
+     "datavalue": {
+      "value": "Q15442982",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7567$82F29D35-819E-446A-9B33-7A2188B27624",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "427b5856ed6b143e2bace1441ee23ef26962d4f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7548,
+       "id": "Q7548"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7567$3F03E6B4-B9A6-4395-999A-17D3B2E3C93F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0dfce168175d19867d208dd2bcd4002f92766b95",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2200,
+       "id": "Q2200"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7567$F37A3C6A-8F9F-4F5E-B0C2-D708C3E23112",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a5b74dd530ffd5404b9247bd6b256179f5793b16",
+     "datavalue": {
+      "value": {
+       "time": "+1623-06-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7567$A03C50A8-C689-45A2-9BD8-90F71674610B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6c60f138b24d5159721271ffdef51d15f00ebd7d",
+     "datavalue": {
+      "value": {
+       "time": "+1699-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7567$63343C3B-CA77-4421-B56E-42B7E9992E56",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

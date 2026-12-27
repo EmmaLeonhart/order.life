@@ -1,0 +1,132 @@
+{
+ "pageid": 41092,
+ "ns": 860,
+ "title": "Item:Q8136",
+ "lastrevid": 306391,
+ "modified": "2026-12-27T05:43:44Z",
+ "type": "item",
+ "id": "Q8136",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laura McLaurin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Robin Williams (1922-2001)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8136$F6D5D36C-A23B-43F4-9F05-0E6A26BE3368",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "662f30afe5e26b5c8e6cc40cd1e5b5d0f840b6af",
+     "datavalue": {
+      "value": "Q17504610",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8136$19D649F7-3FD7-455B-A39C-B2142C0F9E9A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cf57ae7b65cb974849125c8b484863c8757e8613",
+     "datavalue": {
+      "value": {
+       "time": "+1922-09-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8136$CC74CFEF-5D98-4F09-AF91-00603CA4BEAF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9eff93cfb758943174c61514d86fe1691b30a22e",
+     "datavalue": {
+      "value": {
+       "time": "+2001-09-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8136$9704CFC7-821F-4CF5-AC0E-C298F4E97118",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1ec20b5f1a420ee71bd1ecc7b26b15b77709aa7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2673,
+       "id": "Q2673"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8136$1F488E61-A3AD-4B55-8EB2-D1E262A09A50",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

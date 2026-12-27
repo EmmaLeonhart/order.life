@@ -1,0 +1,129 @@
+{
+ "pageid": 40314,
+ "ns": 860,
+ "title": "Item:Q7358",
+ "lastrevid": 305390,
+ "modified": "2026-12-27T03:37:49Z",
+ "type": "item",
+ "id": "Q7358",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Julius Caesar and Cornelia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7358$24B2E43B-B821-4C65-A7BC-98674C82CAC5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "39dbc8be715feb0756def6bf2d896c59e5b00906",
+     "datavalue": {
+      "value": "Q235087",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7358$9570A1DC-BCB8-4103-A2C6-380777C6794B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a80b64f6b02db5e262b2aef88a05227d057b8d2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1573,
+       "id": "Q1573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7358$44AE0AE3-1616-466F-8B95-3BC42861EDE8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ef7cb47e6997cd2c8a8ad4f04a28acd431d6a9e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1559,
+       "id": "Q1559"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7358$BAC57B86-9068-472F-9E34-E2ADE315B0CD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0d84f785e7d27b39bc4c35d60075844252f31e40",
+     "datavalue": {
+      "value": {
+       "time": "-0054-08-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7358$3BAA7AB7-9FC7-4DF4-B335-5F67C81CD227",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 40334,
+ "ns": 860,
+ "title": "Item:Q7378",
+ "lastrevid": 305406,
+ "modified": "2026-12-27T03:41:01Z",
+ "type": "item",
+ "id": "Q7378",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabel Moctezuma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "1509-1550 daughter of Moctezuma II and Teotlalco"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7378$6CD0E4B6-0D25-4B7D-9517-267996056561",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6ba42b5e6566a253c5a47feb1e33fc0c5fa57b1f",
+     "datavalue": {
+      "value": "Q465561",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7378$770DE3C6-6CB7-48D1-B077-54F3BE116C3C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7851322c43f8ac56ba26154b11e0d192db5e5cde",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2000,
+       "id": "Q2000"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7378$D81855F6-A359-48E6-AF10-7DD53B355309",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a4a85398580e29b84600c092626ef911ebba812f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2002,
+       "id": "Q2002"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7378$3BAF8425-85A4-40E3-9FB8-B44050B3F5D2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "089d8616d314946fdb732b008b168194dbf4058e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7514,
+       "id": "Q7514"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7378$9B1FFE84-9445-4D0B-BFB1-72697D85BE39",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "efde33e87d43fe187022e1054bc8d83d08258e9c",
+     "datavalue": {
+      "value": {
+       "time": "+1509-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7378$448458D1-00DC-4B13-BD17-9A5DD9EDDAFF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "867a6f79a8e58d048605e7d969ba80978162e0cb",
+     "datavalue": {
+      "value": {
+       "time": "+1550-12-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7378$AE4F713E-9659-4918-B6D8-8A7D974BE4EF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

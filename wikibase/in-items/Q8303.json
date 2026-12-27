@@ -1,0 +1,153 @@
+{
+ "pageid": 41259,
+ "ns": 860,
+ "title": "Item:Q8303",
+ "lastrevid": 306558,
+ "modified": "2026-12-27T06:03:57Z",
+ "type": "item",
+ "id": "Q8303",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ulrika Lönnrot"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Elias Lönnrot"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8303$130EB7A8-9D28-4E13-98D9-B36AE3459304",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "74755f5b59cdcfd3457c1335ffc970bdb7a57098",
+     "datavalue": {
+      "value": "Q130726114",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8303$A2D51916-F2E3-4FAB-90B7-8D1AFE5326CD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "68634d52625229a9861f1c0b669ae374e0ab1eee",
+     "datavalue": {
+      "value": {
+       "time": "+1773-05-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8303$B8231CB3-9CA9-4FAC-A7EA-A407F7F29D45",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8e42bb79ac08217c34de0113517aab8fd163002a",
+     "datavalue": {
+      "value": {
+       "time": "+1859-03-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8303$45BF09D2-2BDD-4556-85EB-AD20EF1EA273",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0a27d7c12733521eee294b0b952d4717f8796434",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8302,
+       "id": "Q8302"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8303$1186AAAA-89D9-4F73-A016-1658006E2E4A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cc70f73cd5ec384cb2248e88497ff69b6da9b935",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2292,
+       "id": "Q2292"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8303$988733B3-E251-49BB-9A9E-AE3A405D8128",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

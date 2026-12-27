@@ -1,0 +1,132 @@
+{
+ "pageid": 41270,
+ "ns": 860,
+ "title": "Item:Q8314",
+ "lastrevid": 306569,
+ "modified": "2026-12-27T06:05:14Z",
+ "type": "item",
+ "id": "Q8314",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Germain Jules Louis Foch"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Ferdinand Foch"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8314$807A41ED-4944-4506-929E-A3D633893283",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6aa336598283e0209af5ab0b62bab22ea9d93216",
+     "datavalue": {
+      "value": "Q135527832",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8314$2A2F1F30-4817-46C1-A3AB-908795C60A03",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f88adc1ffa7c14de775ab91d190e3c4c9ac2e684",
+     "datavalue": {
+      "value": {
+       "time": "+1889-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8314$1B614DDE-AF32-491B-8313-D51E9DA01381",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1ab409722d15c33dc4530a16f8e064603de14424",
+     "datavalue": {
+      "value": {
+       "time": "+1914-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8314$368493F5-E566-4976-83B8-0469828F099D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4f03b0b99d48ec62f94cbc048890a1b49427dc70",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2386,
+       "id": "Q2386"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8314$33F76231-24DF-47CA-9F05-898E4EECB10F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41191,
+ "ns": 860,
+ "title": "Item:Q8235",
+ "lastrevid": 306490,
+ "modified": "2026-12-27T05:55:45Z",
+ "type": "item",
+ "id": "Q8235",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Avie Lee Parton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Dolly Parton"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8235$FEC281BF-13CA-4435-89AA-F7A31D23E6AC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "36e44075e0f7b77e901381d60c50fb62da002009",
+     "datavalue": {
+      "value": "Q96815141",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8235$48891BA3-F0C3-4067-B456-BEA53AE5304D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2a5a0cc19474beaa9ea7b78c2e7ba6f0b02bbcb7",
+     "datavalue": {
+      "value": {
+       "time": "+1923-10-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8235$8CB1BFA5-3878-4928-A802-7F8CE60A3A28",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c81332006fbd9054a572e796289887f10ec459ba",
+     "datavalue": {
+      "value": {
+       "time": "+2003-12-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8235$9C65FACF-CAFE-4D05-90A8-ECFE9B250EB0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1dfe822f0519c7f0f43efd533c910fed838dde75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8234,
+       "id": "Q8234"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8235$7220FBAF-9DCC-407F-B6A6-A724834C1C18",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4bd0fd5915eca6f03394a780f22dae004e4d36ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2529,
+       "id": "Q2529"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8235$FC38301A-773D-416B-ADCC-66325362D0E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40381,
+ "ns": 860,
+ "title": "Item:Q7425",
+ "lastrevid": 305135,
+ "modified": "2026-12-27T03:04:10Z",
+ "type": "item",
+ "id": "Q7425",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Konstantinos V"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of Byzantium"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7425$B92AC434-578A-4903-A610-75BF2FF01BA6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9cb30288c2222f1d51fec66649c97bdcd4da221c",
+     "datavalue": {
+      "value": "Q41635",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7425$33CD1EF2-8D9A-4B7D-8C6E-70B086C178B7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ca396c65a603c8c11e0a338242915459640cfbaf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1766,
+       "id": "Q1766"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7425$67577AE9-C04E-409F-B359-D820AB3AA795",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "974db46e29ddf01c0badd9e2759a582e266bdbe7",
+     "datavalue": {
+      "value": {
+       "time": "+0718-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7425$7207D5D6-37D8-497C-99EB-D53B5EF23299",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2256035a252a1f1d4110fd27b4ce00e5485b5b8d",
+     "datavalue": {
+      "value": {
+       "time": "+0775-09-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7425$47ED517E-EA79-46C4-AAE4-B1DDC6904A6B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "00cd4627157a13ca7ffb78cf9b2946fc04fae262",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7426,
+       "id": "Q7426"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7425$A82EBED1-B5FB-4D0B-A95E-0177E6F01CC5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40457,
+ "ns": 860,
+ "title": "Item:Q7501",
+ "lastrevid": 305270,
+ "modified": "2026-12-27T03:20:43Z",
+ "type": "item",
+ "id": "Q7501",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hipponicus III"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "5th-century BC Athenian military commander"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7501$0EF7A559-F00B-4AC6-8CB7-8F0463DD2B14",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ef2e0ea39257f101a1724ecca9ebb15f3a2f3ddd",
+     "datavalue": {
+      "value": "Q606604",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7501$AFBD0A53-1D67-4850-9BCD-9C7FD58345D2",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c9aa246cec1459840101822e389cf96bd2aa99c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7471,
+       "id": "Q7471"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7501$E1AE67B0-8A42-49C8-B2AD-53A24C5322BA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "af45ce7d8b05ac28e5caaf34c91e5c87b60cadac",
+     "datavalue": {
+      "value": {
+       "time": "-0485-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7501$294B1223-7505-48A8-8C4B-3C41233F6555",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "016c34777266f7f4b5090046dfc9583dc4c2eee8",
+     "datavalue": {
+      "value": {
+       "time": "-0500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7501$35E437B8-65A9-44D2-9F00-7CFBCBA09D0A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e000a89a884c60c45207332b5add71b6c9c112d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7569,
+       "id": "Q7569"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7501$F2B7D468-5074-47AE-B4E3-0F2FB51D9A1F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

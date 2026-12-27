@@ -1,0 +1,84 @@
+{
+ "pageid": 41014,
+ "ns": 860,
+ "title": "Item:Q8058",
+ "lastrevid": 306313,
+ "modified": "2026-12-27T05:34:07Z",
+ "type": "item",
+ "id": "Q8058",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hachaliah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Biblical character"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8058$AFC48AB3-54F5-4B3A-A056-90866D2363B1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ed67a8ce3823ff12a41f3b92add65afe270b49ac",
+     "datavalue": {
+      "value": "Q5637034",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8058$00D69994-AB85-4146-A8FE-B2F19E3B6CB2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "67734425ac222526dd712a29d3b366b69ff183e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1447,
+       "id": "Q1447"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8058$99627CB4-9F8D-491A-9EDE-5BB5891D17A0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

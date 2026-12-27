@@ -1,0 +1,153 @@
+{
+ "pageid": 40478,
+ "ns": 860,
+ "title": "Item:Q7522",
+ "lastrevid": 305300,
+ "modified": "2026-12-27T03:24:22Z",
+ "type": "item",
+ "id": "Q7522",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nene"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese aristocratic lady (1546-1624)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7522$EDA9A688-B983-4D8B-BB5A-FB265F212219",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09057dfdbb7b2867df1908ec86bcfbcff279aa24",
+     "datavalue": {
+      "value": "Q1146603",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7522$3226F330-1B54-4C31-A383-0401995FD6C4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ccd47cc0bdb265a6eba3eaaaa7cf412705197f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2152,
+       "id": "Q2152"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7522$69FB0E7B-94DD-47A5-997A-5E4E51BE6AB9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2576817e9e8c228f3970f0bd1c0cb56ec1e3dc9e",
+     "datavalue": {
+      "value": {
+       "time": "+1546-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7522$A4C8AFF2-3D07-488A-A20D-C70095822AFE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c0c4aa3ca0361f48172aa0c9c9e99a2198f7168b",
+     "datavalue": {
+      "value": {
+       "time": "+1624-10-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7522$2BA070A7-A254-4238-B1DF-AD00E0297439",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "47fcdc477caa7a82caf001f9f00509582a8e62df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7552,
+       "id": "Q7552"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7522$749792BF-FEB8-4ED3-99EB-A63C12A9872A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

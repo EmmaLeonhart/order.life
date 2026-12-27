@@ -1,0 +1,105 @@
+{
+ "pageid": 40823,
+ "ns": 860,
+ "title": "Item:Q7867",
+ "lastrevid": 306137,
+ "modified": "2026-12-27T05:12:12Z",
+ "type": "item",
+ "id": "Q7867",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alda de Mesquita"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Portuguese noblewoman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7867$C1D8ED4D-BA69-40E4-BA70-DB6D83D51934",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4a7784ecd49e70602fe190079c3dd558bfded488",
+     "datavalue": {
+      "value": "Q100953577",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7867$B2933B40-47D4-4A6A-B2A2-A769613F44FE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c0fc55082dc5ecf3a2ab18c1c6b89d1d21fb8b7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2088,
+       "id": "Q2088"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7867$B23AAD21-01C7-4DC2-9D04-22C374491962",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4dadec0d8c4a927c61e7377150d9316fab017b25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7887,
+       "id": "Q7887"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7867$7737C07B-1360-46CF-B187-99D1C6EC772A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

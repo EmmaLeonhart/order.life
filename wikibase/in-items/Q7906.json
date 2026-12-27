@@ -1,0 +1,129 @@
+{
+ "pageid": 40862,
+ "ns": 860,
+ "title": "Item:Q7906",
+ "lastrevid": 306161,
+ "modified": "2026-12-27T05:15:08Z",
+ "type": "item",
+ "id": "Q7906",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Martín García de Oñaz y Loyola"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "9th Lord of the House of Loyola, Basque noble, brother of Saint Ignatius of Loyola (-1538)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7906$4C83053C-CB7F-462D-BD12-B681BC440F82",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dbb258a6b73aecb83c7290f62b3891df224e10d1",
+     "datavalue": {
+      "value": "Q137773410",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7906$E7DF8456-4C8A-4E80-8251-892977BBDC49",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2199417099b78460dd944319b4d2ee58ac7c3500",
+     "datavalue": {
+      "value": {
+       "time": "+1538-11-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7906$92EA36A0-9816-4348-80C4-0C438D652A63",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "50f879068cf2434da240be771c821806bd4240ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2137,
+       "id": "Q2137"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7906$B069AC0F-B8B5-4762-86D2-D81D52DEBBBE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c2d3524e59d40a5f0e59b5f40c85871dea39a190",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7907,
+       "id": "Q7907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7906$B8A4527B-16DD-4ECB-8464-DAF56E6E7F01",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

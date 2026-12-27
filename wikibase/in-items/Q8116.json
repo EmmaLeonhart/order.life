@@ -1,0 +1,84 @@
+{
+ "pageid": 41072,
+ "ns": 860,
+ "title": "Item:Q8116",
+ "lastrevid": 306371,
+ "modified": "2026-12-27T05:41:16Z",
+ "type": "item",
+ "id": "Q8116",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Euphorion of Eleusis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Aeschylus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8116$15CC430D-E4D0-4644-8C08-5E1D33415791",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "74a12dca9bcf20c2988fe85ac9e5087a6b6f734a",
+     "datavalue": {
+      "value": "Q13410739",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8116$FD331C3C-A5D3-432C-8150-EFC7A306E159",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b5007cae22a4d725a93c6cfbf5084c8dd99abfe3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1405,
+       "id": "Q1405"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8116$6DF82C1F-4224-4052-A1A5-900FFBE11CD6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40547,
+ "ns": 860,
+ "title": "Item:Q7591",
+ "lastrevid": 305779,
+ "modified": "2026-12-27T04:28:18Z",
+ "type": "item",
+ "id": "Q7591",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdülaziz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "32th Sultan of the Ottoman Empire (1861–1876)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7591$D200A97B-8E2F-480A-BD8D-E070E42E3AB2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "44a18b1fb9bf9c17c741c924b17a7ec5ce00d2bd",
+     "datavalue": {
+      "value": "Q151500",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7591$4D112DE2-212B-4891-B610-5E7D1A04D457",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a18ec4369a0739215e993afb91561069a7048562",
+     "datavalue": {
+      "value": {
+       "time": "+1830-02-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7591$019B6109-F0AD-4F63-9A0F-CE1ECE115EBE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "05a196401a5b23ae4e02494b1c46cf36231c6ec3",
+     "datavalue": {
+      "value": {
+       "time": "+1876-06-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7591$37D3C0F1-66D7-4321-8592-1BA02DD6BF2D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bd9c98af63dadd985e3580fa5a10cfc6cb56f0ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2406,
+       "id": "Q2406"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7591$3AAE598D-2259-48CA-BAF2-31D1EBBEC5F6",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "dc44e79550446dab6f226d268b21a20810ae86f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7643,
+       "id": "Q7643"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7591$83F1B56E-F56D-4307-B075-CC577FA7BEED",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

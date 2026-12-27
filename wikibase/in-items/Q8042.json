@@ -1,0 +1,132 @@
+{
+ "pageid": 40998,
+ "ns": 860,
+ "title": "Item:Q8042",
+ "lastrevid": 306297,
+ "modified": "2026-12-27T05:32:08Z",
+ "type": "item",
+ "id": "Q8042",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Andrei Sverdlov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Soviet police officer (1911-1969)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8042$2AAE0FDF-632A-431F-A3AE-A9790AEC19C7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "799b98089450dd703059a34239b8688df613b05d",
+     "datavalue": {
+      "value": "Q4410110",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8042$3E52214A-2882-4DF1-8FF5-2D09F4C86088",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "63bfddafe25dd20652dc4b4be7f98837a7716d95",
+     "datavalue": {
+      "value": {
+       "time": "+1911-04-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8042$DF3DF10A-2737-462C-BA08-2D5D530EEC76",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5c086ff36d3e27aa8867ac2066abf48795147e99",
+     "datavalue": {
+      "value": {
+       "time": "+1969-11-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8042$1185C6ED-AB3B-462C-9294-AD7972825F9F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c2d837138a8ad16d3644503ad33c7ddaaa47640d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2401,
+       "id": "Q2401"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8042$52A6FD6A-4469-4699-A19B-56853A6BFD05",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

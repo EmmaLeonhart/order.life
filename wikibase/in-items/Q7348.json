@@ -1,0 +1,153 @@
+{
+ "pageid": 40304,
+ "ns": 860,
+ "title": "Item:Q7348",
+ "lastrevid": 305382,
+ "modified": "2026-12-27T03:36:12Z",
+ "type": "item",
+ "id": "Q7348",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Philip III of France"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of France from 1270 to 1285 (1245–1285)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7348$DE90BDB4-4398-4561-88BA-0DE2039B5AA4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6a221f70595f615e854868ecf97508dbccb97756",
+     "datavalue": {
+      "value": "Q172203",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7348$FD96AC2D-BBA6-453A-9D86-6D93C9587E79",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3647c8d23714f204978fbc886341f5356beb2a37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1858,
+       "id": "Q1858"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7348$1ABE07BC-7B68-4BA6-885E-D946DE4DC211",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "43a976a318a1de9bf1e2b5385528d96cfd26a399",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1907,
+       "id": "Q1907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7348$0455FCAD-9512-4670-85D1-F4D016F1F24D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a6a23494df18bcab2a4b39fe81bf47bfe8ecd8e1",
+     "datavalue": {
+      "value": {
+       "time": "+1245-04-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7348$E61EF565-4A18-43D4-A3F7-85858FC04675",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a11a45e3be98f58e5bda473f17e00e258344315f",
+     "datavalue": {
+      "value": {
+       "time": "+1285-10-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7348$18FA36BB-05A8-4FE9-9FFB-FC0CA978A549",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

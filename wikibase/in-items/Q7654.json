@@ -1,0 +1,153 @@
+{
+ "pageid": 40610,
+ "ns": 860,
+ "title": "Item:Q7654",
+ "lastrevid": 305883,
+ "modified": "2026-12-27T04:41:06Z",
+ "type": "item",
+ "id": "Q7654",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Evelyn Cavendish, Duchess of Devonshire"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Victor Cavendish, 9th Duke of Devonshire (1870–1960)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7654$95F87DFF-FD45-4DB7-A6CB-A027D2915FFC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3d4d0598356f127e299c085c4a82d7abaf1697b0",
+     "datavalue": {
+      "value": "Q531114",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7654$C3D5E596-FC81-403B-9097-846A3E6861C3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a4ab1821c13828f9f54b21e3f084a108c303e639",
+     "datavalue": {
+      "value": {
+       "time": "+1870-08-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7654$55082330-1F85-41E3-8024-73D8F1EDE8D6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0ae1177d37c976a526f9f3ecf9669dbb972e0a3e",
+     "datavalue": {
+      "value": {
+       "time": "+1960-04-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7654$EEBF9EE9-B6E8-4A8F-9303-90BB595F57AF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d7e32dc1a67111e1a6b835b0265799a32be28075",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7632,
+       "id": "Q7632"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7654$55FF47FE-A6D8-4E12-BC0B-C0AC503A3BE1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5794b71b66f6e9dd6cc712a507510a0cfc0c2897",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7696,
+       "id": "Q7696"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7654$A7326977-5688-4CB7-82A0-F66B7EE96123",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

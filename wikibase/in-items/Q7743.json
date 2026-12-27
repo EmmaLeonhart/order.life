@@ -1,0 +1,153 @@
+{
+ "pageid": 40699,
+ "ns": 860,
+ "title": "Item:Q7743",
+ "lastrevid": 306014,
+ "modified": "2026-12-27T04:57:03Z",
+ "type": "item",
+ "id": "Q7743",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Robert Carey, 1st Earl of Monmouth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7743$326326BA-AA38-4CD4-BF88-AE9468BDF797",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2746660a31b5cd7bc3a8eef6043708b03d13f11e",
+     "datavalue": {
+      "value": "Q7342750",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7743$0A113C2B-3671-4858-8F8C-B3EE91316E7A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c4933cd53076b33a47f88a3393b15745328a77fd",
+     "datavalue": {
+      "value": {
+       "time": "+1560-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7743$C4800012-8F72-409F-8D96-EADF08ACF033",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b929817c4529d27c3571f5f8b1038603b3a08561",
+     "datavalue": {
+      "value": {
+       "time": "+1639-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7743$3EFF5846-0CE8-4256-8320-9D62C8F48DC9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6df36473edb211a1ceab790ca8587dcfdbf77a36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7693,
+       "id": "Q7693"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7743$4E8202DC-1535-4471-BFAC-293540C2F2A8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5f1ba290eaf31559a55f82325a4e0a8a87431360",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7744,
+       "id": "Q7744"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7743$68640928-ECE0-46B6-831D-96781C85AE0F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

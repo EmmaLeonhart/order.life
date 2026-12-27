@@ -1,0 +1,103 @@
+{
+ "pageid": 40321,
+ "ns": 860,
+ "title": "Item:Q7365",
+ "lastrevid": 304721,
+ "modified": "2026-12-27T02:12:39Z",
+ "type": "item",
+ "id": "Q7365",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ariadne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Byzantine empress as the wife of Zeno and Anastasius I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7365$2166430B-DDBE-4616-8CF5-EE61570858BE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9b32b612e4dfd667f7a34ac3cce506136899458c",
+     "datavalue": {
+      "value": "Q291756",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7365$BF3AE14C-DCCB-4EAC-8CCE-1D4304BD3428",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "86c72013eb1f5919fd80691723fff50e508fd95b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1693,
+       "id": "Q1693"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7365$3684792F-9C96-43C6-A891-FF014C498B56",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d14878c019ab0f044b12b4ae510c92016398f9c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1695,
+       "id": "Q1695"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7365$FE30F8F9-D332-4659-8A71-8D39E324EC83",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40433,
+ "ns": 860,
+ "title": "Item:Q7477",
+ "lastrevid": 305234,
+ "modified": "2026-12-27T03:16:18Z",
+ "type": "item",
+ "id": "Q7477",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdulaziz bin Mohammed"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ruler of the Emirate of Diriyah from 1765 to 1803"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7477$D515B009-FBF3-40C7-8E6D-060978EF2B70",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "44d7389ea1513a162e5e38a2a88cbcc1cb1c36da",
+     "datavalue": {
+      "value": "Q307187",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7477$FEF578EE-1987-428F-8D97-30007C8F3A1B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0a5c6f4d93879894d6c5d8f65ed68f45a1b9a705",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2225,
+       "id": "Q2225"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7477$A182A846-C288-46BF-AD61-577DD0A16DE8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4b30b88859c5c119015b001298a50d70c7e9340e",
+     "datavalue": {
+      "value": {
+       "time": "+1803-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7477$72C2D80B-EAFC-4EF3-A02E-287B4974315C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6c5dae1ccb735b834917f07df6c106f212960af4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7533,
+       "id": "Q7533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7477$92CB3EA0-F5FF-4ED6-8044-4187B1FED976",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

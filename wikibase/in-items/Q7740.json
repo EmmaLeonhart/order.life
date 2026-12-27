@@ -1,0 +1,153 @@
+{
+ "pageid": 40696,
+ "ns": 860,
+ "title": "Item:Q7740",
+ "lastrevid": 306009,
+ "modified": "2026-12-27T04:56:27Z",
+ "type": "item",
+ "id": "Q7740",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Muhammad ibn Ali al-Abbasi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Father of the two first 'Abbâsid caliphs (c.680–743)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7740$F0B873B4-F935-4A04-9B73-07C2B73BEEA6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1445d821a3380d080ed506ffd361950d118d8c41",
+     "datavalue": {
+      "value": "Q6892574",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7740$535F85E0-345B-4674-9854-E47E5034F1BB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "87df2cc58b5b50959a988cac36b7dea77bdbb26a",
+     "datavalue": {
+      "value": {
+       "time": "+0671-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7740$C5687088-0283-4A28-B392-DCB07510FA10",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "03c152aa3956f69149d8bf9a5ce7ebc944a75325",
+     "datavalue": {
+      "value": {
+       "time": "+0744-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7740$7647CE35-63CA-4A55-A1AC-16F775836FCB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3980102c8ee1a67da25871a7e4d3f7d4426798e2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1740,
+       "id": "Q1740"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7740$FC966423-DAC4-4E22-851A-7043235CDEE8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e709d9bde1966b82b8934618bf4734d8097b029c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7772,
+       "id": "Q7772"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7740$A14929F6-D1EF-4327-9FDA-F16A61F96513",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

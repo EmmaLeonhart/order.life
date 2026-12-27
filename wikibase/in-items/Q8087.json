@@ -1,0 +1,132 @@
+{
+ "pageid": 41043,
+ "ns": 860,
+ "title": "Item:Q8087",
+ "lastrevid": 306342,
+ "modified": "2026-12-27T05:37:44Z",
+ "type": "item",
+ "id": "Q8087",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Harrison"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English instrument maker, born 1728"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8087$6F28F74D-0D9E-46D8-B4E5-C1E276A510BD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "79898322e8fa72feeb539ca19afbae010b30e328",
+     "datavalue": {
+      "value": "Q8010940",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8087$6BCE9502-9877-4E4B-98DA-A79F2A723D44",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ae73c2f33e5bcd645db43ca5c04ccb9486ff78a4",
+     "datavalue": {
+      "value": {
+       "time": "+1728-05-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8087$A89BB0C9-1972-4A2D-A24D-14B98B99C3AF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8622ee6d6254c52c215caa9c3bc18bf63476e773",
+     "datavalue": {
+      "value": {
+       "time": "+1815-04-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8087$1156300E-B9A1-47DC-98D2-77233CEAF176",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "68a754ff63efaf3493d912511de3a30d1b7a58b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2255,
+       "id": "Q2255"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8087$7F204132-44C2-4502-ABE1-3830F4C30D56",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

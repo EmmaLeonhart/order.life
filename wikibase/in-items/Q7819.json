@@ -1,0 +1,129 @@
+{
+ "pageid": 40775,
+ "ns": 860,
+ "title": "Item:Q7819",
+ "lastrevid": 305670,
+ "modified": "2026-12-27T04:14:52Z",
+ "type": "item",
+ "id": "Q7819",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Avenelle de Montfort"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Judith de Cambrai and mother of Urban II"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7819$E2082626-7E87-472B-8815-2FD5614BC338",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "47b0e5b4e93bebc9c45b52b88f621b838e32ade0",
+     "datavalue": {
+      "value": "Q56682591",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7819$104CA053-E3E6-454C-BDED-2892515297FC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "48a8feee53fd7ee067c5a373fa59770573d8be28",
+     "datavalue": {
+      "value": {
+       "time": "+1031-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7819$2F3589BF-9F31-49E7-916F-14978D1C2525",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "65a6004189b305e28082d9cd7e54d65afd749e15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7818,
+       "id": "Q7818"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7819$03C2D216-E6C9-41B5-A254-1247ABDF4AF7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2b7dffbab1bccd0801503841ec6a4a0d2376119b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1838,
+       "id": "Q1838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7819$895A9A5F-CFC3-48FB-80FF-E08618F5C9E2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40676,
+ "ns": 860,
+ "title": "Item:Q7720",
+ "lastrevid": 305987,
+ "modified": "2026-12-27T04:53:42Z",
+ "type": "item",
+ "id": "Q7720",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ashikaga Yoshitsuna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Ashikaga Yoshizumi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7720$519849F0-2DA3-4D66-9265-826269F5DDAF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8f210afca5072a5ff3c1b46427aee7bcda2db99a",
+     "datavalue": {
+      "value": "Q4805077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7720$0B12969E-360C-4E5C-988C-BBB2B8461B62",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b14449ba542543be66265871cf01a9a17faf2209",
+     "datavalue": {
+      "value": {
+       "time": "+1509-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7720$391C1E05-C1B8-4B82-854E-603CAE65FDEC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "705a5ec5adb5d618a79a4e9d95e6ef203507059c",
+     "datavalue": {
+      "value": {
+       "time": "+1573-11-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7720$26187022-720C-4414-8FF0-E261C4660E43",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e965216cc365adaabebec53158216667b79fac0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7651,
+       "id": "Q7651"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7720$04ECE1A2-DC16-4D58-B31F-EB86F7B6670E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "77d2fc9105553b427235daedfd82e517acec1a1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7883,
+       "id": "Q7883"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7720$1CDB95C2-DE7B-48E4-873E-0EE34D9E36E4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

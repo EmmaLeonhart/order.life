@@ -1,0 +1,132 @@
+{
+ "pageid": 41236,
+ "ns": 860,
+ "title": "Item:Q8280",
+ "lastrevid": 306535,
+ "modified": "2026-12-27T06:01:07Z",
+ "type": "item",
+ "id": "Q8280",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Giovanna Coronata Ghini"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Pius VII"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8280$0160A601-7652-4887-A598-F37C0ED268CE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7602ca62765dac42f64eba2288343200d990fff0",
+     "datavalue": {
+      "value": "Q116474126",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8280$01BAF5D8-F54D-4AF9-B6E7-21FC41C85AA0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "67725cee8942e149ee8af90f7bac152ba1ffc45c",
+     "datavalue": {
+      "value": {
+       "time": "+1713-11-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8280$98169233-943F-42FA-8B92-73335454A77D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0713bc9d97a202712d49b023b48c78cd8caa3d38",
+     "datavalue": {
+      "value": {
+       "time": "+1777-11-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8280$B65C63B4-413C-4078-AC01-7E93B6DD30A9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "51079745265ba1ea922ddee3495dd7cb50ce29de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2284,
+       "id": "Q2284"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8280$559802F3-02A2-4E85-952C-C30FC2284287",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

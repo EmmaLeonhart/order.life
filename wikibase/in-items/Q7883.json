@@ -1,0 +1,105 @@
+{
+ "pageid": 40839,
+ "ns": 860,
+ "title": "Item:Q7883",
+ "lastrevid": 305734,
+ "modified": "2026-12-27T04:22:41Z",
+ "type": "item",
+ "id": "Q7883",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Daughter of Ōuchi Yoshioki"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Ōuchi Yoshioki"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7883$F5DD9BA7-CFAF-491B-9B3B-48E3878EC12C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9c7b1317d815165e1b7a54bd81df673008d19f00",
+     "datavalue": {
+      "value": "Q109680030",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7883$7A587265-BD7B-4EEF-B169-2677AEC0C693",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0de0cd600fec068ae3b332d95d7159bec86b751d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7672,
+       "id": "Q7672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7883$807B1300-1953-40BE-82D3-103F67C2DB3C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "54467f4534b8f4f08eecc65dad0f20eb716d57cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7720,
+       "id": "Q7720"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7883$AB7B1BF1-99F5-4314-8470-77B5E5053FEA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40483,
+ "ns": 860,
+ "title": "Item:Q7527",
+ "lastrevid": 305072,
+ "modified": "2026-12-27T02:56:18Z",
+ "type": "item",
+ "id": "Q7527",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "St. Vrtanes I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Catholicio of Armenia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7527$D7FCEF7D-7755-4EE0-B615-5A671087D628",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "491007adcbdce382a953507f5972ac238bd6c026",
+     "datavalue": {
+      "value": "Q1381913",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7527$530B8281-314F-4DEA-B577-BBB5CD61394B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cc6f24e7c0c93f31b7cb63f935e0699f9e67bbc0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7513,
+       "id": "Q7513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7527$8724679E-FF95-4B56-A062-AFF6D550DCFC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9433362e77d277752d94bb72ac3c724496e7e14b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1677,
+       "id": "Q1677"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7527$9E6B8306-4300-4407-831D-1E418AAEC5A2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "47108d879cb6de7c4542c259e63d5e5105b57901",
+     "datavalue": {
+      "value": {
+       "time": "+0342-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7527$661C86D8-7AF4-420F-97C6-04E9BC50BAD1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

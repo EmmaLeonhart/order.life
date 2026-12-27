@@ -1,0 +1,153 @@
+{
+ "pageid": 40591,
+ "ns": 860,
+ "title": "Item:Q7635",
+ "lastrevid": 305486,
+ "modified": "2026-12-27T03:52:33Z",
+ "type": "item",
+ "id": "Q7635",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Inca Roca"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "7th Inca Emperor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7635$17DA6439-60DF-4DB0-BDD8-9DF8F1C0A7AE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a697969a000ef79516e89105b6df8bc8c9e0fc3d",
+     "datavalue": {
+      "value": "Q377942",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7635$00CC3374-B7F0-4417-92B4-3B8AA837CF7D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "20ea4bb54229a7c263007835ebc2f619d2f86c09",
+     "datavalue": {
+      "value": {
+       "time": "+1330-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7635$957485C8-4E64-41D0-94FF-B324FDF6409A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "efb18db6fb86ca48a92b65617e54d91707ca5110",
+     "datavalue": {
+      "value": {
+       "time": "+1380-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7635$34E59D78-B69C-416E-8755-9D77F6832B10",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "11cb247df7f5c22e72ebf79c8cfb1b7cf2ab7e7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7598,
+       "id": "Q7598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7635$5D475C09-12E2-4AE1-B868-D0BC742512C2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "14e246156e3980d96df51bb518b1ba6a53da0140",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7634,
+       "id": "Q7634"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7635$2C79D157-19B3-4D98-9110-BFC87E534FE2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

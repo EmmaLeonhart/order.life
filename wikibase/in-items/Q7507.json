@@ -1,0 +1,105 @@
+{
+ "pageid": 40463,
+ "ns": 860,
+ "title": "Item:Q7507",
+ "lastrevid": 305052,
+ "modified": "2026-12-27T02:53:52Z",
+ "type": "item",
+ "id": "Q7507",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pulastya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sage in Hinduism"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7507$2090B1F5-08F7-41A3-926F-C95C2B73C82D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "179ae73ed719e6ae352352a09f6baa7d349bb8db",
+     "datavalue": {
+      "value": "Q770448",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7507$44752694-E353-4BC4-8ACC-4823A7AA1A0A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cab3fae30da3866f5f7648bbcfa627bc2897f0cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1362,
+       "id": "Q1362"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7507$4B7FF09F-6CE8-4766-B7D7-A58146B15BF9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26164dc00f9753815c57cb0602e4895b2f81512d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1361,
+       "id": "Q1361"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7507$CA784DF7-665E-4066-9AB7-B9EDA8DC15F7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

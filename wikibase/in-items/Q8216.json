@@ -1,0 +1,105 @@
+{
+ "pageid": 41172,
+ "ns": 860,
+ "title": "Item:Q8216",
+ "lastrevid": 306471,
+ "modified": "2026-12-27T05:53:32Z",
+ "type": "item",
+ "id": "Q8216",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eithne of Leinster"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Columba"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8216$6005A555-62DF-4D57-A35C-045B98595312",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "69e42543e33cd4202d224d584c79bb367fb585d5",
+     "datavalue": {
+      "value": "Q76121883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8216$4D8C43DD-21A8-4743-8CF3-6B63C1CEDBA0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6b4e6280485856ae5d4062b8e7a2d29822f163f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8215,
+       "id": "Q8215"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8216$4D226451-161C-46DB-961C-D6BC5DD2F7BF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "edb996cdbc33fc5f36f31aab947f02f38d243ec7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1818,
+       "id": "Q1818"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8216$250837B5-94E4-49C1-9211-3EA070330796",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

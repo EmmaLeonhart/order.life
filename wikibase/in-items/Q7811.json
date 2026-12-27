@@ -1,0 +1,129 @@
+{
+ "pageid": 40767,
+ "ns": 860,
+ "title": "Item:Q7811",
+ "lastrevid": 306090,
+ "modified": "2026-12-27T05:06:22Z",
+ "type": "item",
+ "id": "Q7811",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Lucas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Mary Fermor and father of Margaret Cavendish"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7811$87B231E7-1AE7-4C55-A893-C094C10CAC0A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "97756d104eab87edb7e04083183e206c7c3ba606",
+     "datavalue": {
+      "value": "Q48170284",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7811$D019A227-F757-4DED-90BB-B631E040BDFE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2a054855f5c0c63dd7ce71fa6e468a71f951d9f7",
+     "datavalue": {
+      "value": {
+       "time": "+1625-09-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7811$E255D687-488D-47F7-8732-DB0E8D97A73D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b998cd4b41383c58f421a8494ec0f72a10323a6e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2203,
+       "id": "Q2203"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7811$FA9A77A7-BEA7-4FDD-8DA6-FB65BB340F2E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1d63d030e11e44bdef421d0fa8e1409a93757a36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7869,
+       "id": "Q7869"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7811$A81B0319-3D48-4694-AB95-4670A7A8C26F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

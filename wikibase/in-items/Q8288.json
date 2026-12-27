@@ -1,0 +1,84 @@
+{
+ "pageid": 41244,
+ "ns": 860,
+ "title": "Item:Q8288",
+ "lastrevid": 306543,
+ "modified": "2026-12-27T06:02:08Z",
+ "type": "item",
+ "id": "Q8288",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eucosmus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Spartan lawgiver Lycurgus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8288$23F060F2-C4E1-4FA4-A1BD-EEE9920B8F90",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "101ccf4efb23cc5033bf32fcc6249a748d896633",
+     "datavalue": {
+      "value": "Q123411650",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8288$B3A9DEE8-C667-400E-8EFA-B4A3D2E3BF7A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "806552e46141a385f416e6f6c92e7766bcf99c32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1399,
+       "id": "Q1399"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8288$03B64524-B324-48FD-AAD0-9F3B36406D6F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

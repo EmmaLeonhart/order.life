@@ -1,0 +1,105 @@
+{
+ "pageid": 40340,
+ "ns": 860,
+ "title": "Item:Q7384",
+ "lastrevid": 304740,
+ "modified": "2026-12-27T02:14:57Z",
+ "type": "item",
+ "id": "Q7384",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hastajaras"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Hattusili I and mother of Mursili I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7384$039FB324-9534-4334-8B78-6D81A70158FF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7f9deee0415f1b9d03c90081ab09ec1b6f75971f",
+     "datavalue": {
+      "value": "Q1034314",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7384$F58BB6F3-D013-441D-9980-D30872D2FE85",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "448099e235e7c7c6ad5348cff0389d5db447cf5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1334,
+       "id": "Q1334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7384$1B69B252-5AAD-471B-BDE3-6241E9329E4C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f78dca5fcda3df181e431411efd480ee9dbbea07",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1335,
+       "id": "Q1335"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7384$65105405-76AA-4CE4-BA6C-DF1DFD5761D3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

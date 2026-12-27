@@ -1,0 +1,153 @@
+{
+ "pageid": 40649,
+ "ns": 860,
+ "title": "Item:Q7693",
+ "lastrevid": 305947,
+ "modified": "2026-12-27T04:48:53Z",
+ "type": "item",
+ "id": "Q7693",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Carey, 1st Baron Hunsdon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British nobleman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7693$83FBD50A-B6BD-4195-A99C-EAC1592C45E8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d6bb4f299040cf817d6d93730df82675f1c2a8ee",
+     "datavalue": {
+      "value": "Q2553789",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7693$EEA31801-E05E-4D1B-AE53-3F7D64D9CA80",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b9e39c9d765f8714a376b9112511ee2519b1ba4c",
+     "datavalue": {
+      "value": {
+       "time": "+1526-03-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7693$566F9C7C-40DC-4165-95A3-AEE1D0929DB8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cb2b85fd06d344092ba9aea9f7f6997746383d53",
+     "datavalue": {
+      "value": {
+       "time": "+1596-07-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7693$522A76AB-7BA3-47DE-A180-BC1192C66BD9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8b26c6d76fc1d9daba050ee4aea7e5b67f0c7810",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2119,
+       "id": "Q2119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7693$42B8439D-9007-4461-B903-78A5E0E64540",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3fb41e560433dc7ea54dddd5cc412710156d9afa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7743,
+       "id": "Q7743"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7693$78A06CB0-EBEB-4020-A7ED-99D269D736F0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40328,
+ "ns": 860,
+ "title": "Item:Q7372",
+ "lastrevid": 305401,
+ "modified": "2026-12-27T03:40:02Z",
+ "type": "item",
+ "id": "Q7372",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aryenis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of King Alyattes of Lydia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7372$8EB2989B-BF07-4618-BFCE-6E65543EFE3D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0f1a01c7907fe3bc6ab56213a7449cd413eb5293",
+     "datavalue": {
+      "value": "Q435246",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7372$03645983-1737-4771-AAB2-5095DA01DC8D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3b27e1689c678164df527d07293aae9f739a56da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1455,
+       "id": "Q1455"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7372$4B072EBE-CEBC-4744-90BB-4A7170D1028C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5f47ce7521fbbbbd79d8fb29a4067fb9a1f4963d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1456,
+       "id": "Q1456"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7372$8AB6CE36-1F64-4250-903F-4C410C968123",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "82cbd79520db08c8960b7182d2c23e171d93c112",
+     "datavalue": {
+      "value": {
+       "time": "-0550-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7372$88EA0A74-FFD9-4C59-8CBB-E93B504F30F4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2c3fa091d932e6b72a53ff73001822aeee2e70c0",
+     "datavalue": {
+      "value": {
+       "time": "-0600-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7372$0C049576-DDBB-42B2-A2BA-75032D20FB5D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

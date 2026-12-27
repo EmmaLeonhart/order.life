@@ -1,0 +1,153 @@
+{
+ "pageid": 40558,
+ "ns": 860,
+ "title": "Item:Q7602",
+ "lastrevid": 305800,
+ "modified": "2026-12-27T04:30:50Z",
+ "type": "item",
+ "id": "Q7602",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdullah I of Jordan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ruler of Transjordan and Jordan from 1921 to 1951"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7602$E457906C-2F37-45A8-9B21-D31A269AC52C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f27dbb307e086e4909906cd08b206bccc4376f09",
+     "datavalue": {
+      "value": "Q192780",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7602$7244CD10-5133-46D2-841F-ABD49CFEA8BA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6d570298cf177089ccee3cb224c16bf055c3449a",
+     "datavalue": {
+      "value": {
+       "time": "+1882-02-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7602$AEE779A8-3A09-4EED-9A87-9487ABC8D9D7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "503e114ef9478a9b87f843d0c4a926d8e2f4928e",
+     "datavalue": {
+      "value": {
+       "time": "+1951-07-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7602$90E2784A-A083-4AE9-9711-DC9C2886FCD9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2ff7945147e814bfb397695ae98ac11eac0871b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2416,
+       "id": "Q2416"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7602$B422D71D-B6C3-4870-A0B2-821A2CA02CEC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "643a2c8438f76c9e5f1d53676aa32dff3410d128",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7776,
+       "id": "Q7776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7602$08C91803-D5CF-421A-A15B-9F79FC6F72B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

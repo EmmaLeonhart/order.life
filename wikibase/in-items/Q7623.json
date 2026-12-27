@@ -1,0 +1,153 @@
+{
+ "pageid": 40579,
+ "ns": 860,
+ "title": "Item:Q7623",
+ "lastrevid": 305474,
+ "modified": "2026-12-27T03:51:05Z",
+ "type": "item",
+ "id": "Q7623",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fuad I of Egypt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Egyptian former King and former Sultan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7623$B4D2E2A5-FA79-43D9-93F3-F8A9E34B8F2E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "04815bd4373f8e97c611aa4989472763457f8962",
+     "datavalue": {
+      "value": "Q311839",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7623$1DF0D6E5-85BD-4107-89BA-299FF71BF446",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bfe23be87b20bd15fe5010c9b6f0ef9889eb66d4",
+     "datavalue": {
+      "value": {
+       "time": "+1868-03-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7623$8DEC2068-1451-413A-9165-B6837F86D7A0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "be8c5436ffbf6d4349729f083678995d953d9572",
+     "datavalue": {
+      "value": {
+       "time": "+1936-04-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7623$3F9114C1-535E-4B3F-AE7C-B4E6F3535BA2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7164203463884c8ff96a847d693cdcdbf07d269a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7594,
+       "id": "Q7594"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7623$610A9DAA-DF34-4CD6-BB44-2F98CC0424B3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "70ecb581df1140cd058dcdd91b9ffdf297d9e8e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7610,
+       "id": "Q7610"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7623$9A0B73CF-5AB2-462B-AEC7-54B66500B0BC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

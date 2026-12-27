@@ -1,0 +1,84 @@
+{
+ "pageid": 40934,
+ "ns": 860,
+ "title": "Item:Q7978",
+ "lastrevid": 306233,
+ "modified": "2026-12-27T05:24:11Z",
+ "type": "item",
+ "id": "Q7978",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mambre Vertsanogh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "brother of Movses Khorenatsi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7978$F7647109-8E59-42DB-BD6E-61332A555DBC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9770219635dc2b15a884a906b71ceeb1bf082b6b",
+     "datavalue": {
+      "value": "Q1164450",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7978$9DE8962C-D464-4022-B9F9-ED248D487264",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "83dadb18582f84445f3c8fd8e0a327521d79891c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1681,
+       "id": "Q1681"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7978$EDE6ED51-B520-4910-8A1E-2DB6AC362693",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

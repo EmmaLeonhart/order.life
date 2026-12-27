@@ -1,0 +1,153 @@
+{
+ "pageid": 41109,
+ "ns": 860,
+ "title": "Item:Q8153",
+ "lastrevid": 306905,
+ "modified": "2026-12-27T06:46:30Z",
+ "type": "item",
+ "id": "Q8153",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mario José Bergoglio"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pope Francis"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8153$C259DD89-84E5-4DA2-958E-8071B3CA0B1E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f02aeda4c19a891f14cda657a5e07ecedae87bcd",
+     "datavalue": {
+      "value": "Q21198408",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8153$A1DFF5D8-2BC2-4E08-87BD-20BEF23FFF36",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5f1648d087de5cc172131cceca3b0dec83e51e98",
+     "datavalue": {
+      "value": {
+       "time": "+1908-04-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8153$BBE747A7-23B6-4266-A4AF-4B7A61282FED",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e5497a746808964f47b788c709229b7b8d994049",
+     "datavalue": {
+      "value": {
+       "time": "+1959-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8153$E9D2CDFD-5267-4CCB-8C31-BBB765957D4F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ac1090c6706df76cd47b22b5a8c4345957d1b398",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2651,
+       "id": "Q2651"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8153$59C56C99-C392-4040-BE9F-72FA2CBB62F2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "23c5f350bf78f9c80842563430416ba0bd733a4d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8154,
+       "id": "Q8154"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8153$FF18AD27-3324-4D70-B1D5-F948D674B2DB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

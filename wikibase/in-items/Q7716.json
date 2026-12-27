@@ -1,0 +1,153 @@
+{
+ "pageid": 40672,
+ "ns": 860,
+ "title": "Item:Q7716",
+ "lastrevid": 305981,
+ "modified": "2026-12-27T04:53:00Z",
+ "type": "item",
+ "id": "Q7716",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alice Neville"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Baroness FitzHugh of Ravensworth"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7716$C9211B8E-2542-402B-8959-58AF67311657",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "30f1b3d78f7fc6cb587723a422fb9cb661c9c901",
+     "datavalue": {
+      "value": "Q4726026",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7716$01D410B2-6007-4A24-8D1A-BAB21F3570E1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "115fabc500adc7b20f0e86c2f322cde2039e14d3",
+     "datavalue": {
+      "value": {
+       "time": "+1430-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7716$D9A16D39-7A1E-40F7-BE6C-A8F5DD4D6951",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4ad505740eba4e54b82f4cd951c41f047b903f77",
+     "datavalue": {
+      "value": {
+       "time": "+1503-11-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7716$3B8651A8-3DFB-4E9E-B7AA-108D3EC397C6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d4a8598a111a74968d63d360d4e510e0c02bc3d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1980,
+       "id": "Q1980"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7716$B133D640-AA2F-4124-B588-D82FD8AB469C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "62cf0b15d7beb606e2c3b724890db80d83d2b201",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7725,
+       "id": "Q7725"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7716$4C644E8C-5693-4767-BF18-AA29FA5AAABA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

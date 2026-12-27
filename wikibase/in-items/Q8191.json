@@ -1,0 +1,132 @@
+{
+ "pageid": 41147,
+ "ns": 860,
+ "title": "Item:Q8191",
+ "lastrevid": 306446,
+ "modified": "2026-12-27T05:50:31Z",
+ "type": "item",
+ "id": "Q8191",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhang Qiuqiao"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "brother of Zhang Chunqiao"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8191$82E16E46-0D26-4BFA-A5DD-5625A0E7854C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "97ee171ed82436df21a1ded386301b5827354964",
+     "datavalue": {
+      "value": "Q48645625",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8191$A88F33E2-B287-475A-8E61-D7C23758AD5D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "41dd74471f25b17a69ce7fbb27f3c9b5f794534b",
+     "datavalue": {
+      "value": {
+       "time": "+1920-09-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8191$00BD721A-F93F-4707-B9E0-9698A5466D57",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c89d4ae36d21fbb8efdbabb41afe9e85685bd066",
+     "datavalue": {
+      "value": {
+       "time": "+2010-11-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8191$8DE43C0D-ADEE-4270-8002-09B7C974E6A0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "46c18c0c4bf9a80b0b49bdeb4a1a4d3159089b8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2479,
+       "id": "Q2479"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8191$B06587BF-C37B-4A67-8B55-00246F6DF893",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

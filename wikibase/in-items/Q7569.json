@@ -1,0 +1,151 @@
+{
+ "pageid": 40525,
+ "ns": 860,
+ "title": "Item:Q7569",
+ "lastrevid": 305114,
+ "modified": "2026-12-27T03:01:37Z",
+ "type": "item",
+ "id": "Q7569",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pericles' first wife"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Hipponicus III"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7569$BC85C5C6-B974-4655-AEE6-B0B91DDF2261",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e56df15dfa312b34ee584fbb1bba56ecd0071da0",
+     "datavalue": {
+      "value": "Q15985037",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7569$0CF9E81B-AD68-4882-AB59-7D448656B81F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d58b2825752507d359bfaa377fe6d82b9150dfce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7501,
+       "id": "Q7501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7569$E00AA366-CCEA-456A-A21B-7C5214CD94D2",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "361fce97767b1c3e077e7b347387d8eaca7081c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1414,
+       "id": "Q1414"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7569$3022A3A6-D00A-442B-B01F-4A95A16C3110",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0778cb301b850a5fcbfa132451e9753bb831e57b",
+     "datavalue": {
+      "value": {
+       "time": "-0500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7569$7690962F-5FEF-4ED9-A162-331D59FFC8FD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d07c0248f4d588e445e6fea03e7d867961fc6464",
+     "datavalue": {
+      "value": {
+       "time": "-0429-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7569$4DCF1F84-B2EA-4086-A26D-E1B1AE0DA5FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

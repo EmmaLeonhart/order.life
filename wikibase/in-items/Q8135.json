@@ -1,0 +1,132 @@
+{
+ "pageid": 41091,
+ "ns": 860,
+ "title": "Item:Q8135",
+ "lastrevid": 306390,
+ "modified": "2026-12-27T05:43:36Z",
+ "type": "item",
+ "id": "Q8135",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Christopher Wren"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British priest (1589-1658)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8135$224F037E-3ACA-4F2A-80C7-21B2E0F2B368",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "56ca62f5370ff6e70276ac61c22313e15145af15",
+     "datavalue": {
+      "value": "Q17424996",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8135$28230B98-72D5-417A-BAFF-ED7FAA3D7A05",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4c69199038ef563f9bf2277a0bde43bef6b418aa",
+     "datavalue": {
+      "value": {
+       "time": "+1589-09-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8135$7B3CEE04-79DD-41EA-9F14-2C71E7A837E4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e0a9d0b9660ad7580fcf8d69ae7beea310b17b51",
+     "datavalue": {
+      "value": {
+       "time": "+1658-05-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8135$A8108329-4584-44FE-B87E-F76597122302",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b90cac39fba856ece8d292ef6abc263ae0773f23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2199,
+       "id": "Q2199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8135$B4059129-76D8-4FA0-8E4A-A103387B3553",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

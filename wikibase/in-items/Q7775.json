@@ -1,0 +1,105 @@
+{
+ "pageid": 40731,
+ "ns": 860,
+ "title": "Item:Q7775",
+ "lastrevid": 305626,
+ "modified": "2026-12-27T04:09:38Z",
+ "type": "item",
+ "id": "Q7775",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aemilia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Cato"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7775$F00C6532-8311-493C-8C3E-8165C490E14E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "953cf5651c89aacb221301a86646c2164e131b43",
+     "datavalue": {
+      "value": "Q12279862",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7775$BEFE7253-7934-49B0-99FF-0D2BFA72A8E6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7880ed648df4c069f48cd866e7a5037a3e9e5784",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7619,
+       "id": "Q7619"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7775$4E965AF3-B77F-489A-A95A-E893623840E8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2568a6f368f8455101029307445889779e877442",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7684,
+       "id": "Q7684"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7775$B2C454B7-DA1C-4795-B096-35E6B45E9B7E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

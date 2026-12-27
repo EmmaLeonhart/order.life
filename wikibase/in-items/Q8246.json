@@ -1,0 +1,84 @@
+{
+ "pageid": 41202,
+ "ns": 860,
+ "title": "Item:Q8246",
+ "lastrevid": 306501,
+ "modified": "2026-12-27T05:57:06Z",
+ "type": "item",
+ "id": "Q8246",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Izabel Sodre"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Vasco da Gama"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8246$08E8BD7F-2848-41FC-8B1D-DEC9236537FE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "19217be61953ddbf9dd5f06b42a7e3dbc987032c",
+     "datavalue": {
+      "value": "Q101518414",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8246$E621FDE9-B967-4010-B99E-5EDF20965525",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ca9ca378516e085bef08db4b5b1ea5caded75210",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2085,
+       "id": "Q2085"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8246$FF593E13-990B-499D-A8CD-00BA53A1F563",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

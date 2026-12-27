@@ -1,0 +1,84 @@
+{
+ "pageid": 41117,
+ "ns": 860,
+ "title": "Item:Q8161",
+ "lastrevid": 306416,
+ "modified": "2026-12-27T05:46:47Z",
+ "type": "item",
+ "id": "Q8161",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Tooke"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Edmond Halley"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8161$CCB34CFC-D5EC-4C5B-9B18-58C3A7D246E8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6e5fd3435837cd7e386f92248ca221e1b9887044",
+     "datavalue": {
+      "value": "Q22569278",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8161$181CD995-AEFB-4216-847D-3408D7C2604D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "906b54b4a5a58ebcdeaf3672fc9b91abac38d772",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2204,
+       "id": "Q2204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8161$D910EAF2-2893-4AB8-B3B8-90276A78AA09",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

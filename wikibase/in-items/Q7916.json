@@ -1,0 +1,129 @@
+{
+ "pageid": 40872,
+ "ns": 860,
+ "title": "Item:Q7916",
+ "lastrevid": 306604,
+ "modified": "2026-12-27T06:09:31Z",
+ "type": "item",
+ "id": "Q7916",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Niklas Koppernigk the Elder"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of astronomer Nicolaus Copernicus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7916$3AAD99F6-81A0-4666-B92A-364D7764C9CB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2f79bf5be1ac2a25369abd33d178b47bcedc1fc8",
+     "datavalue": {
+      "value": "Q110245",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7916$4821BA41-4D84-4A95-8D34-B891CF5763B2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5607447df61540e83cfb11b09208c16344623ed6",
+     "datavalue": {
+      "value": {
+       "time": "+1483-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7916$A8CF3AB4-BBDD-4278-88A1-0029B38B2FF0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "087137f882a1a54fb15a2c7ee130498b2fbf4c02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2121,
+       "id": "Q2121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7916$B541B738-AC78-4D78-BD99-B12633CAC862",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "68c22a6445705736982c5f52a97193f6a70ae669",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8147,
+       "id": "Q8147"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7916$FDF7E287-7568-44DD-B08A-8FECB815C90C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40789,
+ "ns": 860,
+ "title": "Item:Q7833",
+ "lastrevid": 306114,
+ "modified": "2026-12-27T05:09:21Z",
+ "type": "item",
+ "id": "Q7833",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Jane Stewart"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Mary Caroline Fitzroy"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7833$7C9A9817-F54B-4417-BE88-1854BE4E53CE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "349afff727a539b283f6acde8cc470d6901466a9",
+     "datavalue": {
+      "value": "Q75335120",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7833$5D0E8D00-A0B1-4C30-A90A-E50ABC75FF4A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c655bf818fb31419c8ce8677e535d3e08595fd7b",
+     "datavalue": {
+      "value": {
+       "time": "+1842-12-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7833$16224D5B-32EC-40C9-8658-905146863009",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "aa84cbb3e73b1729cdc37e8d89089c26a07b7bc8",
+     "datavalue": {
+      "value": {
+       "time": "+1925-12-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7833$CD4F3A64-AF8F-4C56-8CF4-32DC0A0A0C56",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "608e2a9f47363d9d9ddc661a87d37a5366ccf002",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7828,
+       "id": "Q7828"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7833$FE498BCA-EE71-4CB8-8706-7A34D147F218",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1904e3028a8d3304b34e3adc8412a9d7131504d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7834,
+       "id": "Q7834"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7833$C3ED021C-7CD1-4500-A3FA-5DD54900472A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

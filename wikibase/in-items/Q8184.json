@@ -1,0 +1,132 @@
+{
+ "pageid": 41140,
+ "ns": 860,
+ "title": "Item:Q8184",
+ "lastrevid": 306439,
+ "modified": "2026-12-27T05:49:40Z",
+ "type": "item",
+ "id": "Q8184",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bai Jigeng"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Bai Juyi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8184$17B5E1C1-5130-465F-9DB1-5728226E9D7F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cce29f993384b1e858a0b9615e69128169d9c91b",
+     "datavalue": {
+      "value": "Q45421130",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8184$8ED55545-390D-4CE5-817D-2B55B944E7EE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c54e6e7d0b8a326976cdfc1b4347f105214b198a",
+     "datavalue": {
+      "value": {
+       "time": "+0729-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8184$B6228D90-B1B4-42C2-B568-9AD7469BBCA3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b147fbae67b4081204290c4c77f9dc11eb4637b1",
+     "datavalue": {
+      "value": {
+       "time": "+0794-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8184$2B88C437-807F-4BC4-9B9A-3712996A71F7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fe12aeff1cc48fed4c4b72b674fda1137e65d74c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1815,
+       "id": "Q1815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8184$45367037-59FE-4806-90FD-E029F36F45C2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

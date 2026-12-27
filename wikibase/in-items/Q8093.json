@@ -1,0 +1,153 @@
+{
+ "pageid": 41049,
+ "ns": 860,
+ "title": "Item:Q8093",
+ "lastrevid": 306837,
+ "modified": "2026-12-27T06:38:07Z",
+ "type": "item",
+ "id": "Q8093",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Helena Romanowska"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Soviet writer and translator of Polish descent"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8093$E7929D4F-06B4-4245-BB9D-F10C046E3BBC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e8d05c9b8db43faf5ddb7f9c65203837d2010006",
+     "datavalue": {
+      "value": "Q9287404",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8093$E4450E0B-0D80-4A81-BD51-D3F49FB2D6F8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "110d23c7deabb4741f5872699198fce0299c50d2",
+     "datavalue": {
+      "value": {
+       "time": "+1908-12-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8093$CC63D216-586F-432F-AC2B-7E8F0B6548AD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "acdc3ac920143db92dc920e983f67549a848b238",
+     "datavalue": {
+      "value": {
+       "time": "+1980-05-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8093$44B65F96-917D-402E-B708-E2A8CA45A2BC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5c47eedd72e5dcb02e2ecbea811c615abaebb52a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2512,
+       "id": "Q2512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8093$E67834AD-F587-4355-BDF0-B2E0D122E692",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e776ad57966699f6d6599675041611b0a6d5c228",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8114,
+       "id": "Q8114"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8093$B194FFBD-1A23-48B9-9977-CCCCB4547279",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

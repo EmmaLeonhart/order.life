@@ -1,0 +1,132 @@
+{
+ "pageid": 41264,
+ "ns": 860,
+ "title": "Item:Q8308",
+ "lastrevid": 306563,
+ "modified": "2026-12-27T06:04:31Z",
+ "type": "item",
+ "id": "Q8308",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Karen Sinsheimer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American curator (1942-2015)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8308$CA2E9739-6C1E-489F-8506-38D6CC48FD4B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e0091a2de24e330ecbb0620078dfa504e0bbd812",
+     "datavalue": {
+      "value": "Q131827487",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8308$F8E12449-C957-4500-ABB1-E78F7014EEB5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ae94aba3b5ecf83e4a2383f38df7e63db4a93162",
+     "datavalue": {
+      "value": {
+       "time": "+1942-04-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8308$FD23BD4C-DEFD-4B21-BA6E-5E4B1E45724A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2c4d3890c874acd0f1c2a915b4d08bbf7410ab5f",
+     "datavalue": {
+      "value": {
+       "time": "+2015-07-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8308$38E945EC-2A74-4C8E-A824-FB76301833E0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "be1331514826bb738393a831f6f1925fb5b000eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2503,
+       "id": "Q2503"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8308$886048C4-7147-421E-9304-7F5BA8394B60",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

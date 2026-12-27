@@ -1,0 +1,153 @@
+{
+ "pageid": 41089,
+ "ns": 860,
+ "title": "Item:Q8133",
+ "lastrevid": 306388,
+ "modified": "2026-12-27T05:43:22Z",
+ "type": "item",
+ "id": "Q8133",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yōko Kishi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Shinzō Abe (1928-2024)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8133$9778EA8D-9692-4B2F-B197-B0462B3E4D2D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0162905393e758353915323cb80208d9c173297f",
+     "datavalue": {
+      "value": "Q17277932",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8133$3D69F29D-5B51-4896-8BFB-094A1C1E96FB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e64a409b4ab0e77875efb34bd353d27123102aaf",
+     "datavalue": {
+      "value": {
+       "time": "+1928-06-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8133$8EB79F5B-2399-4A72-9648-1141BFBF1EB9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6e10e073ba788579b5b72b468ed991b0010d369e",
+     "datavalue": {
+      "value": {
+       "time": "+2024-02-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8133$A42A90B1-13B2-4D44-BACB-CEA42DCCB4F9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1993c78e496a24fe52da6626ff1c20feba926c6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7941,
+       "id": "Q7941"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8133$8D4BB79C-7B20-4788-806E-A7605690C770",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "701615453722cdbd4342a014b51c51086c93e82e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2749,
+       "id": "Q2749"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8133$B03EDA14-5697-4C3F-97E3-320EB4B4A01D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

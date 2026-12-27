@@ -1,0 +1,132 @@
+{
+ "pageid": 41217,
+ "ns": 860,
+ "title": "Item:Q8261",
+ "lastrevid": 306516,
+ "modified": "2026-12-27T05:58:53Z",
+ "type": "item",
+ "id": "Q8261",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Vere Wallace"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Alfred Russel Wallace"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8261$4E1A1172-E956-4F8E-968C-A55FAA94D376",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2f8356cc3f93d1e0e1c0d3fb13da2d31548bb62c",
+     "datavalue": {
+      "value": "Q108840463",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8261$291EA317-85BC-42E3-A2DD-BBB9011669E9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5753e5746e15b7149990960e92527c6fe99ceda2",
+     "datavalue": {
+      "value": {
+       "time": "+1771-06-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8261$AD4A7DD1-09BC-49F8-87D8-B928C119863A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4c0e080a39fee7eb4cb353bd8376706daff254e5",
+     "datavalue": {
+      "value": {
+       "time": "+1843-04-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8261$5E7D4888-F522-4301-BAF0-50413B67DA85",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a0c5c4e9028f94dcb6bf159a1f722a4750668439",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2330,
+       "id": "Q2330"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8261$04CFED2B-63BC-4DC5-9ACF-4F9851CEB7AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

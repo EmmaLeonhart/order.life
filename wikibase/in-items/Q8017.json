@@ -1,0 +1,153 @@
+{
+ "pageid": 40973,
+ "ns": 860,
+ "title": "Item:Q8017",
+ "lastrevid": 306272,
+ "modified": "2026-12-27T05:28:58Z",
+ "type": "item",
+ "id": "Q8017",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jadwiga Kaczyńska"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Polish philologist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8017$47802442-8202-4BEC-BCD3-17558FD239A1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3b86026a9100227e509fa8de6149b6c5e241d724",
+     "datavalue": {
+      "value": "Q3266318",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8017$346902FD-FC7C-49AC-871B-7A93FA6811A1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "633eefead091051bc877193ff5da43f689fdea6c",
+     "datavalue": {
+      "value": {
+       "time": "+1926-12-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8017$881357CF-6115-4679-95D3-32E3F44E0246",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "77ba64fdc96a41bc50b3746c53c2297a06fad868",
+     "datavalue": {
+      "value": {
+       "time": "+2013-01-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8017$79C6968B-8F70-4C0B-A928-E7EDE84B2586",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8e218deafd866775ac08cd7380ae4535a82b17f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7944,
+       "id": "Q7944"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8017$CAB4F424-AFAD-4508-9748-829D0D9C01A9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eed98a21d188fd1f3c9efd51a1dcbfebf4308aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2622,
+       "id": "Q2622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8017$7F2451D2-4D12-4389-98E6-46E73E3C9D82",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

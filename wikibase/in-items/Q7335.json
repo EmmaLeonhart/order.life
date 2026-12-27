@@ -1,0 +1,153 @@
+{
+ "pageid": 40291,
+ "ns": 860,
+ "title": "Item:Q7335",
+ "lastrevid": 305369,
+ "modified": "2026-12-27T03:33:39Z",
+ "type": "item",
+ "id": "Q7335",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hongxi Emperor"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of the Ming Dynasty from 1424 to 1425"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7335$F949755F-548C-41C8-A47A-3C82477CAACD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e1fbba4b472e8ef6b45909a4a358b145318c85c9",
+     "datavalue": {
+      "value": "Q9972",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7335$CAF19277-A5F9-491F-8C55-3B684CB79ECE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e251c101e351643f47af152ecf57863db9dadd53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1923,
+       "id": "Q1923"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7335$E15E84A3-F39B-4873-88CA-AB43D9AEDB06",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8bbfe9ab330fe9790b2066d234278399b8d7e677",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1943,
+       "id": "Q1943"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7335$91DBA765-660E-4C51-B580-090BCC9FACB3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "95fe76ce7c0702517fbe6ac823b22510a1069065",
+     "datavalue": {
+      "value": {
+       "time": "+1378-08-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7335$FA99E0FE-E776-4A85-A6E6-2DA05C42E33B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4a57e97ae6fcc9c037f177af70a9b74ded695402",
+     "datavalue": {
+      "value": {
+       "time": "+1425-05-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7335$AF51046F-C003-455B-B744-37456B9A0F78",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 40620,
+ "ns": 860,
+ "title": "Item:Q7664",
+ "lastrevid": 305902,
+ "modified": "2026-12-27T04:43:22Z",
+ "type": "item",
+ "id": "Q7664",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fujiwara no Kanezane"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7664$4D3FFEA5-DBFA-41C5-A242-831812B27F2E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c2bef6dd7d1ecc72d92aba39b0189a434df478a1",
+     "datavalue": {
+      "value": "Q710214",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7664$74A9D4C1-E70E-4753-AC0E-DB481F45528F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "80eae2bb1304f1784bb7585368b2e308cc87badb",
+     "datavalue": {
+      "value": {
+       "time": "+1149-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7664$5B40FA4C-8EFF-4891-A30A-EB32EC2A20B1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "959a56a3ae93add6412cac5ca342fcee65044dcd",
+     "datavalue": {
+      "value": {
+       "time": "+1207-05-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7664$A01FA406-DE09-437E-8F21-B0D3A0A917A4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d29a30cfe1fbf10e2fe1163016ef1247c173a7b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7735,
+       "id": "Q7735"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7664$312A3ED9-3736-4249-8C4B-5D2FFBF91FFF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

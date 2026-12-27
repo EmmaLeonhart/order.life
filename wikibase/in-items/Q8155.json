@@ -1,0 +1,84 @@
+{
+ "pageid": 41111,
+ "ns": 860,
+ "title": "Item:Q8155",
+ "lastrevid": 306410,
+ "modified": "2026-12-27T05:46:02Z",
+ "type": "item",
+ "id": "Q8155",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Li Ke"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Li Bai (Chinese poet)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8155$EBE833E3-4679-4D0F-A6F2-51BEA3599545",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ab9083c328e1610aa1d0f340b09d492d3bc58554",
+     "datavalue": {
+      "value": "Q21198558",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8155$A1AC8BC2-9013-4D59-9E21-B3E7DFF65E7F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fb2c85a35f2ef15b1a6bad4bbbe0f8f8a8bbc6f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1812,
+       "id": "Q1812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8155$A9DBE64C-49D7-4706-938C-445235C4F0CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

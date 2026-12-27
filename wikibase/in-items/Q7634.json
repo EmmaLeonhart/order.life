@@ -1,0 +1,153 @@
+{
+ "pageid": 40590,
+ "ns": 860,
+ "title": "Item:Q7634",
+ "lastrevid": 305855,
+ "modified": "2026-12-27T04:37:42Z",
+ "type": "item",
+ "id": "Q7634",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yáhuar Huácac"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Inca emperor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7634$6FB1550B-73FE-4300-84B6-FC784E0269AF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "aa65f356f200393e0d8939343a1603c4f2900c46",
+     "datavalue": {
+      "value": "Q377927",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7634$DD9B47EC-0A2C-41A9-BAE1-47AAF924D399",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8f6f457b9c9e2f29e45c860f096465df7b648e50",
+     "datavalue": {
+      "value": {
+       "time": "+1360-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7634$92F2ECA0-6212-4210-B159-D76AD402704C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "50e65a80909ae8c2076f7322f35373102a434508",
+     "datavalue": {
+      "value": {
+       "time": "+1410-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7634$08FF0B11-1464-49E4-9FEE-A86FF1CC62E9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1474ee2adebf96fe9b3240ff7af2bb3fdedb6d2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7635,
+       "id": "Q7635"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7634$E1A1B57F-C860-4DD8-A771-C8B08717B3FA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "824bcd61b0c68f3e6dc3129d82832cc962fd71d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7636,
+       "id": "Q7636"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7634$3C885574-4708-4B46-AFC7-D385BB244300",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

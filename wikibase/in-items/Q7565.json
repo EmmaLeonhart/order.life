@@ -1,0 +1,84 @@
+{
+ "pageid": 40521,
+ "ns": 860,
+ "title": "Item:Q7565",
+ "lastrevid": 305110,
+ "modified": "2026-12-27T03:01:06Z",
+ "type": "item",
+ "id": "Q7565",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agrippina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Ivan I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7565$2598D384-DB3E-496D-ADF9-1434BE3CF0E9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3ef0c6af3eb6dd143a69fdbfa46842ad7e78e18b",
+     "datavalue": {
+      "value": "Q12086698",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7565$D98E815C-6307-4330-9AEC-30A98048AB38",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c6f26b56c4e7e26c7e133537bf50d6a0df415415",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1974,
+       "id": "Q1974"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7565$CEF3E33F-2EAE-4A6F-A8BC-DB25E5A55440",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

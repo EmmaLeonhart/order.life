@@ -1,0 +1,129 @@
+{
+ "pageid": 40878,
+ "ns": 860,
+ "title": "Item:Q7922",
+ "lastrevid": 306615,
+ "modified": "2026-12-27T06:10:52Z",
+ "type": "item",
+ "id": "Q7922",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Heinrich Ernst Göring"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German diplomat"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7922$8A8F4A2E-CB5C-4E6E-B779-41B2CF77432C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f5001e020ff6b6ca54bec9e84bd069dc812f2c54",
+     "datavalue": {
+      "value": "Q215908",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7922$30A3DBB8-68B3-4609-9EB6-24ABDE3D7B8F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7212c88c379be4901a6b6316f42f85e9d1cce78c",
+     "datavalue": {
+      "value": {
+       "time": "+1913-12-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7922$E676D56E-CCCA-49D4-9AC4-ECED1DAB4539",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a528b04c43f20fc2b3da62d1d86f23b14be5839a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2422,
+       "id": "Q2422"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7922$7B4B01DD-EA06-4787-B7CB-6D77EF17E5DF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "20f442e3aae9df962b2ed2eddead53adc636abd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8270,
+       "id": "Q8270"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7922$9A56C8D7-CE87-46CC-A9B3-9EFA5A4C91A8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

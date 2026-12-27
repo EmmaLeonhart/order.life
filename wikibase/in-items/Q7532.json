@@ -1,0 +1,105 @@
+{
+ "pageid": 40488,
+ "ns": 860,
+ "title": "Item:Q7532",
+ "lastrevid": 305077,
+ "modified": "2026-12-27T02:56:56Z",
+ "type": "item",
+ "id": "Q7532",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cornelia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "eldest daughter of Roman dictator Sulla"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7532$88D6D297-F4F3-468B-8758-EE8D408BCDB7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bd6045784ceaad301b822e79b03fbd9fc2dbdd30",
+     "datavalue": {
+      "value": "Q2126654",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7532$27CBD768-1DFF-4DDA-B1B5-B92BDF8978E8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f7b0e929da79adbc8255f782458fe273d2a54a2a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7461,
+       "id": "Q7461"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7532$7D258B5F-3747-4412-8730-DF87DBAEC7E3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "78087001b0d2e36c8f2b4e211e2fe5ebd268fce9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1568,
+       "id": "Q1568"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7532$7A0E7A13-5EF4-4D0B-83E7-68D6DE2B7A35",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

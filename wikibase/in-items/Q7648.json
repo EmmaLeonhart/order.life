@@ -1,0 +1,105 @@
+{
+ "pageid": 40604,
+ "ns": 860,
+ "title": "Item:Q7648",
+ "lastrevid": 305499,
+ "modified": "2026-12-27T03:54:07Z",
+ "type": "item",
+ "id": "Q7648",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Athaliah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen of Judah"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7648$55A25AD1-FF5A-4711-B80A-BC8A9BEB4FEB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "88d4b158184d6059bfb86a4372c172ce8a3fe0b8",
+     "datavalue": {
+      "value": "Q463934",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7648$B196B697-61F6-4F27-B668-C7DBD199317F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6f12814271382d95389053338261404b14f0217d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7626,
+       "id": "Q7626"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7648$BCC00414-2E1D-48D9-AAD5-36ED8D086730",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c81eda52370d85e00f80395452831149e7bef21f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1428,
+       "id": "Q1428"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7648$CB0A938D-B005-4423-99D6-7E0BEEBD0F92",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

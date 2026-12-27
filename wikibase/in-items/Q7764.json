@@ -1,0 +1,84 @@
+{
+ "pageid": 40720,
+ "ns": 860,
+ "title": "Item:Q7764",
+ "lastrevid": 305615,
+ "modified": "2026-12-27T04:08:16Z",
+ "type": "item",
+ "id": "Q7764",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tachibana no Kiyoko"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Fujiwara no Michitaka"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7764$FC0E4BDC-7DEC-4270-A3A9-32B2ACFF94B3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ae664fc2340b93670acd9ef423d2046bde4bd55a",
+     "datavalue": {
+      "value": "Q11544318",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7764$D191C9CB-E8DD-434C-8ABC-DCB2CF18088F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "883e7cfa1fbf3947879ae8f05dd43c415e1ca6f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7660,
+       "id": "Q7660"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7764$17DC01B0-ECF6-4362-A006-98AD6498A17B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

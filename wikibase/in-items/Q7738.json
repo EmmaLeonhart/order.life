@@ -1,0 +1,153 @@
+{
+ "pageid": 40694,
+ "ns": 860,
+ "title": "Item:Q7738",
+ "lastrevid": 306007,
+ "modified": "2026-12-27T04:56:12Z",
+ "type": "item",
+ "id": "Q7738",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abd al-Latif Al ash-Sheikh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Abdul Rahman bin Hassan Al-Sheikh and father of Abd Allah ibn Abd al-Latif Al al-alSheikh"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7738$0979C203-8647-4611-86EB-046FE5A0327E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "40cb2a89ec2d6d12c1e08c750c6614032ddf3d0d",
+     "datavalue": {
+      "value": "Q6813742",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7738$6EE3A859-6DE6-4B9E-8646-CA610F02A00A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fa9614a726068f466ff506150d526cd1eccd498d",
+     "datavalue": {
+      "value": {
+       "time": "+1810-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7738$72771B02-703A-42DC-9978-BEA907219099",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6e0edd14c65774310787c4d028d646ea8493d431",
+     "datavalue": {
+      "value": {
+       "time": "+1876-11-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7738$38872460-30E4-403F-A7CD-95B0207DAD07",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "afd602b0a9694fe1ba255fa885d5b7ef8676f593",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7715,
+       "id": "Q7715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7738$FD536254-6196-41EA-8730-DBB4456E1AA8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "20d4e4082c265654bf7ea82bb283a12b3beb3f10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7774,
+       "id": "Q7774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7738$2F20E93D-CADB-450A-9689-9F60BD56AD45",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

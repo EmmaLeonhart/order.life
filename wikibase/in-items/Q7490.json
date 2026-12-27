@@ -1,0 +1,108 @@
+{
+ "pageid": 40446,
+ "ns": 860,
+ "title": "Item:Q7490",
+ "lastrevid": 305035,
+ "modified": "2026-12-27T02:51:51Z",
+ "type": "item",
+ "id": "Q7490",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isaac Komnenos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Byzantine noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7490$F19046DD-5C06-4B40-8264-01061FA9AF86",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6ee2355cdaaac919e9f7f387dee3084a7130a8de",
+     "datavalue": {
+      "value": "Q392653",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7490$EE275571-DFEE-4CDE-999E-EB4B795A04AB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3fa316e114444452f25623b6ee320d2f97dc7385",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1839,
+       "id": "Q1839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7490$77B24519-4081-4B5B-B33D-77CAB62D0606",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fdfb792a4d881d16c9a6843249190452e59fe80a",
+     "datavalue": {
+      "value": {
+       "time": "+1093-01-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7490$5D6955A4-D4BC-4753-A7F2-3A6C992955C8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

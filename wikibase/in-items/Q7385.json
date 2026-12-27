@@ -1,0 +1,153 @@
+{
+ "pageid": 40341,
+ "ns": 860,
+ "title": "Item:Q7385",
+ "lastrevid": 305411,
+ "modified": "2026-12-27T03:42:01Z",
+ "type": "item",
+ "id": "Q7385",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhu Biao"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ming Dynasty prince"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7385$AAC98D9A-72A2-4444-8D36-04804A8F054A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "64b296ea8a5c7d7c72dbbcf03387707c0235d5f4",
+     "datavalue": {
+      "value": "Q1194876",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7385$C1804BE1-1393-4392-8390-FC4FD644738C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "07029263b95619533cd2bed0ceb9b4b61be6c6eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1886,
+       "id": "Q1886"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7385$FBF68356-2F99-47EE-87CA-D2D202485388",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9865124d60081a271b7ed9d75cd656fe88a1dffe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1922,
+       "id": "Q1922"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7385$B7599ED7-9DD0-484C-8899-2AC7DE222054",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5f9a5f3e90f8ae35b77f3ef26e049479205074ef",
+     "datavalue": {
+      "value": {
+       "time": "+1355-10-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7385$65EFFC02-FAF3-4BA4-991B-A8B57E4EC7C7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2e6f4636ef63a582c13225c4b3b785d4531cd165",
+     "datavalue": {
+      "value": {
+       "time": "+1392-05-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7385$85338AE5-5FD1-482F-985A-BB2A073C7B70",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

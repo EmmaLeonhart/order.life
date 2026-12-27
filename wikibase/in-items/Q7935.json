@@ -1,0 +1,172 @@
+{
+ "pageid": 40891,
+ "ns": 860,
+ "title": "Item:Q7935",
+ "lastrevid": 306637,
+ "modified": "2026-12-27T06:13:34Z",
+ "type": "item",
+ "id": "Q7935",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Khasekhemwy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "final king of the Second dynasty of Egypt"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7935$DBB13148-A1A7-4210-9E9C-8CD2F0160302",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "13051f5c795bc791442777a914e29d9379590e9a",
+     "datavalue": {
+      "value": "Q294266",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7935$AA822B86-A13B-4A15-AC9E-125231EE2EA4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ad8d686bfc7a9b4ef00be6db7686044fc146c161",
+     "datavalue": {
+      "value": {
+       "time": "-2800-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7935$45BF2531-215B-449D-84F7-B4D1404DD21C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9fdbb7aaedc8a3e36008abbeba7e68bc3e8fc55d",
+     "datavalue": {
+      "value": {
+       "time": "-2700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7935$155953E1-4228-4E13-B822-DE6EC298D74C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "163cbde2323c7c0c5128e4de60e780a4c9ef44ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1242,
+       "id": "Q1242"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7935$FDDE3807-1115-443F-8CC0-E93A65DF7BFB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9a11d1006a32a6b68ccd7bf43bb2c751f5aceeb4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7951,
+       "id": "Q7951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7935$F0BCEC55-F99A-4127-8604-DBF5C2B8A1DC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6dac370610d709afdc1b597bf86d7c4d464ea3ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7951,
+       "id": "Q7951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7935$7B9A2BA6-1ECC-4FFF-ADC4-43DFA927F744",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

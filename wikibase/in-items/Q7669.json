@@ -1,0 +1,153 @@
+{
+ "pageid": 40625,
+ "ns": 860,
+ "title": "Item:Q7669",
+ "lastrevid": 305908,
+ "modified": "2026-12-27T04:44:05Z",
+ "type": "item",
+ "id": "Q7669",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Betty Washington Lewis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of George Washington Lewis"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7669$B92FF35D-0B55-49E4-ACB6-9BA846F7E581",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2df4cda645b4170f2364b424652e45410145a04c",
+     "datavalue": {
+      "value": "Q850421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7669$32291648-4782-4B40-A0FF-F095A79D2120",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a77d5cfc97f25acd28cee7d518f89a31b4d68fdd",
+     "datavalue": {
+      "value": {
+       "time": "+1733-06-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7669$3A253BC1-2D1B-48FE-8EE4-15A1A8FE6180",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4e7d2c2239d1dea1785582e0e36ba2ef24cce5a2",
+     "datavalue": {
+      "value": {
+       "time": "+1797-03-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7669$B26D7489-518C-4BB6-BB5B-7CD033DA6CFB",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ee0190473e63e8f85a86c250e3237d29cca2b75c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2022,
+       "id": "Q2022"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7669$670E596D-9EFD-4AEA-9460-AB03601F1191",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bd7242c310cc14bc621e37a3eb986b2f87299d89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7796,
+       "id": "Q7796"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7669$B38E212F-24FC-4BE5-81BA-B859EBC42D62",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

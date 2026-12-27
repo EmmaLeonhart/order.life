@@ -1,0 +1,153 @@
+{
+ "pageid": 40690,
+ "ns": 860,
+ "title": "Item:Q7734",
+ "lastrevid": 306002,
+ "modified": "2026-12-27T04:55:33Z",
+ "type": "item",
+ "id": "Q7734",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Christian Sibelius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Finnish doctor and professor of psychiatry (1869–1922)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7734$789A9B4F-F4E6-4BF8-B8D8-167EBA8C8541",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b13ae53728761b2e49023f247d2ff7e0afe48eea",
+     "datavalue": {
+      "value": "Q6175344",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7734$E70B2FB9-3DA4-4E12-B70F-9C3F9F71ACEA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "47f8bfb9c6f8ee6e47e754d0328b20f9bc41c44d",
+     "datavalue": {
+      "value": {
+       "time": "+1869-03-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7734$8C2A111A-F9E1-40D0-A465-5E61C5F72DAA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6cb6cb33affd699f90e22d3b22310d88dc3de160",
+     "datavalue": {
+      "value": {
+       "time": "+1922-07-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7734$4B0DE777-A6BF-406D-B7CE-58556740FCAC",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "487f160336db2c648568498bdfed0b585e5aa539",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2294,
+       "id": "Q2294"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7734$37FC6092-A311-4D92-B4B2-FDE388CC2C7F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e621cfb39bbe18b850ea46a9cfb41a598d97ad39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7771,
+       "id": "Q7771"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7734$86DED397-D2C6-41FC-98C3-A10BB9AFA5FA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

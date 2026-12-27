@@ -1,0 +1,153 @@
+{
+ "pageid": 40926,
+ "ns": 860,
+ "title": "Item:Q7970",
+ "lastrevid": 306682,
+ "modified": "2026-12-27T06:19:02Z",
+ "type": "item",
+ "id": "Q7970",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shuliang He"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Master Kong (Confucius)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7970$93E64484-96D3-459E-85D4-13EB21D48996",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a3ffc8bce47c6ff574dc4d4dd16eb3b1d3645f84",
+     "datavalue": {
+      "value": "Q847621",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7970$B1CF3ED5-C617-4BB4-B2A5-33B1C9D34CDB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "60f98f6d57c27dcb7f116a157c7ba6b8b84db613",
+     "datavalue": {
+      "value": {
+       "time": "-0622-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7970$E0F27859-3373-479D-BC18-53E3202D795F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4d22126c3f9a4e346dc4f71528600c445d403b49",
+     "datavalue": {
+      "value": {
+       "time": "-0548-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7970$81FB678E-D8DA-4E21-8EC5-107DEDF5CD15",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e567ac2b09d23a1826ee00fc9b7685934221e6a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1451,
+       "id": "Q1451"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7970$205FF070-22CD-4A13-9B5E-766E65E1586C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5b8dac9e5e340217d95e5147440ea7d36aa971a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8084,
+       "id": "Q8084"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7970$A8378B4B-FFAF-420E-A4B3-56CF292F361C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

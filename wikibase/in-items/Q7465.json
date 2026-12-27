@@ -1,0 +1,151 @@
+{
+ "pageid": 40421,
+ "ns": 860,
+ "title": "Item:Q7465",
+ "lastrevid": 305211,
+ "modified": "2026-12-27T03:13:25Z",
+ "type": "item",
+ "id": "Q7465",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sigrid the Haughty"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Viking Queen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7465$FBE10645-115C-4B4D-B78A-538546328636",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "af6a321a359f1313c47dd0316eb4ad6c9490f036",
+     "datavalue": {
+      "value": "Q242746",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7465$6A6E708D-96DF-4217-9DB6-13F7D65B673B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bded7b95d9300cb56f36d39ef229fdc6faa63a6d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7443,
+       "id": "Q7443"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7465$E9E375D7-4AF7-47EA-8B36-9B451D8075F8",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e745438eb41cf4b295bb743c1cde05a4522579ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7534,
+       "id": "Q7534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7465$75742B94-182F-4689-AA69-23CB8043BB16",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "25695f51beff7fc0c31ce576b74898bbb3a8f3aa",
+     "datavalue": {
+      "value": {
+       "time": "+0968-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7465$5C15F715-9AAD-4FB7-B00A-B6CC0CC7197D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b115f0c683bd87e9255864038f25e57c2dec305c",
+     "datavalue": {
+      "value": {
+       "time": "+1014-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7465$D3D522BC-8552-49DB-B773-EAD1F2EE5BB0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40561,
+ "ns": 860,
+ "title": "Item:Q7605",
+ "lastrevid": 305804,
+ "modified": "2026-12-27T04:31:21Z",
+ "type": "item",
+ "id": "Q7605",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Louise, Princess Royal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "third child and eldest daughter of Edward VII of the United Kingdom and Alexandra of Denmark (1867-1931)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7605$4B201E98-0041-42A9-9920-E0F21364EB0C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "773802848b47d14b0d3a9d337cc5e00ec1940d3a",
+     "datavalue": {
+      "value": "Q233516",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7605$71DA3DEA-129E-4C8C-9B79-B6A5C4C4A4DF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "51303218d997c249fc9456bf5e6b9da20fa3fa18",
+     "datavalue": {
+      "value": {
+       "time": "+1867-02-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7605$18C7E33F-E5CF-4307-B786-218F8219F0A9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ca3c067c7cc54a32d5615067493ac972be1df3b9",
+     "datavalue": {
+      "value": {
+       "time": "+1931-01-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7605$9438F976-405C-4D98-906F-E792681DDFCB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "aca4bc533c30bc3d23a6147f01a90cba772f19e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7585,
+       "id": "Q7585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7605$F23403D3-5825-48C2-B8BE-7435D9C5D9C4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a947f272d6cdefceb3600a1977a30051aabeba9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7631,
+       "id": "Q7631"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7605$93042087-4087-42EB-8A5D-9573BC739847",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

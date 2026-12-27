@@ -1,0 +1,153 @@
+{
+ "pageid": 40899,
+ "ns": 860,
+ "title": "Item:Q7943",
+ "lastrevid": 306198,
+ "modified": "2026-12-27T05:19:59Z",
+ "type": "item",
+ "id": "Q7943",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nusrat Bhutto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Iranian-born Pakistani politician (1929-2011)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7943$1C7F6E3E-D0F5-4F6C-BF1B-5E9CDF7732C6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "763efdfc11fabfcc7c732a419c16a1ef370b761d",
+     "datavalue": {
+      "value": "Q327424",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7943$41E28045-54E5-400D-982F-9B49F338FBC6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e1bf22e1544d7ef4747ed596f077acd57423adaf",
+     "datavalue": {
+      "value": {
+       "time": "+1929-03-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7943$B1801BD7-0AD0-4E1D-ADDF-DD7298208B81",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "da44dba6dedaa6a729f1797285767d10fa7c39a8",
+     "datavalue": {
+      "value": {
+       "time": "+2011-10-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7943$5F3A1D76-636F-4720-97B6-D73F68C750CA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0750c25a62c172759ad7d3988adcddde5666a5c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7917,
+       "id": "Q7917"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7943$0A122FAC-F218-4DDA-B3D6-6D86D2AA64A1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cbac8f167d813c77a3729ca99509f881b6349e1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2600,
+       "id": "Q2600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7943$2DE225F7-22DD-4B8C-ADFC-1C7A79201450",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

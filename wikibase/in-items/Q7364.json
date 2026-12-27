@@ -1,0 +1,129 @@
+{
+ "pageid": 40320,
+ "ns": 860,
+ "title": "Item:Q7364",
+ "lastrevid": 305395,
+ "modified": "2026-12-27T03:38:48Z",
+ "type": "item",
+ "id": "Q7364",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lady Sun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sister of Sun Quan, wife of Liu Bei"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7364$ED0CFCA8-5337-41AA-929D-55B417912A5A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "23be7ed08d9e8738453263f2a931aa1fad67ec58",
+     "datavalue": {
+      "value": "Q283993",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7364$66E41468-E4D8-4781-94A5-2C947C086067",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "235da55034165be5d076c7c00b0ed31f6b8128e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1617,
+       "id": "Q1617"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7364$2D142EEE-E49F-4380-86C3-C0945FCDF349",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f6ecdf95e78a70796710a749be652b48e6934470",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1618,
+       "id": "Q1618"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7364$14499515-94C0-4471-ACCD-6D4B07949917",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "421aade57e70d29ad5723043a9a031d10337d531",
+     "datavalue": {
+      "value": {
+       "time": "+0192-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7364$D80F8843-DA0B-4CC5-B1C3-619871DC6506",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

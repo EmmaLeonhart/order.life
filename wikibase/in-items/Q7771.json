@@ -1,0 +1,153 @@
+{
+ "pageid": 40727,
+ "ns": 860,
+ "title": "Item:Q7771",
+ "lastrevid": 305622,
+ "modified": "2026-12-27T04:09:10Z",
+ "type": "item",
+ "id": "Q7771",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nelma Sibelius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Finnish author"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7771$97BFF8ED-B920-472F-BE6A-996EECBF3FDD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dba1510ce2c08c221bab1cae333eb99e3722e230",
+     "datavalue": {
+      "value": "Q11884174",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7771$E2C2F29B-EFE9-4F73-9AE6-0A0301B3102E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6f618279ad48ce34c59a1ff91500bc3876391b6e",
+     "datavalue": {
+      "value": {
+       "time": "+1878-12-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7771$1368DAD7-06FC-4FDB-BB3B-87198517338E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5c32095496dc5070f3df4f9f0b4aa123bb5c1db0",
+     "datavalue": {
+      "value": {
+       "time": "+1970-08-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7771$58433B4A-60F6-42AC-9415-F837FF8A5392",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "926246cbf1d9b36e7faea45f1966bdf2dbd729bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7718,
+       "id": "Q7718"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7771$6AD694A1-5721-4662-8B8E-595E189C8C00",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "be9751c4b651ea4fdb05f8460eb1a8161f302cf0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7734,
+       "id": "Q7734"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7771$D96A70C6-84B1-4BC5-B49F-A001C6385E31",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

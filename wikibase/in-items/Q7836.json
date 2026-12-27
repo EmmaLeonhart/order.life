@@ -1,0 +1,153 @@
+{
+ "pageid": 40792,
+ "ns": 860,
+ "title": "Item:Q7836",
+ "lastrevid": 305687,
+ "modified": "2026-12-27T04:16:58Z",
+ "type": "item",
+ "id": "Q7836",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lady Katharine Pakenham"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Selina Rice-Trevor and mother of William Fletcher-Vane, 1st Baron Inglewood"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7836$EBCDC677-5FC0-4907-B6DA-87DA12E6F004",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6e8543f69a15b7adbf134786c1576c904149b959",
+     "datavalue": {
+      "value": "Q75335722",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7836$4E1776B5-44B0-4352-918F-33F66E34CF73",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "66f8d5e32d6911717c60fc125f3f2692289b8ae5",
+     "datavalue": {
+      "value": {
+       "time": "+1868-04-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7836$60230652-61D5-4414-8DFF-8ADA84B7662C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fbfae80086251e360299f5590cd9c297dcf9c1d8",
+     "datavalue": {
+      "value": {
+       "time": "+1954-03-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7836$D66209AE-EAA1-4C8A-B175-3B873B47FFC2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "746b31380d677ff5d5224ff427639e9ae1978960",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7746,
+       "id": "Q7746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7836$2298782A-1238-4BBE-8CAA-8C3B2B7DD6B5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ab05f40d5188a68cfa509298d24a34c9c53e9178",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7835,
+       "id": "Q7835"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7836$54156C35-C1C8-4C1A-80D0-40FE8C731E57",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

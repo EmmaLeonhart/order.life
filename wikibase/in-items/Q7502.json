@@ -1,0 +1,172 @@
+{
+ "pageid": 40458,
+ "ns": 860,
+ "title": "Item:Q7502",
+ "lastrevid": 305848,
+ "modified": "2026-12-27T04:36:49Z",
+ "type": "item",
+ "id": "Q7502",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Cicero, Elector of Brandenburg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Elector of Brandenburg (1455–1499)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7502$D0A575A8-D44F-4044-85E8-1D4C14CEBDA5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ddf87278536d39dc8c9fb70147b4bf0fbaf5a931",
+     "datavalue": {
+      "value": "Q702209",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7502$38631C06-4E5F-42C8-8491-29E60E6532E3",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2e0e9b944bae561a0e12f4d1e2ae293a0b7e7f91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7468,
+       "id": "Q7468"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7502$801625B4-F2DC-4939-A988-01BEF299F351",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3848b38396a093dc65a966ae381d56a20db3084d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7630,
+       "id": "Q7630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7502$DF2AA10C-67DD-4587-913A-75E3E8AC2592",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f1b8617e6d6cdac6867e895fd38ff7a7f9ef3616",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2107,
+       "id": "Q2107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7502$6F39EB78-961F-4A6D-AC3B-125A17E9F67D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "87de047889ccbb82acd6ed56368e326899dfc1a2",
+     "datavalue": {
+      "value": {
+       "time": "+1455-08-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7502$899EBBD8-3D8A-4137-BD28-DAB572D72698",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5eda9c62c78e1f7b3527c30942453e53ab2c488a",
+     "datavalue": {
+      "value": {
+       "time": "+1499-01-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7502$EF90B60B-9ADE-4BF2-A6A1-9A33D01415A0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

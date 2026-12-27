@@ -1,0 +1,129 @@
+{
+ "pageid": 40345,
+ "ns": 860,
+ "title": "Item:Q7389",
+ "lastrevid": 305413,
+ "modified": "2026-12-27T03:42:24Z",
+ "type": "item",
+ "id": "Q7389",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Molly Brant"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Canadian aboriginal leader"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7389$60B5080D-F53D-4EF5-85C2-BC30FB4DE9D8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "228cf4d9b19e24fc132b33d004e7817a915000ff",
+     "datavalue": {
+      "value": "Q1396262",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7389$25A0A034-84AF-4173-806E-8968FA6B6EA2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "daa43f81dad99a68241f1ee71a602707164b529f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2023,
+       "id": "Q2023"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7389$859CE220-C968-41C3-99AA-501BFBE554D7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ed8dfa7681f4212066175497137ddf0fd55adb10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2028,
+       "id": "Q2028"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7389$4289B5F8-0917-4D5A-952D-979830723032",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7a679b356ea2d0e9a7ba464a8b4d3442e5449cce",
+     "datavalue": {
+      "value": {
+       "time": "+1796-04-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7389$556197D7-EFC4-4F1D-8DE2-D93CC77FCD46",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

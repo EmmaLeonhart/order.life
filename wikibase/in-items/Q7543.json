@@ -1,0 +1,129 @@
+{
+ "pageid": 40499,
+ "ns": 860,
+ "title": "Item:Q7543",
+ "lastrevid": 305088,
+ "modified": "2026-12-27T02:58:20Z",
+ "type": "item",
+ "id": "Q7543",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Apama III"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Greek princess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7543$B268986E-44C9-4A45-9B97-B54CFD27217C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "54ce03754183e3f298878b4a87c1b090878414a3",
+     "datavalue": {
+      "value": "Q3555455",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7543$A6165ED7-F489-4D66-B7A2-3E8392775618",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "d9d3d27bc36349036e7aca688a4b864f2276fbb3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7536,
+       "id": "Q7536"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7543$195B0A44-27D9-4A4F-A619-19844CFE78C9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9673e32330e7970822620290d42e3ad2827a4fe0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1545,
+       "id": "Q1545"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7543$256BFC04-FCD9-4137-BFA5-B0EA64A6E310",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "876ddc662f39d13deebf13261fac50b672895480",
+     "datavalue": {
+      "value": {
+       "time": "-0250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7543$011EBB3F-63F0-4765-8C04-E57DED1F9690",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

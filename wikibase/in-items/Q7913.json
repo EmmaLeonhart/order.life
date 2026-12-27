@@ -1,0 +1,153 @@
+{
+ "pageid": 40869,
+ "ns": 860,
+ "title": "Item:Q7913",
+ "lastrevid": 306600,
+ "modified": "2026-12-27T06:09:01Z",
+ "type": "item",
+ "id": "Q7913",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Catharina Elisabeth Goethe"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Johann Wolfgang Goethe"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7913$C973DF32-8211-4037-B54B-912861DE927F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "efca71b57c85701931bdb27673badd5e169e4aa8",
+     "datavalue": {
+      "value": "Q103757",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7913$43EF74BC-9114-423F-B3B0-F74F86D993BD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b0c56547d4fbb778af33313fc869e88f5b7ceaad",
+     "datavalue": {
+      "value": {
+       "time": "+1731-02-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7913$6F5BAD2E-E31E-4635-ACBB-F2174D99E8D9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e509180c81a5d43fd521d1676364b2df0ac94d0c",
+     "datavalue": {
+      "value": {
+       "time": "+1808-09-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7913$8D480839-BBFA-40A1-A0E9-5FB3AB3A4E05",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2b0c8ee23a0b62dfc39f1b5113990f80c13d0333",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2247,
+       "id": "Q2247"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7913$9B06209C-743E-4AC5-9EB6-F0200603B35D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0d3532774bbbd33aa59948c19c357d99a91bf55d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7991,
+       "id": "Q7991"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7913$3CBBEE6F-7B3D-461E-A2FD-454030F51535",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

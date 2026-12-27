@@ -1,0 +1,153 @@
+{
+ "pageid": 40761,
+ "ns": 860,
+ "title": "Item:Q7805",
+ "lastrevid": 305656,
+ "modified": "2026-12-27T04:13:13Z",
+ "type": "item",
+ "id": "Q7805",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emily Lutyens"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English theosophist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7805$6B6F89BF-B6C3-4795-A7FE-AB4EAEA1CB31",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ac35fcc17ec227bc0b27c6b49b9afeff6c3e2856",
+     "datavalue": {
+      "value": "Q26882124",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7805$7069B61C-3AB6-4AF6-96CD-A0E7AAE0F0CC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "33d880e4d1dadc1f2d8c867646922c5d8a8b5d55",
+     "datavalue": {
+      "value": {
+       "time": "+1874-12-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7805$2D03D8C6-79C3-40C3-A1B9-CEB05E5D74A1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "849a0b59fabec3e65e7589cbe8b413939ac38aa2",
+     "datavalue": {
+      "value": {
+       "time": "+1964-01-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7805$2F00559C-D033-4661-B24F-456C88E03B41",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a865e7a93da2cafb677b12412ae708dc5d215438",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7692,
+       "id": "Q7692"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7805$DE94886B-DB7E-40D0-A3F5-EEFBC2634019",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9a4050966085ba8e33c919172975e795744cd7a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2381,
+       "id": "Q2381"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7805$89783975-1826-43DF-82D9-D065633018F6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

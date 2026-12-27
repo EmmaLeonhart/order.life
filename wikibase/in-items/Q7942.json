@@ -1,0 +1,132 @@
+{
+ "pageid": 40898,
+ "ns": 860,
+ "title": "Item:Q7942",
+ "lastrevid": 306197,
+ "modified": "2026-12-27T05:19:53Z",
+ "type": "item",
+ "id": "Q7942",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ahmad Ghazali"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Iranian theologian and writer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7942$BBF3020C-E2D5-4757-85F8-FC58887332AC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "27f29840c54e6e6ff7bb10ee9ab47629b86499cb",
+     "datavalue": {
+      "value": "Q320324",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7942$F2745590-07D0-4A95-8DD2-5963F7FCA7F8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7c42ba18849fbd7f01800274c425e4c78aadb986",
+     "datavalue": {
+      "value": {
+       "time": "+1100-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7942$A139670A-87F7-485F-ACC1-662FF8F22A0E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e83a4d7a0c18873ad99a927394af292b12fdf49e",
+     "datavalue": {
+      "value": {
+       "time": "+1126-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7942$BE2F3973-BC03-46F1-8232-5FEC6122BD29",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7bd46f2c23998958f69e4d6d45ac6a914eddaddc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1750,
+       "id": "Q1750"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7942$F1B454C1-E5AC-4FE5-9136-5F8FADB6B6CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

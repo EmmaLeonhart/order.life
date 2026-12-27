@@ -1,0 +1,129 @@
+{
+ "pageid": 40473,
+ "ns": 860,
+ "title": "Item:Q7517",
+ "lastrevid": 305062,
+ "modified": "2026-12-27T02:55:04Z",
+ "type": "item",
+ "id": "Q7517",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sviatoslav I of Kiev"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Prince of Kiev"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7517$C8F99AAF-C5C2-4E51-8123-A8DDD2BA49F5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "af0ee8ce55f4e9e3247fdf4ab188302b757005de",
+     "datavalue": {
+      "value": "Q1058572",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7517$D168CC30-50E5-4FB6-A100-DC33D0D450B8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ebd6b5aa60bfbef00a24fa245bc3e69a60a7afb9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7451,
+       "id": "Q7451"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7517$84450821-F5C7-43E3-A72C-A1BFB00DC5AE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2c6aa4a4a600c66ecba8593935df02042f9451dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1783,
+       "id": "Q1783"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7517$0DD37835-BBA8-4005-840C-6FC18B3EBC58",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "32408947ec80d1dc5f3e481770a44c4a02b6e7a1",
+     "datavalue": {
+      "value": {
+       "time": "+0972-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7517$96A53F77-3D80-46A5-9F73-D26FD0A9C523",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

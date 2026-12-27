@@ -1,0 +1,153 @@
+{
+ "pageid": 40828,
+ "ns": 860,
+ "title": "Item:Q7872",
+ "lastrevid": 305723,
+ "modified": "2026-12-27T04:21:20Z",
+ "type": "item",
+ "id": "Q7872",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pavel Bobrinsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "27 Nov 1801 - 7 Jan 1830"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7872$F0F3A2CF-954C-4C4D-ADF7-678A236A1B4F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3839894e751babf3ba5e504ed323d7bc32874e7e",
+     "datavalue": {
+      "value": "Q106355932",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7872$02839633-E6BF-4760-8997-1271DB31A903",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e72581c969485e107a000be2850710f5d7ab71e1",
+     "datavalue": {
+      "value": {
+       "time": "+1801-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7872$F748418B-24EB-44FD-A05A-BDA60F673B1E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dfa55f0095fe66972993ad931b7e58a290f7b803",
+     "datavalue": {
+      "value": {
+       "time": "+1830-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7872$ED77AC63-987D-4DA0-B041-8AD0A624FAE3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8e53db4169bf1fb7fd0357704968463a92c800a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7702,
+       "id": "Q7702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7872$37DEBF73-7DFD-4D75-9D07-7B5D88E0CED2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c6dfa2594767f7bcac264d211acee960bf93309e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7706,
+       "id": "Q7706"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7872$C654F220-A4D2-4F66-8508-FA4F4FCC81A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

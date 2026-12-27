@@ -1,0 +1,153 @@
+{
+ "pageid": 40634,
+ "ns": 860,
+ "title": "Item:Q7678",
+ "lastrevid": 305925,
+ "modified": "2026-12-27T04:46:11Z",
+ "type": "item",
+ "id": "Q7678",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ono no Takamura"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese scholar and poet (802–853)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7678$5F0C4D38-1D86-4D81-A53C-558AE8A4CAE9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b5f834c924c19517df4517b290c46049dcf6e19d",
+     "datavalue": {
+      "value": "Q1139928",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7678$62A7C99B-861D-467D-AA95-826DF63CF36E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a8508d14aa56e17c211f0bf084743934b9d8f19d",
+     "datavalue": {
+      "value": {
+       "time": "+0802-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7678$2606CF14-45C9-49ED-8BA2-8912541D4DF6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fa42e16236e555650ea60e0746529a8e5acc6d82",
+     "datavalue": {
+      "value": {
+       "time": "+0853-02-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7678$2B76DF40-BCCE-4C3E-9EB5-8BB5EE30F605",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b42f1e97d9e1cac2183fcb4a142a7debd5aecbc8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7871,
+       "id": "Q7871"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7678$2400DDBA-E73C-4593-8B4A-D2F8554ADFB3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4babd24421e8bf63c2b5932a3bb2311abbb91b5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7861,
+       "id": "Q7861"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7678$35171D33-E112-44D8-B0C9-EA1A76EC4335",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

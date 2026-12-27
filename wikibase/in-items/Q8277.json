@@ -1,0 +1,84 @@
+{
+ "pageid": 41233,
+ "ns": 860,
+ "title": "Item:Q8277",
+ "lastrevid": 306532,
+ "modified": "2026-12-27T06:00:47Z",
+ "type": "item",
+ "id": "Q8277",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Andreas Osiander"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Abt 1443/1444 Auhausen, Württemberg - Aft 1524 Nürnberg"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8277$5BC0A8C2-8C95-4F4A-857A-EEE139E8B71A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "54a25266b580264860a29ac76baaae02269e5253",
+     "datavalue": {
+      "value": "Q116182872",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8277$BE26EDA9-D561-4721-91CE-3332CF65B957",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d136ba4698be863a6c32b34587eb450929b24dd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2123,
+       "id": "Q2123"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8277$99EA6C3C-3473-469C-8679-785DA30C3CE8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

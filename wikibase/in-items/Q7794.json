@@ -1,0 +1,153 @@
+{
+ "pageid": 40750,
+ "ns": 860,
+ "title": "Item:Q7794",
+ "lastrevid": 306068,
+ "modified": "2026-12-27T05:03:45Z",
+ "type": "item",
+ "id": "Q7794",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Banks"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7794$81B9E542-FDEA-4A5B-AD7C-CEAD996B663D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "293b5f8b3beec88f158d962f4f0c0b272641aaf2",
+     "datavalue": {
+      "value": "Q19870953",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7794$9D8B98D7-16BC-4AE9-8CF2-C252F2DBA20E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "09081a7a8cb6d0565c402615c928e85769ece623",
+     "datavalue": {
+      "value": {
+       "time": "+1719-04-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7794$E801CDB6-8556-420E-8EC1-D63FF6F932BB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ff6db86291a14e2ea8f5fea7a454ad50c98e09d7",
+     "datavalue": {
+      "value": {
+       "time": "+1761-09-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7794$CF542AFB-32EA-4A93-BAAC-436B534C8B25",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9f6bdf314fc87f8f9d3342e48b1839861f71e671",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2252,
+       "id": "Q2252"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7794$F950F2E9-3F97-46E1-A631-FECADB303EE7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8bf320becafa6535fe5a14655ad47c0b60dcbea8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7829,
+       "id": "Q7829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7794$18CFBE47-87B7-41A3-B4E1-9C4FAF4BE13C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

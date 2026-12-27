@@ -1,0 +1,153 @@
+{
+ "pageid": 40294,
+ "ns": 860,
+ "title": "Item:Q7338",
+ "lastrevid": 305372,
+ "modified": "2026-12-27T03:34:15Z",
+ "type": "item",
+ "id": "Q7338",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles IX of Sweden"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Sweden in 1604–1611"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7338$A265DB3C-8025-4807-93FC-A3CA009B545E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "514857f850d2c112f4ddb24aa2940ef90c5722bf",
+     "datavalue": {
+      "value": "Q52939",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7338$C73EEFC4-E1DF-4A03-B1DA-2C8B12104535",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "67598d4a1937ebea5d49cb1dae9b7c61a22b8dd1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2127,
+       "id": "Q2127"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7338$B602CAFA-EF2A-4F60-816E-2DDA24781613",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2674f8d20ca5a0b99ee193b8d9fa128a296c7faf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2165,
+       "id": "Q2165"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7338$FADE7E0A-CFBD-4D3C-88F3-074CADC8B70B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6aefd115a015317ab1583e209a9e7ffffb7fc664",
+     "datavalue": {
+      "value": {
+       "time": "+1550-10-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7338$14E7EBF5-7117-4385-952D-2D35C293906D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "120fdfd18f54aff092f04423613d7aadf7ba85b0",
+     "datavalue": {
+      "value": {
+       "time": "+1611-10-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7338$5471356B-ECDD-407B-B9BB-03839CDBDDA7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

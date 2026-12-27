@@ -1,0 +1,84 @@
+{
+ "pageid": 41088,
+ "ns": 860,
+ "title": "Item:Q8132",
+ "lastrevid": 306387,
+ "modified": "2026-12-27T05:43:15Z",
+ "type": "item",
+ "id": "Q8132",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Herit"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Egyptian princess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8132$AC0DEE50-CFC4-4325-8A8F-185CD8D4BA1B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5aa1318b3d6d4056d940d0af6fcd3b970adf8a15",
+     "datavalue": {
+      "value": "Q16842690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8132$D8D286BE-C1F0-46E7-B22B-525D974351F5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "be9eac10b8279e07dd59bafeb63cda87b55bac49",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1313,
+       "id": "Q1313"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8132$14F6138C-B233-4196-A2AD-25EAF8150485",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

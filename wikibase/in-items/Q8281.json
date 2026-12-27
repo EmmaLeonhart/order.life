@@ -1,0 +1,84 @@
+{
+ "pageid": 41237,
+ "ns": 860,
+ "title": "Item:Q8281",
+ "lastrevid": 306536,
+ "modified": "2026-12-27T06:01:13Z",
+ "type": "item",
+ "id": "Q8281",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Attai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "human biblical figure in 1 Chronicles 2:35 - 36, son of Jarha and Ahlai, father of Nathan the Prophet the adviser of King David"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8281$B70C0BD1-B6ED-4585-B408-D43E0AD5F4D8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "02a319538b0c9891522f2bcea0cd68be093bf2db",
+     "datavalue": {
+      "value": "Q116729013",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8281$E1663395-15C7-4027-BCEB-42FAA76DE8E1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ceb640a721296e8dc8f5211ce69d9687905bf8d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1390,
+       "id": "Q1390"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8281$4E673FA1-E4E4-4AC1-B015-86A98FD0C85D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 41213,
+ "ns": 860,
+ "title": "Item:Q8257",
+ "lastrevid": 306512,
+ "modified": "2026-12-27T05:58:25Z",
+ "type": "item",
+ "id": "Q8257",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Patricius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Augustine of Hippo"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8257$7D71B60F-6F9C-4758-ACC1-10CD179F9985",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "46a294240c68b456b10f5ad535844bd133ecd8d7",
+     "datavalue": {
+      "value": "Q108838549",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8257$1DEA66CD-A3B6-4BBD-B6B5-17B44E21B6F8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "eac87e2bad71b04940d81de2278d1946608e6a9a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7925,
+       "id": "Q7925"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8257$24F86332-D229-43F5-88E3-B6C6FB143B23",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "76f063e7ae36f6e694c9692594d5273d47ae64a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1652,
+       "id": "Q1652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8257$DCDA21BE-3143-4926-B7E1-1DEFEA1EC156",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

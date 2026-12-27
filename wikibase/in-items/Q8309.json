@@ -1,0 +1,105 @@
+{
+ "pageid": 41265,
+ "ns": 860,
+ "title": "Item:Q8309",
+ "lastrevid": 306564,
+ "modified": "2026-12-27T06:04:39Z",
+ "type": "item",
+ "id": "Q8309",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Louise Naumann"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Constantin Naumann"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8309$00EB3FF4-1A6D-4FB0-9583-EE1C72493A74",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "236b8c1d6f64ff2827ee3e848abc2db02d437fae",
+     "datavalue": {
+      "value": "Q133411708",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8309$4E08DE53-0EFA-4D97-8E37-795A0A913A24",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "12eab2ceff52ffeb169ca47f6938ce376f314e56",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8201,
+       "id": "Q8201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8309$330CEFE0-31F1-4EC4-BEF8-21A5880597A4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "07ce3b4b21fc833dc28c45d2308663fad48ea53f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2345,
+       "id": "Q2345"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8309$FD03DFDA-785A-42DB-8771-62871CC71E9B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

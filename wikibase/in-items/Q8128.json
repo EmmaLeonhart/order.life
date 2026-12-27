@@ -1,0 +1,129 @@
+{
+ "pageid": 41084,
+ "ns": 860,
+ "title": "Item:Q8128",
+ "lastrevid": 306383,
+ "modified": "2026-12-27T05:42:50Z",
+ "type": "item",
+ "id": "Q8128",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nosekeni Fanny"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Nelson Mandela"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8128$CF0A286E-54CD-4AB6-8C91-0024859820F5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "abd083a7abf26d6abb64c0abf6e5059ba6d60bb5",
+     "datavalue": {
+      "value": "Q16103879",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8128$B9A1EADE-4112-4AD5-8A9F-F9209C6C4FF4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2e691f8016d345e029175d3af1382d9edfe47b00",
+     "datavalue": {
+      "value": {
+       "time": "+1968-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8128$1CD2328C-109D-4386-BA19-E35B2961CE01",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "167f8b7d975100e7e5f41fa71472bfad619b1400",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7997,
+       "id": "Q7997"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8128$D28D6E7E-1629-4E04-A306-18A0F68AB2D4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "85e653278c6f56ad07f40d1caaa4072708dcfbfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2658,
+       "id": "Q2658"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8128$2491024C-1AF2-4C4D-BC0C-63386E01722A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

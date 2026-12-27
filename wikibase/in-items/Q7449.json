@@ -1,0 +1,153 @@
+{
+ "pageid": 40405,
+ "ns": 860,
+ "title": "Item:Q7449",
+ "lastrevid": 305181,
+ "modified": "2026-12-27T03:09:46Z",
+ "type": "item",
+ "id": "Q7449",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Empress Zhang"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese Empress of Shu Han (died 237)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7449$F03C8899-BFA9-4910-ABD7-161411E31986",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "df1cb40ea8524242f5877772b0c375f02e212a30",
+     "datavalue": {
+      "value": "Q197364",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7449$A7291CB4-D5EC-460C-BD63-0CB9BEB33873",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "699c0bd3bd48a33098f4f5d5a2b0b333c4355318",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1645,
+       "id": "Q1645"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7449$99C404B8-0B3A-4D6F-9A47-1F2C50F0CB6A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "48de364af22eb95f923ecf59d2fc0208c747634c",
+     "datavalue": {
+      "value": {
+       "time": "+0250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7449$D3362FEC-C825-47D7-A4BB-94C1B47BD8C4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f521bc307095d55481565039b3ff69a723e37494",
+     "datavalue": {
+      "value": {
+       "time": "+0237-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7449$ECF7958A-6592-491E-8C22-672E596A1931",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "60ce6ccf2ed2a19aac51c3898b0929f54e773820",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7493,
+       "id": "Q7493"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7449$C59517E4-2455-4DC7-A0FE-2F6842B9D643",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

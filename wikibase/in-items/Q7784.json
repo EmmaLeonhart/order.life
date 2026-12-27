@@ -1,0 +1,153 @@
+{
+ "pageid": 40740,
+ "ns": 860,
+ "title": "Item:Q7784",
+ "lastrevid": 306056,
+ "modified": "2026-12-27T05:02:16Z",
+ "type": "item",
+ "id": "Q7784",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Skúli Egilsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Egill Hrifluson and father of Þórður Skúlason"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7784$D1959AFF-4C9F-4E92-90CC-BBCC2B7EA9B5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "767e57fec70a1a9ba514a42993733c828693abe4",
+     "datavalue": {
+      "value": "Q16634952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7784$ECD2675E-688A-499A-B5A5-41C4CF3B0B34",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "753fc93ef39f94800e6dc7e38d8738a426c31d61",
+     "datavalue": {
+      "value": {
+       "time": "+1020-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7784$7020FC6E-E2A8-44BB-BA1A-610C1BA108FF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e536a7a3e77275426612bbca705ea38b73140249",
+     "datavalue": {
+      "value": {
+       "time": "+1099-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7784$BC2CDDC9-30D2-462A-AB2C-5C11AFEA4AFC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "db45894540d395ad9771493436d1c89c24ec6669",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7903,
+       "id": "Q7903"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7784$C0134713-D7C3-4719-ACC6-88FF63F30130",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6b911106f0991b39fb0781efea24e5d65dda6a47",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7902,
+       "id": "Q7902"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7784$E75B049A-5B0B-46E5-B68E-934BFEF12D6A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

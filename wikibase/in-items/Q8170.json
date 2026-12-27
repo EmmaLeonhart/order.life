@@ -1,0 +1,153 @@
+{
+ "pageid": 41126,
+ "ns": 860,
+ "title": "Item:Q8170",
+ "lastrevid": 306425,
+ "modified": "2026-12-27T05:47:57Z",
+ "type": "item",
+ "id": "Q8170",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Catharina Schmuck"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gottfried Wilhelm Leibniz"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8170$2903C5AC-B4F6-47B9-A0E4-C0547648CCF2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5d5d1e69472429fd1da61adae5436eebeb6737e0",
+     "datavalue": {
+      "value": "Q27156694",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8170$20DC704F-B8EF-4CD2-AE68-89476200ED7D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7e35cfcce6e04019d46d9a7c826a07ca55061355",
+     "datavalue": {
+      "value": {
+       "time": "+1621-11-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8170$4A87CB86-C045-4FED-809B-E45113EC1FC2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "73454bfdc803157d1ccdcbcab754dbe6bc7f35a4",
+     "datavalue": {
+      "value": {
+       "time": "+1664-02-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8170$A8CAD1C7-596B-42C2-858E-7930C7488824",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "41d20ae2a97531ee42b35eb4cf2fb49bf0f67c7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7912,
+       "id": "Q7912"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8170$F115C1E0-33B0-4203-95CB-CFDFC0F72CA9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dc81081442c809432a62b2d65e825b5d84f6a5a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2210,
+       "id": "Q2210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8170$EB349E3D-82F1-45EC-9262-F4DB86DD49E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

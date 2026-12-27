@@ -1,0 +1,103 @@
+{
+ "pageid": 40406,
+ "ns": 860,
+ "title": "Item:Q7450",
+ "lastrevid": 304995,
+ "modified": "2026-12-27T02:46:57Z",
+ "type": "item",
+ "id": "Q7450",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pasiphaë"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Perse and Helios, the Sun in Greek mythology, queen of Crete"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7450$2F172E34-712B-41F4-B963-6BBBCB42960C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "43520eadafaff4876720becbe9fa2a983336bc1f",
+     "datavalue": {
+      "value": "Q203236",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7450$69275646-91F3-4208-9592-8EAFF4A70695",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5dd4a57121e24bd5f7821739f1f0e0b17de65e85",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7447,
+       "id": "Q7447"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7450$D6A3E642-30B2-457E-A728-FEB2BD427667",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5853db13b8ed0e1b65522928b4154ec8ad51d03f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1258,
+       "id": "Q1258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7450$1F49EF7F-441E-4D8A-8ACE-F177C9B30075",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

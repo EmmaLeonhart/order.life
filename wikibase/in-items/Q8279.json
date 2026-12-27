@@ -1,0 +1,132 @@
+{
+ "pageid": 41235,
+ "ns": 860,
+ "title": "Item:Q8279",
+ "lastrevid": 306534,
+ "modified": "2026-12-27T06:01:00Z",
+ "type": "item",
+ "id": "Q8279",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Scipione Maria Niccolo Chiaramonti"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pius VII"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8279$F3A57FBC-2776-4D01-8337-190B0D3C46FA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b24313e592ca38a0fc93493823dfde990744e8f4",
+     "datavalue": {
+      "value": "Q116474125",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8279$9531D1F9-7ABA-4FCB-8319-0AFA338D21F8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6520e0820858154f580e4dcc434e81c2667509e2",
+     "datavalue": {
+      "value": {
+       "time": "+1698-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8279$51B7499B-F18C-4EEE-B479-FB2AE1587631",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5a8258eea687a6e1f35d44c2b3f9513bc710339c",
+     "datavalue": {
+      "value": {
+       "time": "+1750-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8279$6BA23C73-DB49-47D4-A2D8-3675D5A94490",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "51079745265ba1ea922ddee3495dd7cb50ce29de",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2284,
+       "id": "Q2284"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8279$E19A566B-9C12-4060-A1B0-FAC3FA5AEE42",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

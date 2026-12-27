@@ -1,0 +1,153 @@
+{
+ "pageid": 40897,
+ "ns": 860,
+ "title": "Item:Q7941",
+ "lastrevid": 306644,
+ "modified": "2026-12-27T06:14:26Z",
+ "type": "item",
+ "id": "Q7941",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shintarō Abe"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese politician (1924-1991)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7941$42D8C8F8-A1C3-4DC5-8DD5-B47E7B811805",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f609676b41436083abbdb7ca50d701683c8098a5",
+     "datavalue": {
+      "value": "Q318209",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7941$0F593E01-7BAC-412B-A672-27F2A839146D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c063e7801ec30519716b71a6ef4c5acf6738da3c",
+     "datavalue": {
+      "value": {
+       "time": "+1924-04-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7941$7420D5CE-2D90-4C7A-94A0-C50F616D965C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "28914866292f374589e0ed6d5c11c279e8497500",
+     "datavalue": {
+      "value": {
+       "time": "+1991-05-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7941$7DD8F183-ABE3-4E41-959E-6BACA6E7E65E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "701615453722cdbd4342a014b51c51086c93e82e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2749,
+       "id": "Q2749"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7941$FAECC4A2-2F41-460F-AA1B-71C69DD853C1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "eb09accc39156b1bbfa025e6759f0568d46be9f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8133,
+       "id": "Q8133"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7941$3701E565-DAD3-49F0-BAD0-8AC83B2B2AC4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

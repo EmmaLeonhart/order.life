@@ -1,0 +1,153 @@
+{
+ "pageid": 40952,
+ "ns": 860,
+ "title": "Item:Q7996",
+ "lastrevid": 306715,
+ "modified": "2026-12-27T06:23:06Z",
+ "type": "item",
+ "id": "Q7996",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yelena Hahn"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian novelist (1814–1843)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7996$AB6DE1AF-2782-4DFD-85FA-21105D79D055",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "896b7ce4c13fe183ae28c1245b725c0053bd41cd",
+     "datavalue": {
+      "value": "Q1807087",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7996$15A81D78-66C4-4EA3-A461-DEBCA0EFD3B2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e1c3c66b5c93c4235a275ff88037500d297f4152",
+     "datavalue": {
+      "value": {
+       "time": "+1814-01-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7996$3D993659-6540-4BF5-901C-524E632756E4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7a9b6652c71a44723f5e300e2590b78d0caa5566",
+     "datavalue": {
+      "value": {
+       "time": "+1843-07-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7996$C0C54012-5D6D-4AC7-8B34-66C9264481DC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5008ca0c5aec0d3d693e96789c392f2604c47e81",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2340,
+       "id": "Q2340"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7996$B5BF4A88-E364-4ECF-AFF3-698A1BB0D98B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "37626bf263c3c13b0f589d1e43b8125b1ab9eb83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8028,
+       "id": "Q8028"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7996$1B6A1CD7-24D9-4472-A07F-BBE31A0DCE5D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

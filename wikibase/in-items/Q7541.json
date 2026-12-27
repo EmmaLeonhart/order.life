@@ -1,0 +1,153 @@
+{
+ "pageid": 40497,
+ "ns": 860,
+ "title": "Item:Q7541",
+ "lastrevid": 305086,
+ "modified": "2026-12-27T02:58:06Z",
+ "type": "item",
+ "id": "Q7541",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fujiwara no Norimichi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese kugyo"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7541$2275FBA8-39AD-4846-A645-C6650A5D1AAC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6c6874ce271ff4465d4c34c3e5d61d062f419f2b",
+     "datavalue": {
+      "value": "Q3090649",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7541$A7D4E861-5AC7-464B-8AFE-22C183E0F2F2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cc26c1cf46180a130e9f061d7ab4f5e20cc14064",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7519,
+       "id": "Q7519"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7541$C8767827-6654-4EE3-8C0A-EA9708E4B3D7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ce3b0d13bf06fb535e1879c16381b9a50d87de9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1791,
+       "id": "Q1791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7541$11A0ACAB-0831-4F50-A54A-EAACC6768247",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ce40134771f10b3e20cc6f0aae47c2f18d4f92ea",
+     "datavalue": {
+      "value": {
+       "time": "+0996-06-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7541$1150E32E-3BE5-495C-8B2B-219E55629283",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b8d166daa5a47c32010b3c94cb84c03f316e063b",
+     "datavalue": {
+      "value": {
+       "time": "+1075-11-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7541$6F2A56CF-9730-4B8D-887F-285C2FDCF64E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

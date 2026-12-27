@@ -1,0 +1,153 @@
+{
+ "pageid": 40636,
+ "ns": 860,
+ "title": "Item:Q7680",
+ "lastrevid": 305531,
+ "modified": "2026-12-27T03:58:03Z",
+ "type": "item",
+ "id": "Q7680",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trần Ích Tắc"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Trần Thái Tông, the first emperor of the Trần dynasty (1254–1329)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7680$D9F13781-43B7-4EB8-A573-829016A04132",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c41bb46cd668c7571176453f9d80ffab49c11453",
+     "datavalue": {
+      "value": "Q1156050",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7680$76AB99AB-FE7A-433B-B7C5-86CD8D2AEC01",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ef931388bb1c8f8fd58d83cc158b9f65bd9508b0",
+     "datavalue": {
+      "value": {
+       "time": "+1254-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7680$A01DD7F9-8ADE-472B-BB3A-669CFB4CE897",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2ab73b93d9a5d35a46bcfbbae91b461b6e26dea2",
+     "datavalue": {
+      "value": {
+       "time": "+1329-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7680$FA84BC5D-6596-4536-8032-D365840FC502",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "07d698395bc2a6871513afa17221ae7852e62282",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7665,
+       "id": "Q7665"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7680$551E36D0-03C3-47C6-95CE-5CD335E8A652",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a85f17b9bfd71803e12a1127dd206ab6ea40428c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1921,
+       "id": "Q1921"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7680$BB47E29B-8DB9-43B0-AE6B-AFA75CDC1E7A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

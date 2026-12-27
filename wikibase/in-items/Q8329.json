@@ -1,0 +1,108 @@
+{
+ "pageid": 41285,
+ "ns": 860,
+ "title": "Item:Q8329",
+ "lastrevid": 306584,
+ "modified": "2026-12-27T06:07:03Z",
+ "type": "item",
+ "id": "Q8329",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anne Macpherson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "d. 1862 Illegitimate daughter of James Macpherson."
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8329$B82811F8-338B-4740-AA8B-675298358666",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "673c657db9e1992a7f32fb6bf646b2d93c4c6456",
+     "datavalue": {
+      "value": "Q140070745",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8329$B471C1BD-2D1E-4315-A8DE-E0E4DF9C48D8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a54614c5d15a3d917891fceadae48725968aa985",
+     "datavalue": {
+      "value": {
+       "time": "+1862-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8329$504657C8-0E05-43B7-B0DC-F3F3B722FEB1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "91c0c34adc619b93efe2f9a7c8d168b2c27c2d35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2243,
+       "id": "Q2243"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8329$C0CCC389-5895-4A34-93F2-09155A89664E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

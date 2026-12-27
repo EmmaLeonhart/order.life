@@ -1,0 +1,153 @@
+{
+ "pageid": 40812,
+ "ns": 860,
+ "title": "Item:Q7856",
+ "lastrevid": 306129,
+ "modified": "2026-12-27T05:11:15Z",
+ "type": "item",
+ "id": "Q7856",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Richard Kidder Randolph"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(19 Oct 1781 - 20 Mar 1849)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7856$3E372A59-C541-4A89-B8BC-321E0C52849F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9998707f6ebb4a5475e9795f8abba14d9c3e3efb",
+     "datavalue": {
+      "value": "Q93985137",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7856$DAED69B7-7192-4085-9C82-DA3783E9FFCD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5dbed18c12b9d30c7aaf8d621e49e72bcfd4c6a4",
+     "datavalue": {
+      "value": {
+       "time": "+1781-10-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7856$7375FE73-1D8D-4045-8290-F5E95EF5582B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "af615069538651faf0833829fa17fddf137e8fea",
+     "datavalue": {
+      "value": {
+       "time": "+1849-03-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7856$B15D3D0C-A23E-4F37-828D-04373A1D64FD",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "add8097ad865085429410fa4890b8a1f61807afb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7842,
+       "id": "Q7842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7856$95CEDCE9-E32B-4D6D-9CBC-3B3075A53FE1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "788263eec6de2b725bed46c60d10f91f40062fde",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7857,
+       "id": "Q7857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7856$36D3930D-37D2-4693-801F-480DEB55B890",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40681,
+ "ns": 860,
+ "title": "Item:Q7725",
+ "lastrevid": 305993,
+ "modified": "2026-12-27T04:54:27Z",
+ "type": "item",
+ "id": "Q7725",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth FitzHugh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English noblewoman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7725$369C51C1-1CF7-47C9-AFDB-305666CAD50D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7d7697ba07b6d066ef29be1979faf50940ba055e",
+     "datavalue": {
+      "value": "Q5362777",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7725$B6395838-19FD-462D-83F7-0EE953BCD7C8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cbd76b8923de6563c7884f293ba85a173ab0ca99",
+     "datavalue": {
+      "value": {
+       "time": "+1455-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7725$49CB442D-AE09-41D0-BD14-BC0762994588",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4908912ff86de99113a065e8a2d67ddd97a803f7",
+     "datavalue": {
+      "value": {
+       "time": "+1507-07-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7725$F5D1761B-35BB-436E-94A7-37E2D2A91DB3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9814a621ed3e5987cd842cd898f7fbd233a24eeb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7716,
+       "id": "Q7716"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7725$CB23604D-B536-460C-BD4D-6CC75D4BCBB8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a8d0ee298990ad90899b89a6f2fdfd3fcb6a71e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7748,
+       "id": "Q7748"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7725$2E9CACC4-74D5-4F8D-A60F-132982E03B4B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40713,
+ "ns": 860,
+ "title": "Item:Q7757",
+ "lastrevid": 305608,
+ "modified": "2026-12-27T04:07:26Z",
+ "type": "item",
+ "id": "Q7757",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Princess Shengping"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Emperor Daizong of Tang"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7757$C3F20583-2C14-4107-A061-BF6C0B07EA4D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "26a2a8f4434afe111d2b78d465fb5f64fa8bee45",
+     "datavalue": {
+      "value": "Q11087518",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7757$5B398631-F5D7-4C1F-94B8-4AB9226276E9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "add60d8a5a32dcf6ac02daa46964e02b7ee0bf46",
+     "datavalue": {
+      "value": {
+       "time": "+0755-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7757$A9096796-FF53-402E-B184-8A5C74E14DC3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "73611e6021b57cfcb9ca00b4d8044a7997b85068",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7583,
+       "id": "Q7583"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7757$9D01EF9A-070B-403A-83D9-3367504730BE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c8fabb10ed29ad8920889bdd18bc095b02a25f01",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7726,
+       "id": "Q7726"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7757$1C5BBC47-3E4E-471D-AC7D-E7C1B0BACB3F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,151 @@
+{
+ "pageid": 40468,
+ "ns": 860,
+ "title": "Item:Q7512",
+ "lastrevid": 305283,
+ "modified": "2026-12-27T03:22:19Z",
+ "type": "item",
+ "id": "Q7512",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tokugawa Masako"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese empress. daughter of Tokugawa Hidetada"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7512$C75091A0-0649-4DE6-9C2B-F45284646648",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "70f62397475a9e3c39f55610d35f0a890244c73f",
+     "datavalue": {
+      "value": "Q911334",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7512$870862DF-F037-4983-929B-CF36E2A6F6D9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "73f26e6801efd7482c0fa34a9e864f0d04dfeeee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2162,
+       "id": "Q2162"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7512$97D0A71C-A877-475C-80E2-AC1F642176D5",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5cb5b5435fb87019c2b47d2699e854d9761b4f65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7555,
+       "id": "Q7555"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7512$E579B237-B134-4A2E-B385-E80B5711A720",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "45c3a122fc363bee508a0c127c1a1817f7790ac4",
+     "datavalue": {
+      "value": {
+       "time": "+1607-11-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7512$35A8772F-7E63-407F-9500-56ED4A68F176",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5db52cb5f7ff2c0ffa4237533df49d25ac17fb97",
+     "datavalue": {
+      "value": {
+       "time": "+1678-08-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7512$A88284CD-B147-4125-9D10-9E83AD233120",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

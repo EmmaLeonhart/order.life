@@ -1,0 +1,105 @@
+{
+ "pageid": 40338,
+ "ns": 860,
+ "title": "Item:Q7382",
+ "lastrevid": 304738,
+ "modified": "2026-12-27T02:14:45Z",
+ "type": "item",
+ "id": "Q7382",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sigyn"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mythical wife of Loki"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7382$4974D5D5-CA07-41C7-B3E9-C9920EEAACB2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8bfba522edae9ff50ce1167d123e3a51fde79130",
+     "datavalue": {
+      "value": "Q734508",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7382$BD576489-85AE-402C-8A76-6E5960F4C787",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a94b99dad4a9f75e26d2d7498a5f38e5feae8f44",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1773,
+       "id": "Q1773"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7382$13D4EE1F-D057-46BF-AE7C-09917C96D39F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "803c1addef692a2fd2ce384f3c75d54512f52a68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1774,
+       "id": "Q1774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7382$81C67E31-1E0A-470A-95A0-E6F25BF7375E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

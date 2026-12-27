@@ -1,0 +1,153 @@
+{
+ "pageid": 41289,
+ "ns": 860,
+ "title": "Item:Q8333",
+ "lastrevid": 306588,
+ "modified": "2026-12-27T06:07:31Z",
+ "type": "item",
+ "id": "Q8333",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Efim Nemtsov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Boris Nemtsov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8333$4DEA1196-4D50-49E0-909B-167C7F33211C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7d10b7139d3c0d98693aeab7a40df672e1a69e39",
+     "datavalue": {
+      "value": "Q140472445",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8333$A70C85B3-57E5-42DD-BD52-BC81906A3060",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "aaf86e243b3d2a8fd0541521fa24a63196ad222f",
+     "datavalue": {
+      "value": {
+       "time": "+1928-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8333$E6E3C23B-BEBD-4D7F-9B40-B4C3F6717D7E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fc27b2af171a1160958f4f1b250566ccd2b08446",
+     "datavalue": {
+      "value": {
+       "time": "+1988-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8333$8B5E6D5A-FD9C-454B-89CF-6478D901F28C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "31721baf0b1637ac3853773b07a819e8c624974b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8332,
+       "id": "Q8332"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8333$0F08FFC6-735C-4316-BF9E-B9AC0014B0C8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "56a934b0c49c14f3945b0df0972df4cab0b2b54b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2689,
+       "id": "Q2689"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8333$C73E90C2-AE40-4BCE-8DB9-A4DDDAE3DA39",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

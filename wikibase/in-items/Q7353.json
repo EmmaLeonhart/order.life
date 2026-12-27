@@ -1,0 +1,172 @@
+{
+ "pageid": 40309,
+ "ns": 860,
+ "title": "Item:Q7353",
+ "lastrevid": 305386,
+ "modified": "2026-12-27T03:37:02Z",
+ "type": "item",
+ "id": "Q7353",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agrippina the Elder"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Member of Julio-Claudian dynasty (c. 14 BC–AD 33)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7353$14F021B4-30CD-4E45-92EC-FD80F417B4EF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "00f0b31aa9c302cfd24153c68189c7de12a498ca",
+     "datavalue": {
+      "value": "Q229413",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7353$F18896A9-1B0E-4BA2-93B0-078E79269025",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3d409fe6b53a679dbe19df3e8d3876b716dc4b76",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7342,
+       "id": "Q7342"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7353$C5364242-4772-4B09-9195-4075D42B5EA6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "127c4540b012fa670e4fcdb1d27c6064f95d4528",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1582,
+       "id": "Q1582"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7353$B43441FF-A61A-4E53-81AA-E17EFEB4C9C8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4c6012ad52a7a5657cfc62f06bb9e5b2bb1fd99c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1581,
+       "id": "Q1581"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7353$E81AB803-82D4-4F6B-911F-B35A1F3CE213",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "85a65203186c6244c1b88d84c53f0a411b5b27ed",
+     "datavalue": {
+      "value": {
+       "time": "-0014-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7353$4DA6E40A-59FB-4521-914B-9A5E3E6F58F7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e848fd34035e60716e50398eed2b04d1b87a6511",
+     "datavalue": {
+      "value": {
+       "time": "+0033-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7353$8FC03836-6395-4A1E-8F3E-A398179479F8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

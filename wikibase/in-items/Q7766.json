@@ -1,0 +1,132 @@
+{
+ "pageid": 40722,
+ "ns": 860,
+ "title": "Item:Q7766",
+ "lastrevid": 305617,
+ "modified": "2026-12-27T04:08:31Z",
+ "type": "item",
+ "id": "Q7766",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kazurawara-shinnō"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of emperor Kammu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7766$C4BED23B-5168-41D3-B2C5-6318D823DB93",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "27b9c64f578a04c38e10720903950114e10407aa",
+     "datavalue": {
+      "value": "Q11620877",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7766$83225C72-102B-4C2A-9DFF-A6047EE1E92D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "61bdcbceae31ecfef98d1e9dc77d74450ee010a8",
+     "datavalue": {
+      "value": {
+       "time": "+0786-12-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7766$809D4DFE-481F-4E2D-A791-43EC0ACB5362",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c5a68ce145a68605a008fa4b31aee08cf5309d73",
+     "datavalue": {
+      "value": {
+       "time": "+0853-07-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7766$507C7123-BF62-4150-A28E-5CD8BBFC4873",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e36b4d9dcc067084905503b454602557c73d56d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1806,
+       "id": "Q1806"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7766$FBA13BF3-E570-4BAA-9603-1E6272319991",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

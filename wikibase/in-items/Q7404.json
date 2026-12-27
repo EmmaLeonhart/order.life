@@ -1,0 +1,153 @@
+{
+ "pageid": 40360,
+ "ns": 860,
+ "title": "Item:Q7404",
+ "lastrevid": 305426,
+ "modified": "2026-12-27T03:44:53Z",
+ "type": "item",
+ "id": "Q7404",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sabiha Sultan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ottoman noble (1894–1971)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7404$15814CEB-DD3E-4CC1-A47D-A45017739AB8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "493e6264fd9a41f8739f83d5c7918ec60f50fa83",
+     "datavalue": {
+      "value": "Q6079141",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7404$898D96F2-F109-4C05-95CC-EE7B8A8EE54C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2b4a13b43523bdfd87b7dab112ff03e530dd97b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2405,
+       "id": "Q2405"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7404$FD25F085-BFD6-41AE-851E-EF5C5AF69CC2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b55fc9c4dff794d964d91b1f3f152b052fe60f24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2414,
+       "id": "Q2414"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7404$C4B86AB2-A7A1-4568-9EE8-EDF27DFE15F7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a8add579d1f74da5f4d2581da82bebebc99012af",
+     "datavalue": {
+      "value": {
+       "time": "+1894-03-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7404$9D95E297-8044-48AD-917B-BC3252FDF930",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "35566e59b19619680d8cc180553b10326dd19fa5",
+     "datavalue": {
+      "value": {
+       "time": "+1971-08-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7404$EAAE1971-38E5-45B0-AD9B-295AC1420B92",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

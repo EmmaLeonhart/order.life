@@ -1,0 +1,132 @@
+{
+ "pageid": 41165,
+ "ns": 860,
+ "title": "Item:Q8209",
+ "lastrevid": 306464,
+ "modified": "2026-12-27T05:52:41Z",
+ "type": "item",
+ "id": "Q8209",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdullah Morsi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Son of former Egyptian President, Mohamed Morsi (1994–2019)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8209$55366E3D-8E72-4829-A72D-12E90046444C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4963d26c46240e56e8865288b140f73f16c28d83",
+     "datavalue": {
+      "value": "Q67157867",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8209$6E4FB463-1FDF-4C78-AE02-F1930FB13C27",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0be678057e2c4314d34327384333f399beed265d",
+     "datavalue": {
+      "value": {
+       "time": "+1994-09-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8209$1C611899-451B-4B72-8148-9DD5251DA060",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8825e0cf0cf3ae9328845e657e4b856081290940",
+     "datavalue": {
+      "value": {
+       "time": "+2019-09-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8209$D84951C5-987D-4D72-B40A-B5560492A3A5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0bf00ab2066c8e2ece85e6b2647d54b755e78ec8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2652,
+       "id": "Q2652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8209$F1B86F96-B7C1-4F65-AF95-FD1AC80FBD3A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

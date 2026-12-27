@@ -1,0 +1,151 @@
+{
+ "pageid": 40980,
+ "ns": 860,
+ "title": "Item:Q8024",
+ "lastrevid": 306279,
+ "modified": "2026-12-27T05:29:50Z",
+ "type": "item",
+ "id": "Q8024",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pierre Perrault"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "hydrologist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8024$9D059F58-7185-43CB-8A53-45F6134B31A5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "095370f1e3f71c6269ee0b519a2a68f4215ecf95",
+     "datavalue": {
+      "value": "Q3386562",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8024$1A625861-EF60-4E37-81B4-696BCDE7CDA0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1d5ff5a474c84a5f1c862d99b6390a3a7d11bf3a",
+     "datavalue": {
+      "value": {
+       "time": "+1611-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8024$9EEEB42F-8D8C-4F1A-869B-1822EA1D885F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c09703eeef4531ca671092f691df03c6d4f83024",
+     "datavalue": {
+      "value": {
+       "time": "+1680-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8024$9B43DE81-FCC5-47CE-90D9-A6AC571796F9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "86596a971f511f95aa4d2135f9bbd7aaa963d6eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8022,
+       "id": "Q8022"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8024$48D6DD74-1153-434D-8F81-3DCA741EA642",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "951bb429b83e900c8118db9824df299d2d2849e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2291,
+       "id": "Q2291"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8024$E3036595-2F7D-4792-A556-90C1A8F67FF2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

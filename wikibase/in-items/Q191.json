@@ -2,8 +2,8 @@
  "pageid": 14292,
  "ns": 860,
  "title": "Item:Q191",
- "lastrevid": 293400,
- "modified": "2026-12-22T16:51:17Z",
+ "lastrevid": 304161,
+ "modified": "2026-12-26T22:09:08Z",
  "type": "item",
  "id": "Q191",
  "labels": {
@@ -44,51 +44,6 @@
     "mainsnak": {
      "snaktype": "value",
      "property": "P40",
-     "hash": "5449e6bf7e553eb7201b6302c462383ea9d15038",
-     "datavalue": {
-      "value": {
-       "entity-type": "item",
-       "numeric-id": 649,
-       "id": "Q649"
-      },
-      "type": "wikibase-entityid"
-     },
-     "datatype": "wikibase-item"
-    },
-    "type": "statement",
-    "id": "Q191$35805DF9-9D02-4910-A3D0-E49E92DB7C6D",
-    "rank": "normal",
-    "references": [
-     {
-      "hash": "f3f5dd48041bb1056749722aa9593e39c2b82f3c",
-      "snaks": {
-       "P248": [
-        {
-         "snaktype": "value",
-         "property": "P248",
-         "hash": "3630f65e64f50cf1562321a186adaeb52e74fdcd",
-         "datavalue": {
-          "value": {
-           "entity-type": "item",
-           "numeric-id": 6772,
-           "id": "Q6772"
-          },
-          "type": "wikibase-entityid"
-         },
-         "datatype": "wikibase-item"
-        }
-       ]
-      },
-      "snaks-order": [
-       "P248"
-      ]
-     }
-    ]
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P40",
      "hash": "55a04ecbcfa42d6961fb9693981ba4c5a465b923",
      "datavalue": {
       "value": {
@@ -102,25 +57,6 @@
     },
     "type": "statement",
     "id": "Q191$E6C76241-2D14-4417-B1CA-BF7D0ACB5A63",
-    "rank": "normal"
-   },
-   {
-    "mainsnak": {
-     "snaktype": "value",
-     "property": "P40",
-     "hash": "45ae55673b1dc216976f15457d8c54313355dc57",
-     "datavalue": {
-      "value": {
-       "entity-type": "item",
-       "numeric-id": 6935,
-       "id": "Q6935"
-      },
-      "type": "wikibase-entityid"
-     },
-     "datatype": "wikibase-item"
-    },
-    "type": "statement",
-    "id": "Q191$830CFB17-440D-4305-BEE8-8E374283BEA3",
     "rank": "normal"
    }
   ],

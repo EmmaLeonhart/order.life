@@ -1,0 +1,105 @@
+{
+ "pageid": 40831,
+ "ns": 860,
+ "title": "Item:Q7875",
+ "lastrevid": 305726,
+ "modified": "2026-12-27T04:21:42Z",
+ "type": "item",
+ "id": "Q7875",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Higashi no Onkata"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Tamagawa-no-miya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7875$95FF0E79-CA69-4211-94B9-100411137681",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c56df2855620075f79c080c9b380424485628e39",
+     "datavalue": {
+      "value": "Q106687897",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7875$BBC2C27C-7CB3-40C2-99D3-91687CA70EAF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "20a365e3478b85df3e7811c22cf8f788a2661f1d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7765,
+       "id": "Q7765"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7875$B72CF159-0336-4CEA-A1EC-FFBAD26EC1FD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4b0236ccf31c24776db5c7230c9239afcf8721f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7360,
+       "id": "Q7360"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7875$2AAD2FEE-4F73-4B11-A4F0-063B90A948E6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

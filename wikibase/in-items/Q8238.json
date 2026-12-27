@@ -1,0 +1,132 @@
+{
+ "pageid": 41194,
+ "ns": 860,
+ "title": "Item:Q8238",
+ "lastrevid": 306493,
+ "modified": "2026-12-27T05:56:08Z",
+ "type": "item",
+ "id": "Q8238",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ralph Wheelock"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "deacon (12 Feb 1683 - 15 Oct 1748)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8238$131BB18B-C739-4D9A-8B16-147D664AF444",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e1471c2e1635649d396b15d7e7f6ead7117fe29b",
+     "datavalue": {
+      "value": "Q99744037",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8238$012CD7B3-63D4-43B3-BC17-5BBF8FC8DEA0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2df366927e8a0fbb23178de2f97afdd526a71e2d",
+     "datavalue": {
+      "value": {
+       "time": "+1683-02-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8238$9F2B61AB-DB8A-4419-BBD9-90EE29E5FD76",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "47bb478b407ba814f8b41fc33d5956802ff4e5de",
+     "datavalue": {
+      "value": {
+       "time": "+1748-10-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8238$B907ADFA-B633-4880-816E-54C2901BE5E7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "da8e99d453b888ee954b9e3b3370c757c9bf0c1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2029,
+       "id": "Q2029"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8238$61B29DB3-5FFF-424F-A8B5-8FC72B4BA912",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

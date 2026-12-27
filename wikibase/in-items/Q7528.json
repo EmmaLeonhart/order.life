@@ -1,0 +1,105 @@
+{
+ "pageid": 40484,
+ "ns": 860,
+ "title": "Item:Q7528",
+ "lastrevid": 305309,
+ "modified": "2026-12-27T03:25:25Z",
+ "type": "item",
+ "id": "Q7528",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Śāntanu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "character from Indian epic Mahabharata"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7528$E166D710-3454-4BC3-B8C3-5AFE53D86B29",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e1ed4d0ff048c8ab1961f0f19418ba6dc5cc4274",
+     "datavalue": {
+      "value": "Q1973947",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7528$93B7CA6E-5A1D-4840-8981-EAC06931DC42",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a221d7cb962f83d2887a6d726938cc34cc12518e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1503,
+       "id": "Q1503"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7528$9A75A655-B0B9-4AFA-BFC8-BB56512C9A9F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b954ad3396e2a19306237616e0639dfafd52a285",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7529,
+       "id": "Q7529"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7528$7C8F62F0-625A-45B9-982B-B0B47C5888DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

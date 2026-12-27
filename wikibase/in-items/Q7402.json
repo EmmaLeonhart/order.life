@@ -1,0 +1,105 @@
+{
+ "pageid": 40358,
+ "ns": 860,
+ "title": "Item:Q7402",
+ "lastrevid": 304758,
+ "modified": "2026-12-27T02:17:11Z",
+ "type": "item",
+ "id": "Q7402",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vālī"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure in the Ramayana. Elder brother of Sugrīva; father of Angada"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7402$10B23AC9-38B8-438C-9BA9-43130E5C6B24",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "56a6332c0e2b8218b8cfb2de5f8c3d817ae6b350",
+     "datavalue": {
+      "value": "Q4390883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7402$4F4AB5B6-1131-4337-A417-9DA633C8586B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fabf4dbc98ecd08454fab3694e2240afe9339758",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1315,
+       "id": "Q1315"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7402$0579E265-3162-40B5-9ED0-DB53F3121BF9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "33f8c00ad643e82c0a99ddd39dbb328895769b02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1360,
+       "id": "Q1360"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7402$8ED86349-198D-4632-AD59-9B9CA0D99FE2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

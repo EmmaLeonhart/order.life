@@ -1,0 +1,153 @@
+{
+ "pageid": 41175,
+ "ns": 860,
+ "title": "Item:Q8219",
+ "lastrevid": 306474,
+ "modified": "2026-12-27T05:53:54Z",
+ "type": "item",
+ "id": "Q8219",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arthur Reuel Tolkien"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of J. R. R. Tolkien"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8219$32C428BF-4299-49BF-8E62-F0FEC179A294",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3ce76f8c78cd26603811dfe678e73f8a6c385fc8",
+     "datavalue": {
+      "value": "Q76335458",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8219$C6475242-B261-450C-9C04-568BCEEC328A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f50039fb620836d5565079a4eb84a94923e386f1",
+     "datavalue": {
+      "value": {
+       "time": "+1857-02-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8219$EA66AAF7-7115-439B-B37C-AD41A3C10C8D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "af87415a460e12cf4d8d3ec38cb5201fa35f4d18",
+     "datavalue": {
+      "value": {
+       "time": "+1896-02-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8219$225FA688-B7F2-4CFC-9590-A9FCC8FE2FDE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f329afb1664821dbebb91b58f80bd5091dad5a40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8094,
+       "id": "Q8094"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8219$C6E28705-CC19-4FE6-83A0-FB96FF098B2E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6073d5d325560cfbc9a21cb1a1f78e3b55055c2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2295,
+       "id": "Q2295"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8219$877B997D-1A82-4D4E-B7F0-F6DE387E757D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40394,
+ "ns": 860,
+ "title": "Item:Q7438",
+ "lastrevid": 305154,
+ "modified": "2026-12-27T03:06:32Z",
+ "type": "item",
+ "id": "Q7438",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vladislaus II of Bohemia and Hungary"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Bohemia and Hungary (1456-1516)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7438$27C4B7EB-18AA-4D5E-9480-4116708CBCFA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "13995ba6c76bdbd29fa946f5f8cb434355c50690",
+     "datavalue": {
+      "value": "Q155599",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7438$798C8D4B-2106-4069-B5A9-136884FE9CBE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cdef27c97352fb7e751e07d65a436f7158a6956c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2111,
+       "id": "Q2111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7438$81FEAEEC-2971-491E-80B9-F320A0E38039",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d719effa306fbe3b03ad9127baec75b0196a73a8",
+     "datavalue": {
+      "value": {
+       "time": "+1456-03-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7438$3AE6A4B9-6689-4B1E-878E-B42370586539",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a91d8c9c51329778d8c095e93a31846fe595e7a6",
+     "datavalue": {
+      "value": {
+       "time": "+1516-03-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7438$D2A4A210-9241-4BBD-99B3-FC2D431C44D2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cc9ef3f29a7ea07fad21e9e9f52a6ee430d4ffb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7468,
+       "id": "Q7468"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7438$0E187613-4BB3-4B5F-8D19-A7C50BDBC7DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

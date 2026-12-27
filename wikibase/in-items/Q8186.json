@@ -1,0 +1,84 @@
+{
+ "pageid": 41142,
+ "ns": 860,
+ "title": "Item:Q8186",
+ "lastrevid": 306441,
+ "modified": "2026-12-27T05:49:56Z",
+ "type": "item",
+ "id": "Q8186",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yang Zhaofang"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Yang Tingyun"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8186$78A933EE-0CF0-4257-A184-FA42FF700BBC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f423cefcfb62b5fd998a6e2b1dac0d3692f2339",
+     "datavalue": {
+      "value": "Q45548333",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8186$CA3B40D4-60B6-4302-8B2C-88B22A7590EE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f084026be69457d3a85a3226ca0476de8435cd80",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2151,
+       "id": "Q2151"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8186$34B95595-9754-48B1-AA1E-410E56805783",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

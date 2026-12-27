@@ -1,0 +1,132 @@
+{
+ "pageid": 40989,
+ "ns": 860,
+ "title": "Item:Q8033",
+ "lastrevid": 306288,
+ "modified": "2026-12-27T05:30:58Z",
+ "type": "item",
+ "id": "Q8033",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Giulia Ammannati"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Galileo Galilei mother"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8033$65692684-DB72-42CF-833A-52A235EF098D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5f758cb3f62a754783c1e79934e43ca0dad0ece2",
+     "datavalue": {
+      "value": "Q3769231",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8033$E41C5ED3-2B84-4D14-AD22-7820581557B4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4f52080a1ba8258189aca73b430efc9eabee8eb4",
+     "datavalue": {
+      "value": {
+       "time": "+1538-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8033$902E6F28-D9EA-44AC-8890-48F34B8D5F77",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4b6474535512c61047df0fabfe112224b4edcdd6",
+     "datavalue": {
+      "value": {
+       "time": "+1620-08-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8033$DD373004-8F70-44F5-B3FE-0F0F582EA8E7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "115254b22f58ef134767c0e1edcad3fc4cf45cd2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2167,
+       "id": "Q2167"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8033$E22DE7BE-2F59-4366-B07B-217B120B4999",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

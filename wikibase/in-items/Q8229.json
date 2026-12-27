@@ -1,0 +1,132 @@
+{
+ "pageid": 41185,
+ "ns": 860,
+ "title": "Item:Q8229",
+ "lastrevid": 306484,
+ "modified": "2026-12-27T05:55:07Z",
+ "type": "item",
+ "id": "Q8229",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Juliet Macpherson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of James Macpherson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8229$211DC760-8292-46F5-B167-4325D7D18417",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5cbf024bee86592dd31afb8dfd5fc9bb5ee41ded",
+     "datavalue": {
+      "value": "Q96080904",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8229$1C337688-3566-4EC2-A7FA-29046069C20B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "03796d49c045f7ff7fb3e6b8f3e7b9e0cc1294a4",
+     "datavalue": {
+      "value": {
+       "time": "+1776-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8229$5DF4C214-341C-4A67-B6AE-24D70DC779B8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6e21a990037296fd3484cdff7e73ecc339984096",
+     "datavalue": {
+      "value": {
+       "time": "+1850-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8229$744B97C2-370C-4375-960B-1CAFBB173CC4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "91c0c34adc619b93efe2f9a7c8d168b2c27c2d35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2243,
+       "id": "Q2243"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8229$66720F3B-6098-432A-9DE9-EE38B8B438D5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

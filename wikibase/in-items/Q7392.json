@@ -1,0 +1,150 @@
+{
+ "pageid": 40348,
+ "ns": 860,
+ "title": "Item:Q7392",
+ "lastrevid": 305416,
+ "modified": "2026-12-27T03:43:01Z",
+ "type": "item",
+ "id": "Q7392",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ruqayya bint Muhammad"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Muhammad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7392$3452D51D-B2A4-4715-8A62-5782E1F9EC41",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c27cda3ac00bea8f96323e021c59ff188f5abf3d",
+     "datavalue": {
+      "value": "Q2300129",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7392$BEA18EA2-78F9-4CA7-A129-F16C224D631A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c3c62dc21b6f31ff0f1c12a10935bbd4e27cefa7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1724,
+       "id": "Q1724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7392$011CDDFE-D1CC-4CB3-B64C-31BABDBE641E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b83c60a8c9f24306e3b342335009faea820d9cd9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1725,
+       "id": "Q1725"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7392$7A17266A-A234-4933-9181-0C18ED7806F9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5204ca839cbe1d00d6f538216e70291d6fbefd33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1730,
+       "id": "Q1730"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7392$7220A7D8-549F-458E-A83F-AF45BA2DE183",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "afaa26da66e141a09292cf548f771cf925b5b5e2",
+     "datavalue": {
+      "value": {
+       "time": "+0624-03-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7392$48D50042-DB64-450D-B0FC-AB65DFF64C63",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

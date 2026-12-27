@@ -1,0 +1,153 @@
+{
+ "pageid": 40546,
+ "ns": 860,
+ "title": "Item:Q7590",
+ "lastrevid": 305777,
+ "modified": "2026-12-27T04:28:05Z",
+ "type": "item",
+ "id": "Q7590",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mehmed V"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "35th Sultan of the Ottoman Empire (1909–1918)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7590$31F2223E-98FF-424E-95DC-D46B4B998CBC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fd0c844ad609ab9e29a17111799f6822ec6372c6",
+     "datavalue": {
+      "value": "Q151494",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7590$58AD82C7-6600-4A92-8D3F-81C10D23F477",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6d4bdf9789fa8f3fb0a855c2beafb9a7313f1041",
+     "datavalue": {
+      "value": {
+       "time": "+1844-11-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7590$E05046A6-E300-4EC1-9165-D75BBFD075E8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8fbdca18d611c41bc1734e9fd3a37e1309f87f04",
+     "datavalue": {
+      "value": {
+       "time": "+1918-07-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7590$1DB6A75F-066C-4DF3-B05B-3A2868B2E912",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "0be366625f220c58a341378f6c1ffb42a2657481",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2405,
+       "id": "Q2405"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7590$4C41CAA1-E41B-460F-A377-8DC1FCDF1F3B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "76001465ebfb8be92e908c26f1d4824ae86607c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7733,
+       "id": "Q7733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7590$387C0A4A-052A-46D6-8FDD-61646E591C85",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

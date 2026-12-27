@@ -1,0 +1,153 @@
+{
+ "pageid": 40958,
+ "ns": 860,
+ "title": "Item:Q8002",
+ "lastrevid": 306725,
+ "modified": "2026-12-27T06:24:22Z",
+ "type": "item",
+ "id": "Q8002",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Phaenarete"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Socrates"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8002$C6D7923B-68D1-46DB-9E4C-CBA3508EC7B6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "96217d175a30ee16042c842e8dc865c6659f02ae",
+     "datavalue": {
+      "value": "Q2263186",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8002$84F1A068-F4B8-439C-A060-522AE391A2DE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "17a10d295ba7a764445a9f9173f9d93bf5a17ab0",
+     "datavalue": {
+      "value": {
+       "time": "-0460-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 6,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8002$C283FD57-59D1-4CB5-9CB1-CF3D802D483F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "edf7b52da36c135f842d7a47fb2d9a2f78961606",
+     "datavalue": {
+      "value": {
+       "time": "-0470-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8002$DD90F8F2-D6F0-4A85-B8EA-3E513BF28B66",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d1902abc20dfb6ad6327c41159136e820fde9d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1415,
+       "id": "Q1415"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8002$62F1D3BD-B932-4828-898A-BBA296DA7849",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2acc9dc88f596e7fd50770b103f7964a83557070",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8003,
+       "id": "Q8003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8002$34AC0D07-F2CF-4011-925B-C3F71E684082",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

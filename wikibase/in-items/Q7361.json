@@ -1,0 +1,129 @@
+{
+ "pageid": 40317,
+ "ns": 860,
+ "title": "Item:Q7361",
+ "lastrevid": 305393,
+ "modified": "2026-12-27T03:38:26Z",
+ "type": "item",
+ "id": "Q7361",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agnes of Waiblingen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Duchess of Swabia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7361$B826BD53-4447-41C0-AE88-4CAF47DF864B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "15aa0f80cb77761b54d7474ebc314fa0fa5905d0",
+     "datavalue": {
+      "value": "Q242187",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7361$23F6DDBD-4E20-4ED0-94FA-C256307B23FD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "30a4bf25379b605d4a134c153367aa10b963ab11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2076,
+       "id": "Q2076"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7361$441EAFEB-4BFA-454F-BE99-27D6FA11C592",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "87478197b6b819afac0458842164ac3d8a1cda00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1852,
+       "id": "Q1852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7361$C1ADA904-B6D5-4893-961B-B211A39D11A7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1122a0f7779174a3547638515f9ff4d944f49f7e",
+     "datavalue": {
+      "value": {
+       "time": "+1143-09-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7361$A1D60CB3-1071-41F9-A287-877BCD4E97D5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

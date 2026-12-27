@@ -1,0 +1,84 @@
+{
+ "pageid": 41254,
+ "ns": 860,
+ "title": "Item:Q8298",
+ "lastrevid": 306553,
+ "modified": "2026-12-27T06:03:22Z",
+ "type": "item",
+ "id": "Q8298",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "James Edward Jesup"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Jesup"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8298$93474C46-403C-4BCD-ABD8-9424F82D6273",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5f7f9473dd8bd5d5e93407a3420ad8582d3d8532",
+     "datavalue": {
+      "value": "Q126280616",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8298$49D47B70-1130-4E3A-9DD4-CC3B76AAD7A0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "894811509255ba3388f5ee0dc2355b1e8c89599a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2054,
+       "id": "Q2054"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8298$C2C8B2CB-904A-42DF-BD49-647D80CAD6DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

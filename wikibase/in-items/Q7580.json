@@ -1,0 +1,105 @@
+{
+ "pageid": 40536,
+ "ns": 860,
+ "title": "Item:Q7580",
+ "lastrevid": 305125,
+ "modified": "2026-12-27T03:02:56Z",
+ "type": "item",
+ "id": "Q7580",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Matamatsukutamanomurahime"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Ōkuninushi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7580$A8DE1939-BD26-4688-94C5-F6D7740D4810",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ff33b816f3038760248f51601a46697ed7ee8127",
+     "datavalue": {
+      "value": "Q138034152",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7580$D6AB9CE8-4753-4E8C-AEDA-354896E37597",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "78e218906d3166227cba2927c77fc9a091182932",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7475,
+       "id": "Q7475"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7580$5B7D9655-65FA-46BE-90D3-3DA4F9C9C532",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7760e30e263aeb654c990a47fd9ef8087f9f3d5d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7561,
+       "id": "Q7561"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7580$5788025B-198E-4231-95ED-17C0092389B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40367,
+ "ns": 860,
+ "title": "Item:Q7411",
+ "lastrevid": 305429,
+ "modified": "2026-12-27T03:45:30Z",
+ "type": "item",
+ "id": "Q7411",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Evochildis of Cologne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "first wife of Clovis I, frankish princess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7411$B7D60DAF-E9F8-46B6-9125-759C779760E2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "04649a0b287d2981cefa0ce429acb253d9a91bbb",
+     "datavalue": {
+      "value": "Q22923954",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7411$1B2D2194-250A-49A5-B221-F4C76DC22018",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "12968ac3b2971bc3107d0280d1d7aeb2089f2348",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1692,
+       "id": "Q1692"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7411$9DE526CA-33DD-4553-A8E2-5650272707ED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "69ecd6fb72f659341a3c4c238e58ff2f8f85c9da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1760,
+       "id": "Q1760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7411$763EAD6A-AA54-4E38-A553-88BD151756BD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bf28bb407709b5fe52d846f339b4d4fac3de3979",
+     "datavalue": {
+      "value": {
+       "time": "+0500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7411$51DAAA74-CDCB-4B6E-9BC7-607714AC1F3B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

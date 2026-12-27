@@ -1,0 +1,153 @@
+{
+ "pageid": 40592,
+ "ns": 860,
+ "title": "Item:Q7636",
+ "lastrevid": 305487,
+ "modified": "2026-12-27T03:52:39Z",
+ "type": "item",
+ "id": "Q7636",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wiracocha Inca"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "9th Inca Emperor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7636$CC8F37C9-130E-4AEA-95E4-29EE139A1C2C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "46657beb755e4d421f8b00c19114c45c053e4f70",
+     "datavalue": {
+      "value": "Q377964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7636$1CF32AD6-EF3B-4AA5-B531-5CA603F01209",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fd5b439513a73434241fd8652814f09034cb9368",
+     "datavalue": {
+      "value": {
+       "time": "+1500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7636$D5E4B5F0-6970-45A9-B748-95FDE31A3A52",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c1b7c0eb1d35d8a8dcf9fa297781be508c6d67eb",
+     "datavalue": {
+      "value": {
+       "time": "+1448-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7636$9F244580-6E1B-4D0A-AC51-0278E639EE68",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e56e3092fa4418bfdea1dd0dfdcbcf7976b10487",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7634,
+       "id": "Q7634"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7636$6CFBB1F6-DD4B-460E-B739-0F35C920B534",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "46d1acd43b3f8addb3e17188735e7d63e80909fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1964,
+       "id": "Q1964"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7636$080E95B3-8EED-44B7-A06A-8E5886618289",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

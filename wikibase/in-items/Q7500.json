@@ -1,0 +1,153 @@
+{
+ "pageid": 40456,
+ "ns": 860,
+ "title": "Item:Q7500",
+ "lastrevid": 305269,
+ "modified": "2026-12-27T03:20:36Z",
+ "type": "item",
+ "id": "Q7500",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "PU-Sarruma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hittite king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7500$FBEF27A4-5664-4637-BDE3-C9274BEF3ED3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f68268eac5e0c77c121eccadb9953633f999672a",
+     "datavalue": {
+      "value": "Q599176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7500$035FBDC0-AB14-4CF0-A130-30FDEB7B97AF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e58c6af999c0dc8e2a4c49052067a08079909386",
+     "datavalue": {
+      "value": {
+       "time": "-1650-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7500$1BA901C6-C7B7-4FA5-965F-BBA4EA4BAE5E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c6971766ab6deef1a3693c57c305ac57620c036a",
+     "datavalue": {
+      "value": {
+       "time": "-1700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7500$A6B80341-4680-4A35-8368-70537B05A8CE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ca87becadcb0026585613b05fc85f5a7238adffc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7568,
+       "id": "Q7568"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7500$C2F89E1B-E798-4B68-B950-46CE6F5137BB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "73d34f15e229f31e7e2c51df18b5fc6cad01fec6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7506,
+       "id": "Q7506"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7500$F449E9D4-724B-4E1C-A78D-05399C62D9EB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

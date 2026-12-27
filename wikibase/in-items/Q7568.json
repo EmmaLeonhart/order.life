@@ -1,0 +1,105 @@
+{
+ "pageid": 40524,
+ "ns": 860,
+ "title": "Item:Q7568",
+ "lastrevid": 305113,
+ "modified": "2026-12-27T03:01:30Z",
+ "type": "item",
+ "id": "Q7568",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tudhaliya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hittite king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7568$317C258C-9DF4-4B58-89D3-68E7762A7A35",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f5a2491b681dcb880604d740324f6e7edf094ff3",
+     "datavalue": {
+      "value": "Q15764706",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7568$96818723-8C9E-40CB-B4B9-4D3D51F4BC90",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1f0f636606a69f19281cff0f2bcbf91214f06f99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7500,
+       "id": "Q7500"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7568$572091D1-B5AD-4F00-B5F4-E2CC69A1833F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4628fe1a69c35e0e7ed20cbf880f43c90911f9e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1333,
+       "id": "Q1333"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7568$F33E1EF6-58BC-4C3A-A2CD-A98176026C7B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

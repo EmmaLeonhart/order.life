@@ -1,0 +1,108 @@
+{
+ "pageid": 41261,
+ "ns": 860,
+ "title": "Item:Q8305",
+ "lastrevid": 306560,
+ "modified": "2026-12-27T06:04:11Z",
+ "type": "item",
+ "id": "Q8305",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bibi Amro"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Angad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8305$E2CBF595-F56B-479C-94A5-50AD87B87C04",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "97b397c35d7470add04fb6e8fe8b8f974b7c029d",
+     "datavalue": {
+      "value": "Q131411231",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8305$28E84234-F9A8-4E6E-ABD5-E9D7AF7FBB04",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "be944b4bd12eaa35f7b4cd0b71d341a2ca968cea",
+     "datavalue": {
+      "value": {
+       "time": "+1526-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8305$B4810D11-37F3-4D24-BF81-5372347F476E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f8a1f044e3bed8c1406381040a3699923f41c520",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2097,
+       "id": "Q2097"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8305$BDCBCA1F-42E5-48F8-8051-A0888BF6F31F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

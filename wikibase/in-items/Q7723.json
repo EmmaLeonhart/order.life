@@ -1,0 +1,153 @@
+{
+ "pageid": 40679,
+ "ns": 860,
+ "title": "Item:Q7723",
+ "lastrevid": 305991,
+ "modified": "2026-12-27T04:54:14Z",
+ "type": "item",
+ "id": "Q7723",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Catherine Willis Gray"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Relative of George Washington"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7723$5F13B2F9-EF4E-4810-808F-916C345D2E04",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09aa3822c9da719bdb39eaec30cdc91c2a9da10d",
+     "datavalue": {
+      "value": "Q5052977",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7723$EA557CEE-55BF-4463-BA9A-6FAA2E769551",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b1c210265bb220487d87461f39c56dadd80e571e",
+     "datavalue": {
+      "value": {
+       "time": "+1803-08-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7723$8EE6FDEB-56B6-40C3-896A-6D51757C3316",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c32e3f769557bd2ac001efed0e6e9649a24e8da5",
+     "datavalue": {
+      "value": {
+       "time": "+1867-08-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7723$DDBE97DB-10F3-43FD-A19E-1243C335E811",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a82d3cf4dc43dc6526a510a73e81247aae1ca039",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7661,
+       "id": "Q7661"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7723$73DF8D9B-6AC2-4F70-AD57-D569E240340B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "afe826d67b1ad2cfc5d65dc332f0b087f3737340",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7795,
+       "id": "Q7795"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7723$AEFBF5C6-B7D1-47F7-B465-973AB73CF1DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

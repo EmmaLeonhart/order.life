@@ -1,0 +1,153 @@
+{
+ "pageid": 40434,
+ "ns": 860,
+ "title": "Item:Q7478",
+ "lastrevid": 305236,
+ "modified": "2026-12-27T03:16:34Z",
+ "type": "item",
+ "id": "Q7478",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Túpac Inca Yupanqui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "12th Inca Emperor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7478$EC2BC0B3-41A4-44EB-81CD-9E745C1473DB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5348979d2f2ffece1f545adf658b5679b25d8a92",
+     "datavalue": {
+      "value": "Q311415",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7478$66839A57-910E-4CA8-87FE-A6A8CC36E79E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0eb8e55aba495f46b0e802e1bcb1e04276f669d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1964,
+       "id": "Q1964"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7478$514FF481-A530-47E7-8B2A-E8F2C2481221",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "266db3eda75ce2d7a05f0ae7afdf420d9ae577fd",
+     "datavalue": {
+      "value": {
+       "time": "+1441-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7478$8D6C2904-32C1-416A-9458-23A069B4DF89",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ab8765a573f80f670c6f2c777d71af0705ecae62",
+     "datavalue": {
+      "value": {
+       "time": "+1493-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7478$6334E505-F1D7-4756-B005-D29523253FE9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f01d4552fccd0a8844f91ef70fa18dd75bbdf652",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7479,
+       "id": "Q7479"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7478$0A69FD40-DDF4-4E52-A933-4074DCB835B1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

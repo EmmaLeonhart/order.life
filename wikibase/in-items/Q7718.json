@@ -1,0 +1,153 @@
+{
+ "pageid": 40674,
+ "ns": 860,
+ "title": "Item:Q7718",
+ "lastrevid": 305985,
+ "modified": "2026-12-27T04:53:29Z",
+ "type": "item",
+ "id": "Q7718",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anni Swan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Finnish writer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7718$9BBDD9C6-FB00-4756-9CFB-2372F77349DB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "87f9f013eb4c414839ffb8350c14be2093825953",
+     "datavalue": {
+      "value": "Q4769173",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7718$A0BDE9C5-7CD9-48BB-8349-3740520A165A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b1467f23891a12843fd21d3b54648c41ac3bb322",
+     "datavalue": {
+      "value": {
+       "time": "+1875-01-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7718$4408FAAF-FAD6-44BC-B8D9-1905525CD89D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9a3f15f21d27f6b9f058d1825b367b6494448dab",
+     "datavalue": {
+      "value": {
+       "time": "+1958-03-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7718$1D92A876-F737-4CE5-A4A3-794167DBBCAE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "08ec751bc6297a77c544dd54df95d2520a2e4ffc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7770,
+       "id": "Q7770"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7718$176F7C13-0E24-4F29-BD05-F6249CC5CFAD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7e66196bca5f4d43bec35e96d9acd27bac666a7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7771,
+       "id": "Q7771"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7718$EA93214F-B7DD-42FD-A4E4-330087B6BE12",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

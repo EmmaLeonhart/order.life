@@ -1,0 +1,84 @@
+{
+ "pageid": 41152,
+ "ns": 860,
+ "title": "Item:Q8196",
+ "lastrevid": 306451,
+ "modified": "2026-12-27T05:51:08Z",
+ "type": "item",
+ "id": "Q8196",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Reginald Annan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(est. 1904 - uncertain 1995)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8196$B18460B2-1A44-4D0B-8CF9-ED51E4399A49",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3c0c77db9a4203c4d324977853617149b0c29407",
+     "datavalue": {
+      "value": "Q56161718",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8196$3C52DE8A-7C8C-4054-A5A9-384618565FF5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cb92a9e3a91088ca428a25c80015611e40f3a4a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2601,
+       "id": "Q2601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8196$6FC8D210-3165-49B0-8BDF-74CC9698ED6A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

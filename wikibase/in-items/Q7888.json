@@ -1,0 +1,153 @@
+{
+ "pageid": 40844,
+ "ns": 860,
+ "title": "Item:Q7888",
+ "lastrevid": 305739,
+ "modified": "2026-12-27T04:23:16Z",
+ "type": "item",
+ "id": "Q7888",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vera Nikolaevna Tretyakova"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Alexandra Pavlovna Botkina"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7888$4C15C381-91EA-48BE-A70B-DD709768659B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e35fb4562ba4bb25968baf38135c5b85d1668228",
+     "datavalue": {
+      "value": "Q114643883",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7888$EF2BAD7D-C474-43C4-9E35-54FB51A10188",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a23915be1f227f36c2138ffc0b3dd0e164c3d868",
+     "datavalue": {
+      "value": {
+       "time": "+1844-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7888$D2661827-3430-4BFA-822C-C5CC6686D232",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "96b2b8a3bf2bf0065ad2ba213c93a2967631f0cf",
+     "datavalue": {
+      "value": {
+       "time": "+1899-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7888$5A63F08C-9264-4464-8FF9-2FBBDAC6D88A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b8732514b4b4ac441a8ffaeb0b34d2194aec3997",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7803,
+       "id": "Q7803"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7888$27DD6E55-2F5A-491A-8992-CFB39E00AE83",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d82fa9cd0459496c279a64ec9284b8a8c6a61e45",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7827,
+       "id": "Q7827"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7888$21E88AF5-9C1E-4437-AFB2-F0CB590E82BA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

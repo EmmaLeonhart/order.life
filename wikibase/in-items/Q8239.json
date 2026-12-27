@@ -1,0 +1,84 @@
+{
+ "pageid": 41195,
+ "ns": 860,
+ "title": "Item:Q8239",
+ "lastrevid": 306494,
+ "modified": "2026-12-27T05:56:17Z",
+ "type": "item",
+ "id": "Q8239",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caelius Calvinus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "governor of Cappadocia during the reign of Commodus as well as possibly the father of Roman emperor Balbinus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8239$B3F6ABB8-2D2D-4053-B014-BAA4982CB6D5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "87603e1f48a33e3fc680cacb6d32d1689539fec7",
+     "datavalue": {
+      "value": "Q100234015",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8239$D8007ED7-A409-4C3D-BE2A-9B2BE26A16EA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0e741bc9276a177e49f2092f0bd9fed5b1fb7c41",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1663,
+       "id": "Q1663"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8239$7CFA532E-DE38-40AF-B9CB-2221836C1D26",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

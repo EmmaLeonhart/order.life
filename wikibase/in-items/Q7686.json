@@ -1,0 +1,105 @@
+{
+ "pageid": 40642,
+ "ns": 860,
+ "title": "Item:Q7686",
+ "lastrevid": 305936,
+ "modified": "2026-12-27T04:47:32Z",
+ "type": "item",
+ "id": "Q7686",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quintus Fabius Maximus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman consul in 213 BC"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7686$7C0EE282-BED0-4167-9C3E-1F861D80676D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ab4173a0c9645d0d037c0a356b9ee9d6ca9321ad",
+     "datavalue": {
+      "value": "Q1767765",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7686$D8AE584B-4DB2-4041-9F4C-D1D2F9775A1B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5810481f0fe76e07627d5ed86c30fcedbed1cc0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1541,
+       "id": "Q1541"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7686$EF5E9798-8362-4BFA-8E67-2989E0A95C68",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6559fb5decc32b94e12d48ead6272ea56a0885db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7773,
+       "id": "Q7773"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7686$FA92BEE8-520D-4ADF-8F4A-E843E10E48E2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

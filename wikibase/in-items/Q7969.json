@@ -1,0 +1,84 @@
+{
+ "pageid": 40925,
+ "ns": 860,
+ "title": "Item:Q7969",
+ "lastrevid": 306224,
+ "modified": "2026-12-27T05:23:06Z",
+ "type": "item",
+ "id": "Q7969",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mundzuk"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hunnic prince (368-434)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7969$00F725DF-CB88-4C10-842B-6671B7D23F0F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "abaef086bf198ab4637a85719add49464fc3cf15",
+     "datavalue": {
+      "value": "Q837911",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7969$E98AC065-A0DF-4A8D-A03D-A30732023633",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1783e3c80b8eec79f20df5465b36c65175c45cf5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2072,
+       "id": "Q2072"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7969$567204F8-8A5A-4ADA-89E7-CD18F3B1112F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

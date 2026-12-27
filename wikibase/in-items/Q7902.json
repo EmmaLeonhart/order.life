@@ -1,0 +1,105 @@
+{
+ "pageid": 40858,
+ "ns": 860,
+ "title": "Item:Q7902",
+ "lastrevid": 305753,
+ "modified": "2026-12-27T04:25:03Z",
+ "type": "item",
+ "id": "Q7902",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Þórður Skúlason"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Skúli Egilsson and father of Böðvar Þórðarson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7902$0FC6DC29-1BBD-4EE7-A3BC-26B5F59B320B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0b3ae334570051b7c03d281f1e723562ef721994",
+     "datavalue": {
+      "value": "Q133796433",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7902$CF5C829D-7B14-4B6B-BEA6-E45CD13E7C28",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "240681d688297b70689c9ba5a7e3ccb48c69ad87",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7784,
+       "id": "Q7784"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7902$B5FF6558-AD6C-4CFD-80CC-7F35E8E95361",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "07b00987da05385e118878faa7d94d5d4d6aa511",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7901,
+       "id": "Q7901"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7902$C2DAF3C6-1271-465B-BCC8-E116F31714E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

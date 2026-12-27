@@ -1,0 +1,153 @@
+{
+ "pageid": 40661,
+ "ns": 860,
+ "title": "Item:Q7705",
+ "lastrevid": 305964,
+ "modified": "2026-12-27T04:50:56Z",
+ "type": "item",
+ "id": "Q7705",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Henriette de La Tour d'Auvergne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French noblewoman (1708-1728)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7705$F2301347-7407-4C63-8FDA-CE71682E5B16",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "741377b63afd3785a267b60256bb9c83ced4713c",
+     "datavalue": {
+      "value": "Q3847326",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7705$AF7E3130-50CD-45CE-A1BB-4AF00A974FAE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e08466c21319e0246e8c063c4ec71c9bf01c3612",
+     "datavalue": {
+      "value": {
+       "time": "+1708-10-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7705$80E9A23E-4DE3-434D-8915-81CF165457C7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e18cbd41c072f141a313bba00a602c20041ed93a",
+     "datavalue": {
+      "value": {
+       "time": "+1728-07-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7705$12A42B49-EA6C-449E-A991-A0DF89294F43",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a8a3ad6b56d8694081937798c4a94ae4063f1935",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7586,
+       "id": "Q7586"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7705$2767C234-420E-4D07-A481-56CAD4A837F9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "20587639dd11e0422941003713614e3cd453e8bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7846,
+       "id": "Q7846"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7705$A95EF60A-92BB-451B-B895-89C54FB9A403",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

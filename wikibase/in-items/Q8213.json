@@ -1,0 +1,129 @@
+{
+ "pageid": 41169,
+ "ns": 860,
+ "title": "Item:Q8213",
+ "lastrevid": 306468,
+ "modified": "2026-12-27T05:53:09Z",
+ "type": "item",
+ "id": "Q8213",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Eliza Hawkins"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(died 1903)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8213$56E26EB1-4961-464F-86D2-BD8538A6BB02",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6bbc4bf0f6f22950d58dbaa260bc1a2b855aa418",
+     "datavalue": {
+      "value": "Q76043072",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8213$7D0A9955-F6EA-4ECF-8C55-7B4CD5D5B291",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "009fcaf9a9f1968be3bf4459a82f1596f66636c0",
+     "datavalue": {
+      "value": {
+       "time": "+1903-01-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8213$098D3A20-0E7B-4435-BD87-CBEFA884CD39",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a02e9e22bdd72f8ca8c376eaf2fe734ba0f23611",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8071,
+       "id": "Q8071"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8213$82E21529-56E8-4047-90ED-795722BF84F4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "86c0858beac70e857a00375462182709ec8d989e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2380,
+       "id": "Q2380"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8213$0B35035B-D060-4F5A-B51A-17C54A9DF3A9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

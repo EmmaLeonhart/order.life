@@ -1,0 +1,105 @@
+{
+ "pageid": 41103,
+ "ns": 860,
+ "title": "Item:Q8147",
+ "lastrevid": 306402,
+ "modified": "2026-12-27T05:45:05Z",
+ "type": "item",
+ "id": "Q8147",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Barbara Koppernigk"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of astronomer Nicolaus Copernicus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8147$C30E6592-2451-4CEC-8422-C3A24D97B71B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4583433508743dad6866609fa67d8fee8e3d32c6",
+     "datavalue": {
+      "value": "Q20950518",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8147$BB8C6296-1321-400D-B1CF-D1CD459CE37E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "42beaf133e2700c61654f84d287ae0bf7d2aa053",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7916,
+       "id": "Q7916"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8147$68699DFB-7EFB-42FD-9E17-414A2D51CDC5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "087137f882a1a54fb15a2c7ee130498b2fbf4c02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2121,
+       "id": "Q2121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8147$A58BF13E-F733-4143-8BFE-1324AFA1BE5C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

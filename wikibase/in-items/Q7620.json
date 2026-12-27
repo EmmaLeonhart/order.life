@@ -1,0 +1,153 @@
+{
+ "pageid": 40576,
+ "ns": 860,
+ "title": "Item:Q7620",
+ "lastrevid": 305471,
+ "modified": "2026-12-27T03:50:43Z",
+ "type": "item",
+ "id": "Q7620",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Piero di Cosimo de' Medici"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian nobleman, father of Lorenzo the Magnificent (1416-1469)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7620$E1022D08-13DF-4806-BBE8-B3F5E1F9686B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "be2117c6157e8356892571dfcc3099de084f0003",
+     "datavalue": {
+      "value": "Q299663",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7620$0D0F7499-8037-40F0-AC38-E030ED516D45",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3f33a3bc8842a231509da5c4550d380d9803f74b",
+     "datavalue": {
+      "value": {
+       "time": "+1416-09-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7620$9A9B3CE4-3D5E-49A4-86DB-9BC5B99425B4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d19e01a9cd68f583332982e3f2ee18a2782da836",
+     "datavalue": {
+      "value": {
+       "time": "+1469-12-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7620$C1CFBF72-6B03-432B-AF57-0BD3DF56A083",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "76b48946a0ca43118f837abb6fc05e7d9774dec0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7601,
+       "id": "Q7601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7620$2BC2D73C-437B-479A-89E5-C68A07A15CA1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4adb7f0546f96746ae97e365068b435806b095e7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1936,
+       "id": "Q1936"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7620$32329FE7-B20C-4E9B-B842-AA5120DD1323",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

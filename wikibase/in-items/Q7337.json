@@ -1,0 +1,174 @@
+{
+ "pageid": 40293,
+ "ns": 860,
+ "title": "Item:Q7337",
+ "lastrevid": 305371,
+ "modified": "2026-12-27T03:34:03Z",
+ "type": "item",
+ "id": "Q7337",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vasili III of Moscow"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Grand Prince of Moscow and all Russia from 1505 to 1533"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7337$2406FD26-9C97-4219-82CB-1E068FAF6DC8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b4171126d63441fc618182a7697c5ec5cee5a1e2",
+     "datavalue": {
+      "value": "Q49686",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7337$F8D5ECC2-2719-4631-BD7F-2727992C470A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "db8a4d444d181fbc6f48331e92aacc5c1fa92c22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1975,
+       "id": "Q1975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7337$84A1B7A1-2D44-4FA6-9554-5936EB93B367",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c3e060faec024a1661e8cb32e0b69454e257d9d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1976,
+       "id": "Q1976"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7337$CA95252F-7F84-4498-A629-A9B5C5BF58B9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4edd5865d3b26783d831b38898bd04b36c47b61b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2174,
+       "id": "Q2174"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7337$0348F853-B346-46C6-9846-BBBBBC4C634D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "678d79e4b7029d62e4d6d1b0ede68736df7d5b4c",
+     "datavalue": {
+      "value": {
+       "time": "+1479-03-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7337$8616FE30-D642-4917-802A-E605A1C6F645",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f998af0db1044734041fd6c39b323b2f4ef4f68f",
+     "datavalue": {
+      "value": {
+       "time": "+1533-12-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7337$BE925BEE-42E8-4ED7-9924-8EC59E210D17",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

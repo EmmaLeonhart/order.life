@@ -1,0 +1,84 @@
+{
+ "pageid": 40834,
+ "ns": 860,
+ "title": "Item:Q7878",
+ "lastrevid": 305729,
+ "modified": "2026-12-27T04:22:04Z",
+ "type": "item",
+ "id": "Q7878",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dona Lucia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Arima Harunobu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7878$3F10CFCC-344B-44DF-9042-52C656D28668",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8a0f724d8462afd7f5a48935376f0c1b4d351cbf",
+     "datavalue": {
+      "value": "Q108057761",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7878$DC01AD22-8586-4C09-AFDA-4C5EDB10757E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "392d8c0a4819b2405e045c71d2d71a66f39b022f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7682,
+       "id": "Q7682"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7878$4B07702A-BF84-424D-8B45-8B1F3768A4F2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

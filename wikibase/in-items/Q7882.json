@@ -1,0 +1,105 @@
+{
+ "pageid": 40838,
+ "ns": 860,
+ "title": "Item:Q7882",
+ "lastrevid": 305733,
+ "modified": "2026-12-27T04:22:35Z",
+ "type": "item",
+ "id": "Q7882",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Margarethe, Herzogin von Münsterberg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "27 Dec 1501 - 26 Jun 1551"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7882$C66F581E-7078-4C55-B3C5-193553E6F072",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a6d83bcfbc54031c1413205c5d327b1f679f3e58",
+     "datavalue": {
+      "value": "Q108851932",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7882$C708BF02-9FE5-44FA-91C3-0B640B185991",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c8c5753071093de8a2393e9d739ec66973d380ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7656,
+       "id": "Q7656"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7882$51CF6E77-6E0D-4984-9140-74C3C53DFF72",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b306b66cba0dde69500704340ca08ae6dde4aa60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7881,
+       "id": "Q7881"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7882$D5DC32F3-F1A0-458D-A3E7-C2D6CD83B3E6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

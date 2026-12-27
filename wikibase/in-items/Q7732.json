@@ -1,0 +1,129 @@
+{
+ "pageid": 40688,
+ "ns": 860,
+ "title": "Item:Q7732",
+ "lastrevid": 306000,
+ "modified": "2026-12-27T04:55:19Z",
+ "type": "item",
+ "id": "Q7732",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Luis I de la Cueva"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Juan II de la Cueva and father of Beatriz de la Cueva y Benavides"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7732$75317C96-B8A6-4881-8FEA-ED8F85741908",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7069d629bfe3a49416baa7f8dfea9d5620cb88dc",
+     "datavalue": {
+      "value": "Q5983685",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7732$05EC2977-9566-4655-A3EA-98FA6CE3FC22",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8f4ed9330e8ab69bde3cc09bb3941ac8d393896b",
+     "datavalue": {
+      "value": {
+       "time": "+1520-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7732$B85DE9CE-B81F-43E0-87DE-148F28714A07",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "96c12f21f92adcda65936e78e65f6d84f47ce7f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7731,
+       "id": "Q7731"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7732$D4AD3A33-ABDE-465E-9902-1DF6F8CD5A2B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "acfd7137ef272647640adeaf75f028b51d5f24c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7779,
+       "id": "Q7779"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7732$198F9079-1C12-4B86-BA9B-5BDC2A34FD35",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

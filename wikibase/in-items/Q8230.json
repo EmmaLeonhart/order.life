@@ -1,0 +1,153 @@
+{
+ "pageid": 41186,
+ "ns": 860,
+ "title": "Item:Q8230",
+ "lastrevid": 306995,
+ "modified": "2026-12-27T06:57:36Z",
+ "type": "item",
+ "id": "Q8230",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Seymour G. Epstein"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Jeffrey Epstein"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8230$B6808E9A-3262-4AAE-A6A3-F3F49A1C5220",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4e24412f74ee86ba6375608a4c5d0343e0421c8d",
+     "datavalue": {
+      "value": "Q96176670",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8230$C2A847D7-A9EF-49F8-832C-2482603B5BEE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ff9939f2d89f4a81d04fa26f77b5ee5a82a14d44",
+     "datavalue": {
+      "value": {
+       "time": "+1916-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8230$CF3413EB-5196-4BDC-808B-3B7FE988B3F3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f399c3dc73bfa1359976b524553a85cba4677cd6",
+     "datavalue": {
+      "value": {
+       "time": "+1991-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8230$2F4E0C73-9411-456B-9549-2FB36BE66970",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a222b71ede687daa0d864f84ad971ea91bc69a0d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2729,
+       "id": "Q2729"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8230$4DB2DFF0-1C83-4152-A21E-BE40C52E3718",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1db294eb9e5a0bd5a40fcb3539a0c140e7698e62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8231,
+       "id": "Q8231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8230$A5E82407-6303-42DC-B27A-AEA44F0B3EDC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

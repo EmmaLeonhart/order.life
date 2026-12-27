@@ -1,0 +1,151 @@
+{
+ "pageid": 40608,
+ "ns": 860,
+ "title": "Item:Q7652",
+ "lastrevid": 305881,
+ "modified": "2026-12-27T04:40:54Z",
+ "type": "item",
+ "id": "Q7652",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Philippe Charles d'Arenberg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Duke of Arenberg (1663-1691)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7652$33C2DC01-5D0F-4F56-80C8-330D831FB9DC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "db33bae28b799cc446a4e716f91e011b99549aa6",
+     "datavalue": {
+      "value": "Q480113",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7652$14770F45-2F23-44FE-A06B-2948201D8ACB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bf325cebd5b1f4cdacd7f156c13b4c7b349aa4b1",
+     "datavalue": {
+      "value": {
+       "time": "+1663-05-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7652$8117C702-3639-433A-B6D4-68E982EF1768",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "417278936300f4fa0763724729ecf496855a9c93",
+     "datavalue": {
+      "value": {
+       "time": "+1691-08-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7652$01562A8C-00EA-4512-81FD-DF803197AA81",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "05d563ade33d34fbb99b285248831fa4ac561021",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7658,
+       "id": "Q7658"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7652$028AC522-2035-44F4-9CB9-B89C81023C56",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "758ebbd7ac83edd3c8fde30f6c8cfc815fb5c98f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7846,
+       "id": "Q7846"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7652$92456AE8-5B58-400A-B7CD-9BAFB2DE3F8E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

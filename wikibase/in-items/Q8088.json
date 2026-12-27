@@ -1,0 +1,105 @@
+{
+ "pageid": 41044,
+ "ns": 860,
+ "title": "Item:Q8088",
+ "lastrevid": 306831,
+ "modified": "2026-12-27T06:37:22Z",
+ "type": "item",
+ "id": "Q8088",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meng Mu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Meng Ke"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8088$8655CF58-8E18-42CF-AFB7-759BF71ECEE1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "87074990cf09bc04548de4928e0fd30b5c57e316",
+     "datavalue": {
+      "value": "Q8249129",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8088$B21E3A2E-8186-43D3-A03D-8CCB759BFB3D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6d02e9477f0285ad81a8bf6bb7ffb0c13a1fc122",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2146,
+       "id": "Q2146"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8088$94A73B91-D3DF-4567-B896-8054F9AD475A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ba21005542c4c464a319a08481cf9c505fa117a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8162,
+       "id": "Q8162"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8088$456F2391-7298-4C78-81AA-32D4E2A192CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

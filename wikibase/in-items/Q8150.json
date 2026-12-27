@@ -1,0 +1,153 @@
+{
+ "pageid": 41106,
+ "ns": 860,
+ "title": "Item:Q8150",
+ "lastrevid": 306901,
+ "modified": "2026-12-27T06:45:58Z",
+ "type": "item",
+ "id": "Q8150",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Johann Georg Kant"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Father of Immanuel Kant (1682-1746)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8150$248696F5-FF32-4BB4-9882-0A9DCCD04EE1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "aa074995ab04d0a413d5cd6f405c112f796ea078",
+     "datavalue": {
+      "value": "Q21179195",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8150$B2DB82B6-2A5A-42F2-B086-0284AA8EFC1B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7219c96cbf7757e8e9324846effebb21f4fb7d5a",
+     "datavalue": {
+      "value": {
+       "time": "+1682-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8150$B44CC975-3112-4D3A-97DA-346DB86BB662",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0b754df15585285cefe8d5859e4c234722737fec",
+     "datavalue": {
+      "value": {
+       "time": "+1746-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8150$932D37E0-9A67-4516-95A7-0BED09D9EE83",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c54c2aeffda808066c63a4d1264147937227785",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2231,
+       "id": "Q2231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8150$CA1EA07F-E82D-40E3-81DB-A427AC94A32F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b76ecfc072a21eaa5d3ec1439a95a6ed77071843",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8290,
+       "id": "Q8290"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8150$8F97BD6E-4345-46AE-9130-C5B285204DEE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

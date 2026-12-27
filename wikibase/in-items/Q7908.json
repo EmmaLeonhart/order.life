@@ -1,0 +1,129 @@
+{
+ "pageid": 40864,
+ "ns": 860,
+ "title": "Item:Q7908",
+ "lastrevid": 305759,
+ "modified": "2026-12-27T04:25:48Z",
+ "type": "item",
+ "id": "Q7908",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Feodora Andreyevna Golitsyna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Anna Belskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7908$0ECAB162-DC02-4ABC-B7C5-DD4C944ED70A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "38a8e4cf5650906e3c49f0239a0280d642327b1c",
+     "datavalue": {
+      "value": "Q138546688",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7908$0A5D8FA1-A53C-4D38-9ECE-FE316431AC4F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3f31c86a5fb449e5292b8cc8e520ad6cbc5e76de",
+     "datavalue": {
+      "value": {
+       "time": "+1651-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7908$B41F2E56-A45F-4B94-B369-69924CC94CB7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3088eab10ab86fa63b4a7d7b5c309728886db882",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7821,
+       "id": "Q7821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7908$F70185F4-516C-497F-9FBA-59E944856BB5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bdcbef5a327074e17fa6cdd97e2dbff5b8218def",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2171,
+       "id": "Q2171"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7908$62A91558-C542-4E89-8FA5-8F28A2C18B1C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

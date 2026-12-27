@@ -2,8 +2,8 @@
  "pageid": 30631,
  "ns": 860,
  "title": "Item:Q1900",
- "lastrevid": 295270,
- "modified": "2026-12-23T00:38:27Z",
+ "lastrevid": 304882,
+ "modified": "2026-12-27T02:32:54Z",
  "type": "item",
  "id": "Q1900",
  "labels": {
@@ -356,6 +356,25 @@
       ]
      }
     ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "969610a6eb200115af41e134bf77394954f7a4cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7380,
+       "id": "Q7380"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1900$B57DF14C-8D26-45EC-8426-BE6790496CF2",
+    "rank": "normal"
    }
   ],
   "P22": [

@@ -1,0 +1,153 @@
+{
+ "pageid": 40643,
+ "ns": 860,
+ "title": "Item:Q7687",
+ "lastrevid": 305937,
+ "modified": "2026-12-27T04:47:40Z",
+ "type": "item",
+ "id": "Q7687",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "María de Toledo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7687$C804586E-4EE5-4D08-88F5-654C4E741700",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7e91bf06ee5b238eca2a9632aa26a8fe8add2767",
+     "datavalue": {
+      "value": "Q1906620",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7687$F16E2F09-6152-406C-9CF2-8DB12D6C76B8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f5e24220a26266b32d08bdb78b91f8e724fda590",
+     "datavalue": {
+      "value": {
+       "time": "+1490-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7687$BFF75731-3D98-488E-BB20-2D7DB10BABD9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d1e5af75c9c984470a9f673be0d76132e32f4c90",
+     "datavalue": {
+      "value": {
+       "time": "+1549-05-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7687$0DEE78C6-1DDB-4086-833A-B2F84E95D61C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "311901c9d8f4001d3f1d5e5d78fe44deb91b4a4b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7646,
+       "id": "Q7646"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7687$89C50163-189B-4A83-99E7-5B7EEB2B3598",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b663293c710b111ee337798e2d410a20bd137111",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7886,
+       "id": "Q7886"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7687$0E15ED9B-B63B-451F-9DF8-C3958FFB90CC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

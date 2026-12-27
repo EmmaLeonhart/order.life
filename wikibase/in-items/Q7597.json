@@ -1,0 +1,105 @@
+{
+ "pageid": 40553,
+ "ns": 860,
+ "title": "Item:Q7597",
+ "lastrevid": 305792,
+ "modified": "2026-12-27T04:29:53Z",
+ "type": "item",
+ "id": "Q7597",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mayta Cápac"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "4th ruler of the Kingdom of Cuzco (Inca Emperor)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7597$33785F59-E6A1-413E-A5A4-D48D9314479F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9d94b16868fd64f0b27417b9848b465c07dac639",
+     "datavalue": {
+      "value": "Q165987",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7597$E3E90797-94E2-4049-8C36-86A6F36BB8A0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "65d1b45eb76d9a33dfab6d688791795f9a2627b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7595,
+       "id": "Q7595"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7597$43429A7F-D447-485A-B864-06D1AE97AF6E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4f0550427fcb07cfca58a677d502132af8cc4abd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7598,
+       "id": "Q7598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7597$3920FF47-E920-488B-9CDA-3B20429FA379",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

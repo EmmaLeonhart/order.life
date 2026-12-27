@@ -1,0 +1,153 @@
+{
+ "pageid": 41280,
+ "ns": 860,
+ "title": "Item:Q8324",
+ "lastrevid": 306579,
+ "modified": "2026-12-27T06:06:26Z",
+ "type": "item",
+ "id": "Q8324",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rudolf Gödel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "businessman in textile industry"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8324$715B2A15-4930-4686-8DE0-6575F2FEC45F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "719b5f25d9b1846ad9c9fbdaa91bf58f230c1caf",
+     "datavalue": {
+      "value": "Q139000384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8324$0396A504-632F-44C4-8DDD-838C4EFED4FE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3eb899f3e8a57e4dad9f0aafa08ae8eecca98651",
+     "datavalue": {
+      "value": {
+       "time": "+1874-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8324$ADC71692-BA28-4C0D-8CD5-20BCAEF23CF1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7191cbc21dd31d77b52d370c871201b42e5e4147",
+     "datavalue": {
+      "value": {
+       "time": "+1929-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8324$95D1E84D-1036-4ADE-97CE-9D3D0C3C0883",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "936a379609ee4c49162208f5d18038967afc1e2f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8311,
+       "id": "Q8311"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8324$F94D2A4F-3466-4C1A-BA40-D6C0989E5541",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "aca40c8eca67cc83ccff0c36fc216026400f6dd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2420,
+       "id": "Q2420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8324$75D1A70F-7B6B-48D8-9B32-D8F70BE6585C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40657,
+ "ns": 860,
+ "title": "Item:Q7701",
+ "lastrevid": 305957,
+ "modified": "2026-12-27T04:50:05Z",
+ "type": "item",
+ "id": "Q7701",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jane Randolph Jefferson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Jefferson's mother (1721–1776)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7701$6875AD0B-86E8-46C7-978C-3BF4F3C6DC30",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ded0f0ad4b524575b59a6a1476d4f5a37f9aeace",
+     "datavalue": {
+      "value": "Q3161892",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7701$AF6661D4-5DE3-451B-8E4A-A951B5636FB1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9791528d1320bbcf58bbc0350487282cea3393f2",
+     "datavalue": {
+      "value": {
+       "time": "+1720-02-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7701$5272907B-7431-4809-A51A-C228B33FA8F2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7d786a06484ef5a641ac17ea4135de46735a47ce",
+     "datavalue": {
+      "value": {
+       "time": "+1776-03-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7701$6927963E-DB14-40BE-8DE5-813A41E2AB37",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5e1730cd5e69572d7470f75482f7ac778f845506",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2027,
+       "id": "Q2027"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7701$597E56B5-5F65-4461-B4B5-D383DEA3958D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b301ffec2439657f8ef429476b8b7137ad554099",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7788,
+       "id": "Q7788"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7701$B03A1EF7-4780-4289-B67B-1A2D61A82D5B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

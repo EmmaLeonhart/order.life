@@ -1,0 +1,153 @@
+{
+ "pageid": 40921,
+ "ns": 860,
+ "title": "Item:Q7965",
+ "lastrevid": 306220,
+ "modified": "2026-12-27T05:22:37Z",
+ "type": "item",
+ "id": "Q7965",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Besarion Jughashvili"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Joseph Stalin (1850–1909)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7965$3BE390A7-354C-4F37-91BA-07BE1DCCD023",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f45019e754572777e97a2bb91d7ac666fe89949",
+     "datavalue": {
+      "value": "Q717406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7965$886F3F61-120E-46C9-B0FF-CB37A2189ACE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0db6e78c472ec8d653e43d6ea33546adea1ccf7e",
+     "datavalue": {
+      "value": {
+       "time": "+1850-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7965$B10DAEEB-B81E-4F6E-8F10-362429DD85A2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e5a2be3e2682cb5facbfcd75f6a8c8958417501c",
+     "datavalue": {
+      "value": {
+       "time": "+1909-08-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7965$6BBFE59D-6BB8-42B0-AA79-C29A05D2BB2C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fece132240dc79e8edb786625ea426f636fd6fd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7927,
+       "id": "Q7927"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7965$2BDDE622-4E55-4B3A-9AEE-0A02984C8B58",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b42fdad212d354c449f2e083d3ce933c021ed8c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2605,
+       "id": "Q2605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7965$8721A012-0FEA-43DC-9FBE-7E326D4297A7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

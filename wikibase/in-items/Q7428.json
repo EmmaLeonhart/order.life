@@ -1,0 +1,150 @@
+{
+ "pageid": 40384,
+ "ns": 860,
+ "title": "Item:Q7428",
+ "lastrevid": 305141,
+ "modified": "2026-12-27T03:04:58Z",
+ "type": "item",
+ "id": "Q7428",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Demetrius I of Macedon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of Macedon"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7428$DEB178B6-6E44-46AC-A59B-F947346BA930",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d772605e14aa588ebd56307f2eb1d23246e76da3",
+     "datavalue": {
+      "value": "Q59734",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7428$57F565AC-71E6-489D-942A-53B8D3399773",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "684002f6d35e21876631a982ed9f8e9ff31fc2ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1523,
+       "id": "Q1523"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7428$FEAA10F3-5DA7-4BD2-AB0B-C02AAFC9EAC2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1ddd05100ab0054ad97d414aa669ed4d825e105c",
+     "datavalue": {
+      "value": {
+       "time": "-0283-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7428$FBC2C6C3-B34B-40E4-8C22-20A773983B61",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7238a049451a2dbca86c415a7070cc5131a18622",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7494,
+       "id": "Q7494"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7428$0C34BBB0-98FC-4E76-808F-A41FF55AAC28",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c48ccd70f0669e6dd091a6d39009ce35a593e7a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7462,
+       "id": "Q7462"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7428$B617C0BF-9AEE-43AF-ABBD-8BE5F2BFC1B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

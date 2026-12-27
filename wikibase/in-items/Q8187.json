@@ -1,0 +1,84 @@
+{
+ "pageid": 41143,
+ "ns": 860,
+ "title": "Item:Q8187",
+ "lastrevid": 306442,
+ "modified": "2026-12-27T05:50:03Z",
+ "type": "item",
+ "id": "Q8187",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Li Cuiwei"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Li Zicheng"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8187$E13F6667-2FFA-45B7-B441-0B22CAB0F947",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "61b596e286452a698f5e4444730d8816ba4a6dc4",
+     "datavalue": {
+      "value": "Q45652888",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8187$3F7A258B-4081-4623-ACB6-D96016DB2EB2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ac82249878af707b3d3e2b99c2987542b76618c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2183,
+       "id": "Q2183"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8187$B185C111-56B7-4544-8754-18FDEEDFB5D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

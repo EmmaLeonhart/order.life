@@ -1,0 +1,153 @@
+{
+ "pageid": 40962,
+ "ns": 860,
+ "title": "Item:Q8006",
+ "lastrevid": 306261,
+ "modified": "2026-12-27T05:27:38Z",
+ "type": "item",
+ "id": "Q8006",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zübeyde Hanım"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Mustafa Kemal Atatürk (1857–1923)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8006$FE09E9FE-F873-41F0-AA42-9BFA581E7962",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bc184b89d6dbeb078aedc597915bde8ca67436a5",
+     "datavalue": {
+      "value": "Q2473445",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8006$39343573-7E52-4A6B-BFDE-0C12612462EF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f9a99d2413eec9a47bba06d3d56f2f315963c0d3",
+     "datavalue": {
+      "value": {
+       "time": "+1857-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8006$09B781E4-2FDF-4DBA-9F7B-DF4114D413E8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b38d1b4e35ecf6503ecdcbd4fc0e788b851b98d1",
+     "datavalue": {
+      "value": {
+       "time": "+1923-01-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8006$5019BBB9-34E5-4E1B-930C-0D3A638888DB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "53eec6acb021321a2fdd63b75eff3b452279f271",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8004,
+       "id": "Q8004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8006$453F3492-3C8C-467F-88B1-4D7DB55AD72D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c4e4136a410858e284181afd2d006fb299c21a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2408,
+       "id": "Q2408"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8006$46118A10-A045-4660-AC58-F6AE312F7286",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

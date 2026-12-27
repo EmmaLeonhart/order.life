@@ -1,0 +1,105 @@
+{
+ "pageid": 40845,
+ "ns": 860,
+ "title": "Item:Q7889",
+ "lastrevid": 306148,
+ "modified": "2026-12-27T05:13:34Z",
+ "type": "item",
+ "id": "Q7889",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elena Franciotti della Rovere"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Nicolò Franciotti della Rovere and Laura Orsini"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7889$375AC535-892B-4DAE-B31A-8E47F8CD72B1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5119ade025c883afb72c54e0bbf664cce498dea5",
+     "datavalue": {
+      "value": "Q116469302",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7889$901A04E7-5B69-4239-927F-827FDE8F2890",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4039d7234109c62e5ba8b7d945c0c8542a28be7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7769,
+       "id": "Q7769"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7889$F8FDAF36-F49E-4272-881A-D190CF405D0C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "56f8f4737a6af8989c7b1deff292075b61e88976",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7890,
+       "id": "Q7890"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7889$201AEA62-F9BD-4E58-AFB0-0201BC4014DD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

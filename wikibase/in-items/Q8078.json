@@ -1,0 +1,132 @@
+{
+ "pageid": 41034,
+ "ns": 860,
+ "title": "Item:Q8078",
+ "lastrevid": 306333,
+ "modified": "2026-12-27T05:36:33Z",
+ "type": "item",
+ "id": "Q8078",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Seyyed Mostafa Khomeini"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Khomeini"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8078$A2A5D573-D5ED-4B6D-9608-6B85E3D9B538",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a9929daea5d9023b2637465bda470967c29ef383",
+     "datavalue": {
+      "value": "Q6565146",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8078$3168FD99-67A8-454D-A384-9CC52B6E38E5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ca08fca3d5461e1e2fcf414259b4b32d46409729",
+     "datavalue": {
+      "value": {
+       "time": "+1940-02-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8078$1B283617-43C7-4045-A765-99943C8B9AA5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9848f9fcae3ee6c54e68825804808b8f8ec3564c",
+     "datavalue": {
+      "value": {
+       "time": "+1281-02-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8078$7EF0AD90-E8B7-4166-AEBC-A80CB2DE4FB5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1e6f1e99e0b8c009493227a2f9fac54058ba2bfa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2501,
+       "id": "Q2501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8078$263B59C8-352F-4D91-98E1-DC8590DA42CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

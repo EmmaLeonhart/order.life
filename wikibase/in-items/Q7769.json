@@ -1,0 +1,132 @@
+{
+ "pageid": 40725,
+ "ns": 860,
+ "title": "Item:Q7769",
+ "lastrevid": 306046,
+ "modified": "2026-12-27T05:01:04Z",
+ "type": "item",
+ "id": "Q7769",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laura Orsini"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian noblewoman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7769$22A0ACB9-C49D-4E00-AE60-126107371CC1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f52f461f2a8f7ea4375ac823db7da54292751216",
+     "datavalue": {
+      "value": "Q11753251",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7769$A84A3296-0983-496A-9028-865DED3A6548",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "36b0bd8cd1d7ba1020d40fabd02ab61c1d3c151a",
+     "datavalue": {
+      "value": {
+       "time": "+1492-11-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7769$40CC7CDB-F05C-4CA9-8BBC-2436036E3DB5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6871df96ad2d4b4ae098f9ef38ec63571db12919",
+     "datavalue": {
+      "value": {
+       "time": "+1530-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7769$163A3B0F-9D2F-4CE8-B5ED-A43487106624",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7d7d30a75aa0a4513b4400e2207bdd7bec7db037",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7889,
+       "id": "Q7889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7769$B2843E5B-53FA-4A32-B0A6-75017E7E2EA0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

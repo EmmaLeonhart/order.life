@@ -1,0 +1,153 @@
+{
+ "pageid": 41036,
+ "ns": 860,
+ "title": "Item:Q8080",
+ "lastrevid": 306822,
+ "modified": "2026-12-27T06:36:15Z",
+ "type": "item",
+ "id": "Q8080",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marcus Pupienus Maximus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Roman emperor Pupienus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8080$F6F2B354-B691-459B-89ED-EE606FAFBEE8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ac0adc7beb911de07d8d4dda0d6d7de43508501b",
+     "datavalue": {
+      "value": "Q6758405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8080$7CBA9B62-2CEC-41EE-94EA-779E52C0325E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "892c1f9e643a869f9cffbdceb80a2434e1a8b449",
+     "datavalue": {
+      "value": {
+       "time": "+0145-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8080$DF7DC3BC-A2F4-404A-A110-09B0AF62AA9F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e0c605e5cc8f3a3b3ab9d88855f5c65410fe7f42",
+     "datavalue": {
+      "value": {
+       "time": "+0200-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8080$09EC82FC-A972-4DF2-82E9-02FE25F42FD1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "60688962bb3765d75366e1b2082d38f8f02c519d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1662,
+       "id": "Q1662"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8080$C1037224-B4E0-4075-B113-3EE413764E40",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "54af58d74c5867ec2287db9a2ab4ba84aedaab36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8107,
+       "id": "Q8107"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8080$93FC8DDC-EA49-4BE5-ABE1-C8E86D1BDA2A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

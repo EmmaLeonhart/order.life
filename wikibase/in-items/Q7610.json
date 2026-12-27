@@ -1,0 +1,153 @@
+{
+ "pageid": 40566,
+ "ns": 860,
+ "title": "Item:Q7610",
+ "lastrevid": 305812,
+ "modified": "2026-12-27T04:32:17Z",
+ "type": "item",
+ "id": "Q7610",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Princess Fawzia Fuad of Egypt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "queen consort of Iran from 1941 to 1948"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7610$22AA6EAF-3B0C-4193-95C5-D08DDC966D41",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f6a28ee53544d5a101dc50df81a23f9048addac",
+     "datavalue": {
+      "value": "Q238539",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7610$FB42D116-0EF7-4EB4-8C59-668B36B06743",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "48ccd37507ad2717dbae6380bcfc334af8ded772",
+     "datavalue": {
+      "value": {
+       "time": "+1921-11-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7610$71CAED03-6D9F-4CBF-AA27-28684FCEEC41",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c465f6d1700137d2c1a31478632ec3b68831cdd1",
+     "datavalue": {
+      "value": {
+       "time": "+2013-07-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7610$B9D00ADE-8D6A-4960-9BDF-A7F380C98160",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bee51ab9b11c1d04535316bd8f860c985704e729",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2499,
+       "id": "Q2499"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7610$765E4446-66BF-49DE-A6A8-A94E32FE88E5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "167524c4dff544f19dab6fbad0edaacb9a8036d8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7623,
+       "id": "Q7623"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7610$4F2BB65D-DF7D-4D95-80D5-75A6A6D41C7F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

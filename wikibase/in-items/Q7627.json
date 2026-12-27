@@ -1,0 +1,153 @@
+{
+ "pageid": 40583,
+ "ns": 860,
+ "title": "Item:Q7627",
+ "lastrevid": 305842,
+ "modified": "2026-12-27T04:36:06Z",
+ "type": "item",
+ "id": "Q7627",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jehoash"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King after Queen Athaliah, Seventh King of Judah or Eight Ruler of Judah"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7627$34730113-C927-42BE-B777-F657D7271BF7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3d1342f071c21d7479951861865e4f4bbdb68407",
+     "datavalue": {
+      "value": "Q313229",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7627$F270F907-70B7-4098-94DD-876A843A7110",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ae3db8f5b453d33afd7e44e6f4daa01c7082def8",
+     "datavalue": {
+      "value": {
+       "time": "-0842-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7627$895B4BB2-9CAE-4D3E-9B06-70E641409558",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4db53a5d62d46c3955abc0470caef63889ffedfa",
+     "datavalue": {
+      "value": {
+       "time": "-0795-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7627$6B46FEC9-AD5F-4CB7-97DF-45DBBEDAFA4F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "02241acf9659d559bc1f8267757710269f552d76",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7626,
+       "id": "Q7626"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7627$DD629E53-7EA8-4D5F-B267-47094581DA64",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0d6a06d1c05a640d98dc09c08f5fad675eef85f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7717,
+       "id": "Q7717"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7627$BB84D796-9822-4A00-9721-657F09879729",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

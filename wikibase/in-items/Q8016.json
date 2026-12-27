@@ -1,0 +1,153 @@
+{
+ "pageid": 40972,
+ "ns": 860,
+ "title": "Item:Q8016",
+ "lastrevid": 306271,
+ "modified": "2026-12-27T05:28:51Z",
+ "type": "item",
+ "id": "Q8016",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jacques d'Arc"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French farmer, father of Joan of Arc"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8016$4EF309F1-3F86-48E9-B5F2-8A3E49F77F37",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9286f8c21dbd14c5bae1f657357e258736756ef7",
+     "datavalue": {
+      "value": "Q3160219",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8016$D8589D38-3C84-4391-9670-4CA9A255D0F2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "56ce5ae622f8f509023a029240b4e565e0eccba9",
+     "datavalue": {
+      "value": {
+       "time": "+1380-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8016$581E3EB2-F7F8-4E63-9867-FADE370A35FE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bc3753742e13ddf8e5510c147ce7a2974ad83c3e",
+     "datavalue": {
+      "value": {
+       "time": "+1440-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8016$5C2A0E63-8D24-4BF3-8C85-B6EBA108A8EA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b7ce112e9703f6c17413c0a2d21dd118f40a8f02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8015,
+       "id": "Q8015"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8016$600C0068-232E-4A68-9731-4AC245964A3F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2aa8df24f86dc0c6dc51858c316c20446f334d23",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1953,
+       "id": "Q1953"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8016$E9548B44-9D0A-46B1-8156-BC5D2C1395EC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

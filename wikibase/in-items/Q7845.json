@@ -1,0 +1,153 @@
+{
+ "pageid": 40801,
+ "ns": 860,
+ "title": "Item:Q7845",
+ "lastrevid": 305696,
+ "modified": "2026-12-27T04:18:06Z",
+ "type": "item",
+ "id": "Q7845",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anna Maria Mordaunt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of George Mordaunt and mother of Anna Maria Shipley"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7845$14497CFF-7F50-4E7B-8985-168A3F9F267D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bfe63a712a8a06f3ab0fb4892bf82df1177c23c7",
+     "datavalue": {
+      "value": "Q76080708",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7845$EA77A586-5436-456B-AC19-6FE1AE71DF46",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4f66462d1ea9324fbabe6191715ebdbe59529620",
+     "datavalue": {
+      "value": {
+       "time": "+1716-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7845$916C8DC1-3007-4452-B2C3-6418CB6CD13E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "555485e24ccb7a6abea79972d8b706d66df68224",
+     "datavalue": {
+      "value": {
+       "time": "+1788-12-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7845$7C34FBF5-71A8-4142-9876-E1CC399E0606",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "05c4c8c6456aa5969c40eb84193fc902dc76fd25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7815,
+       "id": "Q7815"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7845$182CA303-76A7-4FA9-9840-378A031FAFE7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "38a6a776900e29c8eaf733657933d1fd9b094cc1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7844,
+       "id": "Q7844"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7845$731F695E-4A3B-4624-BC13-8BAF57189AE4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

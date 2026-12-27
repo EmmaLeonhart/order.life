@@ -1,0 +1,84 @@
+{
+ "pageid": 40374,
+ "ns": 860,
+ "title": "Item:Q7418",
+ "lastrevid": 304774,
+ "modified": "2026-12-27T02:19:03Z",
+ "type": "item",
+ "id": "Q7418",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Domitica"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Aurelian and Ulpia Severina"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7418$45E68783-15F8-4A13-A9EB-C78273E4AC47",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b0e07e59f00e3aa4e1a8aee34193ee1099bf30c1",
+     "datavalue": {
+      "value": "Q108886907",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7418$2CDC4A80-B622-415A-9824-FA072FF88F6E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f2526ca27a76f6e9e013b3fba1649da471b97a45",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1668,
+       "id": "Q1668"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7418$9527BE3E-6E91-4B9C-A2B3-9DC29B0755EE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

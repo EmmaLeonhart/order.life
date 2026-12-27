@@ -1,0 +1,132 @@
+{
+ "pageid": 40623,
+ "ns": 860,
+ "title": "Item:Q7667",
+ "lastrevid": 305906,
+ "modified": "2026-12-27T04:43:51Z",
+ "type": "item",
+ "id": "Q7667",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Beltrán de la Cueva, 1st Duke of Alburquerque"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish noble (1443-1492)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7667$3875CB01-0CB7-47C3-A90E-CE7BCA3AA348",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b16be20fa3228b4a60d4a07f68d35f44bb710fa4",
+     "datavalue": {
+      "value": "Q816218",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7667$00084C5D-DE40-4B6B-9963-A788B9D5A8BC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "67bec26e694b2b4df730fe40d924cda0d72e1a2d",
+     "datavalue": {
+      "value": {
+       "time": "+1443-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7667$084B2351-F356-4CD0-9101-ECD5B7D06A7E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "997bf39aace91af353d1888f076205e47de9d282",
+     "datavalue": {
+      "value": {
+       "time": "+1492-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7667$8796CD4F-CEAF-4CBC-868E-99BAFFB024F5",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8cb3b99ac91d32c11d62502de80cd2f982c9a1f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7731,
+       "id": "Q7731"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7667$6F6B9D77-32BF-431F-B1E7-3E1F084016DD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

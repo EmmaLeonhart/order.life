@@ -1,0 +1,132 @@
+{
+ "pageid": 41209,
+ "ns": 860,
+ "title": "Item:Q8253",
+ "lastrevid": 306508,
+ "modified": "2026-12-27T05:57:55Z",
+ "type": "item",
+ "id": "Q8253",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ruth Pearl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Israeli-American software developer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8253$47D57694-BA88-4C21-AC09-11D404FCD69E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "766a2a8d69f73caf55f7f9118565dc7e7ed75941",
+     "datavalue": {
+      "value": "Q107826269",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8253$DA10D4B0-0530-449B-84C0-C3BAB5086DBA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "170287f4555fd58232895d8dc88e04da4a2819e1",
+     "datavalue": {
+      "value": {
+       "time": "+1935-11-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8253$67CB4122-5A2C-4829-AA9C-1F9EB333F469",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2a664de50785ee8c423dd381ff4b974b143d608b",
+     "datavalue": {
+      "value": {
+       "time": "+2021-07-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8253$819FEE69-0DE1-4A61-A15D-2337487A87DB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3019abea9efc11bcde5ddac91b335aed709f3d9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2550,
+       "id": "Q2550"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8253$64812030-AC12-4029-9725-FDF768D4B89D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

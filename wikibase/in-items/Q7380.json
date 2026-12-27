@@ -1,0 +1,129 @@
+{
+ "pageid": 40336,
+ "ns": 860,
+ "title": "Item:Q7380",
+ "lastrevid": 305408,
+ "modified": "2026-12-27T03:41:23Z",
+ "type": "item",
+ "id": "Q7380",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alberic II of Spoleto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ruler of Rome from 932 to 954 (911-954)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7380$00035C3B-3127-43ED-9A8C-D198A2EBFF43",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f1785ff426c6334ae9bfe6ffc3fed2a5feaae329",
+     "datavalue": {
+      "value": "Q506632",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7380$E1DBF24B-1808-4427-A9A3-DE8AD200083A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "13447c93cb422e0e65d5ebf0bd29052aaa86fb01",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1900,
+       "id": "Q1900"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7380$8BAC91DF-359B-444C-979D-67FAB399673B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5c1b188c8829b26708815d4b09b65465848dc1e8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1903,
+       "id": "Q1903"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7380$191AF3EF-5B99-4836-9FCB-CF4F75A211EB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3c4819f9af5787a2c0172509a8d0bdc8003aa79a",
+     "datavalue": {
+      "value": {
+       "time": "+0954-08-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7380$4A800900-1D30-4B04-8977-FFE8CE3CAE23",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

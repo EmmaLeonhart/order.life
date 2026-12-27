@@ -1,0 +1,105 @@
+{
+ "pageid": 40820,
+ "ns": 860,
+ "title": "Item:Q7864",
+ "lastrevid": 306134,
+ "modified": "2026-12-27T05:11:52Z",
+ "type": "item",
+ "id": "Q7864",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Giovanni Conti"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Paolo Conti, Conte di Valmontone and father of Adenolfo Conti"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7864$DF9338EB-066B-4E71-9D30-D4B560F3F721",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dca03244bfe42f681d28605432d1b2c23c4b98d8",
+     "datavalue": {
+      "value": "Q100439016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7864$D1E0CC77-BDFB-4BC2-A83E-4D76219CFE35",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "48f132f9e21ec67f8e87a08b096adeb22a705bd0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7863,
+       "id": "Q7863"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7864$21CE025F-F393-4448-BC58-08B8BEA766A0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "06b16b0e004434e9d9e723ae0d709c6c7eca7ed8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7865,
+       "id": "Q7865"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7864$26D4E86B-BA5A-4BC2-B0BB-BF0BF9B208C6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41131,
+ "ns": 860,
+ "title": "Item:Q8175",
+ "lastrevid": 306430,
+ "modified": "2026-12-27T05:48:33Z",
+ "type": "item",
+ "id": "Q8175",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Dostoyevskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Fyodor Dostoyevsky (1800-1837)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8175$0BED8B20-24CF-4208-A724-9DD60E98782B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c54a66a9464159290795fd698531a5ab40216c33",
+     "datavalue": {
+      "value": "Q28790325",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8175$41823480-3241-4744-A7D5-37107A2B2D7E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "54656c6a83c067ac5c9d7401ef8b4f3d9189e5e3",
+     "datavalue": {
+      "value": {
+       "time": "+1800-01-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8175$CA27A33B-9767-4853-A2BB-A077C83B2FFC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4eda980bd8df9c0b7bfa8f1a055d8243c3254365",
+     "datavalue": {
+      "value": {
+       "time": "+1837-03-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8175$00DBFCF0-FE8A-4AAA-9426-8761C9F0262C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3f263e860da7eccd0f51941d5fb8e73d12d54a16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8172,
+       "id": "Q8172"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8175$59660B55-3880-4991-82E4-4056E6DFDEA0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5acdc3a7656d654bfb781121f1be9708dd6f3ae1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2359,
+       "id": "Q2359"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8175$71CEEC6A-7399-41C3-8222-E555C59BA0C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

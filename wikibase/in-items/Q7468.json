@@ -1,0 +1,172 @@
+{
+ "pageid": 40424,
+ "ns": 860,
+ "title": "Item:Q7468",
+ "lastrevid": 305847,
+ "modified": "2026-12-27T04:36:41Z",
+ "type": "item",
+ "id": "Q7468",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Barbara of Brandenburg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen Consort of Bohemia and Hungary"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7468$88F48CC8-D64E-4F6A-A216-82F5237C6568",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d6640ae5bfc6eb6edac415981adfde8b1ea54a66",
+     "datavalue": {
+      "value": "Q258910",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7468$E92121C8-CE27-45D0-949B-E8655CC5564C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c99b78d1b89fc593517cad2bae2f1f7d3f80c9e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7438,
+       "id": "Q7438"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7468$A9813A38-1F85-4A40-B645-EA2A96CF7B23",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c936c054fdfd81b1f14891a4843b3612152a99ce",
+     "datavalue": {
+      "value": {
+       "time": "+1464-05-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7468$C9427E8C-92A8-4F38-8D41-44C982DC085C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "df22213c1815a8781b2404751cca6f9581b57e93",
+     "datavalue": {
+      "value": {
+       "time": "+1515-09-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7468$D32DE3EF-878B-44BA-9262-4BAC20FCB298",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b1b10e75a84aa2b7d7e81001c61571e9c308c696",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7502,
+       "id": "Q7502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7468$B698078E-6966-43EA-B6D8-687744DE54AB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3848b38396a093dc65a966ae381d56a20db3084d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7630,
+       "id": "Q7630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7468$3F409A6B-89FF-4FFC-8E91-1522F533BDCF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

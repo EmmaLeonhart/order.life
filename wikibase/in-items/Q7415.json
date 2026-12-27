@@ -1,0 +1,153 @@
+{
+ "pageid": 40371,
+ "ns": 860,
+ "title": "Item:Q7415",
+ "lastrevid": 305431,
+ "modified": "2026-12-27T03:45:53Z",
+ "type": "item",
+ "id": "Q7415",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Frances Anne Violetta Darwin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Erasmus Darwin, mother of Francis Galton"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7415$F96936C6-BA96-46B9-9D0F-76B5590D920F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ea3cdf441dfebb2041df5d3d7c75f77ee0ef7afb",
+     "datavalue": {
+      "value": "Q75820645",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7415$755BD132-8E17-408A-A0D3-9AE9E776697B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "820d0021818165c892870cbab913ec6e44dac140",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2263,
+       "id": "Q2263"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7415$94E5B8F3-1D9B-4330-8CAA-331786B22624",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "387e6670ba1e52be2cc4fc4cc22efd4fca245ed8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2336,
+       "id": "Q2336"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7415$36E0DBE2-8E45-4DF7-8B10-EA9C6BEE016C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7cfdf84f41efba8e94a06f957b5c8da8c121ec40",
+     "datavalue": {
+      "value": {
+       "time": "+1783-04-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7415$3051FCB4-E803-4270-A75C-E2994EAF6931",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "20b2f1483ef794cad3cd397e3062c03ba9f9b96c",
+     "datavalue": {
+      "value": {
+       "time": "+1874-02-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7415$70192C4C-18F7-45EF-9950-353D95E386CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

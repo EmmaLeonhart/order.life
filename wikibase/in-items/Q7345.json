@@ -1,0 +1,153 @@
+{
+ "pageid": 40301,
+ "ns": 860,
+ "title": "Item:Q7345",
+ "lastrevid": 305379,
+ "modified": "2026-12-27T03:35:38Z",
+ "type": "item",
+ "id": "Q7345",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marie Louise, Duchess of Parma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Empress Consort of the French from 1810 to 1814 and Monarch of Parma, Piacenza and Guastalla from 1814 to 1847"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7345$68B568C1-C6C1-4383-B94E-D6916C3ADED1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "11dddbb0ff6321bc6d6aa9eb0c5a8c13c713f778",
+     "datavalue": {
+      "value": "Q157491",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7345$4D4A2BBC-82CE-4F7F-9DE7-BF67992612A2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bede96212280c73f6b0bed892df07e32e896ca0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2286,
+       "id": "Q2286"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7345$AA3D66FD-77E5-414F-BC0A-6C45745B57FD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b7d0a87df8816ad7ed0150ae1e780a481635afd6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2278,
+       "id": "Q2278"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7345$1392E87D-1514-4DD4-AC5F-2000B524C91A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c5675a59cdf4d4eeeaaf60654102896dc3e44003",
+     "datavalue": {
+      "value": {
+       "time": "+1791-12-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7345$537CA7E0-18D6-40F2-BD90-266AC3F893EB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "48964ccdfa2fa43b9efc8810aac931011dd1a1df",
+     "datavalue": {
+      "value": {
+       "time": "+1847-12-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7345$A90C58A7-8E48-4D77-805A-AA0AC9969C95",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

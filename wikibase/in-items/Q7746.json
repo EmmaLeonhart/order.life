@@ -1,0 +1,153 @@
+{
+ "pageid": 40702,
+ "ns": 860,
+ "title": "Item:Q7746",
+ "lastrevid": 306019,
+ "modified": "2026-12-27T04:57:36Z",
+ "type": "item",
+ "id": "Q7746",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Fletcher-Vane, 1st Baron Inglewood"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British politician (1909-1989)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7746$A99966EE-6024-4168-8FF4-B183950846AC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bea6d3a1f6f1a42f99f86ee52a7c1acee501070b",
+     "datavalue": {
+      "value": "Q8009155",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7746$2FC0C34F-E924-4E16-BCF5-BC2A388DB2D1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9988fa3a625cf4b4a02b5f3d30d21aed34bf2b23",
+     "datavalue": {
+      "value": {
+       "time": "+1909-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7746$E865869A-5D0B-4B8A-AA10-D207AA8673DD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f7cf2c4d2fa2b5d7b67ad2979214ada1ce79bb9b",
+     "datavalue": {
+      "value": {
+       "time": "+1989-06-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7746$5DB00721-DC14-4F2B-9895-23F07804CD31",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4f4b3681dee697d6a5576bef4460b67f1acd27bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7836,
+       "id": "Q7836"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7746$72C26354-40EB-4B4F-B7B6-47277338FC15",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "35c846bb7754744123fe64383369a09fe462529e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7837,
+       "id": "Q7837"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7746$77615066-368C-4A5A-AD93-70ABFD5922A1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

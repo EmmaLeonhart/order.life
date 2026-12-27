@@ -1,0 +1,127 @@
+{
+ "pageid": 40790,
+ "ns": 860,
+ "title": "Item:Q7834",
+ "lastrevid": 305685,
+ "modified": "2026-12-27T04:16:43Z",
+ "type": "item",
+ "id": "Q7834",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Reginald Dykes Marshall"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(died 1913)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7834$E06E5552-4500-4999-A0A4-1189942A6B2F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0a028d726d360f7a7f986c11f13fb91997a6108b",
+     "datavalue": {
+      "value": "Q75335121",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7834$07A8A966-72E9-4FB4-924E-43B74752EB44",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0c8a4175dddd6d80e5fea19042b257886a96bd78",
+     "datavalue": {
+      "value": {
+       "time": "+1913-10-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7834$9679DB3F-35FD-44B8-8CFC-96804C3394A1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "dca5fd94ff6df07303e3980c05cf2ccca46164da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7800,
+       "id": "Q7800"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7834$9191C061-5054-4CC8-A8B8-BAD5D434EC0A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8a29d3c21008bc8cc4aac77029b5292ce746b5bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7833,
+       "id": "Q7833"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7834$EC8AEDDC-4AEE-4E7F-908B-FD1325C367E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

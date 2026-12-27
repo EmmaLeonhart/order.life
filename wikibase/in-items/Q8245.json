@@ -1,0 +1,153 @@
+{
+ "pageid": 41201,
+ "ns": 860,
+ "title": "Item:Q8245",
+ "lastrevid": 307014,
+ "modified": "2026-12-27T06:59:58Z",
+ "type": "item",
+ "id": "Q8245",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Max von Neumann"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of John von Neumann"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8245$3A9FB3BB-A87C-40C0-8F01-928CDEDA65DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "db9fcefa03e464985eadc55f6c161797e534c708",
+     "datavalue": {
+      "value": "Q100559755",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8245$1D99B503-9EA5-459B-9567-CF82E8BCE833",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a141de28cd1e880b4af9b06ca952027365421ef0",
+     "datavalue": {
+      "value": {
+       "time": "+1867-07-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8245$4DDEF3D6-B1DD-4809-A7F3-91547CA7D1BD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "99e2ab7f19e9b4a52fa0e3facbbf09f3abaa0ca9",
+     "datavalue": {
+      "value": {
+       "time": "+1929-06-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8245$9464B6B2-3767-4F46-B21D-3BC9262C72A0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "295a43401f2df5854d9e41ed2a1f342f9df705fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2424,
+       "id": "Q2424"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8245$B9F3F58C-30F8-4A85-9EE5-04DA09D504C5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "58c07c2a76f3c1b9e9c4286aec9cfb4f77f28c1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8265,
+       "id": "Q8265"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8245$147D8DF3-686C-4A92-A63B-43262F295645",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 41196,
+ "ns": 860,
+ "title": "Item:Q8240",
+ "lastrevid": 307008,
+ "modified": "2026-12-27T06:59:13Z",
+ "type": "item",
+ "id": "Q8240",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Catalina del Puerto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Elcano"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8240$B48CC0F3-1D2A-4223-8540-2313992AA988",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f8e72d3c569f802478c696019c7ae4547f16207",
+     "datavalue": {
+      "value": "Q100275952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8240$FAA23188-2A84-45BC-9209-AE0021724CB4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ed5cdb33cbfb2d334b3e417223929cf8939c6a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2092,
+       "id": "Q2092"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8240$E62CAB3B-9E25-47AA-ACE2-E3C55BE624F5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "26640abf565c154450f68205a13909be3adbd2a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8241,
+       "id": "Q8241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8240$792D46DE-1403-4E56-976D-7DB6E303B952",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

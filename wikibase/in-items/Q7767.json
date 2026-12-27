@@ -1,0 +1,153 @@
+{
+ "pageid": 40723,
+ "ns": 860,
+ "title": "Item:Q7767",
+ "lastrevid": 306044,
+ "modified": "2026-12-27T05:00:47Z",
+ "type": "item",
+ "id": "Q7767",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fujiwara no Tadamori"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Daughter of Fujiwara no Mitsumori, wife of Ono no Takamura"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7767$F74820E2-118F-4E7C-8F11-5F2A793FAA38",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3ea6a75277f5d0c5eeff18a6aa4354b4254d8487",
+     "datavalue": {
+      "value": "Q11622992",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7767$B7C126C8-99C4-4CB8-85D2-20677128BA6B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "851c4fe53cd2e3da112bc0a6cb5ef23e6751a5e0",
+     "datavalue": {
+      "value": {
+       "time": "+0785-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7767$9F9B6C5C-1A3B-49B0-9F11-CA37691576B3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "88a72b6d111175ddeb480f09771b4de3a38cb54a",
+     "datavalue": {
+      "value": {
+       "time": "+0840-08-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7767$43EE77C8-3FCD-43CA-AD69-A984D6D8A965",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cce4307ba86ab18c23a15e84a3e6472d390e66ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7870,
+       "id": "Q7870"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7767$639E08B5-4ED5-4451-A675-3266E0D09F80",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ed7442f177930eb0c3c37df0adc5c0b55088c176",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7871,
+       "id": "Q7871"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7767$0CE3AE43-9592-41D2-8EDE-8DA8B73C553E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

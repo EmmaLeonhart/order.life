@@ -1,0 +1,153 @@
+{
+ "pageid": 40400,
+ "ns": 860,
+ "title": "Item:Q7444",
+ "lastrevid": 305170,
+ "modified": "2026-12-27T03:08:28Z",
+ "type": "item",
+ "id": "Q7444",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jane Seymour"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "third wife of Henry VIII of England"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7444$11CF5A31-72F4-4DAF-B648-6AB76FC42DBE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "39938ba698f73e345b81a8adb3ccb24f1c3175b8",
+     "datavalue": {
+      "value": "Q182637",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7444$81195D7A-EBD0-457D-9960-3B85DD186C0E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c38c8982c8176a5967bf5f217ee2f62a5a3a421b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2119,
+       "id": "Q2119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7444$8834A683-4FE0-42C9-A925-2381B1B30482",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0753545acf8fe3d227c7a8c446989061a72f47bd",
+     "datavalue": {
+      "value": {
+       "time": "+1508-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7444$FB46A693-4891-4B04-890D-81616DD7D551",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "75fc6a0f5a06ed90fa31c9c1a81a113ef9aea433",
+     "datavalue": {
+      "value": {
+       "time": "+1537-10-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7444$129BCDD7-E996-41B9-85C4-ED37E6059A6F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a41e7c2a6c95b68d16a03b746c7a96ad1e6799b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7530,
+       "id": "Q7530"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7444$1792F002-259B-41BB-9051-99A956E86DE8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

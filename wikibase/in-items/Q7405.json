@@ -1,0 +1,105 @@
+{
+ "pageid": 40361,
+ "ns": 860,
+ "title": "Item:Q7405",
+ "lastrevid": 304761,
+ "modified": "2026-12-27T02:17:32Z",
+ "type": "item",
+ "id": "Q7405",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yi Jiang"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spouse of Chinese King Wu of Zhou"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7405$0795E085-E455-4DF6-B91C-10F350E4897D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c6138de6821a969cb7772855702f60aba5de1104",
+     "datavalue": {
+      "value": "Q8253991",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7405$304B8AD7-84BC-4DB0-B378-4EC3B0554679",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e3c69dc862b0d306a499ede74f73651d787ef9d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1374,
+       "id": "Q1374"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7405$F356252D-A636-45BA-8148-D0E20247869B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9651a3997400d3081658ba31007461bcef4c077",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1373,
+       "id": "Q1373"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7405$CFAFF135-4318-4734-920B-2784D4BEA1B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

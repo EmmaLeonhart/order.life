@@ -1,0 +1,153 @@
+{
+ "pageid": 40686,
+ "ns": 860,
+ "title": "Item:Q7730",
+ "lastrevid": 305998,
+ "modified": "2026-12-27T04:55:03Z",
+ "type": "item",
+ "id": "Q7730",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rodrigo Alonso Pimentel y Téllez de Meneses"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Juana Téllez de Meneses and father of Beatriz Pimentel"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7730$1C169EF1-0534-4333-B304-9CEA3BD3406F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0b26e161852ab31e00bba2feae30a663ce5a40ee",
+     "datavalue": {
+      "value": "Q5848072",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7730$4D534B12-8D5B-4175-8AF4-B97CE90E3160",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "07f98f37520c8855dfa09167a9b9578e80ca3e62",
+     "datavalue": {
+      "value": {
+       "time": "+1378-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7730$64E74E41-A512-4F6D-8365-95608989C5D7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7b8ec9941904b89e0c81ad872ec4219d89927601",
+     "datavalue": {
+      "value": {
+       "time": "+1440-09-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7730$427F804F-31CD-4965-93EB-3A0AC73B8A4F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7f59f27a749ab71ee4e293f274faf993adc2d682",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7683,
+       "id": "Q7683"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7730$9E6120D8-2233-4B98-B5B7-C652202C8B50",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bd7fd7e611ded2fde39308e907235543ed6e55f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7806,
+       "id": "Q7806"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7730$2F8FC74E-49D9-4024-A3AE-11B6635C79F7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

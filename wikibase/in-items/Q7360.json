@@ -1,0 +1,193 @@
+{
+ "pageid": 40316,
+ "ns": 860,
+ "title": "Item:Q7360",
+ "lastrevid": 306142,
+ "modified": "2026-12-27T05:12:50Z",
+ "type": "item",
+ "id": "Q7360",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ashikaga Yoshinori"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "The sixth shōgun of the Ashikaga shogunate of Japan (1394–1441)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7360$8053BF8C-FF53-42F0-A8FC-B6732E09D0DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5df6255091c0014ecc69e891b73104218322c1fa",
+     "datavalue": {
+      "value": "Q239170",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7360$14E7561B-5000-41B4-B031-37CD61DA1408",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6a194ab4eef23bd701de8c846e4c8ef86c7a0e62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1916,
+       "id": "Q1916"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7360$7A1173A6-06DC-438D-9A36-DA53FDAAA6EF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3a03c90a51383b0f41b4c3ff0177a5e7031daabe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1917,
+       "id": "Q1917"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7360$DB87AAB8-BE44-4030-9901-CE76B55792AB",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bc02fe6106786bef21a2b79d6d9c411f86ca35f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7768,
+       "id": "Q7768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7360$A73B1F4F-2998-4370-BD57-C35B7618C57C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ee5ccefe5a07c9510f541a702604f3880f78c24e",
+     "datavalue": {
+      "value": {
+       "time": "+1394-07-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7360$10263B06-D997-4284-8380-0822042E26AB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5ea5bdc9e8e1182f662705ecd3b9fb652025ef79",
+     "datavalue": {
+      "value": {
+       "time": "+1441-07-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7360$01059EC2-6CB6-4ECC-9050-C2737054E285",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3fe358946d11e0f05298079d4a44c773f22cf634",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7875,
+       "id": "Q7875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7360$18732BCE-CF02-44A9-95B8-E591BC1E5899",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

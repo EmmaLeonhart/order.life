@@ -1,0 +1,153 @@
+{
+ "pageid": 40735,
+ "ns": 860,
+ "title": "Item:Q7779",
+ "lastrevid": 305630,
+ "modified": "2026-12-27T04:10:07Z",
+ "type": "item",
+ "id": "Q7779",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Beatriz de la Cueva y Benavides"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish colonial governor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7779$8DB22BC1-53CF-40AE-9CC9-A81FCB3BAA86",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "545f31b280c6bfdbaa9d730fa2a244f155f9be87",
+     "datavalue": {
+      "value": "Q13629112",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7779$91833759-4F46-4ACE-B4E3-A980AF629702",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a8bea18fcfc4da8e65ac1e26163e0d2c4e536c20",
+     "datavalue": {
+      "value": {
+       "time": "+1490-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7779$37EAF53F-3394-4F78-9D33-4C2CBA69C3F3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ffeb8fd8cabff3ade7a05b35540eb7cf929a0694",
+     "datavalue": {
+      "value": {
+       "time": "+1541-09-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7779$3980237F-FEBE-4B96-B1A5-EFE7359ED55D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b7d57e5acc47684ca8eb82358a3c12f4ea701679",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7732,
+       "id": "Q7732"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7779$5697641C-E355-4487-BD21-67200481A79C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e86e0cba112fcd13435306375d848722efb323a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2011,
+       "id": "Q2011"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7779$CA235C12-E564-401E-9B2E-718D41E2A4C5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

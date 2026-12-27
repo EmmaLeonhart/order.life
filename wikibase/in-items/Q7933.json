@@ -1,0 +1,105 @@
+{
+ "pageid": 40889,
+ "ns": 860,
+ "title": "Item:Q7933",
+ "lastrevid": 306632,
+ "modified": "2026-12-27T06:12:57Z",
+ "type": "item",
+ "id": "Q7933",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ilya Ulyanov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian teacher, father of Vladimir Lenin (1831-1886)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7933$76D8FC9D-620C-4EF6-B318-B683BF7FA186",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1da0912d30aaf27c1a4fa81db717dfdb4c0474b7",
+     "datavalue": {
+      "value": "Q280722",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7933$ED552898-DC12-47ED-A093-9979B56047FA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ba61713915e75c617c7e1c8a91632f62383633e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2404,
+       "id": "Q2404"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7933$6350235C-C565-4228-8A09-4492DF016F1B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fa2cd07747499483acbb0922e73bbdd485299984",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7954,
+       "id": "Q7954"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7933$22043826-7CF5-403C-8D59-59E15FE8D9D5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

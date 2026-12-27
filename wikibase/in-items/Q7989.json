@@ -1,0 +1,132 @@
+{
+ "pageid": 40945,
+ "ns": 860,
+ "title": "Item:Q7989",
+ "lastrevid": 306244,
+ "modified": "2026-12-27T05:25:35Z",
+ "type": "item",
+ "id": "Q7989",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ghiyath al-Din Tughluq"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "17th Sultan of the Delhi Sultanate and 1st from the Tughluq dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7989$F9614760-4D3D-4C5B-81A9-7535D536FF9F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "60910b0694a55e835b858f9ca992058812b63ec4",
+     "datavalue": {
+      "value": "Q1391172",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7989$033CF187-3AB4-4DF4-99FB-CCD3AB899BBD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "04a0f41aaecad29666870efb41da3663c1f7c691",
+     "datavalue": {
+      "value": {
+       "time": "+1250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7989$6710FD16-47D8-48D4-8457-3832D00BF524",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "71884c8d390c921366f5c550ccb09418178716ab",
+     "datavalue": {
+      "value": {
+       "time": "+1325-02-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7989$858BCD69-121A-4222-BAA1-7F6EFEA93865",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0caf78f8b4d645d8b16bbfcf5d25a140a5df1296",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1837,
+       "id": "Q1837"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7989$C1848C44-4BFC-4820-AE35-E388F455528A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

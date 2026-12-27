@@ -1,0 +1,153 @@
+{
+ "pageid": 41011,
+ "ns": 860,
+ "title": "Item:Q8055",
+ "lastrevid": 306310,
+ "modified": "2026-12-27T05:33:43Z",
+ "type": "item",
+ "id": "Q8055",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emilia Wojtyła"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Pope John Paul II"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8055$38421F85-311A-4898-B3CD-FB47848161C2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5704b85ceae27125989ab9661d19f6753ba11bfa",
+     "datavalue": {
+      "value": "Q5371654",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8055$6DE72781-EFE2-4AE6-8BB0-71093A8D7973",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "07bdd8ef920030c8333d6e50f890709a080be203",
+     "datavalue": {
+      "value": {
+       "time": "+1884-03-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8055$FA3CC8B5-5C92-4C23-8E97-4DEF948213FB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "210c0a76ca7843dbad90d36f2e078a797cce7893",
+     "datavalue": {
+      "value": {
+       "time": "+1929-04-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8055$229FD354-D079-40BA-94B7-40D17DF9E559",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7c56f932cf1fcaaec45f6c2a96b036568d9e8fd1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7999,
+       "id": "Q7999"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8055$1836A337-4DEA-486F-AC55-7438EC649786",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "35d9722b5a9c8531b001d2a1fc7c8bf5b9def2d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2577,
+       "id": "Q2577"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8055$3C79C5F0-1715-4B73-ADF2-580CCD49CD6F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

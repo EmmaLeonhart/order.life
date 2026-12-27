@@ -1,0 +1,84 @@
+{
+ "pageid": 40603,
+ "ns": 860,
+ "title": "Item:Q7647",
+ "lastrevid": 305498,
+ "modified": "2026-12-27T03:53:58Z",
+ "type": "item",
+ "id": "Q7647",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quintus Fabius Maximus Aemilianus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman consul in 145 BC"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7647$A365D0ED-A6A7-40A7-9D4E-60D254CC2E27",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8a5f64974b10614b0eec74f5f9817b31902b8c4f",
+     "datavalue": {
+      "value": "Q459836",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7647$A5DDBC7A-2483-467C-AE46-7C6A6AD73368",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7880ed648df4c069f48cd866e7a5037a3e9e5784",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7619,
+       "id": "Q7619"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7647$A7A81D46-99C9-49E1-BF87-C4184C027999",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

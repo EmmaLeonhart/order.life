@@ -1,0 +1,132 @@
+{
+ "pageid": 40916,
+ "ns": 860,
+ "title": "Item:Q7960",
+ "lastrevid": 306215,
+ "modified": "2026-12-27T05:21:57Z",
+ "type": "item",
+ "id": "Q7960",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lin Liguo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Lin Biao"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7960$FA5FE9CD-EF4D-4E44-AF8B-1671A235DDB4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4cc4d6cf2b91486e64fdabc64d6de24e3b31da36",
+     "datavalue": {
+      "value": "Q699770",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7960$E18140F0-A4EF-47F7-A32E-15D9CC6A705A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "66152c7388b8aea14cfc7d4c3ceabacddb50b87d",
+     "datavalue": {
+      "value": {
+       "time": "+1945-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7960$AD89B20E-D2C9-400C-B01F-1DCA129272FB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9f8f18ea40857d98ea8cf2e43e07ba706ec59788",
+     "datavalue": {
+      "value": {
+       "time": "+1971-09-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7960$37630CAD-A92B-4CFB-A50A-97313A09BE7C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fb47f86a3cff58837cce1f458be417cbc005b94b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2473,
+       "id": "Q2473"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7960$EF41696C-9A43-4D8F-B9C5-AFC94A0313CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

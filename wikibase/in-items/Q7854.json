@@ -1,0 +1,153 @@
+{
+ "pageid": 40810,
+ "ns": 860,
+ "title": "Item:Q7854",
+ "lastrevid": 305705,
+ "modified": "2026-12-27T04:19:11Z",
+ "type": "item",
+ "id": "Q7854",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Susannah Randolph"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Isham Randolph"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7854$B827C495-1627-49B9-B5F0-E1365FF4A1B8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "298656057adb27bad236d179ed7e0c24ed72db79",
+     "datavalue": {
+      "value": "Q90078864",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7854$7D341C9D-390D-4947-8570-A2DC21BC270F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c941d9477969afaaafc982d523aa94244fe98946",
+     "datavalue": {
+      "value": {
+       "time": "+1738-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7854$7FABB966-A9DC-4472-A5EC-C171E3D6BEDF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ec527450013be9288887747c16bd18414331e5dc",
+     "datavalue": {
+      "value": {
+       "time": "+1806-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7854$89D70CA1-385A-47C3-9633-9DBC910EE188",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a9f46104b0660c7c2dea67d4eac89c68ae2b9b44",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7722,
+       "id": "Q7722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7854$D3EF88F3-7B2A-40FC-9C35-946A3507E210",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b301ffec2439657f8ef429476b8b7137ad554099",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7788,
+       "id": "Q7788"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7854$A2DB1686-0636-4ACC-84D9-E5425B4199F9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

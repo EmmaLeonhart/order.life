@@ -1,0 +1,108 @@
+{
+ "pageid": 40938,
+ "ns": 860,
+ "title": "Item:Q7982",
+ "lastrevid": 306237,
+ "modified": "2026-12-27T05:24:41Z",
+ "type": "item",
+ "id": "Q7982",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vima Kadphises"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the third Kushan emperor (113–127)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7982$06A0D14F-6495-47D6-A7E7-DC7435526D03",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "becbc57e0af52b2aec56e33c82ff71b8d0a4e3b6",
+     "datavalue": {
+      "value": "Q1275140",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7982$E099EA94-2F35-4E3C-A305-AF26BF9C18C5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a85a86b9b7538ff519976ecd2daa232bcb12534a",
+     "datavalue": {
+      "value": {
+       "time": "+0100-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7982$D8254EF8-A5F7-4300-8B99-56628E2854C3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "562f2c7b5e5f1ebeb570a7135ad6df1b71275331",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1612,
+       "id": "Q1612"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7982$4D1658CD-09AD-449F-99B6-58460820FF54",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

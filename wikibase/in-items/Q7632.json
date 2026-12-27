@@ -1,0 +1,153 @@
+{
+ "pageid": 40588,
+ "ns": 860,
+ "title": "Item:Q7632",
+ "lastrevid": 305851,
+ "modified": "2026-12-27T04:37:10Z",
+ "type": "item",
+ "id": "Q7632",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British statesman (1845-1927)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7632$4593352B-AE6C-410F-A385-806027C581BF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ff93e1047e60d1697e6382b2bcd31fd20baaafa1",
+     "datavalue": {
+      "value": "Q337386",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7632$A4F01D11-A249-43BE-BA2F-D5A211BD2CA2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e114344a4757f831a81f97bab9abe26a743c0736",
+     "datavalue": {
+      "value": {
+       "time": "+1845-01-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7632$3E621447-DBA5-4A75-82BF-A0A78BEF70E4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "944dea65b10257298e7a73e5c7561d2fbd971490",
+     "datavalue": {
+      "value": {
+       "time": "+1927-06-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7632$E2C412FD-BCD1-4AFF-96D2-6CA26AE2ED56",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5d2a8c675fe2a56e958e2a4ca9bbe856e4aa7d61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7685,
+       "id": "Q7685"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7632$914676A8-BDBE-4C11-806E-AD4C26C4FF72",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8b364160ba982b76a10ef1ac8d1d191a101b9304",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7654,
+       "id": "Q7654"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7632$E666A713-8737-4692-86F6-0857B115C19C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

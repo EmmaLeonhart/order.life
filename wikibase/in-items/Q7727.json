@@ -1,0 +1,129 @@
+{
+ "pageid": 40683,
+ "ns": 860,
+ "title": "Item:Q7727",
+ "lastrevid": 305995,
+ "modified": "2026-12-27T04:54:42Z",
+ "type": "item",
+ "id": "Q7727",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Grenville"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British diplomat (1717–1784)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7727$40CC4B10-C6E1-4B8D-B890-ABC8A38FACBE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9f6b3b4e07dc69305a6329dff73aa597a62fb37b",
+     "datavalue": {
+      "value": "Q5722219",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7727$1B16493A-2542-4C24-9818-F2C5745BD7BE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2b1eaa761405e79fb23fbc50bc531d5db6b3865a",
+     "datavalue": {
+      "value": {
+       "time": "+1784-04-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7727$C2601A67-FD33-4235-9375-BD94D07B7A95",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4808214deaf5a6cee219ce9a3756101d201c620f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7611,
+       "id": "Q7611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7727$A9DF6B78-9098-4FB6-AB6F-48A811D84B8A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3d3e17c8e4450348355bcd1b978a23118cbc6a43",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7829,
+       "id": "Q7829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7727$89A0CF62-AF22-457B-B511-0AAE3770311B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40695,
+ "ns": 860,
+ "title": "Item:Q7739",
+ "lastrevid": 306008,
+ "modified": "2026-12-27T04:56:19Z",
+ "type": "item",
+ "id": "Q7739",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Liu Qin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Liu Hui and father of Emperor Guangwu of Han"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7739$6897C7F3-46C0-43A2-99B9-06785F6492E5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5d0456ed886fb7b44e5d2c82aaeddd1f15ee2f60",
+     "datavalue": {
+      "value": "Q6852538",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7739$0DC6B7C5-7F94-4502-BFF3-E04096EE040D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a2fb8e58a6a042328308e09a4be39944bf52ade3",
+     "datavalue": {
+      "value": {
+       "time": "-0050-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7739$258B5AEE-B8A5-4143-83B3-16EF5D2B1D7D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1c3cb89b44039c8cbe9a9f9d57e9fdff57de4c68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7581,
+       "id": "Q7581"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7739$D349B89A-1C94-49C0-9307-58FABC4EAD4C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "24641a3425b5a8e1178eb4ebf1c2be8b6e592cb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7749,
+       "id": "Q7749"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7739$6075452C-F9E8-4C14-8E9A-ABB698DEEB75",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

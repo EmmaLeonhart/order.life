@@ -1,0 +1,105 @@
+{
+ "pageid": 40827,
+ "ns": 860,
+ "title": "Item:Q7871",
+ "lastrevid": 305722,
+ "modified": "2026-12-27T04:21:11Z",
+ "type": "item",
+ "id": "Q7871",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Daughter of Fujiwara no Mitsumori, wife of Ono no Takamura"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Fujiwara no Tadamori"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7871$A447BAE9-E276-491C-B933-D1D93326D1DD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6fe97575e7721074fee330ae08d8e5ae14cbd8fd",
+     "datavalue": {
+      "value": "Q106306862",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7871$0AF33D3B-810B-4226-AD02-485614B4DE2A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "48cd1c731e82c16dc7510856a45ac7bd9aeac48a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7678,
+       "id": "Q7678"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7871$BE231989-3182-4017-A614-6FA71C748EB5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b412ac8637186919815135e566ba0a4bda01df1b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7767,
+       "id": "Q7767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7871$CFB0738F-5CC9-4923-9ADF-A4BD56D94858",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40600,
+ "ns": 860,
+ "title": "Item:Q7644",
+ "lastrevid": 305869,
+ "modified": "2026-12-27T04:39:25Z",
+ "type": "item",
+ "id": "Q7644",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Go-Murakami"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of Japan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7644$079D2FF6-9A09-4405-B04F-EE2BD9267861",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8b80006a899b5a6ff646ea3a8d935c169a22d174",
+     "datavalue": {
+      "value": "Q440447",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7644$9F2F9976-C76E-4D6E-A042-6E672EC9D880",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "64d6174054364e7befcc79de36717f63c63a9408",
+     "datavalue": {
+      "value": {
+       "time": "+1328-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7644$FD29F575-D5A2-4EE6-A502-E5276E0B51E1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "47f4d761ea7f3dfa1a49b36c6913adce8df809bf",
+     "datavalue": {
+      "value": {
+       "time": "+1368-03-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7644$AEA0F0FC-0FD7-49B9-9A65-AFDFAA380BD6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c00daa84ae15c9ba9dc2a42a04e685e4dcea05c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1866,
+       "id": "Q1866"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7644$D5FD9019-76F4-4604-8268-3717ACB39427",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a19d243da949357029f0a72a886260589513e6ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7650,
+       "id": "Q7650"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7644$A7C13B22-233D-4EC9-A54B-B52C3BA7B35B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

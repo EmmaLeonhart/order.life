@@ -1,0 +1,132 @@
+{
+ "pageid": 41101,
+ "ns": 860,
+ "title": "Item:Q8145",
+ "lastrevid": 306400,
+ "modified": "2026-12-27T05:44:50Z",
+ "type": "item",
+ "id": "Q8145",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sarah Ford"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Samuel Johnson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8145$D4B125D4-EDDD-4BF2-BF14-1E2A7BC2718D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fc6e3355a5c3522210e78cec2d6912c6f660f7e2",
+     "datavalue": {
+      "value": "Q20897792",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8145$AF2917C9-3213-4854-8094-B586D5AB0F8B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "08f4d5bf604f3092f435730d6db723e690db19fb",
+     "datavalue": {
+      "value": {
+       "time": "+1669-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8145$40E226F9-F93A-44C6-A0D1-67033F90DCC7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1defda87d6226e669996d77dcff70111223290f5",
+     "datavalue": {
+      "value": {
+       "time": "+1759-01-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8145$F6CC75D3-E3DD-4B9D-BB22-7961FBCA81E9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4d9a381786b5976a1c282742fb35ec36bedc5033",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2249,
+       "id": "Q2249"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8145$5A562AE9-308B-45D1-AF19-3222C19B6B88",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

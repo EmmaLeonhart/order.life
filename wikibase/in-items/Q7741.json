@@ -1,0 +1,151 @@
+{
+ "pageid": 40697,
+ "ns": 860,
+ "title": "Item:Q7741",
+ "lastrevid": 306012,
+ "modified": "2026-12-27T04:56:51Z",
+ "type": "item",
+ "id": "Q7741",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nathaniel Gist"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Continental Army officer (1733–1812)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7741$7C995090-6214-498E-BD4B-4D16C2335F29",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f91f120e7c6f7b3f33b765e9733d1c122c215039",
+     "datavalue": {
+      "value": "Q6969632",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7741$0B316925-49E9-41EF-84AE-66281A847580",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "50b05cce59e0206af7cb05fa6392cef66a215944",
+     "datavalue": {
+      "value": {
+       "time": "+1733-10-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7741$955B4306-89F8-4DFD-9D14-D341DAF19A42",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5bd21d448953dac09b4d7cbf01568985655ad776",
+     "datavalue": {
+      "value": {
+       "time": "+1796-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7741$D375FBCE-D2AC-4B1D-A7D4-8FDD7145F766",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1afc59ed638904a7cd1a644953e26e37d88c3311",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2044,
+       "id": "Q2044"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7741$38F527BD-1CEF-4A3C-9C87-1201338C74F6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e374cc91d354d86fcf8852b99b80d42be6dca4c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7812,
+       "id": "Q7812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7741$F4AA6540-2C56-4FB4-AA43-D0855B6ACB78",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

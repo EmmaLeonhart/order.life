@@ -1,0 +1,132 @@
+{
+ "pageid": 41115,
+ "ns": 860,
+ "title": "Item:Q8159",
+ "lastrevid": 306414,
+ "modified": "2026-12-27T05:46:31Z",
+ "type": "item",
+ "id": "Q8159",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lodovico di Leonardo Buonarroti Simoni"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Michelangelo"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8159$201CAFCF-0EB2-4B1A-AB91-E167F3EE9DBF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d5d8357518c7f2320f1891b5f09adeb0bd966dfb",
+     "datavalue": {
+      "value": "Q21707110",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8159$9C3E3B2C-7DAC-4099-A9E8-8BAA6F594D90",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "54d625eee754e5cf40f7a26593c7292f8fe0e93d",
+     "datavalue": {
+      "value": {
+       "time": "+1444-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8159$360717A7-4FE0-419D-AF87-458CF5E9C97D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ab929bd123a231629cb0e9c603adfd9a1479a873",
+     "datavalue": {
+      "value": {
+       "time": "+1534-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8159$39F5C84F-A626-497D-B115-D348A3DE1F20",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7cafd3ec40b0d936781988e608c30c013b159439",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1939,
+       "id": "Q1939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8159$44871C0B-7AF6-4D8F-AC33-732FABE595C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 40305,
+ "ns": 860,
+ "title": "Item:Q7349",
+ "lastrevid": 304705,
+ "modified": "2026-12-27T02:10:38Z",
+ "type": "item",
+ "id": "Q7349",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zeruiah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "biblical character (Second Book of Samuel)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7349$CE6B13D2-453B-4EA0-99C5-5392B22BB66E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "884285a88b116ec55f8d5eca26064150d5bb5bb3",
+     "datavalue": {
+      "value": "Q196771",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7349$ECF5A783-093E-497E-B1DE-A38C269FE6A3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f8c0bf368fc6ff3d091116395247df95b8d2ccb7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1381,
+       "id": "Q1381"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7349$090FE706-4713-4856-98FD-6B0680937614",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "462c117bf362ce8b757ce170a45328d87b1b4d8d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1394,
+       "id": "Q1394"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7349$BA31739F-6975-4524-8247-1E55F3F7E847",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

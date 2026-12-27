@@ -1,0 +1,129 @@
+{
+ "pageid": 40388,
+ "ns": 860,
+ "title": "Item:Q7432",
+ "lastrevid": 305148,
+ "modified": "2026-12-27T03:05:48Z",
+ "type": "item",
+ "id": "Q7432",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry I of England"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of England from 1100 to 1135 (1068–1135)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7432$DC189610-739A-4FEE-9110-F544E5C7DC95",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b7fd8da5e9829b121e5278a7b8cbeb67f51e6f76",
+     "datavalue": {
+      "value": "Q101384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7432$3258C289-7DB8-44B9-8E88-25EB0357868A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e7b9e2955a10db0d7e290a13696b664796c254c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1790,
+       "id": "Q1790"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7432$0C78ECB4-9115-450D-A4F9-DD2097211BDB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dabd9323f8a413cb559f161d377bd79101f82ead",
+     "datavalue": {
+      "value": {
+       "time": "+1135-12-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7432$16B2C86B-CBAA-455F-B774-1B7D6FD25BC3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6d68a074f5130a654f4feeeb4c4a35d551124a3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7435,
+       "id": "Q7435"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7432$B4C84C29-E3BB-4D43-8B3E-3DBED38E2285",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

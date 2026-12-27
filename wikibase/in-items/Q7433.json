@@ -1,0 +1,153 @@
+{
+ "pageid": 40389,
+ "ns": 860,
+ "title": "Item:Q7433",
+ "lastrevid": 305149,
+ "modified": "2026-12-27T03:05:54Z",
+ "type": "item",
+ "id": "Q7433",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry II of England"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of England from 1154 to 1189"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7433$BEB37BA8-8CBB-4779-986A-D52B5977AA5B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7ef8163c637ca9bd1717d982c47e35a67757a880",
+     "datavalue": {
+      "value": "Q102140",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7433$B4AC914C-75F3-4D9C-95C2-A0BD93A23C28",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "122cc19b350b2e577420a747d3c1c04f8d1eee7d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1856,
+       "id": "Q1856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7433$D197EC9E-F35D-4FAD-85CD-255EBD7EB60F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "dfa4cc7ea817941e4982032f9fa7ba47f05966c4",
+     "datavalue": {
+      "value": {
+       "time": "+1133-03-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7433$744F4400-40AD-4108-BDF6-0A5F8F58F0DD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "af8f25752993877dfaf30e5cc99b81a5b530b665",
+     "datavalue": {
+      "value": {
+       "time": "+1189-07-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7433$EA35F3D4-923A-4916-9645-E48BB2A26BA7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "734b935ae7f5f85e1451c8f092f1149842f90d1d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7435,
+       "id": "Q7435"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7433$4376DB9F-DB03-4222-877F-3E59454C255B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

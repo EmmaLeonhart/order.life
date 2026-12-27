@@ -1,0 +1,153 @@
+{
+ "pageid": 40741,
+ "ns": 860,
+ "title": "Item:Q7785",
+ "lastrevid": 306058,
+ "modified": "2026-12-27T05:02:30Z",
+ "type": "item",
+ "id": "Q7785",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Þorsteinn Egilsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Egil and father of Hrifla Þorsteinsson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7785$B031657E-6CD5-424E-B501-D1CF3C7C09DC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e93acfba9947a1060744e6a41105c187b16b9283",
+     "datavalue": {
+      "value": "Q16652447",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7785$49CC4123-AB75-4F18-AAD0-1C14AE76FBD3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "10a2373b9da581aafcbb6bb263864038b32390e2",
+     "datavalue": {
+      "value": {
+       "time": "+0945-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7785$465D2AD8-7AD0-46D7-B478-007BBD7A8C2A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "50590ff87fefccddb53756531386c61bd68b25e9",
+     "datavalue": {
+      "value": {
+       "time": "+1015-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7785$1C984373-5543-4A05-94B0-02812D3AACD7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ddb031d7dc4bc04021dd6197e8b77b166bbeafa4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1787,
+       "id": "Q1787"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7785$D0B8CAF9-8FB0-4FDD-B597-22E0D14FE820",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "273bbe58a8b8c31438f80a2f5c9fdd939208eaf7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7904,
+       "id": "Q7904"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7785$0A9477D8-14B0-4575-9BE2-8D31D4772F7E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

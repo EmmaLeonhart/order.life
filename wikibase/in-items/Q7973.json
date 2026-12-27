@@ -1,0 +1,108 @@
+{
+ "pageid": 40929,
+ "ns": 860,
+ "title": "Item:Q7973",
+ "lastrevid": 306228,
+ "modified": "2026-12-27T05:23:35Z",
+ "type": "item",
+ "id": "Q7973",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Estêvão da Gama"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Portuguese knight"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7973$1F7BC7C5-F155-43D6-96AC-6F76F07D043A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1c0e80bd9514cfb625aaa75b534ae6505fee4ebb",
+     "datavalue": {
+      "value": "Q922253",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7973$B6059395-2690-4673-9C2B-FFFB9D3A20A4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "221459365700ffae07cf9ffaf8cb878a6662e93f",
+     "datavalue": {
+      "value": {
+       "time": "+1497-07-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7973$706C8A29-26C1-470F-8FCB-7118F546D438",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ca9ca378516e085bef08db4b5b1ea5caded75210",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2085,
+       "id": "Q2085"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7973$AAE99EF3-4C99-46EF-92C4-850EEDC945FD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 40307,
+ "ns": 860,
+ "title": "Item:Q7351",
+ "lastrevid": 305384,
+ "modified": "2026-12-27T03:36:36Z",
+ "type": "item",
+ "id": "Q7351",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Catherine of Valois"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen consort of England"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7351$1D9BE938-FE57-4FD8-9FAB-A6880C1AF78C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "41774b32a0891075977b0bee8fc778a77838c0b1",
+     "datavalue": {
+      "value": "Q229192",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7351$CEEA90DB-4AF9-4209-8C98-CC4E6886356B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "14c2b7d143cd85755931f8c4d41074a4db716cc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1951,
+       "id": "Q1951"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7351$4AF7D8EB-6776-4844-8F37-BF3BB236ECC4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c4a0abe7d991d77ca239f8042ec9d73b114b6547",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1969,
+       "id": "Q1969"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7351$5B822445-D8BF-4D11-B420-8DAAB88762BF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "049910090bfc92f3475756fd2ac911f49b2f0016",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1952,
+       "id": "Q1952"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7351$BE5C495E-6B83-46F9-8A35-F1608C6B5B69",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2b1d604150f4abe2ebd8ed47b204b0d898b303d0",
+     "datavalue": {
+      "value": {
+       "time": "+1401-10-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7351$E9832930-D063-48B2-B891-340CA8D694D1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c9f971c302fd1f1e7ced12f10e6a1a3487fd3f68",
+     "datavalue": {
+      "value": {
+       "time": "+1437-01-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7351$10CAC442-2F7F-4803-B27C-367DCFA8FCB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

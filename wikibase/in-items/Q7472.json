@@ -1,0 +1,127 @@
+{
+ "pageid": 40428,
+ "ns": 860,
+ "title": "Item:Q7472",
+ "lastrevid": 305222,
+ "modified": "2026-12-27T03:14:50Z",
+ "type": "item",
+ "id": "Q7472",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cornelia Metella"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "widow of Pompey"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7472$C7D93FF0-0C4B-4EA7-AF2B-D90F5AA84FDD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c557c7f8f4d39f91ad831549327d9f3d4c2b3b85",
+     "datavalue": {
+      "value": "Q270384",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7472$A8F24D0D-9397-48D2-B4F0-E21810458A41",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ef7cb47e6997cd2c8a8ad4f04a28acd431d6a9e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1559,
+       "id": "Q1559"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7472$3EE97F8D-DFF2-4F66-94CD-8888FFE6D9F9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "149cda910fd2d1e8baf921323aff70f8ff05a1a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7488,
+       "id": "Q7488"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7472$5164A2B5-F91A-4CF6-A270-EEC14A83E470",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6c48635299787af5ecc13d40b333650301c889f6",
+     "datavalue": {
+      "value": {
+       "time": "-0073-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7472$DD839386-4EF6-4CF8-A887-8E12A7138E4E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

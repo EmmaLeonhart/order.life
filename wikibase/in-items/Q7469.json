@@ -1,0 +1,153 @@
+{
+ "pageid": 40425,
+ "ns": 860,
+ "title": "Item:Q7469",
+ "lastrevid": 305218,
+ "modified": "2026-12-27T03:14:18Z",
+ "type": "item",
+ "id": "Q7469",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anastasia Romanovna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "first russian Tsarina as the first spouse of Ivan the Terrible"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7469$0969C2FE-9778-4CEF-B7D2-F5579D3BA26E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9bb40c5fe9060d4be3412e000b89e131bb07696d",
+     "datavalue": {
+      "value": "Q260663",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7469$2F660DD8-03BD-4AA8-9675-979BC9BC9122",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "af87252646d145bc44949f2ede4049885194a05e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2174,
+       "id": "Q2174"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7469$56596921-2EB0-48D9-84EA-B58F1851D495",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5e6135c9af6e4d562eba8cf11cc34d7f2d2f97d4",
+     "datavalue": {
+      "value": {
+       "time": "+1530-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7469$E712C1B6-03B2-4870-8F66-57EA752848ED",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "efea72fd663195426284029a87118eddef92ba27",
+     "datavalue": {
+      "value": {
+       "time": "+1560-08-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7469$630D495F-A8D8-4A46-BBA5-BA47B1408D3E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4cce9f79256987aeb8319c7e386fb643371fda69",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7537,
+       "id": "Q7537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7469$716EC315-7B76-49EB-B330-AC0248E0CF03",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

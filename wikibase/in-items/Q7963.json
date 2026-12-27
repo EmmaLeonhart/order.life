@@ -1,0 +1,132 @@
+{
+ "pageid": 40919,
+ "ns": 860,
+ "title": "Item:Q7963",
+ "lastrevid": 306218,
+ "modified": "2026-12-27T05:22:22Z",
+ "type": "item",
+ "id": "Q7963",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hong Tianguifu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Young King of Taiping executed by Ling Chi (1849–1864)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7963$9FFCB3DD-16DC-4D0B-8082-472AC0AFD9CB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e97824ad1dfe5393420f09e8443cfd8f35a6d7f9",
+     "datavalue": {
+      "value": "Q707858",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7963$10DBC0E2-8959-4606-90FA-775DC9C19BBB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1f8ec51bbedd94d143595234d2e2bbc1bc426b45",
+     "datavalue": {
+      "value": {
+       "time": "+1849-11-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7963$22012B40-CCB7-447F-BFF8-6075A043D43A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ce5e47fa8f5a4354895c18fd0686f2e919e2e5c5",
+     "datavalue": {
+      "value": {
+       "time": "+1864-11-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7963$5CF19C81-04F2-4117-8533-F5ADDF61DB55",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a97241d5d6da3fd8cc79f73fadb6d9fedb3b995e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2317,
+       "id": "Q2317"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7963$70866662-0DC1-406B-AB1C-D75D613BB742",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

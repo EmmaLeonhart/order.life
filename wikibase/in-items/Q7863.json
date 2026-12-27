@@ -1,0 +1,105 @@
+{
+ "pageid": 40819,
+ "ns": 860,
+ "title": "Item:Q7863",
+ "lastrevid": 306133,
+ "modified": "2026-12-27T05:11:44Z",
+ "type": "item",
+ "id": "Q7863",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Adenolfo Conti"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Giovanni Conti and father of Giovanni Conti"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7863$3982D4A4-73D2-4DC1-A57E-D6C02D05F65E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "07d9cc20ecfa14c2dae3f487d370ef5a19de2cb4",
+     "datavalue": {
+      "value": "Q100439012",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7863$2FA8B478-63CA-42DF-9545-ABC8DB80EF29",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "049cb2b8047b043a2bc567ed2d274eb8c3721b1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7862,
+       "id": "Q7862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7863$AEB17DE6-E2ED-46CA-9A8E-1BA380F709DB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5a461df21b00e6f476e1991baf8cffec84296afb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7864,
+       "id": "Q7864"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7863$655AB809-9063-4580-AEED-E27DA9CB6254",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,149 @@
+{
+ "pageid": 40286,
+ "ns": 860,
+ "title": "Item:Q7330",
+ "lastrevid": 304637,
+ "modified": "2026-12-27T02:00:13Z",
+ "type": "item",
+ "id": "Q7330",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Priapus's parent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Ishmael, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7330$8B3A99AE-1F1F-4FB4-AC8F-B614C5D27E48",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e2b1febe0225b0017c815a041eb33fb215301c0b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 396,
+       "id": "Q396"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7330$9D9BA899-A478-4F27-BA0B-85B8623194F3",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "f8f8caef018472fc503d27755152965c05f0018a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2939,
+       "id": "Q2939"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7330$5E9D2216-FB43-4D19-A6FA-BB1877707F7A",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "85f7289450560c49215074ceafc652094fc65155",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 396,
+       "id": "Q396"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7330$1D6E653B-2A82-4BFE-BB4B-1958D2955880",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3871efdaf922070138e2e038ccf788dcc80368e2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 690,
+       "id": "Q690"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7330$5DF238F7-9A89-42FE-A789-2EA23F70E5DD",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fae2300cdbb18770ce3a1a3a8a33564dafcb9923",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 688,
+       "id": "Q688"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7330$306EFB70-D8DF-4730-87F3-580F9FF1088E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

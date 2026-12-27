@@ -1,0 +1,84 @@
+{
+ "pageid": 41283,
+ "ns": 860,
+ "title": "Item:Q8327",
+ "lastrevid": 306582,
+ "modified": "2026-12-27T06:06:50Z",
+ "type": "item",
+ "id": "Q8327",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jenny Emilie Julie Georgine Jonas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Paul Rée"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8327$0C3856F1-622E-448B-A186-132F1C1C9507",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0a3bf3900516d073888c9ac3ea22f0754c98b7ce",
+     "datavalue": {
+      "value": "Q139589118",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8327$ADA11806-C6D9-4B3E-8F91-3A2AFFA3E4A8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1331d71647ed634af8a04e170df4681505042f8e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2347,
+       "id": "Q2347"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8327$16943381-A8EB-44E1-AFFF-B5EA01B5C567",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

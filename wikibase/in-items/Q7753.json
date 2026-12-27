@@ -1,0 +1,105 @@
+{
+ "pageid": 40709,
+ "ns": 860,
+ "title": "Item:Q7753",
+ "lastrevid": 305604,
+ "modified": "2026-12-27T04:06:57Z",
+ "type": "item",
+ "id": "Q7753",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabel de Castro"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Fernando de Noronha"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7753$8D659404-E133-494A-AC70-6718052371FE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dace47e7a0da8bed330121d574ab93b91e3a44eb",
+     "datavalue": {
+      "value": "Q10303826",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7753$40003D9B-FCD4-49F3-B76D-30DFD4BEE9D1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "013adddfff38bf6c5350e311440c97552fde97c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7752,
+       "id": "Q7752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7753$0DA4A0E9-65B6-47D5-8548-FEB84C953B45",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "34a2742913773c133cd28a5910a4a41ff7a25a80",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2087,
+       "id": "Q2087"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7753$521143F7-0539-4E29-BAEE-A92DCC432CC0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

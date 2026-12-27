@@ -1,0 +1,132 @@
+{
+ "pageid": 41130,
+ "ns": 860,
+ "title": "Item:Q8174",
+ "lastrevid": 306429,
+ "modified": "2026-12-27T05:48:26Z",
+ "type": "item",
+ "id": "Q8174",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Winearls Porter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British crystallographer and mineralogist (1886-1980)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8174$5055B5EE-DE79-46EA-982B-56401C3FE9BB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c2549d77dc42289b422a91a8f3e704e0a3f25cb0",
+     "datavalue": {
+      "value": "Q28771405",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8174$11BF890A-72D6-4A64-8956-3E14D55F592D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "12153418156154bc0ac8d9cb52cba7965f62f9d3",
+     "datavalue": {
+      "value": {
+       "time": "+1886-07-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8174$05A4B275-2A78-4A32-A2DF-4A2D38FCD41A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "626078372d3f910d3fd025eed385530d62247be9",
+     "datavalue": {
+      "value": {
+       "time": "+1980-11-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8174$580DD2CA-AAD7-4FF3-94B1-48CE61C05BF2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e5eab84463037393d5b51626280246439233d500",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2353,
+       "id": "Q2353"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8174$B3E00F3A-25BB-4B53-98A5-3C997C6E3B72",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

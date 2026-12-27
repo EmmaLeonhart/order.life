@@ -1,0 +1,124 @@
+{
+ "pageid": 41294,
+ "ns": 860,
+ "title": "Item:Q8338",
+ "lastrevid": 307118,
+ "modified": "2026-12-27T07:12:47Z",
+ "type": "item",
+ "id": "Q8338",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aditi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mother of the gods in the Vedas"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8338$9078F388-9093-4992-BE40-5408D5D3F383",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8a56d4854726ba4fc819de40c15c30a94e45adf7",
+     "datavalue": {
+      "value": "Q31666",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8338$E3B1D99E-A6D8-478E-82B8-1390BB886E89",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d3e069e90175b499c7868d70f6a97a2b21ea2c05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7390,
+       "id": "Q7390"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8338$CC41942C-2ADC-48DF-9A99-E18CC78B6EB4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bdc02f70ae86cc125bf111a410ecc7993505702f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1508,
+       "id": "Q1508"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8338$906AA5B5-F152-4A36-A980-41CF913674E4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "96df0c73fadee01c74b2971e8c6a3b19cf0a8d78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7452,
+       "id": "Q7452"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8338$2B04AC56-69F4-488F-BE43-ED276705639F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

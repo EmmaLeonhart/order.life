@@ -1,0 +1,129 @@
+{
+ "pageid": 40347,
+ "ns": 860,
+ "title": "Item:Q7391",
+ "lastrevid": 305415,
+ "modified": "2026-12-27T03:42:49Z",
+ "type": "item",
+ "id": "Q7391",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shealtiel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Biblical character, Son of Jeconiah or Neri"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7391$347B0AD2-D58C-4883-B2F6-3CE04DC5E9CB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a2191e1d00e000ab0190b632ae0a44f7e1a8edbb",
+     "datavalue": {
+      "value": "Q2256348",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7391$E7EAC0E2-6825-4997-A204-5E0E02EA9AAA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d9dacd970d03d2c8db377733b12f3cbfb09044d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1441,
+       "id": "Q1441"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7391$2289DC71-7661-472F-9E9D-55BF1B2192AA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5ae60c96d3275f73507b708ba909ae877cd86a0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1448,
+       "id": "Q1448"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7391$D664515E-970B-439A-828E-63FF750378B7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c07eaf240a601c47c170fcb740a32aad593306c7",
+     "datavalue": {
+      "value": {
+       "time": "-0541-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7391$D4A1F19E-C5FC-41C0-8C39-E207AEA670FC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

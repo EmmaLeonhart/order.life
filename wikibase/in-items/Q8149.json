@@ -1,0 +1,129 @@
+{
+ "pageid": 41105,
+ "ns": 860,
+ "title": "Item:Q8149",
+ "lastrevid": 306899,
+ "modified": "2026-12-27T06:45:42Z",
+ "type": "item",
+ "id": "Q8149",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marguerite d'Aumard"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Voltaire"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8149$58582259-2AF5-44F1-9E33-4D90EF03B8DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "76ad0fe801879ff524240123df9b1ec4edd7eea3",
+     "datavalue": {
+      "value": "Q21177229",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8149$44A726AB-2888-4732-B5CE-3F2F26309977",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7f1d0f88ef1b29b648afae2e21e45c128ff22094",
+     "datavalue": {
+      "value": {
+       "time": "+1701-07-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8149$BAE5B54C-8025-4C25-8D21-69C891C1E9C0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "11aeb72d8374efa55e005888a5e6af82699dfdd7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2238,
+       "id": "Q2238"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8149$CCE61D1D-FE54-467F-AC25-C335EBAB42B7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5c74311be3c0fb38a497ba85dd04fb9f1c6f32cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8204,
+       "id": "Q8204"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8149$9102BA11-C326-4F42-A2B1-C8C29BEE492C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

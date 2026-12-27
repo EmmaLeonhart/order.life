@@ -1,0 +1,150 @@
+{
+ "pageid": 40780,
+ "ns": 860,
+ "title": "Item:Q7824",
+ "lastrevid": 306107,
+ "modified": "2026-12-27T05:08:25Z",
+ "type": "item",
+ "id": "Q7824",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yevdokiya Ivanovna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Ivan III and Sophia Palaiologina and mother of Anastasiya Ibragimovna"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7824$64055887-B9BF-4FF5-8645-42E35806F18B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "80f2cef5d6174b5542a0754b070b3be453289214",
+     "datavalue": {
+      "value": "Q61814531",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7824$B47E0D4E-57F8-4393-B58A-0B0BA1705AEF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c64f6a910178fa0c22689186a570029319b8e4e2",
+     "datavalue": {
+      "value": {
+       "time": "+1513-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7824$004A04ED-3509-49CF-8EF8-8FA6C819BA7C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "db8a4d444d181fbc6f48331e92aacc5c1fa92c22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1975,
+       "id": "Q1975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7824$2FA369C2-F0FE-4D6A-93A1-4AB025472488",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c3e060faec024a1661e8cb32e0b69454e257d9d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1976,
+       "id": "Q1976"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7824$0FD3A76F-5CCF-47E8-A192-B36692678F59",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "320ad08a5aece7bb0a383d6882e46027d5d2d64d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7825,
+       "id": "Q7825"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7824$A3FF8B1A-8A76-42D1-A424-A255A51DF83C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

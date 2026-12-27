@@ -1,0 +1,108 @@
+{
+ "pageid": 41096,
+ "ns": 860,
+ "title": "Item:Q8140",
+ "lastrevid": 306395,
+ "modified": "2026-12-27T05:44:13Z",
+ "type": "item",
+ "id": "Q8140",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ennirgalanna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sumerian priest"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8140$6F229F03-DCE0-4693-9BEC-A75F283DD892",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9f1dbe3b2649cf213310fa6ce47b6f7035c97f92",
+     "datavalue": {
+      "value": "Q19254758",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8140$3ACFBE20-8012-4AB7-BA1C-DE75AAF3854D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8896d6b70e30e8b757ce0671fc15ee6ce64e23db",
+     "datavalue": {
+      "value": {
+       "time": "-2100-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8140$2A0A1F6A-2103-4BFC-9E2C-4524AB7CC5B0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09710cffa35d1a1c72bd7325bb530b9fb777189e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1266,
+       "id": "Q1266"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8140$77AF8384-571B-4FF2-AD0F-EA1A10E522D4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

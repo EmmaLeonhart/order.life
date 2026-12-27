@@ -1,0 +1,153 @@
+{
+ "pageid": 40960,
+ "ns": 860,
+ "title": "Item:Q8004",
+ "lastrevid": 306728,
+ "modified": "2026-12-27T06:24:45Z",
+ "type": "item",
+ "id": "Q8004",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ali Rıza Efendi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Father of founder of Turkey (1839–1888)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8004$01432915-BDEE-4B7F-9DEC-822E1719D74B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d8c9d3c70055a80e75b0ef710eb898348e969555",
+     "datavalue": {
+      "value": "Q2372811",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8004$D668F251-4A7D-4010-9B70-2787CF86A194",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e2282ad1aec057648b8353a7d9534bf6231a0770",
+     "datavalue": {
+      "value": {
+       "time": "+1839-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8004$95EE1BB1-1034-4249-B762-5C4FEA91BDE4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "678b264ed488606c0a2f0410902f8e3a0fa26eb9",
+     "datavalue": {
+      "value": {
+       "time": "+1888-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8004$0A49FE09-74A6-421E-9F76-0A6C815C0258",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c4e4136a410858e284181afd2d006fb299c21a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2408,
+       "id": "Q2408"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8004$58C355C7-21AE-459C-ACB5-243CF6C78EC5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d524675916719a1b8c76858f49b74b066f14ac50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8006,
+       "id": "Q8006"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8004$E815E931-6151-49D1-BE0D-82184F29EB48",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

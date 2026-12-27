@@ -1,0 +1,129 @@
+{
+ "pageid": 40438,
+ "ns": 860,
+ "title": "Item:Q7482",
+ "lastrevid": 305027,
+ "modified": "2026-12-27T02:50:49Z",
+ "type": "item",
+ "id": "Q7482",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gaius Julius Caesar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman senator and father of Julius Caesar (c.140 BC - 85 BC)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7482$AA4E8764-1255-4203-9CAE-2C339DD7AB51",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "137ec66a62d417404b2ebce81d9517cb387b77f7",
+     "datavalue": {
+      "value": "Q314710",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7482$182845B8-A3B5-45D6-B5B6-4317C2C79F96",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d8e3c1e2ca894bce441b438716507741b7297f2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7467,
+       "id": "Q7467"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7482$3C1C52F9-F023-499F-8136-957253C502DC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6243e98b7572e61d6a8170527e4b4e5a84717180",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1573,
+       "id": "Q1573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7482$1616E609-E53B-403A-A130-30C138929705",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "99a1558897b21d5c0d4b8bb2173672aa51933458",
+     "datavalue": {
+      "value": {
+       "time": "-0130-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7482$C9630A89-AA05-44CC-9F1A-6ADEF832AADE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

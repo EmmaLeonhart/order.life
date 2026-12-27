@@ -1,0 +1,132 @@
+{
+ "pageid": 40867,
+ "ns": 860,
+ "title": "Item:Q7911",
+ "lastrevid": 306166,
+ "modified": "2026-12-27T05:15:56Z",
+ "type": "item",
+ "id": "Q7911",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hostilian"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman emperor in 251"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7911$5F6F34E5-F185-42B3-B118-E73F6F6F807D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fbd3fe813f8ffd224177bc0d45178b096c63487e",
+     "datavalue": {
+      "value": "Q46837",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7911$476E7ECB-579A-4C93-B7EF-C5E3DC457EE0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0a033203877e8d01570606276b0b7019d0098768",
+     "datavalue": {
+      "value": {
+       "time": "+0235-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7911$94122B0F-331C-4464-B3C2-84FA1541E340",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "65beddd7d999d0f2ca4f97910dc57d218c483200",
+     "datavalue": {
+      "value": {
+       "time": "+0251-11-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7911$7461C449-8A4E-4DD8-8DF3-AD6FD6702141",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c62a6019e727ab6d51101885826e91c51817ba0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1664,
+       "id": "Q1664"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7911$8A6D0174-617D-4DEF-ACB8-8D5E1C37AF5F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

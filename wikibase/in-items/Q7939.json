@@ -1,0 +1,153 @@
+{
+ "pageid": 40895,
+ "ns": 860,
+ "title": "Item:Q7939",
+ "lastrevid": 306641,
+ "modified": "2026-12-27T06:14:03Z",
+ "type": "item",
+ "id": "Q7939",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Intef III"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Pharaoh of Egypt"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7939$8AA985E0-82CC-4E3B-93A1-FFA3A99A5B35",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1ba8289f1004b942c06f7bb7c122fca4c1174a0b",
+     "datavalue": {
+      "value": "Q316274",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7939$CD47E7C3-6FD2-409D-9A10-81977D5CDDA7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "710f30ac36afc3fc71f1a18ae2aba13ca149cd6a",
+     "datavalue": {
+      "value": {
+       "time": "-2050-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7939$270A9B59-DB7D-4674-8C09-4D6FCE1810C9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "37b07f542defb5776823fade7a0bc6453e5cc8a4",
+     "datavalue": {
+      "value": {
+       "time": "-2065-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7939$977123A8-0356-4E2A-9012-059F7D440F4C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e6cc9291d7960e24cb8df0dd0b6809e1a9f7f80",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1281,
+       "id": "Q1281"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7939$A742A5D6-8583-4E7A-BFEF-D6B406C71D87",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "21202ee424834b946d8c10748f1ba0397878a2b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7994,
+       "id": "Q7994"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7939$2D324289-D05A-4C96-BE2E-0FEC154C0B60",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

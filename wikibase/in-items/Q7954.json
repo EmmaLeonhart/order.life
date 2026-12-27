@@ -1,0 +1,129 @@
+{
+ "pageid": 40910,
+ "ns": 860,
+ "title": "Item:Q7954",
+ "lastrevid": 306209,
+ "modified": "2026-12-27T05:21:17Z",
+ "type": "item",
+ "id": "Q7954",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Ulyanova"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Vladimir Lenin (1835-1916)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7954$9FBA72B5-674C-41F9-9C70-3BFDE97B2474",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7f852d1b31b9f9d1fdd097829a98d3dd0b53bf1b",
+     "datavalue": {
+      "value": "Q470041",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7954$FC280421-7213-4ABB-823F-B85A608520B0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3c6d9cd647078e1ad9722f8d9c4d0e7040dae391",
+     "datavalue": {
+      "value": {
+       "time": "+1835-02-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7954$8E281F7D-0A6E-419E-BC71-2324372045F3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "43f5ca5304c14d0ef15384431245100dd9c02902",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7933,
+       "id": "Q7933"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7954$7325D8E6-02D2-4F93-B000-2CFDEB843FC2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ba61713915e75c617c7e1c8a91632f62383633e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2404,
+       "id": "Q2404"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7954$BD6F728F-9A6B-4E85-96E6-5D98BFDEC28A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

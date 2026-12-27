@@ -1,0 +1,172 @@
+{
+ "pageid": 40596,
+ "ns": 860,
+ "title": "Item:Q7640",
+ "lastrevid": 305863,
+ "modified": "2026-12-27T04:38:41Z",
+ "type": "item",
+ "id": "Q7640",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Benjamin Harrison V"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American planter and merchant (1726-1791)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7640$01056A10-73BA-4392-8FDE-5879F746E6E2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6c9f8b3169e0f4c321c0042a530f7a125d9c2fc4",
+     "datavalue": {
+      "value": "Q387664",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7640$32EBB8A6-D92B-4DEF-BC61-34325B391080",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b514b4f2841d84a04fed4ba6f592623d9cb7af2a",
+     "datavalue": {
+      "value": {
+       "time": "+1726-04-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7640$32D50E2C-08D8-4D95-AB70-4E98535E5A27",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "86e9168e77e911fe691908a616b5bcf8bb4557be",
+     "datavalue": {
+      "value": {
+       "time": "+1791-04-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7640$FAE702F1-B383-4117-B7AC-869B5B9D4BD4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cd9bd0b8cfd1498dc1fbc88be2b11e64b03ee00f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2049,
+       "id": "Q2049"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7640$DC7001AB-8CFB-434B-BF29-2532BAFF5913",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9bed8d7d34779303bf8d321c1397a03b29751ba3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7842,
+       "id": "Q7842"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7640$8B6D81A2-2250-4FDA-8B6D-C8638D662F6F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "41eb19aeb63cd3362f2d517870c94b1130d5f72c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7722,
+       "id": "Q7722"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7640$6C962EEB-5C6E-4D18-9D8E-A56243B2D08A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

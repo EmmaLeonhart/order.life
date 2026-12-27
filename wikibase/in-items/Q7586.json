@@ -1,0 +1,153 @@
+{
+ "pageid": 40542,
+ "ns": 860,
+ "title": "Item:Q7586",
+ "lastrevid": 305771,
+ "modified": "2026-12-27T04:27:21Z",
+ "type": "item",
+ "id": "Q7586",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles Theodore, Elector of Bavaria"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Elector Palatine (1742-1777), Elector of Bavaria (1777-1799)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7586$E7DE8539-E1B3-4DEE-9D53-D74CC3F68AD7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f8de08c432f29234efb102ead5edd2ab8dc0ae0f",
+     "datavalue": {
+      "value": "Q44961",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7586$744CDBEE-9B81-4557-96F5-81C5524652F6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ffcc0a258f87e0ab8ced1c1845cac7de04469952",
+     "datavalue": {
+      "value": {
+       "time": "+1724-12-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7586$5AB4376D-D2C4-4732-B07C-C34DAC8940E0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3e74d8a6817fe31ea396d781142405333463af45",
+     "datavalue": {
+      "value": {
+       "time": "+1799-02-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7586$EF1F4CD3-3523-4DCF-9939-D10EAC560F3A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a3015e1b3ec2834a4bcc5033097bec4bd872ec4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7705,
+       "id": "Q7705"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7586$55B155AB-39DE-493D-9748-BF931CD00CF4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c6dfba633e211332e915269bd87809782a15828a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7614,
+       "id": "Q7614"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7586$5BAA1B26-64AC-4639-B713-F846D2A58D5E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40453,
+ "ns": 860,
+ "title": "Item:Q7497",
+ "lastrevid": 305263,
+ "modified": "2026-12-27T03:19:52Z",
+ "type": "item",
+ "id": "Q7497",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Titus Flavius Sabinus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "brother of emperor Vespasian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7497$C7F81B5E-A2B0-4922-AF49-C7732B704B9B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fa865a2f827537dd740f8ca001c2304ae9dc91cb",
+     "datavalue": {
+      "value": "Q537235",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7497$004A8DBF-CB30-41F7-9FC8-2138E80F80AE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a20fdf5b1e7918218066fe719a748a3d4fe29ded",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1588,
+       "id": "Q1588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7497$2AA93B08-629A-4D4C-9368-B2C65750B950",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "741bcdc6b6beb41a97a43c74861d6cf9fc3d860e",
+     "datavalue": {
+      "value": {
+       "time": "+0008-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7497$81B64F64-4CD1-49B4-ABC3-708387E611EB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3136269ee5f42032394e5e973978d59476402704",
+     "datavalue": {
+      "value": {
+       "time": "+0069-12-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7497$6A1F3535-25EC-4B29-A30C-D756EC5E70AB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "35f6f022a7a8efa7dbfc1e4882ed3acac694c1d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7516,
+       "id": "Q7516"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7497$FE281ABA-5310-4B5A-9B0C-E411BD71DFCB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

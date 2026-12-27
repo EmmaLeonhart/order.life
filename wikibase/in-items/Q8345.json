@@ -1,0 +1,132 @@
+{
+ "pageid": 41301,
+ "ns": 860,
+ "title": "Item:Q8345",
+ "lastrevid": 307125,
+ "modified": "2026-12-27T07:13:40Z",
+ "type": "item",
+ "id": "Q8345",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Huitzilihuitl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Aztec emperor (1379-1417)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8345$3D022243-4A4D-4995-A184-8F7784B4631C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "defb9381d716cf83148c577b590ee46736e9727f",
+     "datavalue": {
+      "value": "Q379984",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8345$7CB9EE7A-09E7-4815-AF36-ED0AA3478934",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6fbfa94776df3932fea72cf354703f56e372a948",
+     "datavalue": {
+      "value": {
+       "time": "+1380-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8345$B387BF86-3618-4AA3-AF06-BEAA9CE9F8D9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "aa25153f6d988fb837f2a6813daa6bff1005ca30",
+     "datavalue": {
+      "value": {
+       "time": "+1417-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8345$EEFD1838-72D6-4D65-A81B-28F89505A650",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c81a9af1b7a495d96760748be87708125d45fadd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1963,
+       "id": "Q1963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8345$BEB35A62-9F4F-4BCC-830D-A3A0DD454858",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

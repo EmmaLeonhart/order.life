@@ -1,0 +1,129 @@
+{
+ "pageid": 40545,
+ "ns": 860,
+ "title": "Item:Q7589",
+ "lastrevid": 305776,
+ "modified": "2026-12-27T04:27:59Z",
+ "type": "item",
+ "id": "Q7589",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ibrahim of Ghazna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sultan of the Ghaznavid Empire"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7589$E94506FF-D0B1-4B2D-87A9-CCB835981384",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a567a5875c9e6c324ac631196518502acf5fdd29",
+     "datavalue": {
+      "value": "Q141055",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7589$89F17808-9D0E-492F-B341-4EB91056E62D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6059b07c4cff759127a3a2fd2ff404ec0577b81e",
+     "datavalue": {
+      "value": {
+       "time": "+1099-08-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7589$5DABC15B-E2A8-434F-BD19-819611A546D4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d251e3b9df4c8eb2dc2fadd013b3e68565072083",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7588,
+       "id": "Q7588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7589$CD5CF317-CDAF-49DC-A3A6-A606CA27F856",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6a5a167f0bdf0086a2bf10f3420748ca99f9c4fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7673,
+       "id": "Q7673"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7589$7A10E2BE-E7E3-47B7-9E01-DE094E6F6CBB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

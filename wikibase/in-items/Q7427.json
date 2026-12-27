@@ -1,0 +1,105 @@
+{
+ "pageid": 40383,
+ "ns": 860,
+ "title": "Item:Q7427",
+ "lastrevid": 304972,
+ "modified": "2026-12-27T02:44:04Z",
+ "type": "item",
+ "id": "Q7427",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Louis the Pious"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of the Franks"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7427$E946F3DD-DE71-49EC-AEA8-704CEA91167E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8b44d6b41fdb75dfbb6487a2b6f9194597baec32",
+     "datavalue": {
+      "value": "Q43974",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7427$83A6BE76-C2F0-4779-A2E0-DB658842FE06",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "52c6acfdb01e4a6bc9a7c47e0d8af415a0b68cee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2775,
+       "id": "Q2775"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7427$06F0164E-926E-47E2-B615-C6B321CD469A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "964caedc9ae21da01741891e850cb06501b4e7a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1823,
+       "id": "Q1823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7427$4936539E-49E3-4997-8007-68EF309F3E73",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

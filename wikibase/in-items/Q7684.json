@@ -1,0 +1,153 @@
+{
+ "pageid": 40640,
+ "ns": 860,
+ "title": "Item:Q7684",
+ "lastrevid": 305934,
+ "modified": "2026-12-27T04:47:16Z",
+ "type": "item",
+ "id": "Q7684",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marcus Porcius Cato Licinianus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Cato the Elder, jurist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7684$E349BFE8-0EBE-4FDA-9091-9CA3651D85FA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a040de58939bd9ee4210e90e2daebb0c063db756",
+     "datavalue": {
+      "value": "Q1275684",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7684$AE3FC896-D48F-4073-B3BF-ED38C3C97E62",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2f2dfdb3a8eca87a7e7bf5c11d8d770c680c156b",
+     "datavalue": {
+      "value": {
+       "time": "-0192-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7684$53178A20-0724-4EB2-84A2-169451582F03",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ce7e4c6dfcff09101e644352304048e268cb6910",
+     "datavalue": {
+      "value": {
+       "time": "-0152-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7684$CEB07F19-71D4-47F9-8AA4-FA701861BC55",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2648b0acb385c1e9cbee0c6c8a83a4b461b8cf8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1544,
+       "id": "Q1544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7684$D97E7A02-87D7-48B1-8825-1EBDF077AD5B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "227cc6ebb02e2f054b33b482d6169993be0ee83a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7775,
+       "id": "Q7775"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7684$574384D1-7D6D-44A6-92A9-F187E9923E21",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

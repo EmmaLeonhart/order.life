@@ -1,0 +1,153 @@
+{
+ "pageid": 40798,
+ "ns": 860,
+ "title": "Item:Q7842",
+ "lastrevid": 306120,
+ "modified": "2026-12-27T05:10:07Z",
+ "type": "item",
+ "id": "Q7842",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lucy Harrison"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(died 1809)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7842$72CE766B-A7A6-40C6-BBF4-A59715384C55",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b744405ce8999e9bcfc7860a90b22e267fd2642f",
+     "datavalue": {
+      "value": "Q75765994",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7842$00F6B03C-F2F6-4B3E-BD5A-CB578639A8C4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "053e576c43f6460dd4eecc6352226fe1638fea4b",
+     "datavalue": {
+      "value": {
+       "time": "+1749-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7842$204E457B-CFBC-4112-9D79-7DCA3C1CFB31",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d309bede4a7affc359a190462859996746d37892",
+     "datavalue": {
+      "value": {
+       "time": "+1809-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7842$7AC4739B-109B-4330-9E6E-F9B6E47A8142",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3968f95f7b11a65993bafe39b98c15c635d831bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7640,
+       "id": "Q7640"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7842$08F265CD-1D14-4ABD-AA41-4783EA2B14CE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cb5904eb694311c0c3b10a160c1f49e171a95016",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7856,
+       "id": "Q7856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7842$A27D504E-008A-4C6B-8CBC-9249BA4D37F4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

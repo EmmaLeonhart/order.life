@@ -1,0 +1,153 @@
+{
+ "pageid": 41039,
+ "ns": 860,
+ "title": "Item:Q8083",
+ "lastrevid": 306338,
+ "modified": "2026-12-27T05:37:14Z",
+ "type": "item",
+ "id": "Q8083",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nelle Wilson Reagan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Ronald Reagan (1883-1962)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8083$D2C119A2-845E-4CA3-9AD0-8ADE88A5BA8F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a984c3371193a502f2ded4ebe5002f80ff15d599",
+     "datavalue": {
+      "value": "Q6990072",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8083$7371B290-89EA-4521-8AAC-8BE2AB170B55",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c88209af80104a430307454121e107b99129d7fc",
+     "datavalue": {
+      "value": {
+       "time": "+1883-07-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8083$7683A1D4-2FE5-4C60-9DCF-E36FA2F94E09",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "741b07d38cc71b396f6d2154c991555013697e18",
+     "datavalue": {
+      "value": {
+       "time": "+1962-07-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8083$D81D7746-4086-4AEC-9F7E-9E142C2A2878",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ba59ec1ba921869a8a8ff9be52a81d7bd493058e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8066,
+       "id": "Q8066"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8083$23AE8A6B-C5DC-43FA-8550-62DDB622A8FE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "981bc69110d1a3d326ede21bb03f662bca02adea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2572,
+       "id": "Q2572"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8083$60E99C34-4748-4B6C-BB26-155C975DEEA8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

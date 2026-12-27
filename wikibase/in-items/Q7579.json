@@ -1,0 +1,126 @@
+{
+ "pageid": 40535,
+ "ns": 860,
+ "title": "Item:Q7579",
+ "lastrevid": 305124,
+ "modified": "2026-12-27T03:02:50Z",
+ "type": "item",
+ "id": "Q7579",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kretheis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "nymph (Nymphe)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7579$45C707C7-FDE2-483E-A156-F2DA37223127",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "944cb12e42588c1d22ee5774173080ad1e46792f",
+     "datavalue": {
+      "value": "Q126709504",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7579$4A6953AB-EC0B-4CA0-A5F0-580CF6C45DA9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7123391bf7c8dc8706a3b851d003018f7a4e954b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7446,
+       "id": "Q7446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7579$EBF11C53-88E0-479A-9B50-87C30BB9BD2D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f37b63fa7e6792bb656e6a3afc37a364fc41f490",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7441,
+       "id": "Q7441"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7579$CB5670F0-4E64-45B9-9966-089FE606B939",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fc55454a3b37a29b293d6056b4aca7e3147efe98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1398,
+       "id": "Q1398"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7579$1BD80538-2D59-476E-9AD7-99E720B9184A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 40306,
+ "ns": 860,
+ "title": "Item:Q7350",
+ "lastrevid": 305383,
+ "modified": "2026-12-27T03:36:23Z",
+ "type": "item",
+ "id": "Q7350",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth of York"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen of England"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7350$3747F377-6A6C-4314-B5F5-5B2A5563C25B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3ae63d9887e0a0e90a622a7f94d6dc9105a5d078",
+     "datavalue": {
+      "value": "Q207953",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7350$37730F6F-D417-402B-8500-4C9E4921CEA3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ff6865cb10d26455e6efcf5d9b1b2393f49e6ca2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1978,
+       "id": "Q1978"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7350$AFEA5034-3F7E-4F1F-9393-207D12972C46",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e230009a8f0524bc37b395dd421413f7d9f85a6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1979,
+       "id": "Q1979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7350$89817B92-7530-4870-947C-524B0D1AC51A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5c60f5b87f6621ed8ca7fef7b83cdf89a64dea9a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2119,
+       "id": "Q2119"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7350$B100AA4F-5045-4141-B2B1-4AC9614F0A92",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "66ba562fc499697ed236b32c0995b5bed76bf138",
+     "datavalue": {
+      "value": {
+       "time": "+1466-02-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7350$A10AFB3B-EA82-435C-A147-249C2C1B35DB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c14f691a2e8c5bd72ecbe4173aa21f237c11c312",
+     "datavalue": {
+      "value": {
+       "time": "+1503-02-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7350$EE654337-69E5-4B6D-846A-9F900DE1FE9B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

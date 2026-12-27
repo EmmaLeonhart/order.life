@@ -1,0 +1,132 @@
+{
+ "pageid": 41085,
+ "ns": 860,
+ "title": "Item:Q8129",
+ "lastrevid": 306384,
+ "modified": "2026-12-27T05:42:56Z",
+ "type": "item",
+ "id": "Q8129",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Avigdor Ben Gurion"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of David Ben-Gurion"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8129$C4F663A5-1041-4E6F-8999-0BDC65BF441E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2d1ee98c1b9323ada7e9ee530508f110202202f7",
+     "datavalue": {
+      "value": "Q16128845",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8129$A7902DE4-AD62-49BD-AAB2-83447AAC9281",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b55b7ea9912630bfec7f44118ff632cf0bf72e58",
+     "datavalue": {
+      "value": {
+       "time": "+1856-01-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8129$C6648DB6-9339-4033-B23D-6B189B40D9AE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0eec8b4bbde24f9b85186cad28614b516b1f2147",
+     "datavalue": {
+      "value": {
+       "time": "+1942-05-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8129$003C90C5-A23B-44B2-9D67-B3EAAF7F4EB3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f73b0400381469ea0f40faf50395af7c3cb4e163",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2451,
+       "id": "Q2451"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8129$4D035FFD-2FFA-4392-824C-366AF11B85C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

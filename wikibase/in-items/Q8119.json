@@ -1,0 +1,132 @@
+{
+ "pageid": 41075,
+ "ns": 860,
+ "title": "Item:Q8119",
+ "lastrevid": 306374,
+ "modified": "2026-12-27T05:41:39Z",
+ "type": "item",
+ "id": "Q8119",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Þorkell Sigurbjörnsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Icelandic composer (1938-2013)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8119$4FF09607-E7E4-408D-90BC-03023F9A9D5C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9198a6a625a37f17305daaa17b090e89d830e8ad",
+     "datavalue": {
+      "value": "Q14615020",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8119$A18E147A-A926-406E-85D4-8FDA418181F0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ee531833f93cdf74bc879c9eda75c671628c4961",
+     "datavalue": {
+      "value": {
+       "time": "+1938-07-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8119$F9F73D55-3DE7-44EB-947E-DFE96937D79D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c48efb7340258701084b056106f7511deb6d3235",
+     "datavalue": {
+      "value": {
+       "time": "+2013-01-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8119$A2D12895-A26E-47D5-A7D1-8CFBDD8DA87C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f110f71641288a3cc3e191e2c00934a416851313",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2493,
+       "id": "Q2493"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8119$B8359EAF-D9AC-445D-890B-B30D7D05B1DE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

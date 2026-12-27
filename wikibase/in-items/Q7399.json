@@ -1,0 +1,153 @@
+{
+ "pageid": 40355,
+ "ns": 860,
+ "title": "Item:Q7399",
+ "lastrevid": 305422,
+ "modified": "2026-12-27T03:44:08Z",
+ "type": "item",
+ "id": "Q7399",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Josiah Wedgwood"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British potter (1769-1843)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7399$08BE8728-39C6-472B-9FF9-90B4F3A07C92",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5d2ebb90e93c196765f08e91b13abbe0a0f5c78d",
+     "datavalue": {
+      "value": "Q3186048",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7399$B61868D8-0A7B-4863-81D7-65697EE24564",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9c090fd433a1444f97287db9cbccdef1877dd8ad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2262,
+       "id": "Q2262"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7399$5C596BE4-BB60-438E-B811-315AF1AF193F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cf842c14090ec116c800acb3ec8ff3f5dbd05f2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2333,
+       "id": "Q2333"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7399$90ED230B-09F8-4DC4-9FD1-470A448238C1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "00f609f15a693d61abae22239182283bfa6048b7",
+     "datavalue": {
+      "value": {
+       "time": "+1769-04-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7399$924EDFFD-911B-44F1-9C57-3F2071309A4C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b1d8e2b620043f39b18cf400266ec773f1efd95c",
+     "datavalue": {
+      "value": {
+       "time": "+1843-07-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7399$DFD24601-C957-4CCA-8A1E-89A9BE1DA104",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

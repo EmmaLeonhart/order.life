@@ -1,0 +1,84 @@
+{
+ "pageid": 40498,
+ "ns": 860,
+ "title": "Item:Q7542",
+ "lastrevid": 305324,
+ "modified": "2026-12-27T03:27:09Z",
+ "type": "item",
+ "id": "Q7542",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hilkiah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hebrew priest at the time of King Josiah"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7542$F2C42BEC-7B86-43B4-B3C1-7DBB4FF15D3D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7a2e92b263e31a1038f035c9e2626eb5622a3484",
+     "datavalue": {
+      "value": "Q3276278",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7542$5EED101E-2193-4ABB-8647-EA8FD38EA17C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "89feca36669acc112e7918c1cc804cddef4d4b1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7578,
+       "id": "Q7578"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7542$474F9FD5-8D89-4927-A614-4B5E9338523C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41051,
+ "ns": 860,
+ "title": "Item:Q8095",
+ "lastrevid": 306350,
+ "modified": "2026-12-27T05:38:40Z",
+ "type": "item",
+ "id": "Q8095",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Viliami Tungī Mailefihi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Prince consort and Prime Minister of Tonga (1887-1941)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8095$9D751451-9411-44B1-862F-D2DBBB07244A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2ec190ba2d3b8f6251cb9facab4192dbec7ab0de",
+     "datavalue": {
+      "value": "Q10948952",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8095$AB1B72FA-A5C8-42BC-8494-FFE93B56B65B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "14b826cdca53a66fefca1986e289294d6a674fcc",
+     "datavalue": {
+      "value": {
+       "time": "+1887-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8095$0AF157E1-96B7-474A-B956-6332BF4D6E07",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fe37eea59f2b430aa7c3d0886e568789d72a0330",
+     "datavalue": {
+      "value": {
+       "time": "+1941-07-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8095$9830D435-A6F9-487F-A579-ABB81004D6D3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "eb1f82242e9bb5e8b926e788128c92cfd6cefe83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7958,
+       "id": "Q7958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8095$DDBA9E01-17E5-4D23-ADAB-260AABC165AC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "945feee5df94040475e7b64e2eb9d3cfb31b54c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2534,
+       "id": "Q2534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8095$010BE09E-7F8D-4E18-8903-64D9A09B2F56",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

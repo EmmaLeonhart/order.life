@@ -1,0 +1,132 @@
+{
+ "pageid": 40967,
+ "ns": 860,
+ "title": "Item:Q8011",
+ "lastrevid": 306266,
+ "modified": "2026-12-27T05:28:14Z",
+ "type": "item",
+ "id": "Q8011",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "François de Robespierre"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French lawyer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8011$C35C9AF3-D2FD-4F95-93D4-2ACDE6842CC1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e1de04fe3d638639b49c92764ee70a4a4927c054",
+     "datavalue": {
+      "value": "Q3086305",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8011$58BE16CD-CD39-4A4C-862A-D70A8744701E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7e2ddc1c9699e561c3eb91ec9bca62177e635be9",
+     "datavalue": {
+      "value": {
+       "time": "+1732-02-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8011$9A92AB1E-F428-4600-92DD-2851B680999C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9f5fc306928053fcc33245383396303a1cda0bdb",
+     "datavalue": {
+      "value": {
+       "time": "+1777-11-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8011$DD877F64-1269-45B2-A6B7-B1F6D39E9BAB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2dee396a187ec3c59770fd310f365e66ab1c2ce1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2276,
+       "id": "Q2276"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8011$011F6AE7-D51B-4872-8A98-60687F63A8D0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

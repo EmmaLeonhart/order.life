@@ -1,0 +1,84 @@
+{
+ "pageid": 40874,
+ "ns": 860,
+ "title": "Item:Q7918",
+ "lastrevid": 306173,
+ "modified": "2026-12-27T05:16:47Z",
+ "type": "item",
+ "id": "Q7918",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Buzi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of the prophet Ezekiel"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7918$B4DB3065-175C-4317-8482-02D4705C6B5B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d6c408875b3b32f18e51f8111ef811f2cc618118",
+     "datavalue": {
+      "value": "Q135297",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7918$A1989B1D-1BE6-4CD5-90C8-7E01B4346B14",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "700bbb1bf2eaf349e4004f6c31f9b4c8d61c0a0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1443,
+       "id": "Q1443"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7918$952B83CF-561D-43A6-BEDE-F0C0AFAD78B5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40675,
+ "ns": 860,
+ "title": "Item:Q7719",
+ "lastrevid": 305986,
+ "modified": "2026-12-27T04:53:36Z",
+ "type": "item",
+ "id": "Q7719",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arima Naozumi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Arima Harunobu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7719$B4013B99-7B4A-4146-86F5-83F412D5538D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "04b35b7431ffd3ece28c9d9e3743c7f6ee0103d5",
+     "datavalue": {
+      "value": "Q4790672",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7719$BFD971D0-C2F0-4F1D-A54C-D0A4286FC51F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5f7f0b5f1bd7a979e31bc38b254664c2ea1c061c",
+     "datavalue": {
+      "value": {
+       "time": "+1586-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7719$58853D82-A684-4F93-99D1-7D9A2674E3B3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6cb3c11be8759d8827eac18ba8524883600bab6d",
+     "datavalue": {
+      "value": {
+       "time": "+1641-06-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7719$2C087724-4C15-41BE-888E-34F4EA6948DE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "47c375c6e042bd0f3c63d78d04df349028fe7055",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7682,
+       "id": "Q7682"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7719$6FA9D868-17EF-44AE-A2C5-5C87947754BE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7ee7c9f2a5ca3cd26f15205121b0028b205992ca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7755,
+       "id": "Q7755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7719$041808B4-255E-4650-8991-98F9F40B11CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

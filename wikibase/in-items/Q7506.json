@@ -1,0 +1,105 @@
+{
+ "pageid": 40462,
+ "ns": 860,
+ "title": "Item:Q7506",
+ "lastrevid": 305051,
+ "modified": "2026-12-27T02:53:46Z",
+ "type": "item",
+ "id": "Q7506",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Papahdilmah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of PU-Sarruma and father of Hattusili I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7506$0E2648E6-7FA8-4CE4-909C-414C8B922381",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "71ca67f7b8781989ffc1cbcbd7a9f882bfd3a486",
+     "datavalue": {
+      "value": "Q751437",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7506$6BBE7C1A-A3C4-4020-9606-482E27DA04DA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4872aa4ad5d7ec98df1d4236de506724d18a1688",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7500,
+       "id": "Q7500"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7506$CE7683D3-90E3-4275-B213-9B80154677ED",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fa9396cfb771dda14b1330d7e1d2231b5084c55b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1334,
+       "id": "Q1334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7506$AD07F76A-F642-4864-B2D1-D27F94E42DFA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

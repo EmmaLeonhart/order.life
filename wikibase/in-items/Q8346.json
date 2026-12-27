@@ -1,0 +1,153 @@
+{
+ "pageid": 41302,
+ "ns": 860,
+ "title": "Item:Q8346",
+ "lastrevid": 307171,
+ "modified": "2026-12-27T07:19:13Z",
+ "type": "item",
+ "id": "Q8346",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Perictione"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Plato"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8346$7BBDF195-6641-4994-B89B-CAADAAE59A52",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e3e57d434c5dba3b40107b2b1b6bc9660a52aa99",
+     "datavalue": {
+      "value": "Q444595",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8346$316BAACF-9ADE-407C-8A4D-0339CA0E6911",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0778cb301b850a5fcbfa132451e9753bb831e57b",
+     "datavalue": {
+      "value": {
+       "time": "-0500-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8346$5584E0FA-D207-4C02-A895-027F2448F19B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "511583db9587b07ba996372f2edc2af5516267fa",
+     "datavalue": {
+      "value": {
+       "time": "-0400-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8346$3E6C4EB1-945D-44C5-B2E2-04032A67CA64",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f03f24fb1a049fd2b36296226723a8116b1f172a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1472,
+       "id": "Q1472"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8346$044B8444-D587-4EB6-9917-1BB694B2F7A4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0576319881751372dc598d665a8487a63844e553",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8347,
+       "id": "Q8347"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8346$2DF2FBF0-BA12-46C8-AA7A-5C42033F9A9A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

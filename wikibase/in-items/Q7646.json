@@ -1,0 +1,153 @@
+{
+ "pageid": 40602,
+ "ns": 860,
+ "title": "Item:Q7646",
+ "lastrevid": 305873,
+ "modified": "2026-12-27T04:39:59Z",
+ "type": "item",
+ "id": "Q7646",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Diego Colón Moniz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish governor of the Indies and son of Christopher Columbus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7646$AC45274A-32F4-4FAC-82B2-52CA55373465",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "750c803591489b89ae814a270f590a56a0efbc02",
+     "datavalue": {
+      "value": "Q452379",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7646$D973BA72-1B35-437D-9E96-2A2A7CC3CCE3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3aedaa5b7949c06329cca1a96c4c1221a0a16c0c",
+     "datavalue": {
+      "value": {
+       "time": "+1479-04-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7646$FE30A9DD-09E0-4949-A12A-619568DE8F06",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0fddeeb3a5ff7f99e591b198c36026bd34a24a7a",
+     "datavalue": {
+      "value": {
+       "time": "+1526-02-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7646$DF5FA588-470E-4618-AB77-ED0662BA3A24",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5c6c3b4081c18cbc0189249b255cd28b6564b4ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1988,
+       "id": "Q1988"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7646$9F8294B5-311B-4E5C-BAE9-54372BE8960F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "94c6e1218fc64b84a5e21e21c9b16fef05f57bd8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7687,
+       "id": "Q7687"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7646$4365D8D1-2E23-4064-AAB4-CAB1A542FEEB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

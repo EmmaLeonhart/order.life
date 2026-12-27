@@ -1,0 +1,105 @@
+{
+ "pageid": 40818,
+ "ns": 860,
+ "title": "Item:Q7862",
+ "lastrevid": 306132,
+ "modified": "2026-12-27T05:11:37Z",
+ "type": "item",
+ "id": "Q7862",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Giovanni Conti"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Adenolfo Conti and father of Caterina Conti"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7862$1C52A0A1-D356-42A7-BBF7-2EB03204CAC2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6847a900bc6614c79bc1789fef24cd6b2fcd349e",
+     "datavalue": {
+      "value": "Q100439006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7862$BA691D95-DBE1-412E-B23E-09EDA6378252",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bc7aef55da74e182a2667603372cd022b629f4ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7863,
+       "id": "Q7863"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7862$E5B45EF7-139D-4A6B-A792-D27575D642BD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e65c2f87a98826d24eceaf3caf62c6b1c22b71d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7885,
+       "id": "Q7885"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7862$2245F8CB-D72B-44F0-B6D4-7B9CB0B67AD2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

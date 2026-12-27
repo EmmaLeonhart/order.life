@@ -1,0 +1,103 @@
+{
+ "pageid": 40319,
+ "ns": 860,
+ "title": "Item:Q7363",
+ "lastrevid": 304719,
+ "modified": "2026-12-27T02:12:23Z",
+ "type": "item",
+ "id": "Q7363",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Egyptian deity"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7363$94E9DDE5-78CC-4A11-940A-9A676E346AA8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c6cfc70f3eea84fd53d78075735dde3990cd8bc0",
+     "datavalue": {
+      "value": "Q276563",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7363$57553CC7-CF16-45D5-A4AE-5A147DBDF71B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5eb0f4668b9eca439326a4a92112a3af4b9a2eb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2300,
+       "id": "Q2300"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7363$A192FD26-35F8-4FD6-AF33-4EB96A1D53B9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "19418c1be45275b28981b9b5986bdcf065dba2ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1324,
+       "id": "Q1324"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7363$6EF63FDE-427B-415C-BBCD-7328D11F58EF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

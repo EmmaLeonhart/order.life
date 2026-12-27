@@ -1,0 +1,105 @@
+{
+ "pageid": 40403,
+ "ns": 860,
+ "title": "Item:Q7447",
+ "lastrevid": 305176,
+ "modified": "2026-12-27T03:09:09Z",
+ "type": "item",
+ "id": "Q7447",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ariadne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the daughter of Minos in Greek mythology"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7447$1688139F-C4FA-450B-B756-7086AEE6962B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0ef41901f369f832ab1c29f3930d63e29d1cbee8",
+     "datavalue": {
+      "value": "Q184874",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7447$B06D062A-17BC-4644-BAC8-D01D19EB8D31",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "29e530c115ea89a0aa21083aee0e35c04de2b5ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1346,
+       "id": "Q1346"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7447$7518115F-F204-42F5-B587-DBCD0ADF11A4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8ea973fe58fc7ee112a6faa489078e6adaaf8391",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7450,
+       "id": "Q7450"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7447$546B1D44-AAA9-4FF3-BF98-27C5C0FC6F5F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

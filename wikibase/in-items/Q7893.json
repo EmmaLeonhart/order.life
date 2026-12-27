@@ -1,0 +1,105 @@
+{
+ "pageid": 40849,
+ "ns": 860,
+ "title": "Item:Q7893",
+ "lastrevid": 305744,
+ "modified": "2026-12-27T04:23:54Z",
+ "type": "item",
+ "id": "Q7893",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hostilia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Tullus Hostilius"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7893$741F4C03-1FF4-46B9-9EAF-2E63FF0A4A2C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d65ad53118f881d7d9453a962f7d619f6cdfc408",
+     "datavalue": {
+      "value": "Q125245683",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7893$86C29D05-3A7F-43D9-B1AD-6A398034CB74",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3f190069c382963c7935df84f0d21919219efa0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7603,
+       "id": "Q7603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7893$09C42F87-513D-4EBF-BA0A-21C1D6C1661A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ea5a9a589806081e63aa910edeb9748a05125389",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7649,
+       "id": "Q7649"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7893$51C33F6B-64D2-4548-9783-A0965DE156CE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

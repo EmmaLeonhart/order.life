@@ -1,0 +1,153 @@
+{
+ "pageid": 41262,
+ "ns": 860,
+ "title": "Item:Q8306",
+ "lastrevid": 306561,
+ "modified": "2026-12-27T06:04:18Z",
+ "type": "item",
+ "id": "Q8306",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Moskalenko"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Sergei Korolev"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8306$038736C6-4E6A-4D0D-AD23-12192B9BC898",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c88540baae233acbe9d343e0731e85e2e771a6ad",
+     "datavalue": {
+      "value": "Q131455406",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8306$B71EFEB5-4D52-43BA-9204-811EE0A32D74",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "845573aa8ed87e046079ef3eff374fac574a8e63",
+     "datavalue": {
+      "value": {
+       "time": "+1888-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8306$C7D21F2A-9A8C-4517-A6DD-865A9EADF2B6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f851fc32573ce7e9d55022e758ae15a4aae8a84f",
+     "datavalue": {
+      "value": {
+       "time": "+1980-06-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8306$2C033B5E-4FA0-4C1F-B455-1786D70DF9EB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "596db26540561294a125cf7bc731e479e9f64a92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8304,
+       "id": "Q8304"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8306$47082F4D-EC8B-4769-A250-CA3A7A09F818",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d3e21108615ef3c61be5b43ddbe6d6b187677cdb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2464,
+       "id": "Q2464"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8306$1F2F5D72-3A05-4D87-9395-AED3E034111D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

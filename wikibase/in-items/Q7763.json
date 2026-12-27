@@ -1,0 +1,129 @@
+{
+ "pageid": 40719,
+ "ns": 860,
+ "title": "Item:Q7763",
+ "lastrevid": 306039,
+ "modified": "2026-12-27T05:00:08Z",
+ "type": "item",
+ "id": "Q7763",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tachibana no Norimitsu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Tachibana no Toshimasa"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7763$44BAC1FC-4D64-4D0F-91C8-C11A1B73D596",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5f084920bac83eb9b6aa2df7cab2b32bf514eb0d",
+     "datavalue": {
+      "value": "Q11544213",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7763$0BBAB502-E4AF-4B83-BA1D-6FD87060A02D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2c76664594110593c77d3953868fe992f104962f",
+     "datavalue": {
+      "value": {
+       "time": "+0965-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7763$BAFE6A43-F8A9-4EF1-AE21-30277A86FBB1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8a3a5c637eef014fc358b7c5fb15b195825a9044",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1794,
+       "id": "Q1794"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7763$0BE09BA6-3FF8-4718-95D3-6E7BF9BF7CBA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bda417145dbf9b4203e781d4f6d2ed5219926156",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7873,
+       "id": "Q7873"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7763$148C8A98-80BF-4E3D-81D5-7D49A6F55EA6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

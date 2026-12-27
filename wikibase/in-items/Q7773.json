@@ -1,0 +1,84 @@
+{
+ "pageid": 40729,
+ "ns": 860,
+ "title": "Item:Q7773",
+ "lastrevid": 305624,
+ "modified": "2026-12-27T04:09:22Z",
+ "type": "item",
+ "id": "Q7773",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quintus Fabius Maximus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman praetor in 181 BC"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7773$CB3AABC3-CCCA-43D0-BF7C-3D13B94ADEEE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f07753fac5bcd33ac798e6788c8c9ab92313bf13",
+     "datavalue": {
+      "value": "Q11944256",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7773$13AB8376-70BF-4F41-AAA4-19933A1E68B9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "624228c370c06524182026998f035788750ad130",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7686,
+       "id": "Q7686"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7773$1EB5C8C0-9348-4E8E-83A9-001DE4E00298",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

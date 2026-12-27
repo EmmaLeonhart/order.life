@@ -1,0 +1,150 @@
+{
+ "pageid": 40430,
+ "ns": 860,
+ "title": "Item:Q7474",
+ "lastrevid": 305228,
+ "modified": "2026-12-27T03:15:33Z",
+ "type": "item",
+ "id": "Q7474",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Frederuna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French queen consort"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7474$05152CC5-A47E-41EF-84CE-892E5F14E7C6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bcc640c576956b3dfb08d5a7e7fd5013116520d5",
+     "datavalue": {
+      "value": "Q272103",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7474$34866578-F792-4805-BD11-0C7B05AD9ACA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cbb95750218b83fd64665825c78b7b9d64895e7b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7448,
+       "id": "Q7448"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7474$62E8A1B2-AC9F-49B2-A8AC-08A78D05D93B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f10dee813ecf72f69509d81a3e5e8cce495eec7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7459,
+       "id": "Q7459"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7474$42B37E0D-56E4-473C-984B-2BEBAC3D951C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "356f9ebd0e2faf36bec9b042da509295c76959ca",
+     "datavalue": {
+      "value": {
+       "time": "+0917-02-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7474$73F1EC9F-3F2A-4512-BD7A-3AEA0BC9BCBC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a7c1e225ac6f00116bd9a5c44f84a18981929e34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7546,
+       "id": "Q7546"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7474$3516D92E-ED1E-4AFE-9159-722DB63DA1DB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

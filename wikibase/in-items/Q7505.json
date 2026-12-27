@@ -1,0 +1,105 @@
+{
+ "pageid": 40461,
+ "ns": 860,
+ "title": "Item:Q7505",
+ "lastrevid": 305275,
+ "modified": "2026-12-27T03:21:19Z",
+ "type": "item",
+ "id": "Q7505",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laertes"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "legendary king of Ithaca"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7505$E3B12FC2-9E11-4A4D-AACD-7D565B493800",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1658a575330ef04e60267897e95765eb65399604",
+     "datavalue": {
+      "value": "Q748296",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7505$73BBDF1C-4382-498C-9659-87649DE79708",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2172f8c295b127a2947e053688fb5c366c209e9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1345,
+       "id": "Q1345"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7505$DE672A41-F14F-4FB4-AF22-EBB02507869A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e69725e16163738b16b9e92f82908de0f64d817c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7535,
+       "id": "Q7535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7505$18E3C87F-15D9-4778-BB66-CB9432DB212D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

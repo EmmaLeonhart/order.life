@@ -1,0 +1,153 @@
+{
+ "pageid": 40508,
+ "ns": 860,
+ "title": "Item:Q7552",
+ "lastrevid": 305097,
+ "modified": "2026-12-27T02:59:29Z",
+ "type": "item",
+ "id": "Q7552",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kinoshita Iesada"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Kobayakawa"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7552$B059610C-3906-4C5E-8DA3-33DBFBB77097",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "31c3fb430fae36ded464405199501a9ddacd3b50",
+     "datavalue": {
+      "value": "Q5990105",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7552$59B779B8-39C4-4D51-9289-E76193CEB328",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a624f5e355d5ef9058e24601b6bb48865ed44d4f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7522,
+       "id": "Q7522"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7552$32B328EC-6BF6-4FDF-8C9C-F4727587FBE7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c6c9828cc9ce1fd5b4829fbe17d87da36310927c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2160,
+       "id": "Q2160"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7552$B48150F3-F49D-42F1-BC56-268CDCE1E954",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "009f21ca50f0c30a1a8db55b7c7420086e6759a2",
+     "datavalue": {
+      "value": {
+       "time": "+1543-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7552$02487A52-B1F7-4AD8-AC1D-A7BCFB7F905F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8147bd93d332e9e9830c2f5e1a2501d2ba0a2d54",
+     "datavalue": {
+      "value": {
+       "time": "+1608-10-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7552$5543CB87-A5E7-4D69-BB55-169913BDDA9D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

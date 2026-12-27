@@ -1,0 +1,174 @@
+{
+ "pageid": 40656,
+ "ns": 860,
+ "title": "Item:Q7700",
+ "lastrevid": 305551,
+ "modified": "2026-12-27T04:00:29Z",
+ "type": "item",
+ "id": "Q7700",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shaykh Haydar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "the sixth leader of the Safavid order and father of Shah Ismail I (1460–1488)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7700$831B2740-9929-4CD0-9C6C-72407D49DE9D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "458375f8e6ce49630ef7c7f12c1786bfd04cceb2",
+     "datavalue": {
+      "value": "Q3119243",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7700$798EA8E8-56AB-4FFD-A4DE-45C323121963",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a05288326e28332389419411d78677cd4b4a56db",
+     "datavalue": {
+      "value": {
+       "time": "+1459-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7700$857E5486-FB38-4EFC-B51F-9F74534DC081",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a6b7873939fd616a98f0f955d0eb3ae4aeb329d5",
+     "datavalue": {
+      "value": {
+       "time": "+1488-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7700$19EF93D4-6080-4983-80DD-1655CA84C076",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c8bb4603a1bf54dcada9edba61949d4733d43682",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7694,
+       "id": "Q7694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7700$BF8A0B3E-CF98-47BB-B435-51FE648819AA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "763e0b7f67be9956391b04e3671f9406f3d135c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7398,
+       "id": "Q7398"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7700$02BA9DC5-4EA5-4FFC-91EA-A3A6EFD97C65",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "35de1264714b35a137e91150ee44a82c43e50761",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2099,
+       "id": "Q2099"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7700$801D9CA3-CBB2-4948-9B65-22F545965BB8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

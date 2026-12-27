@@ -1,0 +1,153 @@
+{
+ "pageid": 41076,
+ "ns": 860,
+ "title": "Item:Q8120",
+ "lastrevid": 306868,
+ "modified": "2026-12-27T06:41:54Z",
+ "type": "item",
+ "id": "Q8120",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Christopher Douglas Adams"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of sci-fi author Douglas Adams"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8120$0641C213-5B65-4005-AF8A-6C1F1F8E0527",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a4f04d0c7fb1445ab7e3d6defb12c8701236702f",
+     "datavalue": {
+      "value": "Q14623675",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8120$C3770C3E-2879-48B3-A8BD-915761C38222",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cd0d6f1af8d7a8d8e7c6823045478b2fe2d6816b",
+     "datavalue": {
+      "value": {
+       "time": "+1927-04-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8120$475F0B3F-546E-492F-8C67-15D516781237",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e41ee4148237f2ed436de4b4bcdad84de2e3e10e",
+     "datavalue": {
+      "value": {
+       "time": "+1985-06-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8120$DD9B2CEF-D5F0-4775-B7DA-8F6EE882314D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "01c1894023d13fca2a788be43e3c0298decb2ec3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2640,
+       "id": "Q2640"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8120$9C0E7E3A-4DA5-4199-9AE9-B097E4855321",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b423483926c4ff4f4b42a4c46c14b5789f9140d4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8121,
+       "id": "Q8121"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8120$AD175312-4D46-4431-986B-84D80632A8EE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

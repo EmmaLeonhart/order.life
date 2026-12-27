@@ -1,0 +1,105 @@
+{
+ "pageid": 40765,
+ "ns": 860,
+ "title": "Item:Q7809",
+ "lastrevid": 306087,
+ "modified": "2026-12-27T05:05:59Z",
+ "type": "item",
+ "id": "Q7809",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cui Shaorui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Lady Li and father of Cui Shi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7809$46B663EA-9321-4F04-9BF8-084D2E6836A8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a1ab636485394d566bf595f07718d9ce445fea86",
+     "datavalue": {
+      "value": "Q45421481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7809$7073697A-DE80-4D25-85A9-C0ECA1E2844C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e3817a1b2ebca726afb0adda8588c668c575cd91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7898,
+       "id": "Q7898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7809$7C9ED725-09B4-476D-AF09-2A4BEEF88FB8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ea9c8c64b22ce5a467bbd3d712f11a411263203b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7897,
+       "id": "Q7897"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7809$826C7D44-3DE7-43E4-86A3-A7ED7DC9D3C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

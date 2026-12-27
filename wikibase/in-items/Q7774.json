@@ -1,0 +1,153 @@
+{
+ "pageid": 40730,
+ "ns": 860,
+ "title": "Item:Q7774",
+ "lastrevid": 306047,
+ "modified": "2026-12-27T05:01:11Z",
+ "type": "item",
+ "id": "Q7774",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdul Rahman bin Hassan Al-Sheikh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Grandson of Saudi Najdi Scholar Muhammad Ibn Abdul Wahhab"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7774$00E5DD0D-A13B-4818-86AE-39113F5B21F2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "10190a2e0bc69baaf0711e467b372707d4665c9b",
+     "datavalue": {
+      "value": "Q12222746",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7774$62E278F0-7FBE-466C-935E-3F14148874E4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "528f5bece93173a9c18503ba7a568b5556300a7a",
+     "datavalue": {
+      "value": {
+       "time": "+1779-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7774$D0B39AFE-C1B7-40D3-934C-379CF2057B50",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2a939cbb1f1f7ea9ff04bda569d4fd9c76eb3f8d",
+     "datavalue": {
+      "value": {
+       "time": "+1869-02-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7774$FD089844-964A-4EF5-B086-FBDC7320C5DB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fc9185585674206d517470634885c3f63b71b339",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7738,
+       "id": "Q7738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7774$B58528F7-9724-4062-B6B3-3FBD65ED81DA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "afc0835ff2093187a1cce0671c6ed98924cc61ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7787,
+       "id": "Q7787"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7774$6E7836B2-5AC3-4009-A74A-18A0A66EC1E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

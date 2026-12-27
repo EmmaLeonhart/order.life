@@ -1,0 +1,153 @@
+{
+ "pageid": 40630,
+ "ns": 860,
+ "title": "Item:Q7674",
+ "lastrevid": 305918,
+ "modified": "2026-12-27T04:45:21Z",
+ "type": "item",
+ "id": "Q7674",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Francis Preston Blair"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American newspaper editor and presidential advisor (1791-1876)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7674$19F97F21-3891-4770-8D35-110EE5CB1C46",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "14c51d45b6a257d0870ce010a3c3e52c8a63e14b",
+     "datavalue": {
+      "value": "Q937791",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7674$D309CB4E-5C30-4D2F-96D6-6431F604B757",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b41093c7dc8c3e5ac4612b32d467cae7c9e1f870",
+     "datavalue": {
+      "value": {
+       "time": "+1791-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7674$21F9E670-317B-4089-BD04-80AF4F5F1A93",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "435e96edcdfef417046eea34c9ceeda14f67ac3b",
+     "datavalue": {
+      "value": {
+       "time": "+1876-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7674$DF26E55F-9077-4BD2-8CC4-F0684E03BD9C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "221c4446ade85af5c97d76bd1a518284638f988f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7848,
+       "id": "Q7848"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7674$D638E2F9-855B-4305-8308-6A72E1DDBF94",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7dca7dc582fe6021e6e58fb69405e29b2245f70b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7812,
+       "id": "Q7812"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7674$BC034DA0-EB33-4C26-A89B-45558EC2F313",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

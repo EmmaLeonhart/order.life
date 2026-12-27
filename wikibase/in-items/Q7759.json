@@ -1,0 +1,153 @@
+{
+ "pageid": 40715,
+ "ns": 860,
+ "title": "Item:Q7759",
+ "lastrevid": 306034,
+ "modified": "2026-12-27T04:59:28Z",
+ "type": "item",
+ "id": "Q7759",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kinteru Sanjō"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "member of Japanese House of Peers (1882-1945)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7759$BC43BF82-D50C-4E72-B8C2-3917B5B9969C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "93435c595d81bbf197311a6c9bfa6f12ac97bca4",
+     "datavalue": {
+      "value": "Q11355821",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7759$37D2BC5C-EF89-40D6-AC57-E469AE31D3D0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b0b72b10ac287e8854a1f834d957a75563f1f223",
+     "datavalue": {
+      "value": {
+       "time": "+1882-12-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7759$44A64FAA-A638-4CC9-BC1B-8F39447860D1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0490f564c360486236a5c47d0232a2cdc77ce75f",
+     "datavalue": {
+      "value": {
+       "time": "+1945-11-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7759$96765E83-13DC-4908-9D35-B0ACF9C97411",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ae698fc86cd470161fbaa95bb983c90a08112cbf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2338,
+       "id": "Q2338"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7759$C1C5CDAA-13D9-4717-B1B3-FC125EA0EA20",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c9a71a7a3bc92ecc884e59d955b1e0613306160c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7780,
+       "id": "Q7780"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7759$0ECC874D-183F-4EE2-AD54-6B90D751B3E1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

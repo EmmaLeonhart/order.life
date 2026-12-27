@@ -1,0 +1,108 @@
+{
+ "pageid": 41182,
+ "ns": 860,
+ "title": "Item:Q8226",
+ "lastrevid": 306481,
+ "modified": "2026-12-27T05:54:45Z",
+ "type": "item",
+ "id": "Q8226",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Georg Iserin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Rheticus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8226$10D2BAB9-9568-46F9-9441-B7ACD056694D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dcb672ec799136edf3be140934594228fa928da3",
+     "datavalue": {
+      "value": "Q94803521",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8226$922CDEDE-1BF1-4220-BD76-6894833DED2F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "63d06f9d4b56f8fdffacd893a0b58e14473e0e0a",
+     "datavalue": {
+      "value": {
+       "time": "+1528-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8226$D819010A-6DB5-4BD5-9EFA-5036488D8C5A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "41527a725c657bcc6960ee2e3c6f31536847d0cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2122,
+       "id": "Q2122"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8226$A6272A2D-EDCD-429D-9765-EEBBCFDB9D65",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

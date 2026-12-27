@@ -1,0 +1,108 @@
+{
+ "pageid": 41228,
+ "ns": 860,
+ "title": "Item:Q8272",
+ "lastrevid": 306527,
+ "modified": "2026-12-27T06:00:11Z",
+ "type": "item",
+ "id": "Q8272",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bartolomea di Stefano Nelli"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of philosopher Niccolo Machiavelli"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8272$2A6DEE83-6554-4711-B821-7150A52F1457",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "990effc7aaa233d5dd84a4aa3e2140e50add2381",
+     "datavalue": {
+      "value": "Q111456925",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8272$923716DF-B877-4FCF-A1D9-E4FA429DA71A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c03af9db74b826f8e856ad70343cfdc94256bd67",
+     "datavalue": {
+      "value": {
+       "time": "+1496-10-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8272$33590ADA-3E43-4DC1-85B7-38B35B155EEC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "17dbec12282ee1a874402c37a86141d3d1330311",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1942,
+       "id": "Q1942"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8272$04893950-6645-41E4-99A0-D2A283D3D6B1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

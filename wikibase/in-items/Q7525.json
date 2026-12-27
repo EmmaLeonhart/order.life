@@ -1,0 +1,129 @@
+{
+ "pageid": 40481,
+ "ns": 860,
+ "title": "Item:Q7525",
+ "lastrevid": 305307,
+ "modified": "2026-12-27T03:25:12Z",
+ "type": "item",
+ "id": "Q7525",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vitellia Galeria"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Roman emperor Vitellius"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7525$EB3E1332-C90F-483B-859D-B75DB27C3026",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "679e01b6dbcdbae14e577497955378986442dfbd",
+     "datavalue": {
+      "value": "Q1239236",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7525$FA4EC09A-A5DF-487D-9581-828E450E3621",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "63dffa1be690825db7fb0f4ea8c9ae857ce06980",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1587,
+       "id": "Q1587"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7525$59341AC2-39D8-43D9-970D-E5872C07F61A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f5bcacffb42e94c871674712dc1ba320a891c573",
+     "datavalue": {
+      "value": {
+       "time": "+0058-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7525$FD227C55-2670-4254-B16C-07B505EA015F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "81d61b5540909a74f4d5687ea33fa77abfe53b95",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7531,
+       "id": "Q7531"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7525$B9142517-1E58-4720-9F46-87554391C97A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

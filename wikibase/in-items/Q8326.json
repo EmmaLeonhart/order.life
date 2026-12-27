@@ -1,0 +1,84 @@
+{
+ "pageid": 41282,
+ "ns": 860,
+ "title": "Item:Q8326",
+ "lastrevid": 306581,
+ "modified": "2026-12-27T06:06:41Z",
+ "type": "item",
+ "id": "Q8326",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Philipp Ferdinand Rée"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Paul Rée"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8326$D4930D9A-4363-4207-81E2-17C01BB4AD14",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ee735541fce41b72eab32ee68e57bd425e1a9889",
+     "datavalue": {
+      "value": "Q139589101",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8326$A274E20D-9AE5-45AE-892B-532640AD2706",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1331d71647ed634af8a04e170df4681505042f8e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2347,
+       "id": "Q2347"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8326$38A0EE0D-E7F9-4AAE-8130-E76B63E49C4D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

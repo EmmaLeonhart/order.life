@@ -1,0 +1,84 @@
+{
+ "pageid": 41313,
+ "ns": 860,
+ "title": "Item:Q8357",
+ "lastrevid": 307137,
+ "modified": "2026-12-27T07:15:07Z",
+ "type": "item",
+ "id": "Q8357",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Miahuaxihuitl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Tenochca noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8357$44464737-DE87-478E-B610-2935B44D2DA0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "38c1acea9c50c2b8fe8362df75c01d0e60a6dee4",
+     "datavalue": {
+      "value": "Q6827205",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8357$8C615BE4-CD9E-465D-AE2E-3AE3BBB55216",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c81a9af1b7a495d96760748be87708125d45fadd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1963,
+       "id": "Q1963"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8357$42BBDE40-593F-461D-BD8E-9E2E6F407921",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

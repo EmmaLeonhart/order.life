@@ -1,0 +1,129 @@
+{
+ "pageid": 40861,
+ "ns": 860,
+ "title": "Item:Q7905",
+ "lastrevid": 306160,
+ "modified": "2026-12-27T05:15:00Z",
+ "type": "item",
+ "id": "Q7905",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lorenza de Oñaz y Loyola"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "11th Lady of Loyola, Spanish noblewoman (-1575)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7905$85B028CD-F52C-4EDE-88A9-2B3360A43046",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8a577ed85deddb4c1765709e6f61126e35f764ab",
+     "datavalue": {
+      "value": "Q137768303",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7905$2DD2A0FF-CA28-4653-B21E-2BBECD896091",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "07053c50842026fdce41323e060d8aaac9d78081",
+     "datavalue": {
+      "value": {
+       "time": "+1575-09-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7905$44B3A45F-F554-4BBD-BBFC-62BE8B7B2634",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "65fb9ae503db300a2483b0e3be15fc631f385646",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7668,
+       "id": "Q7668"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7905$910C872D-1AFB-44E0-9C3C-1E563FBA40A5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "fd1d95e61c04afaf5d4e6845d021a9a511a37040",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7907,
+       "id": "Q7907"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7905$58BFC646-D714-4B4A-88AE-64A284639AC2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

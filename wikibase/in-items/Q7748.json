@@ -1,0 +1,153 @@
+{
+ "pageid": 40704,
+ "ns": 860,
+ "title": "Item:Q7748",
+ "lastrevid": 306022,
+ "modified": "2026-12-27T04:57:58Z",
+ "type": "item",
+ "id": "Q7748",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nicholas Vaux, 1st Baron Vaux of Harrowden"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English Baron"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7748$D028176B-4F18-482E-88EF-6115113038B7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a6eefc69740f868456f8f22ce7ea9dc2558584e6",
+     "datavalue": {
+      "value": "Q8205978",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7748$65A7E819-97AD-4A4D-8445-34C956D511CD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c84ac90c2c983620c04ed3e74f4cdca0d7ea4c24",
+     "datavalue": {
+      "value": {
+       "time": "+1460-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7748$3BD859FB-E615-41CF-8B68-34CBC48100E9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "29c13d38a737096e524f9e7d228dda78c87b5aef",
+     "datavalue": {
+      "value": {
+       "time": "+1523-05-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7748$BF8DCDBF-E7E4-4C8E-A53B-7CC64C671525",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "81ab30cbed512181ed9697b8a15ab328513db458",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7725,
+       "id": "Q7725"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7748$0E5AFC0E-FED3-4C3E-A515-881197F7DB30",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0109eb200366baa150c5aa21a8b50035af63bbd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7843,
+       "id": "Q7843"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7748$CBC0DB03-0D35-4C17-89B5-45872A0D941E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41078,
+ "ns": 860,
+ "title": "Item:Q8122",
+ "lastrevid": 306377,
+ "modified": "2026-12-27T05:42:03Z",
+ "type": "item",
+ "id": "Q8122",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cleobulina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Thales"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8122$56F70F2B-A2BB-4F23-92BC-70E2D80C3541",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d51021b2a4533c012f2b3e54c740bcc5ec7f75f3",
+     "datavalue": {
+      "value": "Q15295548",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8122$1116C5E9-F096-489A-86C5-1BD863E79D95",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eda6946d08b86e0352bf5ea14432b406b666806a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1416,
+       "id": "Q1416"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8122$9D560BE0-FB78-421B-BFBB-FD1FEDE50F45",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

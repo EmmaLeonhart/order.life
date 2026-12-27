@@ -1,0 +1,172 @@
+{
+ "pageid": 40378,
+ "ns": 860,
+ "title": "Item:Q7422",
+ "lastrevid": 306029,
+ "modified": "2026-12-27T04:58:49Z",
+ "type": "item",
+ "id": "Q7422",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emperor Jing of Han"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of the Han Dynasty (188–141 BCE)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7422$EBDEB2EB-E101-4FED-B9B0-F60903767EBB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fcc4338a7d75ac1cb5f452ad9a4814896c51df38",
+     "datavalue": {
+      "value": "Q7224",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7422$1FD6FFC6-CFED-4D7D-A5C9-6B9DCCE2E794",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "be5d45bb737b860443e00247735da2fdf7e3ed44",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7421,
+       "id": "Q7421"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7422$60055730-814D-4BF0-AB2B-C99D75147E19",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f99484af0c2ef2b817ba4f3f7054000218d2841e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1553,
+       "id": "Q1553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7422$A6681C9A-0B6A-4B5F-B09D-12B7F3A64EEA",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a2d2a4a7cdcadfdbea9041fa759294e1e979b45c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7756,
+       "id": "Q7756"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7422$D322C516-B2E9-4F62-9022-25D7262B2AB4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "490a4646574098f42341a6b393614c7237824595",
+     "datavalue": {
+      "value": {
+       "time": "-0188-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7422$16A98BD0-7DA1-47C2-A1F3-5276C1A90571",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4daac5ad2c250135945975eb2353366c9fc4d6d7",
+     "datavalue": {
+      "value": {
+       "time": "-0141-03-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7422$F2174B78-C18B-4FE7-B67E-7976D062A494",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -2,8 +2,8 @@
  "pageid": 14165,
  "ns": 860,
  "title": "Item:Q64",
- "lastrevid": 290810,
- "modified": "2026-12-22T05:31:09Z",
+ "lastrevid": 304876,
+ "modified": "2026-12-27T02:32:09Z",
  "type": "item",
  "id": "Q64",
  "labels": {
@@ -754,6 +754,25 @@
       ]
      }
     ]
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "899381ad39178972c0becc46d715171994cf301b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7377,
+       "id": "Q7377"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q64$FC0498BD-B858-4531-9C44-F07271B3B7B0",
+    "rank": "normal"
    }
   ],
   "P48": [

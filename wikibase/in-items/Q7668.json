@@ -1,0 +1,153 @@
+{
+ "pageid": 40624,
+ "ns": 860,
+ "title": "Item:Q7668",
+ "lastrevid": 305907,
+ "modified": "2026-12-27T04:43:58Z",
+ "type": "item",
+ "id": "Q7668",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Juan de Borja y Castro"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7668$8BA7B2B3-139E-4566-9BB0-5BCFF47086D8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "292207ca3549ce746f0eb0702fe7e1e67d747d10",
+     "datavalue": {
+      "value": "Q820302",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7668$10EE3E6F-DCB2-40BF-9D2C-3BF8AB4E6CE7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "89de91415b4c9dc135fa79a1ae9e3c48cbffd6b6",
+     "datavalue": {
+      "value": {
+       "time": "+1533-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7668$4A249FFA-7FFC-4BBA-8903-0A6F90112EA2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c42db9d4c9dd93550945158048eac63aba8a5000",
+     "datavalue": {
+      "value": {
+       "time": "+1606-09-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7668$20E9958E-CA50-43C3-ABFE-0089EBA07910",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "aa14d293b7a175d11e2f5d49a6cca79fabfb4c83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7638,
+       "id": "Q7638"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7668$FB765565-BC6E-46AC-A5A2-200E45076E76",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5a8db0b38809c9a8a8bb1ea957fbe588c74d2e50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7905,
+       "id": "Q7905"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7668$374B2442-9DDD-4FA9-8AD3-A612097EB58B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

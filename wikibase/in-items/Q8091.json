@@ -1,0 +1,108 @@
+{
+ "pageid": 41047,
+ "ns": 860,
+ "title": "Item:Q8091",
+ "lastrevid": 306346,
+ "modified": "2026-12-27T05:38:12Z",
+ "type": "item",
+ "id": "Q8091",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ababa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "supposed mother of the Roman emperor Maximinus Thrax"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8091$4A5BD8BF-282C-4A45-A723-0EAE61E899A6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a95adce3b9dd0173e35e791759c830b4727c950c",
+     "datavalue": {
+      "value": "Q9137973",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8091$5060FD2C-A049-4A1E-8A95-E5D3644F3525",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "26b62c365cc7b12eac28e4cabb1712eeea9815eb",
+     "datavalue": {
+      "value": {
+       "time": "+0200-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8091$A8F97DB1-AD80-4FBB-9E65-E33F9DCF0DEF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2b38939347142d162bb5aeafd82707ee21aa4abb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1661,
+       "id": "Q1661"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8091$C0C5F17E-3C03-48FC-BA78-06386133C44D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

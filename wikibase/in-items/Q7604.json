@@ -1,0 +1,153 @@
+{
+ "pageid": 40560,
+ "ns": 860,
+ "title": "Item:Q7604",
+ "lastrevid": 305803,
+ "modified": "2026-12-27T04:31:13Z",
+ "type": "item",
+ "id": "Q7604",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John I of Portugal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Portugal from 1385 to 1433"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7604$EC256973-E28F-40AD-BF96-0D0290330D56",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "adf48253b3bad650d45adf24dd62d5af3dc9c63d",
+     "datavalue": {
+      "value": "Q201575",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7604$10FA63DD-6095-4770-8E44-8FFEE9515263",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9ae4c51cb67e134faa086a1acdcf991d6d320edd",
+     "datavalue": {
+      "value": {
+       "time": "+1357-04-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7604$F56A9C5E-2F23-46D6-9108-C3E7D8E3A3D7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "09debde0d8c59a3cff2dc763a506b6f0e93ab5d6",
+     "datavalue": {
+      "value": {
+       "time": "+1433-08-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7604$739D891A-A9B8-4F1A-B0A7-930B6785D54A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "02fe298b7621ab3833f3405d269029eeb5f81c9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7587,
+       "id": "Q7587"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7604$AE44F3D7-B8AB-4982-8C58-88CD164D9678",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4926918c8d35cf94315c12b379dd43df322f99bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7607,
+       "id": "Q7607"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7604$6C33A3D2-6FC7-48D5-B76A-A7D26660C3A2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

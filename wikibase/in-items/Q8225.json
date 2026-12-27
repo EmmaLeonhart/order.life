@@ -1,0 +1,132 @@
+{
+ "pageid": 41181,
+ "ns": 860,
+ "title": "Item:Q8225",
+ "lastrevid": 306480,
+ "modified": "2026-12-27T05:54:37Z",
+ "type": "item",
+ "id": "Q8225",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Walter Nägeli"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Carl Nägeli"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8225$BF9EC870-740E-4788-A01F-B0578F0AF7F3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8429001951099f6f7c56bb78dd0fafe11505477f",
+     "datavalue": {
+      "value": "Q94783549",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8225$B6863F56-D37D-43F2-9FF9-2D7F8BCFD8AC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7db7181ea246b2c51ee7266db66478ec4e72d951",
+     "datavalue": {
+      "value": {
+       "time": "+1851-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8225$DA0627A6-0176-436C-A326-AD4CD9DD27D7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c7e3eaf0ec764ee780fbacbd6786c7430f4dae46",
+     "datavalue": {
+      "value": {
+       "time": "+1919-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8225$981E388F-9F99-4873-9612-9B36EC943822",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b81c437fa56f324377b968c9ec2d3a5deb595f85",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2335,
+       "id": "Q2335"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8225$DD4566BE-0E90-4ABF-98E8-A20539C7FB36",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

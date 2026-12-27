@@ -1,0 +1,132 @@
+{
+ "pageid": 41203,
+ "ns": 860,
+ "title": "Item:Q8247",
+ "lastrevid": 306502,
+ "modified": "2026-12-27T05:57:12Z",
+ "type": "item",
+ "id": "Q8247",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joseph Hull"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Hull"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8247$FA0C0A52-A117-4F12-9301-948FE7ABD35B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "67db0176fc39070ce7b1cc521e396fecb6d83279",
+     "datavalue": {
+      "value": "Q102162288",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8247$2C76D51E-544E-4337-9FC1-87AAED89F26C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c0fa2bff60cc8f80c6af9e51385927572ff1994c",
+     "datavalue": {
+      "value": {
+       "time": "+1728-02-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8247$238EBF6C-FC8C-4D4B-9370-672732FCD2A9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2d40175ba8ea334db3a2c4ad8e322a988bacbe5c",
+     "datavalue": {
+      "value": {
+       "time": "+1775-09-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8247$CF6C8BF6-871F-4116-9DFB-BCF46C3E0D35",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "76d26f6cadae9e3e675acb0d0fa883085ce1378a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2050,
+       "id": "Q2050"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8247$B5D2D8D9-EA51-40F4-B548-08CB4C4EEA50",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

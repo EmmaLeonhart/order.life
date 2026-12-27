@@ -1,0 +1,105 @@
+{
+ "pageid": 41287,
+ "ns": 860,
+ "title": "Item:Q8331",
+ "lastrevid": 306586,
+ "modified": "2026-12-27T06:07:16Z",
+ "type": "item",
+ "id": "Q8331",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Constus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of St. Catherine"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8331$5163041E-69A7-4A85-83A5-51F28108DBA7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "89a118ae108c837019f6ef234bff10cb3e44d15b",
+     "datavalue": {
+      "value": "Q140444515",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8331$1993B3FE-6D4F-457F-A1C4-69F4DF516374",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "89f4a68bb4162890ea338de6e2e02f4593f882e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8330,
+       "id": "Q8330"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8331$D233F0FF-3F71-432E-B2B2-FE36A6EA5085",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e46bef6f064352e84997c582d9689ccad0b1e9db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1955,
+       "id": "Q1955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8331$5D8E40A8-4C11-4DAC-AFB5-4E7B74315CBE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

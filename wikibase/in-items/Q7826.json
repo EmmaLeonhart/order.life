@@ -1,0 +1,129 @@
+{
+ "pageid": 40782,
+ "ns": 860,
+ "title": "Item:Q7826",
+ "lastrevid": 305677,
+ "modified": "2026-12-27T04:15:44Z",
+ "type": "item",
+ "id": "Q7826",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Woodhouse"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "musician and correspondent of Constantijn Huygens"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7826$2EA79179-E65E-4AA0-AF48-8EF263DB2C82",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fb166a8950d6cac9e4970a3f6e69b9b1db298a13",
+     "datavalue": {
+      "value": "Q66361266",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7826$8131BEA8-441D-441F-88E3-6872057DB218",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6c00780c7c8fdfb9248efe6f230876f57ad9f033",
+     "datavalue": {
+      "value": {
+       "time": "+1656-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7826$8C2A590C-FCE3-4CA4-9325-BC2EE42BA160",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "303434f07f05f3d08ba0875369cbd70f391eb071",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7813,
+       "id": "Q7813"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7826$B89BA3C0-7804-4497-9161-2C9947D46BA2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b7d7b4bab23326a4894fe98a539afaf1fdca54d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7548,
+       "id": "Q7548"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7826$1D00DA1D-386B-4CCE-A232-2448C697A060",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

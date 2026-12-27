@@ -1,0 +1,153 @@
+{
+ "pageid": 40622,
+ "ns": 860,
+ "title": "Item:Q7666",
+ "lastrevid": 305905,
+ "modified": "2026-12-27T04:43:44Z",
+ "type": "item",
+ "id": "Q7666",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Cavendish, Marquess of Hartington"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English politician and soldier (1917-1944)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7666$25F89D8A-C5E0-49ED-816C-71178B88D7C4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9ec7b4f1262bd40aa81ca75d7ced57b09374545b",
+     "datavalue": {
+      "value": "Q717540",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7666$7C9950FB-DB87-4A0E-A4C2-C7165371AAE2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ffb89652c677b573eb196617c9c7e7436a13a584",
+     "datavalue": {
+      "value": {
+       "time": "+1917-12-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7666$13893B52-CFF9-4CB9-8D0D-990F555F5F76",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f9a99b62f54a10f59be790249d4b83b5cd955bac",
+     "datavalue": {
+      "value": {
+       "time": "+1944-09-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7666$76918558-5256-472D-A251-A29145022056",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "95bccac0f40f29c922bb4447b52a34193d974050",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7615,
+       "id": "Q7615"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7666$22A2665F-8B9D-448A-BDFE-C8611790F852",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "03fab6fc0d8cbd8dbdd9e0cc3d07cb4b4bdc3482",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7696,
+       "id": "Q7696"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7666$077671AA-36AA-4494-9EF3-65226427DEDA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

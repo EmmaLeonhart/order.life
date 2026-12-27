@@ -1,0 +1,153 @@
+{
+ "pageid": 40900,
+ "ns": 860,
+ "title": "Item:Q7944",
+ "lastrevid": 306648,
+ "modified": "2026-12-27T06:14:52Z",
+ "type": "item",
+ "id": "Q7944",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rajmund Kaczyński"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Polish engineer (1922–2005)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7944$89A9375A-E90D-4C82-915E-F92FDAA050AF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e349aa5f534febe45a1637151cbc4e8353e3d725",
+     "datavalue": {
+      "value": "Q328667",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7944$2AEEBBF3-041D-4885-8271-859593160EF1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "408970f3339280db0d39dca8d19095e9146db7f9",
+     "datavalue": {
+      "value": {
+       "time": "+1922-09-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7944$037041CC-3DFE-4792-B80A-4092DFE2C1BD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f69d8f21473d3bb17b18b03c73f029fbd2b55e19",
+     "datavalue": {
+      "value": {
+       "time": "+2005-04-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7944$89105303-9597-4B33-81A2-065062B8375A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eed98a21d188fd1f3c9efd51a1dcbfebf4308aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2622,
+       "id": "Q2622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7944$9E5CE699-EAEC-46C1-8CE2-9762F52AE1EB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f9e1fd35dd85804556e81092d41f1d14a23a6395",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8017,
+       "id": "Q8017"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7944$1C9355BE-DCA3-443E-9ADB-FF1CDAA03B1A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40573,
+ "ns": 860,
+ "title": "Item:Q7617",
+ "lastrevid": 305825,
+ "modified": "2026-12-27T04:33:53Z",
+ "type": "item",
+ "id": "Q7617",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Judith Blunt-Lytton, 16th Baroness Wentworth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British peeress, Arabian horse breeder and tennis player (1873–1957)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7617$C2FA131F-AB3E-4902-B013-A523F9C27EFB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9a2d6b8c0eb0bdbef10608bc8ea1e5be417f7cdb",
+     "datavalue": {
+      "value": "Q276464",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7617$19D974B9-C01D-4FA2-8EBA-7EBC62D8089A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c066cf4598538d572852e731484394f82f168cdb",
+     "datavalue": {
+      "value": {
+       "time": "+1873-02-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7617$336EF77B-53CB-4885-BFB7-9D6EA6596424",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a80a36acd9f69d19bbb967b7730ada9009ad7029",
+     "datavalue": {
+      "value": {
+       "time": "+1957-08-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7617$3F6C4188-85F6-49E0-BA47-A386D8B5F979",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2afd61500e53f7e83ba17e1c1b5474fa57495c79",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7645,
+       "id": "Q7645"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7617$A5464BE6-1506-439F-A35D-9347623770E2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ec6c1472eac8e6fbb5bd51ae31539325cb7f0882",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7692,
+       "id": "Q7692"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7617$8C188752-6CE4-4E2F-B05E-164149DCD69A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

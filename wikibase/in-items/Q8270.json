@@ -1,0 +1,153 @@
+{
+ "pageid": 41226,
+ "ns": 860,
+ "title": "Item:Q8270",
+ "lastrevid": 306525,
+ "modified": "2026-12-27T06:00:00Z",
+ "type": "item",
+ "id": "Q8270",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Franziska Tiefenbrunn"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "woman, mother of Hermann Göring"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8270$6BE6C8AB-AB78-48D1-AF1D-7E37FB5F4E22",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72ae7480d69e432ad628969a4df175d3e668876f",
+     "datavalue": {
+      "value": "Q110704633",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8270$0815A96C-4D7F-4E4D-A306-77860785F519",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8fcf4bb0d96d7d3e81eb7c75ae0b9de7d2b4301a",
+     "datavalue": {
+      "value": {
+       "time": "+1859-04-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8270$208F3008-33FC-4074-BD2E-475A477A7690",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6b52f51f74831f47acd6449595f2d5413f8d5d06",
+     "datavalue": {
+      "value": {
+       "time": "+1923-07-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8270$259B9A03-C35B-468B-BD79-DD15B79FAC46",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f3627bf38412751272769250f340355dccc63236",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7922,
+       "id": "Q7922"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8270$65D40F7F-D3B3-40CD-8BE4-7A24D51E082E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a528b04c43f20fc2b3da62d1d86f23b14be5839a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2422,
+       "id": "Q2422"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8270$5A5E7D79-7C71-4229-BA87-7E905E9169A8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

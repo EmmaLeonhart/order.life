@@ -1,0 +1,132 @@
+{
+ "pageid": 41304,
+ "ns": 860,
+ "title": "Item:Q8348",
+ "lastrevid": 307128,
+ "modified": "2026-12-27T07:14:01Z",
+ "type": "item",
+ "id": "Q8348",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Guan Xing"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "3rd century Chinese Shu Han state official"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8348$22147B33-AF9D-4DA1-95EE-0644F48742F3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1572411557f8a84ada6e9df4a576e15c001d1e74",
+     "datavalue": {
+      "value": "Q672993",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8348$946B55BC-122A-4FC8-BB5A-821E67392859",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3a2032f79ffcbbe3c860c0e89a400ab0fb5e1955",
+     "datavalue": {
+      "value": {
+       "time": "+0193-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8348$C0CBE0DF-9C00-4440-B296-B8C801C5334D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "63519db1ddb7497c8e11710fe28a26868ec9df5d",
+     "datavalue": {
+      "value": {
+       "time": "+0234-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8348$43A6F20A-8EC7-434A-866D-9EC5096F205B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5b0cb99b475ef4ac5ab0b7c325f5b7aade23f9dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1622,
+       "id": "Q1622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8348$3F3B6DEE-7F33-4380-86D5-097DE363DFE5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

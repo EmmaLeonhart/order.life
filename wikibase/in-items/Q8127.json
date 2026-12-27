@@ -1,0 +1,84 @@
+{
+ "pageid": 41083,
+ "ns": 860,
+ "title": "Item:Q8127",
+ "lastrevid": 306382,
+ "modified": "2026-12-27T05:42:41Z",
+ "type": "item",
+ "id": "Q8127",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lady Ashide"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of emperor An Lushan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8127$E39A78CE-4ABC-4CCC-966E-F9C6B5257E4D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "425fe43a3e5540a6c5a3919d05cc2dc83a2d32e0",
+     "datavalue": {
+      "value": "Q16075481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8127$9B6DF233-CFF2-4DF9-9624-DB09BC1D1206",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "01062cb362b2b799a8e8fdfe3429ff4162f9af4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1810,
+       "id": "Q1810"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8127$FA7E609A-4192-46D5-A063-C02CA367120A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

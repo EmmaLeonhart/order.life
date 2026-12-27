@@ -1,0 +1,132 @@
+{
+ "pageid": 40927,
+ "ns": 860,
+ "title": "Item:Q7971",
+ "lastrevid": 306226,
+ "modified": "2026-12-27T05:23:20Z",
+ "type": "item",
+ "id": "Q7971",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Benjamin Babbage"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Australian engineer, explorer and politician (1815-1878)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7971$EAAB80AC-85DB-4895-834B-3F67895A4BE4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "98fb357d25b6883ec05adb5814477e00351715ef",
+     "datavalue": {
+      "value": "Q890220",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7971$7CAF33F0-0A28-4CBD-ADC0-EBC830DA2A92",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "14900b80d0304df62bcb1c810be478afc5792603",
+     "datavalue": {
+      "value": {
+       "time": "+1815-08-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7971$30B3C4EE-0D32-44BE-8169-B8AB40F5E1A0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bd8e48c147e81671335a0e008881a3e96ce2f815",
+     "datavalue": {
+      "value": {
+       "time": "+1878-10-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7971$1748EFD3-E779-461E-8262-408860772A43",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0240117946850ba9e6d57e01bd1cef46d77dc265",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2303,
+       "id": "Q2303"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7971$8201EDB3-BBEC-43B9-A1AA-EB3382D22A0D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

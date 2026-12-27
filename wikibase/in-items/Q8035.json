@@ -1,0 +1,132 @@
+{
+ "pageid": 40991,
+ "ns": 860,
+ "title": "Item:Q8035",
+ "lastrevid": 306290,
+ "modified": "2026-12-27T05:31:14Z",
+ "type": "item",
+ "id": "Q8035",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Niccolò Polo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian explorer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8035$849CD6E2-8CD2-4272-9158-CF1DF386565D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3251f9ad5e11c9e5d4d86246d478c892c12b185f",
+     "datavalue": {
+      "value": "Q3875886",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8035$D33F39E2-6F11-4C01-8344-736AA9BA3BA2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f199fdd1ebb6fb7affeafe3c39a4ce01d1e9d442",
+     "datavalue": {
+      "value": {
+       "time": "+1200-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8035$3F53995B-CB21-45F4-902E-1A273EE3DCE9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5142c8f5d8427f73f477953e6f6a9914e1eb7cee",
+     "datavalue": {
+      "value": {
+       "time": "+1294-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8035$FEE25E5C-BD51-4605-8134-B0C03AEBBFE8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2ddaa493e55394839335c1216b5a3f6633295db8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1875,
+       "id": "Q1875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8035$1E70FFC6-D92C-4989-BB28-07B9C46B85C9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

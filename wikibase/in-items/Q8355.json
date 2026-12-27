@@ -1,0 +1,153 @@
+{
+ "pageid": 41311,
+ "ns": 860,
+ "title": "Item:Q8355",
+ "lastrevid": 307182,
+ "modified": "2026-12-27T07:20:33Z",
+ "type": "item",
+ "id": "Q8355",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tryggve Olafsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Norwegian petty king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8355$9F309E2F-04C7-48F3-B657-0561B3A71048",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "49773570189a118907fe4e7001633feb2da818b9",
+     "datavalue": {
+      "value": "Q2520347",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8355$75F57BD6-D3B4-4973-ADA3-9BBC31F52D65",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d773bd56a6d9ddd940c278b6314688a727b27125",
+     "datavalue": {
+      "value": {
+       "time": "+0930-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8355$2A90A765-4D56-4CCC-851E-ED35CFC09E8B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b3a2370f92495e3a3c524aad06628ccd54584071",
+     "datavalue": {
+      "value": {
+       "time": "+0963-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8355$81AADA44-FD30-45DB-AFF7-B120F46444B1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b0d4bc8694538eeb316e959022e857c57d092ade",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1785,
+       "id": "Q1785"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8355$249738BC-73DA-4B63-BCD6-35C7072116C5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "97d546956c8887f56452d1c9f06e16e847615b57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8360,
+       "id": "Q8360"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8355$41C2ADD4-D4A6-488E-AE06-66349833455A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

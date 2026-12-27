@@ -1,0 +1,129 @@
+{
+ "pageid": 40825,
+ "ns": 860,
+ "title": "Item:Q7869",
+ "lastrevid": 305720,
+ "modified": "2026-12-27T04:20:56Z",
+ "type": "item",
+ "id": "Q7869",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Fermor"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Maud Vaux and mother of Thomas Lucas"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7869$C3B30C20-1E61-40DE-84EF-A173434F7F65",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "50332cc0294e0fcb8a4032e746ffbfdd73c2a1dd",
+     "datavalue": {
+      "value": "Q105873295",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7869$40C39D5B-C5D7-4ED7-AA68-FD9465C231B5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9a8244b6fc21c05a905e411006a4d66267dcb3d1",
+     "datavalue": {
+      "value": {
+       "time": "+1613-07-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7869$5C9646DB-FDD0-4344-BB87-3026AF9EA72C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c95d2b3c3d35c29a9d97f4e8b44631c8080cb69",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7811,
+       "id": "Q7811"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7869$C338495D-CF5C-422A-A384-9175DCEE4B46",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1d480af79367835acbf6e116fc37622bd454b86b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7843,
+       "id": "Q7843"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7869$30D88B77-FECF-4A57-8E3E-25A60F4AFDC7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

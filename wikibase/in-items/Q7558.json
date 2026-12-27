@@ -1,0 +1,124 @@
+{
+ "pageid": 40514,
+ "ns": 860,
+ "title": "Item:Q7558",
+ "lastrevid": 305103,
+ "modified": "2026-12-27T03:00:14Z",
+ "type": "item",
+ "id": "Q7558",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hippocrates"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Megacles"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7558$66D13CB7-4F6A-47D9-9E4D-3CBA0DC74B4E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7eafb61381d17769ff184a4124f3ebe5eb3b948e",
+     "datavalue": {
+      "value": "Q10295838",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7558$E0EFF3A8-46D5-4B62-A159-55D745DAB441",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "486bd1c0e3e6cfc9a47cbd81c5040456fdc79875",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7489,
+       "id": "Q7489"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7558$183133DE-EB8D-4ED3-8024-B9DABB93C88F",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9ddfa872f0d132a0ebfd51f1e55338392c6c5661",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1404,
+       "id": "Q1404"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7558$953AC492-8D5A-4C20-821F-C65BBA4EA9EC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9ba216b74663bdb86b0c6d2e8d2d28b05a9ecd8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7410,
+       "id": "Q7410"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7558$B98F4097-7702-42E6-87C9-496AA19CA2AA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

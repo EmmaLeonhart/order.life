@@ -1,0 +1,105 @@
+{
+ "pageid": 40617,
+ "ns": 860,
+ "title": "Item:Q7661",
+ "lastrevid": 305896,
+ "modified": "2026-12-27T04:42:39Z",
+ "type": "item",
+ "id": "Q7661",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Prince Achille Murat"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "eldest son of the King of Naples during the First French Empire, and Mayor of Tallahassee, Florida (1801–1847)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7661$B31159D4-F320-4875-B9EE-3332E01E79EA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0493f60450487cb9d83824698df65dc756b9a816",
+     "datavalue": {
+      "value": "Q601374",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7661$E93C38FF-ACBA-498D-969F-AAB62F53A2DB",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2f633672596248ee9e3a0230b79b5a48f0f48eb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7593,
+       "id": "Q7593"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7661$3D1EFD44-BDEF-4837-AA17-3F39794DA714",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "62774ad4e7eacb9d5139a14431065987ba4867a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7723,
+       "id": "Q7723"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7661$74625E98-3428-4D11-91BB-21DD1F0457A4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

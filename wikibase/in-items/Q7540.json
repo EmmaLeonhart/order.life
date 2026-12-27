@@ -1,0 +1,105 @@
+{
+ "pageid": 40496,
+ "ns": 860,
+ "title": "Item:Q7540",
+ "lastrevid": 305322,
+ "modified": "2026-12-27T03:26:54Z",
+ "type": "item",
+ "id": "Q7540",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Daini no Sanmi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese poet in the Heian period; daughter of Murasaki Shikibu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7540$E075446D-0214-4C55-975B-2D6B6DDF55BC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d133978d0d05ed92e14f9489699a8a221d91e776",
+     "datavalue": {
+      "value": "Q3012130",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7540$C520DF20-13EE-4776-92D5-DF461BA4CA0C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "52a02a3246d2ee0e8bbbd558210877fc246de50b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1792,
+       "id": "Q1792"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7540$B7DFDA78-ACBE-4A5C-B147-6A08222281CC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ab6e1549c537359a1b084acc593880689d566e68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7562,
+       "id": "Q7562"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7540$57BFA5A9-106F-4941-9A58-AD3A2C92DF8D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

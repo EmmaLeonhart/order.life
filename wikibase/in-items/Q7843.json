@@ -1,0 +1,129 @@
+{
+ "pageid": 40799,
+ "ns": 860,
+ "title": "Item:Q7843",
+ "lastrevid": 306121,
+ "modified": "2026-12-27T05:10:13Z",
+ "type": "item",
+ "id": "Q7843",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maud Vaux"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Nicholas Vaux, 1st Baron Vaux of Harrowden and mother of Mary Fermor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7843$4180E97D-63F9-4B84-9BE5-B11CBD968831",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6f5a77adb61df0f436516b230acadf42c921fc3d",
+     "datavalue": {
+      "value": "Q75911136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7843$AE219822-B35D-43A0-B2FE-FC4E6B94042E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "93922aa903b461adc022ea302768b1897dfcf429",
+     "datavalue": {
+      "value": {
+       "time": "+1569-04-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7843$A919D2AE-1345-48EA-9430-FCA25685793C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "90d2e605ad410c2156af289c91722c30d2afb259",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7748,
+       "id": "Q7748"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7843$2E955031-9121-45C3-B687-A613B7AF9BD2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "300046ad25abf8a9369290ceb4486cfb201e8a40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7869,
+       "id": "Q7869"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7843$82FAB92B-19B8-4A5D-82A9-25DF85D429AB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

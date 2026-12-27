@@ -1,0 +1,105 @@
+{
+ "pageid": 40852,
+ "ns": 860,
+ "title": "Item:Q7896",
+ "lastrevid": 305747,
+ "modified": "2026-12-27T04:24:16Z",
+ "type": "item",
+ "id": "Q7896",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Francisca Pacheco"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Castilian lady"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7896$D59A0C61-5F50-40F0-A084-2238372C8E7B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3d383fda08ee075d88aceb7dd3ffe70d3578c516",
+     "datavalue": {
+      "value": "Q132201316",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7896$36A12F76-24EF-44F8-AFDD-DAA27C75FDE8",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "e0aa6724438e12a690098c9c912f9d5d3cfb63ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7754,
+       "id": "Q7754"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7896$5CAD316E-0815-4F28-9293-289329CE8ED3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "60e9d8c8bc177459389c09c6760d6bcec673cc29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2012,
+       "id": "Q2012"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7896$E72FE58D-15E7-4296-B4FF-E10FC09DAC25",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

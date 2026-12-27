@@ -1,0 +1,84 @@
+{
+ "pageid": 41281,
+ "ns": 860,
+ "title": "Item:Q8325",
+ "lastrevid": 306580,
+ "modified": "2026-12-27T06:06:35Z",
+ "type": "item",
+ "id": "Q8325",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emma Karoline Patzig"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Max Planck"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8325$C016D15C-DF76-4A04-839C-8DD107A01DF5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4b79ad1415f08be5272abaa9a8765976cdac6986",
+     "datavalue": {
+      "value": "Q139574602",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8325$CDD83811-4937-49A9-B2BA-EF96BA55D2C4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cab0db040b3adb04c64141ef4462b088c291701f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2364,
+       "id": "Q2364"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8325$BAD66E65-498A-4977-86A9-EFC685D93CD8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

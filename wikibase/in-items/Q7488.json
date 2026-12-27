@@ -1,0 +1,129 @@
+{
+ "pageid": 40444,
+ "ns": 860,
+ "title": "Item:Q7488",
+ "lastrevid": 305033,
+ "modified": "2026-12-27T02:51:35Z",
+ "type": "item",
+ "id": "Q7488",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Publius Licinius Crassus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Crassus the triumvir"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7488$61309C16-6E86-469D-8340-318DAE679E2C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "35de72766feffd6096ea725f818a4c09ea211244",
+     "datavalue": {
+      "value": "Q382280",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7488$63C57649-C905-4CBD-BA02-D87435CA44B9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7f53b320876dcb28933e8c2dabedeed946374dfb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7472,
+       "id": "Q7472"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7488$6DC7303C-B8E7-4F98-ABBE-F89096E60F6C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1f14beff0dbac0040cc7d974e908efc33787c7ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1569,
+       "id": "Q1569"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7488$7A1FFC73-F9E6-4CBC-855F-AE75A14BCD2E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ea652e051ceff37051201376e587b2b80e99c2b8",
+     "datavalue": {
+      "value": {
+       "time": "-0053-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7488$AF819F0C-D3B1-432B-98F3-447B2DAA40B1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

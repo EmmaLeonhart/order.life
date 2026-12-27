@@ -1,0 +1,126 @@
+{
+ "pageid": 40376,
+ "ns": 860,
+ "title": "Item:Q7420",
+ "lastrevid": 307151,
+ "modified": "2026-12-27T07:16:51Z",
+ "type": "item",
+ "id": "Q7420",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vulcan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "god of both beneficial and hindering fire"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7420$981461D8-FA69-4ACF-8F02-16474898FEBB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8f300a123dd6b25c1e502cc6914e34cb2d764c44",
+     "datavalue": {
+      "value": "Q4640",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7420$DB3084ED-44D7-4CD8-B2EE-B2BC056A5937",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1537eda4d45f37e1dea42f6e58faeca1583b5d20",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 873,
+       "id": "Q873"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7420$FA73D4EB-72EF-442B-B325-B2933F75E1EA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "32ca99af6732ca79481e1dff707fee3461898739",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1572,
+       "id": "Q1572"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7420$4BE0CE32-4B61-46ED-8EA5-0E48DFBD5A99",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "150a58e0b2a2ce5b6d69395ea92cce63bdb6f515",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8339,
+       "id": "Q8339"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7420$1AA022F3-E5B6-476F-9336-F181CD3ED233",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

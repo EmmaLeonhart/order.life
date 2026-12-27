@@ -1,0 +1,105 @@
+{
+ "pageid": 41118,
+ "ns": 860,
+ "title": "Item:Q8162",
+ "lastrevid": 306417,
+ "modified": "2026-12-27T05:46:54Z",
+ "type": "item",
+ "id": "Q8162",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Meng Ji"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mencius"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8162$5664A84E-F1E8-4908-907D-8BC9603CE8A3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ef2e5e1d446a5d7c504d3fca0bc6741f188bceb8",
+     "datavalue": {
+      "value": "Q22813313",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8162$9392AF78-CFC9-4F1A-99F8-20C271DE8D86",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3a95ab83412e36b850567cd76ed2809062819419",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8088,
+       "id": "Q8088"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8162$6648C725-99BA-4590-8067-281BAAB810D7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6d02e9477f0285ad81a8bf6bb7ffb0c13a1fc122",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2146,
+       "id": "Q2146"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8162$7D6EE799-7A5A-4DDB-AA06-81F6834EE992",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

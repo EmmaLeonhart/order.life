@@ -1,0 +1,84 @@
+{
+ "pageid": 40893,
+ "ns": 860,
+ "title": "Item:Q7937",
+ "lastrevid": 306192,
+ "modified": "2026-12-27T05:19:12Z",
+ "type": "item",
+ "id": "Q7937",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vincenzo Galilei"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian lutenist, composer and music theorist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7937$1FDB1CAE-F3BD-426F-872F-534A4F682832",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "de6ca91854cda6f4ac9e3b9af33e8884e6e40c99",
+     "datavalue": {
+      "value": "Q313765",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7937$F01C99DC-58DF-447F-9126-0D59398746CB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "115254b22f58ef134767c0e1edcad3fc4cf45cd2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2167,
+       "id": "Q2167"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7937$9AE13481-5280-408D-AC51-5C952A3D7014",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

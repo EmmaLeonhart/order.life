@@ -2,8 +2,8 @@
  "pageid": 30910,
  "ns": 860,
  "title": "Item:Q2179",
- "lastrevid": 282116,
- "modified": "2026-12-15T13:56:05Z",
+ "lastrevid": 306020,
+ "modified": "2026-12-27T04:57:43Z",
  "type": "item",
  "id": "Q2179",
  "labels": {
@@ -307,6 +307,27 @@
     },
     "type": "statement",
     "id": "Q2179$2CA75C58-71B0-4FEF-B868-A4497D5FA198",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4c5a3b75281346cec44d74a87ea3adae4cb5a2ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7747,
+       "id": "Q7747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q2179$BA7066C3-2285-467F-84FC-7780BA6FBFD1",
     "rank": "normal"
    }
   ]

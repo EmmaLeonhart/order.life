@@ -1,0 +1,132 @@
+{
+ "pageid": 41224,
+ "ns": 860,
+ "title": "Item:Q8268",
+ "lastrevid": 306523,
+ "modified": "2026-12-27T05:59:46Z",
+ "type": "item",
+ "id": "Q8268",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Petar Princip"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Serbian farmer, postman and father of Gavrilo Princip"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8268$E6198AE8-202E-487F-A858-13EB2F2513A8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d67447b94af9160ca42574d926c2c2347ec028c9",
+     "datavalue": {
+      "value": "Q110047735",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8268$53FB7020-6798-4562-A236-B52A01EF0122",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0bbc624699345d430c09423e0a2e955ec6a773d8",
+     "datavalue": {
+      "value": {
+       "time": "+1860-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8268$5F7A8689-7B68-46C4-A3D2-824299AA4453",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7c5a810bccbb7038f98e31c7d7c400085e4e6853",
+     "datavalue": {
+      "value": {
+       "time": "+1940-01-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8268$597AAF09-B279-40B6-8711-04FA3531A882",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1e00747d7af6a998facf63befbe2841209e49a53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2375,
+       "id": "Q2375"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8268$B94381A7-45F3-454F-934E-07327EEC45FD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

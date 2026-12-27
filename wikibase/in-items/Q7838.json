@@ -1,0 +1,153 @@
+{
+ "pageid": 40794,
+ "ns": 860,
+ "title": "Item:Q7838",
+ "lastrevid": 305689,
+ "modified": "2026-12-27T04:17:12Z",
+ "type": "item",
+ "id": "Q7838",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Betty Monica Murray"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Alexander Henry Hallam Murray and mother of Mary Proby"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7838$5098C0D9-951B-44AD-9A80-4D6729853BC4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3a15b6b25fede4dcd39e517681fb9dfece81392f",
+     "datavalue": {
+      "value": "Q75335734",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7838$FF496559-1F4A-49D3-87BA-0CA48B3A9BB8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "63be384910687c41de02d789afe6edf85a8f6228",
+     "datavalue": {
+      "value": {
+       "time": "+1890-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7838$87311968-302B-4C2E-8CD2-81C906A54FB3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "761a3d169ddf92b9a0b42b624839d1649d7a99d5",
+     "datavalue": {
+      "value": {
+       "time": "+1967-02-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7838$1835E860-24D6-48D6-9B66-DC983B3EC6F9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8839de3532478c3ee6f79f76fd2dfaa42ce46fb2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7793,
+       "id": "Q7793"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7838$883A2D48-CBF4-466D-867C-C6D7AC013A7F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e65dfb076800c5c61ecbdb77b8bf25463371b4da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7837,
+       "id": "Q7837"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7838$71F7FB47-7BA3-453F-90A4-1D1690175813",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40559,
+ "ns": 860,
+ "title": "Item:Q7603",
+ "lastrevid": 305802,
+ "modified": "2026-12-27T04:31:05Z",
+ "type": "item",
+ "id": "Q7603",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tullus Hostilius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Rome from 672 to 640 BC"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7603$551A5380-7574-43E4-9DEC-CE9D7B366AA5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "76f18e1748fafaa2888132022752043fa1a0c385",
+     "datavalue": {
+      "value": "Q200859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7603$0FE051C6-0D34-487F-985B-6918A42FF8C0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8939e23d939173956cb31fd2613faa4678a1e26d",
+     "datavalue": {
+      "value": {
+       "time": "-0710-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7603$7BBE339F-3C23-482B-9D4A-1AE960F692BA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "668f9377b7e35c70023ec3106be8ae767b70848a",
+     "datavalue": {
+      "value": {
+       "time": "-0642-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7603$D6DD4D6C-7712-4649-8F0C-900824AF60D6",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "72376ffbf53d141ddf9b34a7b091a8618545e22d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7798,
+       "id": "Q7798"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7603$5E91D13C-5FB7-4848-B23B-A679455B38DC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5533b87a48f688b4ac5d0bdf345493c923e2c5b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7893,
+       "id": "Q7893"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7603$B907BD2B-EDCB-43EC-86A0-13C375359F00",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

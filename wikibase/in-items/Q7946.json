@@ -1,0 +1,132 @@
+{
+ "pageid": 40902,
+ "ns": 860,
+ "title": "Item:Q7946",
+ "lastrevid": 306201,
+ "modified": "2026-12-27T05:20:24Z",
+ "type": "item",
+ "id": "Q7946",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Al-Said Barakah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mamluk Sultan of Egypt 1277-1279"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7946$0F3388F4-3507-4FE1-9B30-61A58A6B1B38",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "05649c356e2cc475deb5dc7c4389f556f775840d",
+     "datavalue": {
+      "value": "Q349370",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7946$0D26BDAF-0B9F-43DD-8D30-0483BDCF1756",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "43a49921153620325162fe876c0029ed77cf60b8",
+     "datavalue": {
+      "value": {
+       "time": "+1260-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7946$481BD156-170F-44E9-A2C4-440B108E112D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "945b0cd52a776f54d7f40fdf275cad71e704acf4",
+     "datavalue": {
+      "value": {
+       "time": "+1280-03-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7946$F59B16E8-D6E0-4658-A3DE-5D6935A67EC0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "26af3c580a4d59e10e9baa61cb72a139afd6361a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1882,
+       "id": "Q1882"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7946$42A23621-2451-4227-8F49-BD94DD3A2F45",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

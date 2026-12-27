@@ -1,0 +1,153 @@
+{
+ "pageid": 41069,
+ "ns": 860,
+ "title": "Item:Q8113",
+ "lastrevid": 306368,
+ "modified": "2026-12-27T05:40:56Z",
+ "type": "item",
+ "id": "Q8113",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Veronika Alseikienė"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Lithuanian physician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8113$3B005157-3A3C-4149-B187-557061CBC231",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1ca5862506c316089a0ff81c19dc3b49ec455f41",
+     "datavalue": {
+      "value": "Q12676913",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8113$BC9E0C44-E726-48E0-A9DD-667C093D6BBC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a3442d09c264e56b482110f3a7f97f2e9ebd87ff",
+     "datavalue": {
+      "value": {
+       "time": "+1883-05-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8113$2FB76F48-29A6-4AED-A14E-ACD215983FD8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d1b590e438d174d15686821864bb55d96db2e530",
+     "datavalue": {
+      "value": {
+       "time": "+1971-09-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8113$6E03972B-BB6B-4DDE-913E-E46DA9FE2FE9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "84a90ab92b9ad3ca105a8e3251de27f52adab77d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8112,
+       "id": "Q8112"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8113$AA23A7A5-44B1-49AF-9790-5D5FED25CB14",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fcffeefd549e5a5d071eb999d3dd16d393b800b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1231,
+       "id": "Q1231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8113$1C039B36-8A18-48B0-8661-72F4EBF242CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

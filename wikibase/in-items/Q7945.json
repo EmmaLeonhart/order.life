@@ -1,0 +1,132 @@
+{
+ "pageid": 40901,
+ "ns": 860,
+ "title": "Item:Q7945",
+ "lastrevid": 306200,
+ "modified": "2026-12-27T05:20:16Z",
+ "type": "item",
+ "id": "Q7945",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Faizi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Indian poet and scholar (1547–1595)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7945$5FEDEEE9-A058-46AE-97A2-A2771FF264AD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bf9eec7118a88525552142426aa87a42f9eea473",
+     "datavalue": {
+      "value": "Q336120",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7945$E79E5210-0336-4BD6-B55C-671870444897",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b3a7c6629bc0d4f3c2bd1e7e3656f3e537c2f015",
+     "datavalue": {
+      "value": {
+       "time": "+1547-09-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7945$C33D90A4-F1CC-4AD1-9652-DB4250BCA77A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "123e4355a94ae965421a87968a700482f331892e",
+     "datavalue": {
+      "value": {
+       "time": "+1595-10-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7945$E84350E7-E661-42B9-AC15-08198B3C6C4E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2eafc8bdedef93e183ac897a84bd36223621f395",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2141,
+       "id": "Q2141"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7945$B5E2C222-D928-4AE0-A6F3-1B6013CDD0D5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

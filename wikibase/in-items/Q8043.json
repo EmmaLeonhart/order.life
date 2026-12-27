@@ -1,0 +1,153 @@
+{
+ "pageid": 40999,
+ "ns": 860,
+ "title": "Item:Q8043",
+ "lastrevid": 306774,
+ "modified": "2026-12-27T06:30:27Z",
+ "type": "item",
+ "id": "Q8043",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joseph Ratzinger, Sr."
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pope Benedict XVI (1877–1959)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8043$263A6E62-3A76-42B4-94E6-72BB56D63332",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "986c6415980a359ab3ba4a2d2ad02638c7feadb0",
+     "datavalue": {
+      "value": "Q4419898",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8043$6CE43127-A66A-4940-B873-0483CC2FBA06",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "13816a6826b4bb2e89f18dfec5ec6d3b02a3d5b4",
+     "datavalue": {
+      "value": {
+       "time": "+1877-03-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8043$E971A47D-86FF-4C16-BEBA-0FF3A57DBFB2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4db64211daa36d68cd005ea7fb5ff00cbaea7f2f",
+     "datavalue": {
+      "value": {
+       "time": "+1959-08-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8043$FDCD19FE-91F8-4240-AEF3-72EDBD96FC1A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "83bcb9b590e960034955e276712ef5f48eda72a5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2578,
+       "id": "Q2578"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8043$1C25533E-01AE-4CA6-ABEA-8E451065A1DE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "26f2af56bd3ce4e41b03c366d03583b95ef03a8c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8244,
+       "id": "Q8244"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8043$34C185DF-2A28-47CA-822E-434F50940A1F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

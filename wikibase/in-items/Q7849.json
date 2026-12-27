@@ -1,0 +1,153 @@
+{
+ "pageid": 40805,
+ "ns": 860,
+ "title": "Item:Q7849",
+ "lastrevid": 305700,
+ "modified": "2026-12-27T04:18:34Z",
+ "type": "item",
+ "id": "Q7849",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agatha Smith"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Ann Preston"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7849$40609B17-F8B8-4ACD-89C0-74C800A10392",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "453f9a2f6d5a3793f678bbc953d1ec68bd6b8ff7",
+     "datavalue": {
+      "value": "Q86973809",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7849$A1AC0DC7-9A50-437B-94E2-EEB47D6646E0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "66ecdf6e6d959cbabc0956dce848d8090b3367cd",
+     "datavalue": {
+      "value": {
+       "time": "+1780-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7849$B562B041-28B1-4775-AB97-FC09788E0C9F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "50c75ba12ed219e215414babdf3ad7384ac36eea",
+     "datavalue": {
+      "value": {
+       "time": "+1844-05-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7849$693EE0E1-7735-4A7F-BCD5-093164479FAA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2e0d590f20f45a56b66771c2cf3ece0e7fa1e41f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7783,
+       "id": "Q7783"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7849$4CFA26AF-FF58-401F-9801-B2F106160482",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b1b87f28e61e7126bff5abdab0e26e5b3e9c85a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7841,
+       "id": "Q7841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7849$F043F94E-8813-400C-8FC9-F96317551AFD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

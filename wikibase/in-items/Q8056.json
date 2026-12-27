@@ -1,0 +1,84 @@
+{
+ "pageid": 41012,
+ "ns": 860,
+ "title": "Item:Q8056",
+ "lastrevid": 306311,
+ "modified": "2026-12-27T05:33:50Z",
+ "type": "item",
+ "id": "Q8056",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gaadhi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sage in Hinduism"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8056$6775C9D3-C21A-4989-8727-C24474724BB3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "80bdd8547c4dab6f4f3203083065f7bd2b493d44",
+     "datavalue": {
+      "value": "Q5515203",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8056$B92DAD67-49B2-4128-B762-7E85F0D3459E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "68040b24ed21051ea4edcb7002a7d684ae3323be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1352,
+       "id": "Q1352"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8056$B0FF9D70-04DC-4C6F-B358-4675F9E75CD6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40908,
+ "ns": 860,
+ "title": "Item:Q7952",
+ "lastrevid": 306657,
+ "modified": "2026-12-27T06:16:00Z",
+ "type": "item",
+ "id": "Q7952",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Susanna Wesley"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mother of Methodism"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7952$ED4CC0D5-4932-4598-A64A-4CE4F621EEC8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f79982a7580307ca82513b4af5df6affdcf18676",
+     "datavalue": {
+      "value": "Q461044",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7952$CCFABEBB-B46E-447F-8678-5C6DBB83043F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a5cc8baa8d9c3c0b261af8f90a9afc293809cd0d",
+     "datavalue": {
+      "value": {
+       "time": "+1669-01-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7952$4BF4E0F7-6FF6-484B-8A75-03739AECE5CA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dcbecc69e6346bbc876e1003acb78a38b12a5b66",
+     "datavalue": {
+      "value": {
+       "time": "+1742-07-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7952$075C67A2-FFC8-4B68-9A04-2ECE04AE3AF2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "63b24b454e7c1fe5a09f912d43ec9a134da220dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2232,
+       "id": "Q2232"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7952$2F3BFF41-320A-46FE-B2AF-6D05C8119DD2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "61ef171087a776473ecfcd00d706b915e7e02ee8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7972,
+       "id": "Q7972"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7952$59698133-CF6D-4199-B645-E75DE9978052",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

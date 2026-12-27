@@ -1,0 +1,153 @@
+{
+ "pageid": 41114,
+ "ns": 860,
+ "title": "Item:Q8158",
+ "lastrevid": 306912,
+ "modified": "2026-12-27T06:47:22Z",
+ "type": "item",
+ "id": "Q8158",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Hillman Shockley"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American mining engineer and botanist (1855-1925)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8158$63CA5343-DCA0-4104-A27D-6E0E0D69F203",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dd754a2b103a27333573d41ee058c7a2a3601388",
+     "datavalue": {
+      "value": "Q21608816",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8158$4B8EDBD0-0375-4D9F-8DAC-BA3DA81136BF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "30429ffaf27a55d0382daa460489c8e1ecbfd6bb",
+     "datavalue": {
+      "value": {
+       "time": "+1855-09-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8158$7286B405-AE54-4F03-8E96-BD7FECDA9E4F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "870e61a40aeb92bbb308406af15d57fdb08b921e",
+     "datavalue": {
+      "value": {
+       "time": "+1925-05-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8158$F92A631F-6B6B-4CEF-A3DD-31A5BC923456",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5399f62fd858565b804b3e7c9b4d75d1e19db611",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2441,
+       "id": "Q2441"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8158$87D4E736-D251-4277-AD5B-5D92F883AA6F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3b2cc2f80589215417d834c55aa6371f55fdecf3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8310,
+       "id": "Q8310"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8158$BBE70924-1811-4BA5-A003-875F2DE0F778",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

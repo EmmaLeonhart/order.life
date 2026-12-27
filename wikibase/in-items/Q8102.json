@@ -1,0 +1,108 @@
+{
+ "pageid": 41058,
+ "ns": 860,
+ "title": "Item:Q8102",
+ "lastrevid": 306357,
+ "modified": "2026-12-27T05:39:30Z",
+ "type": "item",
+ "id": "Q8102",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tanaka Yohyōe"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Sen no Rikyū"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8102$B8AF7FA2-47D8-430E-B0BB-22F2D730CE19",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3b772553bb7e8f176c163981a35fad65c64e2356",
+     "datavalue": {
+      "value": "Q11575223",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8102$4525FDFC-55DD-40EA-8BB7-09266451E578",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6b90b1b70c49a879cd5c84aea8f65936b54413c2",
+     "datavalue": {
+      "value": {
+       "time": "+1540-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8102$D8052A97-37BF-4C54-A9B3-66D74874A285",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e1309847eedc1daa2056ceba1e20d87cdaaf6739",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1972,
+       "id": "Q1972"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8102$963A7EF0-3C33-4ABC-A813-25E16D94D225",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

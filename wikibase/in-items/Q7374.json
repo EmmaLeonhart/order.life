@@ -1,0 +1,129 @@
+{
+ "pageid": 40330,
+ "ns": 860,
+ "title": "Item:Q7374",
+ "lastrevid": 305403,
+ "modified": "2026-12-27T03:40:27Z",
+ "type": "item",
+ "id": "Q7374",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julius Constantius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Roman Emperor Constantius Chlorus (died 337)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7374$8AF9A94B-D576-4BE3-B84B-69DD367F5F4A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8b865c05b7a67825a78a32092edf7ee0c4c4aeda",
+     "datavalue": {
+      "value": "Q450702",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7374$A9CC0C87-BE7F-4482-8542-04DF9BA8A6D2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f856a2b60be25192246a4fabea683e305d1b1523",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1687,
+       "id": "Q1687"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7374$4FEB47AE-769D-4200-8DA2-C42079E263B1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1b5dd53e2b47b81faa2a36fbac7675480f1b79e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1672,
+       "id": "Q1672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7374$14E4A1C5-5450-4512-9CA2-9022E0CA9766",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ad909dd085114bcc0855c59ff7d609e8f3169a4e",
+     "datavalue": {
+      "value": {
+       "time": "+0337-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7374$19088263-FEA3-426F-A055-ABCC66A7AEFB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

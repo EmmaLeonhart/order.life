@@ -1,0 +1,84 @@
+{
+ "pageid": 41231,
+ "ns": 860,
+ "title": "Item:Q8275",
+ "lastrevid": 306530,
+ "modified": "2026-12-27T06:00:32Z",
+ "type": "item",
+ "id": "Q8275",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Messia Decia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Roman emperor Decius and wife of Roman emperor Volusianus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8275$34EDBCF4-9B9C-4B85-BB15-BA45854B2526",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b3e00c3fde93630e8da4f404771c71ecbb65c50a",
+     "datavalue": {
+      "value": "Q113407480",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8275$EE191948-421C-4FCF-99AA-F2B29411E5D4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c62a6019e727ab6d51101885826e91c51817ba0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1664,
+       "id": "Q1664"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8275$41F439BC-7FFC-44ED-AB83-47CA06C6196F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

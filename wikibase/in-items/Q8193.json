@@ -1,0 +1,153 @@
+{
+ "pageid": 41149,
+ "ns": 860,
+ "title": "Item:Q8193",
+ "lastrevid": 306448,
+ "modified": "2026-12-27T05:50:45Z",
+ "type": "item",
+ "id": "Q8193",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Grace Pace"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of James Cook"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8193$01E2AB01-6CF2-4498-B90F-73B37C97811E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "660531a789c10ef0c5a4ab834ea681edea7b1730",
+     "datavalue": {
+      "value": "Q50360122",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8193$AF3A49F4-9787-47F3-8669-A007A6BFC7E5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8189ee4cd2259c71484f61f7d1d69d1452a0b78b",
+     "datavalue": {
+      "value": {
+       "time": "+1702-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8193$7D052F4D-8386-475D-9BA8-E91148B379F2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ea5dc110e75b3f073006fc218635762d7beb27a7",
+     "datavalue": {
+      "value": {
+       "time": "+1765-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8193$9D0031F2-2046-4AE3-B3BD-1596B3AB4871",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7cccaae5e0eefd1d7deb6847af0d2df2479f7e4f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8192,
+       "id": "Q8192"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8193$373F8E2F-BD19-4E63-A122-3BE66794121B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "014096432ba602d979a8a0e125b3a49dac175724",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2251,
+       "id": "Q2251"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8193$E1A67643-ADC4-42DB-9426-014ACA719A03",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

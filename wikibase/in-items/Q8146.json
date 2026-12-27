@@ -1,0 +1,108 @@
+{
+ "pageid": 41102,
+ "ns": 860,
+ "title": "Item:Q8146",
+ "lastrevid": 306401,
+ "modified": "2026-12-27T05:44:58Z",
+ "type": "item",
+ "id": "Q8146",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Michael Johnson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English bookseller, father of Samuel Johnson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8146$2A1D3EF5-A273-42E6-B9AF-75A6F81814FA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6afe8ec3cdbae0c3721b2c818814c302a333576e",
+     "datavalue": {
+      "value": "Q20897811",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8146$8382C247-1546-4E4F-B3D5-C4AD42DB471B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a0ca3c3de85399f275ae483644408cb66ed7728b",
+     "datavalue": {
+      "value": {
+       "time": "+1731-12-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8146$E0E102CD-5B92-4740-A740-A8E300DED47E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4d9a381786b5976a1c282742fb35ec36bedc5033",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2249,
+       "id": "Q2249"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8146$0F8A4A46-D99F-4826-9582-FDBC18833649",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

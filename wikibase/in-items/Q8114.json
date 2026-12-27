@@ -1,0 +1,153 @@
+{
+ "pageid": 41070,
+ "ns": 860,
+ "title": "Item:Q8114",
+ "lastrevid": 306369,
+ "modified": "2026-12-27T05:41:03Z",
+ "type": "item",
+ "id": "Q8114",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stanislav Petrovich Shushkievich"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Belarusian poet and novelist (1908—1991)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8114$08837B0B-5CC1-4518-9ADB-3CAB746549D9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eda69cefef78e814049828b022f7c6dbc4201a4a",
+     "datavalue": {
+      "value": "Q13032802",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8114$7C7AE8E9-8BA6-4669-8962-D175753179DD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c50affceb6b7328402cff14f0febd5f981ed2185",
+     "datavalue": {
+      "value": {
+       "time": "+1908-02-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8114$DDB04550-AE30-4D9F-BAAF-F5B3437D0974",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8b3d8d5bd1c9b0afc8a75d7278487f616e14e7e4",
+     "datavalue": {
+      "value": {
+       "time": "+1991-02-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8114$E20F5D7F-E6F5-4125-B7FA-C853AB86ACAB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b25ca5463af69afb2f8308deb68d073c744dba71",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8093,
+       "id": "Q8093"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8114$53530E21-499D-48AF-843C-2CC7CDD8A311",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5c47eedd72e5dcb02e2ecbea811c615abaebb52a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2512,
+       "id": "Q2512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8114$00B59FA6-C8CA-415C-80D8-8BAC46469D66",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

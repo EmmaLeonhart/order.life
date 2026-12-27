@@ -1,0 +1,105 @@
+{
+ "pageid": 40953,
+ "ns": 860,
+ "title": "Item:Q7997",
+ "lastrevid": 306717,
+ "modified": "2026-12-27T06:23:22Z",
+ "type": "item",
+ "id": "Q7997",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gadla Henry Mphakanyiswa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Nelson Mandela"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7997$AEB859B2-889D-4BF1-93D0-60A712EF0CB9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f7f1adf616acb615520d6a9785d278799a6660e8",
+     "datavalue": {
+      "value": "Q1814626",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7997$243D9586-1D1E-451D-9C6A-84C59F34C14C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "85e653278c6f56ad07f40d1caaa4072708dcfbfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2658,
+       "id": "Q2658"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7997$B11E3298-0C57-44A4-BA75-2F61F37D2847",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7c672c1bfc9fb573ef756808a3628e3ff96f5017",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8128,
+       "id": "Q8128"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7997$E877CA79-9E6C-4631-AB68-3596608313E1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

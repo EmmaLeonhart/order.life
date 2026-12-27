@@ -1,0 +1,129 @@
+{
+ "pageid": 41314,
+ "ns": 860,
+ "title": "Item:Q8358",
+ "lastrevid": 307186,
+ "modified": "2026-12-27T07:21:03Z",
+ "type": "item",
+ "id": "Q8358",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Uesugi Kiyoko"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Ashikaga Takauji"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8358$9BCAAE3F-B32C-400D-B73A-1C004D6D39C2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1e60e0a04ceac1447f85919bafaf2e606c7099ae",
+     "datavalue": {
+      "value": "Q11359219",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8358$75608A4A-EBF9-4751-A5B7-024261726A75",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fe3c1562821eeed1ccfe82f7466b3c6df0d8fe28",
+     "datavalue": {
+      "value": {
+       "time": "+1343-01-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8358$BF599571-6C72-4884-AAC3-61D229202880",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c87bfeacf9d9324384453277d9c63e72c2e625df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1913,
+       "id": "Q1913"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8358$8301E937-3F4D-41A9-9E88-951870181B9F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3713026a6efd39c4a78de710c15964c8248c806f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8359,
+       "id": "Q8359"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8358$E56E2FBE-E2D0-45DB-A353-E9B00C664178",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40755,
+ "ns": 860,
+ "title": "Item:Q7799",
+ "lastrevid": 306074,
+ "modified": "2026-12-27T05:04:26Z",
+ "type": "item",
+ "id": "Q7799",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Luchina della Rovere"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Raffaello della Rovere and mother of Nicolò Franciotti della Rovere"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7799$E2F0BA61-152D-44F1-A63C-4CCE5E186C4C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f7f5301c934744c7a22d6811c42b6cd4a984a9d9",
+     "datavalue": {
+      "value": "Q21402875",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7799$FB23E71A-AF9F-4DA2-A547-EEC49AED15C0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4b009d96ab11387900a98cab25be2e7f78d897a6",
+     "datavalue": {
+      "value": {
+       "time": "+1451-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7799$EB7C0350-F27C-41C6-B57B-9010F9ADD207",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9eb29ede7870ea4b8a9b8f01fbea87b4d2709797",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7847,
+       "id": "Q7847"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7799$FDD184DE-FD05-4368-BC59-903BAF05D930",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fd0052814156c73998cb9ae5e180b30a99b2f9e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7890,
+       "id": "Q7890"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7799$84D569BA-5701-43F1-B1CB-A494E9273365",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

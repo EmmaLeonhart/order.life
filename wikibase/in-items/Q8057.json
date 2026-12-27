@@ -1,0 +1,108 @@
+{
+ "pageid": 41013,
+ "ns": 860,
+ "title": "Item:Q8057",
+ "lastrevid": 306312,
+ "modified": "2026-12-27T05:33:58Z",
+ "type": "item",
+ "id": "Q8057",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ghiyathu'd-Din ibn Rashid'ud-Din"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Iranian politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8057$3B98C007-7DAF-497D-AEED-8AADEDC4C196",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d4e4422d6b66aeb72a2252c912d1e565da90a82f",
+     "datavalue": {
+      "value": "Q5556795",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8057$76C9CC32-8646-4CA6-B899-020AF159FD80",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d22fa6385b3c825c972780308f86b9e74735c502",
+     "datavalue": {
+      "value": {
+       "time": "+1336-05-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8057$5C73C8E0-4F67-48C5-818B-88B5A541D0FF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f81bd32894f006a9789fdabf3bf5be6df3e3e758",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1884,
+       "id": "Q1884"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8057$3CE8EBDD-24C0-4B53-82F0-D3A859AE9897",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

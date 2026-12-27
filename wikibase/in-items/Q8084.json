@@ -1,0 +1,153 @@
+{
+ "pageid": 41040,
+ "ns": 860,
+ "title": "Item:Q8084",
+ "lastrevid": 306339,
+ "modified": "2026-12-27T05:37:21Z",
+ "type": "item",
+ "id": "Q8084",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yan Zhengzai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Confucius' mother"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8084$794E5237-EF47-45B6-9A6B-6782C5096E08",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "25f27dd9e7c21950da0bb45b57aa92eb40408e90",
+     "datavalue": {
+      "value": "Q7239593",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8084$354FB92D-334D-4D0A-AD2E-644206DED7C0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "dab0ef23b842c71c3f72e824c0134b918775b281",
+     "datavalue": {
+      "value": {
+       "time": "-0568-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8084$7FF638CB-E442-45AE-8152-F29849C5BE12",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "94f8fb04f40213d4eb9a77e38bfe42f9dc2378e7",
+     "datavalue": {
+      "value": {
+       "time": "-0535-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8084$5B2E8ECA-1319-4031-ACF2-C387A5D3C7B7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0155125fa6ab951357581b96f3ca6990e30cc0b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7970,
+       "id": "Q7970"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8084$48A6CB40-EB55-45D4-8534-D2436AD09C1F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e567ac2b09d23a1826ee00fc9b7685934221e6a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1451,
+       "id": "Q1451"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8084$15DB8EBC-D2C3-401B-8A09-A4AB9E889C2C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

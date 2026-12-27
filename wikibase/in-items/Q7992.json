@@ -1,0 +1,132 @@
+{
+ "pageid": 40948,
+ "ns": 860,
+ "title": "Item:Q7992",
+ "lastrevid": 306247,
+ "modified": "2026-12-27T05:25:58Z",
+ "type": "item",
+ "id": "Q7992",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Karl Sigurbjörnsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Bishop of Iceland"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7992$06A4284D-92DF-4D00-A0D2-A99E1E103728",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "17b9cfee08748726ec151bbfee0170711eb68d89",
+     "datavalue": {
+      "value": "Q1645115",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7992$5D2325B6-CC56-4A69-9E61-02ADFAED2F99",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ba922f9c7d5f06a62b7a2c245e8f36151247eda2",
+     "datavalue": {
+      "value": {
+       "time": "+1947-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7992$CB86AD71-91F7-430C-A8E9-35BA22FBF06B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1a3596e0e7d839f9760fc1dd7e0dbc5e780e1653",
+     "datavalue": {
+      "value": {
+       "time": "+2024-02-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7992$8CD6CCE5-38A3-4315-83C4-281F17A223CE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f110f71641288a3cc3e191e2c00934a416851313",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2493,
+       "id": "Q2493"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7992$556D36A9-9547-45AF-8D3A-A049F5038431",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

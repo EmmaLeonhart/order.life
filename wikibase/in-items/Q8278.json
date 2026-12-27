@@ -1,0 +1,108 @@
+{
+ "pageid": 41234,
+ "ns": 860,
+ "title": "Item:Q8278",
+ "lastrevid": 306533,
+ "modified": "2026-12-27T06:00:54Z",
+ "type": "item",
+ "id": "Q8278",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anna Herzog"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Osiander"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8278$B892C7E1-9D7E-4270-90EA-86CF6881DCF1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b0ee364f161a42cd14e1810256e7ae8c0b1a034a",
+     "datavalue": {
+      "value": "Q116182875",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8278$123B653E-E90C-4EA0-A8E0-CF30CB2ABA91",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6b90b1b70c49a879cd5c84aea8f65936b54413c2",
+     "datavalue": {
+      "value": {
+       "time": "+1540-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8278$CE9D172B-7F51-4CCE-AB29-DA189617EA65",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d136ba4698be863a6c32b34587eb450929b24dd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2123,
+       "id": "Q2123"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8278$745B9852-77C3-427E-A63F-32A924CF1DFF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

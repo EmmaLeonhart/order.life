@@ -1,0 +1,105 @@
+{
+ "pageid": 40534,
+ "ns": 860,
+ "title": "Item:Q7578",
+ "lastrevid": 305123,
+ "modified": "2026-12-27T03:02:42Z",
+ "type": "item",
+ "id": "Q7578",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Azariah IV"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "human biblical figure (1 Chronicles 6)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7578$E63F4B09-9EBD-4DC2-A1C3-DD60DCC5BF7F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e1c01352ce8ec6063221fea4414c17f4d424b37b",
+     "datavalue": {
+      "value": "Q108612981",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7578$7F190F75-CBC0-48A3-8DDE-A819DE6449EF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8cf9d397f3218347bbbb5f5da4182f09b6cfefe4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7542,
+       "id": "Q7542"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7578$4D5DF402-911C-4D2D-9B90-3622D38EB609",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9c6af9ec40617b1b23ccfaa0c8ddaeaffa4aaf34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7570,
+       "id": "Q7570"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7578$F9E7A1D5-C1F0-4310-9DAD-8A097D59B591",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

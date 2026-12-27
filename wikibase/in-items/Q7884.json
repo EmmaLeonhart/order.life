@@ -1,0 +1,105 @@
+{
+ "pageid": 40840,
+ "ns": 860,
+ "title": "Item:Q7884",
+ "lastrevid": 305735,
+ "modified": "2026-12-27T04:22:48Z",
+ "type": "item",
+ "id": "Q7884",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Daughter of Matsukura Shigemasa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Matsukura Shigemasa"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7884$3B579861-CCEF-45CE-BE25-289D6929D264",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "16703c0c6e0bb99280f91ed67a14461cbbb3cd1a",
+     "datavalue": {
+      "value": "Q109864672",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7884$E0BAA446-0DAB-40BF-A451-666E552AA77C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4c5a3b75281346cec44d74a87ea3adae4cb5a2ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7747,
+       "id": "Q7747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7884$A4F8823F-CF1B-443C-A87A-37B405BF513D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ba2c9d64ba116e03330ecb2920b7ca201f1eb064",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7762,
+       "id": "Q7762"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7884$7EAF064E-1E1A-4145-80A7-D570DF321655",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

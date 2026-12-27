@@ -1,0 +1,153 @@
+{
+ "pageid": 40793,
+ "ns": 860,
+ "title": "Item:Q7837",
+ "lastrevid": 306116,
+ "modified": "2026-12-27T05:09:37Z",
+ "type": "item",
+ "id": "Q7837",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Proby"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(born 1913)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7837$98F682FA-B7C3-4648-AC61-2013E7CE2F2D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "25f4507fa9c4b17f858da15a72cfdcf279a88e0b",
+     "datavalue": {
+      "value": "Q75335731",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7837$FC4F34A6-737D-4B59-9307-A88815B5F695",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f1cd7ffc9c65701cb9511eb1e09614d56bf8d138",
+     "datavalue": {
+      "value": {
+       "time": "+1913-10-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7837$2A8C3902-933D-4926-B55F-64CB0883DED6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "58c0a59eea16a3b7b33f6d0d0ab9bfe32ef00afc",
+     "datavalue": {
+      "value": {
+       "time": "+1982-07-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7837$E3EB7034-8824-4753-8F12-D5AE3D7857CA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fee8ac5dde288bbf55afa0946776b5341631ae65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7746,
+       "id": "Q7746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7837$D6D0456C-1AC8-4227-B0ED-8366B39430C3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ccf5eb2c48e323e971e99c7af260b32cfca3bcae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7838,
+       "id": "Q7838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7837$E2DCF733-5268-49BF-9C2D-6F93C74C5E79",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

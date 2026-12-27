@@ -1,0 +1,108 @@
+{
+ "pageid": 40993,
+ "ns": 860,
+ "title": "Item:Q8037",
+ "lastrevid": 306292,
+ "modified": "2026-12-27T05:31:29Z",
+ "type": "item",
+ "id": "Q8037",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Iophon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "5th-century BC Greek tragic poet"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8037$10607FB8-185D-4674-A0AB-40E455D97C8A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8b0f12ad3318953ec4bfdd6bf7804c114f22d243",
+     "datavalue": {
+      "value": "Q3907964",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8037$A7F4755D-7C7D-42CF-B665-5DCB0D301941",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "01e0d1e14adda53e263aa620b3082f9359acf4b8",
+     "datavalue": {
+      "value": {
+       "time": "-0450-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8037$FA80C40D-F14E-4AE4-B180-CD92C9DBD97A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d0aa0ccc59c1ef006afd93a5b663151d59d93fb2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1406,
+       "id": "Q1406"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8037$E9F43A25-5517-47DC-847D-3B545D53FC43",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

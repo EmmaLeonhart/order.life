@@ -1,0 +1,153 @@
+{
+ "pageid": 41025,
+ "ns": 860,
+ "title": "Item:Q8069",
+ "lastrevid": 306807,
+ "modified": "2026-12-27T06:34:28Z",
+ "type": "item",
+ "id": "Q8069",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jijabai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Shivaji, founder of the Maratha Empire"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8069$8D737A2F-CC42-4406-B486-57340F433A2B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4eda20f210581e080fcd9ce63697b747c7142277",
+     "datavalue": {
+      "value": "Q6192525",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8069$927F4FB8-FF8D-44B8-87AB-A4FC4E18A110",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "40f0846b1a1388dec440985de98108693544b07c",
+     "datavalue": {
+      "value": {
+       "time": "+1598-01-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8069$A89BA351-7E1C-481B-8E10-25EF93BDF0E7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2bcbb2adef376955e9d092a6e792ef6359a7f505",
+     "datavalue": {
+      "value": {
+       "time": "+1674-06-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8069$A57A6F26-6A2A-4EC6-8763-DC21FF69C753",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bfca9cf948836421c42a56a5aea4f25180bc0007",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2197,
+       "id": "Q2197"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8069$4FBA4EAE-211E-40A0-B74A-09FC9B71815E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c29de8f6a68514a34aff9b1fbf293710cbff1fbe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8109,
+       "id": "Q8109"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8069$D11E6A88-521B-4037-8B88-5A63B7E117F2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

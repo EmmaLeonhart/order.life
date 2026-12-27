@@ -1,0 +1,153 @@
+{
+ "pageid": 40760,
+ "ns": 860,
+ "title": "Item:Q7804",
+ "lastrevid": 305655,
+ "modified": "2026-12-27T04:13:06Z",
+ "type": "item",
+ "id": "Q7804",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tarfah bint Abdullah Al Sheikh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Saudi royal (1884–1906)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7804$7B12E3B4-0E30-44A5-9B4D-5EBCD1AB82C9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f17d7541ce841fb57a400d484c897f9259ec5ffe",
+     "datavalue": {
+      "value": "Q25336671",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7804$060127D7-3249-4E3C-B49C-F66E1382CCE1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6d51f4e99659dd4a6e3e1cf9b8a6c1d7e5386794",
+     "datavalue": {
+      "value": {
+       "time": "+1878-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7804$709BF803-23C9-4E72-BB6F-4F94D0CE1288",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dbf6dca88c2b2729de28aa73b8fc0b82d09bbb5e",
+     "datavalue": {
+      "value": {
+       "time": "+1906-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7804$76AA498E-C22B-463C-B3C8-D18370AAE25B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "84de17cda3f4326882ed152c19e81ed039beccd5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7715,
+       "id": "Q7715"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7804$6A1969DE-297A-4060-AA31-E6A8640F5AA5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c992603430f790a2393dd64bb6ed1e93ea645b9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2228,
+       "id": "Q2228"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7804$4D1F28BF-479C-44C8-BFE0-F2612A4B8C11",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

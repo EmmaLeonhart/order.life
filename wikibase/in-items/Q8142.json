@@ -1,0 +1,84 @@
+{
+ "pageid": 41098,
+ "ns": 860,
+ "title": "Item:Q8142",
+ "lastrevid": 306397,
+ "modified": "2026-12-27T05:44:29Z",
+ "type": "item",
+ "id": "Q8142",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Andrew Jackson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of US president Andrew Jackson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8142$4F0F9B8A-EC7C-44B0-A3EA-7D9E5F2B6AD2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "253e7c861ec6082537b9cca4c42b8db7f8cf2b12",
+     "datavalue": {
+      "value": "Q20767859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8142$4DA374A1-056D-4BF1-B50C-5CED9E0F1969",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "628d3e03877fbf984a55dc29838cbe87eef6c8fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2046,
+       "id": "Q2046"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8142$0413B211-1509-40D8-B42E-52DB0C623B92",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

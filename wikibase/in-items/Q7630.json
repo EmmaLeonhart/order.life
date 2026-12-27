@@ -1,0 +1,172 @@
+{
+ "pageid": 40586,
+ "ns": 860,
+ "title": "Item:Q7630",
+ "lastrevid": 305846,
+ "modified": "2026-12-27T04:36:34Z",
+ "type": "item",
+ "id": "Q7630",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ursula of Brandenburg, Duchess of Münsterberg-Oels"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Duchess of Münsterberg and Oels, Countess of Glatz (1450–1508)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7630$1139F847-8BB8-4FFE-84BB-FCE9FC7AED00",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fe4524000933463a3282caee99604c056ce9c76d",
+     "datavalue": {
+      "value": "Q327994",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7630$A7FFA0B8-EDCD-4CBF-A9E4-94FAF00EE8DA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f57c427a4ed87b403b89eb31b52ff5b294964fc4",
+     "datavalue": {
+      "value": {
+       "time": "+1450-09-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7630$E351F3DA-669A-47F2-B483-F86741646EF7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "567a9b5c8a57ca1d561c2a2659f144aaeb6ceb55",
+     "datavalue": {
+      "value": {
+       "time": "+1508-11-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7630$B7D24A61-7863-4CF2-8271-4DF3BCDB9FF7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2e0e9b944bae561a0e12f4d1e2ae293a0b7e7f91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7468,
+       "id": "Q7468"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7630$26FD5BDE-ED6D-4522-8CC0-94E135BA138D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b1b10e75a84aa2b7d7e81001c61571e9c308c696",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7502,
+       "id": "Q7502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7630$03868499-61E7-453C-99D4-D95C82D5B0FA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d4b5ae285e8ff75d22bdf192d16516b5cbbc8958",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7656,
+       "id": "Q7656"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7630$0AB8B8DD-BE1C-45AB-9F4B-A07F7A347EAB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

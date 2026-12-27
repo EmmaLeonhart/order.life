@@ -1,0 +1,132 @@
+{
+ "pageid": 40746,
+ "ns": 860,
+ "title": "Item:Q7790",
+ "lastrevid": 306062,
+ "modified": "2026-12-27T05:02:59Z",
+ "type": "item",
+ "id": "Q7790",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tachibana no Yoshifuru"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Tachibana no Toshimasa"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7790$085BD20E-4761-4649-AD47-D379EF6740EE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7f435c0d1b2e42701cbdee642e7afad0f1d8328e",
+     "datavalue": {
+      "value": "Q17211055",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7790$A1640FD2-6791-4725-B462-2CE7B7FBCE96",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "57397c9a344ebbb5a02cacd6cbfa6bc39eabf368",
+     "datavalue": {
+      "value": {
+       "time": "+0893-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7790$1B398939-4DE3-4F3E-A3CD-E59595E09147",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0413f28e6d28c322d1eb6e24d2cbf19e6f7cd648",
+     "datavalue": {
+      "value": {
+       "time": "+0972-01-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7790$7EB96E24-9AAA-4E54-A624-4B4D0D69E609",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f4cfed1e75439534e15f3905aaebe9b441308d8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7873,
+       "id": "Q7873"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7790$99F87769-250B-439B-9300-44A2C4AD6E74",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

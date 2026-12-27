@@ -1,0 +1,132 @@
+{
+ "pageid": 40467,
+ "ns": 860,
+ "title": "Item:Q7511",
+ "lastrevid": 305282,
+ "modified": "2026-12-27T03:22:11Z",
+ "type": "item",
+ "id": "Q7511",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lucius Calpurnius Piso Frugi Licinianus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "adoptive son and heir of Roman emperor Galba"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7511$C4D93A2B-112A-4F14-9500-2E11212AF91B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9a3d65808490382eb1b1fea2f2a504b9c66b1443",
+     "datavalue": {
+      "value": "Q882953",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7511$B3A8853B-5C23-4C83-B0EB-98AA8CEC2016",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "da1a39b5b95fba40ffb186d13d07912ca537fa79",
+     "datavalue": {
+      "value": {
+       "time": "+0038-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7511$BF937C9B-F7A9-479E-B268-107C4F3374DF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a5ededa9b301abff955ce96fcdd0396d622d5a00",
+     "datavalue": {
+      "value": {
+       "time": "+0069-01-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7511$30CCDB5A-5166-4F5A-956F-5E539C410FD2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "062e803eea98514bfa2119f8cb4dbb16b8ee5046",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7526,
+       "id": "Q7526"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7511$58DDF08C-1EC2-47A9-B863-6D3AFAF9D409",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

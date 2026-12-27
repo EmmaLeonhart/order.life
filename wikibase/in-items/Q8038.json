@@ -1,0 +1,84 @@
+{
+ "pageid": 40994,
+ "ns": 860,
+ "title": "Item:Q8038",
+ "lastrevid": 306293,
+ "modified": "2026-12-27T05:31:36Z",
+ "type": "item",
+ "id": "Q8038",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tui Khoja"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Genghisid ruler of Mangyshlak"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8038$B42198DE-E0C4-40AD-B442-E3E65FAB9CE2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "48caea56f753fd50a06c6e0467ebc2179bd53325",
+     "datavalue": {
+      "value": "Q4000287",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8038$82AD7962-BB02-4DBC-83A0-A6CFA10E827F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "33bf6403d0923c91a38612972f5b6cb2221f02c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1925,
+       "id": "Q1925"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8038$08E61BFF-DCBA-4F01-9577-DA7C7D91EC80",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

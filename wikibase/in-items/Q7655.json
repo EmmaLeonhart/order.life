@@ -1,0 +1,174 @@
+{
+ "pageid": 40611,
+ "ns": 860,
+ "title": "Item:Q7655",
+ "lastrevid": 305885,
+ "modified": "2026-12-27T04:41:20Z",
+ "type": "item",
+ "id": "Q7655",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry FitzRoy, 1st Duke of Grafton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Illegitimate son of King Charles II and English duke (1663-1690)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7655$7EC7AE6E-F87A-4F9B-9A1E-9A2A2FC7AE46",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "493bbe8baaac2f9994d3dfc86f384445ee72573c",
+     "datavalue": {
+      "value": "Q538459",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7655$25595EF6-215E-456B-A3B5-FC103AC8967A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3ed92ff32f19c5fdbc8304e9100264ef6d9a7cff",
+     "datavalue": {
+      "value": {
+       "time": "+1663-09-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7655$FF5AFFFA-2587-4104-AAA6-B2D8E646D501",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f68a87edbbe964caf6d3899232f4c06a5f465fae",
+     "datavalue": {
+      "value": {
+       "time": "+1690-10-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7655$A7D5245A-0629-4415-908F-400F804F451B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "676f213c57525e8b5267d0d8a5521bc36294ce8c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2198,
+       "id": "Q2198"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7655$314477F8-35B9-4B87-811B-2A9BA1D2908C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "214f35a9ae8ceed4c81ad1cd2105058307672556",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7547,
+       "id": "Q7547"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7655$2C809CA9-67A9-4380-BED8-07799187F0D0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "aea6dc813c88b91f23902480bdd924fe7edb93a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7677,
+       "id": "Q7677"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7655$ECE553A3-73FA-4AE4-A127-AEB428FFE26B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

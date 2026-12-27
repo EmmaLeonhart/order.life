@@ -1,0 +1,150 @@
+{
+ "pageid": 40379,
+ "ns": 860,
+ "title": "Item:Q7423",
+ "lastrevid": 305961,
+ "modified": "2026-12-27T04:50:36Z",
+ "type": "item",
+ "id": "Q7423",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Paul I of Russia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "The ninth Emperor of Russia from 1796 to 1801 (1754-1801)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7423$A6982FC2-118E-4270-9E12-A45E6A9D24F8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "04637fc0cf33e9b8ae88a2fc418b82b7204ab7bc",
+     "datavalue": {
+      "value": "Q15189",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7423$B1485A61-D861-4B58-838E-6236EAB0B068",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8706f3e8721722a0aed37140276878073809a838",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2242,
+       "id": "Q2242"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7423$B07AD6F8-8459-4E26-8F9A-812717426034",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f8bbc79ee0338e38715d3f22a804aa40a0943aa8",
+     "datavalue": {
+      "value": {
+       "time": "+1801-03-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7423$65D11D8B-ACC0-4E2A-B505-BC47190D3825",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a53c95d7301f4ccbaf5db94b25bee44797f2a8c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7458,
+       "id": "Q7458"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7423$B50CCA0F-9AFE-4C63-BBBA-52B7453D5C96",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "445b22a4c9820e34c00b04edd29e41f1a2ec158c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7702,
+       "id": "Q7702"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7423$F4EB786C-EC81-4FBF-A15A-86A5CB13C9E2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

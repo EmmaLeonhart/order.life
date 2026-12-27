@@ -1,0 +1,108 @@
+{
+ "pageid": 41127,
+ "ns": 860,
+ "title": "Item:Q8171",
+ "lastrevid": 306426,
+ "modified": "2026-12-27T05:48:04Z",
+ "type": "item",
+ "id": "Q8171",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tamayorigozen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese person"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8171$479CC73B-2155-43AE-AFD0-FEC13684B9BE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b10b2781f1cfd1cfad4737db9676b3bc1603c2c4",
+     "datavalue": {
+      "value": "Q27917346",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8171$54DEE440-B431-4667-8C9E-55DA2DAA08C2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "34dd2b2249df9e2581c6c03f988be5772afa6745",
+     "datavalue": {
+      "value": {
+       "time": "+0835-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8171$07C0ED46-4E3B-4C69-9219-9F095431CD15",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1fb1d1c775a168e9370b8f643854b8cfb61059b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1800,
+       "id": "Q1800"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8171$37F60868-C0ED-4CF6-B761-AF34E7C6EEB3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

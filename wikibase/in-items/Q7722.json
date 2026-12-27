@@ -1,0 +1,153 @@
+{
+ "pageid": 40678,
+ "ns": 860,
+ "title": "Item:Q7722",
+ "lastrevid": 305990,
+ "modified": "2026-12-27T04:54:05Z",
+ "type": "item",
+ "id": "Q7722",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carter Henry Harrison I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "member of the Virginia House of Delegates"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7722$9C25E415-E252-40B6-B1F1-C3E273F98746",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c717bfb11396ca3b2f756c264184a391cbf84db0",
+     "datavalue": {
+      "value": "Q5047170",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7722$BA59AD7C-A810-4541-9F88-FBD2942C05ED",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fdbf9d6cc2288b79d225fbd5553112baf417162b",
+     "datavalue": {
+      "value": {
+       "time": "+1736-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7722$609B5257-5974-452C-A85F-129858B3FD86",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bb28725eec7882b83676ba55f7d8d87dcfe37c9a",
+     "datavalue": {
+      "value": {
+       "time": "+1793-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7722$0FD29B8E-9532-4036-B7A0-421F1183AF4E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8cc1985489bc49bd1f52a3dd86badf980ea79973",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7640,
+       "id": "Q7640"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7722$EAC7980B-AFB7-4867-B7DE-B8E05C823023",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fdc0c92a35bdfb1e2ba263f3d3824ae044b209f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7854,
+       "id": "Q7854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7722$DEA8E41E-FB8C-41FB-84CA-5E83ECBBBC3F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,108 @@
+{
+ "pageid": 41120,
+ "ns": 860,
+ "title": "Item:Q8164",
+ "lastrevid": 306419,
+ "modified": "2026-12-27T05:47:11Z",
+ "type": "item",
+ "id": "Q8164",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sarah Al Sudairi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Ibn Saud"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8164$96497326-5F63-4C51-BB97-EF75C1BB4B88",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "aac0275a93ec7d6802443b357d3436547d111a33",
+     "datavalue": {
+      "value": "Q25343562",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8164$8825FB61-7C41-4271-8886-11A86F071246",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "196d66f367944e885029145cf3b82db1f6751790",
+     "datavalue": {
+      "value": {
+       "time": "+1910-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8164$C4259E7D-27A5-4630-A718-6C1EA287A86C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "792b6e7439bc00967259e36d555c4ae3d1f560f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2228,
+       "id": "Q2228"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8164$60D26CC2-C8E9-454A-BE54-43BACA02C348",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

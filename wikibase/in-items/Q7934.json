@@ -1,0 +1,132 @@
+{
+ "pageid": 40890,
+ "ns": 860,
+ "title": "Item:Q7934",
+ "lastrevid": 306189,
+ "modified": "2026-12-27T05:18:48Z",
+ "type": "item",
+ "id": "Q7934",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Al-Mustansir"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "36th and Penultimate Abbasid Caliph (r. 1226–1242)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7934$148DEE99-B1B8-451E-8610-73D15F13CE1B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8c56dbaa20820b7c320a85603bc21c368b320f7b",
+     "datavalue": {
+      "value": "Q293545",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7934$941D0D4F-5A34-4E78-B3FB-1CD7BDBFDDF7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a45b22c94c3de9e04ee741a2028d1808274afeb3",
+     "datavalue": {
+      "value": {
+       "time": "+1192-02-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7934$F9699402-28D8-4E4E-95DB-A6E5A76D879F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4cc399f9f4d666c85a57adfec67a533e46ed0517",
+     "datavalue": {
+      "value": {
+       "time": "+1242-12-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7934$CD230DBD-B7DD-4723-93EC-69B29A4BB6A0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2ca15bec21cd47296eee18ad5cf1a86c4052d636",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1879,
+       "id": "Q1879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7934$8C3A71E6-1308-44C9-BE57-7B0AE73FDA2C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

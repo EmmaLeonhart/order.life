@@ -1,0 +1,153 @@
+{
+ "pageid": 41112,
+ "ns": 860,
+ "title": "Item:Q8156",
+ "lastrevid": 306909,
+ "modified": "2026-12-27T06:46:58Z",
+ "type": "item",
+ "id": "Q8156",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "James Watt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Scottish merchant"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8156$B6E20B2E-3EED-4022-94C3-613B742AC244",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "82ce5ced13993261721b1b42cc2648b9fb999e3e",
+     "datavalue": {
+      "value": "Q21401180",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8156$4F4BDC94-DD10-4E87-B4BC-F9946AEB806E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "26d8b33b15aaf7240ea0479b58a482ea3bf48d3f",
+     "datavalue": {
+      "value": {
+       "time": "+1698-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8156$5D6AA4B8-02F5-4E87-B4AD-E2F6B70AF9AB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cb7714908fddf05228b032d98dc39701f41b6f36",
+     "datavalue": {
+      "value": {
+       "time": "+1786-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8156$14136F24-12BA-4AC2-A786-7F8799561D65",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d957912f3d322564e77865ad762f789842fa26b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2257,
+       "id": "Q2257"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8156$98F07639-9B0E-4B61-94C8-445661B6C58A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5f076b2ec5c0825241703deb6b884f83ebc60ef6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8211,
+       "id": "Q8211"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8156$0C51EB98-1F85-45A9-8C17-8C7405137E44",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

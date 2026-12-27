@@ -1,0 +1,132 @@
+{
+ "pageid": 41242,
+ "ns": 860,
+ "title": "Item:Q8286",
+ "lastrevid": 306541,
+ "modified": "2026-12-27T06:01:53Z",
+ "type": "item",
+ "id": "Q8286",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alonso de Vargas Ponce de León"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Diego de Vargas"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8286$BA65A769-4964-487E-804C-701011C97ABE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d200e7a247ab6fa18f325603a1380e812c7ec63a",
+     "datavalue": {
+      "value": "Q122734229",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8286$6C983DE5-3AFD-4710-82F7-2FB3296033B1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1ef2459a6bb98ad82f1eaeaabf5429d04785fe54",
+     "datavalue": {
+      "value": {
+       "time": "+1700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8286$DB28BFD2-EB1F-417B-B5DA-3CFBDD2F3453",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9e4b1431fbe4eb2a23828c71e5a6ac71281bfb51",
+     "datavalue": {
+      "value": {
+       "time": "+1666-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8286$D5D7FEBA-2EA0-4E60-868B-F48706C72AE3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9408cf12261b7157d10f587fc76100fd2470aa08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2021,
+       "id": "Q2021"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8286$73128DEC-3B86-4E4D-94AE-0F26DEA2C89F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

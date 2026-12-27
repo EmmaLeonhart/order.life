@@ -1,0 +1,105 @@
+{
+ "pageid": 41271,
+ "ns": 860,
+ "title": "Item:Q8315",
+ "lastrevid": 306570,
+ "modified": "2026-12-27T06:05:22Z",
+ "type": "item",
+ "id": "Q8315",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nadezhda Kerenskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Kerensky"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8315$3DFE01FB-4C2F-4C6E-95EB-E55F80A3AE4C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "86bbd486ad10e3720fcfe74bd1afcca3d51f5637",
+     "datavalue": {
+      "value": "Q135581500",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8315$0EBD4E82-DF97-47A8-B144-8F4A403516E8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "923aaee2d0794c8c02922aa8216c6c2d32c2494b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8199,
+       "id": "Q8199"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8315$16828B86-91E1-490F-BCE9-E6F40B5286B9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "72937430371d7405e3a3acdd18034488f8592ea1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2403,
+       "id": "Q2403"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8315$F443B16E-9212-4DE0-BACC-10DA7EF37099",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

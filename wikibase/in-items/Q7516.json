@@ -1,0 +1,108 @@
+{
+ "pageid": 40472,
+ "ns": 860,
+ "title": "Item:Q7516",
+ "lastrevid": 305061,
+ "modified": "2026-12-27T02:54:56Z",
+ "type": "item",
+ "id": "Q7516",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Titus Flavius Sabinus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "nephew of emperor Vespasian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7516$AA8A0F17-1C71-484C-9442-4354DE75C3E1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0cf8acd0bedb026b2fc084329a8ad3818c1b4fe0",
+     "datavalue": {
+      "value": "Q1032689",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7516$D81982A9-2733-4927-BE77-318F3C1245E9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bf9d6c10f23afaab9cf14371edde3b2262c28f37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7497,
+       "id": "Q7497"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7516$2D3E1625-5E6D-448F-A68D-1E95D4DD6D73",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f200bb9a58cf93daba5bc4217aa091aed9033c18",
+     "datavalue": {
+      "value": {
+       "time": "+0030-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7516$BAE57501-582D-426B-9787-D585E5A74498",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

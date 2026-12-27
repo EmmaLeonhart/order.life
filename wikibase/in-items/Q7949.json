@@ -1,0 +1,108 @@
+{
+ "pageid": 40905,
+ "ns": 860,
+ "title": "Item:Q7949",
+ "lastrevid": 306204,
+ "modified": "2026-12-27T05:20:42Z",
+ "type": "item",
+ "id": "Q7949",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Baha ud-Din Walad"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Rumi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7949$47392795-B1F9-4114-9F8C-375D69A8AACD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f9015311a07c626a36df1eafe389d04f922e2323",
+     "datavalue": {
+      "value": "Q402807",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7949$3C5D9A02-14DD-4D2C-9890-D870FE1B1FC5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0d2f176a80492a8061c98cc2d55e8f1642a57904",
+     "datavalue": {
+      "value": {
+       "time": "+1231-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7949$2F7D86E8-9614-4C81-9817-1C2F2C5ED84E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d865e66d860c1082ad17d8ee1dc200be978bd2ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1754,
+       "id": "Q1754"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7949$E3601EAB-671F-48ED-BE68-CBDCFA54545B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41107,
+ "ns": 860,
+ "title": "Item:Q8151",
+ "lastrevid": 306406,
+ "modified": "2026-12-27T05:45:34Z",
+ "type": "item",
+ "id": "Q8151",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Giovanni Battista Roncalli"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of John the Twenty-Third"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8151$FD1CCCC9-C4CF-45BF-BEA4-B11B8A3005F7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "05ad0fa8b6d1415df8f99c5662c1265db7af5c27",
+     "datavalue": {
+      "value": "Q21198355",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8151$184F42A7-1C14-45EC-9540-36E1A2BBCC24",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1a25dbac448f7b74b91f81dadb196fe238d41a2f",
+     "datavalue": {
+      "value": {
+       "time": "+1854-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8151$7066BF45-8277-43A3-B0BD-B024A8DFBF49",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c400efb47368cf1411002d937824ce777ff4152e",
+     "datavalue": {
+      "value": {
+       "time": "+1935-07-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8151$2C570DC9-857B-4E80-88EF-2FD779A2B802",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e844fa6277a7992937a94bbee7d3a6a868dd429",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2468,
+       "id": "Q2468"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8151$41355319-FA76-4D6B-BD91-6126E125339B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

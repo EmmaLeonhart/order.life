@@ -1,0 +1,151 @@
+{
+ "pageid": 40311,
+ "ns": 860,
+ "title": "Item:Q7355",
+ "lastrevid": 305388,
+ "modified": "2026-12-27T03:37:25Z",
+ "type": "item",
+ "id": "Q7355",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Poppaea Sabina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "second wife of the Emperor Nero (30-65 AD)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7355$DFCEBCF8-3E55-4D63-8741-7C38BE662360",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "243611c31891cde88dfd411ea2ce6856459b503c",
+     "datavalue": {
+      "value": "Q230716",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7355$63806433-00EE-4BEC-93EB-6C1351889AAD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5a43be0267604386a75867efa8a22067cddcea17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1586,
+       "id": "Q1586"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7355$EB776CBA-A8CA-4F5C-AF32-43E0F82B502F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "245a34c0b59b842ef3c866b70f8f7105218a5dba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1584,
+       "id": "Q1584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7355$2F76B61F-12B8-47F4-9793-3FB0B89CBB68",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2c37b91d8ebd5f4c883f350744d215ee4e04d8ee",
+     "datavalue": {
+      "value": {
+       "time": "+0030-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7355$F4A8D4FB-479C-4E0F-9F93-683FD6EAD48F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "95989cb8dfd98178f8531af09c37958981127e59",
+     "datavalue": {
+      "value": {
+       "time": "+0065-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7355$91677B0E-CC44-402F-BEEC-9EAFA532F0B5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

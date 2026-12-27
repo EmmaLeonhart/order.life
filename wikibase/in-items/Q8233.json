@@ -1,0 +1,84 @@
+{
+ "pageid": 41189,
+ "ns": 860,
+ "title": "Item:Q8233",
+ "lastrevid": 306488,
+ "modified": "2026-12-27T05:55:34Z",
+ "type": "item",
+ "id": "Q8233",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Katherine White"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Mayflower passenger John Carver"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8233$04077BAC-D78F-4566-A7AF-241B900FD181",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8ebc43cb7fd9695cadedf47aa5b4a7371b9cf5ae",
+     "datavalue": {
+      "value": "Q96689896",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8233$B776EB91-DE6E-4FFC-A631-64B74C186D08",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8aeb03e6b8b5fe90a1d1549e4eeb5a8900086432",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2015,
+       "id": "Q2015"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8233$2EFC95EA-624C-43BE-A393-394C6923E296",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 41016,
+ "ns": 860,
+ "title": "Item:Q8060",
+ "lastrevid": 306795,
+ "modified": "2026-12-27T06:33:02Z",
+ "type": "item",
+ "id": "Q8060",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mulla Muhammad Salih Baraghani"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Shi'i mujtahid from Qazvin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8060$3BCE41C9-14DC-464A-BD1F-197A9ECC7AF3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d7b1c120d1f7a7530d3e632479156c41bec7371e",
+     "datavalue": {
+      "value": "Q5867741",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8060$B3F0B7E5-0ED4-4533-B87F-3AFF93D5AF92",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3e9d8823bbadfc704c46105bd807ccebc9e3caa9",
+     "datavalue": {
+      "value": {
+       "time": "+1753-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8060$6F04437C-AAC9-4DFA-AAF1-6157B8E5EA10",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1b0fd41ed026e07e7428f9a4d72f1c96877d5b04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2312,
+       "id": "Q2312"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8060$5444BCD9-F72F-4244-BFAE-08F2EE986526",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f874996da2ec681884d4c3eadd00320694ceb045",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8062,
+       "id": "Q8062"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8060$3D664283-9E5B-4407-B1F1-5B28946069AD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

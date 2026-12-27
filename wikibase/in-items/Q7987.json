@@ -1,0 +1,132 @@
+{
+ "pageid": 40943,
+ "ns": 860,
+ "title": "Item:Q7987",
+ "lastrevid": 306242,
+ "modified": "2026-12-27T05:25:20Z",
+ "type": "item",
+ "id": "Q7987",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joe Bryant"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American basketball player and coach (1954–2024)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7987$EF8215C9-26F5-48DC-ACB0-1F4E047DDBB9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5fc185aad51ed2eeb6ea5ad9fedf79517c98ff65",
+     "datavalue": {
+      "value": "Q1332856",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7987$DE14786D-8B33-41A3-8548-AC5395EB04B0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "738733592c387d6f4cd4dc78a448c895bbac8c3b",
+     "datavalue": {
+      "value": {
+       "time": "+1954-10-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7987$39336003-D887-4A44-8F20-C46CEF1CE4F3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "20899ea0f077b01dcaa09e62c791b0f4b3521e1a",
+     "datavalue": {
+      "value": {
+       "time": "+2024-07-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7987$0236EF1F-B160-4E41-BEB5-A08F755AAA84",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0db1524c6718f577d9e143cc926b22c453f77cc6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2744,
+       "id": "Q2744"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7987$2F501E54-5C9A-4BCD-901D-CD06E2121098",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

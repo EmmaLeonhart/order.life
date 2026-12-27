@@ -1,0 +1,84 @@
+{
+ "pageid": 41134,
+ "ns": 860,
+ "title": "Item:Q8178",
+ "lastrevid": 306433,
+ "modified": "2026-12-27T05:48:54Z",
+ "type": "item",
+ "id": "Q8178",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Samaneh Nasri"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Iranian actress"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8178$7569041E-BEA4-435D-9E71-D5712328783E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a5f436763434ef8f89cf28f95f8ba64b5dcbb088",
+     "datavalue": {
+      "value": "Q31066841",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8178$8A7D0DCD-014A-4574-8F93-430573C5CFE1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3811457e6466f18ab3e09d913cd2251adec9f29b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1651,
+       "id": "Q1651"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8178$2387F8D0-6EBA-4A78-B716-15504D934DE2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

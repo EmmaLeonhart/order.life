@@ -1,0 +1,84 @@
+{
+ "pageid": 40826,
+ "ns": 860,
+ "title": "Item:Q7870",
+ "lastrevid": 305721,
+ "modified": "2026-12-27T04:21:05Z",
+ "type": "item",
+ "id": "Q7870",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tachibana no Yasumanko"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Fujiwara no Tadamori"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7870$0D209970-2B79-4889-A99E-A9C92B2FC755",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "18651f522d2af3abc343cebe8af24be3c918cbc8",
+     "datavalue": {
+      "value": "Q106087356",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7870$C16B1220-2759-4C3D-A8A2-5231C58F1708",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "709f84cf0cbb43428253f15ee14685b27b7be53c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7767,
+       "id": "Q7767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7870$F077BA12-070A-4961-93AE-DFBBAFB6E6E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

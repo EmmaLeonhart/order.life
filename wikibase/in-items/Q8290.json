@@ -1,0 +1,153 @@
+{
+ "pageid": 41246,
+ "ns": 860,
+ "title": "Item:Q8290",
+ "lastrevid": 306545,
+ "modified": "2026-12-27T06:02:24Z",
+ "type": "item",
+ "id": "Q8290",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anna Regina Kant"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Immanuel Kant"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8290$97624D3C-4902-404C-8310-8A8B207AAAD4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c7917d4472f9efea17cc9c91ba191363f5024ae5",
+     "datavalue": {
+      "value": "Q123603152",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8290$1F8D04EC-243F-415C-B8CC-F388EAFD8C53",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a487f6590795e563655f52958a5c6bf222c943a7",
+     "datavalue": {
+      "value": {
+       "time": "+1697-03-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8290$97D5CBF1-BEE3-4153-A9EA-6C7857B0902D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a56c73bcaf32afb8e39bb1edf7d93140cbb2f3a0",
+     "datavalue": {
+      "value": {
+       "time": "+1737-12-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8290$068C943E-8762-45A2-9119-551EF92825F1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "90c6fb038a0d63c1bc88549eaded41e60621f36d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8150,
+       "id": "Q8150"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8290$7E93C382-75EB-4AE5-8495-303AC6BD1967",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c54c2aeffda808066c63a4d1264147937227785",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2231,
+       "id": "Q2231"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8290$FABD8365-8809-45FA-83FC-00BA43337C26",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

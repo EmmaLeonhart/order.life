@@ -1,0 +1,153 @@
+{
+ "pageid": 41125,
+ "ns": 860,
+ "title": "Item:Q8169",
+ "lastrevid": 306424,
+ "modified": "2026-12-27T05:47:49Z",
+ "type": "item",
+ "id": "Q8169",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isaac Newton Sr."
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of the physicist Isaac Newton (1606–1642)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8169$7FC8026B-42A5-46A2-8672-E40A34648407",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "51765c381820974e4dc49deb6bf887448424c562",
+     "datavalue": {
+      "value": "Q26776969",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8169$5B4FB9D8-1072-4D35-BAB9-47F6395D6212",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c2a4f4ed9346551b45ba2a29fc3c5b5d69da8002",
+     "datavalue": {
+      "value": {
+       "time": "+1606-09-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8169$1464FDE7-9F16-4378-B91A-978B214318C9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4ced061769d61bb405401fd034701f50b3d3cb82",
+     "datavalue": {
+      "value": {
+       "time": "+1642-10-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8169$0443610E-480C-472B-9155-931C370DB3C9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "120c6c51aa5b9321a1c4b6c5dfe669279f71c00c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8013,
+       "id": "Q8013"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8169$19BD9E4A-328C-4E85-88C6-BF9ED25B4E90",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b19c9ceb41345bb4bb93add51ac55b7fb0ecc869",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2168,
+       "id": "Q2168"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8169$0700BE17-D8DF-4330-8F03-361CCF4512CC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

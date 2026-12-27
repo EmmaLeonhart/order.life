@@ -1,0 +1,153 @@
+{
+ "pageid": 40420,
+ "ns": 860,
+ "title": "Item:Q7464",
+ "lastrevid": 305209,
+ "modified": "2026-12-27T03:13:06Z",
+ "type": "item",
+ "id": "Q7464",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laodice III"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Seleucid queen consort"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7464$A4767263-9D52-4BCA-8802-4E33B562795D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4bc88fa218516715b6d709639e8d49c17767f240",
+     "datavalue": {
+      "value": "Q237642",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7464$EFF88BBE-F7BC-46E1-B039-BC3EDBC9C49E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "da393d3b0e9c5fcfd6684e2c7c92fbecd85e5c5c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1556,
+       "id": "Q1556"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7464$88118529-3BB8-46C8-A5C0-2E454E137640",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fdfc6e9c367de0493018498e81501b71f3fab5cb",
+     "datavalue": {
+      "value": {
+       "time": "-0300-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7464$0A6D03B0-0093-406F-8BFE-5D5542542FB5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "78583ca1a512a843f075733f406a32e5e402b437",
+     "datavalue": {
+      "value": {
+       "time": "-0200-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7464$EC49630F-2C28-4DC2-9532-8F360155D023",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a81e0ffaf29c90aea5810be00643c97cb675a80d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7491,
+       "id": "Q7491"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7464$FF780A26-E237-4191-9795-4BF104D170D4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

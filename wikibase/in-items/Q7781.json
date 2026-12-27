@@ -1,0 +1,153 @@
+{
+ "pageid": 40737,
+ "ns": 860,
+ "title": "Item:Q7781",
+ "lastrevid": 306051,
+ "modified": "2026-12-27T05:01:41Z",
+ "type": "item",
+ "id": "Q7781",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dmitry Trubetskoy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Yury Trubetskoy and father of Yekaterina Trubetskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7781$F94F9EAC-879F-4F32-9F55-FE210C602257",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0b9c1c64d4ddc7bae281f83355f0782f0ee1eb6d",
+     "datavalue": {
+      "value": "Q15229939",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7781$B0FBFFCC-8AD4-4A59-8C50-2E635836FC38",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "761adab06fc562bbdb3967d7354a005ee6e7bf11",
+     "datavalue": {
+      "value": {
+       "time": "+1724-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7781$ACC31B1A-407C-418B-9C99-87F244E28262",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "183441fd6432351620b96ab97a7582cffc3baca3",
+     "datavalue": {
+      "value": {
+       "time": "+1792-12-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7781$43A584B3-CD19-43AE-B586-AC1921B7B3A5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "07b606717f680c4a08b2a60afdc1adec0e4a65b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7711,
+       "id": "Q7711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7781$39C856F7-D94A-4C75-8826-0672EFE22CEF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ad3ad0570fb017d259f61443c139a75e82271fc1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7822,
+       "id": "Q7822"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7781$B610EC20-0133-4253-AD64-F6D04CA13A57",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

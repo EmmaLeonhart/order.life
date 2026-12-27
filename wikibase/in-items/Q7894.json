@@ -1,0 +1,129 @@
+{
+ "pageid": 40850,
+ "ns": 860,
+ "title": "Item:Q7894",
+ "lastrevid": 306151,
+ "modified": "2026-12-27T05:13:58Z",
+ "type": "item",
+ "id": "Q7894",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Avdotya Ivanovna Pronskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Anastasia Dmitrievna Pozharskaya and mother of Yelena Cherkasskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7894$4D0F3272-DDBB-4B94-AF63-6AF9D5E02C34",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "443794d721f3201f16133916f0989bedd51a74c1",
+     "datavalue": {
+      "value": "Q125992840",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7894$F7385167-3EEE-4C9D-AF9A-D1269A8CA6BD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5ebf73ba4856c9849ee577aa79caa1bc05968fc1",
+     "datavalue": {
+      "value": {
+       "time": "+1686-12-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7894$960277DB-3628-433B-A1AF-1D50211D0C27",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "08782e0d64b0d2b0a8f912d8b6d141a52702b1f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7868,
+       "id": "Q7868"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7894$C57EB49E-3E65-425A-AB50-CAAB00B3A5C7",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2474cf481f80a196b10d6561429683ec2976a7f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7895,
+       "id": "Q7895"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7894$EA35BFA9-A8A7-4DB3-883A-0A4B5BE4BB22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

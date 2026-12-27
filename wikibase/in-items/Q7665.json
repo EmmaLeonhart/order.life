@@ -1,0 +1,151 @@
+{
+ "pageid": 40621,
+ "ns": 860,
+ "title": "Item:Q7665",
+ "lastrevid": 305904,
+ "modified": "2026-12-27T04:43:37Z",
+ "type": "item",
+ "id": "Q7665",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Trần Thái Tông"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Vietnamese emperor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7665$847F65A1-CB6D-4911-99CE-02A538023B2D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9ef898dd969a41f6ab552522eda28c3e251fff08",
+     "datavalue": {
+      "value": "Q713224",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7665$8A68BBCE-FBD3-4727-9218-02B3D0C6F075",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "49cf155995dbc80eb2dbf4640525eaf30b9df43a",
+     "datavalue": {
+      "value": {
+       "time": "+1218-07-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7665$2C787699-CEC0-4A13-9CAF-1105B337B72F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d5a622fd7961970dc68074d27317c295f7beb1f4",
+     "datavalue": {
+      "value": {
+       "time": "+1277-05-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7665$90D3F377-295F-474E-93BF-98BB578378F0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f8b22d60d34500a860deaf2c6d98bd4a42ca745b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7679,
+       "id": "Q7679"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7665$E5725F26-DF1F-451E-A21A-48C31A9D5274",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bb68ebb7a5f05909110c766786a9a8ff5f8e49d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7680,
+       "id": "Q7680"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7665$9A698A45-2928-40C2-BF69-7D0AFE417BFB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,172 @@
+{
+ "pageid": 40300,
+ "ns": 860,
+ "title": "Item:Q7344",
+ "lastrevid": 305378,
+ "modified": "2026-12-27T03:35:26Z",
+ "type": "item",
+ "id": "Q7344",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary of Hungary"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "governor of the Netherlands and queen consort of Hungary and Bohemia (1505-1558)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7344$00249037-55FB-4072-A110-7CBE8ED46A14",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d125150129a54f2e92b99faab992404be277123c",
+     "datavalue": {
+      "value": "Q157077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7344$5C1D9788-6944-42B5-B42A-D107E3091A2B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b6e7dca89a7ae8c897d3ecc1815f6e5e9e438053",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2111,
+       "id": "Q2111"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7344$E47E9A56-BCC2-4336-A910-ED666AA08FFA",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fd2833150f8d8f164b4ba1ac550fb0a79745a52a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2089,
+       "id": "Q2089"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7344$8EEE60AA-CEB5-4185-A869-AFDC2B425DA9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9ab2f6e48ba4626d57333a8af91e76ca0d518dfe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7440,
+       "id": "Q7440"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7344$2C83DA22-6102-4210-908B-B9FD9C2A916C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f4d5b71067082cf4f72d04cc86624243726b471a",
+     "datavalue": {
+      "value": {
+       "time": "+1505-09-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7344$955579E2-1C90-4299-A430-E62C495097DB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8951aaf80a7ac35c3f03f3851f0af3e9618d6deb",
+     "datavalue": {
+      "value": {
+       "time": "+1558-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7344$CCC7BD7A-DA07-43F8-8347-F0B772EFC20F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

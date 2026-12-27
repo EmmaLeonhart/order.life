@@ -1,0 +1,108 @@
+{
+ "pageid": 41252,
+ "ns": 860,
+ "title": "Item:Q8296",
+ "lastrevid": 306551,
+ "modified": "2026-12-27T06:03:06Z",
+ "type": "item",
+ "id": "Q8296",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Praxiades"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Anaximander father"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8296$1F81A10E-F993-4888-B035-C90E667952CE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0cbcac97a649c7b961399aa80fd46fd70a5e0d3d",
+     "datavalue": {
+      "value": "Q124398016",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8296$51CC935D-507D-44BA-A703-5FAF352B7EEB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d00c6e7096fc1abab697a6f8cfde2cd5a56d9c6a",
+     "datavalue": {
+      "value": {
+       "time": "-0650-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8296$7FC9C624-5C92-48DE-9A97-14CF2D822E49",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bd3708732fe2ccae00a801b75aa2979357af28c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1417,
+       "id": "Q1417"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8296$0D27E86B-6213-4E8F-B7AF-2BD391DEFA3D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

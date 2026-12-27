@@ -1,0 +1,84 @@
+{
+ "pageid": 40966,
+ "ns": 860,
+ "title": "Item:Q8010",
+ "lastrevid": 306265,
+ "modified": "2026-12-27T05:28:06Z",
+ "type": "item",
+ "id": "Q8010",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nicomachus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Aristotle"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8010$665B565E-AA5B-4179-B966-06A6941ABF1E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "45a561aca135a94e4b27d7d58e34b9568f0f0d57",
+     "datavalue": {
+      "value": "Q3050463",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8010$61B2596E-D7A2-41A4-AE3E-B60E20E1D751",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d2a5cd3bdb826f4dcadda547168d02cf4d54388",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1473,
+       "id": "Q1473"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8010$3E59D617-DA59-49B0-AE20-1C9DC81545F2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

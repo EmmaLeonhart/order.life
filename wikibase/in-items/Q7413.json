@@ -1,0 +1,103 @@
+{
+ "pageid": 40369,
+ "ns": 860,
+ "title": "Item:Q7413",
+ "lastrevid": 304769,
+ "modified": "2026-12-27T02:18:30Z",
+ "type": "item",
+ "id": "Q7413",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Qurayba al-Sugra bint Abi Umayya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Companion (Sahabiyyah) of Muhammad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7413$4EE4F0E1-1416-447D-BECE-8040901457BE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3607eaf7ee8d9005f5ddbba4386a5714a9470edd",
+     "datavalue": {
+      "value": "Q24952486",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7413$D1DE31F9-F7EB-41AE-9017-2AC56AF9077A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d03e3be009ed1a52ea3278315d66ca99d61b063d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1729,
+       "id": "Q1729"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7413$7A42DE32-6E17-4726-AFBF-DECB88129013",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1e57ad639fb857cfc6782cdd6540a755c91b1f62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1732,
+       "id": "Q1732"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7413$024CF3D9-B847-4F31-B878-BB85DCB51111",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

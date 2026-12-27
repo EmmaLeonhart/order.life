@@ -1,0 +1,84 @@
+{
+ "pageid": 41317,
+ "ns": 860,
+ "title": "Item:Q8361",
+ "lastrevid": 307141,
+ "modified": "2026-12-27T07:15:36Z",
+ "type": "item",
+ "id": "Q8361",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Añjanā"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Hanuman (Ramayana)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8361$1CE69101-2A6B-41C6-BA9E-5507F5AFAC9B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "85cbf892d39cb24c7237802a59cca2c84d9ebc56",
+     "datavalue": {
+      "value": "Q12989817",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8361$0A42DD39-5A83-4DC4-AA29-6938969A993D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c8f4252eb797aa8bab5f9ef0c428bd5cf5454055",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1359,
+       "id": "Q1359"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8361$09CFDFB2-29D5-40CF-BE96-428C4270D404",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

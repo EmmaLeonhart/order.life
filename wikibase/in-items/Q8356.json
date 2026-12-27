@@ -1,0 +1,108 @@
+{
+ "pageid": 41312,
+ "ns": 860,
+ "title": "Item:Q8356",
+ "lastrevid": 307136,
+ "modified": "2026-12-27T07:15:00Z",
+ "type": "item",
+ "id": "Q8356",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pelagia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Flavius Aetius"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8356$4CA9F40E-2F4F-4470-A47B-3138FF8DCE47",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eb24d7c9616080e56941de31f9f4248a28348327",
+     "datavalue": {
+      "value": "Q3898864",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8356$862DF91D-754C-4713-9110-5DD7A8803EC0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "555bad3eb5b722322801890af56fa0b7f6c4da22",
+     "datavalue": {
+      "value": {
+       "time": "+0350-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8356$9824B37C-07C7-446B-9E4C-935D7D00A76E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4f498bc06bfb37e2b6e06e016720da974fccc6a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1689,
+       "id": "Q1689"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8356$43D23B5A-DA11-44A5-B9DD-893303013F1F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

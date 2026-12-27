@@ -1,0 +1,151 @@
+{
+ "pageid": 40703,
+ "ns": 860,
+ "title": "Item:Q7747",
+ "lastrevid": 306021,
+ "modified": "2026-12-27T04:57:51Z",
+ "type": "item",
+ "id": "Q7747",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Matsukura Shigemasa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese daimyo of the late Sengoku and early Edo periods"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7747$3ACF1F9C-63B2-49A2-B6F5-9B5E3F9BAA54",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d0c884fbb755b55656f61992100bc98d7aa50250",
+     "datavalue": {
+      "value": "Q8192211",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7747$1B50E549-403E-4094-9F3B-C16F3237A738",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "12558a8c78acf69b43156daf47d2108cc7d1c738",
+     "datavalue": {
+      "value": {
+       "time": "+1574-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7747$B420C1AF-4667-4A21-B7BA-55A7416D667F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d2527ab334ed93fb7b5ae65c69e01e3ea5fee99d",
+     "datavalue": {
+      "value": {
+       "time": "+1630-12-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7747$F8FCB2C8-5370-47FC-B7BA-D2BBE9B292CD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3407173d8531035dd01b33d3d964b5af8410e58e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2179,
+       "id": "Q2179"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7747$FDEFF513-18D2-4569-BAC9-52B93FE8C062",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8eb58debfd3507c725cb263c0c712a6ad5757f9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7884,
+       "id": "Q7884"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7747$8F4E0C79-E1CF-48A6-A3E3-47CED755B0CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

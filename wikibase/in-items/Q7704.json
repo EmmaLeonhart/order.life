@@ -1,0 +1,129 @@
+{
+ "pageid": 40660,
+ "ns": 860,
+ "title": "Item:Q7704",
+ "lastrevid": 305963,
+ "modified": "2026-12-27T04:50:50Z",
+ "type": "item",
+ "id": "Q7704",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carlo II Malatesta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian politician and condottiero"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7704$ED9F99B6-0875-4616-A3F1-CE556F99CE0B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5319cc6d832acfcf8ebb4632aad3edf102a6b489",
+     "datavalue": {
+      "value": "Q3659486",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7704$23732D18-9817-4DC2-AEF5-B66047C68381",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f403e9481755e0cd0c11f085d9b32fd292e8c1fb",
+     "datavalue": {
+      "value": {
+       "time": "+1438-11-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7704$1545F294-6941-451C-90FB-43B1F121F4C2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "89f6f3adb89aaea46d9bca61dae59b2e99856816",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7703,
+       "id": "Q7703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7704$E01D37D6-17BC-42D0-A609-4FAFFBCE0052",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "63373d4ddb289384f2adc9c29a838e1d9317e916",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7891,
+       "id": "Q7891"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7704$B6E0A7D0-AD95-41DA-816D-9F4F08866E25",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

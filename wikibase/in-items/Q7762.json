@@ -1,0 +1,153 @@
+{
+ "pageid": 40718,
+ "ns": 860,
+ "title": "Item:Q7762",
+ "lastrevid": 306038,
+ "modified": "2026-12-27T04:59:59Z",
+ "type": "item",
+ "id": "Q7762",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hōjō Toshimasa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Harutoyo Kajūji"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7762$2180F8C6-2EB9-4E78-9F14-6ACD6F2B897B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d4a8fa95330c78fdca26feaa7b81ddcbfe8458fc",
+     "datavalue": {
+      "value": "Q11425646",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7762$30C39294-1897-42DC-A244-4DFB2FE0D391",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c270e2e1c54ae5a70c7f0e897fb61873d2291ecb",
+     "datavalue": {
+      "value": {
+       "time": "+1582-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7762$BF4EF8D8-9EDB-441E-ABB5-4C2121D46E15",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1b0a609313ef6a8f92a7e065230d3db3553aebc6",
+     "datavalue": {
+      "value": {
+       "time": "+1609-09-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7762$89911CCB-FF2F-42B3-951D-324308F7D83E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a19c18d1d5f20e702c7ca64a9ac8cdf56f0cbe00",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7761,
+       "id": "Q7761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7762$3FD09A67-8B64-45C8-AC54-8C6F88D7469C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "90c27c14e00559e22019a48f461d06da4102e544",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7884,
+       "id": "Q7884"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7762$83F23FB5-7BE6-4D39-A792-E01018A3B8FF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

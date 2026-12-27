@@ -1,0 +1,153 @@
+{
+ "pageid": 41100,
+ "ns": 860,
+ "title": "Item:Q8144",
+ "lastrevid": 306399,
+ "modified": "2026-12-27T05:44:42Z",
+ "type": "item",
+ "id": "Q8144",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ethel Sara Stoney"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Alan Turing, English mathematician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8144$D84C907C-276D-44F2-9563-82936B790335",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b6ef2313d9d165873c8ba8aefad8781f4fa5b487",
+     "datavalue": {
+      "value": "Q20895935",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8144$370C8C74-BF44-4DAE-B434-F9CB41937D97",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5d54ab5bf785efbfa3658434f77d08ef0251d440",
+     "datavalue": {
+      "value": {
+       "time": "+1881-11-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8144$FD6938E2-1D1B-45BC-9700-F5339D2DCBE3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "54ec239bb1fa24543cade2643de24d5bf00b290d",
+     "datavalue": {
+      "value": {
+       "time": "+1976-03-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8144$87B4943E-2FA9-4D6A-89CB-5C40906E1FE5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0e828a2242135502241cda7c9306dbae6056badc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8143,
+       "id": "Q8143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8144$A6791E6D-6023-49A9-A902-086F4CAB2F11",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26743e23877d4405079cc52103cbb3a02c3aad5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2309,
+       "id": "Q2309"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8144$B72D4568-7EA5-47EE-BD6E-B6C9E7099C25",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

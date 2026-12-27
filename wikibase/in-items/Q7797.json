@@ -1,0 +1,153 @@
+{
+ "pageid": 40753,
+ "ns": 860,
+ "title": "Item:Q7797",
+ "lastrevid": 306070,
+ "modified": "2026-12-27T05:03:58Z",
+ "type": "item",
+ "id": "Q7797",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mariya Volkonskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Yekaterina Trubetskaya and mother of Leo Tolstoy"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7797$6B6C0665-F528-4F77-8FEF-0C3E7A0BB5C1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9b4a970b2ab411f15f663617534bbda03d8f37f6",
+     "datavalue": {
+      "value": "Q21092125",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7797$93D071AA-6CB8-4C73-AA1D-BF433159DBB7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fbbc0c9bf7c3e531ea19312b3619d5b09ea7dd1f",
+     "datavalue": {
+      "value": {
+       "time": "+1790-11-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7797$52838B39-6E9F-4809-8D19-6C2CA2F5D042",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "acfbc12e37e3a22643db70d3dda5426f0d0134aa",
+     "datavalue": {
+      "value": {
+       "time": "+1830-08-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7797$421E4736-DEDB-4280-93F8-E7CC7334132B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "da09654ec4eb55ccbda16ee1097597800a63c1d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2361,
+       "id": "Q2361"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7797$40B5A6CE-59EA-4CC3-B19A-1E2B2A8983E0",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "217c3ec42317dedd16dc442de64f6c14b5208492",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7822,
+       "id": "Q7822"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7797$5AAF64E2-11DB-4C00-8D4B-63A5E56F8A2B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

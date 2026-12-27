@@ -1,0 +1,153 @@
+{
+ "pageid": 40318,
+ "ns": 860,
+ "title": "Item:Q7362",
+ "lastrevid": 305394,
+ "modified": "2026-12-27T03:38:37Z",
+ "type": "item",
+ "id": "Q7362",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eupraxia of Kiev"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Holy Roman Empress from 1089 to 1105"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7362$11554615-18CA-4716-B3B2-03BE2922AAA3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f28c88e1d7f99d7a15faf158d450316663b5c0e1",
+     "datavalue": {
+      "value": "Q275972",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7362$89FFF9EE-6D1E-405F-9C1A-338D9191997E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f6a9bd8df92dbefdb47ba32d64c14d1abf213b25",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2076,
+       "id": "Q2076"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7362$6E7F914E-EBBA-4EDB-9F67-1A20A6276FA8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1ab73a60a2bcd4eda5464687571d32c796832648",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1848,
+       "id": "Q1848"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7362$1CBE1099-6E49-468A-BD16-8A75C21C684C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b35f88cbd1451ca6e56c048a173001a8e0705a8c",
+     "datavalue": {
+      "value": {
+       "time": "+1071-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7362$622FCBED-4B0F-41F0-8316-53E68D72F8A8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dfadac7239f3f50133f93ad127c7145e266b85b9",
+     "datavalue": {
+      "value": {
+       "time": "+1109-07-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7362$3206DB50-C27D-4E24-BB40-A9DBBDF3ECDB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

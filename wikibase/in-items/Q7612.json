@@ -1,0 +1,153 @@
+{
+ "pageid": 40568,
+ "ns": 860,
+ "title": "Item:Q7612",
+ "lastrevid": 305817,
+ "modified": "2026-12-27T04:32:55Z",
+ "type": "item",
+ "id": "Q7612",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Martha Jefferson Randolph"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "First Lady of the United States from 1801 to 1809"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7612$80DDB8A4-0373-4B4E-B12A-FBCE9CEEF898",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "62e6b6ffbeef6e8d6a44d73bec654e7d485616a1",
+     "datavalue": {
+      "value": "Q255159",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7612$D33D789A-DD6C-4DE6-80C8-978E8D442857",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "093a36d9097f8ea12fe7192c9626ba3ec44d5e72",
+     "datavalue": {
+      "value": {
+       "time": "+1772-09-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7612$2ADE9A68-130E-40B2-94C8-EDBFDAE26ADB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ddfbd0490ae2192efa0dfd0b3109fb35cd5648c5",
+     "datavalue": {
+      "value": {
+       "time": "+1836-10-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7612$5C61D44F-3DED-4455-B0E3-A90029179CD1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "90f72d11f2575666d978fe6eb233fa53a8926fcb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2027,
+       "id": "Q2027"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7612$823712D3-4E7D-4024-9614-1F1A222FC981",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f7b448383a723ede39a0b124ff4a74500ef191ca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7820,
+       "id": "Q7820"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7612$0AC31781-09CE-40A4-8144-13EBF87111BD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

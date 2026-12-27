@@ -1,0 +1,153 @@
+{
+ "pageid": 41104,
+ "ns": 860,
+ "title": "Item:Q8148",
+ "lastrevid": 306403,
+ "modified": "2026-12-27T05:45:12Z",
+ "type": "item",
+ "id": "Q8148",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Franziska Nietzsche"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Friedrich Nietzsche (1826–1897)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8148$BA4A1B65-73EC-484B-BA0F-38231A2C3425",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "13e991f6ade35ecf5dddcbce6940982426259038",
+     "datavalue": {
+      "value": "Q21032199",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8148$301036B6-5763-43E1-8E7C-6F3F0F43D9B7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ce455a14518f157dcf6999dc6e4d5605b06aa1f2",
+     "datavalue": {
+      "value": {
+       "time": "+1826-02-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8148$1F3D87A5-F7B0-4C3D-A235-DF6FF21AA3F3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "80c5b8bec63d47688250be5582b8a340228717ca",
+     "datavalue": {
+      "value": {
+       "time": "+1897-04-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8148$EB209EE5-0C8E-4A7C-9450-69BE343BD354",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9fd49d4a7952e599c6c3ab73000af71d6e7dcca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7975,
+       "id": "Q7975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8148$41DE51BA-4C2D-474E-8A20-589F276010D1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1b084f008acc46bfa8faa3b38dcb44e9fbdd73f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2344,
+       "id": "Q2344"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8148$C01AE803-0334-4003-84B7-B51D0ABFC74D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40530,
+ "ns": 860,
+ "title": "Item:Q7574",
+ "lastrevid": 305119,
+ "modified": "2026-12-27T03:02:11Z",
+ "type": "item",
+ "id": "Q7574",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Anne Wilkinson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of William Wilkinson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7574$ECCB431E-C959-44D3-BB57-AA697C215A23",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2640bed3bc687e52c4c47911a777df2df122a5c3",
+     "datavalue": {
+      "value": "Q96088255",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7574$FAB33709-DF9F-4839-968E-0580DA95E638",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "742bb799794ce5e9289b1a79471d8a4d19003b83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7544,
+       "id": "Q7544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7574$53532BF3-E16A-44FC-9B9D-03D491568B94",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ba0377aff85b7e3c138be7f31aa12b06385b189",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7554,
+       "id": "Q7554"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7574$C6784AA4-C036-4B5C-A95C-1FF4257504D5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fe1f9e02d47f9ae73094865b9ae4a02a1ebd75e5",
+     "datavalue": {
+      "value": {
+       "time": "+1795-11-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7574$C1377904-C777-4FB7-979B-AB19488CC228",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "90e8daa3b1a1ab153b4c4b18dee39aabcd762d6b",
+     "datavalue": {
+      "value": {
+       "time": "+1829-06-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7574$F11D8238-6EDA-4191-A133-53244AC6BC3C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

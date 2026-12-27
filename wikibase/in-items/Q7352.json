@@ -1,0 +1,153 @@
+{
+ "pageid": 40308,
+ "ns": 860,
+ "title": "Item:Q7352",
+ "lastrevid": 305385,
+ "modified": "2026-12-27T03:36:48Z",
+ "type": "item",
+ "id": "Q7352",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anne Neville"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen of England from 1483 to 1485"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7352$D9A3C05D-3D64-4F3F-9670-838D583253C4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "48828f50ea789f0db2d876dd6036a61f657933d1",
+     "datavalue": {
+      "value": "Q229218",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7352$DF2B7F99-EA99-47CA-8CA3-E7C83B40AC93",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f177a868fb2349fd6479698a2f5e30149c1c2880",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1980,
+       "id": "Q1980"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7352$B6A33B38-ABA7-4C94-A7BE-AFDEBEA7CD7B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6c539695702be2d10fa9c4cbafc6ca4451a9f34a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1982,
+       "id": "Q1982"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7352$B1AEF842-DD6F-4438-926F-7FEB5478AC37",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a605034e1a3ecbf427d4a5b1b2294f09bf4ba256",
+     "datavalue": {
+      "value": {
+       "time": "+1456-06-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7352$CE98186C-406E-44B0-8E33-D3E7D3101533",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4fe31a42bdaa5175f5b7a988096b30f76a4a824d",
+     "datavalue": {
+      "value": {
+       "time": "+1485-03-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7352$FEAB49FE-79CE-4DA8-902F-208F4AEDBF41",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

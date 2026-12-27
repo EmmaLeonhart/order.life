@@ -1,0 +1,129 @@
+{
+ "pageid": 41057,
+ "ns": 860,
+ "title": "Item:Q8101",
+ "lastrevid": 306847,
+ "modified": "2026-12-27T06:39:16Z",
+ "type": "item",
+ "id": "Q8101",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Uruma no Tokikuni"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Hōnen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8101$63C37F63-57EF-44E1-A9AA-A6871907D8C1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1d035b34836f23e75e710e02402b2877866cb029",
+     "datavalue": {
+      "value": "Q11565412",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8101$F9FBDE26-3CDF-48B2-97E0-9E5413EEF87B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "175e88a496a7b46f718251a6c34722690cb62104",
+     "datavalue": {
+      "value": {
+       "time": "+1141-04-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8101$EBAFC351-BDC0-446A-BE56-E22BD35784D0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5869bf281b5fa15a1a31df6be30142b154d3c9ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1860,
+       "id": "Q1860"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8101$0FC1F5FC-9E62-449F-934F-ABFD76289112",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a576015b4520aaa74023f773d36c904cafc357db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8256,
+       "id": "Q8256"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8101$142831D8-C18B-4456-ABDE-5C10E5FB2236",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

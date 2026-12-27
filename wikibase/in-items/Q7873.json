@@ -1,0 +1,105 @@
+{
+ "pageid": 40829,
+ "ns": 860,
+ "title": "Item:Q7873",
+ "lastrevid": 305724,
+ "modified": "2026-12-27T04:21:28Z",
+ "type": "item",
+ "id": "Q7873",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tachibana no Toshimasa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Tachibana no Yoshifuru and father of Tachibana no Norimitsu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7873$5A48D7A3-73DA-447A-B560-341B75E08FBA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "06df2cb0d5fe50661f3f05198c5c9ea0427bd03d",
+     "datavalue": {
+      "value": "Q106459268",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7873$E9981499-2C22-43D8-8245-1C130257BE9A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3efeaaa1a4de26d302a78f2e70a9983fea9beb46",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7763,
+       "id": "Q7763"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7873$4BF08FA9-DF8F-4DB8-B8E1-6D3E5D5F890E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4a6c9bab827397f1313224b2c16feeb67326ddee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7790,
+       "id": "Q7790"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7873$45F93124-F4FD-42EA-9FA5-ECAD53E06EE0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

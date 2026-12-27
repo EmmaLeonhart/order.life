@@ -1,0 +1,84 @@
+{
+ "pageid": 41238,
+ "ns": 860,
+ "title": "Item:Q8282",
+ "lastrevid": 306537,
+ "modified": "2026-12-27T06:01:21Z",
+ "type": "item",
+ "id": "Q8282",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mitsuno Momoe"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Saichō"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8282$AD9DABA4-F82E-443A-8E3B-E7101597B839",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "64caceccc3c9434650d717f0f2e9d64bbdd5cfe3",
+     "datavalue": {
+      "value": "Q118750033",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8282$56B679C1-9607-41F9-97D8-DE34EF6DDF70",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d2d8d073b873987aec1ef685b76e97fdc50ed0f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1804,
+       "id": "Q1804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8282$DC73E152-6566-4F9C-A5B1-6EBB63D29B1A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

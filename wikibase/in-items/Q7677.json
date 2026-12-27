@@ -1,0 +1,153 @@
+{
+ "pageid": 40633,
+ "ns": 860,
+ "title": "Item:Q7677",
+ "lastrevid": 305923,
+ "modified": "2026-12-27T04:45:58Z",
+ "type": "item",
+ "id": "Q7677",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles FitzRoy, 2nd Duke of Grafton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Irish and English politician (1683-1757)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7677$8C4D023D-EDC3-4849-9765-C871071FE30C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f48d30ae964be8cab27750f557fd3eecb7f25fdb",
+     "datavalue": {
+      "value": "Q1071465",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7677$D8B04F5F-339B-4194-BA4E-9CDEE0092296",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "55b6a3566b015d6630aaa9fe7fa0a3624993bf9c",
+     "datavalue": {
+      "value": {
+       "time": "+1683-10-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7677$67B88792-C375-4A4A-9DB1-0D096AF5B94E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8a44c603b8b15a907008e151de69a9421db55bfa",
+     "datavalue": {
+      "value": {
+       "time": "+1757-05-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7677$81D71FE3-4DE9-46DB-B0A7-521AC502F171",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e0fad7f6658d3d2f07746d276c3611a6375da118",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7655,
+       "id": "Q7655"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7677$709803C4-C739-4FC3-92D9-EC947F258532",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "897c651a5693cb365b07878df4aa96ecbeb52129",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7709,
+       "id": "Q7709"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7677$A8382622-F869-44D1-B2CC-3F135A837DE6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

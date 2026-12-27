@@ -1,0 +1,153 @@
+{
+ "pageid": 40613,
+ "ns": 860,
+ "title": "Item:Q7657",
+ "lastrevid": 305889,
+ "modified": "2026-12-27T04:41:47Z",
+ "type": "item",
+ "id": "Q7657",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles FitzRoy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British military officer (1796–1858)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7657$D35B58BF-517A-4A50-BFC9-1E7B6C3A464B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "91ace5b8a6e9f8758365bb54128a634a233cf2b8",
+     "datavalue": {
+      "value": "Q560595",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7657$89BADFD4-AF16-42EA-9CF7-FB647BFD4772",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d5df3e6513f2bd38765cefd357bbfee3135717cc",
+     "datavalue": {
+      "value": {
+       "time": "+1796-06-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7657$3C6CA0E1-BD86-4E90-A750-8DE624EC52D2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9b0b71dd449fc8fe1b686a0de3ef52bd1a30960b",
+     "datavalue": {
+      "value": {
+       "time": "+1858-02-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7657$28F104FB-23CC-476F-894D-548C0269F33D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3e9f825941f2d25cee1e71ee5418ae72a7856abe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7736,
+       "id": "Q7736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7657$03104C45-1DE5-4777-87F1-C3DD08A04F66",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "93b571361e76678c3cf728b3c4dbfa4d8ef4a373",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7828,
+       "id": "Q7828"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7657$C8943875-5B2A-41F1-BCB6-8B6C230AE63F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

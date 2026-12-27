@@ -1,0 +1,108 @@
+{
+ "pageid": 41198,
+ "ns": 860,
+ "title": "Item:Q8242",
+ "lastrevid": 306497,
+ "modified": "2026-12-27T05:56:40Z",
+ "type": "item",
+ "id": "Q8242",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Roffredo I Caetani"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Abt 1200 - 1275"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8242$51766804-FA0E-4B10-B234-9E1902BD4C4E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "43553cfe5a81ca37a701b1be2438f1e0571d1c51",
+     "datavalue": {
+      "value": "Q100437837",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8242$C8588B4A-BBEF-4BA9-B9FD-46FF23F4E721",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "34397514d9cb16a6c0feaa3fd143ca5626daa1e0",
+     "datavalue": {
+      "value": {
+       "time": "+1275-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8242$74554CBB-2881-4ED5-BD3B-608455F47A71",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eea2b0b402cff74a2f84abab750aaaa541681c8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1908,
+       "id": "Q1908"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8242$2F2E0B12-5871-4AB9-80F7-1B3532B3D69E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 40924,
+ "ns": 860,
+ "title": "Item:Q7968",
+ "lastrevid": 306223,
+ "modified": "2026-12-27T05:22:59Z",
+ "type": "item",
+ "id": "Q7968",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bernardo di Niccolò Machiavelli"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Niccolò Machiavelli"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7968$0BF82D9A-FDD4-4AFA-8E38-E7ED63306DD7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "616e746d040200520830e124fc4682ec9fce7d67",
+     "datavalue": {
+      "value": "Q823072",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7968$E417DF1F-4149-4EF3-A037-7115A9900BFA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "740d4e7b612781a5a68b9a6911193bf37bd15413",
+     "datavalue": {
+      "value": {
+       "time": "+1428-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7968$1F51E9BD-8463-4E86-A949-ECFDEB4ABC6E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "09d728df94e1949d282445d1187ccd3897eaba1a",
+     "datavalue": {
+      "value": {
+       "time": "+1500-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7968$62BEF0D1-6450-4137-AC7D-3141794184F1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "17dbec12282ee1a874402c37a86141d3d1330311",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1942,
+       "id": "Q1942"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7968$BB428932-7736-44A8-84D1-E064C05E5CD6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

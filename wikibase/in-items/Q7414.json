@@ -1,0 +1,132 @@
+{
+ "pageid": 40370,
+ "ns": 860,
+ "title": "Item:Q7414",
+ "lastrevid": 305430,
+ "modified": "2026-12-27T03:45:40Z",
+ "type": "item",
+ "id": "Q7414",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fatma Nur"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Sultan Suleiman and Mahidevran"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7414$F7C48D27-64AF-4C39-BB88-A9BB2453E6FE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "95ef14c842e245c6a76b97b22d217adc36d91e83",
+     "datavalue": {
+      "value": "Q24956078",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7414$1AD8F58B-9264-44AB-AE35-0567F106EE7B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7955199b40a51eb78c46f2130422f51663e8ecb6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2110,
+       "id": "Q2110"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7414$6A77D2FD-BB8D-447B-AEB4-985D23BDFE72",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1b4fc6b1402b4f080fb1fb9676d838730007c50a",
+     "datavalue": {
+      "value": {
+       "time": "+1521-04-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7414$A7A3C1DD-47C1-4276-91C3-27C3F42371C3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "42238dc3bfa1ae6e217017d9ec054835dfed0727",
+     "datavalue": {
+      "value": {
+       "time": "+1561-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7414$612E40FB-FD39-4AD9-941B-C162DECBEA2C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

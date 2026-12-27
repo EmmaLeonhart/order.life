@@ -1,0 +1,153 @@
+{
+ "pageid": 40387,
+ "ns": 860,
+ "title": "Item:Q7431",
+ "lastrevid": 304976,
+ "modified": "2026-12-27T02:44:35Z",
+ "type": "item",
+ "id": "Q7431",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agnes of Merania"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen consort of France"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7431$A82B96F8-30C0-4553-B59B-C42BDA7BB390",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "98dc0853061e1e451cf5db8b4d2cc0bbcd526764",
+     "datavalue": {
+      "value": "Q61876",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7431$AD1F6AF1-BE15-4370-AEC4-4CD2F2594768",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2e68466651eedf667c1d07514cd43cc5d40a9636",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7430,
+       "id": "Q7430"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7431$D8A0A3C6-1EE2-4C0E-B137-FBEC6563D39D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "157d54d7a8bc0aa53f4cc04ff7998facc64fb7b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1855,
+       "id": "Q1855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7431$A2FA446C-72D0-4DBA-A0AE-6ED8798CC0D0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b9c525c1e1afdb8dc3fd2056f7587ab338ccd35d",
+     "datavalue": {
+      "value": {
+       "time": "+1172-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7431$C50DAC17-F159-4234-A1EB-CF290F927417",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1867ef538bc693d2f4f26fcfdb807a6d4618153c",
+     "datavalue": {
+      "value": {
+       "time": "+1201-07-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7431$61AFC613-7EF9-4D9F-9A9A-419549F1B4CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

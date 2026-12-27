@@ -1,0 +1,153 @@
+{
+ "pageid": 40751,
+ "ns": 860,
+ "title": "Item:Q7795",
+ "lastrevid": 306069,
+ "modified": "2026-12-27T05:03:52Z",
+ "type": "item",
+ "id": "Q7795",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Lewis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Catherine Willis Gray"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7795$F3DE739C-537B-4663-BC4B-92FAF8F85601",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eb8838c002b6506d28d3a0fedc81f621e81d9b60",
+     "datavalue": {
+      "value": "Q20931362",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7795$D73E7AED-826D-40FB-AA69-A7B4FF0FB1DD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2ebaa8b85866c549b534a6184229eb213ee4bda5",
+     "datavalue": {
+      "value": {
+       "time": "+1782-06-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7795$4F2BB55B-EA47-4402-A8DD-8A4CADEC2D0C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7cc18b6b484eb3665687d85e321f7b53c1b66f5d",
+     "datavalue": {
+      "value": {
+       "time": "+1834-10-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7795$45E39CB1-CA01-42D5-BA67-C99256003B9F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f810fd33d7b16a9f38c95765b53c5f0f1ce4ca95",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7723,
+       "id": "Q7723"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7795$8FEAC218-E334-4BA1-996C-51C72FE9FFF9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a6c8d2e0a00ef30f5ad1561f39f97feed112d141",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7796,
+       "id": "Q7796"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7795$259FCC92-94E6-4783-84CC-CB5DD1E83C3B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

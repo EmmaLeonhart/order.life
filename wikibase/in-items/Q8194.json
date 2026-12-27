@@ -1,0 +1,153 @@
+{
+ "pageid": 41150,
+ "ns": 860,
+ "title": "Item:Q8194",
+ "lastrevid": 306954,
+ "modified": "2026-12-27T06:52:36Z",
+ "type": "item",
+ "id": "Q8194",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elisabet Lovisa Wallroth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Selma Lagerlöf"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8194$48857055-F74E-41F9-B4F5-E9013E63CA48",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "af594a37083b3803961490f58199143740785b06",
+     "datavalue": {
+      "value": "Q52674218",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8194$CD0549F1-137B-4F7F-B9BB-7CDC6851DDF9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7b318067c387679c0eb8e6ec9f9e8778f9d5d3af",
+     "datavalue": {
+      "value": {
+       "time": "+1827-04-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8194$9A84B643-4548-4674-9BFC-3419E5669B7B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "de7b89881f3aa38027fce854490363562aacddb3",
+     "datavalue": {
+      "value": {
+       "time": "+1915-12-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8194$6A59789A-E535-4194-9374-8705D229CB44",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5f0fe42013c4fa3d353484f93cb572419e0d1c97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2248,
+       "id": "Q2248"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8194$38087EEC-4639-4616-AF8D-5C4E76F43E1B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b71a378c20c2d789f51fd86cd91f04d35e6a6456",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8195,
+       "id": "Q8195"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8194$C8D6AFD5-C0EC-48DE-A4A3-4F9C6E2E8811",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

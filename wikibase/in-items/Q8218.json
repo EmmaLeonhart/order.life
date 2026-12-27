@@ -1,0 +1,153 @@
+{
+ "pageid": 41174,
+ "ns": 860,
+ "title": "Item:Q8218",
+ "lastrevid": 306473,
+ "modified": "2026-12-27T05:53:45Z",
+ "type": "item",
+ "id": "Q8218",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Enderby"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gordon"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8218$A9B6CFBB-5B9A-4C83-A882-33084B67658C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5ee1cac6c3cb8eaca5d2c24f62a962af1d1052a1",
+     "datavalue": {
+      "value": "Q76246962",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8218$CB444AD7-D050-4464-B6C4-D86DB6963860",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d32936b8ac9b56ea89bb99c889a57f00a627c665",
+     "datavalue": {
+      "value": {
+       "time": "+1792-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8218$F77A7F4E-94C2-46B2-91F3-D9B1A7C9D3E2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4a277226baf8118d713bd7c9d3fac54995196ff0",
+     "datavalue": {
+      "value": {
+       "time": "+1873-12-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8218$62AFA7E3-34CC-4982-A69B-5A1B89A9DBAC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "566a05a0b017967a9dbb22d19ac737b6daf633d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8190,
+       "id": "Q8190"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8218$60A0D6B4-2246-42CA-BD72-8998A55D6C57",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f55c13de3c4cba0abb015dcf20fe4aedded8f344",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2322,
+       "id": "Q2322"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8218$FD7CC842-18E1-4BCC-AB16-4B0145A2D8A7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

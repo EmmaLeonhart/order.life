@@ -1,0 +1,105 @@
+{
+ "pageid": 40417,
+ "ns": 860,
+ "title": "Item:Q7461",
+ "lastrevid": 305202,
+ "modified": "2026-12-27T03:12:17Z",
+ "type": "item",
+ "id": "Q7461",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pompeia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Julius Caesar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7461$AC1E63BA-1BCD-4231-8FAD-051296F750E1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a6922751575c7c2089e8e76cd9612c2c4512589a",
+     "datavalue": {
+      "value": "Q234825",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7461$E3144BDB-1E83-449A-8D89-0BB93B09229E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ae1de37833b8d60648057bca376085f51f58772a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1573,
+       "id": "Q1573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7461$62615B33-DA8C-43ED-870B-895A16A6B980",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "182318f350a911d1c4e6103ca5fe8556327c7826",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7532,
+       "id": "Q7532"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7461$49D6E546-95A1-4F28-AE13-B591D12ADC23",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

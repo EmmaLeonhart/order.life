@@ -1,0 +1,84 @@
+{
+ "pageid": 41139,
+ "ns": 860,
+ "title": "Item:Q8183",
+ "lastrevid": 306438,
+ "modified": "2026-12-27T05:49:32Z",
+ "type": "item",
+ "id": "Q8183",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Wang Chulian"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Wang Wei"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8183$17BD307C-D3BE-490B-8C57-3EEB512E7E86",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e9502582eb0837179f7af9fdfb82c48f310d8b86",
+     "datavalue": {
+      "value": "Q45421031",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8183$FF9094E2-A162-4863-8CE6-860F14858CEF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "620b42b5380dd8510a4c2d0e7982cf5446b1618c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1814,
+       "id": "Q1814"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8183$3BE692AA-DF4F-4B50-BAA5-36D78502B4DA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40668,
+ "ns": 860,
+ "title": "Item:Q7712",
+ "lastrevid": 305975,
+ "modified": "2026-12-27T04:52:18Z",
+ "type": "item",
+ "id": "Q7712",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Semyon Urusov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pyotr Urusov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7712$BE6AB6F0-5663-4826-849F-776028EE0EE9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f5dd078d9d53046b8aa165bea0a7006365d612b5",
+     "datavalue": {
+      "value": "Q4477398",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7712$97D6BCC7-EBFC-4E5A-8946-7910F0549E1A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "346c9f330e9536180c3bafafbb7e6725eba13db6",
+     "datavalue": {
+      "value": {
+       "time": "+1610-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7712$ACED231F-C93B-4A62-9FB1-4F5F4D29D2E3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ef7924ae3a6ae6683352c8807f449071be0151e2",
+     "datavalue": {
+      "value": {
+       "time": "+1657-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7712$D1FD83BE-0BAE-481D-8D17-8FB60E59F72B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "48bf738e998d97933877c4490e0010e63d966bc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7879,
+       "id": "Q7879"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7712$D6DB7454-FCEF-4DC6-AEC6-03AB2103A6DB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fe7125526ba03cbc296b296e21b5ad69e5e55d34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7786,
+       "id": "Q7786"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7712$8FD7E83D-B003-4B3F-ADE3-B3E42572F926",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

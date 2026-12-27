@@ -1,0 +1,129 @@
+{
+ "pageid": 40505,
+ "ns": 860,
+ "title": "Item:Q7549",
+ "lastrevid": 305094,
+ "modified": "2026-12-27T02:59:06Z",
+ "type": "item",
+ "id": "Q7549",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gregory Cromwell, 1st Baron Cromwell"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English nobleman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7549$7117BAE9-2382-48C0-B808-BE1E667A53B2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6306b9e97ec075da4478b039adbc4c948bd537d7",
+     "datavalue": {
+      "value": "Q5606868",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7549$5EAC7969-F979-4778-8302-33159EBD4BA1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f89e163fa30097bb057cd371ffcea898fe877dca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7530,
+       "id": "Q7530"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7549$2D853A83-388A-4EC7-B5DB-63AC36EF32FA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d2ac2e9a05f3328747db3a309e2edd9d311b1bc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2118,
+       "id": "Q2118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7549$2709884A-8459-4E79-9BFF-5BB38745BB7D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "114da6c33cb16fe9cd03400a5472d42e8f8c3280",
+     "datavalue": {
+      "value": {
+       "time": "+1551-07-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7549$4D5BE360-30BD-472F-9487-45A9A85EC5DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

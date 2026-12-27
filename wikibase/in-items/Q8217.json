@@ -1,0 +1,84 @@
+{
+ "pageid": 41173,
+ "ns": 860,
+ "title": "Item:Q8217",
+ "lastrevid": 306472,
+ "modified": "2026-12-27T05:53:38Z",
+ "type": "item",
+ "id": "Q8217",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Edmeades Baker"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Herbert Baker"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8217$1314EB5E-8643-4C08-9EA4-3C3E10FF5508",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d1fa5fbc5af831663764dbee85e1ec4fb14ce562",
+     "datavalue": {
+      "value": "Q76195722",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8217$98C3FFA5-FAB6-4261-BCAC-B3AB47EC7AC3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6eb0464f531a1f7f623e954f80e6a68f3ad694d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2382,
+       "id": "Q2382"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8217$02F4B408-95CC-40F7-A3A1-35F8DCE3180D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

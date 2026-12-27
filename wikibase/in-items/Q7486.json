@@ -1,0 +1,172 @@
+{
+ "pageid": 40442,
+ "ns": 860,
+ "title": "Item:Q7486",
+ "lastrevid": 305895,
+ "modified": "2026-12-27T04:42:32Z",
+ "type": "item",
+ "id": "Q7486",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fujiwara no Michikane"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7486$C87C040E-3687-4273-857F-873E13F50AB1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f7a1cc81b8164d7a439c2899eed6fe9ca2b841bf",
+     "datavalue": {
+      "value": "Q366253",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7486$1C6339A0-D28D-401C-988B-A0FFDAD618FF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "21f87d2b5735593f0566f27cf953bb7a42618699",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1791,
+       "id": "Q1791"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7486$969A74D2-CFF8-49EC-818E-E94333F92EB2",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "19a1fae1bea4897f6459b3f33db2556fca42da32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7660,
+       "id": "Q7660"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7486$69B47CA6-2C11-4861-9D35-1D3489B8F777",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "15a2841a3ce19a67766e3b1236448d64f6e2f773",
+     "datavalue": {
+      "value": {
+       "time": "+0961-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7486$E1D501B2-97E7-4A71-A093-6A7E947FF521",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1da9d40441de462a48a395f30e63770b22b7a465",
+     "datavalue": {
+      "value": {
+       "time": "+0995-06-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7486$7A174465-7C39-49E7-985E-E7F4B956929B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3e7c95ed64bd39d7105d54aafa45f11e333af43a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7562,
+       "id": "Q7562"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7486$4222CEE4-67E8-42BB-8E4F-265D4DBB45FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

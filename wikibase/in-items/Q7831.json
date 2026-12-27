@@ -1,0 +1,153 @@
+{
+ "pageid": 40787,
+ "ns": 860,
+ "title": "Item:Q7831",
+ "lastrevid": 306113,
+ "modified": "2026-12-27T05:09:14Z",
+ "type": "item",
+ "id": "Q7831",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stephanie Cooper"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Agnes Duff and mother of Enid Levita"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7831$7C39C600-A232-4D38-8BD3-F83C20FE9225",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "18d85ff975586418b11587663aea2bab79a12339",
+     "datavalue": {
+      "value": "Q75308333",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7831$F35D1969-5251-4AD9-84D9-7C514E6654B9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bbe38998cf7cee94b0e3eeac3942cf0b3d63ef06",
+     "datavalue": {
+      "value": {
+       "time": "+1883-09-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7831$43E155DC-2951-4CDB-BDE8-63AF21ADE236",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "efc72d41a6e81c16d9daad7696e9d1d28d873ce7",
+     "datavalue": {
+      "value": {
+       "time": "+1918-12-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7831$D2979BA4-8C51-4A6A-A817-41F036D275FA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3937a41911e815be6ef1446e84d661e6228c79fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7830,
+       "id": "Q7830"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7831$2C5178FD-3EBB-4C09-99A2-415BBFDB1459",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a20c0df9e75a51c863fef4c50b7cd6740b1d3312",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7840,
+       "id": "Q7840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7831$BB24BCDF-46AC-4D95-A1F3-BCC025EBDD44",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

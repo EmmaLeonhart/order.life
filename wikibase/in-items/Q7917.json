@@ -1,0 +1,153 @@
+{
+ "pageid": 40873,
+ "ns": 860,
+ "title": "Item:Q7917",
+ "lastrevid": 306606,
+ "modified": "2026-12-27T06:09:45Z",
+ "type": "item",
+ "id": "Q7917",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zulfikar Ali Bhutto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "4th President and 9th Prime Minister of Pakistan (1928–1979)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7917$BD471322-1C0C-4B0E-A206-1B1AB76B97CE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f656770cbc549e6b44edafd92029821cf9af3d5c",
+     "datavalue": {
+      "value": "Q131355",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7917$1F817203-9D61-42F8-8A51-C9093B2F8905",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fa0b73ea7f5317818d42a93f5beb360d7c928a81",
+     "datavalue": {
+      "value": {
+       "time": "+1928-01-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7917$F10EB4B2-5FA4-4AE9-87C5-00A9DBFF643B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7ae3f7213ab9a6dc7b6336b9f22c58992fc99e5d",
+     "datavalue": {
+      "value": {
+       "time": "+1979-04-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7917$0072F6FA-55C4-4FCA-BA85-AB47B2C6F9AA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cbac8f167d813c77a3729ca99509f881b6349e1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2600,
+       "id": "Q2600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7917$B3C074AF-C53C-433C-9AB4-587FA54374ED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e16f2779abdab8eb0d8fe586bdcd9bf1960710b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7943,
+       "id": "Q7943"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7917$98BD5F7A-9963-4F07-A0C8-F5D1367D9189",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

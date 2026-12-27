@@ -1,0 +1,153 @@
+{
+ "pageid": 40445,
+ "ns": 860,
+ "title": "Item:Q7489",
+ "lastrevid": 305252,
+ "modified": "2026-12-27T03:18:32Z",
+ "type": "item",
+ "id": "Q7489",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agariste"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Hippocrates, mother of Pericles"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7489$C745A0A5-00BC-4A50-83F0-C5A2B2A941E4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "38c31652ea4a88365986d764c0270c2f563d6645",
+     "datavalue": {
+      "value": "Q390670",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7489$1642C9CE-F881-4796-A322-665E00F7A2ED",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "54211f3fa62066d74525b9478e56df80ee238068",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1414,
+       "id": "Q1414"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7489$30B0F270-1793-4732-B990-AE4E1AFE4A7A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d8bb1fb03466a22f0b4129d0269206263f15a806",
+     "datavalue": {
+      "value": {
+       "time": "-0600-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7489$77DFF143-53CD-42D4-A107-D5CFDF164695",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1d6b440020d0ad73298d3d1c5bb14d1f8f537717",
+     "datavalue": {
+      "value": {
+       "time": "-0460-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7489$3B6C0EB1-961C-4C21-BF3B-BC92418A5EE4",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9cb1881aafe17e3da3e582be0714144c1a09121b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7558,
+       "id": "Q7558"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7489$EAA8E35D-FCB1-44C3-8186-2C0A3AA01E48",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

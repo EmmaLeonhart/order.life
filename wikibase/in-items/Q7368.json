@@ -1,0 +1,153 @@
+{
+ "pageid": 40324,
+ "ns": 860,
+ "title": "Item:Q7368",
+ "lastrevid": 305398,
+ "modified": "2026-12-27T03:39:25Z",
+ "type": "item",
+ "id": "Q7368",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yongzheng Emperor"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of Qing-dynasty China from 1722 to 1735 (1678–1735)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7368$90B6AD1E-1C85-4B66-B2DC-98A98E703329",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7df64fa8994dd7d81372b7bc93ccac1d74b35629",
+     "datavalue": {
+      "value": "Q317839",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7368$C41803B6-5037-4765-A1D1-37F0E94C43DF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "da0c37f3dfd50d48edf4ec4db6ef648338676060",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2189,
+       "id": "Q2189"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7368$DF9410E1-203F-4AAB-9E6B-F3192F172A8D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6a189af41f0129f910f10022d7822b15583b3607",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2265,
+       "id": "Q2265"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7368$5324B8CB-A635-4CDD-82A8-E5DBA7F2E944",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5fd730634524eb8a2055919d9598fb5412069a6e",
+     "datavalue": {
+      "value": {
+       "time": "+1678-12-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7368$FBBFE12F-84AB-4010-9C05-884859DBB069",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "41f85c885c4739b844ec9c3a0f045fef2b171e12",
+     "datavalue": {
+      "value": {
+       "time": "+1735-10-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7368$42867FA8-92C2-4444-8E67-DF9889D974C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

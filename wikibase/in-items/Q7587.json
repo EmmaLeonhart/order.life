@@ -1,0 +1,153 @@
+{
+ "pageid": 40543,
+ "ns": 860,
+ "title": "Item:Q7587",
+ "lastrevid": 305773,
+ "modified": "2026-12-27T04:27:36Z",
+ "type": "item",
+ "id": "Q7587",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ferdinand I of Portugal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Portugal"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7587$CBF42D70-5B4C-4679-9802-A52298A7809D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a680282ccf966483784ff547321ec0ff27ee89b9",
+     "datavalue": {
+      "value": "Q108442",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7587$20AE68C1-C901-4EF6-BC8C-278170A8507A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d4a5352e2f751843820da8d7af7ddd996e429036",
+     "datavalue": {
+      "value": {
+       "time": "+1345-10-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7587$FE3C3BE8-E316-470E-AAA3-18CE17F44A0F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "967e07d119a57a93572b744a29ef8d6d91be17f5",
+     "datavalue": {
+      "value": {
+       "time": "+1383-10-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7587$D50B516A-A65C-4FA2-A992-DEDD18CEFB07",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "505443046aabf0b5dd153e08071c04e47d46ae7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7714,
+       "id": "Q7714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7587$19939601-3740-4A70-A0A3-CEB2A4D14925",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c2c82a1094bcee83dba67a030dbeaea53693ada2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7604,
+       "id": "Q7604"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7587$7BEA3679-CA92-4B84-8629-7B7277C7ADC2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

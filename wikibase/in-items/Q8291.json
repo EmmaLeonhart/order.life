@@ -1,0 +1,153 @@
+{
+ "pageid": 41247,
+ "ns": 860,
+ "title": "Item:Q8291",
+ "lastrevid": 307062,
+ "modified": "2026-12-27T07:05:44Z",
+ "type": "item",
+ "id": "Q8291",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anna Francesca Prosperi Buzi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian noblewoman (1772-1824)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8291$23C7E65C-1FF8-49F4-A653-95A3474542EE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "de10c9d46db364dc0ee318391a567dd386ee2620",
+     "datavalue": {
+      "value": "Q123739847",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8291$907EC790-3D07-4CA6-9B62-FF952E4449A4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "10b14d4bd33dedf5420ff20c3d31183903a05ee5",
+     "datavalue": {
+      "value": {
+       "time": "+1772-11-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8291$60DA9BE8-62C9-4C00-9735-E2B203681637",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "05941e8dc0fd84d7af6badcb53c21f7273137802",
+     "datavalue": {
+      "value": {
+       "time": "+1824-08-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8291$3BBDD60E-7DC8-42BB-8B3C-1406F7C5E356",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "38745f482381567f849ddfb12a00fc1d60aed3b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2771,
+       "id": "Q2771"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8291$41106721-125E-4CA0-B00B-D994E0952F31",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "735df74d41c5f85b3a2dc0c6d685f562e1ce054d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8292,
+       "id": "Q8292"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8291$EDE1579D-41EF-47DB-86A8-3A27D3DB0EA3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

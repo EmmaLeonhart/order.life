@@ -1,0 +1,108 @@
+{
+ "pageid": 41081,
+ "ns": 860,
+ "title": "Item:Q8125",
+ "lastrevid": 306380,
+ "modified": "2026-12-27T05:42:26Z",
+ "type": "item",
+ "id": "Q8125",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hajji Ma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Yunnan official in the Yuan Dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8125$0B5017BE-5666-44C3-BBF5-5FE4A8AA5B26",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "773710b302d0ed6ac28416822a699daa6060ed52",
+     "datavalue": {
+      "value": "Q15927713",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8125$8A392320-D1F3-4F87-8EB2-4B898E305769",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2486d9b844f9f1b09874ed7b54edde523d403282",
+     "datavalue": {
+      "value": {
+       "time": "+1345-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8125$9DEA3AAB-59CD-44F9-B417-E91A0A4B23E9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "92b39663d76bccc299deb699ca52e6a759677e1e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1924,
+       "id": "Q1924"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8125$9E59C35A-74EC-4165-BA25-01FF7264813B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41204,
+ "ns": 860,
+ "title": "Item:Q8248",
+ "lastrevid": 306503,
+ "modified": "2026-12-27T05:57:20Z",
+ "type": "item",
+ "id": "Q8248",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thea C. Spyer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "jewish lesbian survivor of the Holocaust"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8248$1DFBBEA9-F32D-47DB-91B4-8839C40A5768",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f863b4fb19db23968f96e69f651f9db232d68f5b",
+     "datavalue": {
+      "value": "Q105033319",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8248$85854F15-8CA0-4688-86D0-93B3DD5FC5CC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f351df0e41b222953302d893245480443ae72674",
+     "datavalue": {
+      "value": {
+       "time": "+1931-10-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8248$278521C6-DAD0-459D-9215-A0036270B803",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "65ce5058e258ed714a874e0833be1b221ec59104",
+     "datavalue": {
+      "value": {
+       "time": "+2009-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8248$8571BAB1-1F9D-4CB8-BEDE-DEACCFBFAB41",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "08f7ae48a20903de8bd59bcd3d6abde7474eb6ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2653,
+       "id": "Q2653"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8248$0417CAFE-B1A5-4B77-AB71-7DA3ABD84A93",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40738,
+ "ns": 860,
+ "title": "Item:Q7782",
+ "lastrevid": 306052,
+ "modified": "2026-12-27T05:01:50Z",
+ "type": "item",
+ "id": "Q7782",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hester Grenville"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English noblewoman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7782$68A37289-60BD-44DF-AE5F-2A6685F3CCE4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3c03bb37456c084cc38d02110ebfb3eb1ed48728",
+     "datavalue": {
+      "value": "Q15699697",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7782$8D4FB025-642E-4B55-B829-DE5A1544EEAC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f5a7bc02f4fce69762918d1a50b090f671b1a0b6",
+     "datavalue": {
+      "value": {
+       "time": "+1760-11-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7782$9FFE5767-DBE9-4C98-8688-84751881F908",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "db77e1a1d9d0c62924cf2282147820df198b3798",
+     "datavalue": {
+      "value": {
+       "time": "+1847-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7782$85FACB64-F99E-4D46-BF5B-6A7257C62D68",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "218c7b81452cb0ecb5873cd3f645e0c6bb113778",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7611,
+       "id": "Q7611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7782$B28A7577-A5F5-49AE-834B-C24A166FDA80",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d31f650dfaa341b4ab1f63b5fa0c0ae44a1bd58c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7832,
+       "id": "Q7832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7782$A99798D7-772F-4CC5-BC49-B735FD89AD96",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40323,
+ "ns": 860,
+ "title": "Item:Q7367",
+ "lastrevid": 305397,
+ "modified": "2026-12-27T03:39:13Z",
+ "type": "item",
+ "id": "Q7367",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hormizd IV"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "The 23th Sassanid Emperor (579–590)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7367$77183C81-FBAD-44AB-A61A-02C97E589887",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1e9bfdb226e935b674ba041b3d545cfb62c4a6a0",
+     "datavalue": {
+      "value": "Q315902",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7367$4AC2D6B8-8710-48F8-A18C-F19A284F38C7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7b49575590fa54ffd0cc9913c3d7d105aef7e32c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1654,
+       "id": "Q1654"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7367$368D3E3E-542F-41FD-8543-05F05B268E47",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b947633b17e89f70f24cc24072434c37b9be015d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1656,
+       "id": "Q1656"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7367$E6AA987B-96C7-4409-B064-E0BB358BD388",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a4b623f2e3a5f7dc867c82617788b18b30477b85",
+     "datavalue": {
+      "value": {
+       "time": "+0590-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7367$79D1D069-4067-4927-AE99-AB45B8E34DE7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

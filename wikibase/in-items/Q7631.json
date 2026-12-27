@@ -1,0 +1,153 @@
+{
+ "pageid": 40587,
+ "ns": 860,
+ "title": "Item:Q7631",
+ "lastrevid": 305849,
+ "modified": "2026-12-27T04:36:57Z",
+ "type": "item",
+ "id": "Q7631",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alexander Duff, 1st Duke of Fife"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Scottish politician (1849-1912)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7631$C785080A-FDBE-4625-A1C5-414CA2A8623E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "de7a86bcf3bb9069a75d91c06c0b58b482837682",
+     "datavalue": {
+      "value": "Q332552",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7631$EE0BCE81-65A4-45FD-BFE6-8523C364F96B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5e434126fc46c96cdcaddae6432554645b08c216",
+     "datavalue": {
+      "value": {
+       "time": "+1849-11-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7631$01874E67-833A-4C8B-9A08-019ED7E0F035",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5303254c044346388e3dcca84a8bb55d653bc26e",
+     "datavalue": {
+      "value": {
+       "time": "+1912-01-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7631$4C86FD36-705C-44E6-83A4-E37A8E69FB88",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a9bbcff34736686edb5b6aee1cd3056095e5b2ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7605,
+       "id": "Q7605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7631$5CD53709-8D36-4927-8076-EB2816ACCC0E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "235309810d70517fb83c9a9346f8cfb28650a7fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7830,
+       "id": "Q7830"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7631$56A89A87-1E0A-4D53-8BA3-7F2DF4FEF461",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

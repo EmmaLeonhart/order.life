@@ -1,0 +1,153 @@
+{
+ "pageid": 40785,
+ "ns": 860,
+ "title": "Item:Q7829",
+ "lastrevid": 305680,
+ "modified": "2026-12-27T04:16:08Z",
+ "type": "item",
+ "id": "Q7829",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Margaret Eleanor Banks"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(died 1793)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7829$2E38FDB2-EA26-4903-BBF5-93CACCEBFE3C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4b3b7cb9717224b744fd11204de1a03959ebfaf9",
+     "datavalue": {
+      "value": "Q75253362",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7829$A82A1102-6D77-4CA9-A545-7E0C6CBF0350",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0de6d16e78c9a81900d8987fed5e7d632093f77c",
+     "datavalue": {
+      "value": {
+       "time": "+1727-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7829$9485122A-4133-423C-A23D-32181FBD50AE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fb9d341a9724ee61ea25af0bc3400b990f99e9f6",
+     "datavalue": {
+      "value": {
+       "time": "+1793-06-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7829$B3261A2A-0F50-47F0-8009-DD45CD2D31D8",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "38b7c10dde0d8603c32f15c13a9c1a7cbbeef1e8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7727,
+       "id": "Q7727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7829$1027F0FA-A7E3-4AF7-81F7-8701D4DD2C56",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "bfc09ea597a99a7490f563f86a982a5a170ddc97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7794,
+       "id": "Q7794"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7829$860F7B41-A5F9-4021-914E-0A0867F9CA69",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

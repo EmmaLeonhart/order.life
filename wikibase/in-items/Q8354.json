@@ -1,0 +1,132 @@
+{
+ "pageid": 41310,
+ "ns": 860,
+ "title": "Item:Q8354",
+ "lastrevid": 307134,
+ "modified": "2026-12-27T07:14:44Z",
+ "type": "item",
+ "id": "Q8354",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Michael Kantakouzenos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Byzantine governor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8354$514D4017-6EA1-4159-9342-16E09D4F3B79",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c86ffa8f332dafe8afedc9465df87bc57639f4a3",
+     "datavalue": {
+      "value": "Q1928136",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8354$69E44D2C-6E8F-4FF7-9856-A59181FC7001",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e83dfeaad9551097299d8f6b4749c1062940c642",
+     "datavalue": {
+      "value": {
+       "time": "+1264-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8354$BB3ABCDA-2904-4619-8C9E-BAB0368387C8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "89656a359b95651f63e93a49d2b3a9b4fed077d7",
+     "datavalue": {
+      "value": {
+       "time": "+1316-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8354$3F6F0E77-7C51-4D75-B020-08D9DE469CA1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "515c4ca53c9c1150813a5613ce4eb2ee72b388ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1946,
+       "id": "Q1946"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8354$E8CC51A4-3E54-4EF2-8E91-EF007EB47A03",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

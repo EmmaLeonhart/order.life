@@ -1,0 +1,105 @@
+{
+ "pageid": 40673,
+ "ns": 860,
+ "title": "Item:Q7717",
+ "lastrevid": 305568,
+ "modified": "2026-12-27T04:02:29Z",
+ "type": "item",
+ "id": "Q7717",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amoz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Father of the Prophet Isaiah"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7717$1FD9B9A0-DBE9-42D9-8E68-DD628EA29721",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e147ab502be0acd9b2c7a859048691187cd1258d",
+     "datavalue": {
+      "value": "Q4748020",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7717$A18C132D-B4E0-4D85-9FFD-6E6FADF34362",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0f30bb6ec790fdd0b1d731807447ead109155b73",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7627,
+       "id": "Q7627"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7717$FCA96A64-B6AB-46F3-9B00-F0784F8C9242",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f953cd5ac659129d63253b3ede6f5608a73444af",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2421,
+       "id": "Q2421"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7717$0EA85145-E2DF-4257-B471-7B20A4705D26",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

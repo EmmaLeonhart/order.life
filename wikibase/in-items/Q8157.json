@@ -1,0 +1,84 @@
+{
+ "pageid": 41113,
+ "ns": 860,
+ "title": "Item:Q8157",
+ "lastrevid": 306412,
+ "modified": "2026-12-27T05:46:16Z",
+ "type": "item",
+ "id": "Q8157",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Philippus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Aristophanes"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8157$22B30BAC-2F0B-45E1-844F-2BF60D32E45A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9404b4dcf0addc31522058552ec7e3daa261d821",
+     "datavalue": {
+      "value": "Q21546571",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8157$69B6AABB-5480-45EA-B157-88E6268AE90A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f29a01712d89a66cc60e9c280688e00e03bc21b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1408,
+       "id": "Q1408"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8157$4E6E028D-4CD6-4242-A033-494A610B317A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

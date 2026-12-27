@@ -1,0 +1,132 @@
+{
+ "pageid": 40912,
+ "ns": 860,
+ "title": "Item:Q7956",
+ "lastrevid": 306211,
+ "modified": "2026-12-27T05:21:30Z",
+ "type": "item",
+ "id": "Q7956",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sergey Solovyov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian historian (1820–1879)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7956$005E93DD-3423-4F0D-AA0D-7CEC965287F6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6280b8a8d77aa20ee57d67700be6fdc4d9c3c37f",
+     "datavalue": {
+      "value": "Q505031",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7956$F23B0D6F-190F-42AA-B3C9-1CAA3882D630",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e05adb4f38c9f4f8d4a61055dd809b1e2cdb3465",
+     "datavalue": {
+      "value": {
+       "time": "+1820-05-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7956$D32EE27A-1B46-44A9-B868-31E193EBB5D6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7075d685878e4af7f865dc04ab7008077e566d16",
+     "datavalue": {
+      "value": {
+       "time": "+1879-10-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7956$BAE4F041-B994-4AB5-9A09-69CF1B757641",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c6b111a7344b1d4c2a42006b335ecc07c128f280",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2360,
+       "id": "Q2360"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7956$DE0F2AC8-8CF7-4241-9B39-73F3C852E496",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

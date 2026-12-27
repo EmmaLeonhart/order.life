@@ -1,0 +1,84 @@
+{
+ "pageid": 40997,
+ "ns": 860,
+ "title": "Item:Q8041",
+ "lastrevid": 306296,
+ "modified": "2026-12-27T05:32:00Z",
+ "type": "item",
+ "id": "Q8041",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Claudia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Catholic saint and mother of Pope Linus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8041$E4B6306F-4326-41D0-9E51-E64835AF6C96",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "21fa7e0deda482929396650efce920e538630c8a",
+     "datavalue": {
+      "value": "Q4222776",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8041$95A23FEE-2C42-4FA9-ADB7-20DA891E810F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "12e66870de556fc55a1c7e4e1a227c4e93b9927a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2061,
+       "id": "Q2061"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8041$2479AAC5-C7CB-4C86-9231-AACB6D053145",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40922,
+ "ns": 860,
+ "title": "Item:Q7966",
+ "lastrevid": 306677,
+ "modified": "2026-12-27T06:18:24Z",
+ "type": "item",
+ "id": "Q7966",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Najm ad-Din Ayyub"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Kurdish soldier and politician, father of Saladin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7966$FE24EB90-3D9A-4A3C-914D-5B67B6D999EC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0715a1b95e6ca37ce466249bc95cb4c68ef1831e",
+     "datavalue": {
+      "value": "Q735636",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7966$77E9FAF0-0C69-4978-93EB-77AA7FEEEA51",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5d575135faab8186d4cbf4622b23c15ef4771c0e",
+     "datavalue": {
+      "value": {
+       "time": "+1173-08-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7966$ABA2469E-FC2B-4FCA-8316-3BE9185CD07D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "56303ba2f5ab100f42d672f60b1ee65645ba8747",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1853,
+       "id": "Q1853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7966$A9520F6E-5A0E-46DE-A117-13E25C478F69",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "27cc68a91cae7ef7c320bc80a42fc5072833e887",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8224,
+       "id": "Q8224"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7966$2E7D910E-B235-4414-ACDB-1890A2C2DF72",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

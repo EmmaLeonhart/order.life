@@ -1,0 +1,172 @@
+{
+ "pageid": 40500,
+ "ns": 860,
+ "title": "Item:Q7544",
+ "lastrevid": 305326,
+ "modified": "2026-12-27T03:27:23Z",
+ "type": "item",
+ "id": "Q7544",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Wilkinson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English ironmaster; (1744-1808)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7544$F58BCF5D-1DAE-4C0B-AFF1-F076CD602FD1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f36aafcf4b787361125512ed83671245477a4d4f",
+     "datavalue": {
+      "value": "Q3569026",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7544$880A7471-CCB5-430C-A6B0-9C15C815B45C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fb6c542d67463e6ad550acc775638032bab3cb16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2260,
+       "id": "Q2260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7544$BDC65A1C-751E-499E-9E48-726F75AB3ADC",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6294e3fd8d3d24ef73d270fcd17e7079207120df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7409,
+       "id": "Q7409"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7544$E160FD03-5E3F-4813-A72E-EBD4200EE3D7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0feaf1c33372971960c6cc7b52953d1ff889c2bd",
+     "datavalue": {
+      "value": {
+       "time": "+1744-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7544$6A1FD56F-760B-4A05-BB92-BE314416FBCA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "afff2e55564e5649cef16181750cc756103d308b",
+     "datavalue": {
+      "value": {
+       "time": "+1808-03-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7544$F982AF11-43E7-40B2-AE07-7CEBCD9D8F21",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e8248c08114eea4fbd8d36f3b2cbd41216265f24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7574,
+       "id": "Q7574"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7544$7C4AC4B7-59C1-47E7-B315-863FA1FCD568",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

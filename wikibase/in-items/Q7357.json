@@ -1,0 +1,169 @@
+{
+ "pageid": 40313,
+ "ns": 860,
+ "title": "Item:Q7357",
+ "lastrevid": 305860,
+ "modified": "2026-12-27T04:38:19Z",
+ "type": "item",
+ "id": "Q7357",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cornelia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "2nd century BC Roman noblewoman, mother of the Gracchi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7357$2D33CA13-CBED-44F5-9A39-7D48239857A9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eb32a42f1db90441aad0e3fef3156ae062b5eef9",
+     "datavalue": {
+      "value": "Q234533",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7357$0CDF5EF2-2087-4B7C-87EB-82B69DC2B14C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "952ec48c25f337d1d7b000ff325f5bb3606d32f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1542,
+       "id": "Q1542"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7357$1C10FB7A-DA13-4EF1-A7DF-0A4CCB140AE2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "83e19c6c0db63a8d7613835f40ab6fe0901fc3b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1641,
+       "id": "Q1641"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7357$15E355CC-A7D5-48FA-A7DF-0DB2CECAF799",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ef1056260d5381bdc08332b891610ed00151f5b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1566,
+       "id": "Q1566"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7357$C44A0AB4-93EC-4375-A47B-858A7874C493",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f7aaac33a680d15984f234ad288d7ae7a614c760",
+     "datavalue": {
+      "value": {
+       "time": "-0110-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7357$C80A21B2-D10A-4107-BA34-75C601424A63",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3b84f841c4bcec1bd158e37a263c6e2a1c7a3032",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7639,
+       "id": "Q7639"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7357$F18FC5E3-00BB-435F-AD10-CAD139E4E460",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

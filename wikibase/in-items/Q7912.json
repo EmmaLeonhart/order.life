@@ -1,0 +1,153 @@
+{
+ "pageid": 40868,
+ "ns": 860,
+ "title": "Item:Q7912",
+ "lastrevid": 306598,
+ "modified": "2026-12-27T06:08:48Z",
+ "type": "item",
+ "id": "Q7912",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Friedrich Leibnütz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "german philosopher"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7912$BF9D5E9E-EB2A-4457-A469-45FD51EB647F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d96f50c0f2c3d5c4eecc3df715a6765df8eeb31e",
+     "datavalue": {
+      "value": "Q75925",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7912$95A4D522-0B52-4D9C-B98D-FEB969E90B4F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5e4a8b10e8e27155c15ac8803b465e415784954b",
+     "datavalue": {
+      "value": {
+       "time": "+1597-11-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7912$87E6BCCF-C4D6-460E-9F4A-008B9B51FDEA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2fc7749b5b5af636f6bc1204db2296cfd6dd9914",
+     "datavalue": {
+      "value": {
+       "time": "+1652-09-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7912$726C5018-CD4D-41EF-B104-1D9A87A551F3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dc81081442c809432a62b2d65e825b5d84f6a5a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2210,
+       "id": "Q2210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7912$D1C7A3B3-CB1F-49B5-ABD6-23F6F28C486B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "031b8b94faab784115b82e36fe102144ab9c3b57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8170,
+       "id": "Q8170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7912$5A6583D5-A8CA-4275-B2C2-84AF45EA30E0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

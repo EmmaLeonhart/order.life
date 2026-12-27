@@ -1,0 +1,105 @@
+{
+ "pageid": 40516,
+ "ns": 860,
+ "title": "Item:Q7560",
+ "lastrevid": 305105,
+ "modified": "2026-12-27T03:00:29Z",
+ "type": "item",
+ "id": "Q7560",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jiao Ji"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Shaohao and father of Emperor Ku"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7560$FAB2445A-A16E-4BE1-8C46-330115DDC41E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f1cc2c674f81cf715241b1951cd6a899f495490d",
+     "datavalue": {
+      "value": "Q10514592",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7560$1BD3AEE7-4E07-42F2-B1E1-2534D2FD881F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "301e6383d000eb28b9ca33246cab83b9dfeb8a27",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7503,
+       "id": "Q7503"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7560$3CC88580-B92B-41EC-8B45-A82EA8B15346",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5046f34c263418eb6e15904175a1101ebde27380",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7523,
+       "id": "Q7523"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7560$C72021A7-B9E8-4BF2-82DA-060F74B06D24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,195 @@
+{
+ "pageid": 40354,
+ "ns": 860,
+ "title": "Item:Q7398",
+ "lastrevid": 305955,
+ "modified": "2026-12-27T04:49:50Z",
+ "type": "item",
+ "id": "Q7398",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Halima Begum"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mother of Ismail I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7398$E3ABF6CA-40F2-4DCC-9190-1B27D417B4A8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "82a54b308fbd0adaf0ca6713157f15e4da634d22",
+     "datavalue": {
+      "value": "Q3125977",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7398$41226CBF-93EE-4467-8132-6FDB74BEF940",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7c49fc2c46567d6172961cc41b4a9cbfb2a7c782",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2102,
+       "id": "Q2102"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7398$D0CD2FF9-0655-46E0-B2E2-88E153FB941B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "c9b154508900dea559db52471adc80bbb261b7e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2103,
+       "id": "Q2103"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7398$1BB205DA-9BE2-4A04-902B-DBC8A04364F0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "35de1264714b35a137e91150ee44a82c43e50761",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2099,
+       "id": "Q2099"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7398$AA48EF04-6FC2-4118-A8D5-C09283A6990D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7060a72c43ed75849e358e115072d902c110217f",
+     "datavalue": {
+      "value": {
+       "time": "+1460-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7398$A3F15FDC-46FC-4E20-B07D-72A13D80437B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "404f32a45309e5ba171cc72bac4ba6dd88477028",
+     "datavalue": {
+      "value": {
+       "time": "+1522-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7398$7FC4D936-C6EF-42B2-8559-362ECF2827F1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3102a33a4ed593ceb1b3301063e93c2e0155cd15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7700,
+       "id": "Q7700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7398$62430113-9974-4986-B088-10EB6E6595A1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40436,
+ "ns": 860,
+ "title": "Item:Q7480",
+ "lastrevid": 305241,
+ "modified": "2026-12-27T03:17:11Z",
+ "type": "item",
+ "id": "Q7480",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Josiah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Judah"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7480$4D288792-AC15-40E2-81F7-D3EBD91AC362",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4f9bb51216b2b7f5f9eec56cf17916f81ad99c76",
+     "datavalue": {
+      "value": "Q313228",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7480$021D5A2D-14FB-4D57-8CEA-373E0A2A22D3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "219970805c359d77d297efe4ede066406aa65094",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1442,
+       "id": "Q1442"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7480$8BAABF25-D77A-46CC-AC72-0956E109E80D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "49077b6c924ecb541c5a152a313b243bd5991eaa",
+     "datavalue": {
+      "value": {
+       "time": "-0648-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7480$F180D915-C6C6-41FD-BAC5-7C513F9E73D7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3c76c59304508192fa422be7220da637edf4995f",
+     "datavalue": {
+      "value": {
+       "time": "-0609-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7480$56FDC194-3AA6-4509-A484-6372E4A50233",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cf33258d625f428d1a581c9b7828745e83b5c506",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7481,
+       "id": "Q7481"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7480$3D3B56E9-3AC8-4C65-A49D-B07B268C0F71",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,108 @@
+{
+ "pageid": 40870,
+ "ns": 860,
+ "title": "Item:Q7914",
+ "lastrevid": 306169,
+ "modified": "2026-12-27T05:16:19Z",
+ "type": "item",
+ "id": "Q7914",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gallienus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman emperor (218-268)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7914$4E45A16C-0E27-44C7-B296-45C68E0D64D4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "53bc8bd374fa3ccc1c3029a84d24e7609e85357b",
+     "datavalue": {
+      "value": "Q104475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7914$A27F4F8D-C4D0-4525-9B9D-16FA80295F00",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9cce2c30f2eeafd56c28ee30753af105cd03ac32",
+     "datavalue": {
+      "value": {
+       "time": "+0268-09-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7914$4FDFD6ED-2C5D-493A-B0E6-067FD73FF559",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1f149b61c8b9df004122e62f5336adbec8f8193f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1650,
+       "id": "Q1650"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7914$9A767D20-DDF8-4915-AB8C-AFEC73B382C4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

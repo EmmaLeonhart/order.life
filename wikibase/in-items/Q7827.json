@@ -1,0 +1,153 @@
+{
+ "pageid": 40783,
+ "ns": 860,
+ "title": "Item:Q7827",
+ "lastrevid": 306110,
+ "modified": "2026-12-27T05:08:53Z",
+ "type": "item",
+ "id": "Q7827",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alexandra Pavlovna Botkina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian art historian (1867–1959)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7827$5767FDAD-8FF9-4F45-AD16-631B07367D88",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cb98c1586dccbd8a33e581da75b1cd766845f91e",
+     "datavalue": {
+      "value": "Q67629454",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7827$FCD2CC96-CCB3-431C-955B-267CC8227F7D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a9a34436c79b26360f1a491d0513fc0325834dac",
+     "datavalue": {
+      "value": {
+       "time": "+1867-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7827$AB9B6A7C-B9D7-48B4-BE7F-38576F742299",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b9c7e30ec3df0c8c6e2c32ac161552097593878d",
+     "datavalue": {
+      "value": {
+       "time": "+1959-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7827$2F2DE2AD-606D-4B83-AB82-B38124CFEEC3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e4e1c3f55271844f5afae77909fce54e35f1c417",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7707,
+       "id": "Q7707"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7827$7A3566F2-03A2-43DD-A7A3-26D9B410AC87",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "fc54074de40b78664e21e15e28e8ebb71218b1ea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7888,
+       "id": "Q7888"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7827$E5EF13F1-0450-4FC1-B642-101714E62152",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

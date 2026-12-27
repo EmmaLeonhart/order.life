@@ -1,0 +1,153 @@
+{
+ "pageid": 40297,
+ "ns": 860,
+ "title": "Item:Q7341",
+ "lastrevid": 305375,
+ "modified": "2026-12-27T03:34:50Z",
+ "type": "item",
+ "id": "Q7341",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry VI"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Holy Roman Emperor from 1191 to 1197"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7341$9CF8F8F8-4FC9-4F7C-8131-D4E9E732F5F2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "986850e0b19c933eb330c974f7d15806a7ac459e",
+     "datavalue": {
+      "value": "Q150953",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7341$6139B137-6769-412D-AAEF-802964F098DF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b4829d60151ca4ffbe67a02e8dfb9cfdcb9cf4d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1854,
+       "id": "Q1854"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7341$AC73461E-F709-45B7-A52A-CE0E16F26820",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5a710586a89778078abc5aca023523860c147756",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1857,
+       "id": "Q1857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7341$4807C89C-7473-4F0D-8A9A-01DDBB87179E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0c633cd31b07b454fd1ae9ef766310c955adda8f",
+     "datavalue": {
+      "value": {
+       "time": "+1165-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7341$278193C8-B5EB-458C-BE99-1BD2CBDEE4C2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8b16d725c72b150c411e0e90ed5df7f7bc50590f",
+     "datavalue": {
+      "value": {
+       "time": "+1197-09-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7341$E63EBD89-11C1-4ADF-BB8A-C4BF392B337C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

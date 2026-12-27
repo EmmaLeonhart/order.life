@@ -1,0 +1,105 @@
+{
+ "pageid": 41028,
+ "ns": 860,
+ "title": "Item:Q8072",
+ "lastrevid": 306813,
+ "modified": "2026-12-27T06:35:12Z",
+ "type": "item",
+ "id": "Q8072",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jīva"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Indian Buddhist nun"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8072$5DEAFA00-3069-4ACD-8E76-D1271C0D7099",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7166d72acbf1a5e651d0ee87fd098995c2c57c4b",
+     "datavalue": {
+      "value": "Q6322152",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8072$57C8E2CB-FAD0-45A8-A1F0-46854BAFDE2B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0a830504556f708cd14e332848a87b801f884dcf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1623,
+       "id": "Q1623"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8072$A7B259B6-16B0-4F60-9BFE-5EE3E14254C0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "612dfaefa6d41cb77adb737b56ac73db0bd9bbd9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8075,
+       "id": "Q8075"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8072$688B63F0-D88C-4E40-86F4-CC66ECAB8916",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

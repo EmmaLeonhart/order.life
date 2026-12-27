@@ -1,0 +1,84 @@
+{
+ "pageid": 41321,
+ "ns": 860,
+ "title": "Item:Q8365",
+ "lastrevid": 307145,
+ "modified": "2026-12-27T07:16:05Z",
+ "type": "item",
+ "id": "Q8365",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bichri"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "biblical character, father of Sheba"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8365$DFB948E5-9AA0-4C60-A75F-4A1D1F712B5A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "adbfbf516c47b3467ac57b76e3069ac980532fc3",
+     "datavalue": {
+      "value": "Q106079707",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8365$7727C57E-52DC-4677-A2BC-EEACD527C9CE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4da03528b0d8c5e0717ad9141a265766ff73b5e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1395,
+       "id": "Q1395"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8365$FF18DBA9-625A-4400-95F7-81928C6DA0B8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

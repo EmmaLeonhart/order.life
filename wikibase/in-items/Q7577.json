@@ -1,0 +1,105 @@
+{
+ "pageid": 40533,
+ "ns": 860,
+ "title": "Item:Q7577",
+ "lastrevid": 305122,
+ "modified": "2026-12-27T03:02:34Z",
+ "type": "item",
+ "id": "Q7577",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Christina Fust"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Johann Fust's only daughter"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7577$6C38D3ED-42D2-4E86-AD54-0C02DE6F90BC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2c1a47e766bd1d790a1288602430b34ef7ae56f7",
+     "datavalue": {
+      "value": "Q108296869",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7577$0C31FA7D-FF97-47F2-8630-AA84289870C9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "22c7e19c0f856e15a3789276347348a7d4f42adb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1958,
+       "id": "Q1958"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7577$490E6A78-60BD-48EF-8ABC-25E940314905",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0aa9d8a51feb9b54a52c8f010e0d5a04192b5bde",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1959,
+       "id": "Q1959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7577$A97189EC-7C01-4964-A4B3-1F966E3B472D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

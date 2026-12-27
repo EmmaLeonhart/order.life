@@ -1,0 +1,153 @@
+{
+ "pageid": 40471,
+ "ns": 860,
+ "title": "Item:Q7515",
+ "lastrevid": 305060,
+ "modified": "2026-12-27T02:54:49Z",
+ "type": "item",
+ "id": "Q7515",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hōjō Yoshitoki"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "2nd Shikken of the Kamakura shogunate"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7515$CA0F7A1C-80C2-4DA0-AE72-521B4749A9DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "212aabe2dd997e19b6e327179fd0911c98363af5",
+     "datavalue": {
+      "value": "Q1028811",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7515$DF32137E-16C2-4743-931C-A33FDA9D1156",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a9aa9c698c3b83d0a8270252c2858510571af0b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7492,
+       "id": "Q7492"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7515$F84AB939-28D1-47FC-A725-449AE0CAAF54",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "598ebebd625eee980a0ee92ae1839c97cd54ffd9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1859,
+       "id": "Q1859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7515$DD47F228-9AB7-4979-887F-E773132085A1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b10981377bb18134c5ccd265f573efc0ed7cde23",
+     "datavalue": {
+      "value": {
+       "time": "+1163-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7515$834F8575-F1A2-4BCA-ADAA-79BA62E52B83",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a5c974988d25a1e4f02bcf51b744920a2aedc92f",
+     "datavalue": {
+      "value": {
+       "time": "+1224-07-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7515$B80CABA1-3C49-4687-848A-51603D29825E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

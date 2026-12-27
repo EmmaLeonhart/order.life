@@ -1,0 +1,153 @@
+{
+ "pageid": 40507,
+ "ns": 860,
+ "title": "Item:Q7551",
+ "lastrevid": 305096,
+ "modified": "2026-12-27T02:59:22Z",
+ "type": "item",
+ "id": "Q7551",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Francisca Pizarro Yupanqui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish-Inca princess, daughter of Francisco Pizarro"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7551$2D6591E6-27E4-488A-9F12-319B7B83C226",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "59c107f6d997af6fdbbb21ae7bdb33cea9b28bcb",
+     "datavalue": {
+      "value": "Q5864929",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7551$5EAD01D1-DC5B-47E6-B152-93ABC0DE46C4",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9ec79f7478c2474b5cc7c80ca5fa5d0c2cd56af8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7550,
+       "id": "Q7550"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7551$67409A0B-8021-4AE5-B338-04F9CEABB8F8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "58a12a8c21ef1467f52ba224045b23a033d010be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2007,
+       "id": "Q2007"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7551$7AE1E1BA-ED84-496F-A1EE-979C4B42AF55",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6fe00eeee17ddf0bfe5db07d455c2367f2e89bbc",
+     "datavalue": {
+      "value": {
+       "time": "+1534-12-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7551$04C67EF5-B622-4225-A361-005B86D6B87F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4baa198a186f7cb0bf3b09c10467f5788999cdc7",
+     "datavalue": {
+      "value": {
+       "time": "+1598-05-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7551$2259ACAE-A921-458B-92CE-75D50A10481E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

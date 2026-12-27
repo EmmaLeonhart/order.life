@@ -1,0 +1,108 @@
+{
+ "pageid": 40465,
+ "ns": 860,
+ "title": "Item:Q7509",
+ "lastrevid": 305054,
+ "modified": "2026-12-27T02:54:06Z",
+ "type": "item",
+ "id": "Q7509",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tokiwa Gozen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese noblewoman of the late Heian period; mother of Minamoto no Yoshitsune"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7509$949B5E28-E46D-4146-9259-5D1968C19CC5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b5f8c76cccd9f34982d5e6d81f4bbc69e3ffa8c5",
+     "datavalue": {
+      "value": "Q867354",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7509$161E5ACE-4B65-4A76-8820-4F7F6F154850",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a718efd25eb091972673447b004bbc8c76225d36",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7496,
+       "id": "Q7496"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7509$326C335A-2E4E-48C0-91B2-268852902FB9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2fc5a568c63c10e52744aade76e101ef2eddeed5",
+     "datavalue": {
+      "value": {
+       "time": "+1138-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7509$13A6B1BD-12E6-4D0C-A241-6EB6EF2C5639",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

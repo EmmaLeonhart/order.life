@@ -1,0 +1,105 @@
+{
+ "pageid": 41300,
+ "ns": 860,
+ "title": "Item:Q8344",
+ "lastrevid": 307168,
+ "modified": "2026-12-27T07:18:52Z",
+ "type": "item",
+ "id": "Q8344",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Devakī"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mother of Lord Krishna"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8344$98FB9E2B-264B-44A7-ABBA-D3A48CB659A5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bae40feedd5c30964b2b74a364590a90564a4b7e",
+     "datavalue": {
+      "value": "Q379581",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8344$47A1767A-1F65-4634-8FAC-2C8F32F04DC1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d75cc831d5262b6b0a072b9b638e6ebfa96f196",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1501,
+       "id": "Q1501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8344$15A4C3CF-F5AB-438F-BD37-666F70933038",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "df08ea15fad174ff2ff3d936cedd8223dc92d041",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8351,
+       "id": "Q8351"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8344$B5F787CA-8B40-40FB-9907-DC9927EC1D27",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

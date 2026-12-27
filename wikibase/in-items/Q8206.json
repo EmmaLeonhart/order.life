@@ -1,0 +1,84 @@
+{
+ "pageid": 41162,
+ "ns": 860,
+ "title": "Item:Q8206",
+ "lastrevid": 306461,
+ "modified": "2026-12-27T05:52:19Z",
+ "type": "item",
+ "id": "Q8206",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chen Hui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Xuanzang"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8206$BAD8D14A-A001-47D6-89D4-6456C52E132F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fe76d21d6349689e4aa1ff2a4e19405c3b815f92",
+     "datavalue": {
+      "value": "Q65052035",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8206$58B4C699-C3E7-41AF-93FF-D0994DE52C51",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "23776936dceaa33d99b2b67b43677e10f0f1013f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1733,
+       "id": "Q1733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8206$1FF98A0B-7C17-4E23-A6A8-07F6CC2DFE83",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

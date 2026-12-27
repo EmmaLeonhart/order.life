@@ -1,0 +1,132 @@
+{
+ "pageid": 40593,
+ "ns": 860,
+ "title": "Item:Q7637",
+ "lastrevid": 305488,
+ "modified": "2026-12-27T03:52:48Z",
+ "type": "item",
+ "id": "Q7637",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alessandro de' Medici"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Duke of Florence (1510-1537)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7637$21855087-D531-4404-B6D3-EBF0C27C2DF3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2bea453b8a9f924cf3ba47029429492630fe03b6",
+     "datavalue": {
+      "value": "Q378232",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7637$498B471F-A00A-439F-A65B-3C1E77E9D20C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "00f6f2df1ea590e3bec723f84f9d805d753f3dae",
+     "datavalue": {
+      "value": {
+       "time": "+1510-06-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7637$B57F5E9B-8112-46F8-9E40-BA5725618BEE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9d8f8bfc8407a4b878ba4f8d0b498e68af71d49e",
+     "datavalue": {
+      "value": {
+       "time": "+1537-01-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7637$ADA7994F-2133-4139-8192-15AC4BEA13C9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5da0daf0d2fbebc6dd6015f85f5508eb65b7c19e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7621,
+       "id": "Q7621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7637$F283FDD6-D44C-4796-BE67-390E8AAEE825",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

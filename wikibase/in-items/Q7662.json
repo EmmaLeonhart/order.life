@@ -1,0 +1,153 @@
+{
+ "pageid": 40618,
+ "ns": 860,
+ "title": "Item:Q7662",
+ "lastrevid": 305897,
+ "modified": "2026-12-27T04:42:45Z",
+ "type": "item",
+ "id": "Q7662",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "James Sullivan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Massachusetts lawyer, politician, and governor (1744 – 1808)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7662$E4BCA6D2-4C33-4266-9F8C-C6CB7A502377",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "427565e9a6b5780ce16871d9efe131447a0b46e0",
+     "datavalue": {
+      "value": "Q607767",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7662$0B01F157-2633-4456-95A3-66B143E652B3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a64705a35d4618e22575be11ff998d95a615dd0e",
+     "datavalue": {
+      "value": {
+       "time": "+1744-04-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7662$3705E706-0C02-45B0-9AFF-602F1A706A47",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ec8e613ced4d57fc9648595e0fe87939fb4f6504",
+     "datavalue": {
+      "value": {
+       "time": "+1808-12-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7662$A8D61563-0515-4D92-B5CF-50758B676E13",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9ff10cbfbff1fdef6edef70338cc69c9c1836719",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2030,
+       "id": "Q2030"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7662$BABDAF8D-9E52-45FC-BD25-DC140A19DCCB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d1280f28d6171c4e153f5a78fc8df15388fb9370",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7852,
+       "id": "Q7852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7662$85165399-FB76-4FAD-BAAB-BA4DC215FC9F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

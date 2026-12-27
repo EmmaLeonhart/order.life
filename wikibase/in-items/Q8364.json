@@ -1,0 +1,84 @@
+{
+ "pageid": 41320,
+ "ns": 860,
+ "title": "Item:Q8364",
+ "lastrevid": 307144,
+ "modified": "2026-12-27T07:15:57Z",
+ "type": "item",
+ "id": "Q8364",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tuogulieer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Uzbeg Khan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8364$ACF2EA69-1367-45C6-B284-C7FCDE9601A8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eba3fcff1266d2094fe567f49faa306fbc77e274",
+     "datavalue": {
+      "value": "Q45678941",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8364$96F3492C-A55B-4C75-90AE-1E3EA73C16B9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ccb8956b4e0bfe8f8388a7e11d1730dd05f158e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1889,
+       "id": "Q1889"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8364$B881F683-C6CA-4A14-B3CD-D9176EFCDC01",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

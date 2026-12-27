@@ -1,0 +1,132 @@
+{
+ "pageid": 40946,
+ "ns": 860,
+ "title": "Item:Q7990",
+ "lastrevid": 306245,
+ "modified": "2026-12-27T05:25:43Z",
+ "type": "item",
+ "id": "Q7990",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gustav Hermann Köselitz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German politician (1822-1910)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7990$6EACA319-6FC6-41F8-AEAC-2D35F971A1C7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ea74c149142f19c3f3cf7a4adee19409a642b271",
+     "datavalue": {
+      "value": "Q1555975",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7990$36B27266-4770-4420-A95C-9F2A80D52E10",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "847bf62d855795c5a53a9de22af60f1973a2f402",
+     "datavalue": {
+      "value": {
+       "time": "+1822-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7990$CF520754-D17A-4BDD-B818-34CA8E415A91",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "85b04053732c072f1caeb215bf7a2ff1069a632d",
+     "datavalue": {
+      "value": {
+       "time": "+1910-10-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7990$B94ED857-5B94-4768-8160-5CCD2C8618B3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "931a5c4bed163a37e2e13034e467f991cb748bfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2346,
+       "id": "Q2346"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7990$43DAE35E-8BF6-4A29-9435-55422C96626E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41273,
+ "ns": 860,
+ "title": "Item:Q8317",
+ "lastrevid": 306572,
+ "modified": "2026-12-27T06:05:37Z",
+ "type": "item",
+ "id": "Q8317",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shihabuddin Mas'ud"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Alauddin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8317$8C97DAE0-5D74-4C7B-895A-39FB7015D0E2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "adea0de8630ad7bbeeb3e9c7a674ab31e1215aa8",
+     "datavalue": {
+      "value": "Q136486690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8317$977E4D5B-4241-4396-AD04-F198E6583931",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e1fd5ee02dcb2960a8e5ceb4b5bb3cd24d0c2723",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1836,
+       "id": "Q1836"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8317$893E08A5-9CDA-46A0-986F-9D09FC57A495",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

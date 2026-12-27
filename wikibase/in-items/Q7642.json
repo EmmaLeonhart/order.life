@@ -1,0 +1,150 @@
+{
+ "pageid": 40598,
+ "ns": 860,
+ "title": "Item:Q7642",
+ "lastrevid": 305866,
+ "modified": "2026-12-27T04:39:05Z",
+ "type": "item",
+ "id": "Q7642",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Judith of Flanders"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "queen consort of Wessex and countess of Flanders"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7642$6BACE99F-80FA-4DF0-8979-69DE0C31F8E0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a4c529aee10136f8964d4929d3cfbfeed1b62c16",
+     "datavalue": {
+      "value": "Q429927",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7642$B7C9F342-B969-485E-8A8B-9E2FDFAE7DC2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d4e9e2caec84e4f4786abb0ec1248dd64b3a13a6",
+     "datavalue": {
+      "value": {
+       "time": "+0844-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7642$245B6879-4E2C-4BA4-A9C9-E8B4439C25B3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "57e6bac10e7df1704eb116d8ae17ca34558f2afe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1823,
+       "id": "Q1823"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7642$B774F6B3-7675-4C64-BD52-AE0DC975C704",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "80541db280df0ce63a0ed5edc84374e48d8334d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7445,
+       "id": "Q7445"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7642$2456DAEC-3C82-419D-8B20-4D7805961E50",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7d3bdfac150d7f45490287f126b356b4d9e23333",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7690,
+       "id": "Q7690"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7642$B068A0B1-683F-45F0-BCE6-12C1305736AA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

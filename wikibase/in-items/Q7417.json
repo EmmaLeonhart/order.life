@@ -1,0 +1,84 @@
+{
+ "pageid": 40373,
+ "ns": 860,
+ "title": "Item:Q7417",
+ "lastrevid": 304773,
+ "modified": "2026-12-27T02:18:57Z",
+ "type": "item",
+ "id": "Q7417",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amritodana"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "uncle of Gautama Buddha"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7417$27B58B78-9400-4BE2-A46C-52DC9EE83898",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b09d06794cc55c1d088c6a2ec77c17edd3e03ded",
+     "datavalue": {
+      "value": "Q106638902",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7417$5E008AB5-8C49-4900-B0EF-4FD8A83EE195",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d4783fd86c7eaf5bf1f26b271bb5b759e38b4848",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1474,
+       "id": "Q1474"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7417$D4CE9236-66B1-4F97-88B4-BB5A78DF5D3E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

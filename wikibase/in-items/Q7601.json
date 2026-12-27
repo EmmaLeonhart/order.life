@@ -1,0 +1,132 @@
+{
+ "pageid": 40557,
+ "ns": 860,
+ "title": "Item:Q7601",
+ "lastrevid": 305798,
+ "modified": "2026-12-27T04:30:36Z",
+ "type": "item",
+ "id": "Q7601",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lorenzo de' Medici"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian politician, literary man and humanist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7601$39475FCF-CF3D-4EE0-81B9-18DA33C3DC7B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6b6cc055ec8b78966362e1a64bf6d104654c9b91",
+     "datavalue": {
+      "value": "Q177854",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7601$74493EF7-73FF-4091-BB24-B93244615ADC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cdc1ed6b37debd261b8445b21017443f2442632c",
+     "datavalue": {
+      "value": {
+       "time": "+1449-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7601$F84347F2-3809-4278-AEC9-EC50FBA3C4B7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "23a53124e559689385153f000b29ff5ef4f7b456",
+     "datavalue": {
+      "value": {
+       "time": "+1492-04-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7601$EBE3AF41-CA8A-45BB-999D-D85452196248",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cf529b1f0e5b31a5167d017ec269a5f7bf80511a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7620,
+       "id": "Q7620"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7601$565AFDB2-4A5D-4913-BF2B-9016184B6793",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

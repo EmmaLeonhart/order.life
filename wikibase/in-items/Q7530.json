@@ -1,0 +1,129 @@
+{
+ "pageid": 40486,
+ "ns": 860,
+ "title": "Item:Q7530",
+ "lastrevid": 305312,
+ "modified": "2026-12-27T03:25:46Z",
+ "type": "item",
+ "id": "Q7530",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Seymour, Lady Cromwell"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English noblewoman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7530$33F2B74F-5C68-41BB-8F19-0DCC0C33B784",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2b5d5827cd054efb9505a53a6d402f932effcb2d",
+     "datavalue": {
+      "value": "Q2059605",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7530$16B7636D-30EB-4E44-B0E6-A89A4E66CAA4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6be25097b4cc72b16471966bcfe025b583c7f3fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7444,
+       "id": "Q7444"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7530$F7488307-9F74-4128-9266-9CE6B590BB1D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8cbbd8a0aa19742a5c2193e83bed8cc42d49dbd4",
+     "datavalue": {
+      "value": {
+       "time": "+1568-03-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7530$7E0E9508-0A4C-4D50-8BD4-85594027AF7F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7b5ed2f362d55522984806e1aa1ed7402d02c1f4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7549,
+       "id": "Q7549"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7530$2C20C590-ACD0-4081-84F2-3040CB9874A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

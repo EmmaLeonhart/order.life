@@ -1,0 +1,132 @@
+{
+ "pageid": 40460,
+ "ns": 860,
+ "title": "Item:Q7504",
+ "lastrevid": 305049,
+ "modified": "2026-12-27T02:53:30Z",
+ "type": "item",
+ "id": "Q7504",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Constance of Hungary, Queen of Galicia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Princess of Hungary"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7504$F0B7333B-DA0E-4CA1-B69E-9589650A65AF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0a6d8f0fcf83cd77073607a99df0e50053c5d730",
+     "datavalue": {
+      "value": "Q737328",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7504$A94AEF7A-59CA-4F52-9C66-B0507F3E6A48",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "87c49fcb7c7a7ecdb8662c993c3a3880a2189660",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1876,
+       "id": "Q1876"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7504$C732D2F1-902B-4317-BEA1-CDDAA8653199",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "052d1fb37b30003c294da4bed8579e247362d389",
+     "datavalue": {
+      "value": {
+       "time": "+1237-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7504$0A08AD00-9063-40FC-B6ED-9270C56B038A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3f56b9cae30905c146a403c0137b03f6402c546e",
+     "datavalue": {
+      "value": {
+       "time": "+1302-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7504$4555965E-1948-4127-978E-78F9FD5451F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

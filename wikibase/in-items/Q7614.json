@@ -1,0 +1,153 @@
+{
+ "pageid": 40570,
+ "ns": 860,
+ "title": "Item:Q7614",
+ "lastrevid": 305465,
+ "modified": "2026-12-27T03:49:59Z",
+ "type": "item",
+ "id": "Q7614",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Archduchess Maria Leopoldine of Austria-Este"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Archduchess of Austria"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7614$84741439-6945-4915-858C-29C2A8190664",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bf612bdce9f3916672922639c84fb6fbc6b128e8",
+     "datavalue": {
+      "value": "Q261852",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7614$8B872B00-6A4D-4C68-8A05-A2D69B242CCC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "21f651ac9b3aa61c269cf7aeeddb976cf06abcb5",
+     "datavalue": {
+      "value": {
+       "time": "+1776-12-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7614$F62CA3DE-F00D-463A-A43E-CAF71797EFFC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "44e2c603ca478d0d2add0a3be678715d8277d4c5",
+     "datavalue": {
+      "value": {
+       "time": "+1848-06-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7614$873ADC2B-EEA7-4914-8C52-5F46F0AE5081",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ae83c35e25151fac8093197afc1ff238b9eea9e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7586,
+       "id": "Q7586"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7614$3B3FA99F-60D5-461A-9FDC-2818416C46BD",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "dcea0c4dfe26fb204cbf612502657ec5b51a180d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7599,
+       "id": "Q7599"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7614$33AE2C7C-D1F9-44AD-9F2F-B22B9039925B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

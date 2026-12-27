@@ -1,0 +1,153 @@
+{
+ "pageid": 40637,
+ "ns": 860,
+ "title": "Item:Q7681",
+ "lastrevid": 305929,
+ "modified": "2026-12-27T04:46:38Z",
+ "type": "item",
+ "id": "Q7681",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Matsudaira Nobuyasu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "[松平信康] son of Tokugawa Ieyasu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7681$453417CC-7E38-4E90-A0F1-E9037B809811",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8764288cc91b8c3bf2b3bfd2c7e9b69f2aa47283",
+     "datavalue": {
+      "value": "Q1188704",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7681$96FE30C7-ED7F-4578-A42B-8FACF535E646",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "508484501d2e85b9dd88bd95878ad4bed59743ce",
+     "datavalue": {
+      "value": {
+       "time": "+1559-04-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7681$24528E44-602E-4125-B2B9-698B72965146",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bf8b5d06d9cdbbb97aed5098c92b1313b9aaf388",
+     "datavalue": {
+      "value": {
+       "time": "+1579-10-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7681$6DF6FF14-40D5-422E-BCE9-4739CFABCD71",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4f15bf26c60c54ec2bb561fd44e802e216d77e2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2159,
+       "id": "Q2159"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7681$F65498EB-33DA-4841-A338-4DBEC00280EA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d6f63a0d9552c4cf06e65d696906d814943a25c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7742,
+       "id": "Q7742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7681$18D60234-B6A1-44F8-BC90-2716E6ED061E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

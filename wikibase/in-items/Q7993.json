@@ -1,0 +1,132 @@
+{
+ "pageid": 40949,
+ "ns": 860,
+ "title": "Item:Q7993",
+ "lastrevid": 306248,
+ "modified": "2026-12-27T05:26:07Z",
+ "type": "item",
+ "id": "Q7993",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Irena"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "4th-century Roman saint"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7993$2D6EE09E-163E-4534-AD7E-396C4A997756",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1db0b39a1f95de7a8fad83cc1f2d47ee149aa11e",
+     "datavalue": {
+      "value": "Q1672593",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7993$069191B1-658D-4582-845D-C32923F662A8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6f8a77b91436827c8e179ec804e51f6f848d4985",
+     "datavalue": {
+      "value": {
+       "time": "+0349-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7993$CF33B464-1DBF-4C65-ACDB-2BF03EC12CB3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "841c33cfef3675459f274b45365dd14be0e77796",
+     "datavalue": {
+      "value": {
+       "time": "+0379-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7993$8F8CD6E0-5261-4EC8-8317-B87D1EF7DCC2",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6ccfeebbb61d144967dc27465f3e799650bb951b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2069,
+       "id": "Q2069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7993$96DF56EB-303A-42E8-8B22-89B7196DA657",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

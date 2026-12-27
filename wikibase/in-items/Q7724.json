@@ -1,0 +1,153 @@
+{
+ "pageid": 40680,
+ "ns": 860,
+ "title": "Item:Q7724",
+ "lastrevid": 305992,
+ "modified": "2026-12-27T04:54:20Z",
+ "type": "item",
+ "id": "Q7724",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pedro de Noronha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Portuguese archbishop"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7724$142F1611-952E-4CB6-A468-E0AB7B6A043E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ba95ad9fec84263bc861dd12f29ca371b14cc3fe",
+     "datavalue": {
+      "value": "Q5199344",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7724$7C59493A-9FDA-4AE1-961E-5A6F5EA18B6C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d0b78485ed9da650032931cef48c597f8244c4f4",
+     "datavalue": {
+      "value": {
+       "time": "+1382-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7724$1372008F-8746-4D04-B213-F5E991A890AC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "37a5651ecdbcc1bcf0a78b89bdb05d3c75c3abf1",
+     "datavalue": {
+      "value": {
+       "time": "+1452-08-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7724$5C51E1D4-DE69-4290-A87D-3DB4D2D0F596",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "542897f4e1c18e3cc7926e0d69caa54ab49d3489",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7714,
+       "id": "Q7714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7724$7F0528E7-CDCD-4AB4-8246-AA1990244D5B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "66d82dadfbe79eee5657af310aff03ea545c3f15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7752,
+       "id": "Q7752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7724$831A96BF-515A-4F1F-AB87-C829CE066AD0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

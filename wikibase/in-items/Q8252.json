@@ -1,0 +1,153 @@
+{
+ "pageid": 41208,
+ "ns": 860,
+ "title": "Item:Q8252",
+ "lastrevid": 306507,
+ "modified": "2026-12-27T05:57:47Z",
+ "type": "item",
+ "id": "Q8252",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lina Ruz González"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cuban, mother of Fidel Castro, (1903-1963)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8252$00B4B0CA-F9B7-418A-8530-A78DE00B4B9E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0de215fe8c820bd58761ca584cbc2f7351308b1c",
+     "datavalue": {
+      "value": "Q107526145",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8252$DE018E47-A81B-45D0-8B36-0F344C50029C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e4c843b471248a4ee1b0f9723067ceb5e4446a22",
+     "datavalue": {
+      "value": {
+       "time": "+1903-09-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8252$AC724AF9-67D6-4937-99E6-E9B87C542FF7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "74beac64a7ec3bfb51f6c0dea507c5a00b0f519e",
+     "datavalue": {
+      "value": {
+       "time": "+1963-08-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8252$993E41BC-FEB9-4F48-B087-8401745893C6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "78fc90ae993ec0983006da8cfc718b3d1209a35a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7929,
+       "id": "Q7929"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8252$B6B1C63C-36BB-4206-8AA1-E6E3DE2DD344",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e80f2b416f16aae60822c8fb1b33b3d97d035afe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2610,
+       "id": "Q2610"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8252$B22520A8-5A0F-4917-9F15-09D90516221A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

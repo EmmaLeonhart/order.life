@@ -1,0 +1,153 @@
+{
+ "pageid": 40747,
+ "ns": 860,
+ "title": "Item:Q7791",
+ "lastrevid": 306064,
+ "modified": "2026-12-27T05:03:15Z",
+ "type": "item",
+ "id": "Q7791",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Genko-in"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Nobunaga"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7791$6DB70E2A-7845-499A-8951-A201FAE4A6D8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cd9ace9742883954bd22c9eacdc0c46fd404310e",
+     "datavalue": {
+      "value": "Q17217673",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7791$EA3DE1D5-1B46-48BA-B32E-D2C60543C407",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d62b49066ef81171dcf0ad96183d8140532e6d43",
+     "datavalue": {
+      "value": {
+       "time": "+1550-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7791$0B220FE3-16E7-422F-8495-380EC26CFE67",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7f659f5d78e982c32e11d96f475c6a99b5fac2ae",
+     "datavalue": {
+      "value": {
+       "time": "+1600-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7791$769D8227-CD42-4ECC-8AA0-9D349A660E99",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "95fefafcd2f7e0ce50f0aca0d81f1980fe9c0add",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1973,
+       "id": "Q1973"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7791$E733531E-BBC4-4474-AB22-A87713B62BBA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6b39823cd506a05f95d09bd6f6c65a57036287f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7807,
+       "id": "Q7807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7791$3EF5634C-8884-4B31-B1CE-E19C7BA7654E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

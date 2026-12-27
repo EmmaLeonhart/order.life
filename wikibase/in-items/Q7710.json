@@ -1,0 +1,174 @@
+{
+ "pageid": 40666,
+ "ns": 860,
+ "title": "Item:Q7710",
+ "lastrevid": 305970,
+ "modified": "2026-12-27T04:51:41Z",
+ "type": "item",
+ "id": "Q7710",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William King-Noel, 1st Earl of Lovelace"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English nobleman and scientist (1805–1893)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7710$3845DE67-1B7C-4127-B249-C165924666B5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "794cb451e590730f1a005a760b8ed3edd89b3132",
+     "datavalue": {
+      "value": "Q4426480",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7710$C90D6705-4D35-4170-8A02-A2E320FCE61A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a6afbb54d7d4d85aef30033eb060d2aa9f91ef06",
+     "datavalue": {
+      "value": {
+       "time": "+1805-02-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7710$FF798439-23D3-49EB-94A0-FD900260A2BC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "018f65a3888dc931cb5507425e05ce6eda8fb596",
+     "datavalue": {
+      "value": {
+       "time": "+1893-12-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7710$0ED13014-7955-4EEB-8395-5AF24C84507D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e7c4c54b9cc479c73814336e8f6703595c91ad60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7645,
+       "id": "Q7645"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7710$74A0BA53-3DB6-4605-AD6B-05DF2D6A7855",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ccd627c623714504db961f119a807393057ded31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2306,
+       "id": "Q2306"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7710$4EE5FC7D-753D-49BA-B9D3-DC2514915E21",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "595c00028382e5fb2ddff244f81151ab7afaaffb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7832,
+       "id": "Q7832"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7710$155E4116-0110-4608-8183-FD6D9B8EEB03",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

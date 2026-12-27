@@ -1,0 +1,108 @@
+{
+ "pageid": 41179,
+ "ns": 860,
+ "title": "Item:Q8223",
+ "lastrevid": 306478,
+ "modified": "2026-12-27T05:54:23Z",
+ "type": "item",
+ "id": "Q8223",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Simone Filipepi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "brother of Botticelli"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8223$A0747A2C-E636-4715-83D3-6BB4C82CE929",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "211627aabe886dbe71e8a403fb634bbe4abdb4c9",
+     "datavalue": {
+      "value": "Q87249538",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8223$E0820E47-A7EA-47DC-9BF5-E9B2510A83D9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f984d606d16b314bb999d01cf7553549540780e7",
+     "datavalue": {
+      "value": {
+       "time": "+1512-06-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8223$0C188D19-A197-4DA3-ABD8-B9A7D4EADA8C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "796104217aa39771efec35ab67771adb28cf507c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1940,
+       "id": "Q1940"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8223$F90A4525-8463-4144-9187-3DF1A2A7D7A9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

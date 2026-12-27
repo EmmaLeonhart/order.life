@@ -1,0 +1,105 @@
+{
+ "pageid": 40853,
+ "ns": 860,
+ "title": "Item:Q7897",
+ "lastrevid": 305748,
+ "modified": "2026-12-27T04:24:25Z",
+ "type": "item",
+ "id": "Q7897",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cui Shi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Cui Shaorui and mother of Du Fu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7897$0BB35449-E818-4DE7-AF25-C3187BCED4D9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2bde5d597412b260cc5ccdf83c6613ead7101eba",
+     "datavalue": {
+      "value": "Q133447366",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7897$DCBE0E24-E267-469E-99E5-CA50AECDE603",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ecac080223fa5be810ba2dcf45e898d4f3fd2420",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7809,
+       "id": "Q7809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7897$016143BE-F07A-4B32-A1EB-53CD7CC29C1E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0fb511da1b6f358ca2ecd398d4fc2f2c1524aaf3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1813,
+       "id": "Q1813"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7897$69839DE5-E249-4650-80F7-F9D70592D83B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

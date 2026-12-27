@@ -1,0 +1,153 @@
+{
+ "pageid": 41184,
+ "ns": 860,
+ "title": "Item:Q8228",
+ "lastrevid": 306483,
+ "modified": "2026-12-27T05:55:00Z",
+ "type": "item",
+ "id": "Q8228",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Madame Yang"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mother of Sun Yat-sen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8228$44EB2F29-A4E5-4FF8-9A96-64CA03A43D88",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fca09a163c133296d06fb765df12bfb0fecacd65",
+     "datavalue": {
+      "value": "Q95476008",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8228$C31EB199-0F69-473A-9EC2-67EB75F2FCA0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "df530b72934fca1b442d14a4fbcd09fe981b11c7",
+     "datavalue": {
+      "value": {
+       "time": "+1827-07-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8228$157390D4-0C20-4DB8-AC42-95867E066A94",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9f3672a36dae461809e9e7fb7703d74e8e9dbfe6",
+     "datavalue": {
+      "value": {
+       "time": "+1910-07-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8228$5CBA8001-C391-4DA2-8394-2E1DEC1C0304",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "22ab356118cbda34c893fbcfccb6b8dcc039a523",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8205,
+       "id": "Q8205"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8228$E7385F93-C89F-400C-BEE2-17CB1A57F158",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a1c055febe7340bb58ba1f5edd013eee7be7e332",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2369,
+       "id": "Q2369"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8228$375EE25F-BB0E-434C-AC7F-9F5ACE57C0A3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

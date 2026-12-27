@@ -1,0 +1,153 @@
+{
+ "pageid": 40786,
+ "ns": 860,
+ "title": "Item:Q7830",
+ "lastrevid": 306112,
+ "modified": "2026-12-27T05:09:08Z",
+ "type": "item",
+ "id": "Q7830",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agnes Duff"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "noblewoman; (1852-1925)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7830$D4E0C7BA-7BD1-40AF-83FE-70B06DD7952F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09c7633a9cb809bd9ed8bfe5a717cbc7c55753bf",
+     "datavalue": {
+      "value": "Q75273105",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7830$D3D4242E-3063-4FD3-96BC-0A2C9CF9F45B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fd315febe0304b0de891b6b1f1323578395da669",
+     "datavalue": {
+      "value": {
+       "time": "+1852-05-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7830$6913A111-6CB5-4C73-93D8-33290229F924",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "29b6afc6bd218add022550b395ec2cc2b423fe05",
+     "datavalue": {
+      "value": {
+       "time": "+1925-01-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7830$0A193078-2C8F-451E-B0EA-481E0713F357",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "65e23523260eae392b65430a5a0bdfc2706a674a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7631,
+       "id": "Q7631"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7830$EF0561B8-D243-4EBB-B2DC-137B34114A99",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3f296b8b90860a193abca5e4e4a7c81a67f1879d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7831,
+       "id": "Q7831"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7830$3C8A7147-86E8-47E5-98F3-5F25491BE205",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

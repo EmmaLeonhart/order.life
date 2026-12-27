@@ -1,0 +1,129 @@
+{
+ "pageid": 40928,
+ "ns": 860,
+ "title": "Item:Q7972",
+ "lastrevid": 306227,
+ "modified": "2026-12-27T05:23:26Z",
+ "type": "item",
+ "id": "Q7972",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Samuel Wesley"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "clergyman of the Church of England, poet and writer (1662-1735)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7972$A00FAD35-75AB-415C-80EC-35A086DF892C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "efd6ff4888264a193ce303e7dc7eae4977883df6",
+     "datavalue": {
+      "value": "Q914623",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7972$3D006A4C-1F54-40F9-AE0D-041F5D4C74A3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "518865c09dd4fbe94ea4e8fe962af641923cdf29",
+     "datavalue": {
+      "value": {
+       "time": "+1735-04-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7972$230E46F3-B2F9-455E-977C-FF3FCC760D17",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "705564d64d79d9486cb4080a8a595827f5ecd9a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7952,
+       "id": "Q7952"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7972$A7873CCD-25E3-4202-83E7-E79DEA4379F3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "63b24b454e7c1fe5a09f912d43ec9a134da220dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2232,
+       "id": "Q2232"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7972$0CECCA1C-4E6B-4660-A520-2CFE02E4BD15",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

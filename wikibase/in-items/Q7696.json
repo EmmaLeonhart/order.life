@@ -1,0 +1,153 @@
+{
+ "pageid": 40652,
+ "ns": 860,
+ "title": "Item:Q7696",
+ "lastrevid": 305547,
+ "modified": "2026-12-27T04:00:00Z",
+ "type": "item",
+ "id": "Q7696",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Edward Cavendish, 10th Duke of Devonshire"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "head of the Devonshire branch of the Cavendish family (1895-1950)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7696$6A61CB4E-10FB-4824-9B45-F7FEC34D213F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7353009d2257a4c1e5644d86a077deb1ffc01a59",
+     "datavalue": {
+      "value": "Q2761950",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7696$47FBFDB5-6A5F-4A7F-BEBA-A65E2E5630DF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9fd4472abbe049b40b4d4484c7d7c258f85d583b",
+     "datavalue": {
+      "value": {
+       "time": "+1895-05-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7696$EE3CEC52-844F-4BCA-96E3-90C2BD5FB003",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e69b3ed88c1dcec99c9e8c129747b54806ef7fb9",
+     "datavalue": {
+      "value": {
+       "time": "+1950-11-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7696$1B842B18-69DC-45E1-A21D-8F03B254CB00",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2120aec58e07aa0a1091c72990eee12d4e79fff0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7654,
+       "id": "Q7654"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7696$2FB16BDF-D7BB-4AA1-912C-28FD9D9FA9A2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "363df4e28a544e4cb8255cc05af8f278caf0ccfb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7666,
+       "id": "Q7666"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7696$57CD43B9-DDBC-43AC-8F8B-3520554FE9CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40609,
+ "ns": 860,
+ "title": "Item:Q7653",
+ "lastrevid": 305882,
+ "modified": "2026-12-27T04:41:00Z",
+ "type": "item",
+ "id": "Q7653",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Infante Henry, Duke of Villena"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Infante of Aragon"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7653$E1D9D4D6-3E29-452A-8599-64081AB5844E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c5aa4c3cc37db6ca60d65dc9c1d6df02376cbe9e",
+     "datavalue": {
+      "value": "Q527576",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7653$E607A8C9-7CB9-449F-B156-88CD2596F807",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "37ed186b64275257822bf0b23514ea8b16d8d88c",
+     "datavalue": {
+      "value": {
+       "time": "+1400-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7653$CFFCC941-A726-4508-B6A8-BA20F7987021",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "44c9dbb3c0e3104bb7cda1acb80380a2081f2214",
+     "datavalue": {
+      "value": {
+       "time": "+1445-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7653$874B9AD8-6942-4AE9-BCF2-394982CCF5C6",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8b08f820d666b54828a7c371c1b83dcaeaff9368",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7624,
+       "id": "Q7624"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7653$528F09A1-FAEB-47DC-AA88-8CD4AAB89DB5",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "daf50ddc2af8315dbd475919447ec62ca6910342",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7683,
+       "id": "Q7683"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7653$5DCCED30-AA70-4F3E-B0DE-02268E4C7044",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 40410,
+ "ns": 860,
+ "title": "Item:Q7454",
+ "lastrevid": 304999,
+ "modified": "2026-12-27T02:47:25Z",
+ "type": "item",
+ "id": "Q7454",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mesopotamian lunar god"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7454$9AC79080-FFB3-4A07-8DD1-A4DCBAFBA7B8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "01f067e8dd7918982c906228872266cf8665a6d0",
+     "datavalue": {
+      "value": "Q217420",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7454$4A7385FF-A9D3-40DD-BC72-4FDA1F65FAB1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5618ae0d4feaa9f8bcbad264bd50cd7d7011b19e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1268,
+       "id": "Q1268"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7454$0709A61E-99C8-418E-83AE-678A78AE54F0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "be361482388ff52c3e247f835a8ac479a0c9c4a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1235,
+       "id": "Q1235"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7454$047A4941-EDD1-4FCB-BE33-EAFE8D17427B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

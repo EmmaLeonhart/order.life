@@ -1,0 +1,174 @@
+{
+ "pageid": 40601,
+ "ns": 860,
+ "title": "Item:Q7645",
+ "lastrevid": 305870,
+ "modified": "2026-12-27T04:39:34Z",
+ "type": "item",
+ "id": "Q7645",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anne Blunt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British musician and horse breeder (1837–1917)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7645$AB9BE907-BBA2-4E3E-94B1-9D2B20AF9540",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3838953e0e0f3632f03d97f890fd105142de06bd",
+     "datavalue": {
+      "value": "Q451969",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7645$5E94A8FC-B518-4E64-A98D-406B9C5B1DA8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c7b66d8046a0a40a707a91abd97077e12b756f0c",
+     "datavalue": {
+      "value": {
+       "time": "+1837-09-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7645$8B16D8AC-746B-4A43-89E5-91D027939984",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2a6e64440555ae69e2f8a393186b9c4614ea0bab",
+     "datavalue": {
+      "value": {
+       "time": "+1917-12-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7645$5706BB1F-5DDC-47D6-8D3E-3BDBEA113E1C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d1875d073ab8b4384322135b04cefa5dca42c181",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7617,
+       "id": "Q7617"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7645$77CA31EA-09E1-4982-9D79-B06B217C7C2E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "cadd77b89fe9ecaa7897ee81fd86ba30977d4ba8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2306,
+       "id": "Q2306"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7645$51D56EE1-EFD9-4252-9C74-B4AA3661DA27",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c0446005d13d6e026e7becc886afd43b2b69ffdc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7710,
+       "id": "Q7710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7645$6868607A-6C75-4790-8A5D-9FFE4A7DCBE2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

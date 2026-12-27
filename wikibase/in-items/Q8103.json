@@ -1,0 +1,132 @@
+{
+ "pageid": 41059,
+ "ns": 860,
+ "title": "Item:Q8103",
+ "lastrevid": 306358,
+ "modified": "2026-12-27T05:39:39Z",
+ "type": "item",
+ "id": "Q8103",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Masuda Yoshitsugu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "One of the leaders of the Shimabara rebellion. Father of Amakusa Shiro."
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8103$F1BF874A-016F-4827-AD06-2F66786BFB59",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b5df41ea2ff1d2a64141ac8e1bc72292118845e1",
+     "datavalue": {
+      "value": "Q11581242",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8103$7C421308-F3E7-46D1-B34F-476A8D6884ED",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "adc05956de00e9c3828cdf5b808ff400847868e0",
+     "datavalue": {
+      "value": {
+       "time": "+1583-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8103$7D2F658F-E5A4-4433-9939-38E4B66534D8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "61da2ffcbcfbfe1180769fbefbc23bb63ffff53a",
+     "datavalue": {
+      "value": {
+       "time": "+1638-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8103$C511A113-B2B6-4379-A023-DE8BC9B835B3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "81f823b2a41c2a50bb77a38ad278d232e9796be0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2180,
+       "id": "Q2180"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8103$DE1A2F83-782E-461F-9D53-6C150F971B99",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

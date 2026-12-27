@@ -1,0 +1,174 @@
+{
+ "pageid": 40658,
+ "ns": 860,
+ "title": "Item:Q7702",
+ "lastrevid": 305960,
+ "modified": "2026-12-27T04:50:28Z",
+ "type": "item",
+ "id": "Q7702",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alexey Bobrinsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian military personnel (1762-1813)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7702$B90D6809-CBDF-406C-BFED-DA6BE6FDC3F4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e945f25c79e70d58059e44c287a240bda8ee7de3",
+     "datavalue": {
+      "value": "Q3609589",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7702$17745296-65B6-4AF0-9CF8-4D06050480B5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a1f7e578719ffe15faa4a7c0b9b283b3147b0895",
+     "datavalue": {
+      "value": {
+       "time": "+1762-04-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7702$D1C5ED98-F5FD-49AA-AE01-2B76A3D588A0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0561c38efa1a659faf1f112165051a3fafcc3b7f",
+     "datavalue": {
+      "value": {
+       "time": "+1813-06-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7702$C50C6A9F-7799-4A2F-9C78-CC21BF3A7D7F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8706f3e8721722a0aed37140276878073809a838",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2242,
+       "id": "Q2242"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7702$5A95E395-2704-48D3-984F-046929A49D03",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "29f3451163ed9e84b8c90abf8ac72c2eea062a49",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7423,
+       "id": "Q7423"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7702$5F6D3043-8B11-4C57-8B8D-B182F114DF6E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "999de4ed87d5c548998b782af30dd1302306bc75",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7872,
+       "id": "Q7872"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7702$D4EF01ED-784D-42D8-BD35-5A7C758C7038",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

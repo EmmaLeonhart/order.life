@@ -1,0 +1,148 @@
+{
+ "pageid": 40575,
+ "ns": 860,
+ "title": "Item:Q7619",
+ "lastrevid": 305831,
+ "modified": "2026-12-27T04:34:41Z",
+ "type": "item",
+ "id": "Q7619",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lucius Aemilius Paullus Macedonicus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman general and statesman (c. 229 – 160 BC)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7619$B31FF529-73FA-4EB2-AA31-1258C2FEBCC2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "30a4b4ee4b2e57761d482db399f2fb075e815508",
+     "datavalue": {
+      "value": "Q298168",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7619$BF64F8CD-3B22-4F03-BFB5-CAE8FBBF5E2F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e957135e12db99f542121166b520ea2f7ba192ee",
+     "datavalue": {
+      "value": {
+       "time": "-0160-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7619$68A6E01E-E271-44D1-9A86-DD9DECB2471A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ff85eb8a278adfe67cccd83cb4e0525d076f7aec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7775,
+       "id": "Q7775"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7619$9E8BD1B1-A1EC-4268-8328-CC5D02390718",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5476ce1399016ab8c922863ab88de38fcc9d407f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7647,
+       "id": "Q7647"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7619$B5891677-D985-43F3-BF82-20DE8A99E7A1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cbbf0cdecc391bda04a4c6e5426c61ef6778ee4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7639,
+       "id": "Q7639"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7619$08FFF0AE-7057-44B0-BBDC-188C9922886A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

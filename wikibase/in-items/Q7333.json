@@ -1,0 +1,84 @@
+{
+ "pageid": 40289,
+ "ns": 860,
+ "title": "Item:Q7333",
+ "lastrevid": 304689,
+ "modified": "2026-12-27T02:08:44Z",
+ "type": "item",
+ "id": "Q7333",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caracalla"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman emperor from 198 to 217"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7333$7AA2BB4A-D9E9-4EEF-B094-BCFBAACFFCAF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fa67d2957df4ddfb4dd5eefa2eadc14b75f9817f",
+     "datavalue": {
+      "value": "Q1446",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7333$DC98C846-0F07-4664-8A91-BA7B65AA3D6C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e1a432aaa52e2884340d8b82dfdf97b71ad632be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1660,
+       "id": "Q1660"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7333$0B1C09E8-2111-49C9-90BA-D43843C60018",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

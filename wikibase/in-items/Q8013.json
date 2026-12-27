@@ -1,0 +1,153 @@
+{
+ "pageid": 40969,
+ "ns": 860,
+ "title": "Item:Q8013",
+ "lastrevid": 306739,
+ "modified": "2026-12-27T06:26:07Z",
+ "type": "item",
+ "id": "Q8013",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hannah Ayscough"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Isaac Newton"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8013$E4685776-1B6B-4403-9355-971EE5BDA430",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8305d3259220912c1056f3378ee597e110738e27",
+     "datavalue": {
+      "value": "Q3126832",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8013$B56EFB55-C681-458D-90F2-74CCDF0A89DB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4ca64cca8f3c5ce1397bea4ec0c1ac15d46b3530",
+     "datavalue": {
+      "value": {
+       "time": "+1623-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8013$5A57C783-DAD8-4180-B24A-ECB99FED07CF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "14c28ca19bfb87d33b7bdbcc5b8e8a24d7940b8d",
+     "datavalue": {
+      "value": {
+       "time": "+1679-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8013$96A1A6A1-1CBE-4895-84E9-209BA06070E9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b19c9ceb41345bb4bb93add51ac55b7fb0ecc869",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2168,
+       "id": "Q2168"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8013$76399C08-6E11-4164-A3D8-2FE4CF93DB45",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1a036f104eb623a4ecceba33e87e7fe2519bfdfe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8169,
+       "id": "Q8169"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8013$A1AB0B6E-3C42-4399-87E1-03191949460C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

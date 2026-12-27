@@ -1,0 +1,132 @@
+{
+ "pageid": 41263,
+ "ns": 860,
+ "title": "Item:Q8307",
+ "lastrevid": 306562,
+ "modified": "2026-12-27T06:04:25Z",
+ "type": "item",
+ "id": "Q8307",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabelle de Jaucourt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "sister of Louis de Jaucourt"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8307$AA8EEC0E-EA0E-4A29-822B-FC3E67778D67",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eb4421bf3b37e712e1a9654edd957ebed6282042",
+     "datavalue": {
+      "value": "Q131456929",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8307$E7800AAD-0EDA-4432-A870-739B920B396B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0da616353ffdb177f3de12b25f567d52b1687117",
+     "datavalue": {
+      "value": {
+       "time": "+1703-04-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8307$F17A6B4A-1AEA-4891-A02B-FF4D14634785",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "909a686cde734ba1d5a45fadb9ea124a8d334080",
+     "datavalue": {
+      "value": {
+       "time": "+1783-05-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8307$B5AB3B03-F324-41FE-80A0-E2F2F925EB58",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d0c88121e291484446a33fa0d4bc92721b2bd31b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2240,
+       "id": "Q2240"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8307$C1FFDEE5-872A-4DD1-9A90-E11D3E6E2263",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

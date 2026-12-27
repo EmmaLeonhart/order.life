@@ -1,0 +1,153 @@
+{
+ "pageid": 40567,
+ "ns": 860,
+ "title": "Item:Q7611",
+ "lastrevid": 305815,
+ "modified": "2026-12-27T04:32:39Z",
+ "type": "item",
+ "id": "Q7611",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "George Grenville"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Prime Minister of Great Britain (1712-1770)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7611$D7AA217B-34A9-4955-A9D4-D3300235EB4A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "127f834239b8f30e1ecd033f851074a2a7a90f5a",
+     "datavalue": {
+      "value": "Q244616",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7611$84980396-1DEE-495D-9828-2D3666959516",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "48572858a845bdb50ef1e9ce775d998cb1ddd1ed",
+     "datavalue": {
+      "value": {
+       "time": "+1712-10-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7611$A8CD8F5E-FDE2-447B-8776-CD6D5E1C4EF6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "41e77aa58ed634a281d9f3fea3f367cce1fdde00",
+     "datavalue": {
+      "value": {
+       "time": "+1770-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7611$84DEA26D-94F4-4A03-B281-65B6A73824FF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4e3572f154f115e2af310cf04292a635444277fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7782,
+       "id": "Q7782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7611$E363DB2C-00D0-4D47-8A53-C97C5EFBD24B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "33487728bef3270a651b33df78011d47e3cfb30e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7727,
+       "id": "Q7727"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7611$A443CFDB-B881-4454-ACD9-B27412155169",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

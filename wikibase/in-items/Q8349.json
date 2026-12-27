@@ -1,0 +1,132 @@
+{
+ "pageid": 41305,
+ "ns": 860,
+ "title": "Item:Q8349",
+ "lastrevid": 307129,
+ "modified": "2026-12-27T07:14:06Z",
+ "type": "item",
+ "id": "Q8349",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Guan Ping"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese general serving warlord Liu Bei (died 220)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8349$825E662D-60FB-40E7-A220-F78E4AD792D5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3e21eb21e6f42e01ff13af5c1878309660604ae6",
+     "datavalue": {
+      "value": "Q735481",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8349$550F6EF6-E624-4FD0-A262-FBCD36700EF4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fae35e16b7997e71fe9ba19c24e3c35866115aaa",
+     "datavalue": {
+      "value": {
+       "time": "+0178-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8349$B99A86E4-0428-4361-8629-37E8D5C75725",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "752e44119224164a9d6d820e7a22919338aec959",
+     "datavalue": {
+      "value": {
+       "time": "+0219-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8349$57A5EA82-7669-4F2C-9D43-6143E874D138",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5b0cb99b475ef4ac5ab0b7c325f5b7aade23f9dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1622,
+       "id": "Q1622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8349$1525A25A-540E-4AE2-A22E-D6CF5B15F7AA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

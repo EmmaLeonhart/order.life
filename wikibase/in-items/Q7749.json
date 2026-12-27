@@ -1,0 +1,105 @@
+{
+ "pageid": 40705,
+ "ns": 860,
+ "title": "Item:Q7749",
+ "lastrevid": 306023,
+ "modified": "2026-12-27T04:58:07Z",
+ "type": "item",
+ "id": "Q7749",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Liu Hui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "grandfather of Emperor Guangwu of Han"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7749$02B72417-B65E-47F8-9BFC-99AF4D09ACBB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2efda360986ec0aedcecfce66f5c6bed322ae7d0",
+     "datavalue": {
+      "value": "Q9464873",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7749$3102D8C3-ABBB-4D1E-B47E-8EB19253165D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a2168c5631025781786cf2d4671526874ab774b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7739,
+       "id": "Q7739"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7749$0ECB0916-90F9-4B01-8ABE-FAB01158DBBC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8555d87f4dbcd15e8f5977e1c5294592e77ac834",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7750,
+       "id": "Q7750"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7749$0D6B8C52-515E-4438-AF7E-874EDE507FD3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

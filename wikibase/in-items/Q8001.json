@@ -1,0 +1,129 @@
+{
+ "pageid": 40957,
+ "ns": 860,
+ "title": "Item:Q8001",
+ "lastrevid": 306723,
+ "modified": "2026-12-27T06:24:09Z",
+ "type": "item",
+ "id": "Q8001",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Johann van Beethoven"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ludwig van Beethoven"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8001$535AF3CD-E67F-4B83-8416-A41566DDC912",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "867030233f95b8ebe1b4f8d2f7a8efaa1778d430",
+     "datavalue": {
+      "value": "Q2153541",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8001$08B14A4B-D1F0-4044-81C7-4440444974F4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "13bcf9d3b2d27864f877a185f062178dbf362b8f",
+     "datavalue": {
+      "value": {
+       "time": "+1792-12-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8001$8FEC6123-0655-45E6-AF77-50A4CFB54B13",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "631cb24324a44a5086357bc341c0d226a6f03a11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2407,
+       "id": "Q2407"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8001$2B6A253E-F68E-43E0-9B93-24BC55595E70",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fdf12ef968dbc34b7afeb3557f8e4071bff2675a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8118,
+       "id": "Q8118"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8001$91EA185C-1B75-43AF-8BAD-C5F7B0F15C75",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

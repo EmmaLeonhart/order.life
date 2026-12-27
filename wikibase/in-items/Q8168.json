@@ -1,0 +1,84 @@
+{
+ "pageid": 41124,
+ "ns": 860,
+ "title": "Item:Q8168",
+ "lastrevid": 306423,
+ "modified": "2026-12-27T05:47:42Z",
+ "type": "item",
+ "id": "Q8168",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Examyas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Tales of Milet"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8168$AC00BDD7-97A5-44BB-84FC-3C2B60102939",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7afc7d53bb4d1aca085235e68525b106b5a1b42e",
+     "datavalue": {
+      "value": "Q26237606",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8168$93A69A92-73D0-4076-A28C-4215424F5D1D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eda6946d08b86e0352bf5ea14432b406b666806a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1416,
+       "id": "Q1416"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8168$5EE3D47E-CA04-490B-BC29-94429C2F7A81",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

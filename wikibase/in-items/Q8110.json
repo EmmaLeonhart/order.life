@@ -1,0 +1,84 @@
+{
+ "pageid": 41066,
+ "ns": 860,
+ "title": "Item:Q8110",
+ "lastrevid": 306365,
+ "modified": "2026-12-27T05:40:33Z",
+ "type": "item",
+ "id": "Q8110",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Someshvara"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "12th century Indian king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8110$A8C11ED5-4E66-4401-B842-427A0468A15D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c45ac0ac3fd5a6f7e8405b8e752f545e006f69a9",
+     "datavalue": {
+      "value": "Q12458954",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8110$97EB1C23-28B4-4754-9612-A125E8D1634E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dddf1c5763e5400c47ab86197ca227796618ed9c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1835,
+       "id": "Q1835"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8110$7A994723-0D20-4600-8FF2-C1E291965D8C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

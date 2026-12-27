@@ -1,0 +1,129 @@
+{
+ "pageid": 40495,
+ "ns": 860,
+ "title": "Item:Q7539",
+ "lastrevid": 305913,
+ "modified": "2026-12-27T04:44:44Z",
+ "type": "item",
+ "id": "Q7539",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kata of Georgia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of David the Builder"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7539$F0E22E97-5B6B-45F3-95D2-11E54D69E1D7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cb33cf339fe8400b4e4bb4a48c857df1ca80432c",
+     "datavalue": {
+      "value": "Q2941574",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7539$0A33B58F-6553-4C3D-BFE4-BF165E6B54BD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b1d2b739e6a0c78f8fd1454f7db8baec88d7647d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1840,
+       "id": "Q1840"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7539$1CF016CB-1948-4964-921D-D2F517F5DF6F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2583dad862f9786a7c0712bc80035ddc3a6f7717",
+     "datavalue": {
+      "value": {
+       "time": "+1150-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7539$D97A2439-FC4D-44BD-B537-A030202A83B0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "590233f419e63326923ba3bbd673e9d39af26b3b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7671,
+       "id": "Q7671"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7539$0BF57190-2CCF-4F11-BF1A-4D84A4F60782",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

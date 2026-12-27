@@ -1,0 +1,153 @@
+{
+ "pageid": 40422,
+ "ns": 860,
+ "title": "Item:Q7466",
+ "lastrevid": 305213,
+ "modified": "2026-12-27T03:13:41Z",
+ "type": "item",
+ "id": "Q7466",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Claudia Antonia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of emperor Claudius by his second wife Aelia Paetina"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7466$C05CB314-A2F5-44BD-9D2C-00D0110C23D4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3d829790a2d2365a265b648c351f1e6e939eac76",
+     "datavalue": {
+      "value": "Q255410",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7466$4C166991-AAED-444A-B4D1-53E1948C017D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2bf16277e276854e8a36b284a283b76bebc74dc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1583,
+       "id": "Q1583"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7466$CF89C90A-0E68-40BB-B78F-3B018DD6B206",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9213a25974ca7f4f5517079e540011bb832919b4",
+     "datavalue": {
+      "value": {
+       "time": "+0030-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7466$B47C791F-D30F-499E-BF26-59B9F67FD8A4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e87e3f058839fbc7d2bfcbee1d4c4ce0ba4162a4",
+     "datavalue": {
+      "value": {
+       "time": "+0066-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7466$57E1E857-B62F-4E0F-AAE4-366BBC3AF27C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "14704d645aa8939e687c181a54c8070147d1848f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7526,
+       "id": "Q7526"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7466$CE3ADD1F-9CD1-4899-9B5E-3AB8AA395910",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

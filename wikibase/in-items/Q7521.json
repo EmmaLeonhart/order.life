@@ -1,0 +1,105 @@
+{
+ "pageid": 40477,
+ "ns": 860,
+ "title": "Item:Q7521",
+ "lastrevid": 305066,
+ "modified": "2026-12-27T02:55:32Z",
+ "type": "item",
+ "id": "Q7521",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Deichtine"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Irish mythological figure"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7521$1FFB9A58-6022-4E41-8B3A-A5A52D24FAFB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "674a7f95e15f96f1ec623813eb8768b85c34ff45",
+     "datavalue": {
+      "value": "Q1143084",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7521$9DDC00DB-8A9E-44E0-A23F-A11E5E089B41",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "785c0d220589d683fd49f882b96c20475147bcf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7520,
+       "id": "Q7520"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7521$1512F46C-46D0-47F1-BA0E-3589636E82F5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5cf1409cb62a5670a7851ad98e038fcb730d50cc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1825,
+       "id": "Q1825"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7521$AB5CF35D-7D17-42CF-83A5-AE310BF09311",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

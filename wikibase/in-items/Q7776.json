@@ -1,0 +1,153 @@
+{
+ "pageid": 40732,
+ "ns": 860,
+ "title": "Item:Q7776",
+ "lastrevid": 306048,
+ "modified": "2026-12-27T05:01:19Z",
+ "type": "item",
+ "id": "Q7776",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Naif bin Abdullah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "younger son of King Abdullah I of Jordan (1914–1983)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7776$F44953B8-9A6D-4273-AE82-FB55BCBAFD57",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "315d2e4785fe6e5e155307ff374b686c2574d82e",
+     "datavalue": {
+      "value": "Q12479977",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7776$9E9C731E-3E14-42E8-BA9B-2D01FD10728F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e7c798bb75e508a1ca9f66e58d994d3201f2f811",
+     "datavalue": {
+      "value": {
+       "time": "+1914-11-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7776$095FD61C-EB2C-4E43-B267-9079871CA7DC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a0084e9df164c8989960e9c28e88ff9acbc15564",
+     "datavalue": {
+      "value": {
+       "time": "+1983-10-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7776$D3B097C8-694D-45B9-8121-407E397F7D3C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "baaacb7a9d0871367c24c56503e2b7a8f06205a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7602,
+       "id": "Q7602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7776$66FCE34C-75FA-4884-8170-E28FDEB80F55",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5e6595df66fa83e24f40e1a7bf02662ac6e44d53",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7860,
+       "id": "Q7860"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7776$085B3963-2B26-44F8-BB98-084A95CEA6E9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

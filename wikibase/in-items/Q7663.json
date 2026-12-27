@@ -1,0 +1,150 @@
+{
+ "pageid": 40619,
+ "ns": 860,
+ "title": "Item:Q7663",
+ "lastrevid": 305900,
+ "modified": "2026-12-27T04:43:07Z",
+ "type": "item",
+ "id": "Q7663",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Theodoros II Palaiologos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "despot of the Morea"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7663$0CB8EB44-A0A6-48D2-8637-8E636B6F920D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dbf44ca617977e00558f40aea8a1d8488174b791",
+     "datavalue": {
+      "value": "Q704973",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7663$F998637E-54B1-497B-91C9-B4E65E8C521B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "27c693a97b9dbd2312ad0e944228570fdb920a12",
+     "datavalue": {
+      "value": {
+       "time": "+1448-06-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7663$E91C9A3D-4298-4EFA-ACF8-F4227236C312",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "30a7b50f97e57656e1680044e692021a5a1df8ae",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1947,
+       "id": "Q1947"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7663$FFA03F82-3420-4FC0-A397-A07132F516C9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "62a44f2cbc1f61c36a19a3f79280099adfc8c24c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1898,
+       "id": "Q1898"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7663$0A9CB693-1C0B-4864-B791-CD064A55D59F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "29000fe1a8a0533363dff069edc1889623339f0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7703,
+       "id": "Q7703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7663$F65B996D-97A8-42E2-BF46-1DDC9C21FB1D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

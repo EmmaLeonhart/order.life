@@ -1,0 +1,153 @@
+{
+ "pageid": 40847,
+ "ns": 860,
+ "title": "Item:Q7891",
+ "lastrevid": 305742,
+ "modified": "2026-12-27T04:23:38Z",
+ "type": "item",
+ "id": "Q7891",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vittoria Colonna Malatesta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Lorenzo Onofrio Colonna, count of the Marsi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7891$1BFF0228-ECB8-4495-8045-AE9F3DC9D3D1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c3fb21830e670d48fa2344d2f90d92ef24cb314f",
+     "datavalue": {
+      "value": "Q124419223",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7891$197CA476-85A5-472E-A85F-99F9395FD6B9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3d0e38f75300d32aca959257043a5bdca1125679",
+     "datavalue": {
+      "value": {
+       "time": "+1407-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7891$D36BB9BE-168E-45C7-AFF6-3F1119E7C291",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ee4e119d9f98af5197240042b178b5afe8c59452",
+     "datavalue": {
+      "value": {
+       "time": "+1464-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7891$9A92BA32-ECE1-4EAF-8215-19845A12AD3B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ea554d125ac36dd4a8c86212cc59334efd33e1e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7704,
+       "id": "Q7704"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7891$ACCB85DC-78C0-449F-A01A-7A39C03410CC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d506b9cb337bd728cd3c8a95732a8f57b251f802",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7874,
+       "id": "Q7874"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7891$E5DB7103-C12A-4C92-9A54-FE81D09D45C8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

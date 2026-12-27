@@ -1,0 +1,132 @@
+{
+ "pageid": 41094,
+ "ns": 860,
+ "title": "Item:Q8138",
+ "lastrevid": 306393,
+ "modified": "2026-12-27T05:43:59Z",
+ "type": "item",
+ "id": "Q8138",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Johan van Gogh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Theo van Gogh"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8138$97B30BEC-FDA3-4D3E-BCC1-3580B6337D26",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e28edbe1f992114fe811b613b3c6e3f060164f67",
+     "datavalue": {
+      "value": "Q18016363",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8138$1D2F9998-AAA1-4FE7-900C-64F439ABC25A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a40b9f70b8d5d96bc117a84410a82c00f85c2487",
+     "datavalue": {
+      "value": {
+       "time": "+1922-03-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8138$521267B8-9191-41C0-BE29-C6FD6AD3EA2A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c4d2e8e1f0a293b587f2812fb0658e6e00d66d6d",
+     "datavalue": {
+      "value": {
+       "time": "+2019-02-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8138$096FD50E-9AB5-455A-881E-5E9A3F881FCE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c4f81598e6f87c477a889ef3d6bf867f8ed0c514",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2573,
+       "id": "Q2573"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8138$5A1F9442-1E6F-47E5-9B73-D2A5C5D6EAAA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

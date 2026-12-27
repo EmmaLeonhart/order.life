@@ -1,0 +1,129 @@
+{
+ "pageid": 40556,
+ "ns": 860,
+ "title": "Item:Q7600",
+ "lastrevid": 305797,
+ "modified": "2026-12-27T04:30:28Z",
+ "type": "item",
+ "id": "Q7600",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isaac of Armenia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Armenian saint"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7600$09E03E55-5B08-43A0-9873-6E46187A7B9B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1e4ab4a522455daa9d4f2ac6c67f573fa51fe777",
+     "datavalue": {
+      "value": "Q172480",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7600$EF968E64-E867-4A46-9DB7-BA5BC2658B7E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "108daa7ed5e5d924ce213487caac2bbcc4e11627",
+     "datavalue": {
+      "value": {
+       "time": "+0348-09-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7600$69CE939B-6CE5-4D1E-A34F-762A9AAF17BF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bf3a83faf53f146d33fb57723be85a58b0a60e83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7676,
+       "id": "Q7676"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7600$0970500E-6E98-43CC-AE65-1FD90896FCA2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e1d402e46e5a4dfb0b14307fff5ed0a2ff94dab4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7778,
+       "id": "Q7778"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7600$B4970DCB-5782-4DF3-9F52-3996981F078E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

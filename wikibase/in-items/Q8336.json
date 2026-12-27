@@ -1,0 +1,153 @@
+{
+ "pageid": 41292,
+ "ns": 860,
+ "title": "Item:Q8336",
+ "lastrevid": 307115,
+ "modified": "2026-12-27T07:12:13Z",
+ "type": "item",
+ "id": "Q8336",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alfred Ettinger"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Robert Ettinger"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8336$232918F3-9BDB-4DF5-88F7-D8FF4D4AE3FC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "61c1b553268afd412b783323c31f2ef7c00c66b0",
+     "datavalue": {
+      "value": "Q141454286",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8336$CFF02920-4498-4205-8C1A-1F1B39E7BD72",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b5942e4efd9f8f1a638932ad56647910d056ad6d",
+     "datavalue": {
+      "value": {
+       "time": "+1895-11-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8336$8CE24033-5BBB-4E37-BE5B-6CEBBC546560",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "24c7c5c774259e2efd5d7a605a68da2d849cbd01",
+     "datavalue": {
+      "value": {
+       "time": "+1985-08-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8336$10E7FF0F-E6EB-4616-B738-7407E202E3F3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9e09068935df96ff8d86a79475a58323d5507926",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2774,
+       "id": "Q2774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8336$1CAF2B96-B61D-43BA-BB57-3BD3D1175D5F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bd7b289f44d71079d28175ee75e935a63b2a3b64",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8337,
+       "id": "Q8337"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8336$0D60A679-9597-4EA2-9DC3-B44BF97B39F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

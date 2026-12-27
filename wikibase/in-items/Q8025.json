@@ -1,0 +1,153 @@
+{
+ "pageid": 40981,
+ "ns": 860,
+ "title": "Item:Q8025",
+ "lastrevid": 306755,
+ "modified": "2026-12-27T06:28:13Z",
+ "type": "item",
+ "id": "Q8025",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Juan de Jaso"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Navarrese politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8025$41DCF90B-0B81-4F3D-B160-FEAADBF424A0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3730e875a1637b448078d5e7598e7af9de3bc8f4",
+     "datavalue": {
+      "value": "Q3396289",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8025$A20EC804-ADF4-4990-B2AF-E7CD478ECCF8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "aba9fac9d0c1b95cfd787abed2341355f4e590c6",
+     "datavalue": {
+      "value": {
+       "time": "+1445-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8025$0C15D6DC-FD54-4798-AD85-ECDFADBD57E7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c752dde54140f9d9724504b0634a96171d1ecb4c",
+     "datavalue": {
+      "value": {
+       "time": "+1515-10-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8025$DEBFC4BA-CB1F-4C19-B4B3-0F9EB4BAA972",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "47b63ca475cb30eace1215b6b6c0e22e22d21ec5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2136,
+       "id": "Q2136"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8025$6B5DD0A4-7DD7-41DB-A5A4-369F00A94ECF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "56337566adf1fd9cc5744b1aba47f425f73b00cc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8210,
+       "id": "Q8210"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8025$9B266D7A-7217-4A51-B7A5-352F52C87A03",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

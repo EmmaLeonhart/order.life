@@ -1,0 +1,153 @@
+{
+ "pageid": 40469,
+ "ns": 860,
+ "title": "Item:Q7513",
+ "lastrevid": 305286,
+ "modified": "2026-12-27T03:22:42Z",
+ "type": "item",
+ "id": "Q7513",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "St. Husik I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Catholicos of Armenia and saint (ca. 295/305 - ca. 348)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7513$79B086DB-0A3B-4838-ABF8-BEF07B7A33B7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a636a08da1196d63f5a2a39ed78487aa01ae94e5",
+     "datavalue": {
+      "value": "Q943339",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7513$4C00E7AC-FC30-447B-AEF3-CF4B81EB0E1F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "555bad3eb5b722322801890af56fa0b7f6c4da22",
+     "datavalue": {
+      "value": {
+       "time": "+0350-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7513$E6383A11-6F24-41C7-9134-A033F2BA6337",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "afe7273b230a5abd41bcc0045f5d367a593ac072",
+     "datavalue": {
+      "value": {
+       "time": "+0348-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7513$72FDC6DD-FB0B-4F0F-BC18-8A51B1EBF46B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "665fedb1e0cd54a0ee6ff4d050084cee70ba3bf7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7527,
+       "id": "Q7527"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7513$A4469F96-803C-4F89-9A61-08E8D550A3D2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8d343b04ea715f23cf4d3e7c3b2fb5f985a357d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7566,
+       "id": "Q7566"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7513$0845244B-896D-46C3-9528-F447F5615CC6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

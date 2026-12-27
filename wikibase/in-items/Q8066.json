@@ -1,0 +1,153 @@
+{
+ "pageid": 41022,
+ "ns": 860,
+ "title": "Item:Q8066",
+ "lastrevid": 306802,
+ "modified": "2026-12-27T06:33:51Z",
+ "type": "item",
+ "id": "Q8066",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jack Reagan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ronald Reagan (1883–1941)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8066$100A511C-2E65-42D3-82CD-C4D584723264",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1bf18552c4ed16e2bb46ec6e3d8596b44d479ad7",
+     "datavalue": {
+      "value": "Q6114763",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8066$BA8C78E8-B5E8-424B-9DFE-FE4C3CD4BC8A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2b619ef88fc68a36dbd91a6f50ee95d70f3fd7dd",
+     "datavalue": {
+      "value": {
+       "time": "+1883-07-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8066$4C5365BC-AAB3-4F29-97AA-9F643F6076DC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5ccb956ec7746e09a1a64168b42afeb86a854917",
+     "datavalue": {
+      "value": {
+       "time": "+1941-05-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8066$7C11CA57-EDAE-46D2-A6B9-4F091FC207EE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "981bc69110d1a3d326ede21bb03f662bca02adea",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2572,
+       "id": "Q2572"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8066$21B3FDAC-C4D0-400C-B787-32AA75BB12A7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "833a6bf072ec080b95a87298c7d25def7902cf27",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8083,
+       "id": "Q8083"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8066$D3DF2B17-C8A3-409E-97F7-1126A037950F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

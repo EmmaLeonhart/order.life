@@ -1,0 +1,129 @@
+{
+ "pageid": 40837,
+ "ns": 860,
+ "title": "Item:Q7881",
+ "lastrevid": 306146,
+ "modified": "2026-12-27T05:13:20Z",
+ "type": "item",
+ "id": "Q7881",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hedwig 'die Ältere' z Hazmburka"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Margarethe, Herzogin von Münsterberg and mother of Margareta, Freiin Smirziczky von Smirzicz"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7881$82473A42-0AF8-4DE6-8DC9-09804E7FB73D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bfdff79704a2a37b4b6cb257eb33cfd50a2bdd1b",
+     "datavalue": {
+      "value": "Q108851886",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7881$6CBEC580-B6AC-44E2-9C7D-3AE7654DAE84",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8a7b2a9452d24ca892638bc8392ceca9f45b6357",
+     "datavalue": {
+      "value": {
+       "time": "+1592-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7881$662E4371-CE2F-4CE3-B557-DA220846D5D8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a907191d795c9733c0b7ee92352f918053f62c13",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7880,
+       "id": "Q7880"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7881$A2D0E128-64FA-4618-BE0F-1CEA6E2946BB",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "442615370ec9d9f6b97e5805b2b44538386f71fd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7882,
+       "id": "Q7882"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7881$87C5241F-A34A-4EEE-B7D9-20F793542980",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

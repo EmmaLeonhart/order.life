@@ -1,0 +1,129 @@
+{
+ "pageid": 40939,
+ "ns": 860,
+ "title": "Item:Q7983",
+ "lastrevid": 306701,
+ "modified": "2026-12-27T06:21:23Z",
+ "type": "item",
+ "id": "Q7983",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sak K'uk'"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Maya queen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7983$B57CFDA2-BD50-42C7-B080-4A8F158E7AB8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "85f2a1c64862da11c3f9f14e51af661ea85abc13",
+     "datavalue": {
+      "value": "Q1281693",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7983$FE7A004E-5E63-447C-BE70-B487CC8BDC3B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "07c1772f4941a691a1969fffc664853202321bbf",
+     "datavalue": {
+      "value": {
+       "time": "+0640-09-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7983$AA716959-7E04-4959-9EFB-BE037C7E4931",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "38c2b6be7f45d5f8425b3fbe9626118438fc4f24",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1991,
+       "id": "Q1991"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7983$915F4A75-6BDA-42F0-9513-ABABF5696D9E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4b1c772ef2fee50cea20dfcc18a399e298fb2e05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8034,
+       "id": "Q8034"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7983$ED6BAA38-5670-43DF-B7B8-1016E50A7785",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

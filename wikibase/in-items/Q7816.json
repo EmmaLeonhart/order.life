@@ -1,0 +1,148 @@
+{
+ "pageid": 40772,
+ "ns": 860,
+ "title": "Item:Q7816",
+ "lastrevid": 305667,
+ "modified": "2026-12-27T04:14:31Z",
+ "type": "item",
+ "id": "Q7816",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Evdokiya Alexandrovna Gorbataya-Shuyskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Anastasiya Lykova-Obolenskaya and Patriarch Philaret of Moscow"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7816$D878971E-A784-4CF5-9103-1E35C9BDE659",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9a7cb10b36df26c96f0a6fa60ae646e2ea828e4e",
+     "datavalue": {
+      "value": "Q56260275",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7816$16E9E1CA-0584-49D3-A71B-218ADE5879F5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c75e0c724d06be13b81436f45fb1e113071586b0",
+     "datavalue": {
+      "value": {
+       "time": "+1581-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7816$4A4EE910-98A8-4DF8-9201-C76E825FD0D1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b3e1bb7dc41cc3fee0e4323ccd91cb0fac991a78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7808,
+       "id": "Q7808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7816$42E2F455-3BCC-4B6B-8D43-0F1EFFBBF688",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bea5fc23c0903dc177c6e370b2835c6ed6ddb082",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7499,
+       "id": "Q7499"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7816$55F91BEF-F695-4FB1-8B8C-6680EE47602B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "211f3d35cf734f3a2c012b2a71fe065d42e3a244",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7537,
+       "id": "Q7537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7816$B939448B-E865-4574-BC77-06534332BEC4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

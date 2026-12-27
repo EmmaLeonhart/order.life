@@ -1,0 +1,172 @@
+{
+ "pageid": 40875,
+ "ns": 860,
+ "title": "Item:Q7919",
+ "lastrevid": 306609,
+ "modified": "2026-12-27T06:10:09Z",
+ "type": "item",
+ "id": "Q7919",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tiye"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Great Royal Wife of the Egyptian pharaoh Amenhotep III"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7919$DEA3D866-02B3-41A0-A4F6-95D4932CF2EF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3a615e648649ebee098ab1bb25ff5550037921ab",
+     "datavalue": {
+      "value": "Q152230",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7919$1D8CEFEE-4484-4E74-8330-BCE77500DFCB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ec3693b407ef6d5e419d1b5c6b4a5bc3f27071b2",
+     "datavalue": {
+      "value": {
+       "time": "-1398-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7919$DAA8D76F-1271-4E7E-B119-B6DAB2B9AED1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9f803b3570785b8d67d8c6458d80450e2e419597",
+     "datavalue": {
+      "value": {
+       "time": "-1338-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7919$5C9A9F49-3924-4F94-8809-3F28D675065B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "63f9c284a4f129c6d5d7e60dd9e7b4a9e6138d05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7910,
+       "id": "Q7910"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7919$3CA9ACC8-D804-48A3-A770-D54961C0C160",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "66b98fef80bcd4271aaffbe562e6075b68a4ab62",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1325,
+       "id": "Q1325"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7919$B3809632-D4C9-46E3-9FF8-665DF691A68E",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a8cb301487657a01ca671569da5d098f0df8b139",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7957,
+       "id": "Q7957"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7919$203C9BE2-804B-4CF5-88E8-6D6669DF1C0D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

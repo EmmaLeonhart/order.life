@@ -1,0 +1,105 @@
+{
+ "pageid": 40474,
+ "ns": 860,
+ "title": "Item:Q7518",
+ "lastrevid": 305292,
+ "modified": "2026-12-27T03:23:23Z",
+ "type": "item",
+ "id": "Q7518",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Togarmah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Gomer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7518$BC980701-15C4-4D6E-8287-47924FA8AAC2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0269b04d8da4f806407b0dfd5c900c420e98913e",
+     "datavalue": {
+      "value": "Q1068499",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7518$E159CBC5-8470-40F2-8112-A2A0151BC8E8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e66031e1602ac73bfc4a8edc209294062823aabf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1673,
+       "id": "Q1673"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7518$DD5C64F9-D7DF-4399-8684-DF4F4E792BC0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "41fb99956320f1f6af1e1f8ad2bb9ad56e67b4e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7524,
+       "id": "Q7524"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7518$4167E089-67F0-4DD9-8490-615A73ECAFE1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

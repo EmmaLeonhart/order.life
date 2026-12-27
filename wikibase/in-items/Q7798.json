@@ -1,0 +1,105 @@
+{
+ "pageid": 40754,
+ "ns": 860,
+ "title": "Item:Q7798",
+ "lastrevid": 305649,
+ "modified": "2026-12-27T04:12:22Z",
+ "type": "item",
+ "id": "Q7798",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Prima"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Romulus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7798$4E3BE2A5-E39E-4E05-8E5D-81C4655E0FB0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2197ce485da301ac0c9dddd94926ce25ff19915d",
+     "datavalue": {
+      "value": "Q21188702",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7798$C8EF419C-A0E1-4F5D-89CF-3C5D3536D637",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3102683343ca6c41b3558d7876f94b6e1d01880d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7603,
+       "id": "Q7603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7798$529A6C92-C769-4852-8CE6-49CAD79614D5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f16920d095bb13a5e1ee27e535ffeacf822c1acf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1533,
+       "id": "Q1533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7798$2BBBA948-2199-480F-9B2E-D6440D703337",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

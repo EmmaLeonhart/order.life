@@ -1,0 +1,153 @@
+{
+ "pageid": 40419,
+ "ns": 860,
+ "title": "Item:Q7463",
+ "lastrevid": 305207,
+ "modified": "2026-12-27T03:12:52Z",
+ "type": "item",
+ "id": "Q7463",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of John the Baptist and the wife of Zacharias/Zachary, according to the Gospel of Luke"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7463$06704673-74A7-405A-B553-2CD74EA95259",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4c373ab65840c9b98c02045dad1ad314f00353a8",
+     "datavalue": {
+      "value": "Q235849",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7463$6F197E3B-177F-4493-B858-59ED27D1B30D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ed24b74913032b5277fcd125faedebf9c9a838e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1563,
+       "id": "Q1563"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7463$348CDD44-D3EF-46EE-A9E0-233ED7CE6E05",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "73304cc8142b9b1219e0094008637add2f8e1b7c",
+     "datavalue": {
+      "value": {
+       "time": "-0100-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7463$6C523882-8F4F-415F-9E33-5014C6128B79",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bd8e3532dd896baaa7dd45676927e34f04128ce6",
+     "datavalue": {
+      "value": {
+       "time": "+0100-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7463$C7558595-2B36-4A26-9AE0-20C128BA632D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "22e90cf401d4bb5de2465a3c5e829be2d35099c2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7557,
+       "id": "Q7557"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7463$6044503D-5A90-4896-8FEF-F8C1BC2E3141",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

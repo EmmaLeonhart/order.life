@@ -1,0 +1,132 @@
+{
+ "pageid": 41008,
+ "ns": 860,
+ "title": "Item:Q8052",
+ "lastrevid": 306307,
+ "modified": "2026-12-27T05:33:20Z",
+ "type": "item",
+ "id": "Q8052",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elias Cornelius Boudinot"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Cherokee politician (1835-1890)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8052$B7BB44E6-D6AC-41B9-9E8B-6D013FBDDE7D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72c012ad003fac305caa5fdaf89e3012f4145a8c",
+     "datavalue": {
+      "value": "Q5360472",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8052$EC311F40-DC23-4CE3-9EF7-9D044F1BFB4E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7580a82499d82569491c86ed78fc1bc560cd888d",
+     "datavalue": {
+      "value": {
+       "time": "+1835-08-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8052$D93D3A2B-610E-4522-AB09-62273FF70FF7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d526b1e7d024a1e40e1bd68fab540d16d577dfe6",
+     "datavalue": {
+      "value": {
+       "time": "+1890-09-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8052$13899B3A-8805-49AD-A964-F605E0DA8100",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "44fc0dba9756ff6f63cebdef7d4b2cf454041da3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2045,
+       "id": "Q2045"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8052$8D206D56-21D5-4FA9-B2E8-036C502BE1BD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

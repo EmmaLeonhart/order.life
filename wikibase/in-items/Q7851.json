@@ -1,0 +1,172 @@
+{
+ "pageid": 40807,
+ "ns": 860,
+ "title": "Item:Q7851",
+ "lastrevid": 305702,
+ "modified": "2026-12-27T04:18:50Z",
+ "type": "item",
+ "id": "Q7851",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Randolph Keith"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "F; born 1737 April 28; died 1809 September 19"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7851$A107D4C8-C843-49BA-9C59-5836631F5A6C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b21e574cbac5c52c53ad50d331f500a3f50baa8f",
+     "datavalue": {
+      "value": "Q87157017",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7851$650788D0-C98A-40DC-BC16-D804E389647C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "edba5e0f71b09cf850273f240e89813ed7e3d8ab",
+     "datavalue": {
+      "value": {
+       "time": "+1737-04-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7851$C1C787AB-A77E-4B1E-8AA0-E52473221429",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1ee5f8cf729bb4f673522f171c62c0b0dab8cb2b",
+     "datavalue": {
+      "value": {
+       "time": "+1809-09-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7851$7100B65F-0B53-44E5-8EF5-6234F727A9A8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c1729a063889009d2b1c75530dcbe8e5d3200b7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7783,
+       "id": "Q7783"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7851$CC738E04-9E2F-444C-B442-E59254D7988D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2dffcb0eea03c37caba1ae8e4915cfd5f6a54909",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2059,
+       "id": "Q2059"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7851$B504C4EE-1ED6-418A-BC2A-05CBCF85FD2B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "5b614a2ed248bf8aca4d1082408a8cbe9251c5be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7850,
+       "id": "Q7850"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7851$0E508517-8B35-4683-85F5-BC0F2263982B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

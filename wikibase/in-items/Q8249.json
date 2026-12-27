@@ -1,0 +1,84 @@
+{
+ "pageid": 41205,
+ "ns": 860,
+ "title": "Item:Q8249",
+ "lastrevid": 306504,
+ "modified": "2026-12-27T05:57:26Z",
+ "type": "item",
+ "id": "Q8249",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gabriel Mugabe Matibiri"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mugabe"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8249$974344C4-5604-4825-8C85-B125A818E787",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c537e93dd02083a50c443e7853eb422e20f59c75",
+     "datavalue": {
+      "value": "Q106342703",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8249$072E179F-A156-4A4E-A718-74C77278CA8E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c0d71cd348e1f05dffd2759de411ef39385737d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2713,
+       "id": "Q2713"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8249$4015ECFD-3A0E-4B4F-B311-E9F2CF01DE06",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

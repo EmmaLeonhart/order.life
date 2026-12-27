@@ -1,0 +1,153 @@
+{
+ "pageid": 40771,
+ "ns": 860,
+ "title": "Item:Q7815",
+ "lastrevid": 306095,
+ "modified": "2026-12-27T05:06:58Z",
+ "type": "item",
+ "id": "Q7815",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anna Maria Shipley"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "spouse of Sir William Jones, 1748-1829"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7815$DEBDFE9F-781D-444D-99B2-33516925741F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "219f7851afe3a009325a2f2deb7bfe8f5ea7269a",
+     "datavalue": {
+      "value": "Q56179343",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7815$E9228533-F0BC-449C-A154-48638392B0A0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f18fd0f6f40b07bb81d91ed362d21e75b07e4c8a",
+     "datavalue": {
+      "value": {
+       "time": "+1748-12-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7815$6A0BC46A-FCD3-49E9-96A6-66E7218604C7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dabbe37acf379a7e2f01a86791b8eb3867334111",
+     "datavalue": {
+      "value": {
+       "time": "+1829-07-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7815$6E7B61A6-A807-4FB0-80A6-1630870AB1AF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "240524b3a9c98b92db01df1c4230a006affb1ac0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2267,
+       "id": "Q2267"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7815$28F305C4-FA3D-4627-A0C0-4F810658A4FF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9baabb4de36a1b2c1fcf9300d798faa69fd2cd79",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7845,
+       "id": "Q7845"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7815$386BBA92-306C-45B1-B2FC-AE7F917CB821",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

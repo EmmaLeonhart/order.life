@@ -1,0 +1,129 @@
+{
+ "pageid": 40450,
+ "ns": 860,
+ "title": "Item:Q7494",
+ "lastrevid": 305039,
+ "modified": "2026-12-27T02:52:21Z",
+ "type": "item",
+ "id": "Q7494",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ptolémaïs"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Lagid princess; daughter of Ptolemy Soter, fifth wife of Demetrius Poliorcetes"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7494$8826C211-34E1-4AF8-B08E-78315B2E4DEE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9de3cafb71d70017dfa83161747fa26ff9707c49",
+     "datavalue": {
+      "value": "Q469070",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7494$2DC7968A-12C5-4971-8582-B8BFC79F8AD7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "807f93fceae7102a6ab2a6e93bec22c1c8b28a60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7428,
+       "id": "Q7428"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7494$C1498DE2-F53B-4178-ADA2-57E3132D54E5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cea2bb02d7ae3ef216e1a545bca93e82c1607250",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1521,
+       "id": "Q1521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7494$F9DDBB97-162A-46E5-B786-D7CEC7A4D9F0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4efe815d3ae061e24d467d78611a1d4cb884b054",
+     "datavalue": {
+      "value": {
+       "time": "-0357-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7494$83CEEF15-7A0A-421C-98FA-EC9AD214E394",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

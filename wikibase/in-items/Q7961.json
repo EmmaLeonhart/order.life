@@ -1,0 +1,153 @@
+{
+ "pageid": 40917,
+ "ns": 860,
+ "title": "Item:Q7961",
+ "lastrevid": 306216,
+ "modified": "2026-12-27T05:22:05Z",
+ "type": "item",
+ "id": "Q7961",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tagawa Matsu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Taiwanese Hero (1602–1647)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7961$9931F629-E942-44F1-98AD-CF3D000DE390",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7abb91cf53bc1a581a5e1dd863aa093620d18ba9",
+     "datavalue": {
+      "value": "Q699779",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7961$083D1BE8-2023-4853-83F7-198F86D010CA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "801bdf322d10f6afcdbe5cbf73af99b61b81b70f",
+     "datavalue": {
+      "value": {
+       "time": "+1602-10-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7961$7C9D8B44-E5C8-435C-ABF9-7B8E1C26AF62",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "440ff14de37e8ac594711cd894b16ab360fa4417",
+     "datavalue": {
+      "value": {
+       "time": "+1647-01-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7961$9FBDB9E3-8AE8-4314-A072-FCEB23CAAC10",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "cf8f1bc9d3de4fe97372874037976e002faaa40e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7959,
+       "id": "Q7959"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7961$9DC69B76-5C1D-4552-AE91-23F382C0623B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "701212b76efada694c21534a042197945a372358",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2190,
+       "id": "Q2190"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7961$6253C469-CC42-4F17-A188-9E72C37D6A56",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

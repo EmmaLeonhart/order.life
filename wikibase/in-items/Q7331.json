@@ -1,0 +1,130 @@
+{
+ "pageid": 40287,
+ "ns": 860,
+ "title": "Item:Q7331",
+ "lastrevid": 304639,
+ "modified": "2026-12-27T02:00:31Z",
+ "type": "item",
+ "id": "Q7331",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Botry's parent"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "child of Puccini, in the Gaiad"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7331$99C5AF6B-6D14-4F90-858E-C317EB5A79F8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "497b47708587359aa4c39e8f60aab8c15f53e28c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 979,
+       "id": "Q979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7331$42282338-BA97-436B-BA29-B0DE58C7C6EE",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "602f57ece9ddc3c8ce3fd86712d1d8e8da601d67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2975,
+       "id": "Q2975"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7331$88D64E03-1C87-4BFF-B677-ECE67FE2E089",
+    "rank": "normal"
+   }
+  ],
+  "P90": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P90",
+     "hash": "9138fa2b8ecf02924c747c0fb311bff2ee6aa41f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 979,
+       "id": "Q979"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7331$49523A12-AA60-47F6-A1C2-970AA972918B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "445997eeb678dd42159ba9daafd2ac4edf122650",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 980,
+       "id": "Q980"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7331$002A3CE7-947B-4DBF-96D5-2DB6A6D84144",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

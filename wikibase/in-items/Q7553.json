@@ -1,0 +1,153 @@
+{
+ "pageid": 40509,
+ "ns": 860,
+ "title": "Item:Q7553",
+ "lastrevid": 305098,
+ "modified": "2026-12-27T02:59:35Z",
+ "type": "item",
+ "id": "Q7553",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabel de Tolosa Cortés de Moctezuma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Spanish noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7553$16167378-9F21-4CB5-8534-B1C0F2A94A3B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8121057dde4a53b9900c2bbac56f341b73279be0",
+     "datavalue": {
+      "value": "Q6077821",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7553$C67806C6-143B-4A54-9892-311371BDA93F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9929c6d2fcba47ec1f2a0e3850a0fbd7be8a681c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7514,
+       "id": "Q7514"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7553$C8E8823A-D48D-4505-8E7D-9CC4572DEB93",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "60700c022f0fc533ac85228638f06bb2c7f6ec34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2019,
+       "id": "Q2019"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7553$1D7D57FC-7980-4491-BFA3-CF09D7D83241",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c2efeffa8ea558fe8eabab7a1da388e0319918e2",
+     "datavalue": {
+      "value": {
+       "time": "+1568-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7553$6502788D-1B99-4775-A246-4AAC1F9D84DF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fe3a3ec19f34d313881a7861b1d9f2fefff3f642",
+     "datavalue": {
+      "value": {
+       "time": "+1620-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7553$6D40E58C-3936-4B34-84AF-132F9FD09F47",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40942,
+ "ns": 860,
+ "title": "Item:Q7986",
+ "lastrevid": 306241,
+ "modified": "2026-12-27T05:25:13Z",
+ "type": "item",
+ "id": "Q7986",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "King Zhuangxiang of Qin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of the Qin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7986$052D585F-F1E9-4D2A-890C-D6BF5A35A5D3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "12a1469c11b1c86d3125ad25a13d8475687c97c1",
+     "datavalue": {
+      "value": "Q1327607",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7986$14EEDBE3-CBE8-4025-AFBA-52E58A8372ED",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e90e084f0116a5b65de10f01b9293f8452a89286",
+     "datavalue": {
+      "value": {
+       "time": "-0281-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7986$19C939D6-A897-4C94-A70D-6E75BB168275",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "27e6e06c2b0539ef868ff15391f30d61ec7e414e",
+     "datavalue": {
+      "value": {
+       "time": "-0247-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7986$3F02BE6E-0F7B-492B-8508-BE4D0B805425",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "50df7b6f2c24adc5cf8e2709c4b859a00bae916e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7974,
+       "id": "Q7974"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7986$C323D149-2325-4BDC-AAE1-55A27081C169",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b122146f8c9c7280831dd295ee7b1be4fcd80885",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1546,
+       "id": "Q1546"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7986$175D9C49-0A89-487B-A580-7E37AE37820D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

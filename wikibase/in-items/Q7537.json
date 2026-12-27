@@ -1,0 +1,169 @@
+{
+ "pageid": 40493,
+ "ns": 860,
+ "title": "Item:Q7537",
+ "lastrevid": 306097,
+ "modified": "2026-12-27T05:07:13Z",
+ "type": "item",
+ "id": "Q7537",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nikita Romanovich"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Grandfather of Czar Michael I of Russia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7537$C9397631-3A1B-4B37-A38E-5BD48AB57E83",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dfb03e7a2cf6c4a42c6da553ea4486fc97dabc05",
+     "datavalue": {
+      "value": "Q2328037",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7537$9539B547-EB18-46B1-BE51-B712B53DF5F9",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "530d366f930d1ce462907d0db43dd0fbeadcedcd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7469,
+       "id": "Q7469"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7537$ABFBE7DC-4234-4EF9-AAF9-F046DFF2CA8D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bea5fc23c0903dc177c6e370b2835c6ed6ddb082",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7499,
+       "id": "Q7499"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7537$4F5C6224-44BB-458A-BD7C-4EE9C7E04D4A",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b3e1bb7dc41cc3fee0e4323ccd91cb0fac991a78",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7808,
+       "id": "Q7808"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7537$EB388372-B876-4AB4-A02A-5B2490C34EA4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fc37c824596d9f4ece8c5d9a9f7c72a0afa6ed65",
+     "datavalue": {
+      "value": {
+       "time": "+1520-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7537$DF28E8CB-F69C-4488-89E2-59F085E2C33B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f841e08759736aea0371003afc83468b4c6dbe59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7816,
+       "id": "Q7816"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7537$EEB3ED57-529D-485D-8473-F0996975EBB0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

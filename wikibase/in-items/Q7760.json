@@ -1,0 +1,151 @@
+{
+ "pageid": 40716,
+ "ns": 860,
+ "title": "Item:Q7760",
+ "lastrevid": 306036,
+ "modified": "2026-12-27T04:59:43Z",
+ "type": "item",
+ "id": "Q7760",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kanshūji Haruhide"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "court noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7760$D673F008-7401-40AE-AA36-02781A74B729",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "331186e3ec0926637aafa8ab0de0f7b62e361d3d",
+     "datavalue": {
+      "value": "Q11400602",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7760$4B64F005-5057-4C9F-9663-1F64CAA98B78",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8260db894a6a296c2afb7ad42a9b77b9820e031a",
+     "datavalue": {
+      "value": {
+       "time": "+1523-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7760$E0F448C2-B339-4A36-BF7D-2A4C496FAEEE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "df315be90f1f4330f453569137c1afddce25f9b9",
+     "datavalue": {
+      "value": {
+       "time": "+1577-01-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7760$D1C42AAA-081D-498D-9D3E-15F28C167E60",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0d2540bd0f0445983121e42859b2d71865059c89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7761,
+       "id": "Q7761"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7760$9C1D03F2-8EBB-4EC0-A777-2EF5F61F6B56",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0fb29711c0e4c428b71eeb277ec569bcc0d8d57a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7807,
+       "id": "Q7807"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7760$98DF0F25-2D13-415D-82C9-D06AC176E404",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

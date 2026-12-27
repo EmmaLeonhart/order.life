@@ -1,0 +1,153 @@
+{
+ "pageid": 41024,
+ "ns": 860,
+ "title": "Item:Q8068",
+ "lastrevid": 306323,
+ "modified": "2026-12-27T05:35:19Z",
+ "type": "item",
+ "id": "Q8068",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joseph Smith, Sr."
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American religious leader"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8068$16C8A2C0-C8E0-4711-B0ED-18CB4F393B39",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "28985959f76bc61d3f11038fa6f095f47894ba87",
+     "datavalue": {
+      "value": "Q6181938",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8068$823D48A3-41CB-48DD-A2FD-5B4F722C8F2C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "485dfd670155eadd8e2956941f1e2ae37b18268c",
+     "datavalue": {
+      "value": {
+       "time": "+1771-07-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8068$F270D44B-F5ED-401F-B617-D543BE14C90A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bfe0ad0419e6838804f1a2587e8a01571bf3ac34",
+     "datavalue": {
+      "value": {
+       "time": "+1840-09-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8068$1AEEBD97-D97E-498F-8371-7979814A4D36",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9091485ecf2269f764d4c479bd5fbf4af8154f58",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8048,
+       "id": "Q8048"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8068$D4E74EC4-715B-4ACD-B0D8-9532A48E5152",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "960ea5462572d1206c08e963991110258c7c06eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2057,
+       "id": "Q2057"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8068$E13F84D7-D949-4715-A037-7CAC137922D0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

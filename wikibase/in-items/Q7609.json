@@ -1,0 +1,129 @@
+{
+ "pageid": 40565,
+ "ns": 860,
+ "title": "Item:Q7609",
+ "lastrevid": 305811,
+ "modified": "2026-12-27T04:32:10Z",
+ "type": "item",
+ "id": "Q7609",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eadgyth"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen of Germany from 936 to 946"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7609$7938A0CF-7700-4574-B83D-7BC7C365DC9B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "290830625241980a4bf152cda9b6aceb36a77d68",
+     "datavalue": {
+      "value": "Q237510",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7609$E96244B5-9BBC-498B-87EB-A00D9A3945F1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7d9b94d2cb25e18acde0003ab2f3caf0b1b9b832",
+     "datavalue": {
+      "value": {
+       "time": "+0910-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7609$E25BA982-160A-4078-9DB1-2BE330AAB48C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bbec3adacf93a4ba1a0804b47260c7bbc5b5ea64",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1904,
+       "id": "Q1904"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7609$2FD5E325-27CC-48B0-BB06-858ACEFC62F1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "173183e14c90166ea28a43d7fe3ce3681786bdfd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7691,
+       "id": "Q7691"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7609$FBFC7BD8-900A-4585-9AA1-2AF99CEFB2DC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

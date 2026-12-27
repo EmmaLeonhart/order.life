@@ -1,0 +1,153 @@
+{
+ "pageid": 40356,
+ "ns": 860,
+ "title": "Item:Q7400",
+ "lastrevid": 305423,
+ "modified": "2026-12-27T03:44:19Z",
+ "type": "item",
+ "id": "Q7400",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Taira no Tokuko"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "empress consort of Japanese emperor Takakura"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7400$D7315226-816E-4E10-B92B-FCDD4E5E1992",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bd03422ab71da27dc57de1caf7219acf99a8c406",
+     "datavalue": {
+      "value": "Q3315855",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7400$BABECC0C-547B-4BCD-BE0D-FF2E5D3D0659",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "81a15040df2043cb1ec2c60c253e2e78cdcc0c21",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1797,
+       "id": "Q1797"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7400$5E197558-335A-44A5-8A19-82FC06F8A5C7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bd73a575ab10a1c9342e5bceacf6832661c141c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1799,
+       "id": "Q1799"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7400$3F9F4252-B321-42E5-B66F-B65D165585B1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7e99efebf445d3f88a84617f2473f1d12473a747",
+     "datavalue": {
+      "value": {
+       "time": "+1155-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7400$80164066-C6CE-4B84-BDDC-2A48DC080F62",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "86c06902eaf9418143929514a936a35b5b25ff81",
+     "datavalue": {
+      "value": {
+       "time": "+1214-01-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7400$BF51F0B5-1E9A-4C37-A6CB-417E3B2A6E7F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

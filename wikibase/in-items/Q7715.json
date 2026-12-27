@@ -1,0 +1,153 @@
+{
+ "pageid": 40671,
+ "ns": 860,
+ "title": "Item:Q7715",
+ "lastrevid": 305980,
+ "modified": "2026-12-27T04:52:53Z",
+ "type": "item",
+ "id": "Q7715",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abd Allah ibn Abd al-Latif Al al-alSheikh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sunni Muslim scholar (1848–1921)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7715$24EAEDF8-48E8-4756-90F2-DB1337649337",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "450ee79309abe84e46087bb4c490ff8f32c3e9ee",
+     "datavalue": {
+      "value": "Q4664538",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7715$0027E328-2B5D-43D9-9C6D-5238F65F46BD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c925d05c099f2aeaf9e8a55874c2a74d4ac1132a",
+     "datavalue": {
+      "value": {
+       "time": "+1848-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7715$34A6C33E-9C7E-47CB-9E59-17298FD65A29",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5b59125f2266bc208e6e4e036b7a9ed84da68be5",
+     "datavalue": {
+      "value": {
+       "time": "+1921-12-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7715$07681D76-37AA-4362-87D6-42FC06A11ADE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5c5f5c5cf4ab082253e71fcac00774d878e75da4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7738,
+       "id": "Q7738"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7715$0EB8B7DE-9ED3-4878-B2BD-52A379333D0C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bcd5a059bc5a0b5068b43bf445c9514cab140db3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7804,
+       "id": "Q7804"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7715$20B9FBBD-B934-4F35-A4E2-D96ED3114400",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

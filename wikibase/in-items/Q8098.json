@@ -1,0 +1,84 @@
+{
+ "pageid": 41054,
+ "ns": 860,
+ "title": "Item:Q8098",
+ "lastrevid": 306353,
+ "modified": "2026-12-27T05:39:01Z",
+ "type": "item",
+ "id": "Q8098",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saeki no Tagimi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Kūkai"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8098$C95DED02-7613-4CB5-8773-681EF8852CD6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8e2b43248ada5a5049842aa22e62dc3136c2b7c9",
+     "datavalue": {
+      "value": "Q11382869",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8098$7B72E432-E137-4731-9CE0-05342E049D3E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1fb1d1c775a168e9370b8f643854b8cfb61059b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1800,
+       "id": "Q1800"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8098$7B880C8B-A062-45AE-9828-597A440808EA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

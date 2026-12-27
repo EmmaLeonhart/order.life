@@ -1,0 +1,153 @@
+{
+ "pageid": 40529,
+ "ns": 860,
+ "title": "Item:Q7573",
+ "lastrevid": 305118,
+ "modified": "2026-12-27T03:02:04Z",
+ "type": "item",
+ "id": "Q7573",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jakha Gambhu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Sorghaghtani Beki"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7573$FA5CBC3C-4598-4C75-952F-D6370C091795",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e5885842e068ec4f97e63e5ebbcb029f3725c2dd",
+     "datavalue": {
+      "value": "Q23953751",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7573$BC402E11-C8F5-4A1B-940B-B09D44543160",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cd27629c462b8bb57321d1b67f229c809e59ebf6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7473,
+       "id": "Q7473"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7573$FAD19E1B-89FE-4524-B099-7408CA3BDEDE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cf5ef971588300635c81884dd5d09c8195ac4080",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1869,
+       "id": "Q1869"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7573$1356CA3B-AC85-44A6-9959-392663F4A509",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "557ae732a5a6d5b6080d22efc5eceaeac705e4c3",
+     "datavalue": {
+      "value": {
+       "time": "+1150-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7573$CF506F45-BB94-4FFF-815D-242AF902733A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6a2ccab549b0239ec2b9e8260e2ac808f1b406c7",
+     "datavalue": {
+      "value": {
+       "time": "+1204-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7573$421A9B7B-A90F-41B4-B1AD-B8792E7BE08D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

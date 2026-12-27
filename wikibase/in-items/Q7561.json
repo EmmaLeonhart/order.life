@@ -1,0 +1,105 @@
+{
+ "pageid": 40517,
+ "ns": 860,
+ "title": "Item:Q7561",
+ "lastrevid": 305367,
+ "modified": "2026-12-27T03:32:24Z",
+ "type": "item",
+ "id": "Q7561",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kisagaihime and Umugihime"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Goddesses of Clams"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7561$61ADCC92-B7EF-49ED-B332-F3CD1E02886F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2379fb916228689022a16916ffe9ccf087380474",
+     "datavalue": {
+      "value": "Q11296639",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7561$FBD8B94F-7BA4-4B80-959B-0AC48C3E5604",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "076b702c7f4304985acec0f89b2b2e09b6afe1c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2753,
+       "id": "Q2753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7561$4CDD0BC5-2456-413C-8027-64FB0A0E7D25",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "15122462e18fb0733fcb1596c921f222f3102f18",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7580,
+       "id": "Q7580"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7561$36BD654E-812B-4AF1-AB26-D1F733896F93",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

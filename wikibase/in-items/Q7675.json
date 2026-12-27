@@ -1,0 +1,172 @@
+{
+ "pageid": 40631,
+ "ns": 860,
+ "title": "Item:Q7675",
+ "lastrevid": 305920,
+ "modified": "2026-12-27T04:45:36Z",
+ "type": "item",
+ "id": "Q7675",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles de Morny, Duke of Morny"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French statesman (1811-1865)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7675$D4471D1F-CCE7-4ED9-8E81-180532D20889",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d44b4d7d56a9cbc021b8774d072eddb17a271b49",
+     "datavalue": {
+      "value": "Q965335",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7675$5149A075-8784-44D3-B3CB-23949F562CBF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "85e0527717e0a7b31f2718c63394b66dfd8a60b7",
+     "datavalue": {
+      "value": {
+       "time": "+1811-09-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7675$316FC4F5-0789-4DD8-B79D-7273525F14C4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7460cc923ebf92a9f3ea875267e04024e6c34011",
+     "datavalue": {
+      "value": {
+       "time": "+1865-03-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7675$80D2E781-DC20-4412-9C54-C235DAA76334",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a1df04d63ae698e3f98d56aef4d472705750b245",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7354,
+       "id": "Q7354"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7675$772F45C9-93C1-40E0-922E-E049B1D9FEA0",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4cdb100e3a7b4132a2d1e1c45c56bf355d655a05",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2315,
+       "id": "Q2315"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7675$3B8FF052-68D1-48F7-B773-1D6E9F47A001",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4f52d3909c5da651c9962e2339ef867a61579281",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7685,
+       "id": "Q7685"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7675$C6EDD6A7-BFE9-4DCA-9457-99787168487A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

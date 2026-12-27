@@ -1,0 +1,153 @@
+{
+ "pageid": 40607,
+ "ns": 860,
+ "title": "Item:Q7651",
+ "lastrevid": 305879,
+ "modified": "2026-12-27T04:40:40Z",
+ "type": "item",
+ "id": "Q7651",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ashikaga Yoshizumi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "11th shōgun of the Ashikaga shogunate of Japan (1494–1508)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7651$02EFC6B2-5F9A-4528-82C4-71070FFB3745",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1db3bfff7023176b6728b044861a4e2e12989016",
+     "datavalue": {
+      "value": "Q466281",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7651$E2D54675-5EF8-420A-9A89-EDA55B4C142C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "37dfa85a4a7adaa4bd04a8217d1ab3161741d183",
+     "datavalue": {
+      "value": {
+       "time": "+1481-01-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7651$9E352F23-5D28-4134-8ED4-9F1CC785B3C2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "17cbaea1fd8750a25851548cdea3a3e46125958d",
+     "datavalue": {
+      "value": {
+       "time": "+1511-09-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7651$18964255-9FE8-40FA-975D-266151A2EB20",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2c4bcc4e5e662ff28a71cb8fff0e6502fbb4e63f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7768,
+       "id": "Q7768"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7651$99D027F2-0A19-41BE-AA02-A1178D5D6DF9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c782ff24e4595124edf8a2a2f8f2146a2a951dca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7720,
+       "id": "Q7720"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7651$FB23E118-2CB7-4AD5-B692-260F1BF37B22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

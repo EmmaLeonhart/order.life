@@ -1,0 +1,132 @@
+{
+ "pageid": 41032,
+ "ns": 860,
+ "title": "Item:Q8076",
+ "lastrevid": 306331,
+ "modified": "2026-12-27T05:36:17Z",
+ "type": "item",
+ "id": "Q8076",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Motoori Haruniwa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese linguist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8076$3297E8D1-9881-474F-9D55-81996DF9F09D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "db336b8626bce17366dd7fe87498625b088ee4b3",
+     "datavalue": {
+      "value": "Q6537795",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8076$1DE3AB58-6C7D-409B-B27D-AD3A38B5352A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c9b1d658673ea4c1a8daec4c97c5cd1fafa6b900",
+     "datavalue": {
+      "value": {
+       "time": "+1763-03-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8076$64E3D318-8BC0-4537-891D-E6366760E309",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bd0a581121469db6459608a01b96362da3a07bcc",
+     "datavalue": {
+      "value": {
+       "time": "+1828-12-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8076$5AECD4A3-CC40-46D2-8115-C99F78A7F471",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b1498504e41f5ddba0e41c1f8ad8161c565b3e82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2281,
+       "id": "Q2281"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8076$CAC1AA3F-DC56-4709-A799-229CDF5ACCC6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

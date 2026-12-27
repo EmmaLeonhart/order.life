@@ -1,0 +1,174 @@
+{
+ "pageid": 40299,
+ "ns": 860,
+ "title": "Item:Q7343",
+ "lastrevid": 305769,
+ "modified": "2026-12-27T04:27:07Z",
+ "type": "item",
+ "id": "Q7343",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Princess Alice of the United Kingdom"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Grand Duchess of Hesse and by Rhine from 1877 to 1878"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7343$B96A913A-DD11-47E8-890B-46E904C700D2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4bac807f084773f6a84d7216d703ff75db4e4ac8",
+     "datavalue": {
+      "value": "Q155566",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7343$AB4597BA-0BAF-425C-9493-F83DFB63C26B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "51af485066cb7d592f57e56afe0bdd85eae35d63",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2314,
+       "id": "Q2314"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7343$C9A53DC4-4083-4C03-9334-30F991068DC7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a5f29d77fa444648e651f9e2092c584f0af43b2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2390,
+       "id": "Q2390"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7343$F704A170-0342-48B5-99FC-B38C432A82F1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a0a6552b89ffe5efb6aeb6a8f63101ad1a8963cb",
+     "datavalue": {
+      "value": {
+       "time": "+1843-04-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7343$2F04190E-BE76-46A1-A1CD-07B9542AE4BB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cfadeac161da5bf8c47046acdc9dbf0d51793633",
+     "datavalue": {
+      "value": {
+       "time": "+1878-12-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7343$3F09DB49-A4AE-4FCE-97D6-181236CBF6F5",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "ab9c561b935f987169023a76888b18585a394398",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7585,
+       "id": "Q7585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7343$8C9471CA-53EB-40EC-901F-ACF3D2B02F6B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

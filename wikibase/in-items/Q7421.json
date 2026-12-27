@@ -1,0 +1,153 @@
+{
+ "pageid": 40377,
+ "ns": 860,
+ "title": "Item:Q7421",
+ "lastrevid": 305129,
+ "modified": "2026-12-27T03:03:25Z",
+ "type": "item",
+ "id": "Q7421",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emperor Wen of Han"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of the Han dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7421$E6C3EA5F-D717-412C-8278-2EAA5A0B8267",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a0b06e6887d388adf23ed5b7d7f862cb50c12b7e",
+     "datavalue": {
+      "value": "Q7221",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7421$BC764BD5-EA25-4504-A017-B144D22AD909",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "227d64f5dc304519ef84624267ed1c2bd7a4fa2f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1550,
+       "id": "Q1550"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7421$2BC30CC2-CDB8-4BB8-91E0-8229E9463A23",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d33acd1a877e53ab4a91ffb861d1f9c9a5ecf657",
+     "datavalue": {
+      "value": {
+       "time": "-0203-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7421$D302D417-3277-4A7A-8C55-63A8B154CBDE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fb08df665d72f6758b813ad17d487d85ac73b8b4",
+     "datavalue": {
+      "value": {
+       "time": "-0157-07-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7421$4AAFC2DB-2271-499F-8FB9-C81EE53256DF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d72815b6eb80a42a87e76be7ef1a9fbb93237262",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7422,
+       "id": "Q7422"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7421$E183DFAB-B3B6-4C3D-BCFA-26DD5960114A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

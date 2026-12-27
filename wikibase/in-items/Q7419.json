@@ -1,0 +1,105 @@
+{
+ "pageid": 40375,
+ "ns": 860,
+ "title": "Item:Q7419",
+ "lastrevid": 304775,
+ "modified": "2026-12-27T02:19:11Z",
+ "type": "item",
+ "id": "Q7419",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Middle daughter of Hamilcar Barca"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Hasdrubal the Fair"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7419$B69DEC08-40EA-4781-9A32-65D7B4023713",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "104a2ceafee8d97b44b1bd201bf36508f00eae7e",
+     "datavalue": {
+      "value": "Q111490547",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7419$F1D6FDE8-B67F-4866-9A35-68403879B77B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ab3369889b285fdcb31209bb9d183c9de216d6e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1537,
+       "id": "Q1537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7419$27CA30F6-1914-48A9-B31B-E5482B82AA6F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9b359035b1c663349165b34bc49d17dd81d0eb30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1539,
+       "id": "Q1539"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7419$527A4837-6C7B-4DF4-9EEA-2BA6DE65FD24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

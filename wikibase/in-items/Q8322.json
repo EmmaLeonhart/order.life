@@ -1,0 +1,84 @@
+{
+ "pageid": 41278,
+ "ns": 860,
+ "title": "Item:Q8322",
+ "lastrevid": 306577,
+ "modified": "2026-12-27T06:06:13Z",
+ "type": "item",
+ "id": "Q8322",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Grímur Njálsson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Njál"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8322$2E8F700E-E1BA-4107-8D10-93730B747885",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2d338ea1576a905a4af60773a2a1833d63b0709c",
+     "datavalue": {
+      "value": "Q138413138",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8322$60D7A58F-8C0D-4195-AEE9-5E73736225D0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "dbf12778342cc7532c1488a0624a1db19418e004",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1788,
+       "id": "Q1788"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8322$00AF50CF-4494-471A-87D2-6D27EFCB88BC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

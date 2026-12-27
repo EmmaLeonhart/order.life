@@ -1,0 +1,105 @@
+{
+ "pageid": 40459,
+ "ns": 860,
+ "title": "Item:Q7503",
+ "lastrevid": 305272,
+ "modified": "2026-12-27T03:20:55Z",
+ "type": "item",
+ "id": "Q7503",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emperor Ku"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "The legendary ruler of China, one of the five emperors"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7503$A8309551-583C-43EE-BB66-FDCA94930EB4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b3264601c9b93bfbf867f7da909a0f06b1df0d01",
+     "datavalue": {
+      "value": "Q721756",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7503$F0ABFCE2-FC2B-4BB2-8A39-7F688A0751C4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "90648aa6a4db0426b9e9bd1e636825fe54116a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1371,
+       "id": "Q1371"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7503$77CBBBD9-4C1C-4FFD-B02F-2C85587B39D0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1694bd2340544401e7d89d1b7d4a8c594c06cb6e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7560,
+       "id": "Q7560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7503$DC6ED35D-C7FC-463F-8D6F-23F285920CD8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

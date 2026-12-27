@@ -1,0 +1,132 @@
+{
+ "pageid": 41010,
+ "ns": 860,
+ "title": "Item:Q8054",
+ "lastrevid": 306309,
+ "modified": "2026-12-27T05:33:35Z",
+ "type": "item",
+ "id": "Q8054",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ellis Arthur Franklin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English banker"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8054$98E2931C-2832-4EBC-8BF6-8EEA6001784B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d6ebfb856f0570d139bec6bdd61d09e40fbf5cd4",
+     "datavalue": {
+      "value": "Q5365834",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8054$FBD18062-059F-4EE7-9D41-012D65357468",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "21bbc131158986460f00ff2cc1a3eaa31d09adc2",
+     "datavalue": {
+      "value": {
+       "time": "+1894-03-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8054$3EC090B7-EBA6-443F-A9CF-68402C6A0A24",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e520f02663a1c742bfb7a01c202532341727b1dd",
+     "datavalue": {
+      "value": {
+       "time": "+1964-01-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8054$19181352-8D8B-4DD5-B478-B9B963991E40",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2647fb879b5372a43250841e4d5ea086b45c8768",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2455,
+       "id": "Q2455"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8054$B71F04C5-B2B1-4244-9DA6-B7BB3C88A199",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

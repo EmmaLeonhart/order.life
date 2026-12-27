@@ -1,0 +1,172 @@
+{
+ "pageid": 40365,
+ "ns": 860,
+ "title": "Item:Q7409",
+ "lastrevid": 305428,
+ "modified": "2026-12-27T03:45:17Z",
+ "type": "item",
+ "id": "Q7409",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Priestley"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Joseph Priestley"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7409$6BF6CEA4-E6A6-4930-8FC1-14609043CDA8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "59d3d3531528f480fcdc5e30809a296953786312",
+     "datavalue": {
+      "value": "Q12735109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7409$9DFBCE4A-4E36-4EE4-A71E-7EDBB5F1A0B3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f6aae286cc28b5b46d6db122626afa02bd37b8f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2264,
+       "id": "Q2264"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7409$6D5842F3-7F42-4947-A273-B06FDD774B80",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "fb6c542d67463e6ad550acc775638032bab3cb16",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2260,
+       "id": "Q2260"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7409$4EAA3419-2E6F-403E-93D5-7F0BC6D53762",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a28c000a9c7adaccaac74e6e8164dca4b7a4fae3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7544,
+       "id": "Q7544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7409$A5ECA17D-C6C8-4241-8FAF-6647AB3C74D7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "613a34c9ce20bd7f68458602dfeec4facc05b7f1",
+     "datavalue": {
+      "value": {
+       "time": "+1743-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7409$317A1BE0-59CD-4D9C-B00E-D4991DA354F6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7e0f4d53963855d05c7ad3a80c95e5e72423ddcb",
+     "datavalue": {
+      "value": {
+       "time": "+1796-09-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7409$18141958-4609-4243-AC8B-29C73F2E9425",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

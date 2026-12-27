@@ -1,0 +1,129 @@
+{
+ "pageid": 40489,
+ "ns": 860,
+ "title": "Item:Q7533",
+ "lastrevid": 305078,
+ "modified": "2026-12-27T02:57:03Z",
+ "type": "item",
+ "id": "Q7533",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saud al-Kabeer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ruler of the Emirate of Diriyah from 1803 to 1814"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7533$5D700A1B-9EAA-4376-9027-C46F53AA1B4A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8110b93ddd0a9bfb033b4993d5b1dd442d49a78e",
+     "datavalue": {
+      "value": "Q2227089",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7533$0AB677C2-4258-4287-9BC2-8A027E9E0FDA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2ef27fc4ca66a1cccf21902bf785a0b33f4804db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7477,
+       "id": "Q7477"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7533$8315CC41-9A2C-46F4-9BB6-86D6CB0B87C2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ce9f40f5f3d69302b3c5bd5346c7c82e8d1bd145",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2227,
+       "id": "Q2227"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7533$24C85A93-E451-49D7-9BA0-2394EF7D4F9F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "86e1af9b38efe8784bfdce59a71b154f63668982",
+     "datavalue": {
+      "value": {
+       "time": "+1748-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7533$F26D11B4-3A6E-487E-9E20-F4973EB8CAC9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

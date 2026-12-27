@@ -1,0 +1,84 @@
+{
+ "pageid": 41154,
+ "ns": 860,
+ "title": "Item:Q8198",
+ "lastrevid": 306453,
+ "modified": "2026-12-27T05:51:21Z",
+ "type": "item",
+ "id": "Q8198",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Khereduankh"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "divinised noblewoman in Ancient Egypt, mother of engineer Imhotep"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8198$9BAFFCF5-A2C4-41C2-B399-4644B138A44B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c124a4dea764570f1331addf32d04782c02fe5a9",
+     "datavalue": {
+      "value": "Q58306207",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8198$CD5DAF0B-61E7-4D0A-B4C7-B6B9B5C275C7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0a08e7e878df36f39893f32c2820da1a1cb4cc89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1243,
+       "id": "Q1243"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8198$C68975BE-6C61-40C6-8A91-A2E4EDCF5874",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

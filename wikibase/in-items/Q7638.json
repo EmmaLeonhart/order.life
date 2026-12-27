@@ -1,0 +1,153 @@
+{
+ "pageid": 40594,
+ "ns": 860,
+ "title": "Item:Q7638",
+ "lastrevid": 305858,
+ "modified": "2026-12-27T04:38:05Z",
+ "type": "item",
+ "id": "Q7638",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Francis Borgia, 4th Duke of Gandía"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Grandee of Spain and Jesuit priest (1510–1572)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7638$C6DAD6C0-55A6-46A5-B59B-2008615F9317",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ec9442b8a4adca28123e9e75991a9ab8b13c57f5",
+     "datavalue": {
+      "value": "Q380092",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7638$D2F8DEB9-3894-4FF7-BC2A-B6DBB1894CE3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "db50dd3b5a38c744540a899159bd4c7990143907",
+     "datavalue": {
+      "value": {
+       "time": "+1510-10-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7638$58110493-78AC-4099-B243-8CE16ADD8063",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "aaf24e0189fc9d336dde93231efcc3ca13bd96d4",
+     "datavalue": {
+      "value": {
+       "time": "+1572-09-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7638$60C8D061-97F1-4EF7-8AE3-EEC635553AA5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "952b9426158927e55f686191265596a7ff468022",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7858,
+       "id": "Q7858"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7638$08FBC563-8661-4CDA-95DF-6D72F2F8D9FD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3a0a2bd1ba01f8f9b37765e65102960877527627",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7668,
+       "id": "Q7668"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7638$1D9C61B4-AE35-4D34-93E4-02F857C7CABD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 40562,
+ "ns": 860,
+ "title": "Item:Q7606",
+ "lastrevid": 305805,
+ "modified": "2026-12-27T04:31:28Z",
+ "type": "item",
+ "id": "Q7606",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Joanna la Beltraneja"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Castillian infanta and queen, queen consort of Portugal"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7606$C1CC8DEF-D810-4BDD-A5A4-C84B8031F860",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e9321d4decece204373dc3405b6afbfda2b4e74d",
+     "datavalue": {
+      "value": "Q236882",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7606$2E545DE4-7FCD-44E6-9C6C-B7019A33A678",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "77d4dcba8f14221ae7be04846013a90b0f417d4e",
+     "datavalue": {
+      "value": {
+       "time": "+1462-02-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7606$6051005C-65C5-43E0-AB35-CFC943836D39",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "63b7d0f00dcb945835ef4f935d250bedcaf5caa6",
+     "datavalue": {
+      "value": {
+       "time": "+1530-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7606$4D3A5BBF-E881-4EB2-A65A-5593F2086148",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "325f21acab5bde0e963bc4c3ff1b9fa1271a84b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7622,
+       "id": "Q7622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7606$CC0CCE2B-4E05-455F-83B0-D949C159BEEB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

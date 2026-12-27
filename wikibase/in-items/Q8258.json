@@ -1,0 +1,105 @@
+{
+ "pageid": 41214,
+ "ns": 860,
+ "title": "Item:Q8258",
+ "lastrevid": 306513,
+ "modified": "2026-12-27T05:58:31Z",
+ "type": "item",
+ "id": "Q8258",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gordianus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pope Gregory I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8258$83B59A5E-BDD2-4C19-9EAF-395D3BDD159C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5908f06110cf1e0f7556b299b1e563395b820173",
+     "datavalue": {
+      "value": "Q108840327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8258$CB8799BE-3CAD-41AE-8586-2A2D8528224B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "39f5931894a9e253f4d34cdc9d6fb321b4a52055",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7977,
+       "id": "Q7977"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8258$8AE0181D-BAAE-4F3C-B4CC-6A1D7FD019FF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "77b737801d6df12298e49a8b4b1118e9a281dedb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2073,
+       "id": "Q2073"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8258$E4EC1DF9-2EC2-4120-AA5F-8897F82DF922",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 40393,
+ "ns": 860,
+ "title": "Item:Q7437",
+ "lastrevid": 305153,
+ "modified": "2026-12-27T03:06:26Z",
+ "type": "item",
+ "id": "Q7437",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Christian II of Denmark"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of Denmark, Norway and Sweden (1481-1559)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7437$410535F9-4115-4F7D-9E8E-C6786F017A85",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bceab84bcad89a31eb5a5ba9e54ca8066b9fd80b",
+     "datavalue": {
+      "value": "Q154460",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7437$DDB5438D-4F65-4C42-8C68-35F19F1538DD",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "611cc02c263c15f19d9eddb976e92d7a6c9d738b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7429,
+       "id": "Q7429"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7437$3C1A47E0-80A2-4838-B555-95E00E536E56",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ffd307738bcb008d119904215d049899b03350ba",
+     "datavalue": {
+      "value": {
+       "time": "+1481-07-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7437$8287AB94-5C4B-4218-A080-F298C1006264",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9af784783e0404a0ec3039efb563b5cdb3a81f55",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7440,
+       "id": "Q7440"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7437$2606C067-77C9-4BEA-8A8B-1243D5593E95",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

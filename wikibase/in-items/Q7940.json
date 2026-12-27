@@ -1,0 +1,132 @@
+{
+ "pageid": 40896,
+ "ns": 860,
+ "title": "Item:Q7940",
+ "lastrevid": 306195,
+ "modified": "2026-12-27T05:19:38Z",
+ "type": "item",
+ "id": "Q7940",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdul Rahman bin Faisal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Saudi monarch and the last Emir of Nejd (1850–1928)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7940$5C6ACCF2-30FC-4056-8475-6DD001646E10",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d9fd0d4c6d3a1fea3976e8927820047f57c3083f",
+     "datavalue": {
+      "value": "Q317421",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7940$21D86B24-1F4C-4AE0-8733-F44E77DF1209",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0db6e78c472ec8d653e43d6ea33546adea1ccf7e",
+     "datavalue": {
+      "value": {
+       "time": "+1850-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7940$E95EBFFD-6830-468D-A10E-1FE7EAD1BC19",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "791dc992e19abf97e89c561d733414d497144ecc",
+     "datavalue": {
+      "value": {
+       "time": "+1928-06-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7940$785654FE-A0B9-48F7-9FAE-E24878893775",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "792b6e7439bc00967259e36d555c4ae3d1f560f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2228,
+       "id": "Q2228"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7940$B7D9471A-66AD-4CAF-A6A4-8BE970DDE2B7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41220,
+ "ns": 860,
+ "title": "Item:Q8264",
+ "lastrevid": 306519,
+ "modified": "2026-12-27T05:59:15Z",
+ "type": "item",
+ "id": "Q8264",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sarah Davies"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Thomas Young"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8264$2832F48F-786C-4E91-BDD6-2FD51C63662C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0f02ccdbe15764eddc6369e963ae18785add9102",
+     "datavalue": {
+      "value": "Q108840777",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8264$3FCD4493-813B-4560-BBE1-B5A780DD49F6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "208ab6960c75ba8ddf987dc9f26fcf4efbcedc07",
+     "datavalue": {
+      "value": {
+       "time": "+1752-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8264$5B3E8AAD-EC3B-45A6-ABA2-118C7BE6D46F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d7d92c9ec787be3edcd0bf50586cfaf742ddc0e7",
+     "datavalue": {
+      "value": {
+       "time": "+1811-03-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8264$0FCB4D0C-0CB8-4A7E-85F0-2495DBFAC40E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "422ef8e342c32d5da375c1c92071148c9bdbc765",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2298,
+       "id": "Q2298"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8264$413B80DF-A9E5-4C93-9FE9-A0C9CC73CBFF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

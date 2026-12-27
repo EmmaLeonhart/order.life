@@ -1,0 +1,84 @@
+{
+ "pageid": 41306,
+ "ns": 860,
+ "title": "Item:Q8350",
+ "lastrevid": 307130,
+ "modified": "2026-12-27T07:14:14Z",
+ "type": "item",
+ "id": "Q8350",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Guan Yinping"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Noble woman of the Three Kingdom period"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8350$AAE17CA9-69B9-4236-860A-2A7998B1D50C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b87cca6b9ea9df357f7d4be770a5a79e7f0e0054",
+     "datavalue": {
+      "value": "Q862143",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8350$B1716EB4-43A0-49FD-B964-0272E7A495E9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5b0cb99b475ef4ac5ab0b7c325f5b7aade23f9dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1622,
+       "id": "Q1622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8350$5FAD2ACB-0318-43D1-B9D9-D019E9DB0212",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

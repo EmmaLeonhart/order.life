@@ -1,0 +1,132 @@
+{
+ "pageid": 41188,
+ "ns": 860,
+ "title": "Item:Q8232",
+ "lastrevid": 306487,
+ "modified": "2026-12-27T05:55:27Z",
+ "type": "item",
+ "id": "Q8232",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Blaney Richardson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Bill Richardson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8232$ADD239E9-5A42-4CEE-9647-E162F1220BEC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6328d4ee3b0f995d5b42284eea281ac025192853",
+     "datavalue": {
+      "value": "Q96209989",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8232$27042B45-D155-4753-A9FA-E3E5515AF403",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "af39ced3e8437f467aedf5502c0ffd5c1718c0f1",
+     "datavalue": {
+      "value": {
+       "time": "+1891-05-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8232$8E07B2F8-3A86-4769-8AF2-B2EE3A53A4F3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f3cb38665f03c61091cf1aa5b8514896ff5c760e",
+     "datavalue": {
+      "value": {
+       "time": "+1972-07-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8232$51965A04-4B71-4857-B592-ED5B2A0E9D64",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0a1ff527aa0454a2a30719ef9a980bed9b4aa397",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2535,
+       "id": "Q2535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8232$91035961-2154-40E3-B3CA-3922189C05CC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

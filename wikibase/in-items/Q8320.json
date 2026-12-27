@@ -1,0 +1,153 @@
+{
+ "pageid": 41276,
+ "ns": 860,
+ "title": "Item:Q8320",
+ "lastrevid": 306575,
+ "modified": "2026-12-27T06:05:58Z",
+ "type": "item",
+ "id": "Q8320",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rosine Schwirtlich"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gregor Mendel"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8320$EC85A0D9-AD02-42A3-B2F3-D1110939FEFB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c407ae5b4b8235a1f2d22ddb7721e1262615e1a2",
+     "datavalue": {
+      "value": "Q137885628",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8320$B2C1398C-0CDC-42A5-A7B3-8EB311326C9F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4de750680cf37bbb58813693329e0e53e1965bb5",
+     "datavalue": {
+      "value": {
+       "time": "+1794-01-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8320$659642F7-B830-42C3-90C8-5036797173B9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cafdba1905eb3edeefcbc294edca5fe5ff43a337",
+     "datavalue": {
+      "value": {
+       "time": "+1862-03-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8320$CF3992C4-1080-4BF9-AE46-24807EF5EEE0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e49300ac478a8edd279a6486e8fa90d2babc4632",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8319,
+       "id": "Q8319"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8320$7FFFC0C5-B5CB-4A62-878A-F908EC13A7FD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "07d70fd9a7618ccaf3219dcbe9741321c781bde9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2334,
+       "id": "Q2334"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8320$BC72ADEA-2E53-4599-A2BA-312CCB407E8F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

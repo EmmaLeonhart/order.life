@@ -1,0 +1,84 @@
+{
+ "pageid": 40956,
+ "ns": 860,
+ "title": "Item:Q8000",
+ "lastrevid": 306255,
+ "modified": "2026-12-27T05:26:56Z",
+ "type": "item",
+ "id": "Q8000",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rapha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "human biblical figure ; giant"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8000$BCA12524-8102-4A0A-91AA-FFF839B183E8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6fe152cf3aa0f71cbe03242d44dbf2fecd60fcf3",
+     "datavalue": {
+      "value": "Q2131345",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8000$999E2397-E43D-4EDB-89CF-C242681DBB35",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "050453a27b81178ee5281a1cee8316f627fac887",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1384,
+       "id": "Q1384"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8000$B4E594B8-5B3E-4875-9392-5A7DB63EDDB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

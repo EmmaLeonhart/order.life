@@ -1,0 +1,84 @@
+{
+ "pageid": 41132,
+ "ns": 860,
+ "title": "Item:Q8176",
+ "lastrevid": 306431,
+ "modified": "2026-12-27T05:48:41Z",
+ "type": "item",
+ "id": "Q8176",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charmides"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of the Greek sculptor Phidias"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8176$D81DEABB-F80A-4472-8A1A-EDA4683BA94A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "54d4bd27e377d4d9ac4109ba124cc294cda38352",
+     "datavalue": {
+      "value": "Q29167176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8176$03808A73-444E-4E97-AAFF-2EA6E4A725DE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c79e028388c6ade2811c79605ef2d849de8ba67f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1411,
+       "id": "Q1411"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8176$0F8B9894-0907-459E-9063-8EB9DCF31678",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

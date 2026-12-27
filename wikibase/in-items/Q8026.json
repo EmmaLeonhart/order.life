@@ -1,0 +1,84 @@
+{
+ "pageid": 40982,
+ "ns": 860,
+ "title": "Item:Q8026",
+ "lastrevid": 306281,
+ "modified": "2026-12-27T05:30:04Z",
+ "type": "item",
+ "id": "Q8026",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lanike"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "nurse of Alexander the Great"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8026$B4A2ECA0-00E7-4933-B37E-B0A5934901AE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ab6ca01dc9d47922289ce0d89c1af3bac5af8802",
+     "datavalue": {
+      "value": "Q3409034",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8026$F35565D3-E318-4AD1-8E2B-33EFEDD24766",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "24fa5fa1dc643835318d2cc95601350350c8aea8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1517,
+       "id": "Q1517"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8026$E2732F84-84CF-40BF-A643-2E20E14956FB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

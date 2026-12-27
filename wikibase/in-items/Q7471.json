@@ -1,0 +1,105 @@
+{
+ "pageid": 40427,
+ "ns": 860,
+ "title": "Item:Q7471",
+ "lastrevid": 305221,
+ "modified": "2026-12-27T03:14:42Z",
+ "type": "item",
+ "id": "Q7471",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elpinice"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "5th-century BC Athenian noblewoman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7471$D151B60F-832C-4BF4-BA3A-B0D23A3ADB29",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ab89758f1b79d62b3b6ddbea80887381d62bc5df",
+     "datavalue": {
+      "value": "Q270287",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7471$DA4FBB5C-6911-430E-9E5B-8672A5D1B085",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "de657cfa9e12d0141bd0d2ef4f64569811b07b42",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1423,
+       "id": "Q1423"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7471$9D2C11C4-6F3E-4588-B943-E1817D17D1D2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2023484a459cd0118a45fdeeadea1bbbf7614763",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7501,
+       "id": "Q7501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7471$1A5B0ED3-B8F4-4758-BDF9-38AAF3C0D5B3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

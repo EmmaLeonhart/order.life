@@ -1,0 +1,153 @@
+{
+ "pageid": 40883,
+ "ns": 860,
+ "title": "Item:Q7927",
+ "lastrevid": 306623,
+ "modified": "2026-12-27T06:11:53Z",
+ "type": "item",
+ "id": "Q7927",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Keke Geladze"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Joseph Stalin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7927$7ACA645E-414D-4395-94B6-5943C4BC275F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09dd14339d0508e1b81db1850a6ad243c974f3be",
+     "datavalue": {
+      "value": "Q241535",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7927$F1CC6CF0-ED56-408A-94C0-26614E07DB59",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "64e821fabdad6a18beccb59a017deb0bc624105f",
+     "datavalue": {
+      "value": {
+       "time": "+1858-02-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7927$CA570727-12C1-4A63-92A3-6E54BF10AB68",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2954f1525586309c189c0c4b37396a6fa9fd4f9c",
+     "datavalue": {
+      "value": {
+       "time": "+1937-06-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7927$DDE9D52A-FE0C-40FA-A7C2-CA983499ADF3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b42fdad212d354c449f2e083d3ce933c021ed8c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2605,
+       "id": "Q2605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7927$5683F7BA-F7D1-4392-8592-64C395FDDE18",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "976fd8f7f32c5d661956dc84f4f0e73947243a10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7965,
+       "id": "Q7965"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7927$48D99F4F-55D2-41FF-B8D3-B76EE36F2140",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41272,
+ "ns": 860,
+ "title": "Item:Q8316",
+ "lastrevid": 306571,
+ "modified": "2026-12-27T06:05:29Z",
+ "type": "item",
+ "id": "Q8316",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Daiphantus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of the poet Pindar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8316$D5083671-56B2-446D-B8B0-B226B81B8425",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "acfee7d113d10c8bfd03b6d03edfe2a343a971bb",
+     "datavalue": {
+      "value": "Q136324646",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8316$174C5E67-6901-44C1-9D3D-B334511A7DDE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "326d11d075a7bc55f7d4c5f435743e35ecbcd198",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1512,
+       "id": "Q1512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8316$35875272-BF85-4978-9C63-C2003244E5CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

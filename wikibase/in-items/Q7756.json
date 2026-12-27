@@ -1,0 +1,126 @@
+{
+ "pageid": 40712,
+ "ns": 860,
+ "title": "Item:Q7756",
+ "lastrevid": 305607,
+ "modified": "2026-12-27T04:07:19Z",
+ "type": "item",
+ "id": "Q7756",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Liu Fa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Emperor Jing of Han"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7756$004F635D-883F-4937-8F79-B2AA200DA4AA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b86a351d1b5ec290f9bb417f61f7d143094bc898",
+     "datavalue": {
+      "value": "Q10900206",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7756$344FD323-F1D5-426E-AC3E-C0AB660A724E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fdde80352eeff07f3da18c4cd7f2c293e5a25a40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7751,
+       "id": "Q7751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7756$46FD5521-8383-4C71-AB56-234FDDDB2BF8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "84b4b5c3e325cbe031164dfb83904bc171d7eba6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7422,
+       "id": "Q7422"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7756$A4050A21-F798-444C-A7A2-F4882AABDE6E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "d5508b5966b5f452006615bc807af045c8944c1a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1553,
+       "id": "Q1553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7756$A24A5A79-E719-4A7C-8587-5EA144432CB6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 41286,
+ "ns": 860,
+ "title": "Item:Q8330",
+ "lastrevid": 307106,
+ "modified": "2026-12-27T07:11:06Z",
+ "type": "item",
+ "id": "Q8330",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sabinella"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of St. Catherine"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8330$73B39CA0-3CDC-47F0-ACC4-48950899B720",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "281d1e3411b0c1e47cc870cdcbf56c50937f2281",
+     "datavalue": {
+      "value": "Q140444499",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8330$C9DB6460-45DB-4395-BB30-AE1C61ACA2C8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e46bef6f064352e84997c582d9689ccad0b1e9db",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1955,
+       "id": "Q1955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8330$AF6713C4-E1DE-44FA-92FA-33C5D4E516E4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4f3796c37ab120501ecc1132a5a88f79b34003a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8331,
+       "id": "Q8331"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8330$B6E912E8-D140-4A60-92D4-E734D6026B28",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

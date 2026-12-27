@@ -1,0 +1,153 @@
+{
+ "pageid": 40651,
+ "ns": 860,
+ "title": "Item:Q7695",
+ "lastrevid": 305951,
+ "modified": "2026-12-27T04:49:22Z",
+ "type": "item",
+ "id": "Q7695",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alonso de Aragón"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Catholic Archbishop; illegitimate child of Ferdinand II of Aragon (1470-1520)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7695$05BEA71D-DD4E-40DC-892C-AA9DD4EA4FA8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2ceec388711a8f87a49459cc500073ce47d7cf7e",
+     "datavalue": {
+      "value": "Q2712060",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7695$AA185D41-3FF5-4A6B-912E-C1DDA513A1E2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "06182eb6255ba271e524e19bb698ae2ccc11b81b",
+     "datavalue": {
+      "value": {
+       "time": "+1470-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7695$1A0917CB-4E71-41F3-8EA1-57192164A771",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ac08e4cc66760118a1415a1627a33fe354c3ebf7",
+     "datavalue": {
+      "value": {
+       "time": "+1520-02-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7695$27299BD7-6BAF-4B74-860D-531822C9B858",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "97c4dfd0efe4321c46a67e8b4428427032bd451f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1985,
+       "id": "Q1985"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7695$CC00FE05-F459-4654-86E6-F668AED645EF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6fdefbaec623e125cb6b48f0dfaaebb87e13bcc1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7858,
+       "id": "Q7858"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7695$0F6BC633-6E34-43C6-929C-AA8E60AF3366",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

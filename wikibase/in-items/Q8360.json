@@ -1,0 +1,105 @@
+{
+ "pageid": 41316,
+ "ns": 860,
+ "title": "Item:Q8360",
+ "lastrevid": 307140,
+ "modified": "2026-12-27T07:15:29Z",
+ "type": "item",
+ "id": "Q8360",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Astrid Eiriksdatter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Olaf Tryggvason"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8360$97EAE548-91AB-4138-812E-504817A154FF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a3e3c0bbe0e158586c6facdd137041936458ab51",
+     "datavalue": {
+      "value": "Q11959446",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8360$58F28492-0A16-431E-B452-B545143AFBEC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5c657a72dc1ce515b9af727d8a67436bf7bf542d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8355,
+       "id": "Q8355"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8360$A7E76479-C922-42FC-8AEE-6A546EEBD8F2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b0d4bc8694538eeb316e959022e857c57d092ade",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1785,
+       "id": "Q1785"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8360$5842312F-2DEB-4863-9770-D88376659BED",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

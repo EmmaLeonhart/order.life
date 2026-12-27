@@ -1,0 +1,153 @@
+{
+ "pageid": 40605,
+ "ns": 860,
+ "title": "Item:Q7649",
+ "lastrevid": 305875,
+ "modified": "2026-12-27T04:40:12Z",
+ "type": "item",
+ "id": "Q7649",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tanaquil"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "queen of Rome, wife of Tarquin the Elder the fifth king of Rome"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7649$85E63CFF-CDFB-4A8A-BBEF-8CBECCB50840",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "46a9df622a983bac85fc36e8bc4ac0936ecaa355",
+     "datavalue": {
+      "value": "Q464034",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7649$B7AE2EC0-77E9-46D5-AD61-EC0AD9DCF6A7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "20f9a33d770bfdb20dcbd2eb93813d4cc46fe367",
+     "datavalue": {
+      "value": {
+       "time": "-0700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7649$4F7B0A20-0E7B-41BF-A3EF-F5F2279A75F9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fc6e264e346249b4fc3da500ccb039659fe72f09",
+     "datavalue": {
+      "value": {
+       "time": "-0600-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7649$CB0E51FB-6478-4EDE-A62D-FF19AD06363F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9ddcf1747ebadb6d0ff9f0ebfca50de7779464a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1534,
+       "id": "Q1534"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7649$2FEC3951-7602-4F5E-89C5-67F9FF7EF2B1",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1b538cc4ce1d460969bf58ab5d901567d3bef2f1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7893,
+       "id": "Q7893"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7649$97908398-2818-489C-B1BA-EA022636CA3F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

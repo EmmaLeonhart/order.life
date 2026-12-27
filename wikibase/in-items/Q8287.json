@@ -1,0 +1,84 @@
+{
+ "pageid": 41243,
+ "ns": 860,
+ "title": "Item:Q8287",
+ "lastrevid": 306542,
+ "modified": "2026-12-27T06:02:00Z",
+ "type": "item",
+ "id": "Q8287",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mustafa Çelebi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Ebussuud"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8287$0605A7E7-FE54-4DA1-9398-983F6D6175F2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c031dcd58a5707d78f2cf1d70e1d9ba2f8d00b85",
+     "datavalue": {
+      "value": "Q122781175",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8287$E525CC7B-4C51-41AC-BF28-7DBBB39EEC8F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ced79c23a2eeaeac9e3672b641b408e48aa3c4c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2117,
+       "id": "Q2117"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8287$7B5393B3-2BD1-4F20-BCFB-7CE3E59C195B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

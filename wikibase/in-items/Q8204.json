@@ -1,0 +1,153 @@
+{
+ "pageid": 41160,
+ "ns": 860,
+ "title": "Item:Q8204",
+ "lastrevid": 306459,
+ "modified": "2026-12-27T05:52:02Z",
+ "type": "item",
+ "id": "Q8204",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "François d'Arouet"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French lawyer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8204$978EDDD4-1A5A-45B6-BC31-ADD7090F99E6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "807d26f62ecf8af5116b0e54830e741deac12ae9",
+     "datavalue": {
+      "value": "Q64990775",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8204$15B389C1-62F4-4F13-8BC9-039FAB8C0D1C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "604942044e9142b89b8d56987bb78a619d64d4d1",
+     "datavalue": {
+      "value": {
+       "time": "+1649-08-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8204$B02D5FA3-B87C-42B6-9037-DEDCA530804F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5b7a995ae004eaacc4b05c2adb77db615bf99f77",
+     "datavalue": {
+      "value": {
+       "time": "+1722-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8204$53717594-ED37-4F3C-8B9D-98D4EC70AED6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0245783d5164b5581ba6b93d5488921d6e24d333",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8149,
+       "id": "Q8149"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8204$0229936E-150A-4752-8EF1-F2451A3E7DA0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "11aeb72d8374efa55e005888a5e6af82699dfdd7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2238,
+       "id": "Q2238"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8204$51BCECEB-E7B0-4C1C-A13D-FFEC20F2431C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

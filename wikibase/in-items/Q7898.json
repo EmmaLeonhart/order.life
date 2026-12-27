@@ -1,0 +1,105 @@
+{
+ "pageid": 40854,
+ "ns": 860,
+ "title": "Item:Q7898",
+ "lastrevid": 305749,
+ "modified": "2026-12-27T04:24:33Z",
+ "type": "item",
+ "id": "Q7898",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lady Li"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Li Yuanming and mother of Cui Shaorui"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7898$8705D9A9-D4AD-47B0-95C9-90ACA2DB79AD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "505e69a05aae4c4aa0a4846962a6c525541a9ade",
+     "datavalue": {
+      "value": "Q133447392",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7898$DFA908D2-FC7B-4019-83D9-505B07AE8CD6",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0e9452019e28ef20750e04457ff34b65379c23d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7758,
+       "id": "Q7758"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7898$2F350AD1-EDC4-48BA-8955-F79454B1611A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6a5d73200f95c390bc7b466d92ef7005e4dea36a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7809,
+       "id": "Q7809"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7898$3B67344C-D9EF-46C8-94F5-5DFEEAB91070",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

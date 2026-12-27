@@ -1,0 +1,172 @@
+{
+ "pageid": 40315,
+ "ns": 860,
+ "title": "Item:Q7359",
+ "lastrevid": 305391,
+ "modified": "2026-12-27T03:38:01Z",
+ "type": "item",
+ "id": "Q7359",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marie of France, Countess of Champagne"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "countess of Champagne (1145-1198)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7359$725C12AE-9A2D-4DA7-96E5-6613F2CB9E37",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "19f5739833d95ab3434badd8b24e2a1dad7ce4ad",
+     "datavalue": {
+      "value": "Q236293",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7359$62A48B11-6EDC-4D93-8908-F1CDD93B360D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a51be255bfae3e4e09febd8e8d57cb631fd9664d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1851,
+       "id": "Q1851"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7359$7E36B04D-0A39-426D-A813-1BEB0AF73207",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "f96aa970bab9ddd08f8c1b372911c392195d8028",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1855,
+       "id": "Q1855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7359$D1A33508-D6CD-4C6C-A83C-8B558B793EE8",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "73386d4e9e474ccd655d60694e72204b3d63321b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1856,
+       "id": "Q1856"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7359$A9D96D10-1030-47BF-8CBA-CFF6F982E448",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6440f8744e440e7dd53c46c468ec5f3e8954a612",
+     "datavalue": {
+      "value": {
+       "time": "+1145-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7359$C28B29A2-1B3E-4023-A02F-1D5F29BD38C1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d50f09d1a3d78abf0d2fcf60f4569800e6ebd362",
+     "datavalue": {
+      "value": {
+       "time": "+1198-03-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7359$81F4F282-FF9E-46B8-9787-10FD252C67F9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

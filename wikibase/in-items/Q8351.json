@@ -1,0 +1,129 @@
+{
+ "pageid": 41307,
+ "ns": 860,
+ "title": "Item:Q8351",
+ "lastrevid": 307131,
+ "modified": "2026-12-27T07:14:22Z",
+ "type": "item",
+ "id": "Q8351",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vasudeva"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Hindu deity Krishna"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8351$88551737-8033-439B-AED0-5A6AA9C6DA6C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7704116bc3caf4b413c60fbf861a7e97e1c0f963",
+     "datavalue": {
+      "value": "Q890382",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8351$1D9B0D50-4019-47AF-A53A-CAEA0CE24D94",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "72289f6ea52aec28d0f0e63e8fabc4d3dc785dd8",
+     "datavalue": {
+      "value": {
+       "time": "-0400-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 6,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8351$E6D015DB-4BBF-48D9-BEC4-5A37E9439D99",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d55f9c4ef69cba545b0dffc35f07f47066202d92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8344,
+       "id": "Q8344"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8351$88D98DD4-1BDF-4C89-AF7A-D9700346FF79",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d75cc831d5262b6b0a072b9b638e6ebfa96f196",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1501,
+       "id": "Q1501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8351$235C955E-68C2-4DB5-A2D6-92335BE1EEFA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40569,
+ "ns": 860,
+ "title": "Item:Q7613",
+ "lastrevid": 305819,
+ "modified": "2026-12-27T04:33:11Z",
+ "type": "item",
+ "id": "Q7613",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olaf Cuaran"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "10th century Norse king of Northumbria and Dublin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7613$49970AB3-36C4-484F-A31C-BC9896AB60F0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "03a94d8010d5cd3a8f9214205d8112bec531bf1e",
+     "datavalue": {
+      "value": "Q259114",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7613$EB5886D4-1C45-42F0-A1F8-86AFE3D30E1D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "52c5db29f8182e4a32f070f0b2c384be3424cb1d",
+     "datavalue": {
+      "value": {
+       "time": "+1000-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7613$8792BFB8-57D8-4555-8C62-7BA484245299",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "310cf69068818e1a73d2572921edb10dc7657ffb",
+     "datavalue": {
+      "value": {
+       "time": "+0981-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7613$10442F1D-AAE8-479F-8A14-65D14C74BA03",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "67557eb9e71d6443f1a11d7220828a8e1634bbd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7691,
+       "id": "Q7691"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7613$2ED5B813-4B21-4B3E-8666-51938015C990",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b6538f1fc6c8b16ec13d3dec8cb2e14822ad7ddd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7699,
+       "id": "Q7699"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7613$0AD1B8F8-41BB-4F9C-937C-3EF598972443",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

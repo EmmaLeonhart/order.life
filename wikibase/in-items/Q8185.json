@@ -1,0 +1,132 @@
+{
+ "pageid": 41141,
+ "ns": 860,
+ "title": "Item:Q8185",
+ "lastrevid": 306440,
+ "modified": "2026-12-27T05:49:47Z",
+ "type": "item",
+ "id": "Q8185",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zeng Linshu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Zeng Guofan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8185$46C13812-0DE0-4A55-817C-4A4D94B508B1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9bf8c388150b3113614275881d09cffd45ba25fc",
+     "datavalue": {
+      "value": "Q45424722",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8185$68AD516C-1179-4784-9933-3E76A46A5F92",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f6601f6b11909fbeaa912a054d0e6f2b15a3d07d",
+     "datavalue": {
+      "value": {
+       "time": "+1790-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8185$3E47ECA0-BAB4-433E-8952-CB024FEE3B48",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "acd9dc039d8811f367e83f2302da6064e0f3cc55",
+     "datavalue": {
+      "value": {
+       "time": "+1857-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8185$AA6974EF-6820-4BA9-B9ED-BE7D5B66BB6A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e563a662aa8fdc4fd8433e3ebbe4cfadc261fb87",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2321,
+       "id": "Q2321"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8185$7B444CA0-8D43-4BE7-826F-CB3C792BF582",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

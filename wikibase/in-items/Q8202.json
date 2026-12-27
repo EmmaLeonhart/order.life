@@ -1,0 +1,132 @@
+{
+ "pageid": 41158,
+ "ns": 860,
+ "title": "Item:Q8202",
+ "lastrevid": 306457,
+ "modified": "2026-12-27T05:51:49Z",
+ "type": "item",
+ "id": "Q8202",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Austin Blomfield"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British architect"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8202$7FB3A2DB-0B14-4C15-B85E-5F145CAAD016",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "80a8e051e432c61c98b98ad8acbec838b6d30891",
+     "datavalue": {
+      "value": "Q63068739",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8202$D95032D1-9DDF-4E08-892B-05B7E44E8427",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "29fbb1532fd64b153291fda98ab1346017f6af09",
+     "datavalue": {
+      "value": {
+       "time": "+1895-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8202$BCF02F92-69F1-4679-85F6-D3D087A436C2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "92260aa99fc1c0a7cfe6ae33fa2128edbe709bf3",
+     "datavalue": {
+      "value": {
+       "time": "+1967-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8202$158F357B-D4B4-4505-8666-FC17219211D3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "727d50e6733405e75087f8b4ba9e2bff5b78a579",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2383,
+       "id": "Q2383"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8202$F61CB4FB-A2D7-4E15-9BB6-E12EA9131F3A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

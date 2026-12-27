@@ -1,0 +1,132 @@
+{
+ "pageid": 41211,
+ "ns": 860,
+ "title": "Item:Q8255",
+ "lastrevid": 306510,
+ "modified": "2026-12-27T05:58:10Z",
+ "type": "item",
+ "id": "Q8255",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Allen Ross"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of John Ross"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8255$8654EC8D-C135-437F-A245-14728E72C67E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b7a6d0bb5484698fbce113b91e26475f5df7f18c",
+     "datavalue": {
+      "value": "Q108317312",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8255$8FE241C3-4622-47C4-BC53-12C8FE524E91",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9054cf8754d0030a400e5defcc1919ec74ea7231",
+     "datavalue": {
+      "value": {
+       "time": "+1817-12-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8255$C7CC03A0-C5AE-4CD3-8126-A46F61DDDEBB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "28e0549c13d0e282a9055ded1cb5b9ffdb055e54",
+     "datavalue": {
+      "value": {
+       "time": "+1891-04-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8255$41B2FCF8-8294-43A7-9AD3-DB64EDEB01F2",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2aa491165aebd9e85cfe4da5dff6a2ee3211f4a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2058,
+       "id": "Q2058"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8255$2E00888B-E07D-4438-B314-4F70E30C07D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

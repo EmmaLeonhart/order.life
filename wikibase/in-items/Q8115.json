@@ -1,0 +1,105 @@
+{
+ "pageid": 41071,
+ "ns": 860,
+ "title": "Item:Q8115",
+ "lastrevid": 306370,
+ "modified": "2026-12-27T05:41:10Z",
+ "type": "item",
+ "id": "Q8115",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Chaerestrate"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Epicurus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8115$0DF16A0F-DF5C-4D47-8164-FA5D0E7AD53F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b35701a5a96f9e8c8c2d74228ccb33dcb3752e68",
+     "datavalue": {
+      "value": "Q13409900",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8115$2F8814FB-11FD-44A9-89E9-5C6B12EEB3D7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d6e000c17d53206f106abf05141cc1d1699affad",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7980,
+       "id": "Q7980"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8115$95FF805A-CDB6-41C2-BE65-21FF319F336E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f9b1151575a513cba2e0b6352325fe94ce977753",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1487,
+       "id": "Q1487"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8115$4E6DF34C-E487-41D5-9AC1-4FF6BFAFB521",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

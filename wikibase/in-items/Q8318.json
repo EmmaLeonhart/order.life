@@ -1,0 +1,84 @@
+{
+ "pageid": 41274,
+ "ns": 860,
+ "title": "Item:Q8318",
+ "lastrevid": 306573,
+ "modified": "2026-12-27T06:05:43Z",
+ "type": "item",
+ "id": "Q8318",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jonas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Father of Saint Peter"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8318$9E6182DE-13FA-4BA0-853E-F7C4865B2624",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "227814abb075566ec073c588fd2246b76cbefa31",
+     "datavalue": {
+      "value": "Q137699169",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8318$A496C5CE-BBCB-4CF0-BF28-818DF0B08D74",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "06e760779d15d84df1ce6639f21b80d6752db156",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2060,
+       "id": "Q2060"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8318$0C1DA7B9-8057-4257-BC08-D08FEF6F5FE0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

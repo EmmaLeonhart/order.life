@@ -1,0 +1,151 @@
+{
+ "pageid": 40880,
+ "ns": 860,
+ "title": "Item:Q7924",
+ "lastrevid": 306618,
+ "modified": "2026-12-27T06:11:14Z",
+ "type": "item",
+ "id": "Q7924",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Martha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "biblical figure"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7924$2510E940-FE4D-4C73-92C0-0A4409B4DD82",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fdc7e030118cfc50cd5276a9459876be771c6d28",
+     "datavalue": {
+      "value": "Q232453",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7924$694EFE02-0FC0-4677-9F70-E29D8ACABCE6",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "04d8c5c08fad487451c951713649940a7ac51b93",
+     "datavalue": {
+      "value": {
+       "time": "+0100-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7924$05B7D555-B35D-450E-949B-2361E27D4FF2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d8497d2eecec66b8c3bc7b25ebd7be04b845308b",
+     "datavalue": {
+      "value": {
+       "time": "+0100-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7924$D167D450-EA69-42DA-97C8-DAB6299D53EE",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "40c32e8079c3a31388c3c2d1d3e18afe430c8aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1600,
+       "id": "Q1600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7924$0CF7B997-C0D5-4B2D-920C-8D2389DFCAD0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "7bcc2f04b0a3a4ac92c354b88328583cde4bb58e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7926,
+       "id": "Q7926"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7924$0150DC1F-7CA4-4CCD-B2A6-B863256D1428",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

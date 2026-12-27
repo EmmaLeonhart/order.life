@@ -1,0 +1,105 @@
+{
+ "pageid": 41133,
+ "ns": 860,
+ "title": "Item:Q8177",
+ "lastrevid": 306432,
+ "modified": "2026-12-27T05:48:47Z",
+ "type": "item",
+ "id": "Q8177",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Epiphania"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Herakleios, emperor of the Byzantine Empire"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8177$2F9DC522-08AD-42D3-95B1-1D83B6B50D02",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "de42889c386e2fd763ef4af0b73274c51d78b778",
+     "datavalue": {
+      "value": "Q30939233",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8177$7C3D9EEA-7938-48AA-9FC2-C4B52EA2EEF4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "96bbea41c3ee4f56927bde14e62a4d8bd909abf3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7920,
+       "id": "Q7920"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8177$5A15C471-D875-444C-A10D-F4BD172AE169",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c1bf9fd8662d5bd70ade1624918404b901816cce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1657,
+       "id": "Q1657"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8177$E2C7893A-69F5-48F1-B76C-8655F0EC588B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

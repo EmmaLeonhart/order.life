@@ -1,0 +1,132 @@
+{
+ "pageid": 41055,
+ "ns": 860,
+ "title": "Item:Q8099",
+ "lastrevid": 306354,
+ "modified": "2026-12-27T05:39:09Z",
+ "type": "item",
+ "id": "Q8099",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sugi Yurinosuke"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Yoshida Shōin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8099$D1CEA7B7-9DB2-4C4A-982D-BAD898907AB6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "07bbc76a6b1c11b6d08ed6a8f3a6f16b137e33dd",
+     "datavalue": {
+      "value": "Q11522006",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8099$E8AE8ECA-6122-4FF2-99B7-ABDFF6D15743",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3c2be587d10bd83eb26ce439d56d432723808e3d",
+     "datavalue": {
+      "value": {
+       "time": "+1804-04-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8099$FE0D50CC-EAE9-4BD1-AADC-C2C9D0F6F23E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "22c72c4356a72bf5b4fd6286ec55926837369698",
+     "datavalue": {
+      "value": {
+       "time": "+1865-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8099$A045A327-976B-410F-8CAE-0DB3DE93013A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ec81aac6da55abc4b73a14676ff2ba86a4e02f81",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2324,
+       "id": "Q2324"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8099$A6F930FF-3343-4C59-B8A5-E7110F434AAC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

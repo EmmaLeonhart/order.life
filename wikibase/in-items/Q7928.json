@@ -1,0 +1,132 @@
+{
+ "pageid": 40884,
+ "ns": 860,
+ "title": "Item:Q7928",
+ "lastrevid": 306183,
+ "modified": "2026-12-27T05:18:02Z",
+ "type": "item",
+ "id": "Q7928",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Solamish"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mamluk sultan of Egypt 1279"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7928$34DC18EE-C6C9-459F-82CD-7C62152ED75A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9bdd57b51c8289059e35ad92392c1c93a593205d",
+     "datavalue": {
+      "value": "Q249074",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7928$05302696-6199-4DDC-9996-BC987A1B30C5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cbd1623c32dfcd20ae09ff684c4efe3aa39e8a15",
+     "datavalue": {
+      "value": {
+       "time": "+1272-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7928$F6EFA29D-E180-4995-B9F1-9C70F3B90EB4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "247e31baf18047135c8cc33e48cd4feb56a70359",
+     "datavalue": {
+      "value": {
+       "time": "+1291-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7928$F5869F24-3DD7-440C-AD2E-899AA1AABC9A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "26af3c580a4d59e10e9baa61cb72a139afd6361a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1882,
+       "id": "Q1882"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7928$06D4DF78-76BD-40B3-BDB9-023F4BE4AC3D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

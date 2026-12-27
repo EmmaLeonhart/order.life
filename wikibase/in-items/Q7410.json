@@ -1,0 +1,124 @@
+{
+ "pageid": 40366,
+ "ns": 860,
+ "title": "Item:Q7410",
+ "lastrevid": 305345,
+ "modified": "2026-12-27T03:29:45Z",
+ "type": "item",
+ "id": "Q7410",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Coesyra"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Megacles, and wife of Peisistratos"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7410$0C506DD8-1ED8-4725-91A4-D19557840571",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1ad5916c534235a881e4a37e31266a8e4efb158f",
+     "datavalue": {
+      "value": "Q13410541",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7410$DDB897E9-73B0-4D39-A5F7-0F3C1BF30FE6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "82fc5d85cee8797190148e93017ace573b4ef18a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1402,
+       "id": "Q1402"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7410$07232A0B-3778-4187-A234-9A13C84CA0A8",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9ddfa872f0d132a0ebfd51f1e55338392c6c5661",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1404,
+       "id": "Q1404"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7410$86780C08-3A97-4DDA-8BEB-8DD98230BB56",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "a0ce8c3652fe0941d508d1ad77e6a6fb22f8938c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7558,
+       "id": "Q7558"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7410$CBBA7104-5EEB-4279-8C9A-535A8915947C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

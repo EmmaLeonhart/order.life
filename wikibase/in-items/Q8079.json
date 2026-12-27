@@ -1,0 +1,132 @@
+{
+ "pageid": 41035,
+ "ns": 860,
+ "title": "Item:Q8079",
+ "lastrevid": 306334,
+ "modified": "2026-12-27T05:36:41Z",
+ "type": "item",
+ "id": "Q8079",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Manubhai Mehta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Diwan of Baroda"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8079$B9D560D6-7533-4156-BDCD-EC261E3637DE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "35f9c8f144bb2bee9cf1f0c56f7c7f76b5288657",
+     "datavalue": {
+      "value": "Q6752334",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8079$002802B9-3FBD-413B-BC43-3AC84C77447B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "95121c621bc666f837adc1d7f1bea26017ce1b0c",
+     "datavalue": {
+      "value": {
+       "time": "+1868-07-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8079$D4B60AEB-0B6A-40AB-A5C0-28C27636F232",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3e93d02ef700306a7c56df76f80bd02244adb4a8",
+     "datavalue": {
+      "value": {
+       "time": "+1946-10-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8079$0C94F221-1D71-4A75-B5A1-103480282DDD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "efc451917483a38c73b0bc242d024455206d82bc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2449,
+       "id": "Q2449"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8079$4971D373-A663-40DC-99CB-EFC27C8DD4B3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

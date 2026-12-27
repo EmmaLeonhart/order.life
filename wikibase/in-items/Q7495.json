@@ -1,0 +1,153 @@
+{
+ "pageid": 40451,
+ "ns": 860,
+ "title": "Item:Q7495",
+ "lastrevid": 305259,
+ "modified": "2026-12-27T03:19:21Z",
+ "type": "item",
+ "id": "Q7495",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mirian III of Iberia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "first Iberian king from the Chosroid dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7495$4175777D-3B2E-4278-B85D-311996ABD771",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d018baf6f70778f3f4235d5dcf9268634ce19cf8",
+     "datavalue": {
+      "value": "Q529685",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7495$A03DD2DD-7EC4-4676-89E3-748C9BBEB827",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "8deeb5be33197332b5bf661892e9680c38191fe1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1653,
+       "id": "Q1653"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7495$70723EC0-BCBB-4244-91A1-18F707D9CF88",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "dbb9465885c01cc7f22b68e955197e8d2ede471d",
+     "datavalue": {
+      "value": {
+       "time": "+0265-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7495$85AE7474-AFF9-41F9-AFC7-20CDDDC6CC8C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0d5c062c1c028385bddabafe86443ddc06cb6f1c",
+     "datavalue": {
+      "value": {
+       "time": "+0361-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7495$C2FE15E2-E7C7-4E8A-8A9B-3F3BDC600FE9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "886a3c5b73c1304b2ff8091bbb99279957d85072",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7538,
+       "id": "Q7538"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7495$61A62136-3FD2-442C-8EB0-AAF0754D731F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,174 @@
+{
+ "pageid": 40404,
+ "ns": 860,
+ "title": "Item:Q7448",
+ "lastrevid": 305179,
+ "modified": "2026-12-27T03:09:31Z",
+ "type": "item",
+ "id": "Q7448",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles the Simple"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of West Francia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7448$191ABE04-EAAA-49C4-91E9-C076D734A843",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "734c06d29bb68af858bee566d9f3aac6206a61e9",
+     "datavalue": {
+      "value": "Q187519",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7448$D217877E-851E-4758-916F-152815B0A5FE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "52f976ac42e514b68c28ae446f50c4fd4a25613c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7445,
+       "id": "Q7445"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7448$C6E1C692-EDF4-42F5-91BA-CDC20C2D7DD3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "88ef8d8b11ea31f1e0046cfa646ce819161eec7f",
+     "datavalue": {
+      "value": {
+       "time": "+0879-09-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7448$4C2C61FD-C1E0-47A3-8394-3866CE09E5D7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a495c0bc02d8ba5cf5703d359ee2c6242a51ad56",
+     "datavalue": {
+      "value": {
+       "time": "+0929-10-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7448$57874857-EC1A-45E0-B38A-B1C652AE50E7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ef86687120ad0bd3e01fd0225327ccd3536a69c1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7474,
+       "id": "Q7474"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7448$E7169211-8AB0-46E4-9C01-15A76B61DD23",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a7c1e225ac6f00116bd9a5c44f84a18981929e34",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7546,
+       "id": "Q7546"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7448$F4A0562F-0788-4643-8A69-34425F152C5E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

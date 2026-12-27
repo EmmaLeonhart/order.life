@@ -1,0 +1,153 @@
+{
+ "pageid": 41250,
+ "ns": 860,
+ "title": "Item:Q8294",
+ "lastrevid": 306549,
+ "modified": "2026-12-27T06:02:51Z",
+ "type": "item",
+ "id": "Q8294",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anne Elisabeth Roujault"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Malesherbes"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8294$D18CDCE6-C558-4AC6-B8E2-D5AD88504FD5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "69ec18f178a1496869720b4ade3da39a2936589d",
+     "datavalue": {
+      "value": "Q124239021",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8294$52C3357D-6DDF-469E-B1BD-F52C9CF81834",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0412fce173a142c30aecde7ad9e897464976e70c",
+     "datavalue": {
+      "value": {
+       "time": "+1692-07-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8294$BE511FBA-FF3D-4236-B6A8-2E69C69B872E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "68b9f512489266afd82259701ef146e374cf54c3",
+     "datavalue": {
+      "value": {
+       "time": "+1734-11-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8294$AEB1D791-CFCF-4378-897B-3A1FF1A796FE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e07ca9ab29771205ddad5ee1bf72842686b2835c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8012,
+       "id": "Q8012"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8294$70F62C2C-12D9-4B0E-9FFB-2839D08BA974",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f752947f9219e78c1718af61026ade110c867a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2241,
+       "id": "Q2241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8294$2E694F77-BB57-433B-BCF6-551AEDFE9279",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

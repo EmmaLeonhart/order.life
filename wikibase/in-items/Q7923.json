@@ -1,0 +1,132 @@
+{
+ "pageid": 40879,
+ "ns": 860,
+ "title": "Item:Q7923",
+ "lastrevid": 306178,
+ "modified": "2026-12-27T05:17:25Z",
+ "type": "item",
+ "id": "Q7923",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julia Soaemias"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Roman emperor Elagabalus (180-222)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7923$C9A697BA-074B-41E8-A306-C023703AC595",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "972f8d650cadf48e1c5166fdabb06497c72c4267",
+     "datavalue": {
+      "value": "Q232380",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7923$72BD0FB9-DFF7-44F1-8288-BF664F834F6C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4e918b4b7be683b71919c4732af7ebee1e69cf63",
+     "datavalue": {
+      "value": {
+       "time": "+0180-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7923$D44905FD-6AFD-4122-AF59-97DF169F2E23",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "41603a8e3acfe92d6badddfb25cb5a46a48ea61f",
+     "datavalue": {
+      "value": {
+       "time": "+0222-03-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7923$991E484B-2C9C-4924-A4CF-590C9685CA38",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fcfa3faa52c4b81c51e37162de3dc67ccd937a1d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1636,
+       "id": "Q1636"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7923$DE4DBC26-C329-4246-BFBF-04D22CA6E909",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

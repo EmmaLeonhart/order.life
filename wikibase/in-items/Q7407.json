@@ -1,0 +1,105 @@
+{
+ "pageid": 40363,
+ "ns": 860,
+ "title": "Item:Q7407",
+ "lastrevid": 304763,
+ "modified": "2026-12-27T02:17:45Z",
+ "type": "item",
+ "id": "Q7407",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yasakairihime no mikoto"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "spouse of Japanese emperor Keiko"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7407$51D9EB61-5830-4CA6-8BC6-AE4D3694F287",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "95fbca851bc080dea8ba95148401a9e723bc1ee9",
+     "datavalue": {
+      "value": "Q10892048",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7407$3B1F4637-AB57-408F-9017-3E4163D2BC7C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "da0f471d0be406a9fdab3133f953d58d6edbc965",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1628,
+       "id": "Q1628"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7407$E7112F9C-0EE7-44F0-B736-70B60A2FDE7A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "da20874e7ec70a3fc6b7a5a9d49b878a3cd22a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1629,
+       "id": "Q1629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7407$963F243F-EA97-4566-8708-FECDE45DC5D1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40811,
+ "ns": 860,
+ "title": "Item:Q7855",
+ "lastrevid": 306128,
+ "modified": "2026-12-27T05:11:09Z",
+ "type": "item",
+ "id": "Q7855",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Oliver Hazard Perry"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Oliver Hazard Perry"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7855$E6514141-4CFD-4034-9EF0-E1DE6864F1BB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b85d86589e30d5cc758bf74100ea719f734050cb",
+     "datavalue": {
+      "value": "Q93984412",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7855$B98F3DFD-7074-45CE-87A2-DF9325ADF12A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "32851f3fe234be78ee1da8424ae32eda06eb1b99",
+     "datavalue": {
+      "value": {
+       "time": "+1815-02-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7855$1A1A9DE8-D2BE-4EE0-BE3F-4F3D86397985",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6491d7f653b6043e7b62e631197d7ffcc1d096eb",
+     "datavalue": {
+      "value": {
+       "time": "+1878-08-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7855$2160EB68-9297-43A3-ACAB-327CB8B79843",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b304053eb777a8e984d564db9e7809054cd1236d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7659,
+       "id": "Q7659"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7855$587D3B98-78E0-4D3A-92FB-FC33D8BFF19F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "74773f663e7a0068dc07fc994474f3ce834fab11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7857,
+       "id": "Q7857"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7855$6AAD6030-D278-4BDF-B1AA-9F437ADD5DDE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

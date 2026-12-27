@@ -1,0 +1,84 @@
+{
+ "pageid": 40894,
+ "ns": 860,
+ "title": "Item:Q7938",
+ "lastrevid": 306193,
+ "modified": "2026-12-27T05:19:20Z",
+ "type": "item",
+ "id": "Q7938",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shulgi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sumerian King of Ur"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7938$00FCF981-87DE-4DEA-B862-0F633DDCB343",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fc9920debe0b669086092d09e8ae9b08d28d1bd8",
+     "datavalue": {
+      "value": "Q315893",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7938$1F75CE83-6145-45E6-9DBD-D5AD5F529386",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "09710cffa35d1a1c72bd7325bb530b9fb777189e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1266,
+       "id": "Q1266"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7938$55E14B0B-D50A-4000-AA0A-6C2DD13A3EE7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

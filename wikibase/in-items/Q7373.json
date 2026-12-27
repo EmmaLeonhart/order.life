@@ -1,0 +1,172 @@
+{
+ "pageid": 40329,
+ "ns": 860,
+ "title": "Item:Q7373",
+ "lastrevid": 305402,
+ "modified": "2026-12-27T03:40:16Z",
+ "type": "item",
+ "id": "Q7373",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Junia Tertia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Servilia, wife of Gaius Cassius Longinus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7373$67E12560-AC52-4A15-9652-0C95056FA3BA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "15090a9ae3fc6d1ff60e6869006535ffbb444162",
+     "datavalue": {
+      "value": "Q442599",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7373$FE84EEDC-9277-4545-9142-2E4853CC186F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7cb9fb3da5d5d91220a701cf9a378ecc79d17a48",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1577,
+       "id": "Q1577"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7373$6CE13065-619A-4A3F-BE7D-AC78AD0DCA09",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "66416d53bdb6f546047847f2b9df77ba09176501",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1576,
+       "id": "Q1576"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7373$6BDDF52F-1352-4D38-8F30-F110108E9847",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "df43ba885e6d98a8358e626aab8b601e142f54ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7375,
+       "id": "Q7375"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7373$A04C88FD-57D9-47EB-958D-B40287713288",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b5a4901586bd5825bc4f3e92e08a9732e679d4ed",
+     "datavalue": {
+      "value": {
+       "time": "-0070-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7373$16D40E98-A21F-4A1A-9B2D-BC6C33AC3F25",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4f4582dffa27e35f9e1b21d3a67fe716ecf04b5c",
+     "datavalue": {
+      "value": {
+       "time": "+0022-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7373$BA1F8F95-7C90-4E49-9611-8A4D02163B77",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

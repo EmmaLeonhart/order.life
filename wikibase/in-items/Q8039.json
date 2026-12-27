@@ -1,0 +1,84 @@
+{
+ "pageid": 40995,
+ "ns": 860,
+ "title": "Item:Q8039",
+ "lastrevid": 306294,
+ "modified": "2026-12-27T05:31:45Z",
+ "type": "item",
+ "id": "Q8039",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhuge Gui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8039$F25F6A5F-2DEC-4BCE-9A94-51AFC3177C99",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6908c9948aaff384dbe93efb111e8be6440c6231",
+     "datavalue": {
+      "value": "Q4024369",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8039$AE584F92-6926-4ACE-97CE-23A54FFC3E20",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dc12c6174113c770c00f26dae30851b50fa89264",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1621,
+       "id": "Q1621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8039$61956B71-06C4-4E21-BDA7-B36E667734B0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

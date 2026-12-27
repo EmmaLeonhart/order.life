@@ -1,0 +1,132 @@
+{
+ "pageid": 40935,
+ "ns": 860,
+ "title": "Item:Q7979",
+ "lastrevid": 306234,
+ "modified": "2026-12-27T05:24:16Z",
+ "type": "item",
+ "id": "Q7979",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Didier Diderot"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French craftsman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7979$EA78D55E-5039-4D40-A74C-473BDD6FFAA1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "90d8336a4f50903d0b68776ec1cb35d999bfc9cb",
+     "datavalue": {
+      "value": "Q1210539",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7979$81E36D07-5564-4C89-B83E-06BD0F2F5817",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9633fc45e46faa6cf4b2d36d7a6d746331c4e834",
+     "datavalue": {
+      "value": {
+       "time": "+1685-09-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7979$2F38D0E6-6F7C-4CC3-9B24-69FBF38020BF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5022c7c0c6d8b9e9d72e2fff0a774ac0b85afa41",
+     "datavalue": {
+      "value": {
+       "time": "+1759-06-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7979$536233FB-D2F8-4C2D-A00F-1044B2C09552",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6fe6c61c33d4aa938f0dd265a8a85cfb0e380825",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2235,
+       "id": "Q2235"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7979$1E3C19B9-3D3D-418C-BC0C-1DF11A509D12",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40670,
+ "ns": 860,
+ "title": "Item:Q7714",
+ "lastrevid": 305978,
+ "modified": "2026-12-27T04:52:39Z",
+ "type": "item",
+ "id": "Q7714",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabella of Portugal, Lady of Viseu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Portuguese noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7714$06D3265A-9525-41B8-A359-C282B73B4EDB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "117427f40b0e03de90f0d13ba8d20869c98c3997",
+     "datavalue": {
+      "value": "Q4596889",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7714$5C28EBA9-53DE-46AD-8F41-423FA493B3DC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6711a9e780487750acc0546f2b6d2ed476205ca7",
+     "datavalue": {
+      "value": {
+       "time": "+1364-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7714$5C68641C-2DC5-4653-95E7-98844E6C2DA2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cd6a1f08ae75713f3e5869f178128db69d0eb5ec",
+     "datavalue": {
+      "value": {
+       "time": "+1435-04-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7714$E2C9DFC5-6C55-4F15-B7F0-833BF6CBE9E3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "a96cc12dea82e920ecb4dd85dfd1a24fb0a6d317",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7587,
+       "id": "Q7587"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7714$F69D2FA7-6C16-4B8A-8E67-06AC81073CDB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b33e881de66f9e55dc0090b4650742b260150890",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7724,
+       "id": "Q7724"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7714$2678E4B6-5272-451D-AF45-0DD48199B519",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

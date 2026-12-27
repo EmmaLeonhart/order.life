@@ -1,0 +1,153 @@
+{
+ "pageid": 40615,
+ "ns": 860,
+ "title": "Item:Q7659",
+ "lastrevid": 305891,
+ "modified": "2026-12-27T04:42:01Z",
+ "type": "item",
+ "id": "Q7659",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Oliver Hazard Perry"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "United States Naval Officer (1785-1819)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7659$894EE45F-75C4-4FE8-85F1-66BA204F179C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f496a8b29e60deb0592b8a0273238165a18d2391",
+     "datavalue": {
+      "value": "Q580513",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7659$81400E82-2010-455C-9D12-652519C8F5CD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "057c094a2d0224025a4b675f2615c91a25e49a1b",
+     "datavalue": {
+      "value": {
+       "time": "+1785-08-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7659$A4EE357F-2BC4-4FB2-A360-C30147967C27",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e508756f133331e00aa59f17325f37c56a2ffdee",
+     "datavalue": {
+      "value": {
+       "time": "+1819-08-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7659$F36585EE-BB8E-4739-96DB-35019C968221",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "c3ba9c61a5ed89064501669099b022e3e94fb7eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2323,
+       "id": "Q2323"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7659$711A9A73-FE39-4884-AE5F-6D4073C61E22",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d2beba24201b3b5e35d066403b5bfd1b1ed098e4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7855,
+       "id": "Q7855"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7659$1B2786CB-9BFB-4FE1-9606-F4509AA5A497",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

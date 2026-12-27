@@ -1,0 +1,153 @@
+{
+ "pageid": 40736,
+ "ns": 860,
+ "title": "Item:Q7780",
+ "lastrevid": 305631,
+ "modified": "2026-12-27T04:10:15Z",
+ "type": "item",
+ "id": "Q7780",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Princess Tsuneyoshi Mitsuko"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese princess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7780$1AB88F06-E01C-4BF8-A9EF-4A555423E9AA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8ca180095381001395e94abdf37ef096fd790b18",
+     "datavalue": {
+      "value": "Q15103558",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7780$E9301D84-FA49-46B1-A81B-A4A001DE2E76",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6286b090f447f9d4f7e46e4e20bb9bc7ed135c5a",
+     "datavalue": {
+      "value": {
+       "time": "+1915-11-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7780$842D9E81-92B0-4075-A2F6-2FE46A2634C0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3676204aaef65dc20cd199a001e21bd1b3418508",
+     "datavalue": {
+      "value": {
+       "time": "+2013-08-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7780$9CBE0145-23A4-492C-AB40-BA3D0186289C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5b44571657cfd4e6f383e336b7fc4c0c2dc704dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7670,
+       "id": "Q7670"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7780$AFB890E6-E67A-46D9-AB5A-8DA0AA7CDEB3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0e7d630d0f70e7cd6c300cf70e224bb2260d24bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7759,
+       "id": "Q7759"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7780$A59BBEA8-4E2E-4DD2-AB23-1B91235AFDA0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

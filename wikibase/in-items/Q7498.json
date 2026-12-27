@@ -1,0 +1,126 @@
+{
+ "pageid": 40454,
+ "ns": 860,
+ "title": "Item:Q7498",
+ "lastrevid": 305043,
+ "modified": "2026-12-27T02:52:50Z",
+ "type": "item",
+ "id": "Q7498",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Styx"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Greek divinity of the river Styx"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7498$0F199CBF-05C1-4114-9EA1-870AEB5F2DE8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e1ae9b78869ffd3f4921839aaf81038c716ae0c5",
+     "datavalue": {
+      "value": "Q542758",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7498$EC0A6D8D-22DD-4B35-A952-F2684C5283BB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f37b63fa7e6792bb656e6a3afc37a364fc41f490",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7441,
+       "id": "Q7441"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7498$748444DF-77FC-4D87-98B5-2585C9589496",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "7123391bf7c8dc8706a3b851d003018f7a4e954b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7446,
+       "id": "Q7446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7498$1D455806-4699-4ADD-B20E-53ECB735584F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0ea58a74cb5e5ad1817973d63dab9b58216adecf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1467,
+       "id": "Q1467"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7498$71091ADB-A819-4FC8-B127-87E982DE9F8D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41166,
+ "ns": 860,
+ "title": "Item:Q8210",
+ "lastrevid": 306465,
+ "modified": "2026-12-27T05:52:48Z",
+ "type": "item",
+ "id": "Q8210",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "María de Azpilcueta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Francis Xavier"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8210$C7EC5D4D-2E96-4ADE-ADD9-F8F952506314",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "542cb834581a812e03ba36aa0ce7f4c62215feaf",
+     "datavalue": {
+      "value": "Q72102690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8210$2B03B3C4-455D-416D-92FD-0F585FA22FE7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "972dbb8997795a818fc3b57d04e6d8ef05987aeb",
+     "datavalue": {
+      "value": {
+       "time": "+1464-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8210$39750852-99EE-4C9A-A1EA-EAFC9C018CB7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6f305629a971b9f7b0ce8367eab78f0a1fe60c59",
+     "datavalue": {
+      "value": {
+       "time": "+1529-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8210$41BCDECF-1FD1-4D15-AD14-9D35F93E9669",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e453857689a9782d70c286a8bf1fbd11be4fba0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8025,
+       "id": "Q8025"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8210$47D26CAA-AADD-42F9-99EA-40414124DEA5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "47b63ca475cb30eace1215b6b6c0e22e22d21ec5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2136,
+       "id": "Q2136"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8210$D15F51CC-412D-430C-AD1F-A57DECBB290A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

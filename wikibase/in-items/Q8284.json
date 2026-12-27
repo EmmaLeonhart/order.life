@@ -1,0 +1,132 @@
+{
+ "pageid": 41240,
+ "ns": 860,
+ "title": "Item:Q8284",
+ "lastrevid": 306539,
+ "modified": "2026-12-27T06:01:35Z",
+ "type": "item",
+ "id": "Q8284",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Adam Smith"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Scottish economist Adam Smith"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8284$7C781D31-18D5-4CC9-B3E9-4796730AD0BD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "682c0b238b4d5f1fe360dc4fe92f4b6f85203c82",
+     "datavalue": {
+      "value": "Q119789575",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8284$DD164635-5BC4-4FB8-AEDD-F8713318524A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f266adcaca913536074590c5e92dd32d57a985eb",
+     "datavalue": {
+      "value": {
+       "time": "+1680-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8284$541DAC9B-D9F1-4645-81E7-87C084174581",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0ae7c04507b9d6cb2e1b3ac19d55c1e3e20a5e91",
+     "datavalue": {
+      "value": {
+       "time": "+1723-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8284$D117A056-6D7C-48D0-9145-15106ECA7463",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "88b9f6223f5e135328319157b34f454bef222f17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2261,
+       "id": "Q2261"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8284$7E8A2037-E2AD-49A2-A249-5F8C43C0EC1A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

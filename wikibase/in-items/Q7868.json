@@ -1,0 +1,153 @@
+{
+ "pageid": 40824,
+ "ns": 860,
+ "title": "Item:Q7868",
+ "lastrevid": 306139,
+ "modified": "2026-12-27T05:12:28Z",
+ "type": "item",
+ "id": "Q7868",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yelena Cherkasskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Avdotya Ivanovna Pronskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7868$E8E496D6-0E9A-420E-B298-FB5218E2F8F6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6feee31e7830ec8348d5d6f828d58c62f7620f54",
+     "datavalue": {
+      "value": "Q104125991",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7868$69285252-7140-432B-8967-4FBB0099D557",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ad21c6ee292d467ac8a0d3dcd4eed45583c9125b",
+     "datavalue": {
+      "value": {
+       "time": "+1672-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7868$F4F8EE10-ACB4-47B2-9B27-0CA7787A4BB7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c928dc93f0bdf94884ca749fc47074bfd9b39929",
+     "datavalue": {
+      "value": {
+       "time": "+1721-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7868$08AAB139-8A61-4F91-9590-7235B443A3C3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b32db2902c2c2d6a82da1651c671119e7426af18",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7711,
+       "id": "Q7711"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7868$A883654A-AF30-4DF0-96A7-607D53A941FA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0991806ee35015ef6bc99a31d5e5e6c45b207a08",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7894,
+       "id": "Q7894"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7868$C84EC9E7-B458-4E78-951E-BDC6C4FDCE2C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

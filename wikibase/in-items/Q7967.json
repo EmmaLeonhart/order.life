@@ -1,0 +1,132 @@
+{
+ "pageid": 40923,
+ "ns": 860,
+ "title": "Item:Q7967",
+ "lastrevid": 306222,
+ "modified": "2026-12-27T05:22:52Z",
+ "type": "item",
+ "id": "Q7967",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Postumus the Younger"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "possible 3rd century Roman imperial usurper"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7967$76DE8119-3FD2-4174-8F8E-DDF16D9D07F7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "86df25793a3fa1614190e2b6be5223c8d6569c23",
+     "datavalue": {
+      "value": "Q780495",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7967$851F03B3-179D-4660-A80D-889040967053",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "48de364af22eb95f923ecf59d2fc0208c747634c",
+     "datavalue": {
+      "value": {
+       "time": "+0250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7967$974CF01C-E161-43DD-B8FC-305A6C3FC032",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "36e05ecaa3a2818f685f0e1ab44301e1752b8cbd",
+     "datavalue": {
+      "value": {
+       "time": "+0268-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7967$7C75E29A-5057-4B48-820E-8E8863406307",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0ea5093a6bc85bc42200e95fdfe7023b40de2808",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1667,
+       "id": "Q1667"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7967$F1D11FBA-E97D-4D53-B59F-94270E0D7322",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

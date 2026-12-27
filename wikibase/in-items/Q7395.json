@@ -1,0 +1,129 @@
+{
+ "pageid": 40351,
+ "ns": 860,
+ "title": "Item:Q7395",
+ "lastrevid": 305419,
+ "modified": "2026-12-27T03:43:36Z",
+ "type": "item",
+ "id": "Q7395",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shahrbanu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "alleged wife of Husayn Ibn Ali"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7395$623F0C85-D488-4BD0-AFB7-0941CD601299",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d64b0cfde6c53d3cfd0faabc3ad74697b4603530",
+     "datavalue": {
+      "value": "Q2995077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7395$49C0A867-1A31-4BDB-B25F-A495F45FEA72",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "47508fa45fdd02cfca2bb26dbe1cede87c7c5762",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1658,
+       "id": "Q1658"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7395$2CBFA84A-51BE-4912-84BE-76D5584C6B71",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ddce128b147d1f81e309cb33fbfdd1a96579fb4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2226,
+       "id": "Q2226"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7395$86A8DB66-72F3-4C75-9405-2D4447F8E910",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "74e9ff1b31edb1a644cfc352d1c6c0e1a1d88299",
+     "datavalue": {
+      "value": {
+       "time": "+0658-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7395$42130A56-2262-4F22-A458-F11B62B7D9CA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

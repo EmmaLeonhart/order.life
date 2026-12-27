@@ -1,0 +1,153 @@
+{
+ "pageid": 40752,
+ "ns": 860,
+ "title": "Item:Q7796",
+ "lastrevid": 305647,
+ "modified": "2026-12-27T04:12:09Z",
+ "type": "item",
+ "id": "Q7796",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "George Washington Lewis"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Fielding Lewis and Betty Washington"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7796$7EE7A355-FB5B-4D05-8C58-A72C76ED81B7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "841d392d3ed0541451be3315a15a204823e74f02",
+     "datavalue": {
+      "value": "Q20931381",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7796$C1DA2632-1403-41F8-B90C-106A42D79AA5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ec93c3ca3e7eca82235ceca0620c31c305463b7f",
+     "datavalue": {
+      "value": {
+       "time": "+1757-03-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7796$8EC1B5E3-84AA-4935-825F-0B4FE3E96D3B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ebbb76bb99a8fcb0c748373564b275755ac95aef",
+     "datavalue": {
+      "value": {
+       "time": "+1831-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7796$014CF400-C3ED-448F-BA49-9D8162522F77",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "3b46a289c72c19b98fa75bbcd51fca24b83c1e39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7669,
+       "id": "Q7669"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7796$C59623F3-E1B3-4DC4-A551-7FB196B1C477",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b64493168fa1bb69bdd4024288a1762c836a5f07",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7795,
+       "id": "Q7795"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7796$8A63D5D3-3F09-4111-86DC-6058313F2B61",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

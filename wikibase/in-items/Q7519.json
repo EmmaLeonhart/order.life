@@ -1,0 +1,129 @@
+{
+ "pageid": 40475,
+ "ns": 860,
+ "title": "Item:Q7519",
+ "lastrevid": 305295,
+ "modified": "2026-12-27T03:23:46Z",
+ "type": "item",
+ "id": "Q7519",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Koshikibu no Naishi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese waka poet"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7519$58DEA0B2-0791-4629-A002-03B30269BDAD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "12b1d9bcdeccabafce28d7231cb920833c8b3aca",
+     "datavalue": {
+      "value": "Q1093355",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7519$B151FFB4-1D89-4518-A5A1-F6B70CCBD587",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "84be28f7af7125e9c117dd074df2e7a4da18d4ef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1795,
+       "id": "Q1795"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7519$D4911110-DD13-40EA-A78E-C79E11D14658",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f3a0798e3bbd51c3bbac269a6711dc11236aab44",
+     "datavalue": {
+      "value": {
+       "time": "+1025-11-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7519$A1111645-73DD-469D-A148-7E4477551E6B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "84cc993d8995d71c6b276b07d64a07e5e7352286",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7541,
+       "id": "Q7541"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7519$30ACF5A1-C9D9-4C66-A93F-75F1C4EA93DC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

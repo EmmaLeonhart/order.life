@@ -1,0 +1,105 @@
+{
+ "pageid": 40494,
+ "ns": 860,
+ "title": "Item:Q7538",
+ "lastrevid": 305319,
+ "modified": "2026-12-27T03:26:33Z",
+ "type": "item",
+ "id": "Q7538",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rev II of Iberia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "co-King of Iberia"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7538$668739B0-531E-4BEC-A1E7-152BBC536655",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8a9459113cc4a58c02f9a3ec305d9f11d8a0b3fa",
+     "datavalue": {
+      "value": "Q2751102",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7538$B21A3206-750A-44C1-A1F5-9BEB4C42F781",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9ac8be6481796af229f1238673353331a1fbc3ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7495,
+       "id": "Q7495"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7538$61939B9F-D503-4103-B861-BB773A0B17FF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "13c563206fa2d5a5101f15c7bd9ea5e81a45e26f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7556,
+       "id": "Q7556"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7538$15D73904-DF9A-4332-986D-067C519DDA35",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

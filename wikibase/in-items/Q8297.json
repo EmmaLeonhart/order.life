@@ -1,0 +1,84 @@
+{
+ "pageid": 41253,
+ "ns": 860,
+ "title": "Item:Q8297",
+ "lastrevid": 306552,
+ "modified": "2026-12-27T06:03:14Z",
+ "type": "item",
+ "id": "Q8297",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olorus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Thucydides the Athenian historian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8297$2EF535BB-1415-49AA-B3BF-450A23BB6E17",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f447cee9f27658ddf8eeeab331cb33c2393d4195",
+     "datavalue": {
+      "value": "Q125731076",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8297$B0CE12F3-F780-4466-8442-8F3175B2AA9B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9678f0a28a2a167391bfe658b7fbff27459d2344",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1410,
+       "id": "Q1410"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8297$B13AD420-DEFF-420C-AD1F-D6FCC87BBA9E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

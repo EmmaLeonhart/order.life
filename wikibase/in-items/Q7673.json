@@ -1,0 +1,153 @@
+{
+ "pageid": 40629,
+ "ns": 860,
+ "title": "Item:Q7673",
+ "lastrevid": 305524,
+ "modified": "2026-12-27T03:57:09Z",
+ "type": "item",
+ "id": "Q7673",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mas'ud I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ruler of the Ghaznavid Empire"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7673$5B571729-B7AD-4DF1-8329-7C2372189767",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "548ebba3d4baee2ead9b457ade96bb527dd420f5",
+     "datavalue": {
+      "value": "Q936594",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7673$0159664F-776B-42C0-AC2D-8C7FC4923E2B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1d8aafc716d7e00ca6cb78f9e77ff9ba34d56f61",
+     "datavalue": {
+      "value": {
+       "time": "+0998-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7673$BD331B74-ED71-45AA-A1E0-6F779BAEDDA8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "62f89f3295c6b8efa53c36674fc122616b02bb1b",
+     "datavalue": {
+      "value": {
+       "time": "+1041-01-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7673$12E05B5E-AA46-4A6D-BA50-2FB584C98AB3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d8a0cee293567773970581ac02646cffd80da801",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7589,
+       "id": "Q7589"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7673$1B734818-0010-4F23-9787-DD373F253BB0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2ec1f53dcbe1335a9d53618a90349724f214a1c4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1833,
+       "id": "Q1833"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7673$D46C6C3B-9666-4BA4-AB4D-AFE8F0F49DE2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

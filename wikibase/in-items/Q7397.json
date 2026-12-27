@@ -1,0 +1,153 @@
+{
+ "pageid": 40353,
+ "ns": 860,
+ "title": "Item:Q7397",
+ "lastrevid": 305420,
+ "modified": "2026-12-27T03:43:47Z",
+ "type": "item",
+ "id": "Q7397",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Guillaume II Roger"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "brother of Pope Clement VI, father of Pope Gregory XI"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7397$8F7D22A5-FE3A-476F-95CF-FF8114B62E72",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fbc8ecf5b92ab473957afcc3bec33b9d01301009",
+     "datavalue": {
+      "value": "Q3119927",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7397$FEFBA443-6F70-4D59-B227-A737B8E748DD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "149ad55e15a088468bc9174825133f911a7f8026",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1910,
+       "id": "Q1910"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7397$22D54614-2660-42EE-B3E1-4A46EFD84423",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1598227bb3e955db7c1b49e2d8952ac9adef7db2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1918,
+       "id": "Q1918"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7397$7E490084-7616-4C4B-B759-51AEE110772B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "64944dc606b4b9264a82b508c835291d3e189d25",
+     "datavalue": {
+      "value": {
+       "time": "+1290-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7397$6448A20F-6B1A-4EF4-A0EF-A085C85F9671",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "31bc270840739ca38801fc4018bd736bd645f1f9",
+     "datavalue": {
+      "value": {
+       "time": "+1380-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7397$E33D1A97-1719-4C4B-A680-6122E4BE4743",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 40707,
+ "ns": 860,
+ "title": "Item:Q7751",
+ "lastrevid": 306025,
+ "modified": "2026-12-27T04:58:21Z",
+ "type": "item",
+ "id": "Q7751",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Liu Mai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Liu Fa and father of Liu Wai"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7751$3DEDC8BE-CEEA-4AD4-9EAA-81E5ED9EB20E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "209cda3db8b0834dc96dd825a749482657fa85f9",
+     "datavalue": {
+      "value": "Q9470489",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7751$1B204C69-9B0A-435B-839D-EAA0336921FD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2f83ea3b612e007b3ba6e160b7586a21361ac3f9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7750,
+       "id": "Q7750"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7751$5D645C2F-6B51-46C7-B072-8002EFA3DAEC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d2101ffaff7ed0e85edf3e1b8f0e2650e2d43f49",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7756,
+       "id": "Q7756"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7751$885CA83A-FEC4-4F2A-BD6B-3EB2A3AB0600",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

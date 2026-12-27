@@ -1,0 +1,84 @@
+{
+ "pageid": 41038,
+ "ns": 860,
+ "title": "Item:Q8082",
+ "lastrevid": 306337,
+ "modified": "2026-12-27T05:37:06Z",
+ "type": "item",
+ "id": "Q8082",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julnar Hab Al-Rumman"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Qutuz"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8082$2535BE6C-2AFB-45D9-B827-DB8FEC8033B5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a62e7cfaec2141b264db60464d60670c75ab905b",
+     "datavalue": {
+      "value": "Q6838222",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8082$943CD889-8111-441F-AD73-AD8E989B7B10",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "95f76179cccbbcafb64d5d6bb575d619b4160f3f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1881,
+       "id": "Q1881"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8082$4980F264-FDCA-40B1-9DD2-CAB569893C60",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

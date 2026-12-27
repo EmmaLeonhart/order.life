@@ -1,0 +1,105 @@
+{
+ "pageid": 40721,
+ "ns": 860,
+ "title": "Item:Q7765",
+ "lastrevid": 306041,
+ "modified": "2026-12-27T05:00:22Z",
+ "type": "item",
+ "id": "Q7765",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tamagawa-no-miya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Chōkei and father of Higashi no Onkata"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7765$D990E2F0-4E1F-436C-8104-2F10E56E4F3C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0866e7037044c16e68423f8c517b16dd08c54a71",
+     "datavalue": {
+      "value": "Q11572564",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7765$C73FF517-0CA6-4271-B814-289C65A3795D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7785b22a280608bcb7d7d5febe9e13b3e7204652",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7650,
+       "id": "Q7650"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7765$0436D4A9-2377-4EB5-B7E1-BF59AD14E277",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f4ebf20c0f55b4598c9c283272bbb7fcff81a438",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7875,
+       "id": "Q7875"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7765$A10B7298-926A-4F62-807B-C9ADC817A655",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

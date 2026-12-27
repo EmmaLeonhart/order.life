@@ -1,0 +1,108 @@
+{
+ "pageid": 41073,
+ "ns": 860,
+ "title": "Item:Q8117",
+ "lastrevid": 306372,
+ "modified": "2026-12-27T05:41:24Z",
+ "type": "item",
+ "id": "Q8117",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ji Rongshu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ji Yun"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8117$31245E3E-E5BA-48F3-B4B2-0B7815E32110",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e9236b27f0461b76e737941b5b9181aba84ce7ff",
+     "datavalue": {
+      "value": "Q13669663",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8117$1249366C-8B6D-4B55-9C37-23AB9686ECFB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1fa7f28761c606bca7518cdcc5a421f3c1b95354",
+     "datavalue": {
+      "value": {
+       "time": "+1764-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8117$E9E23073-5FC2-4D1A-91F7-986734223BCF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "36af4dc91963c5830e7aea7231777eab21c58f9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2266,
+       "id": "Q2266"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8117$81BFB37D-EA05-40C4-A226-B54A31E67119",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

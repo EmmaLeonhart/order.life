@@ -1,0 +1,129 @@
+{
+ "pageid": 40359,
+ "ns": 860,
+ "title": "Item:Q7403",
+ "lastrevid": 305425,
+ "modified": "2026-12-27T03:44:41Z",
+ "type": "item",
+ "id": "Q7403",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stateira"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Daughter of Darius III, died 323 BC"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7403$B73641C6-EEAD-46EE-B061-9996688FCF7A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "83991b44c52fbbb92f8ac31dff8a647403be1bf6",
+     "datavalue": {
+      "value": "Q5429464",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7403$AD23B9B6-EDF2-4169-875A-6E8193158B00",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9b02eee7a47f9885e6eda8cc3850ba70c7990733",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1513,
+       "id": "Q1513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7403$091F5E2D-36D5-4D85-8509-2C81FF7FF297",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "68db94133aa5244423b6972eeff2b5b863903bcf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1484,
+       "id": "Q1484"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7403$DC2E659A-1A3A-4036-918F-60F4350682A6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9df4f95aa61fb879ff5ebd9a87950dd81a40e8b4",
+     "datavalue": {
+      "value": {
+       "time": "-0323-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7403$01E8BC21-820A-42B7-804C-DB7113CD4DE0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

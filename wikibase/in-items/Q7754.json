@@ -1,0 +1,129 @@
+{
+ "pageid": 40710,
+ "ns": 860,
+ "title": "Item:Q7754",
+ "lastrevid": 306028,
+ "modified": "2026-12-27T04:58:42Z",
+ "type": "item",
+ "id": "Q7754",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Portocarrero"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Beatriz Enríquez de Mendoza and mother of Francisca Pacheco"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7754$9C216142-1992-444A-8726-0DBB146F7BE1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7074e9d54e57bbae436630d6b886687d4d71947d",
+     "datavalue": {
+      "value": "Q10326056",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7754$E75EB457-5E02-4975-8F86-18C686BBE651",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1bebc6315826d12bc25cdb4859a366aca042fd76",
+     "datavalue": {
+      "value": {
+       "time": "+1471-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7754$4BD8B997-A442-4558-ADFC-0BD04773F17C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "2bd1017d95a41d4045e0c75872c605ed39183d17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7728,
+       "id": "Q7728"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7754$8EB0DA4B-ED9B-4AA0-8D31-82B6D288CDCC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bf116c343c03e61c84012776fce8ba48ff176e31",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7896,
+       "id": "Q7896"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7754$AB125442-D4D3-456E-B7E2-03B9F06EBAFF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

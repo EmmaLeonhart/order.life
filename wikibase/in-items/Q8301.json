@@ -1,0 +1,132 @@
+{
+ "pageid": 41257,
+ "ns": 860,
+ "title": "Item:Q8301",
+ "lastrevid": 306556,
+ "modified": "2026-12-27T06:03:42Z",
+ "type": "item",
+ "id": "Q8301",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hudhaifa al-Badri"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hudhaifa al-Badri son of ISIS leader Abu Bakr al-Baghdadi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8301$BAC248A1-348B-4F50-9AE7-F0E6D43A1FC3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b5fc3ea9a545889c8069009e5c313a133d2c9d24",
+     "datavalue": {
+      "value": "Q130287010",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8301$5A25B657-7202-4CF0-94AD-282FB277FD94",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "56c60fc653247bb62170040d78611de0e5ae3b81",
+     "datavalue": {
+      "value": {
+       "time": "+1901-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8301$A0C8F4C2-6993-48A6-BB19-D888F05E633A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "66a9156f3c63ba9086a95dcc1fb3875bfb0e353d",
+     "datavalue": {
+      "value": {
+       "time": "+2018-07-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8301$EE1EBBF5-0C93-4CAD-9EA0-AE94C0067E68",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "286246984b24f34838226c37e072333dd1d485a7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2660,
+       "id": "Q2660"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8301$9BDD7530-E806-47F2-B031-54BF72895E95",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

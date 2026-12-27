@@ -1,0 +1,153 @@
+{
+ "pageid": 40758,
+ "ns": 860,
+ "title": "Item:Q7802",
+ "lastrevid": 305653,
+ "modified": "2026-12-27T04:12:52Z",
+ "type": "item",
+ "id": "Q7802",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shaykh Ibrahim"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Khvajeh Ali Safavi and father of Shaykh Junayd"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7802$87CDD978-BDB9-4FC6-B42D-0BE251B3D92C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "98e7b40d165fdca7eb82ce511a1b74aa27a88f07",
+     "datavalue": {
+      "value": "Q23685843",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7802$32CA4F72-AB8B-416A-AABA-B8A821588B0D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6f9f92e75f464338b112b89f6a3b7b19e6483f35",
+     "datavalue": {
+      "value": {
+       "time": "+1401-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7802$F513B560-C21F-4150-95D6-B94207F6A04D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "267435dbc164e7395c52215ad86d5c730ebb3652",
+     "datavalue": {
+      "value": {
+       "time": "+1447-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7802$19E7869A-D2D4-4070-8D74-3F5C03D32D11",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bcb912c3e4abd6461c4bd8db570ce619e9bdc746",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7694,
+       "id": "Q7694"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7802$96C0519B-7BDC-4A0D-8A24-074AB4589F7D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ff34495ab8c114a7df591124946deeca79670352",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7729,
+       "id": "Q7729"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7802$0ED119E2-1B3E-4B31-A6BB-60FB5A813E9C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

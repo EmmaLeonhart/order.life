@@ -1,0 +1,153 @@
+{
+ "pageid": 40739,
+ "ns": 860,
+ "title": "Item:Q7783",
+ "lastrevid": 306054,
+ "modified": "2026-12-27T05:02:03Z",
+ "type": "item",
+ "id": "Q7783",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Louis Marshall"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American academic (1773–1866)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7783$6A7DB5FD-4EE0-4E55-A373-1B55D61945F0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "82df95666c96f7a5a258732a57f90f4793d61d91",
+     "datavalue": {
+      "value": "Q16065836",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7783$024CC7B7-DCA8-4B51-B2C2-E82A64F64F1E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6284e70f2e805b3f5e135b8ed06260b928528d64",
+     "datavalue": {
+      "value": {
+       "time": "+1773-10-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7783$30B3019D-8D79-4B56-8F9B-54C2FA1D9211",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4f76281127022e49cdf44acabef3394fea87c408",
+     "datavalue": {
+      "value": {
+       "time": "+1866-04-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7783$E3362809-EE27-4DC7-9E69-45B367F0BE7E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "af13bdd529510120ab0c825288f1e10f1c442960",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7851,
+       "id": "Q7851"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7783$71C10B6F-9BBA-4948-AF87-2CD00C8C8677",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "59166c114b40e022176c299c4fa32257dc96c7d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7849,
+       "id": "Q7849"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7783$18028A14-1C1E-4E5E-83BB-6176B91F9BD7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

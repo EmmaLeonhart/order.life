@@ -1,0 +1,132 @@
+{
+ "pageid": 40426,
+ "ns": 860,
+ "title": "Item:Q7470",
+ "lastrevid": 305015,
+ "modified": "2026-12-27T02:49:23Z",
+ "type": "item",
+ "id": "Q7470",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Waldrada"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Theodelinda"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7470$83DA7506-52FC-4E03-A976-5D13E9AB96D7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "870a603c6e7f0149475ee67a0419a6cd31efc35b",
+     "datavalue": {
+      "value": "Q263164",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7470$7E28B88D-BDC7-4B1E-96A6-09E69A4BC505",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d21c9552b24b70939d940b1605a6d16f47e366ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1700,
+       "id": "Q1700"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7470$26860EA5-473E-4D40-B007-270EE6128DFA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e01ce3c1b9e19fb18986d62dfc58fcecf12fa8c8",
+     "datavalue": {
+      "value": {
+       "time": "+0530-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7470$EC095835-1640-4C93-8BF9-BD0FD92E08DD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6f3907429de1abd2b1e5f22b4b9950ba925b0e4f",
+     "datavalue": {
+      "value": {
+       "time": "+0570-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7470$1AA53D2C-74A6-4F02-9B18-F75E9B0DBA0F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

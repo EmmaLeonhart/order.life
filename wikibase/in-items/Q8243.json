@@ -1,0 +1,84 @@
+{
+ "pageid": 41199,
+ "ns": 860,
+ "title": "Item:Q8243",
+ "lastrevid": 306498,
+ "modified": "2026-12-27T05:56:47Z",
+ "type": "item",
+ "id": "Q8243",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emilia Patrasso"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Boniface VIII"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8243$7DC1922E-1271-426C-8621-9DE96CCD0F3C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c799d446da06acded15fb47ed8fa53cd6a3175ce",
+     "datavalue": {
+      "value": "Q100437842",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8243$7A266B59-9E5F-4088-AC9B-799C3408DB77",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eea2b0b402cff74a2f84abab750aaaa541681c8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1908,
+       "id": "Q1908"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8243$494DC333-B914-4040-9019-15678D3A661E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

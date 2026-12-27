@@ -1,0 +1,153 @@
+{
+ "pageid": 40437,
+ "ns": 860,
+ "title": "Item:Q7481",
+ "lastrevid": 305026,
+ "modified": "2026-12-27T02:50:41Z",
+ "type": "item",
+ "id": "Q7481",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Judah noted in 2 Kings 21:18"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7481$1299D373-3838-400C-BB34-1DF30CEFB918",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a80238f6e92a692be8b8e74a1b058c34f48588c1",
+     "datavalue": {
+      "value": "Q313423",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7481$33BE7CB6-0CF3-49BC-BCD9-A1247252ED26",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "aabee6344c78f2636afce90e71749b306ce9572f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7439,
+       "id": "Q7439"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7481$F3BB2E69-6C3D-4D70-9258-61185281CDE5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "40b118ba7e7c56f4471cb7b25567afcbb1dbc228",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7480,
+       "id": "Q7480"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7481$7BF1CFE3-2FC2-464A-B22F-0305C4B3D035",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1d990eeca0c01a290a85761ee8e471a7c4203e20",
+     "datavalue": {
+      "value": {
+       "time": "-0664-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7481$0C129B31-C2C3-45C3-84F2-EE729DB7EC02",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "42fa227b4ce6ab3e6ce5eddd36de053545e90325",
+     "datavalue": {
+      "value": {
+       "time": "-0640-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7481$89A8913F-7180-4EDF-8101-1D8E5B32C0A8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

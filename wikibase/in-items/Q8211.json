@@ -1,0 +1,153 @@
+{
+ "pageid": 41167,
+ "ns": 860,
+ "title": "Item:Q8211",
+ "lastrevid": 306466,
+ "modified": "2026-12-27T05:52:55Z",
+ "type": "item",
+ "id": "Q8211",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Agnes Muirhead"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(died 1755)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8211$9F22F03F-954E-4636-8AE1-4E213C1234CC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "96345515263bc0ce3756f57f42c085c5dda03087",
+     "datavalue": {
+      "value": "Q75600694",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8211$63B78314-04A3-4A08-87D7-AA1F07390A61",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7671ac20a0345b6923521394c46a91e8ceab27a9",
+     "datavalue": {
+      "value": {
+       "time": "+1703-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8211$56A9CD09-5953-4BA7-807B-B3ECDCDD8D30",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d40d08f4f22bc84c1430fea57baf24913152789a",
+     "datavalue": {
+      "value": {
+       "time": "+1755-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8211$D339A9A3-6F15-472B-9558-7AF6EC54602E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1695eaf57036d81d9289b5616e75a208d226376b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8156,
+       "id": "Q8156"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8211$379A8743-DB53-4B1F-A123-C2D06AAF0A2F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d957912f3d322564e77865ad762f789842fa26b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2257,
+       "id": "Q2257"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8211$72B6D69B-740B-4C19-ADB3-5A8153222EB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

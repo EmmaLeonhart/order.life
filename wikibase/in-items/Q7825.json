@@ -1,0 +1,129 @@
+{
+ "pageid": 40781,
+ "ns": 860,
+ "title": "Item:Q7825",
+ "lastrevid": 306108,
+ "modified": "2026-12-27T05:08:31Z",
+ "type": "item",
+ "id": "Q7825",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anastasiya Ibragimovna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Yevdokiya Ivanovna and mother of Marfa Shuyskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7825$F91B77B5-0F6D-4F21-A6D2-CFF54714E163",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "28b563c3a2c009ea62fbad3147bbe1a29bf6572f",
+     "datavalue": {
+      "value": "Q61814534",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7825$C2806B3E-63DC-40DA-96BB-E274E6C541E5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3561db0f2efd86c87d5f47491e00c4d2d887ea4f",
+     "datavalue": {
+      "value": {
+       "time": "+1540-12-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7825$2D5EB298-F173-4E07-94C8-5B20AC648808",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4c3880f87b0914e0149d138edbba13d7d5f552e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7824,
+       "id": "Q7824"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7825$FEA14164-20C4-4E4C-8927-82114EE9B23B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b8a7283ecc9003e496d891cab313c96229bb291f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7877,
+       "id": "Q7877"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7825$65D15DC2-CD98-43F4-8F17-D7B9532CC9D1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

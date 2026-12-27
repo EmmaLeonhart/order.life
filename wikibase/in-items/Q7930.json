@@ -1,0 +1,108 @@
+{
+ "pageid": 40886,
+ "ns": 860,
+ "title": "Item:Q7930",
+ "lastrevid": 306185,
+ "modified": "2026-12-27T05:18:17Z",
+ "type": "item",
+ "id": "Q7930",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neithotep"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Egyptian queen consort"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7930$C31BD9CE-7384-4820-9EEC-36F1787BF738",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "78e3df27415394f6d882770f17edfcecb655f7d1",
+     "datavalue": {
+      "value": "Q255585",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7930$084AA224-1AAC-4026-A503-3ACFA1544F96",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "029bb15ea8aa6a356028d6ffcda7f5efb54c3e89",
+     "datavalue": {
+      "value": {
+       "time": "-3100-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7930$5AA56BF6-A6E0-4F01-8E81-AEFC4CD4506C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "af0237812674615c8d3f8007177b683d5098edf6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1241,
+       "id": "Q1241"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7930$5DE43F3D-1418-4D22-9366-1427AECA6F29",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

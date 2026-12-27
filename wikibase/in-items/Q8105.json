@@ -1,0 +1,84 @@
+{
+ "pageid": 41061,
+ "ns": 860,
+ "title": "Item:Q8105",
+ "lastrevid": 306360,
+ "modified": "2026-12-27T05:39:55Z",
+ "type": "item",
+ "id": "Q8105",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Critobulus son of Crito"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "young associate of Socrates in Plato's dialogues"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8105$1C461534-BAAE-4E4E-B975-53C5FDFA5A10",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c2e5dce63247b197afd9dfcf552ac9df6cfd2578",
+     "datavalue": {
+      "value": "Q11916159",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8105$580309D9-5E13-4169-A002-B74E0DBA379D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b8a35028f81170ed89ff377c60853812ea886d2f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1470,
+       "id": "Q1470"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8105$065EF791-6B2B-4F57-AE32-13A6D73ED95A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

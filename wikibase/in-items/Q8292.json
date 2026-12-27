@@ -1,0 +1,153 @@
+{
+ "pageid": 41248,
+ "ns": 860,
+ "title": "Item:Q8292",
+ "lastrevid": 306547,
+ "modified": "2026-12-27T06:02:37Z",
+ "type": "item",
+ "id": "Q8292",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Domenico Lodovico Pecci"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian noble and soldier (1767-1836)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8292$A6A204CB-E9AD-4A28-BD29-450227CA9F3D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f7fc92100571eda5405a2680173728336fb28af7",
+     "datavalue": {
+      "value": "Q123739906",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8292$AD5DE1B0-F771-4CB3-9124-558076E3034A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ca3319e9e2b1575bf3db24ae094dfdcc163f02e8",
+     "datavalue": {
+      "value": {
+       "time": "+1767-06-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8292$98152B1D-D770-46AB-8FAC-7569EF0F9FCE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "97183857f6c560db8d539126752889bc59201d35",
+     "datavalue": {
+      "value": {
+       "time": "+1836-03-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8292$64FAD89B-9D00-4494-92E8-A566C4A59D6B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7fae335489d4f00ad413eb9bb9efd49197a638a3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8291,
+       "id": "Q8291"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8292$BC5D681F-EB89-4F7F-899F-30E9D2606E79",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "38745f482381567f849ddfb12a00fc1d60aed3b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2771,
+       "id": "Q2771"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8292$AF319550-0B07-4A7A-915E-35426907BACC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

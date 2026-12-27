@@ -1,0 +1,153 @@
+{
+ "pageid": 40836,
+ "ns": 860,
+ "title": "Item:Q7880",
+ "lastrevid": 306144,
+ "modified": "2026-12-27T05:13:07Z",
+ "type": "item",
+ "id": "Q7880",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Margareta, Freiin Smirziczky von Smirzicz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Hedwig 'die Ältere' z Hazmburka and mother of Wallenstein"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7880$918ECEE5-B988-4D71-BF2C-04A05715E113",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1ecc4ca38966377256a5982ebc4b2cd7df0f7d6a",
+     "datavalue": {
+      "value": "Q108851844",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7880$40F82EAC-A209-492D-B878-125ACB530D06",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0945eaacd2907b035037ab4ddc113a8bc8b374fd",
+     "datavalue": {
+      "value": {
+       "time": "+1557-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7880$BF5E47AF-7516-4BFE-9234-04FFFFEC8B72",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "084508aa0788e14d21bd9649c5b56e5db8db877f",
+     "datavalue": {
+      "value": {
+       "time": "+1593-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7880$876264E0-DFEA-4FE9-993C-082B9A8A5D59",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "60ca7d60cdcbec4abac135dd47265bede67ab0c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2178,
+       "id": "Q2178"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7880$3F1D4327-6BAB-4C62-81C5-C55FE9AD8CCF",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "cd20cb5de6382105d73ee32d4509be7a43ee45e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7881,
+       "id": "Q7881"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7880$75E704D3-D10B-4DCE-A013-1F2D63C1C489",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

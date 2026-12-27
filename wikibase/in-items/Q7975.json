@@ -1,0 +1,153 @@
+{
+ "pageid": 40931,
+ "ns": 860,
+ "title": "Item:Q7975",
+ "lastrevid": 306689,
+ "modified": "2026-12-27T06:19:53Z",
+ "type": "item",
+ "id": "Q7975",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carl Ludwig Nietzsche"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German Protestant theologian, pastor and father of philosopher Friedrich Nietzsche (1813–1849)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7975$E0819CAA-E9AF-48FD-80D3-B1CE12A42CC3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b34a049919cabe563d56c78f77f4ca7cd604dab3",
+     "datavalue": {
+      "value": "Q1039547",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7975$44301AAA-37A9-44E7-8172-C624DAB80F2B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4f9e014fa30cba4a432b6d6e01e979eef7844b8d",
+     "datavalue": {
+      "value": {
+       "time": "+1813-10-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7975$5A6866AA-3F4D-4367-AD09-AC30B29C70AC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1bec430f10baaab8fb7dff2009f2588190b52907",
+     "datavalue": {
+      "value": {
+       "time": "+1849-07-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7975$05720123-EDC9-4035-A4DA-CAF8073D4896",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1b084f008acc46bfa8faa3b38dcb44e9fbdd73f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2344,
+       "id": "Q2344"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7975$D9082FEB-5172-40E9-B703-817FD6241736",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6e557583d2f48df944d38be07072e4e50ed76d82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8148,
+       "id": "Q8148"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7975$2221D9DE-4B2E-49AA-A8B2-5B7DE8F11184",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

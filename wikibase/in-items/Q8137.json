@@ -1,0 +1,132 @@
+{
+ "pageid": 41093,
+ "ns": 860,
+ "title": "Item:Q8137",
+ "lastrevid": 306392,
+ "modified": "2026-12-27T05:43:51Z",
+ "type": "item",
+ "id": "Q8137",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Robert Williams"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Robin Williams"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8137$230B1A61-3260-49BD-9B57-B2FB8FF7539C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "84342bfff7c87aec8504f7aac5a21e1dd0906fe4",
+     "datavalue": {
+      "value": "Q17504615",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8137$0AE3AEFA-32B9-459D-9DF3-A7772C4BD33C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "70760fe2071e723154fa368ba6af6bdcc65b57cd",
+     "datavalue": {
+      "value": {
+       "time": "+1906-09-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8137$DB8F8B6F-1410-4AE6-ACF5-6257F3D0D98E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e4b00af23828fc343c0637094360c88353d83771",
+     "datavalue": {
+      "value": {
+       "time": "+1987-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8137$5C82B286-66E2-420C-A14F-265CD3E832D5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1ec20b5f1a420ee71bd1ecc7b26b15b77709aa7f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2673,
+       "id": "Q2673"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8137$15A8EDF9-08EB-4FBA-AB0A-E2CD1510EA36",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

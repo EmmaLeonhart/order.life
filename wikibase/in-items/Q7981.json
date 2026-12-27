@@ -1,0 +1,84 @@
+{
+ "pageid": 40937,
+ "ns": 860,
+ "title": "Item:Q7981",
+ "lastrevid": 306236,
+ "modified": "2026-12-27T05:24:33Z",
+ "type": "item",
+ "id": "Q7981",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aelius Nicon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "2nd century Greek architect and father of Galen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7981$D66EB0CA-B0E0-49D2-A5B2-46B0ED1CDCA8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f278573177091e02a17ca353e7c91990ef7affa6",
+     "datavalue": {
+      "value": "Q1218142",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7981$9C92D1DE-C2A5-4879-90A8-83992C57F7FD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cea6eb0bb79b63bbda9bc0227b69b689acb54a10",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1743,
+       "id": "Q1743"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7981$9B52D9F6-8791-44DC-8FD6-5E586FA58609",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

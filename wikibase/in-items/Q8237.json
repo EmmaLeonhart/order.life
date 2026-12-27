@@ -1,0 +1,132 @@
+{
+ "pageid": 41193,
+ "ns": 860,
+ "title": "Item:Q8237",
+ "lastrevid": 306492,
+ "modified": "2026-12-27T05:56:01Z",
+ "type": "item",
+ "id": "Q8237",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jeannette Husted"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Donald Rumsfeld (1903-1988)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8237$F8642C59-7056-4906-947A-A209BBB402D9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fc2563402ad6075417c06735b7def1e102fca446",
+     "datavalue": {
+      "value": "Q98807063",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8237$05D88842-6FFA-49A7-9344-690274B773E4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f4195353d43296f02f7183397f0e0def579e1eed",
+     "datavalue": {
+      "value": {
+       "time": "+1903-05-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8237$23BC1EB2-85DC-4DC9-BCD5-9F25897C98B8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5b84fb7bdc14ae5d4a08cb2f843b47d41d67bce9",
+     "datavalue": {
+      "value": {
+       "time": "+1988-05-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8237$50463EA2-65A0-4051-98BC-B8E47FC6C7FA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d6af39bdb2c77dd3286d44235c9cfd2b75a20cc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2589,
+       "id": "Q2589"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8237$1010ED65-AD54-4ACE-AB56-888F0C89F2C3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

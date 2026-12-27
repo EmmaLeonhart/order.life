@@ -1,0 +1,129 @@
+{
+ "pageid": 40415,
+ "ns": 860,
+ "title": "Item:Q7459",
+ "lastrevid": 305199,
+ "modified": "2026-12-27T03:11:55Z",
+ "type": "item",
+ "id": "Q7459",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Matilda of Ringelheim"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German queen consort and duchess consort of Saxony (895-968)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7459$E67E6C4D-53EE-4D77-98CA-E660943DDFFC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2b248513ca0ea42e7ec19ac99a50af59715ed565",
+     "datavalue": {
+      "value": "Q234246",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7459$8C92CC62-36E3-4D6F-901C-6BF2E4C3BD4B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "01924c4e637d618dd12368cb8453bacbb3ca3433",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1904,
+       "id": "Q1904"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7459$68385C57-6754-4352-A473-9B58684B49DB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "281ade7e8dd29807a9d34ef74fd4806fc9bc2b6f",
+     "datavalue": {
+      "value": {
+       "time": "+0968-03-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7459$94DCDB84-822E-4A4B-9228-BE8175D261ED",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "812d1ed3a0345fcad94b9addad682c5b55974c0e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7474,
+       "id": "Q7474"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7459$6D793273-39C8-4439-AC0F-929CEBC9E536",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

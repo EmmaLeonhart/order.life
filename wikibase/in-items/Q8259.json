@@ -1,0 +1,132 @@
+{
+ "pageid": 41215,
+ "ns": 860,
+ "title": "Item:Q8259",
+ "lastrevid": 306514,
+ "modified": "2026-12-27T05:58:39Z",
+ "type": "item",
+ "id": "Q8259",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Hooke"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Robert Hooke"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8259$189F86B8-7E6A-4280-8DCD-CC5193DE2A90",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dc57735d150150ae73ea64b88bc7d62d82b2ebaa",
+     "datavalue": {
+      "value": "Q108840448",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8259$3A6EC46F-A795-474D-BF50-2488D24E6710",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a1688bd69036a1dfdfe1ae9379b5c13ddb96ec47",
+     "datavalue": {
+      "value": {
+       "time": "+1585-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8259$B15CA4ED-E8B2-4DE7-AC0C-010EB0ABDAE4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6abe4f4c50cf438035a3d0e9ad94b4a1147b683d",
+     "datavalue": {
+      "value": {
+       "time": "+1648-10-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8259$849488DA-ECC0-477D-A582-36AC9EE8BC46",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2bda1e5507055e2526634f0ca7323f7df2dfa40b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2201,
+       "id": "Q2201"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8259$E158FA56-A66A-4245-A9B5-91A029DCB0B8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

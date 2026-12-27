@@ -1,0 +1,174 @@
+{
+ "pageid": 40470,
+ "ns": 860,
+ "title": "Item:Q7514",
+ "lastrevid": 305289,
+ "modified": "2026-12-27T03:23:02Z",
+ "type": "item",
+ "id": "Q7514",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Leonor Cortés Moctezuma de la torre"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Aztec noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7514$1D4ADEDA-CC81-441C-9C09-FC506CB250D8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bca878239a5f78fb12b779aaabd7ab1647e90d67",
+     "datavalue": {
+      "value": "Q965442",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7514$9757C10B-15A9-4D05-BEBB-415D0529F29F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "62f896378558720082572ff5a6cf822c8a4240dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2001,
+       "id": "Q2001"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7514$FABC601E-412F-47D9-8139-36CA89F77DC5",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a8d8accd524d920d3163cd82e0849a42f8fb07c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7378,
+       "id": "Q7378"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7514$577F1CCE-7B81-40DC-B083-04FB7986586D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7ea24803d582bc87231002c43033fa8269747c01",
+     "datavalue": {
+      "value": {
+       "time": "+1528-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7514$0EF97405-C7BE-44F1-9881-85B69155343C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "50a7ae8a3cf0513d6f3f800b3909daa1118d4e3c",
+     "datavalue": {
+      "value": {
+       "time": "+1594-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7514$B2763ECA-54C8-437D-89C6-04B49AB2C540",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e16113d95f9abfff152070775e7f24e807079d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7553,
+       "id": "Q7553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7514$0DF2D75E-0DF9-418F-AA16-D805CA4300B6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40892,
+ "ns": 860,
+ "title": "Item:Q7936",
+ "lastrevid": 306191,
+ "modified": "2026-12-27T05:19:04Z",
+ "type": "item",
+ "id": "Q7936",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amasis II"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Egyptian pharaoh from 570 to 526 BC"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7936$E77CC1E6-7AA5-4F55-9D80-8343FDF266D3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "73c6961c0fe8b64630b40368e62d6ea98b038ddf",
+     "datavalue": {
+      "value": "Q312045",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7936$B10DAEFC-06A3-46B6-AEBA-96B87232272F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "49be137590a3a985198de0ddff1bab8f94ccc096",
+     "datavalue": {
+      "value": {
+       "time": "-0610-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7936$BA27D076-67C8-427E-B309-835AF8301A8C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c2a328e9c8d02471d484f571668362a48d055147",
+     "datavalue": {
+      "value": {
+       "time": "-0526-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7936$5104E7A1-7FB7-4E17-B40B-76404E77A4ED",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5b1afa570c557979d5b07279ddc98dc80cfd220d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7932,
+       "id": "Q7932"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7936$B843E5BD-84EA-4911-86A8-777A4FA289CF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "21f941d9ac0ed3e860ffd54b883a0a3368efeed3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1458,
+       "id": "Q1458"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7936$0F6E3F09-A806-41A2-AB05-B16BF0B16E39",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

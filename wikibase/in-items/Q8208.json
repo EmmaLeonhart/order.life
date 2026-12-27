@@ -1,0 +1,153 @@
+{
+ "pageid": 41164,
+ "ns": 860,
+ "title": "Item:Q8208",
+ "lastrevid": 306463,
+ "modified": "2026-12-27T05:52:33Z",
+ "type": "item",
+ "id": "Q8208",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Dawson Turner"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Dawson Turner; wife of Sir William Jackson Hooker."
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8208$8ECF9F7B-60C5-4E40-B430-4EAAC5DBB775",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c7a1269589762d38812b9831084eace864d475bc",
+     "datavalue": {
+      "value": "Q66606816",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8208$7440DD9E-A293-4D2A-8784-3AFF548F24F2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d2a111168ca4ecd0b6e6b7e9ba8e8adba084032e",
+     "datavalue": {
+      "value": {
+       "time": "+1797-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8208$F324C9B2-4F65-40A4-B5EA-29AC3C1BF4A3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c831e4e26674ac03c65fc4e3e4746d9d68b1ab56",
+     "datavalue": {
+      "value": {
+       "time": "+1872-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8208$4AA89644-BCEF-4670-BF1F-20EFFC650A41",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1a21b3c0735382180f41b8240bc7ba21f0709aa4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7955,
+       "id": "Q7955"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8208$D431D0AA-A552-4C4C-9FD1-2C359BBB0C61",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9204bac44f406731cb55aa58d5076492197e7686",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2332,
+       "id": "Q2332"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8208$CF3374AA-5BC2-4B41-AAC3-6822FB714068",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

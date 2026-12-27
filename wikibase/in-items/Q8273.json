@@ -1,0 +1,84 @@
+{
+ "pageid": 41229,
+ "ns": 860,
+ "title": "Item:Q8273",
+ "lastrevid": 306528,
+ "modified": "2026-12-27T06:00:18Z",
+ "type": "item",
+ "id": "Q8273",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gonçalo de Albuquerque, seigneur de Vilaverde dos Francos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Albuquerque"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8273$792E37AC-11DC-46BA-9607-513423A1D02E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f06e3d396ee2e4773828b2f262fc24cf3f3adc31",
+     "datavalue": {
+      "value": "Q112543345",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8273$BA488952-568D-4E86-A84F-127B33469026",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ebd94a4133cea7ad276cd7076193577bb4a47d60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2086,
+       "id": "Q2086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8273$74DC9774-A886-4B11-ACF1-B647B9E0204E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

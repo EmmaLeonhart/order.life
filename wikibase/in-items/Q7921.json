@@ -1,0 +1,151 @@
+{
+ "pageid": 40877,
+ "ns": 860,
+ "title": "Item:Q7921",
+ "lastrevid": 306614,
+ "modified": "2026-12-27T06:10:46Z",
+ "type": "item",
+ "id": "Q7921",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhang Bao"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Yellow Turban leader"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7921$5A4EE4FC-3F62-4274-B51C-1EA27D6DB3F2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "30cf6b359149178bb08fddbea574850e60097ed2",
+     "datavalue": {
+      "value": "Q197157",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7921$4FA6AF80-A910-4880-BFE4-E6D2A8336527",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "26b62c365cc7b12eac28e4cabb1712eeea9815eb",
+     "datavalue": {
+      "value": {
+       "time": "+0200-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7921$8EDAFA02-95ED-4197-8DC4-F5F0C2034610",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "343236c1f44b54ff8eba4472060239a5fb8fa44c",
+     "datavalue": {
+      "value": {
+       "time": "+0184-12-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7921$DCA1B682-A326-49D3-A384-8EECD4500EE1",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "2780b71e92d58f6baa8c85c0a19b1c8d6df0c96a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1614,
+       "id": "Q1614"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7921$DBB08209-A892-45EF-B742-E8E29E2B2538",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "835ed1d937003996ade00fb630b8f44be28ce55d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7962,
+       "id": "Q7962"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7921$0A63BBB6-A756-4D72-AE0E-A7CF30112348",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

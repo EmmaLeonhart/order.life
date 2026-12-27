@@ -1,0 +1,153 @@
+{
+ "pageid": 40932,
+ "ns": 860,
+ "title": "Item:Q7976",
+ "lastrevid": 306691,
+ "modified": "2026-12-27T06:20:07Z",
+ "type": "item",
+ "id": "Q7976",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles Lyell"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English botanist (1767-1849)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7976$5E57E924-EE00-46ED-A2DA-65E633DF03C4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "75714494fd1b431a03a9a8786ed1d4fe0a89f941",
+     "datavalue": {
+      "value": "Q1065382",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7976$354C3407-81A3-49ED-ABD7-571876F504EB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bea55c508788fcecca96bb3c4e5b474444df9251",
+     "datavalue": {
+      "value": {
+       "time": "+1767-03-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7976$989F9502-8F4B-4CB9-BCD1-D336CAC6F8E0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "84d22a4645c59c41855ae3273a68395eff487022",
+     "datavalue": {
+      "value": {
+       "time": "+1849-11-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7976$EBEB19AA-70C4-46F0-9A53-08265EE34203",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dc6a3c91c96a9c1e9af210ef03e4e495d5d0bbd0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2331,
+       "id": "Q2331"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7976$26E8FCA5-D047-4FE3-AAB4-46A7B7C55689",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "65a657c4b291d67a74e819ae8f622b039eedf1e0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8214,
+       "id": "Q8214"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7976$7700A4C5-B183-45A2-9765-20412A5AB485",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

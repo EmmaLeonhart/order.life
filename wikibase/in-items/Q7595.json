@@ -1,0 +1,153 @@
+{
+ "pageid": 40551,
+ "ns": 860,
+ "title": "Item:Q7595",
+ "lastrevid": 305790,
+ "modified": "2026-12-27T04:29:38Z",
+ "type": "item",
+ "id": "Q7595",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lloque Yupanqui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "3rd ruler of the Kingdom of Cuzco (Inca Emperor)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7595$C96F8B5E-128B-4C9E-A1DC-899DC69EE47E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ad2dc105c40c5655d5da171793d838a547211366",
+     "datavalue": {
+      "value": "Q165928",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7595$C85C372A-AE3E-40E5-99E3-125529B7A870",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f8ae046c62dc076fed2173df8a8d691b653b34b9",
+     "datavalue": {
+      "value": {
+       "time": "+1260-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7595$CD91DE18-00E1-4A3F-A1E8-A18857A18051",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e500ffe2dbcdd708714e3889b57f25e34b1eb6d7",
+     "datavalue": {
+      "value": {
+       "time": "+1290-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7595$CAB2B895-5B77-4CA7-A154-28CFE41836F3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "5c1a8a4e878e8d59bf81c01e5875014ec5d81d91",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7596,
+       "id": "Q7596"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7595$7B13ED77-8DD7-43A3-A6E6-C79EA7DCF393",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e574bc6c37b1b10c712879d496cd1d8e495dd1dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7597,
+       "id": "Q7597"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7595$4DDDAAB5-380A-4F8A-8387-06D9CC2E7DAD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

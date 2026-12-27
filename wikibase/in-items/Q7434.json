@@ -1,0 +1,103 @@
+{
+ "pageid": 40390,
+ "ns": 860,
+ "title": "Item:Q7434",
+ "lastrevid": 307213,
+ "modified": "2026-12-27T07:24:16Z",
+ "type": "item",
+ "id": "Q7434",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lakshmi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hindu goddess of wealth, love, prosperity"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7434$963885D3-E6D4-4F94-9F7C-2092F2228F54",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "de0e114d1be1283cb066538784791b3a74ef510d",
+     "datavalue": {
+      "value": "Q131443",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7434$DD52432F-10DD-42B2-BA40-7647C77F8A81",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "aa9f7035c12a5757ebb12a0cc46ded01577a1859",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1365,
+       "id": "Q1365"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7434$3BC38A8E-C18A-4051-9D26-AA535FE7DF2E",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c821833f1c58781860ed9309d0a404463839b0c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1504,
+       "id": "Q1504"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7434$0DA840A7-92E9-4C71-89EA-F98F931B3581",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

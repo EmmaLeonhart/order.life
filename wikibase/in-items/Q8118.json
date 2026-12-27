@@ -1,0 +1,153 @@
+{
+ "pageid": 41074,
+ "ns": 860,
+ "title": "Item:Q8118",
+ "lastrevid": 306373,
+ "modified": "2026-12-27T05:41:32Z",
+ "type": "item",
+ "id": "Q8118",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Magdalena van Beethoven"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Ludwig van Beethoven (1746–1787)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8118$95984CA1-167B-4E84-9416-C8DE1C2CBB93",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c3531f937ab776db55d0c1fa8030450e0eb5eb34",
+     "datavalue": {
+      "value": "Q14507972",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8118$1421A621-3059-4913-A316-AA24574FC749",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6fca9d24adda55588e81d0a3581941737ec05bca",
+     "datavalue": {
+      "value": {
+       "time": "+1746-12-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8118$7FFBCDFF-6D88-4E71-B11E-08B502CF27C2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4de8e3663727b2f3d98bf2a9b50e616fc6466957",
+     "datavalue": {
+      "value": {
+       "time": "+1787-07-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8118$D30A334A-94ED-48AA-B804-E80C0E139F42",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "08619d16ef243edfaa09d02cdf9f0dc30cb9c14d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8001,
+       "id": "Q8001"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8118$F6E48E32-12AA-4A0F-A58F-5A9B5C33FAE7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "631cb24324a44a5086357bc341c0d226a6f03a11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2407,
+       "id": "Q2407"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8118$97325393-80C8-43DA-A774-39085229AEC6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,127 @@
+{
+ "pageid": 40882,
+ "ns": 860,
+ "title": "Item:Q7926",
+ "lastrevid": 306181,
+ "modified": "2026-12-27T05:17:48Z",
+ "type": "item",
+ "id": "Q7926",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary of Bethany"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "figure described in the Gospel of John; sister of Lazarus and Martha, living in the village of Bethany near Jerusalem"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7926$CD56664C-5887-4AC9-9952-8B26746DF70D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5fe48483f6c9762c3d2e020549df66f0bca82a89",
+     "datavalue": {
+      "value": "Q239058",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7926$BC12E656-C6A0-49CE-B283-A45ED3F707BF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d8497d2eecec66b8c3bc7b25ebd7be04b845308b",
+     "datavalue": {
+      "value": {
+       "time": "+0100-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7926$6351A518-1026-41FE-BFC4-722F17849FB5",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "01dbe7c680fa1357593e406944771a0685732496",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7924,
+       "id": "Q7924"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7926$9D4441FC-43DE-4489-9D97-C2DE4EE914DE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "40c32e8079c3a31388c3c2d1d3e18afe430c8aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1600,
+       "id": "Q1600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7926$149FC63E-12FC-4291-A38D-F6EE5E66A475",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

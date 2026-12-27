@@ -1,0 +1,153 @@
+{
+ "pageid": 40804,
+ "ns": 860,
+ "title": "Item:Q7848",
+ "lastrevid": 305699,
+ "modified": "2026-12-27T04:18:26Z",
+ "type": "item",
+ "id": "Q7848",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Preston Smith"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(16 Oct 1762 - 18 Sep 1818)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7848$D1BB46C9-F5E4-4D51-93B0-F203A2E720A5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "640d3b9170b09f41a6c29965266d8eba62316a79",
+     "datavalue": {
+      "value": "Q86969598",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7848$FC11EADC-6060-484E-8D91-DDFDC34CC50F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6bc94c446435239824ad7edccdb3a97fa640ed0c",
+     "datavalue": {
+      "value": {
+       "time": "+1762-10-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7848$D1D4EA3C-9594-4E98-9C93-E15B2DA53F33",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0f257535ee7e2da0a9148488397aabe16b61958f",
+     "datavalue": {
+      "value": {
+       "time": "+1818-09-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7848$E4EA911D-ECFE-4641-96ED-3D2698DA1C3E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "58ecd32d774de583d6d17d20e8ff7751db13f782",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7674,
+       "id": "Q7674"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7848$517DD5C0-338D-4684-96D5-4710A80264D2",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "b1b87f28e61e7126bff5abdab0e26e5b3e9c85a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7841,
+       "id": "Q7841"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7848$9D44425D-3707-4980-B59F-8DD4AB2EC57F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

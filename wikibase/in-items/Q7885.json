@@ -1,0 +1,148 @@
+{
+ "pageid": 40841,
+ "ns": 860,
+ "title": "Item:Q7885",
+ "lastrevid": 305736,
+ "modified": "2026-12-27T04:22:56Z",
+ "type": "item",
+ "id": "Q7885",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Caterina Conti"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Giovanni Conti and mother of Lorenzo Onofrio Colonna, count of the Marsi and Martin V"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7885$BF956F0E-364E-41A4-87A4-6FBEEF302085",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8fa42983c9d13d43f1a5ce7b5a715a1cac282cf4",
+     "datavalue": {
+      "value": "Q110549908",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7885$F2EB725F-DFCF-4FD1-9AF2-578B4963902F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e6f132e299dbbe8f8d1311dc343d43c4ae590aa6",
+     "datavalue": {
+      "value": {
+       "time": "+1350-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7885$5C807CB5-425C-4414-98E3-EAB09C47F974",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "827cc9c5373d86c3c64614b65d9f5db921b974d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7862,
+       "id": "Q7862"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7885$BB941178-C047-46B5-98E6-850B8E7EA69B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "62ff99443dfa78c2d3628ac83cfd11ca0d8b8063",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7874,
+       "id": "Q7874"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7885$B756B987-D2F2-430C-94F8-2ABEED36AE0F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1e2b081bf4da4f363cd51ba823b5e9f4df4e2d12",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1911,
+       "id": "Q1911"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7885$2BFFA19A-AA26-4ADC-A1DE-CE6D1AACE2DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

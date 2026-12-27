@@ -1,0 +1,129 @@
+{
+ "pageid": 40743,
+ "ns": 860,
+ "title": "Item:Q7787",
+ "lastrevid": 305638,
+ "modified": "2026-12-27T04:11:03Z",
+ "type": "item",
+ "id": "Q7787",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hassan ibn Muhammad ibn Abd al-Wahhab"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Saudi theologian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7787$EBCDE2D9-3A6D-4E2D-B0A2-1DE9055C2AB4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4760f20d4d2b94b5e18da6ff76e2e7ae02516847",
+     "datavalue": {
+      "value": "Q16715028",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7787$AEC201C3-1B85-49C2-9938-6903F873A362",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7cf651656f01b00aaec4b0056f9836fe24e0d03f",
+     "datavalue": {
+      "value": {
+       "time": "+1800-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7787$50F98932-4CB2-4FF7-92CC-F56CDA0ED36C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "284d128280287c656932470bd8e71367ae674b04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7774,
+       "id": "Q7774"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7787$2BF5BD4D-91AF-444D-BF15-2CD73EF3AFBA",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "065bacbe8490d5891b6b58bed6e08d5ecb2c44e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2223,
+       "id": "Q2223"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7787$06550533-8426-4111-ADD4-1984AEE35D58",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

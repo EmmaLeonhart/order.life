@@ -1,0 +1,153 @@
+{
+ "pageid": 41161,
+ "ns": 860,
+ "title": "Item:Q8205",
+ "lastrevid": 306968,
+ "modified": "2026-12-27T06:54:17Z",
+ "type": "item",
+ "id": "Q8205",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sun Dacheng"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Sun Yat-sen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8205$7D97BBF3-0055-4DC8-8C55-67B349D2D68C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b9662fdf92dbd4a1ff3c91046454c15364f72b5b",
+     "datavalue": {
+      "value": "Q65046325",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8205$66A42ED0-9005-4E6B-A6F9-FD51EE2A2C95",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "6a91fd5254b42fa1bd787ff058d2536825974c50",
+     "datavalue": {
+      "value": {
+       "time": "+1813-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8205$3116CB7F-FA50-4455-BD8A-BA02FCE5D3F3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ffb37ef591d7444c51c39c9c121b0d9d089b8abc",
+     "datavalue": {
+      "value": {
+       "time": "+1888-03-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8205$DB65D9BF-A07B-4DC8-A3BE-CB7AC92D8C2E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a1c055febe7340bb58ba1f5edd013eee7be7e332",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2369,
+       "id": "Q2369"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8205$04EAE909-79EB-4108-B1F7-3DF4D78F26C6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7a6db3de6a51fa5f967c523ef86d7e9a41bae296",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8228,
+       "id": "Q8228"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8205$40637F0C-E839-41A6-9DF9-A7870F0AAA70",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

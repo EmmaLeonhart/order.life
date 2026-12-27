@@ -1,0 +1,132 @@
+{
+ "pageid": 41176,
+ "ns": 860,
+ "title": "Item:Q8220",
+ "lastrevid": 306475,
+ "modified": "2026-12-27T05:54:00Z",
+ "type": "item",
+ "id": "Q8220",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Betty Nägeli"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Swiss painter, active in Munich (1854–1947)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8220$5911B2FA-0187-439F-9A62-6B16DAE0B43D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "215743805402871d723e03d1812d2e1e4d0b3fe7",
+     "datavalue": {
+      "value": "Q85100706",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8220$6683DE1B-E588-491A-B26F-7956273BF942",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0e2e7ea3387f2be50fd83d20cfc4333a808a8d26",
+     "datavalue": {
+      "value": {
+       "time": "+1854-08-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8220$509E5D8D-1439-4E55-9564-40064FE294F2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d3cc8656babae5daec8eab10e3d0eef626888916",
+     "datavalue": {
+      "value": {
+       "time": "+1947-02-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8220$CD28D473-FBAC-4938-976D-6E9AAF96C984",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "b81c437fa56f324377b968c9ec2d3a5deb595f85",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2335,
+       "id": "Q2335"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8220$5E28B1EE-8FB4-4D17-BE7D-F05E186794BA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

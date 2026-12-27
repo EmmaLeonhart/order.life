@@ -1,0 +1,129 @@
+{
+ "pageid": 40612,
+ "ns": 860,
+ "title": "Item:Q7656",
+ "lastrevid": 305887,
+ "modified": "2026-12-27T04:41:32Z",
+ "type": "item",
+ "id": "Q7656",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charles I, Duke of Münsterberg-Oels"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Duke of Münsterberg and Duke of Oels, and Count of Kladsko. Governor of Bohemia and Silesia (1476-1536)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7656$8E9A9687-D71C-4CF4-945E-6DAD668675DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fb0ed4b4ff180c0d505164f5c232ca6c6b5727c2",
+     "datavalue": {
+      "value": "Q553134",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7656$FAE50951-6997-4520-98EA-7937C71778CD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "22ae6770fb498bc1f08ada05e63e3026a1562abe",
+     "datavalue": {
+      "value": {
+       "time": "+1536-05-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7656$6AF8A0D4-8480-43EC-90B9-D10F055B54D1",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "1121c132413d180ec46e4e50b695886604bd8219",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7630,
+       "id": "Q7630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7656$417AC4BF-8673-4767-A721-F900530D2D78",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "151a7853a2531cda44bbab9344212ad58c7894cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7882,
+       "id": "Q7882"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7656$60FD7FAB-EF3E-45EA-8F0B-31C7BCEE2E80",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40322,
+ "ns": 860,
+ "title": "Item:Q7366",
+ "lastrevid": 305396,
+ "modified": "2026-12-27T03:39:01Z",
+ "type": "item",
+ "id": "Q7366",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hong Taiji"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "1st emperor of the Qing Dynasty (1592-1643)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7366$D6C31B34-3BF0-4852-B99A-0C9522DBE189",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "aefc1df3ed4e92f1b412b0ffaa93e0640ebff379",
+     "datavalue": {
+      "value": "Q296367",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7366$80D4026A-6C30-411E-9A27-B4603A669E80",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "57086a5e8e6ea7c2156090fdb6fa2d021cc93fdf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2187,
+       "id": "Q2187"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7366$9DA2BF5C-6FF3-4F56-AEB5-E75EEED5968A",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "66730734c09bcc252ce05fcb43a875dabe98c407",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2188,
+       "id": "Q2188"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7366$3227173D-693A-48CC-863E-6AA35BFE0D93",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5d1149c10d6c9ea30f66a481d5711d1dd53f8ff6",
+     "datavalue": {
+      "value": {
+       "time": "+1592-11-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7366$8C00F216-AF8A-4AA6-B23A-E334297C3816",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9e90668f53a4b68303118b8b58f858489e58381a",
+     "datavalue": {
+      "value": {
+       "time": "+1643-09-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7366$AE6A2946-F008-41A7-B964-A5E2F8E8146F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

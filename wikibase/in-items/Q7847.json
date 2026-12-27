@@ -1,0 +1,153 @@
+{
+ "pageid": 40803,
+ "ns": 860,
+ "title": "Item:Q7847",
+ "lastrevid": 305698,
+ "modified": "2026-12-27T04:18:20Z",
+ "type": "item",
+ "id": "Q7847",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Raffaello della Rovere"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Abt 1423 - 1477"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7847$BD24B8DE-6B11-4A5B-B363-F5DC51233C99",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3e2e3ea7c3b4858728a97279b5c69a95ac6c4663",
+     "datavalue": {
+      "value": "Q78185989",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7847$260DC7CF-24BC-4D92-BB05-81DB010B8B70",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "4b4d5dbeca61d3204d2ee46bde9dc076a99bfbd0",
+     "datavalue": {
+      "value": {
+       "time": "+1423-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7847$54E487AB-20DA-4E93-92D6-6E0A76FFABC3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c74770973a55a7ac83635b042046f3dc7b913efc",
+     "datavalue": {
+      "value": {
+       "time": "+1477-04-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7847$686F5F31-C690-4224-891B-4F1B5BED0186",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ece371255d6579da44204a89ac7d7a9492c84bd0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7799,
+       "id": "Q7799"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7847$566A72C3-6D46-46F6-BD80-71218E3F7742",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "b4243993bff25b69b75b53a2b3ee554f7b63e2d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2081,
+       "id": "Q2081"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7847$D4CA494D-5167-4C91-85E4-737091EA630C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

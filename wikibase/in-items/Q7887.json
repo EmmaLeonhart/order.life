@@ -1,0 +1,105 @@
+{
+ "pageid": 40843,
+ "ns": 860,
+ "title": "Item:Q7887",
+ "lastrevid": 305738,
+ "modified": "2026-12-27T04:23:10Z",
+ "type": "item",
+ "id": "Q7887",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Martim Goncalves Pimental"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Portuguese nobleman, born about 1400"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7887$20FE48BE-74B5-4E4E-85CB-E7E96BC827F4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "05f40d48b8efd51ea100c09f342b0f5ac85cacef",
+     "datavalue": {
+      "value": "Q112540475",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7887$9FB2E7FC-A5FE-4D76-B640-2BCEA7657E9A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "bd7fd7e611ded2fde39308e907235543ed6e55f6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7806,
+       "id": "Q7806"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7887$BD9A3CD2-8891-41C4-A9A5-73CF301AE43D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ff05658a2df757c35ff41b839a08d24e84daf021",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7867,
+       "id": "Q7867"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7887$8AE8C41D-4378-4C6B-B07E-BDD2231BA458",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

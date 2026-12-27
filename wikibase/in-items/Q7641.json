@@ -1,0 +1,105 @@
+{
+ "pageid": 40597,
+ "ns": 860,
+ "title": "Item:Q7641",
+ "lastrevid": 305864,
+ "modified": "2026-12-27T04:38:49Z",
+ "type": "item",
+ "id": "Q7641",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abd Allah ibn Abbas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "7th-century Islamic scholar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7641$F7C7940F-684A-4F61-B433-1AF84351BF50",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "26ecf64bddb94c2cde727cabd67cd80ee87abc4c",
+     "datavalue": {
+      "value": "Q423600",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7641$7706944F-BFE1-43E6-AB1F-B2F01DF379E3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d1f34e3bf6fa7be8e7468561c758fccba99e4032",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7618,
+       "id": "Q7618"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7641$AB1DB1B9-916A-463D-8F25-0470F9857C3E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9edc103c565a8a9cb94ea528028e463307f25bca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7772,
+       "id": "Q7772"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7641$67684CDB-91DC-41A3-90D3-46489B1ACF3E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

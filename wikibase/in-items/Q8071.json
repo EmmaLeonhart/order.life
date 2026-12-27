@@ -1,0 +1,153 @@
+{
+ "pageid": 41027,
+ "ns": 860,
+ "title": "Item:Q8071",
+ "lastrevid": 306811,
+ "modified": "2026-12-27T06:34:57Z",
+ "type": "item",
+ "id": "Q8071",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Robert Kenyon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British legal scholar (1807-1880)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8071$A270BD69-7316-4DCE-A6DE-DC222BCB0B8A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0d0b7ba24bcab661acb81998731f76a7b4dd8775",
+     "datavalue": {
+      "value": "Q6255122",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8071$10D6EF75-7B61-4AD8-A0FD-4625219B78F9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f6d3da22c92603cd81c173e34f55e7231f4e8e54",
+     "datavalue": {
+      "value": {
+       "time": "+1807-01-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8071$A932EDE1-1E53-442B-9538-DBFF5AD9048E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "43fdfc8e16e082f479990388a5848cb167b93d87",
+     "datavalue": {
+      "value": {
+       "time": "+1880-04-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8071$B5D2D639-B0C4-4B29-B204-E98A1123646D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "86c0858beac70e857a00375462182709ec8d989e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2380,
+       "id": "Q2380"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8071$FA76CCD2-DE0A-4422-98C8-6096C9B6F2E9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "d121096de790de6064c08046f719c6fd24f603c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8213,
+       "id": "Q8213"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8071$F2BE164E-2AC9-4E2F-A6A0-E41D8517F350",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40443,
+ "ns": 860,
+ "title": "Item:Q7487",
+ "lastrevid": 305032,
+ "modified": "2026-12-27T02:51:26Z",
+ "type": "item",
+ "id": "Q7487",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Psamtik II"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "3rd Egyptian pharaoh of the 26th dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7487$2EED9CE5-E264-4731-97D0-ABF02A57DD35",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "04fd819594c70eab24a447c82c0eae69ff06e85a",
+     "datavalue": {
+      "value": "Q373521",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7487$91201190-DFA4-4A3B-858A-15A58B98371A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3568bf331e117dc7a9a59e0ac1d2cec2f11dcf11",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7484,
+       "id": "Q7484"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7487$4A4A0BB0-0093-4638-94FB-BC8EFA2C6ACD",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "dd709b35c000ef6ee9f9356b746f204403554c65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1439,
+       "id": "Q1439"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7487$29F7BCAE-4694-410F-8F55-496E1298AB74",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d234e168d8579925ebc4da320cbe06daeb862e62",
+     "datavalue": {
+      "value": {
+       "time": "-0700-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7487$1038EEA1-536D-4496-9C44-B5E65E9A1255",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a57fec34b97235b2336ef1c59eca2165c6bba130",
+     "datavalue": {
+      "value": {
+       "time": "-0589-02-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7487$E2B3BE2A-87E4-42EA-B9CB-B0BC436C69E2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

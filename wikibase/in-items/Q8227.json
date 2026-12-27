@@ -1,0 +1,132 @@
+{
+ "pageid": 41183,
+ "ns": 860,
+ "title": "Item:Q8227",
+ "lastrevid": 306482,
+ "modified": "2026-12-27T05:54:53Z",
+ "type": "item",
+ "id": "Q8227",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Otto Hilbert"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of David Hilbert"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8227$813AE392-B5F0-4FB0-A264-3BEFF8BC2EA8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c04ff07fd91f714f3e76d05b0135c120681e1395",
+     "datavalue": {
+      "value": "Q94846434",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8227$EC39736D-7A1A-4FA5-AB94-29B4F9160FD3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0c123b29fe33f85e696ca6dfdc0d3380fe479124",
+     "datavalue": {
+      "value": {
+       "time": "+1826-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8227$E3B87FFE-0700-40BB-84BA-A51F67E5C905",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e831c43d4e237ba06e4c343a444bf5ee10ce5e5e",
+     "datavalue": {
+      "value": {
+       "time": "+1907-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8227$C86AE444-37FB-41A9-BB89-95C053DA64F2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3ec9ea175ab244fc39e180a71672cc01194e46f2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2417,
+       "id": "Q2417"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8227$CDB4985D-0B6E-4287-903B-E52C525EA5BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

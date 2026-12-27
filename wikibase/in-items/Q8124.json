@@ -1,0 +1,132 @@
+{
+ "pageid": 41080,
+ "ns": 860,
+ "title": "Item:Q8124",
+ "lastrevid": 306379,
+ "modified": "2026-12-27T05:42:17Z",
+ "type": "item",
+ "id": "Q8124",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Baha al-Din Sam I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "malik of the Ghurid dynasty"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8124$D11CB221-022E-489F-A370-C92CD52FD3FB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "db5981e125409350cdec1ebe3a0e7b11ea6713c2",
+     "datavalue": {
+      "value": "Q15620227",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8124$63195431-0EB0-4FF3-AB9F-212DA25BB3B2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "84bda78f010577f20ca35890160cf16bfc11ca69",
+     "datavalue": {
+      "value": {
+       "time": "+1110-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8124$EBCCCACD-7A1F-4CB1-914A-EC0FFEFDE877",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3efada1da7f51a736d5766dd8ae96be3c15480b8",
+     "datavalue": {
+      "value": {
+       "time": "+1149-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8124$C11B4F4D-8855-40E4-A159-18B5E510E5A3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a5a351fcbf896a594fc22187e61283d8e43c6e83",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1834,
+       "id": "Q1834"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8124$92EE7642-505F-4764-AF76-01EA0AF9E382",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

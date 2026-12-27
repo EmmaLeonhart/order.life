@@ -1,0 +1,153 @@
+{
+ "pageid": 40571,
+ "ns": 860,
+ "title": "Item:Q7615",
+ "lastrevid": 305820,
+ "modified": "2026-12-27T04:33:19Z",
+ "type": "item",
+ "id": "Q7615",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kathleen Cavendish"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American socialite, sister of John F. Kennedy (1920–1948)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7615$02A07600-26AA-403E-94A9-CD65ABECAE55",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "58b11b71735f219f2cf8efd6b44ea71aba405dc3",
+     "datavalue": {
+      "value": "Q268799",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7615$0321EEB0-990A-420F-9470-ED61618ED903",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2711c2fdbe1751e600bdf43bf5140c1da88aa8d0",
+     "datavalue": {
+      "value": {
+       "time": "+1920-02-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7615$58299BA5-079D-4FE3-935A-0B50FFF7763C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "22c5612ac7a28621215eeb0f55ffd2e5893b6809",
+     "datavalue": {
+      "value": {
+       "time": "+1948-05-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7615$2810AEDD-B970-4738-A6B6-7361B7B69E9D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "797ae4fc6792f2adcf14ba7b4e12e43c73fec0f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2485,
+       "id": "Q2485"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7615$5A31ADAB-BD1A-4742-B285-3ED71C70538B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ef09617fa5706c72615d44c96a4c7fa981f6300",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7666,
+       "id": "Q7666"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7615$EF93AE75-CD93-497B-9CEF-C596546ABB6B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

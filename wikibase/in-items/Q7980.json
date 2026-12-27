@@ -1,0 +1,105 @@
+{
+ "pageid": 40936,
+ "ns": 860,
+ "title": "Item:Q7980",
+ "lastrevid": 306697,
+ "modified": "2026-12-27T06:20:55Z",
+ "type": "item",
+ "id": "Q7980",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neocles"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Epicurus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7980$981066D2-AA38-4040-B4F0-19D7CF596F3B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f459e4c636c01ca3eb25b5d413ccd357d5a144a2",
+     "datavalue": {
+      "value": "Q1216936",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7980$7826BDCB-D316-4075-8C03-5E85DB1A7C8F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f9b1151575a513cba2e0b6352325fe94ce977753",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1487,
+       "id": "Q1487"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7980$402B98BE-57CA-4945-88C3-0FAC1264F861",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c8cbf54791c08c44296dc10eb0e49002b5b2899f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8115,
+       "id": "Q8115"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7980$53AD8A57-975C-47E7-B1FD-770CD434603E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

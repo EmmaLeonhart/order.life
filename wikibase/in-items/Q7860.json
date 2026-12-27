@@ -1,0 +1,153 @@
+{
+ "pageid": 40816,
+ "ns": 860,
+ "title": "Item:Q7860",
+ "lastrevid": 305711,
+ "modified": "2026-12-27T04:19:54Z",
+ "type": "item",
+ "id": "Q7860",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mihrimah Sultan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ottoman noble (1922–2000)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7860$EDCE4042-307B-48A5-ABBC-5543B8439102",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "db3d4f7755caa137a5e7335b8e8bc1209e061be7",
+     "datavalue": {
+      "value": "Q97156204",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7860$2EE4F84A-3146-4D71-A061-C3126F7E6536",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cbc889bae22792a0dbddbae518ae6e4e5f213ae4",
+     "datavalue": {
+      "value": {
+       "time": "+1922-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7860$D2BA2CDD-D564-4ECC-84A6-2416AE4BEAB1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "98cbc65c5150cf3ded4f9b7b0577646ea7759127",
+     "datavalue": {
+      "value": {
+       "time": "+2000-03-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7860$BB7C39F5-D2FE-44FC-9238-63DC280ABA2D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2dc4a51c55b79148a1774a72cf3fe9d5e6bdbf99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7733,
+       "id": "Q7733"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7860$2B51201C-04D3-4DA2-A0FF-6E7EB0054F04",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "dcd4e1dce24c76b0160b4adc68763ca6bc47035f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7776,
+       "id": "Q7776"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7860$C38500AC-A721-4AA4-9CB8-498A217AD9D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

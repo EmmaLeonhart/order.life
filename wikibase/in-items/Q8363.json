@@ -1,0 +1,132 @@
+{
+ "pageid": 41319,
+ "ns": 860,
+ "title": "Item:Q8363",
+ "lastrevid": 307143,
+ "modified": "2026-12-27T07:15:50Z",
+ "type": "item",
+ "id": "Q8363",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Theodora Palaiologina Kantakouzene"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of John VI Kantakouzenos"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8363$314D0CFF-4E76-49BB-B148-92A78945BA2D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d3637e3ad2b32db922f334e39f57b64d4a6bd106",
+     "datavalue": {
+      "value": "Q24953900",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8363$4BB69525-536F-459F-882D-83A0E3892198",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "04a0f41aaecad29666870efb41da3663c1f7c691",
+     "datavalue": {
+      "value": {
+       "time": "+1250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8363$8B4ADFC9-B2AA-470A-8C18-462A974C19B8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6cc9843cd07e93bfdb6a9fd5483b6c2f2cf7ae7a",
+     "datavalue": {
+      "value": {
+       "time": "+1342-01-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8363$829F1E4A-3159-4223-9781-EED18D6D789F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "515c4ca53c9c1150813a5613ce4eb2ee72b388ac",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1946,
+       "id": "Q1946"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8363$6A965E45-10F2-481F-A6F6-E21D0EF7CA7C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

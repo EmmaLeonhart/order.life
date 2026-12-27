@@ -1,0 +1,153 @@
+{
+ "pageid": 40920,
+ "ns": 860,
+ "title": "Item:Q7964",
+ "lastrevid": 306674,
+ "modified": "2026-12-27T06:18:03Z",
+ "type": "item",
+ "id": "Q7964",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pemmo of Friuli"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Italian duke"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7964$DE15D587-3DCD-4E20-81F3-E1A3D3D71911",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8e16fc1299217da3724c35f9d6068af654d8c286",
+     "datavalue": {
+      "value": "Q716137",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7964$6C3AE107-BE5C-4523-BA13-02181EB853F7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "985b73a3679d436226cefdf949e94dbf6c733910",
+     "datavalue": {
+      "value": {
+       "time": "+0700-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7964$8E994D87-8AF5-4B91-A668-9292922A1ADC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "46755b7a539d5ede46cd728ca1a9d4e876f67710",
+     "datavalue": {
+      "value": {
+       "time": "+0800-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7964$33F449DC-647E-4955-B91B-1F3B1DF9EF6B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a06ce71153a6718a3e224c848bf11b91cef70087",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1701,
+       "id": "Q1701"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7964$325CCAB0-FF4F-42CA-AE14-8A3820171954",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2ec8572ca767a79aa0efb77a5e36a0ec90d3b86c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8108,
+       "id": "Q8108"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7964$367B5D9F-A876-43B2-8BC7-6264F8F90276",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

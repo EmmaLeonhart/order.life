@@ -1,0 +1,153 @@
+{
+ "pageid": 40933,
+ "ns": 860,
+ "title": "Item:Q7977",
+ "lastrevid": 306693,
+ "modified": "2026-12-27T06:20:21Z",
+ "type": "item",
+ "id": "Q7977",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Saint Silvia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gregory the Great"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7977$853B6915-8770-40C0-85CA-CFA367708D7E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "10854ca09fdf3ef92f3c852add66f89833f3536d",
+     "datavalue": {
+      "value": "Q1088039",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7977$5E3E5F57-B005-4E6F-A07A-E7FB2179C896",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "29b9b285a7a6210df28865e97a5a159018426302",
+     "datavalue": {
+      "value": {
+       "time": "+0515-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7977$41450615-1375-443A-9235-3D7E9495FCA6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ba62798a2c85bbd40529509c7daf224f57e22875",
+     "datavalue": {
+      "value": {
+       "time": "+0592-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7977$586C881F-4099-418D-9C0C-80FC45F94623",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "77b737801d6df12298e49a8b4b1118e9a281dedb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2073,
+       "id": "Q2073"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7977$0165A483-08DA-4A7B-B0E2-F8D934838924",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6bc4e1e07e51cffaa25a82b32e5236a1266faeef",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8258,
+       "id": "Q8258"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7977$356ABD60-054C-48E2-B56E-91A67CAE78F8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

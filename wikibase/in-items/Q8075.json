@@ -1,0 +1,105 @@
+{
+ "pageid": 41031,
+ "ns": 860,
+ "title": "Item:Q8075",
+ "lastrevid": 306330,
+ "modified": "2026-12-27T05:36:11Z",
+ "type": "item",
+ "id": "Q8075",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kumārāyana"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Indian Buddhist monk"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8075$5C8F76DE-F0F2-4C34-A4B4-3614C749580E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b220d9b31fcd2cd7b3e97ecf6622a0b2054dae60",
+     "datavalue": {
+      "value": "Q6444109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8075$1DE28028-0773-464B-8C77-F8572A23085D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c303011b1eed7390d6926bbd3e0a8f452fda7a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8072,
+       "id": "Q8072"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8075$82C1CE34-2921-4CBE-A9A5-F11C3EB08FD2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0a830504556f708cd14e332848a87b801f884dcf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1623,
+       "id": "Q1623"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8075$EEFFC152-7763-4008-A129-8A5DAE8A19E6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 40851,
+ "ns": 860,
+ "title": "Item:Q7895",
+ "lastrevid": 305746,
+ "modified": "2026-12-27T04:24:08Z",
+ "type": "item",
+ "id": "Q7895",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anastasia Dmitrievna Pozharskaya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Dmitry Pozharsky and mother of Avdotya Ivanovna Pronskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7895$3C888578-0C52-40CD-B736-1528E770682F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b498d1be694748a42a8664107f9d60d4d1052198",
+     "datavalue": {
+      "value": "Q125992891",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7895$F8530CFD-C290-419C-B7CC-B7F1FECEB105",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4ed37430e74069920f71ea0a79e1bb618bedcc92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7894,
+       "id": "Q7894"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7895$1FFBBDF1-B58E-4B25-AEFD-EAE3B727CA98",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "dd5688d6fe62c049c710b7020d627e0ffa38ef32",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2171,
+       "id": "Q2171"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7895$C651D7FC-9FDE-4C05-9047-85D4167A045F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

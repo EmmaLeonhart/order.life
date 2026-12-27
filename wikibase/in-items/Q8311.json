@@ -1,0 +1,153 @@
+{
+ "pageid": 41267,
+ "ns": 860,
+ "title": "Item:Q8311",
+ "lastrevid": 307085,
+ "modified": "2026-12-27T07:08:29Z",
+ "type": "item",
+ "id": "Q8311",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marianne Gödel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Kurt Gödel"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8311$0626009A-0555-4CF7-8AC1-D4D9FE7995DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "afd8a55b3d09cfa842fc574aab513d003e9d71ca",
+     "datavalue": {
+      "value": "Q135481342",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8311$FCCAAA42-CA5E-4A3B-8C43-53995662B837",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "879fae9e0e33a18bac9a9d50574cfde85d28a5f1",
+     "datavalue": {
+      "value": {
+       "time": "+1897-08-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8311$D3EE3CED-8974-49A2-9A46-5105961FF5AD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d5dd9cba6bfc899977d937d7b05d3c42ac4784c3",
+     "datavalue": {
+      "value": {
+       "time": "+1966-07-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8311$2B2A4F3B-0428-4B66-8B15-7A294C179C20",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "aca40c8eca67cc83ccff0c36fc216026400f6dd3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2420,
+       "id": "Q2420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8311$381E9D1D-8318-4925-B5D0-C42572BA7F69",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bbbf3d367f958c7cd8025836b00ce7e5db32fbff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8324,
+       "id": "Q8324"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8311$FD24E521-DE16-435D-B427-FCB368E14109",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

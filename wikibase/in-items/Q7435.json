@@ -1,0 +1,129 @@
+{
+ "pageid": 40391,
+ "ns": 860,
+ "title": "Item:Q7435",
+ "lastrevid": 304980,
+ "modified": "2026-12-27T02:45:05Z",
+ "type": "item",
+ "id": "Q7435",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Empress Matilda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Holy Roman Empress (1114–1125); claimant to the English throne"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7435$FCBD8037-43B6-46BE-BDB4-40D8FEE6033D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "615676103c92e87ab19590e1ffd4406e8506f9d0",
+     "datavalue": {
+      "value": "Q150872",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7435$C7196DB5-5496-4872-AC23-035357CD67A9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9bdd3de0c3224f868f6b12f96f703c1cbdfd7b63",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7432,
+       "id": "Q7432"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7435$63BA6AF1-9635-42F9-A2A2-3FA41A27DB02",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5259ac9cfe3109296f7696a8a39b60abcff9cd09",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7433,
+       "id": "Q7433"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7435$9FA7A3AF-3BF5-4B7E-8C5A-077BE3EF9CCA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d75a39d927ab43ff3d30ce808b8f3503059d409c",
+     "datavalue": {
+      "value": {
+       "time": "+1167-09-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7435$13607136-0837-46D6-9A44-39D843F531E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

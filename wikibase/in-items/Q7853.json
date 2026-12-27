@@ -1,0 +1,153 @@
+{
+ "pageid": 40809,
+ "ns": 860,
+ "title": "Item:Q7853",
+ "lastrevid": 306127,
+ "modified": "2026-12-27T05:11:01Z",
+ "type": "item",
+ "id": "Q7853",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Anne Cutler"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Mehitable Sullivan and mother of Hetty Appleton Coolidge"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7853$BAE5CCFE-EF03-409A-B558-7EC00FFB0DCF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "80cf156b12d589726b0ece387e7b9b23143e4dcf",
+     "datavalue": {
+      "value": "Q87925160",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7853$20F2E584-F6CC-41F5-8530-DA2AC972C60F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f58259f7b05473650a9db06590c3c351c24f41c7",
+     "datavalue": {
+      "value": {
+       "time": "+1793-11-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7853$3C9CBA12-24ED-4D99-957F-3B99A9676470",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "05bf4aac6eac62dec13d5e35a71548dd041edae4",
+     "datavalue": {
+      "value": {
+       "time": "+1861-03-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7853$11D2EDE3-CFDF-4B84-B55C-50F9740597EB",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9dcf723cdffd987cf50ed9cd6b62e1eafd84af67",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7852,
+       "id": "Q7852"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7853$F76B6750-06CF-4B69-B288-6C01AC0014EF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b9943ceed165886938ee09e02cf5071690c788a4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7859,
+       "id": "Q7859"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7853$7B8B7D95-FC18-4084-A4D9-3A5E94695011",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

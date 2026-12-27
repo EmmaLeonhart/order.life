@@ -1,0 +1,84 @@
+{
+ "pageid": 41230,
+ "ns": 860,
+ "title": "Item:Q8274",
+ "lastrevid": 306529,
+ "modified": "2026-12-27T06:00:25Z",
+ "type": "item",
+ "id": "Q8274",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dona Leonor de Menezes"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Albuquerque"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8274$3D17D934-6279-462A-88A4-B6539AECB477",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "14fcc94ccb62ec87117106096542d64b672c6d2c",
+     "datavalue": {
+      "value": "Q112543348",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8274$3FD2F18F-A75F-4026-A212-B3808969BAAE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ebd94a4133cea7ad276cd7076193577bb4a47d60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2086,
+       "id": "Q2086"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8274$3B792F0D-B551-4C2D-BD22-471B7CDF1A06",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

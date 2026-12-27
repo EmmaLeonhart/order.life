@@ -1,0 +1,132 @@
+{
+ "pageid": 41090,
+ "ns": 860,
+ "title": "Item:Q8134",
+ "lastrevid": 306389,
+ "modified": "2026-12-27T05:43:29Z",
+ "type": "item",
+ "id": "Q8134",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Miihkali Perttunen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Karelian traditional folk singer (1810s-1899)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8134$CF680708-F78F-4D8A-89A1-320791047345",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9a9ce9a8a3adb4c7222c42a2682f951b1405dafc",
+     "datavalue": {
+      "value": "Q17383119",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8134$34B4D4F0-68BB-41FD-914F-9DFD4A298DE4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b7872e235c1c412805fc1adc099b25da175e3cd6",
+     "datavalue": {
+      "value": {
+       "time": "+1815-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8134$5B0BC98B-3F48-487A-8737-2EC0CAC6CBAD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3057bc4e2750c14bfdb8513993d3fb574d1e44a4",
+     "datavalue": {
+      "value": {
+       "time": "+1899-09-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8134$AFAB700A-6CDA-4014-87D0-D78FBEB12E06",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8d560d2814e4c16ad975ef139d01fa164e319b4c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2293,
+       "id": "Q2293"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8134$C8FB11BA-6855-4EB1-98F7-8F35ACD7BE82",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

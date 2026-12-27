@@ -1,0 +1,153 @@
+{
+ "pageid": 40815,
+ "ns": 860,
+ "title": "Item:Q7859",
+ "lastrevid": 305710,
+ "modified": "2026-12-27T04:19:47Z",
+ "type": "item",
+ "id": "Q7859",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hetty Appleton Coolidge"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Mary Anne Cutler"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7859$4D907B5F-635B-4031-8AF3-4CE289E67556",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b296e8553320b17402131369d90bffa22e067f32",
+     "datavalue": {
+      "value": "Q96636848",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7859$429073F2-170A-4C92-AEBC-F970C03FF567",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "45d7d479c1745f16b63a8016c2034ccda40a5d85",
+     "datavalue": {
+      "value": {
+       "time": "+1831-05-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7859$C025AD2F-7015-443A-878C-4FE82A57638D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "92b6021c148e14b943d5154f8d125e71ee04ba31",
+     "datavalue": {
+      "value": {
+       "time": "+1902-03-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7859$E1BF21A4-0675-49B2-9B26-F0780CA9D21A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0d72b03d77b0ef2e155d1ece21b83da931e6ecce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7801,
+       "id": "Q7801"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7859$31FD6B88-A3DE-421C-9F05-77EB58E83863",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9b1fbcc554952f284a48a359f957a25ba07e986f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7853,
+       "id": "Q7853"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7859$D6CDA1F1-FDD1-4EFF-9B62-190F74FD8171",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

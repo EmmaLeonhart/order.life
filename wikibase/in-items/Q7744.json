@@ -1,0 +1,153 @@
+{
+ "pageid": 40700,
+ "ns": 860,
+ "title": "Item:Q7744",
+ "lastrevid": 306015,
+ "modified": "2026-12-27T04:57:10Z",
+ "type": "item",
+ "id": "Q7744",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Carey"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "English politician; (1597-1634)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7744$7242B153-A204-4FCC-B94D-6DF4388382DF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "288526b1754634d0cc142362e4b4458a55dcbf29",
+     "datavalue": {
+      "value": "Q7788226",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7744$917702F6-ECA4-4328-90F8-77BC0A29B8BC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "49cae7ad59cef1218884ef504e406b5035cac815",
+     "datavalue": {
+      "value": {
+       "time": "+1597-09-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7744$5E031266-D9C3-42F2-994B-9A7AB65ACDE5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f836abdd7c37036b4d2f93f443d75328e6092b27",
+     "datavalue": {
+      "value": {
+       "time": "+1634-04-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7744$922FF1AC-4133-49EB-82D7-7071EB756394",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d7f1d99fbb4c000215da1edd8fc957a409065899",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7743,
+       "id": "Q7743"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7744$F3B711F3-B945-46DE-8DBD-3BEB58F73480",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "998594b2362f16b59bd7ee611036f3aa65a83d97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7839,
+       "id": "Q7839"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7744$BD6AD3D9-A843-48AF-9947-02894BA69E17",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

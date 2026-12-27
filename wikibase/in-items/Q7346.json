@@ -1,0 +1,153 @@
+{
+ "pageid": 40302,
+ "ns": 860,
+ "title": "Item:Q7346",
+ "lastrevid": 305380,
+ "modified": "2026-12-27T03:35:50Z",
+ "type": "item",
+ "id": "Q7346",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arcadius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman Emperor from 395–408 (377–408)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7346$2C22BCDC-D3E4-4966-8803-11D598254F8B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8abc697fe8f35af2ae56dbf1a55e4750a3cfcd82",
+     "datavalue": {
+      "value": "Q159369",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7346$B529A814-1FB8-4927-A9C4-FCE22401F49F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "778bb096e9329d60b7de3341e1dddacf6afcacb8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1688,
+       "id": "Q1688"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7346$26ADA45D-0642-4325-817A-0AB6B2E1FDB4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "286fa263f62aed347e7c822f53b576b47818fdf3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1950,
+       "id": "Q1950"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7346$6A983422-0DED-497F-A26B-7611CEE6C2BE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5fc5d3d2b2c1095965bcf7799b7b12603ffb74aa",
+     "datavalue": {
+      "value": {
+       "time": "+0377-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7346$95CB4BCF-4F5D-41FB-9019-7D232B2EFB80",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2e7b319b6af577a16bfb0be03356df0651e10ac9",
+     "datavalue": {
+      "value": {
+       "time": "+0408-05-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7346$ECB420E6-C5BA-45EC-89F9-BDA8A247A42B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40531,
+ "ns": 860,
+ "title": "Item:Q7575",
+ "lastrevid": 305360,
+ "modified": "2026-12-27T03:31:32Z",
+ "type": "item",
+ "id": "Q7575",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Isabel of Granada"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Boabdil and mother of Miguel Fernandez Of Grenade"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7575$4805D9CE-0852-43AC-B96C-5A2871D57DCC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4e3988e07d54d022f51824c76167b1ef8d4be585",
+     "datavalue": {
+      "value": "Q99388220",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7575$5426979B-319B-475E-8FAE-CD93E574D80A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6c68ae98ae0379c6673a255e08cd9a1e1ad3d82d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1987,
+       "id": "Q1987"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7575$FDA0CE27-869B-46BC-9C68-69D4FB96DB69",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "251b8d021dfe29f5dc20a376f28e6b3f34322b2f",
+     "datavalue": {
+      "value": {
+       "time": "+1472-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7575$16E7BA43-8638-4066-8A50-227FC05F260D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "72fd32d02111465145c82262049631b86da330b2",
+     "datavalue": {
+      "value": {
+       "time": "+1560-01-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7575$5A0E13D8-9ECB-45C2-BA48-8EB7DF1422EE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6052a4e80bbc2a82ad0c1ef4fffdf57afaf07973",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7576,
+       "id": "Q7576"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7575$7CD21EB3-F75C-45F5-8876-61C33FC198C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

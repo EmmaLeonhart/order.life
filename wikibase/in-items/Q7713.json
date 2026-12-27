@@ -1,0 +1,153 @@
+{
+ "pageid": 40669,
+ "ns": 860,
+ "title": "Item:Q7713",
+ "lastrevid": 305976,
+ "modified": "2026-12-27T04:52:24Z",
+ "type": "item",
+ "id": "Q7713",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yevdokiya Urusova"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Pyotr Urusov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7713$798FDD3B-AA57-4D59-85A3-CD03A12E284E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f981ed1714d3d14b3cfeee2d6c1021658fa57f3",
+     "datavalue": {
+      "value": "Q4477404",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7713$7C7F5810-3A84-4344-A903-8801CE29661E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "09828ffaadefaa5f01c6304f61affd4ff0bfad79",
+     "datavalue": {
+      "value": {
+       "time": "+1635-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7713$8301E232-5C15-471E-B108-F6D930234065",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1369bc11028982a320662ae772c46ac9b2363bad",
+     "datavalue": {
+      "value": {
+       "time": "+1675-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7713$1E5F99E6-FDDE-4692-BF42-77A776DE659B",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e0c791a732fff137995239dd9738744cf0a5e022",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2177,
+       "id": "Q2177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7713$5E70EE58-A897-472B-B406-24873BBE514B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8f2b05d21808f0eb93aa12d7e2d8c131748b6aec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7786,
+       "id": "Q7786"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7713$2DACF384-4012-4204-9D85-B50C9D1FDCD3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

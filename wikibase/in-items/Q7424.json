@@ -1,0 +1,132 @@
+{
+ "pageid": 40380,
+ "ns": 860,
+ "title": "Item:Q7424",
+ "lastrevid": 304969,
+ "modified": "2026-12-27T02:43:41Z",
+ "type": "item",
+ "id": "Q7424",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Clothar I"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "king of Franks (511-561)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7424$797A7F3A-0225-4107-B03A-6B3D7CA6A476",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "55f2e17352677af57cc1e0f139c41361a1123c64",
+     "datavalue": {
+      "value": "Q28984",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7424$DDC55027-1052-4324-92B6-6DD0CECA4FF9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "012cea85cf9216529dd414aa8142939c60a3beed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1760,
+       "id": "Q1760"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7424$DFB5E025-4C10-4F1C-83F4-FDAC606835E5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "cd013594f6ac5422991288b6353f03ed06307c30",
+     "datavalue": {
+      "value": {
+       "time": "+0498-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7424$6524CDA9-0F1D-4369-A9C0-279841833D76",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f734b9a476e4211e4d33d8824f6a63dad5447687",
+     "datavalue": {
+      "value": {
+       "time": "+0561-11-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7424$B42CB771-4ED9-4521-A61E-990F06CE12F8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

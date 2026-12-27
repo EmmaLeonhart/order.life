@@ -1,0 +1,84 @@
+{
+ "pageid": 41052,
+ "ns": 860,
+ "title": "Item:Q8096",
+ "lastrevid": 306351,
+ "modified": "2026-12-27T05:38:47Z",
+ "type": "item",
+ "id": "Q8096",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Li You"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Li Si"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8096$3A298344-50CC-4215-8AE8-24E10C3112D4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "73da201b3de4438c21089fc4e769c6b9317d7e20",
+     "datavalue": {
+      "value": "Q11097488",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8096$42A4FF6A-EF54-4891-A5A4-01C212037BAC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d83f46638d55b365d0be5dc815e0d59bcb5cd501",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1548,
+       "id": "Q1548"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8096$5D950F1D-E059-418B-8D4E-0CBF94FCC9A8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

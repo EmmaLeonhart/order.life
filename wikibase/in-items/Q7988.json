@@ -1,0 +1,132 @@
+{
+ "pageid": 40944,
+ "ns": 860,
+ "title": "Item:Q7988",
+ "lastrevid": 306243,
+ "modified": "2026-12-27T05:25:28Z",
+ "type": "item",
+ "id": "Q7988",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Erdal İnönü"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Turkish physicist and statesperson (1926–2007)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7988$F5A7B5D1-4C82-4538-BAB6-C1A5FA850C16",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7950cd46dc549cc36f1c19ed9bb952154d287125",
+     "datavalue": {
+      "value": "Q1348747",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7988$542BEC7C-9009-47C7-A054-80537BE81680",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2de0eaa58c10f8deced40833e9c4b9b4e00199b9",
+     "datavalue": {
+      "value": {
+       "time": "+1926-06-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7988$2E32D659-D88D-4401-A43E-1E104565C02B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "87e2e1e358bce6b0ff729f224cf8a67d1cf5fa44",
+     "datavalue": {
+      "value": {
+       "time": "+2007-10-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7988$D26EBEDE-DE68-4445-ABC1-AA606ECD96EB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "593374b66217e5201bccf22e4deff5c49717d074",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2409,
+       "id": "Q2409"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7988$835818A9-E0FE-49C2-9D46-47AE140C7B0B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,129 @@
+{
+ "pageid": 41128,
+ "ns": 860,
+ "title": "Item:Q8172",
+ "lastrevid": 306928,
+ "modified": "2026-12-27T06:49:24Z",
+ "type": "item",
+ "id": "Q8172",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mikhail Andreyevich Dostoevsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Fyodor Dostoevsky"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8172$509F305F-D2F7-44CB-90B8-18D6C689264E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e9650aff3383b10d8982225c15ec1b03a49d76ee",
+     "datavalue": {
+      "value": "Q28335746",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8172$4957BE02-B48A-4A23-AA97-721F3ECBA52E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6ac59f190d5bb8345d7253e2076fcdca9b47d52b",
+     "datavalue": {
+      "value": {
+       "time": "+1839-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8172$10CFF1BC-D95E-46FC-AD0B-21C2E4DD6601",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5acdc3a7656d654bfb781121f1be9708dd6f3ae1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2359,
+       "id": "Q2359"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8172$192C04A0-A42A-4255-AE19-37F7F0D00911",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f3bdab97ed6e5e6317cf253bec2b5ff961e185e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8175,
+       "id": "Q8175"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8172$77602CF4-9F25-4BCD-A10F-5D672334F1A3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

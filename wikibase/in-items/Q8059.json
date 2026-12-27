@@ -1,0 +1,105 @@
+{
+ "pageid": 41015,
+ "ns": 860,
+ "title": "Item:Q8059",
+ "lastrevid": 306793,
+ "modified": "2026-12-27T06:32:49Z",
+ "type": "item",
+ "id": "Q8059",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Porushaspa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Zoroaster"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8059$E618998F-F565-412C-B768-2B26BD4BACE7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f6eace89243e2e974c17faa4fbf29960c7a82816",
+     "datavalue": {
+      "value": "Q5666161",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8059$1651BC0F-6B0A-49F0-B337-26051F8F977F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c1dc3a69dca9f56d087b9e9d0db6ceed165e3373",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1376,
+       "id": "Q1376"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8059$3D73257E-5511-4B32-AD5F-2E825F6BD140",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0dbbf086a71ef5c02472195c2fcc45e261ebf37e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8063,
+       "id": "Q8063"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8059$837B9EF8-C195-4324-BB3F-7473621B3901",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

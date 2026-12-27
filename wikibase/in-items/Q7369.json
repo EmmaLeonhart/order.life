@@ -1,0 +1,174 @@
+{
+ "pageid": 40325,
+ "ns": 860,
+ "title": "Item:Q7369",
+ "lastrevid": 305399,
+ "modified": "2026-12-27T03:39:37Z",
+ "type": "item",
+ "id": "Q7369",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ōjin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Emperor of Japan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7369$5C38CC58-DA99-4AA7-9CBF-BBDFCDF32E52",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "54603e3060e8a75ea8185b5abcdd7b052fd67c7e",
+     "datavalue": {
+      "value": "Q317997",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7369$CDB983DC-A35D-4CF2-800D-5CCB000058B8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e5814fa85ac3424628ab727746478dc3f6e3f9b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1632,
+       "id": "Q1632"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7369$C9340275-CCBE-4CC4-B847-BD7CB4CDBC6E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "31fbe54698a88fea6c7c19085f08a780a87a14ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1633,
+       "id": "Q1633"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7369$8EA3FB43-904A-4A1A-9DD8-BEF07AB86176",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b22784464fafaeb2fcc84518b5ea8bdee0540b37",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1635,
+       "id": "Q1635"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7369$FB4F77EE-00B4-4FAA-A172-45D7FE041B6F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "201bac1d81f2a2debbd1c37e680f91704a38215a",
+     "datavalue": {
+      "value": {
+       "time": "+0200-01-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7369$50770C72-8428-4017-B18E-45D6625912DC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7d69ff5fe6a58dc1d7b0d1b4dcf56013265f5c6b",
+     "datavalue": {
+      "value": {
+       "time": "+0310-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7369$C0F361FF-4644-4F5C-BA50-886D2046AB3F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

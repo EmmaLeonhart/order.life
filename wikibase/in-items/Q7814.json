@@ -1,0 +1,129 @@
+{
+ "pageid": 40770,
+ "ns": 860,
+ "title": "Item:Q7814",
+ "lastrevid": 306094,
+ "modified": "2026-12-27T05:06:49Z",
+ "type": "item",
+ "id": "Q7814",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Frances Fitzroy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Lord Charles FitzRoy and mother of Selina Rice-Trevor"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7814$4E38C79A-22BD-4197-B912-57CCC277BDDC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b4ac40da4d93c6f36efee3b9fea69fb605ac5dfc",
+     "datavalue": {
+      "value": "Q56177186",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7814$2515CFBF-C81F-4B6C-B943-6D1932589D3D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e6dfb0637ee6b6a8e6f545a0432520590d2ca34c",
+     "datavalue": {
+      "value": {
+       "time": "+1878-04-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7814$56BC36F1-5B6D-480C-A956-9A2D66E6DC1E",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "3e9f825941f2d25cee1e71ee5418ae72a7856abe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7736,
+       "id": "Q7736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7814$06A16705-2905-4792-8A79-C2E8113D4725",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "29473e9c87475568cfe58d28b309efe612ba2f12",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7835,
+       "id": "Q7835"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7814$41E01197-53A5-4C71-90EC-4D0504F27EA2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

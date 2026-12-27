@@ -1,0 +1,153 @@
+{
+ "pageid": 40876,
+ "ns": 860,
+ "title": "Item:Q7920",
+ "lastrevid": 306611,
+ "modified": "2026-12-27T06:10:23Z",
+ "type": "item",
+ "id": "Q7920",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Heraclius the Elder"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Byzantine general"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7920$70679463-CDBA-4F3D-91B6-DEB04CC5404F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ef13724435c0614aa915f56f5129d65438eb0fb3",
+     "datavalue": {
+      "value": "Q181690",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7920$4A5E70EB-7D24-419B-B0F1-F001000C3E2A",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "64a4ab5fa016c346c63db123e6204c4753eb9ee7",
+     "datavalue": {
+      "value": {
+       "time": "+0600-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7920$22419928-A1CC-4301-822E-FAD5BBF01E00",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1a4149d553bfd2d2a8a5b294cb86f9cee1f5b169",
+     "datavalue": {
+      "value": {
+       "time": "+0610-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7920$CC957265-AFAB-47E3-A9A9-02D5AFA2FBD4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c1bf9fd8662d5bd70ade1624918404b901816cce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1657,
+       "id": "Q1657"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7920$5B3645C9-D7C5-4673-8802-F406A99F7DC0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "148bf475cc33c1fa4dfe4f2148937a8b7042ad9b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8177,
+       "id": "Q8177"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7920$6F42F9A4-FFDA-4C61-962B-CCC557E5AD75",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 40476,
+ "ns": 860,
+ "title": "Item:Q7520",
+ "lastrevid": 305297,
+ "modified": "2026-12-27T03:24:01Z",
+ "type": "item",
+ "id": "Q7520",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Conchobar mac Nessa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "legendary Irish king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7520$0E89D92E-52A3-47D1-AEC7-A097DD354397",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "09f744cd8f6e62dd605177c7135900244f94f006",
+     "datavalue": {
+      "value": "Q1124002",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7520$3084BCDC-FE44-466E-966A-1379FC6CC8F1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9e639f3d220518863f88ec90a236e8b72fc92664",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1826,
+       "id": "Q1826"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7520$E1BC4CBB-10FB-48BE-8131-45B196DD286D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "1bd5b0fa191c14a8893a360b43ff48701a3e1570",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7521,
+       "id": "Q7521"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7520$98452A01-5575-4EEF-B18D-753F133D142A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

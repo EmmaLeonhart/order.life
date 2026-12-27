@@ -1,0 +1,153 @@
+{
+ "pageid": 40711,
+ "ns": 860,
+ "title": "Item:Q7755",
+ "lastrevid": 305606,
+ "modified": "2026-12-27T04:07:11Z",
+ "type": "item",
+ "id": "Q7755",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eijuin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Myōkōin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7755$8471FF48-DFFC-4E64-A775-4B7C44B17F5D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "86fe4e798eaa898726c67baac4def64e9b765875",
+     "datavalue": {
+      "value": "Q10518081",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7755$D3EB456F-B6C8-4F33-BEB4-9612A28C2CE8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2a1aacefc83d391d169b45d7c757b22dc0ec16b0",
+     "datavalue": {
+      "value": {
+       "time": "+1595-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7755$1B1AD353-3E25-43BA-B74D-D2C314ACCCDC",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fb7c8bef07a75a1ce83efefc7648bbb3d23d5db0",
+     "datavalue": {
+      "value": {
+       "time": "+1649-04-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7755$00FED00C-4E1A-4ADB-A40C-8749A91407AB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "54966ec8593b4d1c1f8d4bdcd272a5e22b84addc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7719,
+       "id": "Q7719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7755$99DA2819-EF44-425A-A4BD-33393895A36D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "a61da7158e6e5e11f5c3d4d6e84d9e7acaed77f3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7742,
+       "id": "Q7742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7755$02DCB517-2EA2-44FC-BA3A-343DB9CBB6AB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

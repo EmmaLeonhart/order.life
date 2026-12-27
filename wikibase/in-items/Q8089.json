@@ -1,0 +1,132 @@
+{
+ "pageid": 41045,
+ "ns": 860,
+ "title": "Item:Q8089",
+ "lastrevid": 306344,
+ "modified": "2026-12-27T05:37:58Z",
+ "type": "item",
+ "id": "Q8089",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Feng Hongda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Feng Yuxiang"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8089$C66DC592-80BB-496B-8877-C105C9B26229",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a9d2c4f30696d3bbb7a6efb9237134474c677918",
+     "datavalue": {
+      "value": "Q8331143",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8089$6C9E35A8-F063-4637-9F9F-A25F360073D9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a8b89b2a2538f2fddc4d0150fff686eb2f947525",
+     "datavalue": {
+      "value": {
+       "time": "+1930-10-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8089$F9960A8A-C6D1-49D3-9C02-57F161A365B6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bc39ef60fa632ce05faa7624b0c888cfbfc0eb2f",
+     "datavalue": {
+      "value": {
+       "time": "+1993-07-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8089$D9661EBC-C129-4DF7-97CA-E75293D1C8DC",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "eb4cc3407e358b07c8c27a7af1f8dc256f086876",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2374,
+       "id": "Q2374"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8089$A70C366A-9DFE-4107-828F-54DD4463B039",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41251,
+ "ns": 860,
+ "title": "Item:Q8295",
+ "lastrevid": 306550,
+ "modified": "2026-12-27T06:02:58Z",
+ "type": "item",
+ "id": "Q8295",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Trowbridge"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of William P. Trowbridge"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8295$9A6AEB67-F63B-41BB-89CC-4C5492BBADF0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e9bd3f35884024ffc46e516b72af8d39a65377a6",
+     "datavalue": {
+      "value": "Q124367250",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8295$F4595464-C31F-404F-B727-2C783E193479",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "114c747d68df0825b370cffcf3365a6cf118fac6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2349,
+       "id": "Q2349"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8295$2B84CD14-B3FB-4DCA-98CA-22F31CF37110",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

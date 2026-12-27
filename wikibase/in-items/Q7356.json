@@ -1,0 +1,105 @@
+{
+ "pageid": 40312,
+ "ns": 860,
+ "title": "Item:Q7356",
+ "lastrevid": 304712,
+ "modified": "2026-12-27T02:11:29Z",
+ "type": "item",
+ "id": "Q7356",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fausta"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman empress and second wife of Constantine I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7356$F9EE50BA-DD4E-496B-8640-F3D1449C097F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e11c220056c761ae9fe4ee9d8a9d02d2d9f62301",
+     "datavalue": {
+      "value": "Q231063",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7356$C036FA2A-EA9C-449D-96FD-69FBBD31B2EB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2be84fa00d9e5af2b6a054e4a5219258a115480d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1672,
+       "id": "Q1672"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7356$2A1CC00F-309E-41A7-928E-AB2425E137E4",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "6ef546f219639b07aca0a3f623f3419f54f75cfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1683,
+       "id": "Q1683"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7356$4D3FAA70-5E80-4AF9-B861-41B4728A7F2D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

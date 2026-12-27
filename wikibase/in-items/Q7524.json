@@ -1,0 +1,126 @@
+{
+ "pageid": 40480,
+ "ns": 860,
+ "title": "Item:Q7524",
+ "lastrevid": 305069,
+ "modified": "2026-12-27T02:55:54Z",
+ "type": "item",
+ "id": "Q7524",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gomer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Bible character, son of Japheth (Genesis 10)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7524$F1C6A645-575B-4ADA-B0D3-B21E2B0AF8F9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9150f310ea54329fd8c253fd1ac74e91b289617b",
+     "datavalue": {
+      "value": "Q1148172",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7524$545929B6-6E9D-4EA4-87ED-9BBB9C67ADCD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d93e74fbecd088b5dfa595c54185a407af6b8874",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7518,
+       "id": "Q7518"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7524$9D8D372A-694B-430E-9205-68EB64ED4483",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e09d85009c66ed5b06cd7f6fd601e85759cea968",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1229,
+       "id": "Q1229"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7524$577F8D51-FF7B-45ED-8481-84B70132990D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "4299adb0a3d74d709b078f97969a12eb057d993e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 795,
+       "id": "Q795"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7524$02171F61-27B8-4E07-A553-E33CBCC1C27A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

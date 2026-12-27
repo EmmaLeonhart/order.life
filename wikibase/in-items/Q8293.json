@@ -1,0 +1,153 @@
+{
+ "pageid": 41249,
+ "ns": 860,
+ "title": "Item:Q8293",
+ "lastrevid": 306548,
+ "modified": "2026-12-27T06:02:45Z",
+ "type": "item",
+ "id": "Q8293",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sergey Gorbachev"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Father of Mikhail Gorbachev"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8293$00E78D64-A400-4C7D-BBB1-396899110B93",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "621f83f9dbd9362a371049afe7c36ab7dd5531c7",
+     "datavalue": {
+      "value": "Q123986205",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8293$BF22033E-002E-4711-99FB-EA4A1A1AD620",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "be1701cfb1b10cd27343be98724e10521d34ad9f",
+     "datavalue": {
+      "value": {
+       "time": "+1909-10-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8293$44B76F1E-7C68-424E-AF6E-EF2DC612ABC4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "84276d374e62a8e5f849e51c504e9a81aa1df791",
+     "datavalue": {
+      "value": {
+       "time": "+1976-02-22T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8293$A75739F6-5058-4903-8253-9A6F8925E032",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "94b1c46f40a4e5aeb9f8019501dc675de478bb29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8289,
+       "id": "Q8289"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8293$7A4C02DC-4174-4910-8CC6-88083642A96C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c4a7ce76d87f57a89aa4275ecc30796a26c51dc9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2505,
+       "id": "Q2505"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8293$143C58AB-21FE-4957-ABBF-B7C41EC51DE6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

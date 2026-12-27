@@ -1,0 +1,84 @@
+{
+ "pageid": 41135,
+ "ns": 860,
+ "title": "Item:Q8179",
+ "lastrevid": 306434,
+ "modified": "2026-12-27T05:49:03Z",
+ "type": "item",
+ "id": "Q8179",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jairus' daughter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "girl resurrected by Jesus in sinoptic gospels"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8179$36E816E2-29B1-426A-BB6D-BE811F405E9B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b1ec9b6dbdfd5da9fab35e08fa947b6521c72e82",
+     "datavalue": {
+      "value": "Q35363545",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8179$7F1A4E60-B1E9-4F0A-B1FC-0B69BE11E5DB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "85bb87e2e4202f9d9dc09050cebee2743cd78e2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1599,
+       "id": "Q1599"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8179$BD9106F2-4F14-44D5-BFE1-45C30002FB82",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,127 @@
+{
+ "pageid": 40655,
+ "ns": 860,
+ "title": "Item:Q7699",
+ "lastrevid": 305550,
+ "modified": "2026-12-27T04:00:20Z",
+ "type": "item",
+ "id": "Q7699",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gormflaith ingen Murchada"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Irish queen (960–1030 CE)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7699$629118C8-5BB4-40C0-ABBA-94B93B9E788D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2b6a303593260ce9c4cd25c13ce33bf8b982a7b8",
+     "datavalue": {
+      "value": "Q3111071",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7699$38205711-3722-4349-B96D-94F7CAA63AF9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "84fd317f9ce045ccb6007046e4167d68029f42e5",
+     "datavalue": {
+      "value": {
+       "time": "+1030-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7699$FC2AD6FE-4EC0-429D-B951-C1F229B77BAD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b73a3356a0936225eb917a48ad1a23e8cec10a22",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7613,
+       "id": "Q7613"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7699$E39ABF4B-4C1D-45DB-BD7C-4B5FDC8AE632",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7616d2c9c1b325f8eb99d27e150ac3c35278ea8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1821,
+       "id": "Q1821"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7699$BC047C15-4C1C-4ECF-B36F-F0A91E53F5FC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

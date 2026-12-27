@@ -1,0 +1,105 @@
+{
+ "pageid": 41303,
+ "ns": 860,
+ "title": "Item:Q8347",
+ "lastrevid": 307127,
+ "modified": "2026-12-27T07:13:54Z",
+ "type": "item",
+ "id": "Q8347",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ariston of Athens"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of the Greek philosopher Plato"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8347$A707FACF-D401-4F44-8561-35CEE1A17FD5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "13d09f472adaf0aa800ec15034811555fa0c05a4",
+     "datavalue": {
+      "value": "Q667017",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8347$62A0B954-99C8-421F-B4CF-A03749921B9D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7c3b5f872b9c427294201a338c88c45f37758c15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8346,
+       "id": "Q8346"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8347$FC45C59A-5FCF-4040-BC7B-07C8A6C28C94",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f03f24fb1a049fd2b36296226723a8116b1f172a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1472,
+       "id": "Q1472"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8347$A1C4CDAC-E857-4D70-AF71-6895784E28CA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

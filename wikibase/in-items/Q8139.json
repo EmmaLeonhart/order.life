@@ -1,0 +1,132 @@
+{
+ "pageid": 41095,
+ "ns": 860,
+ "title": "Item:Q8139",
+ "lastrevid": 306394,
+ "modified": "2026-12-27T05:44:06Z",
+ "type": "item",
+ "id": "Q8139",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Babbage"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British major general; youngest son of computer pioneer Charles Babbage"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8139$0621F1F9-E009-4D27-93D8-649B2907E1E4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "38d17511154ee165a3cf6998828a489494f99dfe",
+     "datavalue": {
+      "value": "Q18876869",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8139$B1A977C2-0370-4DFE-84BA-175695468299",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f3836f601c040911eabcabc95d68c13ddff26532",
+     "datavalue": {
+      "value": {
+       "time": "+1824-09-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8139$8205CBA2-7923-4117-B441-6E555DAB58FA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "df99e265bfbff741b9242d88449ffec7204da69b",
+     "datavalue": {
+      "value": {
+       "time": "+1918-01-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8139$A2B594D0-EF0E-4578-8504-38174BD39717",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0240117946850ba9e6d57e01bd1cef46d77dc265",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2303,
+       "id": "Q2303"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8139$B920C116-9D6D-4DC7-83B5-3095A7D377F6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

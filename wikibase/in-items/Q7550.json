@@ -1,0 +1,153 @@
+{
+ "pageid": 40506,
+ "ns": 860,
+ "title": "Item:Q7550",
+ "lastrevid": 305335,
+ "modified": "2026-12-27T03:28:32Z",
+ "type": "item",
+ "id": "Q7550",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quispe Sisa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Inca royal"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7550$735AC2FD-5A35-42ED-A5FD-DF8E13FC8C07",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7bceda6e96de715d0e316e81bec02dc9f04a5ad0",
+     "datavalue": {
+      "value": "Q5640299",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7550$880A67D5-D717-482B-901C-16FE04FDA9CB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "c7db9ed0305359c99fdb5bce954f7b6e5168dc97",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7479,
+       "id": "Q7479"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7550$7D0D9DB9-30F8-4309-A32E-F10C54AA4418",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8a7e4ff642ccb49f8e66fa874fc6037a060fd754",
+     "datavalue": {
+      "value": {
+       "time": "+1518-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7550$2B7E4880-C970-4276-856D-35F6ED584931",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "68f1936babc04829f243a0a2f2af9f51fd4c167d",
+     "datavalue": {
+      "value": {
+       "time": "+1559-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7550$BD3AC189-7FCD-4E05-867B-56E64F188E45",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "978027b742be6216c4eba6f99fe379f2ada5f4b4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7551,
+       "id": "Q7551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7550$2CC7EE2F-020D-4493-A388-D0174A240066",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

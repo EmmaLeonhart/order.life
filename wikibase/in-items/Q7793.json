@@ -1,0 +1,153 @@
+{
+ "pageid": 40749,
+ "ns": 860,
+ "title": "Item:Q7793",
+ "lastrevid": 306066,
+ "modified": "2026-12-27T05:03:30Z",
+ "type": "item",
+ "id": "Q7793",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alexander Henry Hallam Murray"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British painter and architect"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7793$73FA193B-8010-4BE2-9AFE-57B0BA4DC173",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7d939f657747e4390cbcc064046e8713772e4277",
+     "datavalue": {
+      "value": "Q19744074",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7793$B63A0363-D9A0-4D2C-80D0-DC2440D313A5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "871a66fbe11359475f86d6354c222ac902161619",
+     "datavalue": {
+      "value": {
+       "time": "+1854-04-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7793$30332D51-6116-4D13-8FF7-C79DBC8991D5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "44aa93c02781237a2322d0637b07d3ae2404debf",
+     "datavalue": {
+      "value": {
+       "time": "+1934-02-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7793$DB9DDF50-6DE4-4495-B97D-580AAC8609F3",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "78b78c9a87790e7835080cc49ea86328a7a8c996",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2326,
+       "id": "Q2326"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7793$37CC0B41-1039-4AA4-A620-AE5C57272EE0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f26d2857a043e594a5fc925cd38963fea8bc7945",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7838,
+       "id": "Q7838"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7793$1955FC15-1D8D-40F4-A491-C67684548566",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

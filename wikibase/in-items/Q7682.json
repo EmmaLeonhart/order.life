@@ -1,0 +1,153 @@
+{
+ "pageid": 40638,
+ "ns": 860,
+ "title": "Item:Q7682",
+ "lastrevid": 305931,
+ "modified": "2026-12-27T04:46:54Z",
+ "type": "item",
+ "id": "Q7682",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Arima Harunobu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Arima Naozumi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7682$64E26C13-9BAC-465B-B5AA-6A84DA1984AD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b522fa261630d51ff484b7bc467c71eb0f3c34e6",
+     "datavalue": {
+      "value": "Q1197394",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7682$A498FA06-F08B-40C2-A83A-477D67F69E93",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "95d597359f44fb2ea9e3e54f58aaa921b1da80e6",
+     "datavalue": {
+      "value": {
+       "time": "+1567-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7682$3042936B-9A77-4CB7-9A10-B7293EF03A17",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6005885dad4327d202f396933a5ad1381620dc8f",
+     "datavalue": {
+      "value": {
+       "time": "+1612-06-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7682$8982833E-D7AE-43BE-93DC-67FED8FDEDFB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bf2989c55f1282c1b70bf49e043672d87292da6a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7878,
+       "id": "Q7878"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7682$C28FC14C-672F-4F9B-9E22-6BB349AEB03C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "bf3532cadb02663b951e5e04d2f34947a663b1a9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7719,
+       "id": "Q7719"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7682$CC02D5DF-CF12-4276-AA67-2D3838C822C5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

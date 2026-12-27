@@ -1,0 +1,153 @@
+{
+ "pageid": 40745,
+ "ns": 860,
+ "title": "Item:Q7789",
+ "lastrevid": 305640,
+ "modified": "2026-12-27T04:11:18Z",
+ "type": "item",
+ "id": "Q7789",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gawhar Khatun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Seljuq princess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7789$A6F64EC0-79A1-4F37-8311-7DB202ADA18C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7525056edaa2c036ddc16edb7d97e831c64d906e",
+     "datavalue": {
+      "value": "Q16897872",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7789$91E88585-D533-4B63-9E70-CD81E38095AB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8fa261f63710c38dde47f72e75ce9aa2e1fa4ad2",
+     "datavalue": {
+      "value": {
+       "time": "+1001-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7789$C9FC1D5E-08CF-4228-A186-3BC0B84ABC9C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7b35ad75efba32bfc4e81cb6c95525b9a3711121",
+     "datavalue": {
+      "value": {
+       "time": "+1101-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7789$861BF8A2-E324-4163-936E-C77C311C77B4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fe601d8d871078094aa0e5937313a5378c12f4d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7588,
+       "id": "Q7588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7789$889EA80D-2CF1-402A-ABD5-5B1EF43D0D3E",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "9d95fa1a9d52bb2223136884edae2dc622843c39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7633,
+       "id": "Q7633"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7789$46BD08A2-D724-42B3-A0CA-0C064E2FF88C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

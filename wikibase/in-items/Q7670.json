@@ -1,0 +1,153 @@
+{
+ "pageid": 40626,
+ "ns": 860,
+ "title": "Item:Q7670",
+ "lastrevid": 305910,
+ "modified": "2026-12-27T04:44:21Z",
+ "type": "item",
+ "id": "Q7670",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Prince Tsuneyoshi Takeda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "second and last heir of the Takeda-no-miya collateral branch of the Japanese Imperial Family (1909-1992)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7670$37590606-B903-45D5-995D-5A7401BBD134",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "91b38ebbd7e88c9331094a8841f9ce87cbf32701",
+     "datavalue": {
+      "value": "Q850920",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7670$FEB488AD-A85D-45EA-AA4E-57D9E05132B4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f66b582e135d0dbe7b44f994984cbd43f10c96e6",
+     "datavalue": {
+      "value": {
+       "time": "+1909-03-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7670$8D62DB92-EA73-4279-A6F3-79743B19011A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "48b9f8f1d35cdf402e9e71e7809940da477755bf",
+     "datavalue": {
+      "value": {
+       "time": "+1992-05-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7670$3F6D77EB-7BB2-4D06-837B-FC8F3F05608E",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "ae5b69a30fe60e17801ced15688fb2638c5bc7bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7592,
+       "id": "Q7592"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7670$B098FED4-6985-4D2D-8FE1-8BBD63DB385E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "66d4ceb5f9fc13124ae1be03686366c075ff5549",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7780,
+       "id": "Q7780"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7670$46335DEB-114E-4E85-88C4-BAF1F256E99D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

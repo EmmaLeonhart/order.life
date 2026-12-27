@@ -1,0 +1,153 @@
+{
+ "pageid": 40788,
+ "ns": 860,
+ "title": "Item:Q7832",
+ "lastrevid": 305683,
+ "modified": "2026-12-27T04:16:29Z",
+ "type": "item",
+ "id": "Q7832",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lady Hester Fortescue"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "(died 1873)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7832$001F0CA8-3AFB-42C4-89C2-AC52C74B3401",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "eb470d5c26acabd602d05c4fa08edc826c94a90a",
+     "datavalue": {
+      "value": "Q75322056",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7832$E05D3BB6-5021-4397-9621-56462E854DD9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2d8546c165bd13ad909f11301ae707e1235d55ab",
+     "datavalue": {
+      "value": {
+       "time": "+1784-12-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7832$4FACBF66-D071-4060-8FCE-BA4961E6A5FB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "40ac7a2289b095037dc259e77b86e5295e82a3e5",
+     "datavalue": {
+      "value": {
+       "time": "+1873-12-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7832$BDA60CE0-28B3-4822-99C6-B1F510A23EE8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5dc7d26a86214b2ab48235404313f8865865e2fa",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7710,
+       "id": "Q7710"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7832$DC76B182-F731-494B-8E13-0EDE04BFC659",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "49b4da7afbc004eb91029ced2410b164b117a721",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7782,
+       "id": "Q7782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7832$8EEC7AA6-F4E0-4AEE-80EB-88DAFD062675",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

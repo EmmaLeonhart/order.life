@@ -1,0 +1,132 @@
+{
+ "pageid": 41210,
+ "ns": 860,
+ "title": "Item:Q8254",
+ "lastrevid": 306509,
+ "modified": "2026-12-27T05:58:02Z",
+ "type": "item",
+ "id": "Q8254",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "James Dewey Watson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of James Watson"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8254$21AD981E-81E7-4916-B179-BEF25FDF26D7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9b4ff08a4491571858d39828e88c08b547fce6b7",
+     "datavalue": {
+      "value": "Q108094168",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8254$3671CB90-8FBC-4B0B-A52A-3AD7D2FDD346",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d57a623c7a2c8e4b06d768440db7457eab2fa720",
+     "datavalue": {
+      "value": {
+       "time": "+1897-12-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8254$06436BB6-E9A4-486F-B2DB-0C625687BA3F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "27f4a981880328709e0597d38be70820d6854065",
+     "datavalue": {
+      "value": {
+       "time": "+1967-11-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8254$EE590076-9A44-4035-91AE-7098245BD6A9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "30987c2c7fd0b918b5db740b6bedef69a97a85eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2452,
+       "id": "Q2452"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8254$367EFA40-C1D6-4A6B-B5C0-47113BE11E10",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,108 @@
+{
+ "pageid": 40975,
+ "ns": 860,
+ "title": "Item:Q8019",
+ "lastrevid": 306274,
+ "modified": "2026-12-27T05:29:13Z",
+ "type": "item",
+ "id": "Q8019",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Consort Yu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "concubine of the warlord Xiang Yu"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8019$0B90F8CF-6940-42BD-AF7B-DAFA3069082E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "abab68b341c0eb5499e44f9d48d384d476e6bccd",
+     "datavalue": {
+      "value": "Q3275211",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8019$AA638E3A-1E4D-4EB6-BE06-38FC53CB6AE1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "63997596c2ba1cb8f3b86942fcebbf5b1dca2c5d",
+     "datavalue": {
+      "value": {
+       "time": "-0202-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8019$7D36A0CC-F8E9-49F7-8DF6-8A9A4D4B68DC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b5ebea11bb7ad3c397431a0c6676b4f28421940f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1551,
+       "id": "Q1551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8019$32068514-821A-44C6-BBE8-84E78F0900A1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

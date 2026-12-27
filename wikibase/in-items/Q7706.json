@@ -1,0 +1,153 @@
+{
+ "pageid": 40662,
+ "ns": 860,
+ "title": "Item:Q7706",
+ "lastrevid": 305966,
+ "modified": "2026-12-27T04:51:11Z",
+ "type": "item",
+ "id": "Q7706",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aleksey Bobrinsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Russian industrialist (1826-1894)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7706$2766CC7C-9B29-4F63-82A5-CB6210E8EE68",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e8a83209177fea872a544fd5a718697ae6ff8453",
+     "datavalue": {
+      "value": "Q4088706",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7706$F77B63BF-A73B-4056-8E25-4848E4C5CB44",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "07b1c323b191ba63cde4564c017e747ff018746f",
+     "datavalue": {
+      "value": {
+       "time": "+1826-02-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7706$7B74FDD1-1C56-4EEF-8834-394BAA583BE3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f71154a900bee743da27249fcd10b305d2ebdf62",
+     "datavalue": {
+      "value": {
+       "time": "+1894-10-08T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7706$EE8C631C-C850-4593-BD06-2D5E8313CC8F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "01198f75fa84caa8a7b60dcce45ae04f9ee4bb99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7872,
+       "id": "Q7872"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7706$EE8C9C24-8A40-458D-AF29-CE20C0704E61",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9323a2b94d0889f9cfd653d3e1c3a54eaba5bd99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7899,
+       "id": "Q7899"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7706$58CC442B-4A71-4830-8FC3-EFB8C5AF2FF7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

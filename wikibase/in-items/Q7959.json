@@ -1,0 +1,153 @@
+{
+ "pageid": 40915,
+ "ns": 860,
+ "title": "Item:Q7959",
+ "lastrevid": 306668,
+ "modified": "2026-12-27T06:17:20Z",
+ "type": "item",
+ "id": "Q7959",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zheng Zhilong"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese merchant, pirate, admiral (1604-1661)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7959$B2DCC428-65F9-4A8D-9A76-5DDCC2042F9D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e270ee94903a79ced1dcc70db93ba73442c55007",
+     "datavalue": {
+      "value": "Q652211",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7959$DBCCAF93-B132-45BA-804A-2D43B7B96E32",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "227276c02c4660f5f13676cba6d14c0f9f2672c5",
+     "datavalue": {
+      "value": {
+       "time": "+1604-04-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7959$A15B95C6-8107-4E28-A570-D5A534FFC682",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7889db1c4a9c46defb2af986a6a9a806c8f042b7",
+     "datavalue": {
+      "value": {
+       "time": "+1661-11-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7959$4F302A8B-DD7C-400C-A434-11DB33FEAFB0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "701212b76efada694c21534a042197945a372358",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2190,
+       "id": "Q2190"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7959$693A02D6-EE23-445B-A08C-84EB19EF831A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "66d2df629386b75b8e9f8fc2f94164227a0bceb7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7961,
+       "id": "Q7961"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7959$C2CE311F-43D9-4B82-B45B-46D4063A5A14",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

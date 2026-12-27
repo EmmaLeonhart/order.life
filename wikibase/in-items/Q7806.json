@@ -1,0 +1,103 @@
+{
+ "pageid": 40762,
+ "ns": 860,
+ "title": "Item:Q7806",
+ "lastrevid": 306082,
+ "modified": "2026-12-27T05:05:22Z",
+ "type": "item",
+ "id": "Q7806",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Juana Téllez de Meneses"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Abt 1340 -"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7806$3F41A7DB-F13B-4B1D-A7DC-9B4768A69923",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "33805ca7c206071ff02ca862d508d5f91f4847fa",
+     "datavalue": {
+      "value": "Q28708029",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7806$DFB674CB-A81A-45FC-9049-DFC90A33E4FF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3f3986224bef8e1b0e4ed81d09f68f2178424166",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7730,
+       "id": "Q7730"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7806$6968D31A-DA0B-43F6-8E70-30216FF6C44F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9b62788371f5e415ef850e4775bc9d5d19870c65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7887,
+       "id": "Q7887"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7806$4C3297A3-765D-4D79-A0D3-A2251785B743",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

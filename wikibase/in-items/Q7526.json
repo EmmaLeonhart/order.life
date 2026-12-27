@@ -1,0 +1,129 @@
+{
+ "pageid": 40482,
+ "ns": 860,
+ "title": "Item:Q7526",
+ "lastrevid": 305071,
+ "modified": "2026-12-27T02:56:09Z",
+ "type": "item",
+ "id": "Q7526",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gnaeus Pompeius Magnus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman nobleman, husband of Claudia Antonia (23-47)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7526$589A34E2-4191-4B86-A0E2-DA49B074EDB0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5cc893af4de7ab5746c9a89f9231cc4e24004ec4",
+     "datavalue": {
+      "value": "Q1338377",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7526$76D9CFFE-3813-431F-8621-C5F4601E79A1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4aafbb568d0836e9dadf75a54da6abc5645c2675",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7466,
+       "id": "Q7466"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7526$21AE329E-940D-41E3-BC8E-22504CB30594",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "032dc5e4f75b09187fee82033529a23467259db6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7511,
+       "id": "Q7511"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7526$97970965-FE8D-4565-B1EF-2FFADAA34B40",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "aeb49e30631d067505ecf24d92aea30af1c5a842",
+     "datavalue": {
+      "value": {
+       "time": "+0047-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7526$175E2AB7-538D-45E5-BBB8-B39C354002C3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

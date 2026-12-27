@@ -1,0 +1,153 @@
+{
+ "pageid": 40296,
+ "ns": 860,
+ "title": "Item:Q7340",
+ "lastrevid": 305374,
+ "modified": "2026-12-27T03:34:38Z",
+ "type": "item",
+ "id": "Q7340",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zaifeng, Prince Chun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Qing Dynasty prince (1883-1951)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7340$108D4744-5B23-47A9-853D-52D94725905B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cc89186b89e309be0a8614f64111b8c57ebcf667",
+     "datavalue": {
+      "value": "Q144348",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7340$9D40163F-2BC8-4D9E-8D17-6B2E20AD3BE0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1efa829452a92bfb7d4e6a0bd21b51ecc7249992",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2370,
+       "id": "Q2370"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7340$98ED8852-4DD3-4139-B5B1-3681407770EF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "cc6e77463845b1aa9c15fe9f59116108a087edb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2372,
+       "id": "Q2372"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7340$162DB98C-4E36-43EC-8A07-68238D57CBD9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "70ebfba4c8a11a258d591f221a11fbc1300180a0",
+     "datavalue": {
+      "value": {
+       "time": "+1883-02-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7340$C5D52988-AAD5-4001-AD61-15D1D27E9FC7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "29d1d62f270dbc52a8e35da7008e9c5ca0b99b6a",
+     "datavalue": {
+      "value": {
+       "time": "+1951-02-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7340$6364354D-537C-4AD5-B33C-70B454B0B317",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

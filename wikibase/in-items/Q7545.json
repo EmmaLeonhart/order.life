@@ -1,0 +1,153 @@
+{
+ "pageid": 40501,
+ "ns": 860,
+ "title": "Item:Q7545",
+ "lastrevid": 305090,
+ "modified": "2026-12-27T02:58:36Z",
+ "type": "item",
+ "id": "Q7545",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abdallah bin Muhammad bin Saud"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Saudi royal (1725–1812)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7545$3955AD53-033F-4C04-9DCE-F690F29DBD44",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d5280c199f0db54d981b63374299f4acb70213a7",
+     "datavalue": {
+      "value": "Q4664686",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7545$ADC1B662-F1D8-4A19-9F52-993D27A2C19D",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "e0d94d3eaa422e0bd7a5c35d848cef580b303f57",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7453,
+       "id": "Q7453"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7545$F1B67FA4-E81F-4D20-83F6-40BB9A4B721A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0a5c6f4d93879894d6c5d8f65ed68f45a1b9a705",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2225,
+       "id": "Q2225"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7545$B8718AA7-4C19-4747-95C2-64EED047C168",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "124952fcf96dd447d04538b98be1b35d8f16178d",
+     "datavalue": {
+      "value": {
+       "time": "+1725-03-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7545$0536EF90-2F8C-4EDE-90A9-C328F20D404C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "625298f3c983c15e6ff65207b389580336c56fc4",
+     "datavalue": {
+      "value": {
+       "time": "+1812-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7545$315EDA09-02DB-4206-9B9C-AECCB2B59943",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

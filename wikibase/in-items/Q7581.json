@@ -1,0 +1,153 @@
+{
+ "pageid": 40537,
+ "ns": 860,
+ "title": "Item:Q7581",
+ "lastrevid": 305760,
+ "modified": "2026-12-27T04:26:01Z",
+ "type": "item",
+ "id": "Q7581",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emperor Guangwu of Han"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor and founder of the Eastern Han Dynasty (5 BC - AD 57) (r. AD 25 - AD 57)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7581$652B5EBA-FAC6-43CC-9A01-1D7004501A2A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72ec1e8200303e6adc7983b96ed7881bff488ce2",
+     "datavalue": {
+      "value": "Q7268",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7581$08130042-FB08-4F25-9EDF-F02B0687A58F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8a19bb4a94d3a405d8ac00e8b1629a9b6d1aa00b",
+     "datavalue": {
+      "value": {
+       "time": "-0005-01-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7581$2BD4E8A0-02A5-4CCE-91D5-893EDCC5DF6F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e23ff3c4ff27d9081e93a33ff6cfb0e1f1160e40",
+     "datavalue": {
+      "value": {
+       "time": "+0057-03-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7581$DFB2DEAD-9FFF-4915-A3BE-04B42FC9B5BA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6424f8190254ab08ac85d50160d26f78d46449d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1607,
+       "id": "Q1607"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7581$7A3EF193-35B5-4894-BB2E-B59A51E58F39",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9d466e2c5c5e45441dc7c3e970188c34753aae82",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7739,
+       "id": "Q7739"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7581$0BDB3D2B-5FC1-4FD3-B9C2-10F0D808A4E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 40407,
+ "ns": 860,
+ "title": "Item:Q7451",
+ "lastrevid": 305184,
+ "modified": "2026-12-27T03:10:09Z",
+ "type": "item",
+ "id": "Q7451",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Igor of Kiev"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "prince of Kiev (877–945)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7451$D84B8700-AC36-4CE3-ABF8-92B852DBABC1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d43c3cd4337476e1bf1bea2ef07be0d206c0ec9f",
+     "datavalue": {
+      "value": "Q203501",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q7451$1AE81C53-1167-4CD9-8837-77ECF39DA6D5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8f7d436b2275a5c7d8ac5a2690a905b4823187fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1782,
+       "id": "Q1782"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7451$A967F6B0-007C-446C-9369-2826E65010E5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "959edad7d28c193f265aaa25e4a2078ad4880499",
+     "datavalue": {
+      "value": {
+       "time": "+0878-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7451$677B97DF-DC9A-4C14-ABD6-2D1E192895A2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "aad10ea782b6dcdc7b49af2b58b06714c0ab61b5",
+     "datavalue": {
+      "value": {
+       "time": "+0945-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q7451$4F23735C-94E1-4F9F-838A-22392406D2CB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "102a30e7ef4291aa9e2adc209cbe80ede51361b0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7517,
+       "id": "Q7517"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q7451$ABC128EC-82F0-4647-AFC8-96196CAACB22",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}
