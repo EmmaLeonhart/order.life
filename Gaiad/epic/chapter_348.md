@@ -171,6 +171,25 @@ His passengers; in April, {{x|Facebook}} bought
 {{x|Instagram}}; and the {{p|London}} games; the score
 {{x|Gangnam Style}}: a billion views, the first caught;
 
+## The alphabet on the cube
+
+December twelfth, the twelfth month, in the year
+Twelve: in {{p|Victoria}}, a student sheet,
+{{x|The Martlet}}, wrote: an alphabet made clear,{{fn|The student newspaper of the University of Victoria, British Columbia: "Former UVic student creates new alphabet", 12 December 2012.}}
+By {{c|90944|Graeme Kilshaw}}; cut on a cube, complete.
+
+The cube's own house, that year, was on the net;
+A promise was its price: who took one swore
+To be a friend, do kindness planned, and let
+Three others learn the signs; and those, three more.{{fn|The Friendship Cube Group. The promise is given as its site had it in 2013.}}
+
+So one made three, made nine: a network, too,
+Of friends, not weights; and every sign a bit;
+The year's one numbered thing that asked of you
+A kindness, as the cost of holding it.
+
+## The long count
+
 September, {{x|Tinder}}: strangers swiped; and, then,
 December twenty-first, the {{x|Maya}}'s turn,
 The long count's thirteenth baktun; and some, then,

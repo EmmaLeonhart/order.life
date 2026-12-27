@@ -174,6 +174,28 @@ More than any film. The genesis block,
 The game's block, and the film: the year's own seed,
 At thirteen, at the hinge, the decade's lock.
 
+## The cube
+
+Another block, that year, was shown by mail:
+{{c|90944|Graeme Kilshaw}}'s cube; its code, its letters, sent{{fn|The Friendship Cube. By its maker's account, he sent the code to the United Nations in Geneva in 2009.}}
+To the {{x|United Nations}}; on a scale
+So small, to carry everything it meant.
+
+Six faces, turned, make two and twenty signs,
+Each one a switch, for every sound, to press;
+A nought is space, a one is where the lines
+Are cut; and so a stone can answer yes.
+
+And he has told what stone his cube repeats:
+The {{x|Black Stone}}, borne by {{c|1834|Adam}}, and passed down
+Through prophets, to the {{c|2744|Kaaba}}, where there meets
+A walking world, around it, gown by gown.{{fn|This is the maker's own telling. He calls the stone the Cosmic Ashlar.}}
+
+A stone, he says, is how a soul is shown:
+Cut square, and true, and given to a friend;
+The year's coin was a block, to hoard alone;
+This block was made for giving, without end.
+
 ## The year held
 
 A headline in a block; president, warm,
