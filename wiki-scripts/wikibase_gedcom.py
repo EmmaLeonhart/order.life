@@ -58,6 +58,7 @@ PEOPLE = {q for q, e in W.items() if q == "Q2" or "Q3535" in values(e, "P31")}
 # no P31 but a relative who is a person (Phobos, Deimos): a person whose P31 is missing. A generation's "father" is a generation, so it stays out.
 UNMARKED = {q for q, e in W.items() if q not in PEOPLE and any(x in PEOPLE for p in ("P22", "P25", "P26", "P40") for x in values(e, p))}
 print("people without P31 on the wiki:", " ".join("in:" + q for q in sorted(UNMARKED)) or "none")
+WORDS = {q: next((e["labels"][l]["value"] for l in ("en", "mul") if l in (e.get("labels") or {})), "in:" + q) for q, e in W.items() if q not in PEOPLE}
 W = {q: e for q, e in W.items() if q in PEOPLE | UNMARKED}
 for l in open(SRC + "wrong-wikidata-ids.tsv", encoding="utf-8"):         # items carrying a namesake's Wikidata id: nothing that id brought in is used
     f = l.rstrip("\n").split("\t")
@@ -77,6 +78,16 @@ for q, e in W.items():
         for x in values(e, p):
             if x in W:
                 parents[q][i].append(x); sex.setdefault(x, "MF"[i])
+ADOPTED, DOUBT = set(), {}                                  # (child, parent) marked on the wiki: P1039 "adoptive father", P5102 "disputed", "possibly" and so on
+for q, e in W.items():
+    for p in ("P22", "P25"):
+        for s in e.get("claims", {}).get(p, []):
+            x = s["mainsnak"].get("datavalue", {}).get("value", {}).get("id")
+            marks = lambda k: [v["datavalue"]["value"]["id"] for v in s.get("qualifiers", {}).get(k, []) if "datavalue" in v]
+            if "Q7332" in marks("P1039"):
+                ADOPTED.add((q, x))
+            if marks("P5102"):
+                DOUBT[q, x] = ("father: " if p == "P22" else "mother: ") + ", ".join(map(WORDS.get, marks("P5102")))
 for q, e in W.items():
     for x in values(e, "P26"):
         if x in W and x != q:
@@ -110,6 +121,9 @@ def family(h, w, child=None):
 num = lambda q: int(q[1:])
 for q in sorted(W, key=num):
     f, m = parents[q]
+    for x in [x for x in f if (q, x) in ADOPTED]:                                 # an adoptive father is a family of his own, never paired with the mother
+        family(wid(x), None, wid(q))
+    f = [x for x in f if (q, x) not in ADOPTED]
     for i in range(max(len(f), len(m))):
         family(wid(f[i]) if i < len(f) else None, wid(m[i]) if i < len(m) else None, wid(q))
 for c in sorted(couples, key=lambda c: sorted(map(num, c))):
@@ -465,9 +479,19 @@ print(f"keys table: {len(table)} people;", "ids carried by two people:", dict(co
 now = datetime.datetime.now()
 out = ["0 HEAD", "1 GEDC", "2 VERS 7.0", "1 SCHMA", "2 TAG _FSFTID https://order.life/gedcom/_FSFTID", "1 SOUR ORDERLIFE", "2 NAME The Gaiad - order.life",
        "1 DATE " + now.strftime("%d %b %Y").upper().lstrip("0"), "1 NOTE The people of the Gaiad from the Wikibase of wiki.order.life down to Adam and Eve,", "2 CONT then Emma Leonhart's family tree."]
+couple_of = {v: k for k, v in fid.items()}
+
+
+def famc_lines(i, f):
+    """The link to a family, saying so when the father there is adoptive or a parent there is doubted."""
+    pairs = [("Q" + i[1:], "Q" + x[1:]) for x in couple_of[f] if x and i[0] == x[0] == "I"]
+    said = [DOUBT[k] for k in pairs if k in DOUBT]
+    return [f"1 FAMC @{f}@"] + (["2 PEDI ADOPTED"] if any(k in ADOPTED for k in pairs) else []) + (["2 STAT CHALLENGED", "3 PHRASE " + "; ".join(said)] if said else [])
+
+
 TREE_SOURCES = [b for b in blocks if re.match(r"0 @[^@]+@ (SOUR|REPO|SNOTE)", b[0])]
 for i, r in records.items():
-    out += [f"0 @{i}@ INDI"] + r + [f"1 FAMC @{f}@" for f in famc[i]] + [f"1 FAMS @{f}@" for f in fams_of[i]]
+    out += [f"0 @{i}@ INDI"] + r + [l for f in famc[i] for l in famc_lines(i, f)] + [f"1 FAMS @{f}@" for f in fams_of[i]]
 for (h, w), kids in fams.items():
     out += [f"0 @{fid[h, w]}@ FAM"] + ([f"1 HUSB @{h}@"] if h else []) + ([f"1 WIFE @{w}@"] if w else []) + [f"1 CHIL @{k}@" for k in kids]
 out += [l for b in TREE_SOURCES for l in b if l.strip()]
