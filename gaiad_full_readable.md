@@ -42,7 +42,7 @@ From threads that snapped, a cosmic scene we view.
 And so, each day, we gaze at skies above,
 At Sagittarius and Princess high;
 And hope that, forming out of endless love,
-Milkdromeda will bring their union nigh.
+Milkomeda will bring their union nigh.
 
 The Omega point, all will unify,
 As Aster and Andromeda break free
@@ -80,7 +80,7 @@ Uniting red and blue, a bond to weave.
 And so, each day, we gaze at skies above,
 At Sagittarius and Princess high;
 And hope that, forming out of endless love,
-Milkdromeda will bring their union nigh.
+Milkomeda will bring their union nigh.
 
 The threads we see above, they are our own,
 Our destinies in red, in green, in blue,
@@ -1344,7 +1344,7 @@ One day your children's chains of time will end."
 And in that distant, ever-reaching sight,
 Omega Point, where galaxies entwine—
 Aster and Andromeda will unite,
-To form Milkdromeda, a cosmic sign.
+To form Milkomeda, a cosmic sign.
 
 As moonset came, young Luca turned away
 To swampy homes, her nation to expand;
@@ -53605,7 +53605,7 @@ And on the leap years, {{x|Horus}}' birth, the role
 Of waking, kept again, for all who slept.
 
 
-# Chapter 364: Milkdromeda
+# Chapter 364: Milkomeda
 
 The twenty-eighth of Yuletide: the last day
 Of the year; the meeting's feast, of the two,
@@ -53645,9 +53645,9 @@ From them, new stars, the thousands, side by side;
 The two spirals lose their shapes; and, slow, worn,
 
 Settle in one round cloud of old light; called
-{{p|Milkomeda}}, by those who chart it; and
-This book calls it Milkdromeda; enthralled,
-Both names are right; the meeting is at hand.
+{{c|10|Milkomeda}}, by those who chart it; and
+This book will use their name for it; enthralled,
+The two are one; the meeting is at hand.
 
 ## The meeting
 

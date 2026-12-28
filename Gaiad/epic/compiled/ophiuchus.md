@@ -5705,7 +5705,7 @@ And on the leap years, {{x|Horus}}' birth, the role
 Of waking, kept again, for all who slept.
 
 
-# Chapter 364: Milkdromeda
+# Chapter 364: Milkomeda
 
 The twenty-eighth of Yuletide: the last day
 Of the year; the meeting's feast, of the two,
@@ -5745,9 +5745,9 @@ From them, new stars, the thousands, side by side;
 The two spirals lose their shapes; and, slow, worn,
 
 Settle in one round cloud of old light; called
-{{p|Milkomeda}}, by those who chart it; and
-This book calls it {{c|10|Milkdromeda}}; enthralled,
-Both names are right; the meeting is at hand.
+{{c|10|Milkomeda}}, by those who chart it; and
+This book will use their name for it; enthralled,
+The two are one; the meeting is at hand.
 
 ## The meeting
 

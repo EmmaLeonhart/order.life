@@ -701,7 +701,7 @@ Monday, day 365.
 - **Small:** Read chapters 364 and 1. Plant a seed, as the first seed of the far future.
 - **Full (low):** The opening of the Horus week: a short gathering, credited to the Egyptian epagomenal days, when the five children of Nut were born. Seeds planted in a shared pot that stays at the shrine all year.
 - *Buy or prepare:* seeds, a large pot.
-- **Chapter tie:** the first seeds of the Milkdromeda merger.
+- **Chapter tie:** the first seeds of the Milkomeda merger.
 
 ### Horus 2: Birth of Horus
 

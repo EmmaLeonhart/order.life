@@ -58,7 +58,7 @@ One day your children's chains of time will end."
 And in that distant, ever-reaching sight,
 {{c|5|Omega}} Point, where galaxies entwine—
 {{c|1|Aster}} and {{c|3|Andromeda}} will unite,
-To form {{c|10|Milkdromeda}}, a cosmic sign.
+To form {{c|10|Milkomeda}}, a cosmic sign.
 
 As moonset came, young {{c|206|Luca}} turned away
 To swampy homes, her nation to expand;

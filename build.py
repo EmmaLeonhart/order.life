@@ -2750,6 +2750,11 @@ def build_site():
             characters_dir.mkdir(parents=True, exist_ok=True)
             portraits = load_portraits()
 
+            # Renamed characters: the old address leads to the new one. Milkdromeda is Milkomeda (Emma, 2026-12-27).
+            for old, new in {"milkdromeda": "milkomeda"}.items():
+                (characters_dir / old).mkdir(parents=True, exist_ok=True)
+                (characters_dir / old / "index.html").write_text(cal_redirect(f"{base}/gaiad/characters/{new}/"), encoding="utf-8")
+
             for char_name, char_data in genealogy.items():
                 # Create filename-safe version of character name
                 safe_name = re.sub(r'[^a-zA-Z0-9_-]', '', char_name.replace(' ', '_')).lower()
