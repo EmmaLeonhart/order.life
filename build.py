@@ -666,11 +666,11 @@ def iso_week_info(d):
     return iso_cal[0], iso_cal[1], iso_cal[2]
 
 
-SITE_TIME_ZONE = "America/Los_Angeles"
+SITE_TIME_ZONE = "Etc/GMT+7"   # UTC-7: British Columbia time all year, not California's
 
 
 def site_today():
-    """The site's day: the date in Pacific time, not the build runner's UTC. Pages built from it are only
+    """The site's day: the date in BC time, not the build runner's UTC. Pages built from it are only
     the no-JS fallback, since GitHub runs the midnight rebuild hours late; the browser works out today
     itself (pacificToday in static/js/gaian-calendar.js)."""
     return datetime.datetime.now(ZoneInfo(SITE_TIME_ZONE)).date()
@@ -1639,7 +1639,7 @@ def _ical_year_seasons(gy, lang="en"):
     return events
 
 
-# The daily prayers, timed on Pacific time (the site's own clock, site_today()) and repeated by RRULE so they
+# The daily prayers, timed on BC time (the site's own clock, site_today()) and repeated by RRULE so they
 # cost a few lines rather than one event a day: noon prayers for every place, 5pm candle lighting, Jummah on
 # Friday when appropriate, noon and 5pm prayers always. Jummah is held in
 # the noon (Dhuhr) hour; 1pm is the usual congregation time.
@@ -1658,7 +1658,7 @@ _ICAL_TZ_PACIFIC = (
 )
 
 # (uid key, hour, minutes long, BYDAY or None for daily, summary en, summary ja, description en)
-# The four daily prayers (11:45 pm, 5pm, noon, 8am) and the two Friday ones; hours on Pacific
+# The four daily prayers (11:45 pm, 5pm, noon, 8am) and the two Friday ones; hours on BC
 # time, (hour, minute) where the minute is not 0.
 _ICAL_PRAYERS = [
     ("morning", 8, 15, None, "\U0001F557 Morning prayer", "\U0001F557 \u671d\u306e\u7948\u308a",
@@ -2100,8 +2100,8 @@ def build_site():
     wiki_pages = load_wiki_pages()
     genealogy = load_genealogy()
     fudoki_divisions = load_fudoki_data()
-    # The site's day is Pacific time, not the build runner's UTC: with UTC the homepage showed tomorrow
-    # after a Pacific-evening push. The build's day is only the no-JS fallback (see site_today).
+    # The site's day is BC time, not the build runner's UTC: with UTC the homepage showed tomorrow
+    # after an evening push. The build's day is only the no-JS fallback (see site_today).
     today = site_today()
     gaian_today = gregorian_to_gaian(today)
     iso_weekday = today.isoweekday()  # Mon=1..Sun=7

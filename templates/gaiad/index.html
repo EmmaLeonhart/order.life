@@ -205,7 +205,7 @@
 
 <script>
 // Recalculate the "today" highlight in the browser: the build's day can be hours stale (GitHub runs
-// the midnight rebuild late), and the site's day is Pacific (pacificToday in gaian-calendar.js).
+// the midnight rebuild late), and the site's day is BC time (pacificToday in gaian-calendar.js).
 (function() {
   var g = gregorianToGaian(pacificToday());
   var chapter = (g.month <= 13) ? dayOfYear(g.month, g.day) : null;

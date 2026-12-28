@@ -16,7 +16,7 @@
     <p class="daily-masthead-tagline">{{ t.gaiad_subtitle }}</p>
   </header>
 
-  {# The build's day is only the fallback (no JS): the script below swaps in today's chapter, Pacific time. #}
+  {# The build's day is only the fallback (no JS): the script below swaps in today's chapter, BC time. #}
   <article class="chapter-content daily-meditation" id="daily-reading" data-chapter="{{ daily_reading_chapter or 0 }}"{% if not daily_reading_chapter %} hidden{% endif %}>
   {% if daily_reading_chapter %}
     <div class="chapter-header">
@@ -75,7 +75,7 @@
 <script>
 // Today's reading, chosen in the browser. The page was built on whatever day GitHub ran the build, and
 // GitHub runs the midnight rebuild hours late, so the build's chapter is only the fallback: when the
-// Pacific date (pacificToday in gaian-calendar.js) has moved on, the day's chapter is fetched from its
+// BC date (pacificToday in gaian-calendar.js) has moved on, the day's chapter is fetched from its
 // own page, /gaiad/NNN/, and put in its place. A Horus day has no chapter, so the reading is hidden.
 (function () {
   var BASE = {{ base | tojson }};

@@ -22,13 +22,15 @@ const GAIAN_MONTHS = [
 ];
 
 /**
- * Today in the site's time zone. order.life's day is Pacific time (America/Los_Angeles), whoever is
- * visiting and whenever GitHub got round to rebuilding the site: the day turns at midnight Pacific.
- * Returns a local Date at midnight carrying the Pacific year, month and day, so the local-date
+ * Today in the site's time zone. order.life's day is British Columbia time, UTC-7 all year, whoever is
+ * visiting and whenever GitHub got round to rebuilding the site: the day turns at midnight in BC, not in
+ * California (UTC-8 in winter). Etc/GMT+7 is UTC-7; it is used rather than America/Vancouver because older
+ * browsers still think Vancouver changes its clocks.
+ * Returns a local Date at midnight carrying the BC year, month and day, so the local-date
  * arithmetic below (getDay, getISOWeekInfo) works on it unchanged. Without Intl time zones it falls
  * back to the visitor's own date.
  */
-const SITE_TIME_ZONE = 'America/Los_Angeles';
+const SITE_TIME_ZONE = 'Etc/GMT+7';
 
 function pacificToday(now) {
   now = now || new Date();
