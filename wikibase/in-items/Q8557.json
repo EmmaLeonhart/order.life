@@ -1,0 +1,132 @@
+{
+ "pageid": 41513,
+ "ns": 860,
+ "title": "Item:Q8557",
+ "lastrevid": 308290,
+ "modified": "2026-12-27T09:46:11Z",
+ "type": "item",
+ "id": "Q8557",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Susan Wojcicki"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American business executive (1968–2024)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8557$455CE53C-A1AC-49F4-9DDB-CFEA0311CE0C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1d48f9e169697ea3beadf4f686380545984e651e",
+     "datavalue": {
+      "value": "Q55183",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8557$5C5789A4-40B3-4524-85D8-080D72EC1789",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "dd7c41091e906521a1b452392fa0863e78055c1f",
+     "datavalue": {
+      "value": {
+       "time": "+1968-07-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8557$8F443362-96BA-4F0E-988A-AD1133EB401C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d09e827fdc2c35fd706d7332ee83172967e1ef9a",
+     "datavalue": {
+      "value": {
+       "time": "+2024-08-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8557$B146315E-CD6C-4A94-AE57-EE7C35D2661B",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "6bc6f4da5c1503e6a74c036efcf3b57e840f66d9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8578,
+       "id": "Q8578"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8557$C53F309B-B497-4EE8-96DE-12DA52AF7771",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

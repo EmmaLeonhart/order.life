@@ -1,0 +1,132 @@
+{
+ "pageid": 41598,
+ "ns": 860,
+ "title": "Item:Q8642",
+ "lastrevid": 308176,
+ "modified": "2026-12-27T09:32:02Z",
+ "type": "item",
+ "id": "Q8642",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bunty Souter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gordon Brown"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8642$B9482CAA-203E-4A46-92B4-1C69FD9423A0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "83fb4b3818e842d737f75d3b69827e165683cacb",
+     "datavalue": {
+      "value": "Q108840909",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8642$F429A500-A0AA-4292-989F-AE0496B78FB9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fb6be4c73f93264e76b36952f0f41a9c387b44e2",
+     "datavalue": {
+      "value": {
+       "time": "+1918-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8642$52BC4032-6668-470E-A60D-346DDB01A5DF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ff15b7c965a807ebdfdd9f99553fd4a0d2988b23",
+     "datavalue": {
+      "value": {
+       "time": "+2004-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8642$ED181B65-7970-4C09-8D3D-56059746B29F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0de30159fdda70a73d6d9f27a3121d101bbb63f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2603,
+       "id": "Q2603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8642$7E3839F3-8489-498C-B59A-BB64CB23A59C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

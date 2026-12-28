@@ -1,0 +1,132 @@
+{
+ "pageid": 41525,
+ "ns": 860,
+ "title": "Item:Q8569",
+ "lastrevid": 308301,
+ "modified": "2026-12-27T09:47:33Z",
+ "type": "item",
+ "id": "Q8569",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ahmed Wali Karzai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Afghan politician (1961-2011)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8569$C352E574-B091-4C2D-A275-B0C5045BBCFD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "adfff03dd850159efd85f56a9f7740dbf683d78a",
+     "datavalue": {
+      "value": "Q400858",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8569$2C33C7A1-E829-4BAC-B1CC-DA312AA614EE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5b8175b20c79a412d75b33725b7fbebc5d4e2529",
+     "datavalue": {
+      "value": {
+       "time": "+1961-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8569$BF6DB195-C06D-4CFB-B58A-F52817713B99",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "93f02c7874021b7f22051c373f73f20e0a7b0fc2",
+     "datavalue": {
+      "value": {
+       "time": "+2011-07-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8569$47C923FF-8F6D-449E-986A-06E3790077E0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bd40dde3fabc170254d0896a30cd75e2775ddaa4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8587,
+       "id": "Q8587"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8569$6C9EBFBB-BE78-4DEE-B5B3-D1685314EA52",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

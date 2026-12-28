@@ -1,0 +1,67 @@
+{
+ "pageid": 41411,
+ "ns": 860,
+ "title": "Item:Q8455",
+ "lastrevid": 307576,
+ "modified": "2026-12-27T08:14:45Z",
+ "type": "item",
+ "id": "Q8455",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mansur (father of al-Hallaj)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Al-Hallaj"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8455$91FE93FF-0235-4B1A-88E0-5B39372C64F6",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e3efe7a5cc3ccb07ee1bca4a880f6d816884eff7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1755,
+       "id": "Q1755"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8455$7ED36729-B51E-4D7D-A893-B2D15B747103",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

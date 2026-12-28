@@ -1,0 +1,105 @@
+{
+ "pageid": 41364,
+ "ns": 860,
+ "title": "Item:Q8408",
+ "lastrevid": 307541,
+ "modified": "2026-12-27T08:09:06Z",
+ "type": "item",
+ "id": "Q8408",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Li Jing"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Laozi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8408$EA0F9EAF-EF90-4B60-AE7A-175E712B8B4E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3f4b61152517f37c94d838df1f9ecf216e2083eb",
+     "datavalue": {
+      "value": "Q6781701",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8408$2F22A1FF-1A15-4C44-B842-D1D1C08FA45F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "72b5f7de92601db5af75d25443b6a4dd66bb150e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1452,
+       "id": "Q1452"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8408$03530F95-ED08-4DC5-B072-455C0A893802",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

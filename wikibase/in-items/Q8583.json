@@ -1,0 +1,132 @@
+{
+ "pageid": 41539,
+ "ns": 860,
+ "title": "Item:Q8583",
+ "lastrevid": 308117,
+ "modified": "2026-12-27T09:24:45Z",
+ "type": "item",
+ "id": "Q8583",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Howard Everest Hinton"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British entomologist (1912–1977)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8583$F23B6E39-72B9-4409-960B-7E966D847655",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4d973c955ad567390dc7fd2a9ab7d177d6127671",
+     "datavalue": {
+      "value": "Q3504858",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8583$E048B1B9-2C6F-4BB4-A78C-1964851720DB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "768ec0d3eb5ca202e438254842501016d838f11c",
+     "datavalue": {
+      "value": {
+       "time": "+1912-08-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8583$446A0DC4-0141-4F72-9930-0D36BC676DD2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "f31c0c3c821f07f1c49d6a9f503dbb4b758e757c",
+     "datavalue": {
+      "value": {
+       "time": "+1977-08-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8583$A21DD97E-89A3-4BFD-B3FD-516DA749317F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "36047c7c31aeb7a71153de4ff6bc9f813f28b02d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2636,
+       "id": "Q2636"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8583$A2091CBE-130C-495E-A9EF-5E0EE9BC4B19",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

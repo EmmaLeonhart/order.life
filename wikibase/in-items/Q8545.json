@@ -1,0 +1,112 @@
+{
+ "pageid": 41501,
+ "ns": 860,
+ "title": "Item:Q8545",
+ "lastrevid": 307845,
+ "modified": "2026-12-27T08:47:21Z",
+ "type": "item",
+ "id": "Q8545",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Haywood Stenton Jones"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of David Bowie"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8545$F2CEE3C8-D152-494D-BBE6-7B59830EA30C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7c988c2b8798352d673e3f8e71cc60c12cd1b643",
+     "datavalue": {
+      "value": {
+       "time": "+1912-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8545$A6EBE42A-4050-4536-B330-B3591430BDB3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "950cde04e151061d19a809c4f20dd8a15201a279",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2699,
+       "id": "Q2699"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8545$C17B89C5-F74F-43B4-A627-8F12F286960A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "24054a63fd3e1fd06a4bab005d6e6b9eb7298e68",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8546,
+       "id": "Q8546"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8545$9A9C0E3D-06CD-4BAC-9979-DE24384F5E9C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41365,
+ "ns": 860,
+ "title": "Item:Q8409",
+ "lastrevid": 307409,
+ "modified": "2026-12-27T07:52:33Z",
+ "type": "item",
+ "id": "Q8409",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Uluka"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "character in the Mahabharata"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8409$DEE8DFF3-26A9-4D9E-874A-A35CD64F9B36",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8ecf5c58dbf6352aba237343c4433832a98c5e99",
+     "datavalue": {
+      "value": "Q7880794",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8409$91237387-7157-4F15-A0BA-3DC9908552A7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9c431e24c1dc0736c22ed687fcf81e2db91bbb3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1500,
+       "id": "Q1500"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8409$DF9D403F-3CA9-4DAD-BEF0-CE48FD532174",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

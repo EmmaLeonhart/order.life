@@ -1,0 +1,88 @@
+{
+ "pageid": 41492,
+ "ns": 860,
+ "title": "Item:Q8536",
+ "lastrevid": 307826,
+ "modified": "2026-12-27T08:45:03Z",
+ "type": "item",
+ "id": "Q8536",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bartolina Saralegui"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Larraona"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8536$32C40FC4-3E97-4009-964D-86739AE2A945",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "db45959fc56ee8a25c04a1696ba21c380f5a510d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2471,
+       "id": "Q2471"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8536$97660BC2-B1F9-4779-B47A-3AB08D594E33",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "394e83869d71346e5cf48bedde6e425e08eb5314",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8535,
+       "id": "Q8535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8536$4B74FC84-F144-4E1C-A9D1-4AF735402354",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

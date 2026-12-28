@@ -1,0 +1,109 @@
+{
+ "pageid": 41506,
+ "ns": 860,
+ "title": "Item:Q8550",
+ "lastrevid": 307890,
+ "modified": "2026-12-27T08:54:52Z",
+ "type": "item",
+ "id": "Q8550",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nir (brother of Noah)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "husband of Sofonim in the Second Book of Enoch"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8550$B9DEACC5-FCCF-4AD9-A10E-A4EF33319572",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "695340f9ca1faac13ddb26c1266b0039212a8e38",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8549,
+       "id": "Q8549"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8550$7188AA33-E880-4F13-80E9-E1D09B8C8932",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "636693fe9a66d1c4985f31957287831c3c2f8736",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1226,
+       "id": "Q1226"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8550$A0910B13-808A-4988-8E2A-CD8B890D798E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

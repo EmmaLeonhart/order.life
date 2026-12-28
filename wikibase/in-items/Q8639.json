@@ -1,0 +1,153 @@
+{
+ "pageid": 41595,
+ "ns": 860,
+ "title": "Item:Q8639",
+ "lastrevid": 308334,
+ "modified": "2026-12-27T09:51:29Z",
+ "type": "item",
+ "id": "Q8639",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Percy Geraldo Bolsonaro"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Jair Bolsonaro"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8639$782F5C98-812C-4B55-A2C9-ED02ABB29303",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "795675fdfa2676bd5c440de75fe5507df72227eb",
+     "datavalue": {
+      "value": "Q106815816",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8639$5C88F6B7-5CF1-4D80-B0A4-B6DE504EFE05",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ed4b8f23092c2c6c94c50450f70d457f9d5720b8",
+     "datavalue": {
+      "value": {
+       "time": "+1927-12-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8639$DE38B275-4779-4EAF-9E92-EA60CEC1AC86",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e550017cd4de3f47b6cc8f20fb1bde13c350ebf2",
+     "datavalue": {
+      "value": {
+       "time": "+1995-08-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8639$8512B608-1EAD-44F2-A595-0502ECD7DCA0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c28cdc1760ab5b63c7cc91b02854f65997f19e52",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2720,
+       "id": "Q2720"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8639$8C9FC771-BDA5-4AE4-894C-C56175563130",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1c5fdbb0447eba25ea61f56bd67189f137d20c93",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8644,
+       "id": "Q8644"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8639$7F071459-6BE3-4B07-B465-F6ED513CB29B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

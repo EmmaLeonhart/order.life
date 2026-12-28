@@ -1,0 +1,136 @@
+{
+ "pageid": 41497,
+ "ns": 860,
+ "title": "Item:Q8541",
+ "lastrevid": 307837,
+ "modified": "2026-12-27T08:46:22Z",
+ "type": "item",
+ "id": "Q8541",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Thomas Ware Higgs"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Peter Higgs"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8541$6C2B9AB9-B9BD-4E17-B33B-8574818BE6EC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bd4d7d3845230271ff9e29ae9dbd450d81177f63",
+     "datavalue": {
+      "value": {
+       "time": "+1898-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8541$E8A27B76-CFFF-4AAA-8FBA-8E59A164FB57",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b2f5a84bf083eb8a3fa567a34ebe73f6a0651cc0",
+     "datavalue": {
+      "value": {
+       "time": "+1962-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8541$8612D931-C6C0-47DA-920D-44EC16900CC7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c5858249c24071caa4d31667e20d5e9fed7c6f7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2641,
+       "id": "Q2641"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8541$43BCFB7B-76A5-416E-8C1A-70B82DDB96D3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ab9bcfdb5200bc4b05a180c41e07ca03721dcf0b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8542,
+       "id": "Q8542"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8541$A8E2978F-1F4B-483D-BC1B-1E9F6E895B8A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,109 @@
+{
+ "pageid": 41505,
+ "ns": 860,
+ "title": "Item:Q8549",
+ "lastrevid": 307889,
+ "modified": "2026-12-27T08:54:41Z",
+ "type": "item",
+ "id": "Q8549",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sofonim"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Melchizedek in the Second Book of Enoch"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8549$304F506D-AACE-46C5-9639-508AB369BA4A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "08dbcc4fc606ad2eb6442b4ebcd4f8018e276a2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1273,
+       "id": "Q1273"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8549$DDC6D7DE-8E46-4CDA-9446-1F7480324687",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "00f1455f6f2e2d2a8b856969e60fa0bbf9ff8584",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8550,
+       "id": "Q8550"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8549$C429C186-7C95-4A19-8235-3D9D92384919",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

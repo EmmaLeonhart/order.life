@@ -1,0 +1,132 @@
+{
+ "pageid": 41537,
+ "ns": 860,
+ "title": "Item:Q8581",
+ "lastrevid": 308115,
+ "modified": "2026-12-27T09:24:32Z",
+ "type": "item",
+ "id": "Q8581",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "François Fabius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "French antiquarian seller and equestrian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8581$CBFD7794-AAA0-4E0F-8EF6-5CDF4CD80009",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6dee10bc4ca2aa7b9ea4ff38512ff489c870dc3a",
+     "datavalue": {
+      "value": "Q3084578",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8581$B028B9A6-41C9-4783-A1BC-3B5C68677A54",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "99abcb6cc60e44d19e5db7e272c3b657b90ffee1",
+     "datavalue": {
+      "value": {
+       "time": "+1944-07-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8581$D01A1C35-8085-4456-B634-9903D0CDCA56",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3d711ce5fb4297e41fcb40fc239d72432c66bcbb",
+     "datavalue": {
+      "value": {
+       "time": "+2006-08-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8581$CC4FBE3A-D37F-4633-99B1-522E2C27FBBB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "839a38f08ad827dafe3b9897beae9adf2fb5ad72",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8579,
+       "id": "Q8579"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8581$CDB026B3-F816-4D97-8B74-507B2A160530",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

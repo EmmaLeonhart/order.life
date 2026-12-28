@@ -1,0 +1,88 @@
+{
+ "pageid": 41429,
+ "ns": 860,
+ "title": "Item:Q8473",
+ "lastrevid": 307877,
+ "modified": "2026-12-27T08:52:17Z",
+ "type": "item",
+ "id": "Q8473",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mishikinakwa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Little Turtle"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8473$0E6D04A5-6E69-4DFC-BF6B-310F667E3780",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26cc78f7632e3070b74721e0d0f33635209409f4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2039,
+       "id": "Q2039"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8473$E8156EAB-BF93-4ED4-9A8F-5B50CD4B6246",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

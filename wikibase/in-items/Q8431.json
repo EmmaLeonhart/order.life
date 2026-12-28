@@ -1,0 +1,132 @@
+{
+ "pageid": 41387,
+ "ns": 860,
+ "title": "Item:Q8431",
+ "lastrevid": 307431,
+ "modified": "2026-12-27T07:55:14Z",
+ "type": "item",
+ "id": "Q8431",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eduard Ignatyevich Tsiolkovsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Konstantin Tsiolkovsky"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8431$F8FDEF82-DC21-41D3-8230-6198933ACD56",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5e2235aaea850fb4ad28d82413eeaf1d25d295bd",
+     "datavalue": {
+      "value": "Q131577849",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8431$BB5A6380-5517-4080-999C-382100208204",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b063e772137c0d7c72c89f988def4675fc107961",
+     "datavalue": {
+      "value": {
+       "time": "+1820-03-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8431$90073B4F-AC7F-4F14-8EAE-698523A49CAE",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "07314facf24e058d64179c91dd139592bb6ef5a8",
+     "datavalue": {
+      "value": {
+       "time": "+1881-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8431$C0B982F9-65C3-484D-AE5D-AE1415EA7235",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "165a2ddd1b8a1a3e9f8eb1469a6c713ee028c3ca",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2357,
+       "id": "Q2357"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8431$D77F74EC-CC9A-4A18-8785-82FC5AADC459",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

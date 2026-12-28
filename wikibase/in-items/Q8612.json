@@ -1,0 +1,172 @@
+{
+ "pageid": 41568,
+ "ns": 860,
+ "title": "Item:Q8612",
+ "lastrevid": 308146,
+ "modified": "2026-12-27T09:28:22Z",
+ "type": "item",
+ "id": "Q8612",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hugh E. Rodham"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Hillary Rodham Clinton"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8612$6C2DB336-F55F-4EE3-8787-71E6A772EB6E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a531ff003f74c4679f16364a7eea1e6bdb5c3c3a",
+     "datavalue": {
+      "value": "Q16013081",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8612$AD262C8F-CC94-4695-BAE1-B13A691EF2A1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d0d6d008c2d0abaaa646ee1628b5836f3b5b287f",
+     "datavalue": {
+      "value": {
+       "time": "+1911-04-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8612$E3565530-E2A3-4E62-93C3-427A91AD3FC2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ecfee5e86a0b2055ae4c316aaad686cf3090d71d",
+     "datavalue": {
+      "value": {
+       "time": "+1993-04-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8612$E30F80A5-459F-4997-BF0B-A4C332825612",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "34e169e069bc9bfe84c0a6fb348c855e2a9ecf51",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8590,
+       "id": "Q8590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8612$A4996ACE-01FE-4FE7-9852-8D9C4F4C05F8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d006c4f142356f5d34097c9609e04975f5e2ff04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2630,
+       "id": "Q2630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8612$01F0B720-7861-4729-84B5-43BEBF0946F1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "766b67314dfb97083a1767b2288dbf374953667b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8600,
+       "id": "Q8600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8612$326CCF1C-3B2E-42D4-9233-1A519F7C87F5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

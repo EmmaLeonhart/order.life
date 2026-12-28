@@ -1,0 +1,172 @@
+{
+ "pageid": 41361,
+ "ns": 860,
+ "title": "Item:Q8405",
+ "lastrevid": 307405,
+ "modified": "2026-12-27T07:52:03Z",
+ "type": "item",
+ "id": "Q8405",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gaudiosa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen consort of Asturias"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8405$5A8F7F16-D27F-4FD9-B340-24FEC3749E73",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9a1edf04ff322f08d9c693ac501805c0dcb0703d",
+     "datavalue": {
+      "value": "Q5056642",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8405$DF987391-F124-43EC-B2B1-86B4A4302853",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a6d17328d22e21c5a8c069de36be03b400fb303a",
+     "datavalue": {
+      "value": {
+       "time": "+0700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8405$9C9E0B4C-6D3D-4FD1-AE97-4A564A81105C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7a71681064223dd6da7ef35ae46cfb542a617cdf",
+     "datavalue": {
+      "value": {
+       "time": "+0800-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8405$2ABF00A5-34EA-436D-A43B-E70A0FFC4EDF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c447c35e7aa4ad590608b04b3b133288f988d042",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8380,
+       "id": "Q8380"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8405$2AEC60FB-4721-4BD4-A033-A25137D711C6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4459f280cbcb7b9bd974f2d557669f3966da134b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8396,
+       "id": "Q8396"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8405$B3065F84-73BB-445D-A2C2-0CA2D4208404",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bb4f89d8c2f405c490a455a26b34bf7fd91d88e5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1983,
+       "id": "Q1983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8405$84174AF7-B48A-43A2-AF34-4CF53454FC71",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

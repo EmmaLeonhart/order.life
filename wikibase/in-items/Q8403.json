@@ -1,0 +1,132 @@
+{
+ "pageid": 41359,
+ "ns": 860,
+ "title": "Item:Q8403",
+ "lastrevid": 307403,
+ "modified": "2026-12-27T07:51:49Z",
+ "type": "item",
+ "id": "Q8403",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alma Powell"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American audiologist (1937-2024)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8403$4D1FAA54-0F49-4CE1-8FE2-02B53FAC5E98",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "32d57f82909dbf5da3ddeb2d36dead8915aa7de3",
+     "datavalue": {
+      "value": "Q4733589",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8403$7F19B278-E916-4F4C-B14E-65507BF039E3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0427fd318a1e0d7c16e5bfabd04dd899c43a9167",
+     "datavalue": {
+      "value": {
+       "time": "+1937-10-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8403$9D1CCCEE-919B-40D7-BDC7-E9A85F701C34",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d92836d661fca86aadbf479d79d7d885d1f081ff",
+     "datavalue": {
+      "value": {
+       "time": "+2024-07-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8403$2215C28F-FFCD-446D-B443-47D7BD09781F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6bd58b96a33a4e2d11f6c0c4647fb716b95a5c15",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2553,
+       "id": "Q2553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8403$CD28257B-5E3A-4C28-9762-85997A555437",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

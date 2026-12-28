@@ -1,0 +1,84 @@
+{
+ "pageid": 41355,
+ "ns": 860,
+ "title": "Item:Q8399",
+ "lastrevid": 307399,
+ "modified": "2026-12-27T07:51:18Z",
+ "type": "item",
+ "id": "Q8399",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zulaikha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "character from the Old Testament (Genesis 39)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8399$76C03E5D-4F3C-4373-8EF8-00A97B3DA665",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dd851319c08831b49d32399de540cfa8446a5469",
+     "datavalue": {
+      "value": "Q3860078",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8399$39EDC394-21C3-43D8-A870-5524346AA76D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9ae9d39efea6037f111cc0cb69c1523fc29d09e3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1293,
+       "id": "Q1293"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8399$46BC1555-8CE7-40CC-AB38-8D2001454285",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

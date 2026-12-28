@@ -1,0 +1,67 @@
+{
+ "pageid": 41407,
+ "ns": 860,
+ "title": "Item:Q8451",
+ "lastrevid": 307572,
+ "modified": "2026-12-27T08:14:19Z",
+ "type": "item",
+ "id": "Q8451",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zakariya (father of al-Razi)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Al-Razi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8451$2E74EA18-26F4-4EEB-B299-5DCF25587C80",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f2ea61f14916f68ab9abbb3c1ee8566d8b5a06d1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1746,
+       "id": "Q1746"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8451$22BADD2C-CB90-4246-8696-41FEBF0D17B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

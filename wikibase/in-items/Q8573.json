@@ -1,0 +1,153 @@
+{
+ "pageid": 41529,
+ "ns": 860,
+ "title": "Item:Q8573",
+ "lastrevid": 308308,
+ "modified": "2026-12-27T09:48:25Z",
+ "type": "item",
+ "id": "Q8573",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maryanne Trump Barry"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American judge (1937–2023)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8573$1E46A51B-DE22-42AF-960F-128E6EC83FD3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ea60b7a96b0e8596d7ea77bf01ed11bdde489bb8",
+     "datavalue": {
+      "value": "Q736223",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8573$FC80046E-78D8-416C-B2B0-E2D912354295",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fdc0d140ecab9295926711b3071e558ef23b62f9",
+     "datavalue": {
+      "value": {
+       "time": "+1937-04-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8573$5DBA5444-9041-49AD-8D52-2ACDD2C4E0EA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "291a825f780b20cf0d1ffeb6ce7b4a4bd00b1a13",
+     "datavalue": {
+      "value": {
+       "time": "+2023-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8573$1CF0DF4D-2D3C-4D98-B179-00EB67C8BB4A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "28c13facd4674d06c59d0b3d9c14d5daf4c3e759",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8584,
+       "id": "Q8584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8573$3201EB18-BF02-48F3-B103-1C98430C22D9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "93207ecddf6bbc0adc320bab4fbd703c55ba44bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8620,
+       "id": "Q8620"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8573$D0AA7741-1AAB-4146-B183-58FE3CCBE3BC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

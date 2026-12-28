@@ -1,0 +1,88 @@
+{
+ "pageid": 41436,
+ "ns": 860,
+ "title": "Item:Q8480",
+ "lastrevid": 307736,
+ "modified": "2026-12-27T08:34:09Z",
+ "type": "item",
+ "id": "Q8480",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Polly Coppinger"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Osceola"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8480$987B96F1-7DEA-42B1-990E-790A750FCF0E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2e9c73f717a80125d80087802b7ec477efb39f33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2053,
+       "id": "Q2053"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8480$CEA5CE0A-E8BA-4651-913D-324269D80FD6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "dbde6945ac8ebbd16e1122ef6bd984a846cee7d5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8479,
+       "id": "Q8479"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8480$10A0E7C5-64C0-4FBD-9602-A5761B649AE2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

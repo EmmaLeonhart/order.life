@@ -1,0 +1,84 @@
+{
+ "pageid": 41602,
+ "ns": 860,
+ "title": "Item:Q8646",
+ "lastrevid": 308180,
+ "modified": "2026-12-27T09:32:32Z",
+ "type": "item",
+ "id": "Q8646",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mnesarchus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Euripides"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8646$D49E735C-F68A-4EDE-8520-DD7E875DDA7B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "81552f5c66fe2a9cd507e24eae038cc82739acd9",
+     "datavalue": {
+      "value": "Q117246181",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8646$13FA82AD-4CD6-4907-812A-49B7723278CE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "23dbd65fb3b9ffd2f5b08608f9db374660fda8d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1407,
+       "id": "Q1407"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8646$098F79B7-A79F-4297-A227-8E4312B95812",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

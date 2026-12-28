@@ -1,0 +1,108 @@
+{
+ "pageid": 41384,
+ "ns": 860,
+ "title": "Item:Q8428",
+ "lastrevid": 307428,
+ "modified": "2026-12-27T07:54:52Z",
+ "type": "item",
+ "id": "Q8428",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hino Arinori"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Shinran"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8428$9B7A75B4-3993-4947-989A-6D0C07CE5D23",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "528857db325412116550157d0d182f4a36340420",
+     "datavalue": {
+      "value": "Q109834639",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8428$68547AC6-764A-4226-9A8B-E4AFA796B6D2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4bcbd2c995d4e4295c654a75a3f17b2ec1a67be2",
+     "datavalue": {
+      "value": {
+       "time": "+1176-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8428$660F2522-142F-4E29-B1F3-80CA7E5B92D9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3096ab8847d86dfbd5cde993507fe9726991a64c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1861,
+       "id": "Q1861"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8428$C3C8C0FC-E9B3-4893-84EF-DFD9D4A8F392",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

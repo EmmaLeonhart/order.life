@@ -1,0 +1,132 @@
+{
+ "pageid": 41601,
+ "ns": 860,
+ "title": "Item:Q8645",
+ "lastrevid": 308179,
+ "modified": "2026-12-27T09:32:24Z",
+ "type": "item",
+ "id": "Q8645",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Anca Faur"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "MD & PhD, vice-president of Buzz Aldrin Ventures"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8645$D657A46B-442D-45B3-AB7B-D21BB8B99DAA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4f825609901aff2def8e982d71a3715e940289ce",
+     "datavalue": {
+      "value": "Q116276904",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8645$91308E9E-94CA-4246-9E03-1B159DA75C9C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "011efd2a1d1bf0280c945f8204768f9f6a1d0255",
+     "datavalue": {
+      "value": {
+       "time": "+1959-05-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8645$2946B657-7FD1-414D-BF60-0206D8B94F25",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d1dc6be233af2f684c22ccf00466a3a2892e8cea",
+     "datavalue": {
+      "value": {
+       "time": "+2025-10-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8645$5DA5FA43-C5A5-4046-916E-4C59EA9D2627",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a7396548f8404f064515616f2b426b22a147590b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2483,
+       "id": "Q2483"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8645$4B4B77AA-191C-4484-934B-5B401A120A56",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

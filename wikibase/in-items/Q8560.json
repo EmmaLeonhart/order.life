@@ -1,0 +1,191 @@
+{
+ "pageid": 41516,
+ "ns": 860,
+ "title": "Item:Q8560",
+ "lastrevid": 308294,
+ "modified": "2026-12-27T09:46:39Z",
+ "type": "item",
+ "id": "Q8560",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hafez al-Assad"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "President of Syria from 1971 to 2000"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8560$54C77274-6A0D-4DD7-A05E-6EA98F3D8F0F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "75685d2c9e61f7ca2959456efd41fd323e9a6a74",
+     "datavalue": {
+      "value": "Q118725",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8560$850E7DF1-76BB-4E6B-92FC-F2799E8C1405",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "49a8a83e6312c55d20e2cb88145e083253f7bbb8",
+     "datavalue": {
+      "value": {
+       "time": "+1930-10-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8560$3EF447F3-C260-4E81-AB81-D6143BF00F18",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "26f37bcefc1dd308943093d134224e61e5bf3b1d",
+     "datavalue": {
+      "value": {
+       "time": "+2000-06-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8560$C4AE948C-6F25-49BD-9B09-E63CF401B7D2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "86f9b525beecb5bca980949a20870f27bcf4a6c3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2628,
+       "id": "Q2628"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8560$A698450E-E7DD-454F-8BAD-755405DB5282",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c85e5ebbac624ddc035b847429379b90dc336ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8572,
+       "id": "Q8572"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8560$25C3439C-1080-4EBA-95C6-40600370993F",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "46b8aa5434d9366d34a3ed8ea4194a09769ff68d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8595,
+       "id": "Q8595"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8560$600F2D9C-9A1D-46AB-8CFD-9EF5C0584BA7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7b423e46b44d69c84c4d2d4219b3848c06dc0a5a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8605,
+       "id": "Q8605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8560$E5D39A0A-2D9A-40DA-9E7D-2BFF19892B0E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

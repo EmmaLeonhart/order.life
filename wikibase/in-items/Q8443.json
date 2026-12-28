@@ -1,0 +1,67 @@
+{
+ "pageid": 41399,
+ "ns": 860,
+ "title": "Item:Q8443",
+ "lastrevid": 307564,
+ "modified": "2026-12-27T08:13:19Z",
+ "type": "item",
+ "id": "Q8443",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hicesias"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Diogenes"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8443$86BA066F-EFDD-4BAD-903B-7FD0E6450C7F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "623c334bdd28ba8a425c6b35bc503b97881c6e40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1485,
+       "id": "Q1485"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8443$5BD6B2F0-CB01-470A-999A-6422846D08C8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

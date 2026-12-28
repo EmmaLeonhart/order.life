@@ -1,0 +1,153 @@
+{
+ "pageid": 41608,
+ "ns": 860,
+ "title": "Item:Q8652",
+ "lastrevid": 308186,
+ "modified": "2026-12-27T09:33:18Z",
+ "type": "item",
+ "id": "Q8652",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marion Gladys Moon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Buzz Aldrin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8652$68AC1DC0-3562-4C87-A9EF-4BFF5A5373ED",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7ae896538910ec2ce4587134be9c04b2fdc5a00f",
+     "datavalue": {
+      "value": "Q131924637",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8652$7B1E3588-6CD5-4DE2-9A2B-6751CDC5CF54",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "56c59f2abd8bf1f29cc9ec4e87f55c26f2d68c30",
+     "datavalue": {
+      "value": {
+       "time": "+1903-11-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8652$46E016E1-E57B-43F0-9CCF-CF77D069F4E2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cf8c1b23443652eca099fffb03a7455998de4d37",
+     "datavalue": {
+      "value": {
+       "time": "+1968-05-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8652$3CEE050E-2A04-4D19-9CB1-6477965E6D86",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6a47c7211d8cb76c365021f5bd60d19f218844df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8627,
+       "id": "Q8627"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8652$5F887168-3CDD-4BC3-ADA6-F0B03DD05520",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "74de7f718bb5dc8a9482975e2e40c316b9a79dd1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2483,
+       "id": "Q2483"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8652$9D0C2A95-60F2-4B87-A108-061C15A0CEA8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

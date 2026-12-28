@@ -1,0 +1,126 @@
+{
+ "pageid": 41370,
+ "ns": 860,
+ "title": "Item:Q8414",
+ "lastrevid": 307545,
+ "modified": "2026-12-27T08:09:51Z",
+ "type": "item",
+ "id": "Q8414",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fujiwara no Ishi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Minamoto no Michichika"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8414$98C3EFD8-C0AE-4B52-9876-7758A63B0707",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "61a231b2c82f0c445db2426691a8e09c3220889b",
+     "datavalue": {
+      "value": "Q11623018",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8414$73A6D3D7-6D1D-4F06-A66F-E0B28A31D739",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "620a3776101aed747beca22cc0a8a2f8efad80dc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8413,
+       "id": "Q8413"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8414$284E387F-FE78-4E6D-AE87-2C7D4467876C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cfddb122aa097d41f39268d71d763828ab6e9a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1863,
+       "id": "Q1863"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "aa43d75f38aac13a8328e178c41fab8e218d77cd",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8367,
+         "id": "Q8367"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8414$4E74E892-5250-4A30-A5F9-FC05BE33A0DE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

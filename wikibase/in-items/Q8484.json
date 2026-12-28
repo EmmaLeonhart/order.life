@@ -1,0 +1,67 @@
+{
+ "pageid": 41440,
+ "ns": 860,
+ "title": "Item:Q8484",
+ "lastrevid": 307605,
+ "modified": "2026-12-27T08:18:12Z",
+ "type": "item",
+ "id": "Q8484",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Luciave della Valla"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Valla"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8484$CD2251DD-AE3F-44F2-A904-88D0765BF333",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "dbdba65127166125200db8f127653bd00ece684a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2068,
+       "id": "Q2068"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8484$7B6F9B90-8B1E-4857-B18E-54E8B2673D47",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

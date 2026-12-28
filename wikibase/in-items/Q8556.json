@@ -1,0 +1,153 @@
+{
+ "pageid": 41512,
+ "ns": 860,
+ "title": "Item:Q8556",
+ "lastrevid": 308289,
+ "modified": "2026-12-27T09:46:03Z",
+ "type": "item",
+ "id": "Q8556",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "George H. W. Bush"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of George W. Bush"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8556$6287CDF8-95AA-4A33-A312-8279D4AAF783",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "28cb00edcf9254293a86e86f8fe8a0381557aeb3",
+     "datavalue": {
+      "value": "Q23505",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8556$203A63CA-2DAE-4FC3-99B8-F54D3E3812CF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2ad9002b8aa16e0155d9e69d650db6b2b15331b2",
+     "datavalue": {
+      "value": {
+       "time": "+1924-06-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8556$8BE08532-D803-4C7D-8E2C-D7A12CD7F56B",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bb1268a1fa08fa8ecb398d8d6f2eb73b1daf9d10",
+     "datavalue": {
+      "value": {
+       "time": "+2018-11-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8556$A5FC615C-6FA5-4C51-8E96-08E6EDCAB7B8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a76f058b4ac61fd8774d103dd97a3aaf57977b89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2544,
+       "id": "Q2544"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8556$58C20B74-892E-4496-A673-49FACB02BB7B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4487a9a37e5dace50e23caefb2a377e5294edaf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8562,
+       "id": "Q8562"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8556$9CF3201E-0014-42F5-A6BC-7B5714B9EA8F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

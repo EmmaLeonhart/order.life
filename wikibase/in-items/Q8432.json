@@ -1,0 +1,84 @@
+{
+ "pageid": 41388,
+ "ns": 860,
+ "title": "Item:Q8432",
+ "lastrevid": 307432,
+ "modified": "2026-12-27T07:55:21Z",
+ "type": "item",
+ "id": "Q8432",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xu Ji"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Xu Guangqi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8432$95DBF07E-09E6-4879-BF7F-A3996E76CC24",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b25e47edae5339b6387275351ad3e434c30f81d3",
+     "datavalue": {
+      "value": "Q133730176",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8432$B2A88507-3A6B-4139-A220-F662DE3252CF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "d10523b3f1e29d43649e056130ef26c5cc985056",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2148,
+       "id": "Q2148"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8432$B710C7E0-075D-4222-AFCF-8947DFF8E2A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

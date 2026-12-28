@@ -1,0 +1,132 @@
+{
+ "pageid": 41515,
+ "ns": 860,
+ "title": "Item:Q8559",
+ "lastrevid": 308093,
+ "modified": "2026-12-27T09:21:53Z",
+ "type": "item",
+ "id": "Q8559",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jenny von Gustedt"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German writer (1811–1890)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8559$FFE7951F-C8D0-4A16-8EE5-899133B36C64",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "717eb3e4425ed9802fccb2b9e1f7fdc62548a628",
+     "datavalue": {
+      "value": "Q100383",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8559$532DC234-EF8A-4D08-B43C-0E8B99B66236",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "60c7625f21babd09ef2b0c124ce40a17f27009bc",
+     "datavalue": {
+      "value": {
+       "time": "+1811-09-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8559$E4B2BCD4-D54B-497D-80C3-E1E27B65C2B4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fa32c6503e41a6021d12463b588514c4d89d9b8d",
+     "datavalue": {
+      "value": {
+       "time": "+1890-06-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8559$5BE2DFAB-3859-4174-97F4-40F734AA9113",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7619c6ca891789cd2146f4efb7a16297a22ff042",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7436,
+       "id": "Q7436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8559$334384A0-0158-4989-BEAC-B8AD1EFAC593",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

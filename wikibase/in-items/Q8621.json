@@ -1,0 +1,153 @@
+{
+ "pageid": 41577,
+ "ns": 860,
+ "title": "Item:Q8621",
+ "lastrevid": 308328,
+ "modified": "2026-12-27T09:50:45Z",
+ "type": "item",
+ "id": "Q8621",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Soledad Duterte"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Filipina teacher and activist (1916-2012)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8621$7ACF129A-923E-4E25-84E5-3F990708C500",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "976830f84b1b9dd251be18d0b0c1e7075cb58c83",
+     "datavalue": {
+      "value": "Q23035201",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8621$F5B796E5-D523-43D6-B27F-BAB8ADCB2CEF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c0758313d11b1c79f835b8e626a9370436793bf8",
+     "datavalue": {
+      "value": {
+       "time": "+1916-11-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8621$A3416278-2F35-432D-996D-138DCC889BC4",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "33a5ccc1aff31b8c0e7b6c994bf5b4df2232e1d0",
+     "datavalue": {
+      "value": {
+       "time": "+2012-02-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8621$55621DEB-B7A8-450C-B639-51D9A623997D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "759a43e034c3c0d033d1b013a51a6b8457d30611",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2697,
+       "id": "Q2697"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8621$A9A60DAC-1438-443B-9A34-0FAC39DBAA0C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9ebc72257ffbd748ef95aa33233bf971085a51ce",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8622,
+       "id": "Q8622"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8621$1DD2C3FC-250F-43E8-8CFF-7C098A20C235",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

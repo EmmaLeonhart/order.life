@@ -1,0 +1,132 @@
+{
+ "pageid": 41532,
+ "ns": 860,
+ "title": "Item:Q8576",
+ "lastrevid": 308110,
+ "modified": "2026-12-27T09:23:53Z",
+ "type": "item",
+ "id": "Q8576",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Michael Aris"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British academic (1946–1999)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8576$C559246A-2F3F-44C2-AD7B-6EAA68C8C335",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "422aaaca0aa42de73b24457093635aa9814140d0",
+     "datavalue": {
+      "value": "Q983928",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8576$C1B5241E-4293-4E74-BA2C-10EB8DE8D3CE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0157d47ab3517f3c1d4c0a2d4f39fc42f52ed9d1",
+     "datavalue": {
+      "value": {
+       "time": "+1946-03-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8576$D8857F07-4EBF-44FC-9B54-71454AA14009",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "10ddca348cc259f07ae5fc8a9d33c6bfeeff3430",
+     "datavalue": {
+      "value": {
+       "time": "+1999-03-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8576$4F04EC12-F563-401C-B171-49351E00E376",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f6c09aca960dd98bee32ce7c00420f4dc2aa5c6f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2690,
+       "id": "Q2690"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8576$4CB5D605-AAD8-4504-A3A5-728ABBEBCD4C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

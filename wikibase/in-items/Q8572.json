@@ -1,0 +1,153 @@
+{
+ "pageid": 41528,
+ "ns": 860,
+ "title": "Item:Q8572",
+ "lastrevid": 308306,
+ "modified": "2026-12-27T09:48:08Z",
+ "type": "item",
+ "id": "Q8572",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bassel al-Assad"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Syrian military officer, engineer and politician (1962–1994)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8572$ED57D6C0-8854-40DE-B979-633755A1C3B7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "00f0a3e180e79ee9dec57dbb84578a6bbcfce94a",
+     "datavalue": {
+      "value": "Q706694",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8572$56F650CC-2717-41D3-A23B-5BF8F6636C6F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a2fc55bd3b5c05e01601723be3007a607f02b370",
+     "datavalue": {
+      "value": {
+       "time": "+1962-03-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8572$ADF36EB6-7780-419A-8595-E3A4B5E36DDF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fc1a1d5b396c6a4112c3103fc6bc10ca2650f33a",
+     "datavalue": {
+      "value": {
+       "time": "+1994-01-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8572$D7973423-D30E-40C2-A191-09DF6C4BFFB7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0c7144ddc5e93c8102a0b953b6975469ce7e7d9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8560,
+       "id": "Q8560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8572$5E10EC20-D79C-4E71-84DA-6EC1BABED94F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9859c9ecff2840219a406d390237234728791ca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8605,
+       "id": "Q8605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8572$F7133C59-98C4-4F8F-97E4-C22D0F746BF8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

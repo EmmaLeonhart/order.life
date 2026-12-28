@@ -1,0 +1,84 @@
+{
+ "pageid": 41558,
+ "ns": 860,
+ "title": "Item:Q8602",
+ "lastrevid": 308136,
+ "modified": "2026-12-27T09:27:05Z",
+ "type": "item",
+ "id": "Q8602",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Euripides the Younger"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of the more famous playwright Euripides"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8602$0D70D028-8048-4FE0-A996-E99ADFD59AFC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "88738457d7fb249efb57d0f316f66670c8e6a31e",
+     "datavalue": {
+      "value": "Q11921282",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8602$5FBBE05B-788A-430F-B16A-2C2935C8598D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "15264a53a291ca2d713f7d8a3e285a56184cda30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1407,
+       "id": "Q1407"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8602$0F788615-3CB4-4F54-B3C7-4A47A7214691",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

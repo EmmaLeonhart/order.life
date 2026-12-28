@@ -1,0 +1,88 @@
+{
+ "pageid": 41503,
+ "ns": 860,
+ "title": "Item:Q8547",
+ "lastrevid": 307848,
+ "modified": "2026-12-27T08:47:44Z",
+ "type": "item",
+ "id": "Q8547",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Adil (daughter of the Baal Shem Tov)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "grandmother of Nachman of Breslov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8547$D1B7AD23-5A87-4276-BD63-D0C44C64B340",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f50108052169cefc420ee9171b0ae32aee4dfd3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8502,
+       "id": "Q8502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8547$D76E2763-EBDA-4848-8D83-750167CF7E8C",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "e2b1ac31a79b9d67fcfe97c51c3e4e037c4008ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2219,
+       "id": "Q2219"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8547$67B417D3-CF0A-44AF-8B1B-670E0CF7FEDF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

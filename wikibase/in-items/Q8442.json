@@ -1,0 +1,67 @@
+{
+ "pageid": 41398,
+ "ns": 860,
+ "title": "Item:Q8442",
+ "lastrevid": 307563,
+ "modified": "2026-12-27T08:13:12Z",
+ "type": "item",
+ "id": "Q8442",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Blyson"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Heraclitus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8442$9750C2C6-1D63-4765-BC43-6702BDBFC29B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0b68ab72cbdd7fffda872732251a92cf370feb9f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1420,
+       "id": "Q1420"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8442$6458E058-EE42-429E-AF68-B5F87D5529AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41377,
+ "ns": 860,
+ "title": "Item:Q8421",
+ "lastrevid": 307488,
+ "modified": "2026-12-27T08:02:07Z",
+ "type": "item",
+ "id": "Q8421",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rona Ramon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "CEO of Ramon Foundation (1964–2018)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8421$788D5AFE-B1A0-476D-B5CD-DA342B76C12C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6ac4c5c5f10c413fdbf5d0311a8f17c211a6666d",
+     "datavalue": {
+      "value": "Q28073581",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8421$566ABB33-183C-4CB5-8042-597A8FFAADAE",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d6c623a6c2ad136bdd6c42a42d7f647b7cff2437",
+     "datavalue": {
+      "value": {
+       "time": "+1964-04-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8421$5B2D2BBE-322B-478B-9151-46E9FB4AF762",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bda341cf156440bfe1f8089f70b4a0994bd71b3f",
+     "datavalue": {
+      "value": {
+       "time": "+2018-12-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8421$C2338348-94A6-493F-A42D-FFAEADF04030",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "604e3a3cae8ed0a089c4b39dcae9d5b952c58bb5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2551,
+       "id": "Q2551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8421$94ADE6E5-46D1-46E0-A45A-B7D991210678",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e8f4acfcbf181dccb1717f50339cef1b08b25248",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8423,
+       "id": "Q8423"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8421$7E2AE4EB-958F-43EC-A98F-90BF10DE2AB1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

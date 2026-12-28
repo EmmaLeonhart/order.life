@@ -1,0 +1,67 @@
+{
+ "pageid": 41417,
+ "ns": 860,
+ "title": "Item:Q8461",
+ "lastrevid": 307582,
+ "modified": "2026-12-27T08:15:29Z",
+ "type": "item",
+ "id": "Q8461",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Madhyageha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Madhva"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8461$E2F4169D-B2E8-4306-B196-51822F163C5B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "10a5be6cdb4414032036ffee35455f7d5233387c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1829,
+       "id": "Q1829"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8461$D07BDAD9-253E-45FC-A91E-752EE1ACC351",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

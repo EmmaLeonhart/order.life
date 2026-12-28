@@ -1,0 +1,88 @@
+{
+ "pageid": 41463,
+ "ns": 860,
+ "title": "Item:Q8507",
+ "lastrevid": 307777,
+ "modified": "2026-12-27T08:38:56Z",
+ "type": "item",
+ "id": "Q8507",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jean Charles Jacquard"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Jacquard"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8507$1621E22C-9699-4E2C-9744-B50042A7842B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "884040d464362548589743405e2b2b040ebc421e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2305,
+       "id": "Q2305"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8507$6A671418-566C-40B9-B6E4-FED13D2E6897",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "587bb11ec3ea074d08e0394b04ae8b8c1b4df0cd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8508,
+       "id": "Q8508"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8507$68A65295-81FC-4DC5-BB78-C87C15BD92C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

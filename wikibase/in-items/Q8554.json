@@ -1,0 +1,151 @@
+{
+ "pageid": 41510,
+ "ns": 860,
+ "title": "Item:Q8554",
+ "lastrevid": 308287,
+ "modified": "2026-12-27T09:45:49Z",
+ "type": "item",
+ "id": "Q8554",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pierre Trudeau"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Prime Minister of Canada from 1968 to 1979 and 1980 to 1984 (1919–2000)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8554$9E6F1889-742C-4D22-B796-92D036851AEA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2f98c59a93806e7114a915678787114c8eefdc92",
+     "datavalue": {
+      "value": "Q8619",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8554$8C756558-A460-4219-9596-359CD67E033D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0067fa236bd9e4e46c38997a61267ccaf671b075",
+     "datavalue": {
+      "value": {
+       "time": "+1919-10-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8554$DABBC506-00CD-4C09-ADB5-9A669EAB715E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "03fb46fba6d762cf3123ebd863c051e119c36916",
+     "datavalue": {
+      "value": {
+       "time": "+2000-09-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8554$9B6C780A-D8F5-401A-9ED3-462A02BA05B2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2c0ffed589b1e8269617c28df50398d34acefd38",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2688,
+       "id": "Q2688"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8554$1ADEC036-00F7-4802-8266-A0F9FDFFE3C7",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "18cc223ca831c250e2643c347beb1a8bb54a9b02",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8589,
+       "id": "Q8589"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8554$9B46DD02-5398-4B97-8DB3-9D129051C375",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

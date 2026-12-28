@@ -1,0 +1,153 @@
+{
+ "pageid": 41551,
+ "ns": 860,
+ "title": "Item:Q8595",
+ "lastrevid": 308318,
+ "modified": "2026-12-27T09:49:33Z",
+ "type": "item",
+ "id": "Q8595",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Majd al-Assad"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Hafez al-Assad and Anisa Makhlouf"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8595$57A2B5E7-EB47-49D7-96B7-48CC9EFB231A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "cddce1877e933029dcd826c18cee3bc5cdbd9443",
+     "datavalue": {
+      "value": "Q6852608",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8595$0BBF7538-2998-403B-9093-B320809E46BD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "9f93092aac282550b9e6c9e527f9fc937886fa50",
+     "datavalue": {
+      "value": {
+       "time": "+1966-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8595$F4F83DB7-FB6B-4BD5-86EC-C70B448F8E0F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "ae81219439f6e054efa4178de76dd44d0355582d",
+     "datavalue": {
+      "value": {
+       "time": "+2009-12-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8595$96D716D7-20F7-4A40-890A-D9B7B3D3FFA8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0c7144ddc5e93c8102a0b953b6975469ce7e7d9e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8560,
+       "id": "Q8560"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8595$8137B2C3-D453-4EDE-8894-AA6F984C4D5B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9859c9ecff2840219a406d390237234728791ca0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8605,
+       "id": "Q8605"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8595$CBB20225-2BE3-4339-B967-55EEF94FBC23",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

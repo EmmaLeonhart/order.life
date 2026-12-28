@@ -1,0 +1,153 @@
+{
+ "pageid": 41594,
+ "ns": 860,
+ "title": "Item:Q8638",
+ "lastrevid": 308172,
+ "modified": "2026-12-27T09:31:34Z",
+ "type": "item",
+ "id": "Q8638",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tenzile Erdoğan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Recep Tayyip Erdoğan (1924–2011)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8638$A43BBDA7-96B3-4318-8DE8-C12D0BE5D364",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c3c7b0ed448aca342972bab6a637d2f5afc24c7d",
+     "datavalue": {
+      "value": "Q105971316",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8638$632474D0-DA26-4136-82EC-D4052A275DEB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "67ded2b3fff3cb482b3e31723f4bd68168e3d57a",
+     "datavalue": {
+      "value": {
+       "time": "+1924-05-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8638$384BB9D8-3DBD-42B4-A05E-E059910C5453",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "de8eb86beb357ee8965804b3c1b5c38158c8b750",
+     "datavalue": {
+      "value": {
+       "time": "+2011-10-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8638$C4CCD596-7E0F-4AB0-8985-E080C16116BB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "92a983140f74ced708607b22eedf258ff18aeae9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8637,
+       "id": "Q8637"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8638$EC1F24EF-CDC2-4C4A-9EF3-BCCBCDF9B08B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ff7816766cf3606f3b203ead55fc81b65c78754d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2696,
+       "id": "Q2696"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8638$F12EF336-EB9E-4FCA-9D1F-64AE8CEC8E4A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

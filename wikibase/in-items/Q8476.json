@@ -1,0 +1,109 @@
+{
+ "pageid": 41432,
+ "ns": 860,
+ "title": "Item:Q8476",
+ "lastrevid": 307883,
+ "modified": "2026-12-27T08:53:27Z",
+ "type": "item",
+ "id": "Q8476",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Balfour"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of St. Clair"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8476$D47252E0-AB0C-4137-AEF9-B82AD215FDF3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9c6b1c5894e7afb0e73327f00f8383b16663cb3d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2042,
+       "id": "Q2042"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "6a1c39a10588c8e0af812f7a306e93e47a5e21c3",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8368,
+         "id": "Q8368"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8476$263EB819-4C06-4CCF-8F39-CCA951E1D4AE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "acff231148d18ad1d57e5167a10aa6c52aab2f99",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8475,
+       "id": "Q8475"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8476$AFF54481-D968-4AC1-9CDD-1FBC1440F634",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

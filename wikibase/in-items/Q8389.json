@@ -1,0 +1,105 @@
+{
+ "pageid": 41345,
+ "ns": 860,
+ "title": "Item:Q8389",
+ "lastrevid": 307457,
+ "modified": "2026-12-27T07:58:23Z",
+ "type": "item",
+ "id": "Q8389",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lugalbanda"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sumerian king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8389$6336AE24-FB2A-49EB-80FD-83F5CBC811B1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f7aa494b3d0515858183994592f484895f894e40",
+     "datavalue": {
+      "value": "Q755755",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8389$E738165F-978C-4E9F-B693-11899E965743",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "97ce1a46ec66ecaddd81e73b8fe6f1077ef7cce1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1233,
+       "id": "Q1233"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8389$CD321B92-230B-4660-8EA7-0B7DF09357DF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1c68aaa5a8050b6e8c9d8187e9d63975b2435774",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8390,
+       "id": "Q8390"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8389$BAD9803F-503A-4528-84D2-525C74D68AD7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

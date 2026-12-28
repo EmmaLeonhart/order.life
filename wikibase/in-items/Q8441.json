@@ -1,0 +1,67 @@
+{
+ "pageid": 41397,
+ "ns": 860,
+ "title": "Item:Q8441",
+ "lastrevid": 307562,
+ "modified": "2026-12-27T08:13:04Z",
+ "type": "item",
+ "id": "Q8441",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eurystratus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Anaximenes"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8441$4737CCF9-A02C-41A3-B5AD-4FDC667E6F7A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9769bb588f1104d31d1d54c8a779a6390c3861ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1418,
+       "id": "Q1418"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8441$9FB0FF77-714C-41FF-A44A-B0458F6708D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41542,
+ "ns": 860,
+ "title": "Item:Q8586",
+ "lastrevid": 308120,
+ "modified": "2026-12-27T09:25:07Z",
+ "type": "item",
+ "id": "Q8586",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marisa Letícia Lula da Silva"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Lula"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8586$27BFA03A-208B-41FC-93A1-611AEA87EFE5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3ec0fc56032867819cd35056ba400918313254db",
+     "datavalue": {
+      "value": "Q4199383",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8586$DE6EF084-99F5-48ED-A479-2F2EA21F45BF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b631e22020cf9a289a68c972a6c326571ed2f404",
+     "datavalue": {
+      "value": {
+       "time": "+1950-04-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8586$F2CF54E5-1C76-453C-83AE-FD09740394C3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1fa5e07a46dd714d3671bb76a4d69afbaa9fb31f",
+     "datavalue": {
+      "value": {
+       "time": "+2017-02-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8586$7DFCA1D9-55D5-4A65-8411-EFE4073DFEC7",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "60fbfe051515f29ab0f4ba73e6f4dc3336840be7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2752,
+       "id": "Q2752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8586$1614B7D9-BBDD-4448-8D13-7C8A88AB7D73",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

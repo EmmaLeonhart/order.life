@@ -1,0 +1,153 @@
+{
+ "pageid": 41341,
+ "ns": 860,
+ "title": "Item:Q8385",
+ "lastrevid": 307385,
+ "modified": "2026-12-27T07:49:32Z",
+ "type": "item",
+ "id": "Q8385",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vaballathus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "emperor of the Palmyrene Empire from 267 to 272"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8385$1BDC0D19-64FF-4961-82AC-21060C58F2F3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "396668b237b12a846bd5340c136d10e40a04e846",
+     "datavalue": {
+      "value": "Q507623",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8385$F686A331-BC06-4DEC-AD2B-A043E0E038BD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bdd1d7efb6d811ef42be364b9cd8371c846d5be3",
+     "datavalue": {
+      "value": {
+       "time": "+0266-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8385$5C1776CD-A409-45E9-BCD8-7BBE90F23252",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c22421875bd8983ee5c4c6953bd6476a74909109",
+     "datavalue": {
+      "value": {
+       "time": "+0273-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8385$845DF5CB-962F-4322-A7AF-2370F536BDB7",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "50d0d3ec9d92a6e427f7bfc53c334168cceeab01",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8382,
+       "id": "Q8382"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8385$47B2E32B-02F4-4426-9F37-000CCEAAAAC9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0bd2190e7a5cbbe719d46177e7a12d991a61acc3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1666,
+       "id": "Q1666"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8385$2F14A596-F03C-4033-ABEA-4336C86A3076",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

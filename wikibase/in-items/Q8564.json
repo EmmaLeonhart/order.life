@@ -1,0 +1,153 @@
+{
+ "pageid": 41520,
+ "ns": 860,
+ "title": "Item:Q8564",
+ "lastrevid": 308298,
+ "modified": "2026-12-27T09:47:11Z",
+ "type": "item",
+ "id": "Q8564",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aung San"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Burmese revolutionary leader (1915-1947)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8564$1D7467D2-AB63-4F31-9272-43C71AEB7C08",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4fd2bd8111d06993d67bbb473f9857e2b1b419db",
+     "datavalue": {
+      "value": "Q194161",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8564$691C8E5A-9B42-4257-AA62-4F70516F44D5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "59d5c385f220f95ad070271af7bf55d97529018e",
+     "datavalue": {
+      "value": {
+       "time": "+1915-02-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8564$63D6A79B-8E22-4693-B4F8-1A7D99145E0F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a76268aba1a3404666abbdf3977764872ee01cd9",
+     "datavalue": {
+      "value": {
+       "time": "+1947-07-19T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8564$B7223297-28CA-4DEC-993F-E1620748A233",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "de08477701585a2c6e2ff388586a8489c1169dfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2690,
+       "id": "Q2690"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8564$B4A4EBE2-21C9-4262-A29E-3B95D2BA5325",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e34f5d7b1e96348eaefd9726fa1a3c690640c13d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8611,
+       "id": "Q8611"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8564$6772C1BC-7C8B-46B6-A00E-16120752B76D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

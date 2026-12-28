@@ -1,0 +1,67 @@
+{
+ "pageid": 41433,
+ "ns": 860,
+ "title": "Item:Q8477",
+ "lastrevid": 307598,
+ "modified": "2026-12-27T08:17:24Z",
+ "type": "item",
+ "id": "Q8477",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Richard Procter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Procter"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8477$583F2733-3FDB-4854-BF49-54405E194928",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f0e020460a60162560faf7bba280057b9ee05291",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2051,
+       "id": "Q2051"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8477$73E353B8-5207-43C5-89F2-526CBA4D2530",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

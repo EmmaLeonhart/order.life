@@ -1,0 +1,88 @@
+{
+ "pageid": 41502,
+ "ns": 860,
+ "title": "Item:Q8546",
+ "lastrevid": 307846,
+ "modified": "2026-12-27T08:47:29Z",
+ "type": "item",
+ "id": "Q8546",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Margaret Mary Burns"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of David Bowie"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8546$D0389B0B-4C74-4359-89A4-0217D80CC8F9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "950cde04e151061d19a809c4f20dd8a15201a279",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2699,
+       "id": "Q2699"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8546$88ECB74A-D78E-4F65-BB2F-96E7846E9953",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1792e1c832b864c132c5657f67b6e738b6c17b0a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8545,
+       "id": "Q8545"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8546$8EDB1D9E-2AA0-4213-AEAB-C99A87A41D19",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

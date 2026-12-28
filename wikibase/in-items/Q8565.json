@@ -1,0 +1,129 @@
+{
+ "pageid": 41521,
+ "ns": 860,
+ "title": "Item:Q8565",
+ "lastrevid": 308099,
+ "modified": "2026-12-27T09:22:33Z",
+ "type": "item",
+ "id": "Q8565",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julia Domna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Roman empress"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8565$88F3BD61-6287-4C7C-BC68-0541F62D5BF8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72415eb51931d4cca4f75980111e4604fdf297ff",
+     "datavalue": {
+      "value": "Q229246",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8565$8D1978B0-9CC4-4EE7-870A-2DFB8E5EAA01",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d51332d311f34a3cc9df2279d79a6b3c2fdbeb0e",
+     "datavalue": {
+      "value": {
+       "time": "+0217-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8565$F2670C8F-9D25-4CC2-8B5D-B15272AC125D",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "eca92c1295370d868a507dc5f99d6fea1577c23f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8553,
+       "id": "Q8553"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8565$FFB238CB-1197-41DE-BBDB-A540A7521E33",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "758eaf1df74c31742b53a1c517b6e6ff231357b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7333,
+       "id": "Q7333"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8565$E46C4019-0116-44BA-B8E4-C155C3923D73",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

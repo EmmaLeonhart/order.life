@@ -1,0 +1,84 @@
+{
+ "pageid": 41349,
+ "ns": 860,
+ "title": "Item:Q8393",
+ "lastrevid": 307393,
+ "modified": "2026-12-27T07:50:35Z",
+ "type": "item",
+ "id": "Q8393",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kay Lohrasp"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "character in the Shahnameh"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8393$3F29BF4E-E1BB-41F8-B20A-4355C86C4AFA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ac3670c67912238a822030a004e101a4dff1833a",
+     "datavalue": {
+      "value": "Q1341779",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8393$C9513C7C-8744-4B02-B6F9-702A5A197971",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e70342793fe2bd7b282d7e495ac3233dc4c6017b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1380,
+       "id": "Q1380"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8393$4F3C5978-43D1-4EB0-BAF7-9656AD9D278B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41531,
+ "ns": 860,
+ "title": "Item:Q8575",
+ "lastrevid": 308309,
+ "modified": "2026-12-27T09:48:32Z",
+ "type": "item",
+ "id": "Q8575",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Beau Biden"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American politician and lawyer (1969–2015)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8575$5A0F666F-E2B5-4E77-AB18-A51C5EC6F5B1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9cbab93fed80cc7f958d3b81782430b4965b5360",
+     "datavalue": {
+      "value": "Q813332",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8575$977AAB8B-D84D-4E6B-9F98-C799911F89CF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "783112018c8bfd0077f82fa7aeb93fd981ffc5c6",
+     "datavalue": {
+      "value": {
+       "time": "+1969-02-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8575$3950DEFE-DBFC-4143-9551-598200A5BE6C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4ef8dbb4c6b76c569640d30aff275015f2fc54dd",
+     "datavalue": {
+      "value": {
+       "time": "+2015-05-30T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8575$9A1EE212-FFEF-451A-8E9C-82457FF42FD1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8beca64fd639a9e34e5c489537e4992fddb4ed29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2737,
+       "id": "Q2737"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8575$95BB7D62-31C1-45F1-B1BC-9289C5C538EE",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "544df73b2df9a691cf9f45c4c1ed4aed7153bd80",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8616,
+       "id": "Q8616"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8575$C0427FEC-36E3-4C38-A16E-0175790BB3D3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,147 @@
+{
+ "pageid": 41337,
+ "ns": 860,
+ "title": "Item:Q8381",
+ "lastrevid": 307551,
+ "modified": "2026-12-27T08:11:06Z",
+ "type": "item",
+ "id": "Q8381",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Orthrus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mythical dog of Geryon"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8381$40875361-C219-43F1-8B2B-46BB15627FB0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2de21221e30328684259b5219c1742f882c16d1a",
+     "datavalue": {
+      "value": "Q336230",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8381$C7B6C9A5-6267-45A6-A26B-38286267A956",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "85618831a715f9144f7609afc65ce997622b2223",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8373,
+       "id": "Q8373"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8381$02A5E507-8F75-4CD3-B747-9E605069F97B",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4cb1fbd02972e0c0448f055433835f6d24e564a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8375,
+       "id": "Q8375"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8381$14B96206-83BA-4DEA-9CAF-6F5C1632ACC1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a10bb5eb419a26c7910da44b6e5392edda3de9b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1465,
+       "id": "Q1465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8381$60BD1462-4E38-4B8A-9FCF-AD3D7A4CC3AE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

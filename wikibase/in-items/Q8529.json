@@ -1,0 +1,112 @@
+{
+ "pageid": 41485,
+ "ns": 860,
+ "title": "Item:Q8529",
+ "lastrevid": 307815,
+ "modified": "2026-12-27T08:43:42Z",
+ "type": "item",
+ "id": "Q8529",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Frank M. Humphrey"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of John Humphrey"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8529$E9DDCDFC-EA6E-46E4-AB5B-FF754072D397",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5a3bceb5b617f05ceb546745a8801f34a1b4b0bb",
+     "datavalue": {
+      "value": {
+       "time": "+1906-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8529$5CEF98CB-D9B6-4B0A-BAA2-9C10FB1B40E1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4ca1794081434eadbc2f74e60daf4acbeeb2caab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2446,
+       "id": "Q2446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8529$52B42AA7-9A06-4FE1-9F3B-37213600E196",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "26f06018184812bec74634a6a15c624a75d187c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8530,
+       "id": "Q8530"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8529$E0353CD4-231E-4AC5-B494-FFFAA2901000",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

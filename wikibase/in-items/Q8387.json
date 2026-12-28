@@ -1,0 +1,105 @@
+{
+ "pageid": 41343,
+ "ns": 860,
+ "title": "Item:Q8387",
+ "lastrevid": 307387,
+ "modified": "2026-12-27T07:49:48Z",
+ "type": "item",
+ "id": "Q8387",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mama Qucha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "water deity"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8387$278FDB2B-7411-4546-93D3-26181034D760",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fd8bc346e431dcacb0f011d68a5d25fbb34c25d7",
+     "datavalue": {
+      "value": "Q599693",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8387$3F9E9411-5AAC-4F28-B7F4-C526586F465C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9ec1cb15149c4bf81caa46c90387d334f82796df",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8378,
+       "id": "Q8378"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8387$12D11988-D1E0-46D2-9D90-8E712B5B7AE4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "83a35b0e8aedbb6e01b041712664422842b948c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2004,
+       "id": "Q2004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8387$8BBD8FDB-7251-45F7-9DE3-460526ED9A9A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

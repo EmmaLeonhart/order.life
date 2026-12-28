@@ -1,0 +1,105 @@
+{
+ "pageid": 41346,
+ "ns": 860,
+ "title": "Item:Q8390",
+ "lastrevid": 307390,
+ "modified": "2026-12-27T07:50:13Z",
+ "type": "item",
+ "id": "Q8390",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ninsun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sumerian goddess"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8390$1365763C-A0F1-4EE5-BDDF-4079D31DDCCD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "2a3933a9f271361c0517ecb6e1d4890b4561865e",
+     "datavalue": {
+      "value": "Q848327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8390$AA55C2C0-6A61-410F-8F8A-547A506E218A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c7615322cea2ae6c8ae8115ffb1017783ed86147",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8389,
+       "id": "Q8389"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8390$BB5E06EF-B776-440D-A96A-548D3E0A8EAB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "97ce1a46ec66ecaddd81e73b8fe6f1077ef7cce1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1233,
+       "id": "Q1233"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8390$B62570B7-AACA-41F6-B120-BF519BD07DC7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

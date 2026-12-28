@@ -1,0 +1,172 @@
+{
+ "pageid": 41338,
+ "ns": 860,
+ "title": "Item:Q8382",
+ "lastrevid": 307447,
+ "modified": "2026-12-27T07:57:12Z",
+ "type": "item",
+ "id": "Q8382",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Odaenathus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Palmyra from 260 to 267"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8382$04A64D43-47D9-4CED-AF57-6778748C4B00",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1cf7ef7a8ef5c9914d13c9f567729269dbc0915c",
+     "datavalue": {
+      "value": "Q348583",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8382$25010953-3C46-4C5F-809F-8A9B0A932D5E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a49cfcc74a2039916cae4a4ed3f1bfd1eb59a63c",
+     "datavalue": {
+      "value": {
+       "time": "+0220-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8382$0BE1F0E4-24BF-4AB7-A919-D5E8577689AA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "08de433e395ba3b0e01b6e888d19e23266f6af9e",
+     "datavalue": {
+      "value": {
+       "time": "+0267-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8382$836DC799-56EF-4AAC-B20B-8572B6A81992",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4dfeffd8781668fff99ada2e91729909d7708d1f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1666,
+       "id": "Q1666"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8382$31F26DB1-7BE9-4AB1-A55F-AFC1FF076B8D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2d6e98f949241ec1683e12c5e86cc6f859630ec2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8422,
+       "id": "Q8422"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8382$CBA384A8-F6A7-4756-B0A7-CA97E994F125",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "df141a019bb2f13c36c57756e8c1b41f03bbb6cf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8385,
+       "id": "Q8385"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8382$0B49774B-73A6-4E33-B17E-A30DFE95408F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

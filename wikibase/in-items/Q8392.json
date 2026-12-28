@@ -1,0 +1,105 @@
+{
+ "pageid": 41348,
+ "ns": 860,
+ "title": "Item:Q8392",
+ "lastrevid": 307392,
+ "modified": "2026-12-27T07:50:28Z",
+ "type": "item",
+ "id": "Q8392",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kumarbi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Anu and father of Teshub"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8392$8F6870F7-1FC8-49FA-A4B8-89D745E2ED01",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7025e876a6474f6e892c26647235848279f3fcdc",
+     "datavalue": {
+      "value": "Q945508",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8392$C4D58F60-1C00-4215-A6AD-96438C253C85",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "849434b3ac6dc8ca8138e7641724d90ec844bd60",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8342,
+       "id": "Q8342"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8392$444DB718-4FB0-44F4-B265-64617E5E326B",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "640999b0c2709f15a00f51530880c7b0409e506f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1340,
+       "id": "Q1340"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8392$6CD85EA6-A4E1-4F43-AE5B-A78BCB05D7CB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

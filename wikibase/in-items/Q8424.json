@@ -1,0 +1,84 @@
+{
+ "pageid": 41380,
+ "ns": 860,
+ "title": "Item:Q8424",
+ "lastrevid": 307424,
+ "modified": "2026-12-27T07:54:24Z",
+ "type": "item",
+ "id": "Q8424",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Darsa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hindu god, one of the Ashvins"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8424$61AAC226-DC32-4759-8634-5A7F167964E6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a83ebada07dbfd3afc4a6cac369b256f232f1a53",
+     "datavalue": {
+      "value": "Q65286833",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8424$C01ABF15-0150-4A78-BB33-82A25DD76096",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9cd17e8253c763bf6d7c283344da238d50f38ca3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1314,
+       "id": "Q1314"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8424$08448E31-9753-49FF-BAF9-571362BDC073",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

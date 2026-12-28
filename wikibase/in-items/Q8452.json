@@ -1,0 +1,67 @@
+{
+ "pageid": 41408,
+ "ns": 860,
+ "title": "Item:Q8452",
+ "lastrevid": 307573,
+ "modified": "2026-12-27T08:14:25Z",
+ "type": "item",
+ "id": "Q8452",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abd Allah (father of Ibn Sina)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ibn Sina"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8452$1C2106FC-5904-4F34-9E45-AB84CBE59E09",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fbc66b7eebff0a1bc333f947139dbbce22dfa16f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1747,
+       "id": "Q1747"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8452$FD50CFB2-E20E-4ECE-872C-FA95A1FC174B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

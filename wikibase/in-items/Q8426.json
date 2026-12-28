@@ -1,0 +1,105 @@
+{
+ "pageid": 41382,
+ "ns": 860,
+ "title": "Item:Q8426",
+ "lastrevid": 307426,
+ "modified": "2026-12-27T07:54:38Z",
+ "type": "item",
+ "id": "Q8426",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sofya of Axum"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Queen consort and regent of the Kingdom of Axum"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8426$7B3997AD-064D-434B-9440-60868F584354",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "48d0e656d0dcf47549b5276b84c6730b180cd6b0",
+     "datavalue": {
+      "value": "Q104851393",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8426$B91C3B41-1875-4237-A516-8096D2FE639C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6261284280c68236a8bd163714156416182ddf03",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8388,
+       "id": "Q8388"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8426$B2A46245-D255-471E-8C9C-86C969A278B1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "56ef5709bd276c03b3813ae39a5de06a99fa118f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1703,
+       "id": "Q1703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8426$B411F1E0-3AA8-47E7-9187-D534B967BF0F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

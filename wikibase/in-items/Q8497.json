@@ -1,0 +1,67 @@
+{
+ "pageid": 41453,
+ "ns": 860,
+ "title": "Item:Q8497",
+ "lastrevid": 307618,
+ "modified": "2026-12-27T08:19:48Z",
+ "type": "item",
+ "id": "Q8497",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mordecai Zevi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Sabbatai Zevi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8497$B012A5CC-FE1A-4347-A6C3-A564E7F502C2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f16b2befa76afb5585685f1c78747e26b9dd38cb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2207,
+       "id": "Q2207"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8497$1426A419-56E7-407B-9621-6B58B28FD73C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41572,
+ "ns": 860,
+ "title": "Item:Q8616",
+ "lastrevid": 308150,
+ "modified": "2026-12-27T09:28:48Z",
+ "type": "item",
+ "id": "Q8616",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Neilia Hunter"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American teacher and first wife of Joe Biden (1942–1972)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8616$14D282AF-1D05-42D6-80A1-854B575C7E7E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9d51a83bafcfdf2e33a03df4eed42cfae412e968",
+     "datavalue": {
+      "value": "Q19285477",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8616$71FC1971-548D-4995-B6AC-891D01EC3A5C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "96bd218e37868cfeb99b4c06b8e7816694ac27f5",
+     "datavalue": {
+      "value": {
+       "time": "+1942-07-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8616$4EAF1469-A891-4F27-9AEF-7AAB90D88710",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0ec527a73927de3ca73c28184a3fb58179f66666",
+     "datavalue": {
+      "value": {
+       "time": "+1972-12-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8616$29552454-5B68-4415-B526-19DE0DD059EC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fb01067ef8a816ac2af5c12dc6e916261ecbd974",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2737,
+       "id": "Q2737"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8616$BE2C55DC-F643-43C6-8E88-467216DAD1D7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "105b4a0f98b49e02c8f0cc8e846ed8ca4e7e9d29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8575,
+       "id": "Q8575"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8616$9A5E3E0A-D548-4B6C-9543-CA1BCBA087DB",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

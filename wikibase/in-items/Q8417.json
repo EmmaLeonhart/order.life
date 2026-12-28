@@ -1,0 +1,84 @@
+{
+ "pageid": 41373,
+ "ns": 860,
+ "title": "Item:Q8417",
+ "lastrevid": 307417,
+ "modified": "2026-12-27T07:53:34Z",
+ "type": "item",
+ "id": "Q8417",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kalervo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "character in Finnish Mythology"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8417$FA2D188C-5C1D-4797-AD7C-B84799606639",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e518181ea9e51f56c683c25bbb5aa7d8c86c80a6",
+     "datavalue": {
+      "value": "Q18679242",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8417$486C64D7-3F2F-4647-A4DF-635C3DE32CDC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d234595d78eb5c9d9f53ad75950912fb0426fa8b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2296,
+       "id": "Q2296"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8417$4A3251CE-354E-4A18-BECC-C70A0E2CFFE1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

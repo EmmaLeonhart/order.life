@@ -1,0 +1,132 @@
+{
+ "pageid": 41565,
+ "ns": 860,
+ "title": "Item:Q8609",
+ "lastrevid": 308143,
+ "modified": "2026-12-27T09:27:57Z",
+ "type": "item",
+ "id": "Q8609",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carl Victor Page"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American university teacher (1938-1996)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8609$526D7734-6EFE-49B7-B167-58CA5ADD5B3B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1e53782c03a8d75af77893dfe96f4f1494f138b8",
+     "datavalue": {
+      "value": "Q15791098",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8609$876516C1-786C-42D5-A55B-30A3880C6DF5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d834e88278ef8fd53c2b791a853043b2b238a9d2",
+     "datavalue": {
+      "value": {
+       "time": "+1938-04-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8609$BC8F4795-62DE-491E-8DF7-D5BDEF693BE2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c6f67e946ebddb72762a5f4cbe2abc2ce9931656",
+     "datavalue": {
+      "value": {
+       "time": "+1996-06-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8609$9E1BCB11-0EC9-4AA4-B019-CBD7B41609FF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ef9350c472133d550e215504cc6822254c898d26",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2567,
+       "id": "Q2567"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8609$A0B2F8AE-097B-44C9-A436-90F223CC24B4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

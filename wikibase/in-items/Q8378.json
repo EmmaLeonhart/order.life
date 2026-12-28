@@ -1,0 +1,105 @@
+{
+ "pageid": 41334,
+ "ns": 860,
+ "title": "Item:Q8378",
+ "lastrevid": 307440,
+ "modified": "2026-12-27T07:56:20Z",
+ "type": "item",
+ "id": "Q8378",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Viracocha"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "supreme god of the Inca pantheon, ascribed to the creation of everything in existence"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8378$761AB02D-D5AB-4597-ADAE-0399E67386E0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8ebfc3acc4421d77f3672cbc056fd202202ab360",
+     "datavalue": {
+      "value": "Q209605",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8378$64610745-19A8-4EB6-843A-DF5EB9FFC6B2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "83a35b0e8aedbb6e01b041712664422842b948c8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2004,
+       "id": "Q2004"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8378$5B2E35D6-5C06-449E-A1BE-E6E81CB24ED6",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b734e7e8f789e99b69243f63340b8edb2192a643",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8387,
+       "id": "Q8387"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8378$FEE623F5-6A10-4C5E-8E50-96DD9FE7746E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41538,
+ "ns": 860,
+ "title": "Item:Q8582",
+ "lastrevid": 308116,
+ "modified": "2026-12-27T09:24:38Z",
+ "type": "item",
+ "id": "Q8582",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Victor Yanukovych"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Ukrainian politician, born 1981 (son of former president)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8582$F680E348-1105-4A27-81B2-D02A9FB9C103",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5e98b8aaea10c3ccbcd062396313fe80493363b2",
+     "datavalue": {
+      "value": "Q3460875",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8582$5EAA75B5-980D-4C74-B1FC-D1E6D9242BF1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "b9d13381e9d0a6e2e1ad04b59e9a0fb33a8bf118",
+     "datavalue": {
+      "value": {
+       "time": "+1981-07-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8582$6F5EA27F-E7EF-42E0-AF13-60A0563C1348",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "beb21de29d9f600c79c9312b04a83e260602b524",
+     "datavalue": {
+      "value": {
+       "time": "+2015-03-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8582$C09BE874-510B-452B-9A2C-59149A74E6F8",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "407b59169c954c153fa27bbafb90f76bcc9bc52a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2570,
+       "id": "Q2570"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8582$4AEB8DC7-4861-48D3-A3B3-19470A798467",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

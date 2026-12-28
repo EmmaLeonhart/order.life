@@ -1,0 +1,84 @@
+{
+ "pageid": 41381,
+ "ns": 860,
+ "title": "Item:Q8425",
+ "lastrevid": 307425,
+ "modified": "2026-12-27T07:54:32Z",
+ "type": "item",
+ "id": "Q8425",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nasatya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Hindu god, one of the Ashvins"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8425$9F72BFF3-5257-4D41-BD37-DCA2F2BD842E",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "bfe01a1ea7d3a6a6bb35316d568a983ee7dd924a",
+     "datavalue": {
+      "value": "Q65286890",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8425$86418A30-2CA1-4412-8F3F-139126F692EF",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9cd17e8253c763bf6d7c283344da238d50f38ca3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1314,
+       "id": "Q1314"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8425$E8D15817-BCCD-475E-8597-9C295BCE62F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

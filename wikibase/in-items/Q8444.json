@@ -1,0 +1,67 @@
+{
+ "pageid": 41400,
+ "ns": 860,
+ "title": "Item:Q8444",
+ "lastrevid": 307565,
+ "modified": "2026-12-27T08:13:27Z",
+ "type": "item",
+ "id": "Q8444",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Androtimus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Nearchus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8444$F1DC81DA-4B91-4CE0-B9DB-A5D29B07AEF7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3ba6881a78b17aa85672488348b3e136ecb42535",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1520,
+       "id": "Q1520"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8444$930BF076-1B39-464E-8425-C94C41F2B76E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41603,
+ "ns": 860,
+ "title": "Item:Q8647",
+ "lastrevid": 308181,
+ "modified": "2026-12-27T09:32:41Z",
+ "type": "item",
+ "id": "Q8647",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cleito"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of the playwright Euripides"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8647$FAFCEE4C-7394-4FB9-BFAF-FDA2FA60B2E9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "605f6863d7c1e1cc516307438f998ced71ebcd34",
+     "datavalue": {
+      "value": "Q117246183",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8647$1CC67E59-2C98-4DF6-B67A-FCC36185CBDE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "23dbd65fb3b9ffd2f5b08608f9db374660fda8d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1407,
+       "id": "Q1407"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8647$13F5E928-CEA8-4891-B23C-D49FD481C7D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

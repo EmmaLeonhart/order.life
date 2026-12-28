@@ -1,0 +1,67 @@
+{
+ "pageid": 41452,
+ "ns": 860,
+ "title": "Item:Q8496",
+ "lastrevid": 307617,
+ "modified": "2026-12-27T08:19:40Z",
+ "type": "item",
+ "id": "Q8496",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Solomon Ashkenazi Luria"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Isaac Luria"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8496$3ECEACDD-0048-4307-8111-AE55175386A0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4cba3b506104346729278d01fe2328183d2cb8bb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2206,
+       "id": "Q2206"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8496$FECDBB98-DA7F-4C3B-B6EB-429DE1D539DE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

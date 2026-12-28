@@ -1,0 +1,105 @@
+{
+ "pageid": 41376,
+ "ns": 860,
+ "title": "Item:Q8420",
+ "lastrevid": 307547,
+ "modified": "2026-12-27T08:10:15Z",
+ "type": "item",
+ "id": "Q8420",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Phidias"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Greek astronomer mentioned in Psammites"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8420$C89CDBBE-7C79-406B-8913-2C40397CC17D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8b4f1f32a0f2b287321396c8a8ce81bf33aa3e4e",
+     "datavalue": {
+      "value": "Q21198402",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8420$90F99A33-A474-406F-8271-42B8F138AF3A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26e6db2c3d51801fffdfa1eb66935bd8162a7ff2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1543,
+       "id": "Q1543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "6a1c39a10588c8e0af812f7a306e93e47a5e21c3",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8368,
+         "id": "Q8368"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8420$2FA1EBC9-39C3-4C12-BF46-4855BACB2538",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

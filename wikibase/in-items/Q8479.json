@@ -1,0 +1,109 @@
+{
+ "pageid": 41435,
+ "ns": 860,
+ "title": "Item:Q8479",
+ "lastrevid": 307885,
+ "modified": "2026-12-27T08:53:53Z",
+ "type": "item",
+ "id": "Q8479",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Powell"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Osceola"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8479$FBDC020F-837C-4524-9399-A0A40B3CB0CA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "2e9c73f717a80125d80087802b7ec477efb39f33",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2053,
+       "id": "Q2053"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "6a1c39a10588c8e0af812f7a306e93e47a5e21c3",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8368,
+         "id": "Q8368"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8479$627381AE-B47E-4B6F-B0A5-D8CFB8AE97CC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "08485fba3f11804fb720e952fa33ff67a997839f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8480,
+       "id": "Q8480"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8479$31DD5467-C050-468E-AC04-DF74A2B80764",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

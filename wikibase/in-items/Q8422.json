@@ -1,0 +1,129 @@
+{
+ "pageid": 41378,
+ "ns": 860,
+ "title": "Item:Q8422",
+ "lastrevid": 307422,
+ "modified": "2026-12-27T07:54:08Z",
+ "type": "item",
+ "id": "Q8422",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hairan II"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "3rd century prince of Palmyra"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8422$BB6BDB38-7E61-46C6-A08A-BCA6B92A7B2D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e0200cf76d58ab595b499acd9b8148fae536551b",
+     "datavalue": {
+      "value": "Q28325274",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8422$79D52954-EF10-4ED7-9C93-1D580414709E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "48de364af22eb95f923ecf59d2fc0208c747634c",
+     "datavalue": {
+      "value": {
+       "time": "+0250-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8422$D1193F00-F720-48E6-84FF-38631A0F08D9",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "50d0d3ec9d92a6e427f7bfc53c334168cceeab01",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8382,
+       "id": "Q8382"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8422$DBBB8916-DB5C-4EEF-80CE-2AD7B2FDB367",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "0bd2190e7a5cbbe719d46177e7a12d991a61acc3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1666,
+       "id": "Q1666"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8422$9BE8BEBA-75FC-41FB-AEF8-1BF12FC11F3B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41564,
+ "ns": 860,
+ "title": "Item:Q8608",
+ "lastrevid": 308142,
+ "modified": "2026-12-27T09:27:50Z",
+ "type": "item",
+ "id": "Q8608",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Qayum Karzai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "businessman and politician in Afghanistan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8608$29BB7E57-FEEF-4201-8FC2-4F5D8D99B168",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "77769882ef1e0ad1f685e3515681ce49c16a8d6e",
+     "datavalue": {
+      "value": "Q14972445",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8608$6B1894C4-4710-4AF1-B8B9-C57AC3D4C8EF",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "28f1ce9016372c42bd2f5dc70bc6707190ada357",
+     "datavalue": {
+      "value": {
+       "time": "+1947-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8608$890968C9-0CC9-4A03-8DA8-A8FD66686096",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "053705bb6e0bf7e69bf7e7892d9f52545525c59d",
+     "datavalue": {
+      "value": {
+       "time": "+2024-05-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8608$4A4ED7A2-B4B0-4F0F-85A0-EA72C297266A",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "bd40dde3fabc170254d0896a30cd75e2775ddaa4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8587,
+       "id": "Q8587"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8608$F1F43729-54B9-458D-B385-56C162A23118",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,172 @@
+{
+ "pageid": 41553,
+ "ns": 860,
+ "title": "Item:Q8597",
+ "lastrevid": 308131,
+ "modified": "2026-12-27T09:26:28Z",
+ "type": "item",
+ "id": "Q8597",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pauline LaFon Gore"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American politician (1912–2004)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8597$3B2F05FD-A07C-414C-AE6E-B87D44F74C1F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "be73c0fd3cc282f643fcd5e8778bafc339461ae2",
+     "datavalue": {
+      "value": "Q7155048",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8597$77066EA7-1EB7-4EDE-AEDA-B8CAD4CD9244",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "df66b7d8e9d43c9314f0f41cc547f599dda2a9b7",
+     "datavalue": {
+      "value": {
+       "time": "+1912-10-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8597$75774017-CFC2-4A59-9934-01E7BAA7C212",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "67893469822ac284849a6e9f25b66c0023eec721",
+     "datavalue": {
+      "value": {
+       "time": "+2004-12-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8597$177020F6-53E5-4AEE-ACFB-987BA630D8CD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2d73a99daa1a0110581c8333484af9ef817b1acf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8570,
+       "id": "Q8570"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8597$71DF82CC-6987-4814-9396-D05494C2C5E2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f5d09393a85742f9c0e38cbf0e9e36929c9a79f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2595,
+       "id": "Q2595"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8597$6EE96356-41B3-44F2-AF62-71D60480CBA9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9c6c0ae9967b7abf8ad78d57ae983bc9a27f929a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8596,
+       "id": "Q8596"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8597$77542E8B-5B17-4510-80B6-B0F8CF56EF9A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

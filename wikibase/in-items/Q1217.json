@@ -2,8 +2,8 @@
  "pageid": 29948,
  "ns": 860,
  "title": "Item:Q1217",
- "lastrevid": 304042,
- "modified": "2026-12-25T10:36:49Z",
+ "lastrevid": 308366,
+ "modified": "2026-12-27T11:15:40Z",
  "type": "item",
  "id": "Q1217",
  "labels": {
@@ -1546,6 +1546,88 @@
     },
     "type": "statement",
     "id": "Q1217$9017F70F-CCBE-485F-8435-79E6C5818CA9",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "baa892639ebfcd65a0a91eb0456f265f1e0d5e2c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1215,
+       "id": "Q1215"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1217$A9D3D42F-51FD-419E-A1D3-346E98FBB71C",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "912e1933a2ae9c8dd5e49c74ceaff2a8391ae10e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1216,
+       "id": "Q1216"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1217$542FF7FE-624B-43A4-96C0-F4000A3F1000",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "611064f3d3060e8f51a526cdf1418e4e09fa247b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1218,
+       "id": "Q1218"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1217$F587AF8B-F055-43D5-882A-A9AFDD0F71F4",
+    "rank": "normal"
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "202c8f3a4437cc2e88ca1f599bc364e9548b1fa1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3069,
+       "id": "Q3069"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1217$2C4382B5-05AC-4105-AC9D-2286CBBB3EE3",
     "rank": "normal"
    }
   ]

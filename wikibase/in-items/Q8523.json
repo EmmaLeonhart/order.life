@@ -1,0 +1,136 @@
+{
+ "pageid": 41479,
+ "ns": 860,
+ "title": "Item:Q8523",
+ "lastrevid": 307803,
+ "modified": "2026-12-27T08:42:12Z",
+ "type": "item",
+ "id": "Q8523",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Smith Jennings"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Jean Jennings"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8523$1FAAAC77-B4CE-4D21-A12B-7C8F9B245B8F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f2a59142f89c43d9e1694cb744b31082f083a527",
+     "datavalue": {
+      "value": {
+       "time": "+1893-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8523$28526335-FBC8-4B82-8A4D-CFE91658FF4D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dbafbbdf4a61f6a04993c08da7907216966c7e5b",
+     "datavalue": {
+      "value": {
+       "time": "+1971-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8523$D0477B36-2FF9-4C83-B893-EC76B06A50D7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "48040718f21a5354bdba870f226a084c7f2d1c61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2430,
+       "id": "Q2430"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8523$E8AD7DC6-3755-410F-9DA8-FB5BB04A02EB",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e78610a7192671dd061a373055651db664c5b981",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8524,
+       "id": "Q8524"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8523$26BCD2AD-B8EA-494E-A4F2-3CB0D5656919",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

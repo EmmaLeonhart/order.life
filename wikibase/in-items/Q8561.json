@@ -1,0 +1,132 @@
+{
+ "pageid": 41517,
+ "ns": 860,
+ "title": "Item:Q8561",
+ "lastrevid": 308095,
+ "modified": "2026-12-27T09:22:05Z",
+ "type": "item",
+ "id": "Q8561",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Peter H. Wyden"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American journalist (1923–1998)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8561$BAE6AD80-0E02-4449-ADDB-BA70F5DD861C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5e268362578693b5c636835e6d11d97ab81916f7",
+     "datavalue": {
+      "value": "Q129364",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8561$2F194099-8B11-459E-8E22-2A8C280FEFD2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "47f2a9f5c893fd9b7f4e189be4f38a506898c4b8",
+     "datavalue": {
+      "value": {
+       "time": "+1923-10-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8561$1B62FA52-2DC7-464D-B246-C0AE4A30696A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "441162235d91589edfcab29cb9240d33a11ef928",
+     "datavalue": {
+      "value": {
+       "time": "+1998-06-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8561$1975FD8B-0E8F-4F27-B06F-AA6994A1B871",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "40cf406aa12c67468a79939bd066ec9d2e27650d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2647,
+       "id": "Q2647"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8561$66AA3847-4C70-4724-AFE2-EA25C3265087",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

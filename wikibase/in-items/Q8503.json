@@ -1,0 +1,88 @@
+{
+ "pageid": 41459,
+ "ns": 860,
+ "title": "Item:Q8503",
+ "lastrevid": 307771,
+ "modified": "2026-12-27T08:38:10Z",
+ "type": "item",
+ "id": "Q8503",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carl Solander"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Daniel Solander"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8503$C81E4C26-8E91-4784-ACE4-93AC4DB808F2",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "139015f3b38d0b41537db0899a2183abab3916ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2253,
+       "id": "Q2253"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8503$E24C508D-566A-4D43-A687-EED5E4B48725",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a3ff63e9c706e55003d3898d90d0000e8130eaf9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8504,
+       "id": "Q8504"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8503$A1EC22EF-9F19-4BFB-A43C-4653FDEF4995",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

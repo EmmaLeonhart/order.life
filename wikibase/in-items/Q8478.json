@@ -1,0 +1,67 @@
+{
+ "pageid": 41434,
+ "ns": 860,
+ "title": "Item:Q8478",
+ "lastrevid": 307599,
+ "modified": "2026-12-27T08:17:31Z",
+ "type": "item",
+ "id": "Q8478",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pyesa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Black Hawk"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8478$6FB135B4-BE10-4C2A-8850-8AD9BC158317",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4480c5c44d2dd9f5bd73fb1cfed4ee77f2f14a65",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2052,
+       "id": "Q2052"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8478$23FEBBBA-1EF9-4BA5-B7BC-86689F3D814A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

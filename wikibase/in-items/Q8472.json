@@ -1,0 +1,67 @@
+{
+ "pageid": 41428,
+ "ns": 860,
+ "title": "Item:Q8472",
+ "lastrevid": 307593,
+ "modified": "2026-12-27T08:16:46Z",
+ "type": "item",
+ "id": "Q8472",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mormon (father of Mormon)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mormon"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8472$047F85FB-EEDC-48B8-9E68-F1DEB277781E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "46ed476a35474fe82062d3310151bfe15750d5c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2003,
+       "id": "Q2003"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8472$D0664D4B-39D0-4FA4-BC25-D7429668DC2D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,88 @@
+{
+ "pageid": 41460,
+ "ns": 860,
+ "title": "Item:Q8504",
+ "lastrevid": 307772,
+ "modified": "2026-12-27T08:38:19Z",
+ "type": "item",
+ "id": "Q8504",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Magdalena Bostadia"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Daniel Solander"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8504$ECBEA7BD-C3FF-4D48-BE9E-5991762D4821",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "139015f3b38d0b41537db0899a2183abab3916ab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2253,
+       "id": "Q2253"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8504$C80E4863-91B3-40A8-AD97-A77D9B0B5364",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bddb60ec4ce9418f9b96d0c6275862e864e6e948",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8503,
+       "id": "Q8503"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8504$88E9604A-D328-4D44-A1C9-8A7715C68945",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

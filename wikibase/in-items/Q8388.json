@@ -1,0 +1,153 @@
+{
+ "pageid": 41344,
+ "ns": 860,
+ "title": "Item:Q8388",
+ "lastrevid": 307455,
+ "modified": "2026-12-27T07:58:09Z",
+ "type": "item",
+ "id": "Q8388",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ousanas"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "King of Axum"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8388$53CBE816-8A49-4B67-94E7-D73274FE986A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3deab9abc270d0d895989e8789562886ba41057d",
+     "datavalue": {
+      "value": "Q714383",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8388$EB6DE2BE-05FA-4F70-8831-86931915E0F3",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c566c1888b3b0d29cd982c5228a50b631fd4e02b",
+     "datavalue": {
+      "value": {
+       "time": "+0300-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 6,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8388$06EE2CFD-52D6-44B5-95C9-578FAA560C17",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3c25e1f2605dd6ca7cd7bb15fe6a711269c45a86",
+     "datavalue": {
+      "value": {
+       "time": "+0400-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8388$23D81572-1734-462D-BB56-B708FB8549A7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "56ef5709bd276c03b3813ae39a5de06a99fa118f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1703,
+       "id": "Q1703"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8388$4CD55EE8-A7FE-466B-B66B-BAD41D74CB55",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "215ecf839811be12cdd2e2f4182794c9a3fff667",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8426,
+       "id": "Q8426"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8388$E2BA9845-5F8A-4A27-BC45-B94BC92FB04D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,112 @@
+{
+ "pageid": 41493,
+ "ns": 860,
+ "title": "Item:Q8537",
+ "lastrevid": 307829,
+ "modified": "2026-12-27T08:45:24Z",
+ "type": "item",
+ "id": "Q8537",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mohammad Reza Khan (Sardar-e-Fateh)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Shapour Bakhtiar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8537$44CFBB13-1D1A-4022-9825-9FD88117407F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "85f4b556649337d03ea9c9967642009785a3cb8c",
+     "datavalue": {
+      "value": {
+       "time": "+1934-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8537$A98B940B-0444-4FEC-B52E-AEDE450DACC9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b99893816c3aca8ddd11609c048fc34049ff1ea7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2500,
+       "id": "Q2500"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8537$3C333D4E-AA4A-4EB9-A429-804A3F3BD078",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "578956fc47106bb62ab5a6fcd4718540d07de70d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8538,
+       "id": "Q8538"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8537$77F8E8C9-1198-4C14-9378-650F4C5BCB77",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

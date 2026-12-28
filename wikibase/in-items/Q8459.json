@@ -1,0 +1,88 @@
+{
+ "pageid": 41415,
+ "ns": 860,
+ "title": "Item:Q8459",
+ "lastrevid": 307705,
+ "modified": "2026-12-27T08:30:22Z",
+ "type": "item",
+ "id": "Q8459",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Asuri Keshava Somayaji"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ramanuja"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8459$63B1A537-D014-4FF9-975B-5C2B2D3B5F24",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "db18448d86a3b78c627c2e84e34edbe4e5dadc0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1828,
+       "id": "Q1828"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8459$89967C72-07E5-4E93-88DE-96435911E0B0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "96d7f3a7a10a7ebe836df08ca330f16ed1556522",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8460,
+       "id": "Q8460"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8459$85037CFE-482A-418E-852E-2CE0FB44A581",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

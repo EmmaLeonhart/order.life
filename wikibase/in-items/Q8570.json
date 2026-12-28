@@ -1,0 +1,172 @@
+{
+ "pageid": 41526,
+ "ns": 860,
+ "title": "Item:Q8570",
+ "lastrevid": 308303,
+ "modified": "2026-12-27T09:47:48Z",
+ "type": "item",
+ "id": "Q8570",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Albert Gore Sr."
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American politician from Tennessee (1907–1998)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8570$1030495C-697E-421F-BBE3-ABE9A05D5F0C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "15554852beb328b5916c2223f684a225822b340a",
+     "datavalue": {
+      "value": "Q577160",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8570$A8D3675E-011D-4BD4-936A-C7B35771AE10",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "73ec3603300bc37e820897ba4cfff3c2ad93e01e",
+     "datavalue": {
+      "value": {
+       "time": "+1907-12-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8570$37A91FC1-E395-4DD6-B77B-38836F5B67E7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0574a6b67ff7994be88440f53ea45de1413c8470",
+     "datavalue": {
+      "value": {
+       "time": "+1998-12-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8570$12510B0C-F7C1-4783-B693-CA826191C24E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f5d09393a85742f9c0e38cbf0e9e36929c9a79f0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2595,
+       "id": "Q2595"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8570$B82B9748-9EB3-4F15-8CE8-90A28C3AD8E6",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9c6c0ae9967b7abf8ad78d57ae983bc9a27f929a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8596,
+       "id": "Q8596"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8570$7953E454-7F24-4203-AB8B-51399363643A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "88d627c8c8d7f593cbf0edba9e2c898cc344131e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8597,
+       "id": "Q8597"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8570$EC299150-059A-4F8A-90FA-8053F4E7F20E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

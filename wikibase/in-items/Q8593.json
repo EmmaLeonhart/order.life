@@ -1,0 +1,108 @@
+{
+ "pageid": 41549,
+ "ns": 860,
+ "title": "Item:Q8593",
+ "lastrevid": 308127,
+ "modified": "2026-12-27T09:25:59Z",
+ "type": "item",
+ "id": "Q8593",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhang Boling"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese educator and politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8593$BC2FFA37-3C52-466D-A073-5393F998B051",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f21d7a65469b5b8fbd2c9c5ffa595964e3a2432f",
+     "datavalue": {
+      "value": "Q5975131",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8593$9F2CA835-9825-4A14-8BA4-8DE587105D45",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a29a61c40fd44567088008f408ce97f9909b2307",
+     "datavalue": {
+      "value": {
+       "time": "+1951-02-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8593$722657D2-B4ED-43FA-ABEB-0650E0D3D6BF",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "5958ad578f64d543ae3c7b19940637ef1182de50",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2448,
+       "id": "Q2448"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8593$F3758943-3D5E-4B2B-87F0-F65701C2A718",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

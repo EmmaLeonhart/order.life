@@ -1,0 +1,88 @@
+{
+ "pageid": 41456,
+ "ns": 860,
+ "title": "Item:Q8500",
+ "lastrevid": 307764,
+ "modified": "2026-12-27T08:37:21Z",
+ "type": "item",
+ "id": "Q8500",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Beila bat Nathan Melrich"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Glückel"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8500$07FBF999-66E1-4FF3-8F97-FA07047E2E5D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e0b4369dd58b18b68026112474b11ae9271d0a93",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2209,
+       "id": "Q2209"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8500$00632BF0-A235-4E66-B1DB-C5B260808225",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "570c39fea529ae50e2f67bd81e0f66eae40380c5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8499,
+       "id": "Q8499"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8500$02257CB3-ABB9-47F4-A921-215C9AC4D627",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

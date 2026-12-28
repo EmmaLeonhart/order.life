@@ -1,0 +1,109 @@
+{
+ "pageid": 41458,
+ "ns": 860,
+ "title": "Item:Q8502",
+ "lastrevid": 307847,
+ "modified": "2026-12-27T08:47:36Z",
+ "type": "item",
+ "id": "Q8502",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Feige"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Nachman of Breslov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8502$53C2082D-AB2E-4ADF-8009-0BD0DE462509",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c94043b70a9d7735fe7471ce9ddeab37a619256",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2222,
+       "id": "Q2222"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8502$944687BD-C970-41D1-9407-1CB56231E70E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a37a2fb58afc4d4901ec711197a4b9f17260bc3a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8501,
+       "id": "Q8501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8502$8C4CA62D-AD7B-43A3-BAC5-A8C30E4393B3",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "81e6e90a42472af18816fc3045313ab406fd6e2d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8547,
+       "id": "Q8547"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8502$5C0B098B-8EDE-4DC0-BDFD-01CAA85ADCC2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

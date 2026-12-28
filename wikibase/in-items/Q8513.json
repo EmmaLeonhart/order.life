@@ -1,0 +1,88 @@
+{
+ "pageid": 41469,
+ "ns": 860,
+ "title": "Item:Q8513",
+ "lastrevid": 307787,
+ "modified": "2026-12-27T08:40:08Z",
+ "type": "item",
+ "id": "Q8513",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Emily Steele Olcott"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Henry Steel Olcott"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8513$384A4A71-6B2A-4FDC-97F6-4D70498B07E5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3c00e2ec134bc5c1a2bec0e3b05e07c78273d08f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2339,
+       "id": "Q2339"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8513$354BADEC-C634-44B7-B6E6-0A72C874577B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "afbbddccdd1ee1718c3664c2476b72ad6b6c8d1d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8512,
+       "id": "Q8512"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8513$00E5ADD3-1A7F-4B09-948B-9798FFD04947",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

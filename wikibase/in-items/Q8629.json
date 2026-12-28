@@ -1,0 +1,153 @@
+{
+ "pageid": 41585,
+ "ns": 860,
+ "title": "Item:Q8629",
+ "lastrevid": 308330,
+ "modified": "2026-12-27T09:50:59Z",
+ "type": "item",
+ "id": "Q8629",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dona Lindu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Lula"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8629$C2EF6EC8-3F4B-47FA-AD05-AE31DA428FC8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ed7138443a1ff9f0e15cd3867dcb13008895794e",
+     "datavalue": {
+      "value": "Q62108229",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8629$D2B7A61F-CC91-4877-903A-95C6F26EA02D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "64707dfab1c61d8e16a9bc6b9e5d882158e153d9",
+     "datavalue": {
+      "value": {
+       "time": "+1915-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8629$3039E9C2-958C-4975-9794-C9C3AE547B87",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "36a23a6d5190e2165643b20e8690b78ec93eb288",
+     "datavalue": {
+      "value": {
+       "time": "+1980-05-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8629$7FF34276-5870-4710-80C1-E3B6E3E4BB2E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a74a508f9e2bfafe330f2a4d6d9138b8db41cdfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2752,
+       "id": "Q2752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8629$E37AB7F2-517F-42A4-A170-0B42417B9DD1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "35ab3a2f3744e57744857b80a318378471bfc255",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8630,
+       "id": "Q8630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8629$39EB3745-2026-4074-BB9A-67A6CADB4065",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41544,
+ "ns": 860,
+ "title": "Item:Q8588",
+ "lastrevid": 308122,
+ "modified": "2026-12-27T09:25:22Z",
+ "type": "item",
+ "id": "Q8588",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Conway Berners-Lee"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British mathematician and computer scientist (1921-2019)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8588$BAFB5AB1-2F22-4A3B-B0E4-ECFCA04CE3DA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ebc3816729160930d42faa73f1e16ced03f8bb6e",
+     "datavalue": {
+      "value": "Q5166696",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8588$D275764B-4244-451C-BCCB-754566383C33",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "caf88e6c632aea8797629a222f34b99b9a6fdb74",
+     "datavalue": {
+      "value": {
+       "time": "+1921-09-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8588$E112956A-5569-4ACD-8855-336BA96BF218",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5cacb22ada241a361bb0017f06db439b40060be1",
+     "datavalue": {
+      "value": {
+       "time": "+2019-02-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8588$E8919D7F-7178-4088-910A-25B2EEECC159",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b36f593dd31b3e08f17edb1432e1066a115dde92",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8555,
+       "id": "Q8555"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8588$62B4FCDE-46CF-4FE0-8133-6D298005660C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7e4915d518f299f4666a469ac907ecce4834ff8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2513,
+       "id": "Q2513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8588$A41CDC2C-D383-46F3-AD43-10A15F11CE7A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

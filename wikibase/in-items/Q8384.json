@@ -1,0 +1,105 @@
+{
+ "pageid": 41340,
+ "ns": 860,
+ "title": "Item:Q8384",
+ "lastrevid": 307449,
+ "modified": "2026-12-27T07:57:26Z",
+ "type": "item",
+ "id": "Q8384",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Amram"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "human biblical character in Exodus, husband of Jochebed and father of Aaron, Moses and Miriam"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8384$B0BA207B-C80E-4A6E-9C49-0B4F03E63DFB",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "15c21c602d00a4243fc63ece22c520e8d43b5e64",
+     "datavalue": {
+      "value": "Q477527",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8384$33911649-F7D0-4AD3-A657-5FE6FF80497D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b6485dff8cb894250bd4054a9182d29279bec1a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 819,
+       "id": "Q819"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8384$C3D975E5-F3D3-44AB-984C-99E976473679",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6b02336a7a39e1812d8ff1ec44335a63168fd10d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8386,
+       "id": "Q8386"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8384$176D47F3-3803-4B9C-BD01-B6428FEC9FD9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,105 @@
+{
+ "pageid": 41375,
+ "ns": 860,
+ "title": "Item:Q8419",
+ "lastrevid": 307419,
+ "modified": "2026-12-27T07:53:47Z",
+ "type": "item",
+ "id": "Q8419",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Viola Louise Engel"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Neil Armstrong"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8419$26DEFF99-4495-4BC7-86F6-90E4139352CC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d9dc9e1a318c4aebfd25efeb93cb17b989632bb2",
+     "datavalue": {
+      "value": "Q21179311",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8419$2A9B9134-FD50-4F00-9C47-660F7DF2513C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "786f0b567f474b15daee04d90c029193efde75ed",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8418,
+       "id": "Q8418"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8419$4A3774BD-3256-4EA3-A0EC-151158C58253",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8f33f9002848c57c6cc6d76e308aaca1e15c007f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2482,
+       "id": "Q2482"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8419$E69D8E5A-E23E-499F-BE2D-C5BC09E49F40",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

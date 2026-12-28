@@ -1,0 +1,88 @@
+{
+ "pageid": 41447,
+ "ns": 860,
+ "title": "Item:Q8491",
+ "lastrevid": 307751,
+ "modified": "2026-12-27T08:35:53Z",
+ "type": "item",
+ "id": "Q8491",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bibi Lakho"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Mardana"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8491$8233DEB7-78BC-4D31-A063-5A8C70FEACE4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c037649b82e6b2d38125f49542815c50d90ed11c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2095,
+       "id": "Q2095"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8491$2B197152-A550-4B69-B05F-1A50FEBE5EFF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2c613a129bba9f6a3b634a2a7885afd3d2036d13",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8490,
+       "id": "Q8490"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8491$24E15B80-CEF8-44D0-8ED8-E8634C9380EC",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

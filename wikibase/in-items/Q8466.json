@@ -1,0 +1,88 @@
+{
+ "pageid": 41422,
+ "ns": 860,
+ "title": "Item:Q8466",
+ "lastrevid": 307716,
+ "modified": "2026-12-27T08:31:40Z",
+ "type": "item",
+ "id": "Q8466",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lapa Piagenti"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Catherine of Siena"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8466$686AA949-ACE0-4DD3-92DB-9147924D7E11",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1ecee307b5aa9285ecf4e71ac59d3b5d34dc3b59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1909,
+       "id": "Q1909"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8466$09E17F69-ECFF-4464-8072-BCF9BB9E9AF0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "44a8e26f3b608bc4e5dbe2745ed4322a108b5264",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8465,
+       "id": "Q8465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8466$A8F04227-A3A5-4D7F-9EEE-0557EE9230F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

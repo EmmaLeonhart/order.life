@@ -1,0 +1,88 @@
+{
+ "pageid": 41468,
+ "ns": 860,
+ "title": "Item:Q8512",
+ "lastrevid": 307786,
+ "modified": "2026-12-27T08:40:01Z",
+ "type": "item",
+ "id": "Q8512",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Henry Wyckoff Olcott"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Henry Steel Olcott"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8512$B03C4BF2-2FD4-47F8-B3A2-120517FAECB7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3c00e2ec134bc5c1a2bec0e3b05e07c78273d08f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2339,
+       "id": "Q2339"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8512$0CF4B157-F9B2-4447-8747-E5A6798CB6C1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b60e3d060065631a83053a4f2a8b512f111bbdf0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8513,
+       "id": "Q8513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8512$DB022F5B-36A6-4144-A6FE-EC736A06CDAE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

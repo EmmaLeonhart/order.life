@@ -1,0 +1,108 @@
+{
+ "pageid": 41569,
+ "ns": 860,
+ "title": "Item:Q8613",
+ "lastrevid": 308147,
+ "modified": "2026-12-27T09:28:28Z",
+ "type": "item",
+ "id": "Q8613",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charlotte Johnson Wahl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British painter (1942-2021)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8613$264F8EB0-775E-48EE-871A-94B707F2B629",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a3d482ca9e6dd9148e92a4631492d75f7a309bb7",
+     "datavalue": {
+      "value": "Q16106302",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8613$88A6A7BA-27DB-44F4-887A-2C854F483B6D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c2e608f9ff4a5174865c71fea86429360e10e507",
+     "datavalue": {
+      "value": {
+       "time": "+2021-09-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8613$0E4B01E9-D305-4FDD-BDF5-9F4A3A919257",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3ae41ee26231a56867db8c114add198fca3726e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2730,
+       "id": "Q2730"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8613$61621B24-19EF-4DE1-A430-D4D109BE595B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

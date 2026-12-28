@@ -1,0 +1,153 @@
+{
+ "pageid": 41552,
+ "ns": 860,
+ "title": "Item:Q8596",
+ "lastrevid": 308319,
+ "modified": "2026-12-27T09:49:40Z",
+ "type": "item",
+ "id": "Q8596",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nancy Gore Hunger"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Member of the Gore political family"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8596$8DC41B51-A41F-4B2D-BC91-4BC1233C26E3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1318dd5f732c99957b77397d54db42212ef78d33",
+     "datavalue": {
+      "value": "Q6962713",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8596$717331BC-3AED-40DA-946F-308FB7E78F3D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c74b2bfaaa9e5efecc05c0e24b7728fb9fa21483",
+     "datavalue": {
+      "value": {
+       "time": "+1938-01-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8596$9551ECBC-3606-4913-9C49-52BF97576EE5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7af26b8247e0338e56fb4fa72411736e0bcff4a4",
+     "datavalue": {
+      "value": {
+       "time": "+1984-07-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8596$B47693BF-16B7-4EC8-8781-EAA55050E475",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "33d7773de9177b024c08d00628247e5330322567",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8570,
+       "id": "Q8570"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8596$FDE7ECD5-FCD6-4FBB-9E1D-0DE000EE380C",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "8fa35b612c0b8168a6e9f1cf13bfcd17ac9ee4e2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8597,
+       "id": "Q8597"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8596$34BF4768-6CA6-4906-B43D-56F2F7A209BE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,88 @@
+{
+ "pageid": 41484,
+ "ns": 860,
+ "title": "Item:Q8528",
+ "lastrevid": 307812,
+ "modified": "2026-12-27T08:43:20Z",
+ "type": "item",
+ "id": "Q8528",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Iva Lucena Purdy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of John Atanasoff"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8528$6B8692E9-FD50-4353-8B1A-B60A410A9A2C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "95097bbbd38a87cef327525afdde09733824a200",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2437,
+       "id": "Q2437"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8528$49ECCFBD-93BB-42AF-BFF4-FF6FB8041E69",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "06a14c6d96031eec3ac2877846a5b0409d4bef58",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8527,
+       "id": "Q8527"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8528$19912B3B-01AA-4EC5-92A4-46E65E762435",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

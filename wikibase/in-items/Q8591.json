@@ -1,0 +1,132 @@
+{
+ "pageid": 41547,
+ "ns": 860,
+ "title": "Item:Q8591",
+ "lastrevid": 308125,
+ "modified": "2026-12-27T09:25:46Z",
+ "type": "item",
+ "id": "Q8591",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fahd bin Salman bin Abdulaziz Al Saud"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Saudi royal and businessman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8591$6B7E54B4-D466-4A90-B140-7E50D2DE93D3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ba20d11c654c2aaac30fbeec5cd37c0942e6675f",
+     "datavalue": {
+      "value": "Q5429531",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8591$1ABECA0B-2395-4E35-B26B-80B361E7B264",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7ff7f9b0ffe7fa937cf0b3423129a60b151ee50e",
+     "datavalue": {
+      "value": {
+       "time": "+1955-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8591$863AB0BA-C6E8-4567-ACAC-71096793FEFB",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "db8f6a5b825261127ad02f9aed076dfd76a809db",
+     "datavalue": {
+      "value": {
+       "time": "+2001-07-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8591$F293A8A5-446A-415C-86FD-AE0F32F4A8A7",
+    "rank": "normal"
+   }
+  ],
+  "P3373": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P3373",
+     "hash": "3c49e69e67062ab57bff166fe9114ef0f8a7c339",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2714,
+       "id": "Q2714"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8591$5E6EA46B-D0F9-486D-B7C1-75CADEE6D072",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

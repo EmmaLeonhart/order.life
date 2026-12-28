@@ -1,0 +1,153 @@
+{
+ "pageid": 41541,
+ "ns": 860,
+ "title": "Item:Q8585",
+ "lastrevid": 308314,
+ "modified": "2026-12-27T09:49:05Z",
+ "type": "item",
+ "id": "Q8585",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pal Sarkozy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "writer, painter (1928–2023)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8585$3D12F3F2-186F-4ED3-B22F-4690FEF4DD15",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e2b6a6b28c55c6ae96bdc5dfcab2127c22583655",
+     "datavalue": {
+      "value": "Q3898147",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8585$8A2E40D8-6B84-4F91-B243-1C6DF4C37B48",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e49b393fae0500e9dda663b36ecd6d4736b3220e",
+     "datavalue": {
+      "value": {
+       "time": "+1928-05-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8585$5B21354A-52BB-4042-A0E9-151F1A82D102",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d6b0b545df154c4b3c51ee64e144643ccc9576b8",
+     "datavalue": {
+      "value": {
+       "time": "+2023-03-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8585$F01DA735-AEFB-4368-8E90-887CEC1D8240",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e5a828b1f2d5e204b7a11ffec94b15720b358b19",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2602,
+       "id": "Q2602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8585$DEA03226-062B-4710-B8DA-CB1165DB50A2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c615af6bec7971f6276f13f07b0f81f4ecdd4c3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8614,
+       "id": "Q8614"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8585$0F1889F4-BDD2-4DA4-89CC-24483D5538A5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

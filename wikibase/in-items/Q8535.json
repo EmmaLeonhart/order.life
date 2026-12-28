@@ -1,0 +1,88 @@
+{
+ "pageid": 41491,
+ "ns": 860,
+ "title": "Item:Q8535",
+ "lastrevid": 307825,
+ "modified": "2026-12-27T08:44:55Z",
+ "type": "item",
+ "id": "Q8535",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Patricio Larraona"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Larraona"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8535$EFCA4CCC-BE08-4C47-B0B4-9C23E5EBFCCA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "db45959fc56ee8a25c04a1696ba21c380f5a510d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2471,
+       "id": "Q2471"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8535$F90C8D22-3A46-493D-A5E3-1105888AF620",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a47dc27890fc7f90063cbadec9d8afc6e590e6e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8536,
+       "id": "Q8536"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8535$8729E308-6F4E-4BBF-B18F-933AB7C135D2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

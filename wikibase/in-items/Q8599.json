@@ -1,0 +1,153 @@
+{
+ "pageid": 41555,
+ "ns": 860,
+ "title": "Item:Q8599",
+ "lastrevid": 308321,
+ "modified": "2026-12-27T09:49:53Z",
+ "type": "item",
+ "id": "Q8599",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sheikh Kamal"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Bangladeshi politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8599$7D313C22-BDA0-4119-817C-CFF1F180CEDF",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "20f0dd84c52ba1391010c732412fb5a322e06225",
+     "datavalue": {
+      "value": "Q7492936",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8599$C7A313DF-5962-4720-BF8F-64F295ADF1A8",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "96b833a30eb33c3bec1eb245b63a50a3c32b6f16",
+     "datavalue": {
+      "value": {
+       "time": "+1949-08-05T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8599$EF9A5C22-3F99-4C59-8E37-FF6911FE625F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b5aebd3d64e8d2e5d4aeef0e4e805201e1770a29",
+     "datavalue": {
+      "value": {
+       "time": "+1975-08-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8599$FF09BCAF-5463-4FF7-B942-F1F59F7D78A0",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "ef06ed350818b10c65a59b6207f4703468e6564f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8563,
+       "id": "Q8563"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8599$9A48202A-F1EB-4A70-BE5F-BE31C3882D9F",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "9731128dcd31ca3665f75a6473158ddf32689299",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8615,
+       "id": "Q8615"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8599$5B592AC5-0059-4DF7-82C4-33DAE7D62B02",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

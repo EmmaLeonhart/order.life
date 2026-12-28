@@ -1,0 +1,153 @@
+{
+ "pageid": 41578,
+ "ns": 860,
+ "title": "Item:Q8622",
+ "lastrevid": 308156,
+ "modified": "2026-12-27T09:29:35Z",
+ "type": "item",
+ "id": "Q8622",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vicente Duterte"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Philippine politician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8622$780D98D5-4C3E-454E-AF78-3D906DAE569F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "47571954ef8782d272d75db9122c11e80a78db8f",
+     "datavalue": {
+      "value": "Q24284488",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8622$F0677F90-F655-4F9F-8B38-EE7F0C682C17",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bd3d5e65a481c571912be9470869fe2ac91c74c2",
+     "datavalue": {
+      "value": {
+       "time": "+1911-11-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8622$DEB07FF6-4DFE-4BB8-A62A-376E473C0F58",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "957cb72308729cb4ec216e8cdeed3cf5ef21070a",
+     "datavalue": {
+      "value": {
+       "time": "+1968-02-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8622$A00E5B1E-DE26-44C2-BF47-3D86C8E023E1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "512cf90c7de59dabef263455b1a40c835044ccdd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8621,
+       "id": "Q8621"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8622$8D5B8461-09DB-479F-9F57-BD0BFB8D6271",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "759a43e034c3c0d033d1b013a51a6b8457d30611",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2697,
+       "id": "Q2697"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8622$8ED44D14-874A-4BE6-9E32-739EB4AAF58D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

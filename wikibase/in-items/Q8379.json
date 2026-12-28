@@ -1,0 +1,84 @@
+{
+ "pageid": 41335,
+ "ns": 860,
+ "title": "Item:Q8379",
+ "lastrevid": 307379,
+ "modified": "2026-12-27T07:48:47Z",
+ "type": "item",
+ "id": "Q8379",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Pontius Pilate's wife"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Roman woman and saint"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8379$81BE016B-9E06-4C9D-A74A-59D73E766340",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "10f5e2ca222c4a203fef8281a2d839cf3a684808",
+     "datavalue": {
+      "value": "Q263459",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8379$F22DB4A6-5163-4C3D-9518-5AB9BFD76C28",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "eef0e485f80825f3cb0a6ce75a62eac0ca08ef0b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1601,
+       "id": "Q1601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8379$909C66D2-99CB-4AF6-BE2C-FECDE042D0D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

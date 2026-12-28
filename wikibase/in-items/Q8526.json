@@ -1,0 +1,136 @@
+{
+ "pageid": 41482,
+ "ns": 860,
+ "title": "Item:Q8526",
+ "lastrevid": 307808,
+ "modified": "2026-12-27T08:42:52Z",
+ "type": "item",
+ "id": "Q8526",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Frances J. Morrow"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Betty Snyder"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8526$06EEA2CD-12D8-496A-9EC3-CB99889F03A5",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f53c059ddbb45e31a5f0a83b8fbc6a4e9644d596",
+     "datavalue": {
+      "value": {
+       "time": "+1892-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8526$7338D919-87AF-4DD1-A220-18AEDAE4B42F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8e4a014dc81e306fc418f284163a65f2c656e18c",
+     "datavalue": {
+      "value": {
+       "time": "+1981-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8526$62B0BD76-4601-4FF8-B7B0-CF36E99EB793",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "653db0be1aef1628daa4583ea7f7e5742f1496e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2431,
+       "id": "Q2431"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8526$75BBDC11-5249-45BF-A84D-E05CEFE89043",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1676b8e66ef6c5853bce951c3eb2c9116493268b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8525,
+       "id": "Q8525"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8526$A06D03A0-13A6-4580-96DF-3C94D6DD9D2F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

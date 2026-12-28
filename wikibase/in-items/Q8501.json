@@ -1,0 +1,109 @@
+{
+ "pageid": 41457,
+ "ns": 860,
+ "title": "Item:Q8501",
+ "lastrevid": 307850,
+ "modified": "2026-12-27T08:48:00Z",
+ "type": "item",
+ "id": "Q8501",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Simcha (father of Nachman of Breslov)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Nachman of Breslov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8501$87495E6A-4A46-4FBF-BB38-D32A79ADD323",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7c94043b70a9d7735fe7471ce9ddeab37a619256",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2222,
+       "id": "Q2222"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8501$BED4E362-C7D7-4B24-BF04-58F9934A3209",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "139332bd9ae2bf39116ba3ffd58e1193c1f15675",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8502,
+       "id": "Q8502"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8501$21F28261-E41E-4F0B-8BB4-949877B7FB9D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4a4ff3a1d191e4842b92c654814fc1fdb74fafc7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8548,
+       "id": "Q8548"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8501$4046007F-D023-4B8A-A1BA-3D073B1D6339",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

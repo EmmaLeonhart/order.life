@@ -1,0 +1,153 @@
+{
+ "pageid": 41557,
+ "ns": 860,
+ "title": "Item:Q8601",
+ "lastrevid": 308323,
+ "modified": "2026-12-27T09:50:09Z",
+ "type": "item",
+ "id": "Q8601",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Newsom"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American judge, father of Gavin Newsom"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8601$7997C850-1BCD-4F94-BF8B-AE61CE62A458",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "fd490c9af38cb5d17837a098a9346114c028e99f",
+     "datavalue": {
+      "value": "Q8016104",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8601$B2434F82-41BF-4961-8410-28AFB4CEBFE1",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bf9e94d2f1c497e65d36cb15d2f8a407676da1fd",
+     "datavalue": {
+      "value": {
+       "time": "+1934-02-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8601$C52F7A5F-828B-447A-AD6D-9A3E08C44DE0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "defcfb64d49ebc8615539441c62c942aefbc1d97",
+     "datavalue": {
+      "value": {
+       "time": "+2018-12-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8601$FD20A54C-C21A-4C67-BFE2-9876393AD077",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fcda9215ccd3dd43564854d61fe962d908e09c40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2571,
+       "id": "Q2571"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8601$3B274E14-5CF2-41E5-A27D-B748F0F4E539",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a8ae7ce4b71e3a5dd45b0e0c5c39932f02cc4e94",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8623,
+       "id": "Q8623"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8601$69AE450C-6EB2-4297-B670-A7E771846FA9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41536,
+ "ns": 860,
+ "title": "Item:Q8580",
+ "lastrevid": 308114,
+ "modified": "2026-12-27T09:24:23Z",
+ "type": "item",
+ "id": "Q8580",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Enrique Santos Castillo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Colombian journalist and lawyer (1917-2001)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8580$1CF73B88-DB60-4531-9C4F-DC47ADE45FC1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "62746b51aa91fad8f10a07aab91ef8e8b8dd805e",
+     "datavalue": {
+      "value": "Q3054708",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8580$70C49888-FC03-47E3-B06C-10DC50939C72",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "78caf1ce15ae150afa6c846def7b1fb12235c2dc",
+     "datavalue": {
+      "value": {
+       "time": "+1917-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8580$67C89741-E175-443A-912F-83CAFE075D00",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6813db1d185065f0c7be681f491b7a8fe1a67ab8",
+     "datavalue": {
+      "value": {
+       "time": "+2001-11-25T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8580$D46406B8-060E-46CC-9CDD-67E5C011F380",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5da8a7466a856ccdd0b3947aa5adaa5c4f05746f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2698,
+       "id": "Q2698"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8580$86B4381D-CFB2-478C-A00C-D468A7AC2B4D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

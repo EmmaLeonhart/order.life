@@ -1,0 +1,132 @@
+{
+ "pageid": 41353,
+ "ns": 860,
+ "title": "Item:Q8397",
+ "lastrevid": 307397,
+ "modified": "2026-12-27T07:51:04Z",
+ "type": "item",
+ "id": "Q8397",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Naïma Ben Ali"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Wife of Tunisian president Zine El Abidine Ben Ali"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8397$DBDF8DEF-05DD-4A30-9BE5-B2C9EB900847",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "4d0cbb0064cf5b93c0d0fceb01e72158ecf38ffe",
+     "datavalue": {
+      "value": "Q3337417",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8397$6DB79B50-4B13-43FF-B777-A5980756C9CA",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "03b0a5dc23467feeafc62633a15e23031e0d1123",
+     "datavalue": {
+      "value": {
+       "time": "+1944-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8397$DE63EED3-CC39-4C85-8A83-2ADB80A82660",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1049889280f853cba6015e98c36f9a2e5eb69fb0",
+     "datavalue": {
+      "value": {
+       "time": "+2025-04-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8397$E4B0A8E6-CFD6-44CA-8408-099A2468B9F3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e909fb6cd6e2b5e414fa8e738f6bb6a5b1926b17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2625,
+       "id": "Q2625"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8397$BE0BA60A-DE3D-4E18-8AA8-8F07AFD7D10D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

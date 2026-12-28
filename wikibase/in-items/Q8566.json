@@ -1,0 +1,132 @@
+{
+ "pageid": 41522,
+ "ns": 860,
+ "title": "Item:Q8566",
+ "lastrevid": 308100,
+ "modified": "2026-12-27T09:22:40Z",
+ "type": "item",
+ "id": "Q8566",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Julia Avita Mamaea"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Roman emperor Alexander Severus (died 235)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8566$4FEB87D4-1198-46C1-93C7-F5727137188C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b6841d4d1201d8818a0e19b8889626366ff2554b",
+     "datavalue": {
+      "value": "Q235090",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8566$F29A4194-C6C6-42BE-BCB7-6C66098EF73C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "024f6c4ad8f520a6394722e02b966ab3cb95ea67",
+     "datavalue": {
+      "value": {
+       "time": "+0180-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8566$DE673B71-EB41-4E00-AE87-43415BAC863C",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fb90f0a3ddb22691b70e77f320b386a73a1eb4c7",
+     "datavalue": {
+      "value": {
+       "time": "+0235-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8566$669C44FB-5332-4F7A-8160-80131BF541FF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "622aaedb683ee79773fc538f8dfaa99b0224ac0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1660,
+       "id": "Q1660"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8566$9C72E36D-3625-41F3-AAA0-B95EF290F4C2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

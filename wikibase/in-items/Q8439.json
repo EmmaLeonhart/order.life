@@ -1,0 +1,88 @@
+{
+ "pageid": 41395,
+ "ns": 860,
+ "title": "Item:Q8439",
+ "lastrevid": 307681,
+ "modified": "2026-12-27T08:27:26Z",
+ "type": "item",
+ "id": "Q8439",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lyxes"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Herodotus"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8439$879A9275-014F-4747-9B2F-292579DA16C5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "8468ecfefa7168388ab876799d4ba6a866234a28",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1409,
+       "id": "Q1409"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8439$C428BBB9-228E-4727-845B-57D778701E63",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8474a90cb0ebfaf5c6b0ce5999f8593eea88c6fb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8440,
+       "id": "Q8440"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8439$A93932F6-48B8-4334-8DC5-A34D9B08D253",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,84 @@
+{
+ "pageid": 41339,
+ "ns": 860,
+ "title": "Item:Q8383",
+ "lastrevid": 307383,
+ "modified": "2026-12-27T07:49:19Z",
+ "type": "item",
+ "id": "Q8383",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shu-Sin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Sumerian king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8383$73B569DB-D214-4009-B5EE-7D64F23F7715",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "95c2775046d6652642b3ddd705f943734e99b06c",
+     "datavalue": {
+      "value": "Q362942",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8383$47BD53FD-640F-4C76-BB03-461768AF0191",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5ac036a4dd728ddbf8303842aee938aa1a34446b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1267,
+       "id": "Q1267"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8383$2BF59F83-B04A-4B4B-BADD-458CF9FD259E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

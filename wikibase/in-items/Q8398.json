@@ -1,0 +1,84 @@
+{
+ "pageid": 41354,
+ "ns": 860,
+ "title": "Item:Q8398",
+ "lastrevid": 307398,
+ "modified": "2026-12-27T07:51:12Z",
+ "type": "item",
+ "id": "Q8398",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bêlit"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Bel"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8398$3CB2D6F7-4F9F-43EF-BF13-91DA1CC9422A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "960b470e3d812cf292b83daea20703fa51a98af4",
+     "datavalue": {
+      "value": "Q3674954",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8398$2F8D2E24-264F-4876-96D4-13FAA5344635",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "38d262ab4069f15d1ea1a4d2bc07f3908ba67219",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1674,
+       "id": "Q1674"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8398$5796D2C3-FB47-433B-8849-6EDCCEC62B6E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

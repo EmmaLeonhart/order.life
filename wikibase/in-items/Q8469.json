@@ -1,0 +1,88 @@
+{
+ "pageid": 41425,
+ "ns": 860,
+ "title": "Item:Q8469",
+ "lastrevid": 307721,
+ "modified": "2026-12-27T08:32:20Z",
+ "type": "item",
+ "id": "Q8469",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Giuliana Spini"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Brunelleschi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8469$E8AB84A6-3B28-4BC4-A2DF-DBFED7391328",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6a6ea92d965b303488dce53a40ec3c7ac5ea1806",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1937,
+       "id": "Q1937"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8469$A9FDEC38-7906-438C-9D49-8DEA7C38D708",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4a74bd5c8ea3df1124067b31df9adba3505f8073",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8468,
+       "id": "Q8468"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8469$D9DB45D4-7602-4A01-BB3D-D439FB6D5D68",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

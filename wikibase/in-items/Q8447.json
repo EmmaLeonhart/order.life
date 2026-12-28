@@ -1,0 +1,88 @@
+{
+ "pageid": 41403,
+ "ns": 860,
+ "title": "Item:Q8447",
+ "lastrevid": 307873,
+ "modified": "2026-12-27T08:51:28Z",
+ "type": "item",
+ "id": "Q8447",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vardan Mamikonian (father of Mesrop Mashtots)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mesrop Mashtots"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8447$582B120A-4FCE-4BE1-AE07-CE77F2FAE95D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b6a161f4379974b046e2397977d9a757e39ad680",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1680,
+       "id": "Q1680"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8447$74CAA98C-EA5E-42E8-8126-EDE02245E23A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

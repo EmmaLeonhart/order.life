@@ -1,0 +1,88 @@
+{
+ "pageid": 41500,
+ "ns": 860,
+ "title": "Item:Q8544",
+ "lastrevid": 307842,
+ "modified": "2026-12-27T08:47:00Z",
+ "type": "item",
+ "id": "Q8544",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Florence Davis Hansen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Christine Jorgensen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8544$A2884552-C888-4C57-87C7-4729B0A24701",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "305600abb3ed79e447ff9f7e3ea12a5c551d4bbb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2682,
+       "id": "Q2682"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8544$DCF7C254-A820-412C-9FA2-0832B3B8F566",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "522ce21d700313deefd551023c5dadb0ae2daab6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8543,
+       "id": "Q8543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8544$1FC4BB5B-E23C-4DE5-A452-1825C0AE4224",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

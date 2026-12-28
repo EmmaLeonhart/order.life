@@ -1,0 +1,136 @@
+{
+ "pageid": 41480,
+ "ns": 860,
+ "title": "Item:Q8524",
+ "lastrevid": 307804,
+ "modified": "2026-12-27T08:42:20Z",
+ "type": "item",
+ "id": "Q8524",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Lula May Spainhower"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Jean Jennings"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8524$D32B3DB3-2E34-4CE3-A42F-200C2E6FAA1C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3f6fe69bf4906adf0260be76b3975d3e33dbcca9",
+     "datavalue": {
+      "value": {
+       "time": "+1887-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8524$8BB123CF-4293-4A1C-9157-C95581C72D1A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "fc27b2af171a1160958f4f1b250566ccd2b08446",
+     "datavalue": {
+      "value": {
+       "time": "+1988-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8524$F674FB4F-2B3A-496D-B6CF-60AC9952ACA1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "48040718f21a5354bdba870f226a084c7f2d1c61",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2430,
+       "id": "Q2430"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8524$04950EB8-9ACF-4240-9459-37170188F2CE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "75899b7b0a57f235e7f8dad1fa9997271fa6a114",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8523,
+       "id": "Q8523"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8524$86B3D62E-CEDC-440A-A393-39A8945DC7E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

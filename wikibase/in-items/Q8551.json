@@ -1,0 +1,84 @@
+{
+ "pageid": 41507,
+ "ns": 860,
+ "title": "Item:Q8551",
+ "lastrevid": 308352,
+ "modified": "2026-12-27T09:55:09Z",
+ "type": "item",
+ "id": "Q8551",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yanassi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Khyan"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8551$B400423A-A8B6-4414-B847-6C86981F3466",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "2acd360c41a0c15d41f406a919680701de6ae972",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1312,
+       "id": "Q1312"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8551$E2913DFC-EDD0-4BD7-A6E3-5FBA5B23E382",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "730f7028bafeb48ded9b17171a5af267f7a24aec",
+     "datavalue": {
+      "value": "Q1655689",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8551$C5F59C86-26A1-422B-9A44-0BFB006B4FE5",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

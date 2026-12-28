@@ -1,0 +1,153 @@
+{
+ "pageid": 41570,
+ "ns": 860,
+ "title": "Item:Q8614",
+ "lastrevid": 308148,
+ "modified": "2026-12-27T09:28:35Z",
+ "type": "item",
+ "id": "Q8614",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Andrée Mallah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Sarkozy"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8614$1B1F529C-A7A5-4F83-9666-0FFC68D3940F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9f72f0b4676c004a0b67dfd28d600b3e09c1012d",
+     "datavalue": {
+      "value": "Q16338080",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8614$2FCC8B19-F97F-4374-9EAE-3E2D86C87313",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8f94f4c61affbb97c52ee320466d950232d35db6",
+     "datavalue": {
+      "value": {
+       "time": "+1925-10-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8614$46EAE137-2CA0-4E4E-B78E-52306635C541",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e000230698e1b005d7f27a325a529a5b72a14254",
+     "datavalue": {
+      "value": {
+       "time": "+2017-12-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8614$295FA608-50A4-492B-8FF1-176C56174244",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0c05cfba219735f9cc0f794a0555733ab142a4c7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8585,
+       "id": "Q8585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8614$37F2E5B4-4E70-4DC3-8340-15713D6CE738",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e5a828b1f2d5e204b7a11ffec94b15720b358b19",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2602,
+       "id": "Q2602"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8614$909E34AB-90FD-46F1-AAE5-B2B47F4A6187",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

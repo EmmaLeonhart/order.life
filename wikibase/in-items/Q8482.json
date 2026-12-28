@@ -1,0 +1,67 @@
+{
+ "pageid": 41438,
+ "ns": 860,
+ "title": "Item:Q8482",
+ "lastrevid": 307603,
+ "modified": "2026-12-27T08:17:59Z",
+ "type": "item",
+ "id": "Q8482",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Fabius (father of Pope Fabian)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Fabian"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8482$127EA16D-7C66-4A9F-BE94-D5C2BC58C6BA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9ca330706567881eda9d3014fa03d7cf15612326",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2066,
+       "id": "Q2066"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8482$A93CE227-F905-4463-9419-A195FF5F1CF1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

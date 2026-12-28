@@ -1,0 +1,88 @@
+{
+ "pageid": 41466,
+ "ns": 860,
+ "title": "Item:Q8510",
+ "lastrevid": 307782,
+ "modified": "2026-12-27T08:39:29Z",
+ "type": "item",
+ "id": "Q8510",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yang Yaqi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Yang Xiuqing"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8510$0923E87C-9C4A-4E94-AEC8-BC9A8BFE56A3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a4b64056fa0c9adc42173a55cd27eb7e03e9c8be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2320,
+       "id": "Q2320"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8510$A9B0AA93-3434-480B-B1BD-514B435D8C83",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3a0a47eb812b616958da52f69dac80028e06f9a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8511,
+       "id": "Q8511"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8510$BF324431-38C7-4190-AB0E-9676B947DCC7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

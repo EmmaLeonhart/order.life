@@ -1,0 +1,172 @@
+{
+ "pageid": 41546,
+ "ns": 860,
+ "title": "Item:Q8590",
+ "lastrevid": 308317,
+ "modified": "2026-12-27T09:49:26Z",
+ "type": "item",
+ "id": "Q8590",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dorothy Howell Rodham"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American homemaker (1919–2011)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8590$626171CE-E529-442A-820A-5F5D9EAEE7CA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b975611f2396ab9429a25b7a5e4c0ec19c788f9b",
+     "datavalue": {
+      "value": "Q5298463",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8590$C0B80FC7-9649-43F3-898C-D60B912A589F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "476c04935c21c47a5076a716ab00569e6f91e2fa",
+     "datavalue": {
+      "value": {
+       "time": "+1919-06-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8590$A16AC2FC-3C43-4A4F-AB89-F143BA503175",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "0eae582caacd7a060efccb2761003fa0eaaff1e6",
+     "datavalue": {
+      "value": {
+       "time": "+2011-11-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8590$281B931A-EA5B-4B7B-B58A-939A943A0FF9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d006c4f142356f5d34097c9609e04975f5e2ff04",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2630,
+       "id": "Q2630"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8590$33D73C12-D686-4CFF-8202-646E85416C9D",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "766b67314dfb97083a1767b2288dbf374953667b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8600,
+       "id": "Q8600"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8590$716A4909-09D0-4486-BACF-191689E98504",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c5eb9fa5630b01ea1dd02cd16e690e3a2bbf247e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8612,
+       "id": "Q8612"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8590$A4FEBCBF-C7A8-4170-A187-15F43C30BEEF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

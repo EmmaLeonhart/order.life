@@ -1,0 +1,88 @@
+{
+ "pageid": 41450,
+ "ns": 860,
+ "title": "Item:Q8494",
+ "lastrevid": 307756,
+ "modified": "2026-12-27T08:36:27Z",
+ "type": "item",
+ "id": "Q8494",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Marguerite Pio"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Rodolfo Acquaviva"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8494$12959800-6D0C-401F-A5FF-B53B4BC9EEDF",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6b460d3981cd8850b8d35faef0e449ae8157e703",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2143,
+       "id": "Q2143"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8494$4765AE85-499B-44EF-9936-F72E35A9B616",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "bb0c0f921a75215bc500d6e3f8b237cb2c81e295",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8493,
+       "id": "Q8493"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8494$321DD313-DCD9-4E6A-A073-33C34DA43099",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

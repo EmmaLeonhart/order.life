@@ -1,0 +1,67 @@
+{
+ "pageid": 41420,
+ "ns": 860,
+ "title": "Item:Q8464",
+ "lastrevid": 307585,
+ "modified": "2026-12-27T08:15:51Z",
+ "type": "item",
+ "id": "Q8464",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John (father of Pope Stephen VI)"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Stephen VI"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8464$63764816-947C-4D02-A275-D995B1542E6E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0c27646fab9d7e07a1e652aaf34c31e274256ea9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1905,
+       "id": "Q1905"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8464$946CA7F6-747E-4118-966B-0809C2FACDF9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

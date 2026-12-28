@@ -1,0 +1,132 @@
+{
+ "pageid": 41599,
+ "ns": 860,
+ "title": "Item:Q8643",
+ "lastrevid": 308177,
+ "modified": "2026-12-27T09:32:10Z",
+ "type": "item",
+ "id": "Q8643",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "David Fabius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Laurent Fabius"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8643$10461E2E-F2C4-40D5-AA87-B0ADABE28D01",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "69c51b8788076c0f69760b8153168084da430f0c",
+     "datavalue": {
+      "value": "Q113676980",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8643$CDAD80B6-BE42-488E-8035-78CE6D7CC0B9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8784d50c6e8bc9953be751c98fd473dd34e1160b",
+     "datavalue": {
+      "value": {
+       "time": "+1978-07-31T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8643$BAFE0A3B-8365-4540-B96E-65F23940324A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1a354a4f2258abdae1cc681c408031989bd7f23a",
+     "datavalue": {
+      "value": {
+       "time": "+2022-09-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8643$5D0A820A-BD5B-4D63-B173-B97A39856138",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "9f4a3d0947d6f936478df797bcd3abdb8caa88b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2686,
+       "id": "Q2686"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8643$F29D352D-2048-4EDD-9823-1488ABA1A56C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

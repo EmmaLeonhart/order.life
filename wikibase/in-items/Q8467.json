@@ -1,0 +1,84 @@
+{
+ "pageid": 41423,
+ "ns": 860,
+ "title": "Item:Q8467",
+ "lastrevid": 308350,
+ "modified": "2026-12-27T09:54:56Z",
+ "type": "item",
+ "id": "Q8467",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Boccaccino di Chellino"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Giovanni Boccaccio"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8467$6A27648E-F625-41E0-8368-1A0645F538D1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "37b2d3b86926d52f86b58867e01368ba29015ff7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1919,
+       "id": "Q1919"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8467$F874857A-9CC9-430C-99D5-FE0AC3269302",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "74172ab4e800ccf21f0361f788011b3e24e8c836",
+     "datavalue": {
+      "value": "Q20652605",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8467$53D66516-885A-4A7D-AB92-6A791EA68B21",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

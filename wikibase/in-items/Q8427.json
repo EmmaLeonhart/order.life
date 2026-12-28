@@ -1,0 +1,84 @@
+{
+ "pageid": 41383,
+ "ns": 860,
+ "title": "Item:Q8427",
+ "lastrevid": 307427,
+ "modified": "2026-12-27T07:54:44Z",
+ "type": "item",
+ "id": "Q8427",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dong Junya"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Dong Zhuo"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8427$0DD74B53-AD09-4EDA-BBC0-006322D50BEA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "a6717bf52f0ba826a929da15c99ffea2b5ed4778",
+     "datavalue": {
+      "value": "Q108065196",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8427$9E03E0CB-AD49-43A5-9806-0E15C9AC3D03",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e23b076c1bbf6f419af57d663afd1ce2a97f581",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1615,
+       "id": "Q1615"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8427$AB1945F1-84AB-4704-BDA4-11F9755D4C17",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

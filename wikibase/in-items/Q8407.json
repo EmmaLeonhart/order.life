@@ -1,0 +1,132 @@
+{
+ "pageid": 41363,
+ "ns": 860,
+ "title": "Item:Q8407",
+ "lastrevid": 307407,
+ "modified": "2026-12-27T07:52:18Z",
+ "type": "item",
+ "id": "Q8407",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Martin D. Ginsburg"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American legal scholar (1932–2010)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8407$9BC82EE2-F50E-4EE1-9938-C0ACB05C44FC",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7946425b69b2995884f10286a8f5e920c5e3ecde",
+     "datavalue": {
+      "value": "Q6775247",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8407$FD63273B-3CB3-45D5-8C25-19B28B33F497",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7d6ad9206a2c42e467348dade1b1cedb863c6dd2",
+     "datavalue": {
+      "value": {
+       "time": "+1932-06-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8407$726DA33C-A0B0-4F4F-BC98-C0575256335F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1a6db15c1daae1869d11286f299bb7d837e0744d",
+     "datavalue": {
+      "value": {
+       "time": "+2010-06-27T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8407$8FA9ECCC-BD35-4ACC-AA58-DE862E1730C9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9da4bf6c053c2519f2a2f02ca867fe85ec424182",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2736,
+       "id": "Q2736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8407$07134A3F-FE7A-43A1-B6E4-990BF6B6313A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

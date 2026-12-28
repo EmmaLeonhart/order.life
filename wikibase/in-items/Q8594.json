@@ -1,0 +1,132 @@
+{
+ "pageid": 41550,
+ "ns": 860,
+ "title": "Item:Q8594",
+ "lastrevid": 308128,
+ "modified": "2026-12-27T09:26:07Z",
+ "type": "item",
+ "id": "Q8594",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "M. A. Wazed Miah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Bangladeshi physicist"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8594$05F4C824-97F2-4EF4-AE2F-31B3FCB1E313",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6168461e713ac2da60f4efbeb618c2c44ded2344",
+     "datavalue": {
+      "value": "Q6712366",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8594$BD7CF60C-4EEE-4C46-8BE9-D639B887100E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "59908b75e0f4a4bdaa32a3b77edac896599fe755",
+     "datavalue": {
+      "value": {
+       "time": "+1942-02-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8594$30A212E5-171A-4790-B2BB-E9EF52A831C1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c284f120d42b11a0ccd724dd9f72e57d8b067d8c",
+     "datavalue": {
+      "value": {
+       "time": "+2009-05-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8594$B51F0DAA-491B-47DD-9C18-F2CA89AA2C41",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "60dc59157cbb2a102e9364a0b02f7f931b0ea21c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2764,
+       "id": "Q2764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8594$97B081F9-52DE-404B-B28B-E99305623987",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,170 @@
+{
+ "pageid": 41524,
+ "ns": 860,
+ "title": "Item:Q8568",
+ "lastrevid": 308300,
+ "modified": "2026-12-27T09:47:25Z",
+ "type": "item",
+ "id": "Q8568",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xi Zhongxun"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese politician (1913-2002)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8568$A8508906-5810-4FDF-BD70-79262322BBEA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8861bd77f0f1384205b5f0bfe74a3d00798fe056",
+     "datavalue": {
+      "value": "Q301282",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8568$294D7348-D5C4-46A5-837E-E3FD05801D81",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ea53a87f091f1dd63585c67c297f8212cb48f76b",
+     "datavalue": {
+      "value": {
+       "time": "+1913-10-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8568$2E21D973-087B-46CF-A61B-08FE01EA52D9",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "00060212c14ac8ccd9232a0db7e2ba7f64c7c55c",
+     "datavalue": {
+      "value": {
+       "time": "+2002-05-24T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8568$62F1B7DD-FD23-415A-8153-5744794F3B74",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "600d0397fe033b47492cd19f6c62ea800da3017b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2645,
+       "id": "Q2645"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8568$34B75BEC-1635-4217-8970-4EE845E2C746",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "620eeb34fbf41659632d874c0ab7ff71ad12f814",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8626,
+       "id": "Q8626"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8568$F84F4121-9A0A-4232-B227-1F5E077E6957",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ed272d2eeba7ec61268886cd6313b7de74b4abd2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8635,
+       "id": "Q8635"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8568$BE93201D-F0F3-4D91-80C5-43B31E224D24",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

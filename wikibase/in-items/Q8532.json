@@ -1,0 +1,67 @@
+{
+ "pageid": 41488,
+ "ns": 860,
+ "title": "Item:Q8532",
+ "lastrevid": 307653,
+ "modified": "2026-12-27T08:24:03Z",
+ "type": "item",
+ "id": "Q8532",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Edgar Henry Wilkins"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Maurice Wilkins"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8532$8A23454B-8C0F-4002-8D4D-E6093D05D8AE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1aee129889eeb89d08e67313e032173f608ab7a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2454,
+       "id": "Q2454"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8532$BFE5517D-3D45-463C-9017-C80D427D028C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

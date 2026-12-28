@@ -1,0 +1,132 @@
+{
+ "pageid": 41545,
+ "ns": 860,
+ "title": "Item:Q8589",
+ "lastrevid": 308123,
+ "modified": "2026-12-27T09:25:30Z",
+ "type": "item",
+ "id": "Q8589",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Michel Trudeau"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "youngest son of Pierre Trudeau (1975–1998)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8589$9569972C-734E-49C5-ABD2-2CFF6680D000",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e0b8dbf385285633fae145fa4921fdbe957f5b74",
+     "datavalue": {
+      "value": "Q5232929",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8589$02401E80-664C-4DCC-B165-A157D85ECBA4",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "7f1abb0ad3a1fb8f97ef984b86a42281ee141594",
+     "datavalue": {
+      "value": {
+       "time": "+1975-10-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8589$6667D781-B9B5-425F-98CC-F84B824B6AF5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "84a5928bf63c1932ebf9ade81920ec6c87bb9f5d",
+     "datavalue": {
+      "value": {
+       "time": "+1998-11-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8589$001EF1A2-20A0-441E-A7A1-14F884AABA06",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "33bbc8ce121e563a047faec27fe0e9b680e0e8d7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8554,
+       "id": "Q8554"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8589$5A144F60-84A4-466A-ABB6-47D69909D9E7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

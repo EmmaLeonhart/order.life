@@ -1,0 +1,136 @@
+{
+ "pageid": 41495,
+ "ns": 860,
+ "title": "Item:Q8539",
+ "lastrevid": 307833,
+ "modified": "2026-12-27T08:45:51Z",
+ "type": "item",
+ "id": "Q8539",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stepan Fedorovich Mazepa"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Anna Politkovskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8539$7ACB9846-A319-4C35-9247-261CF4EC7BCC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "458328e06e9949b4967627713f5c65fa6ea5d980",
+     "datavalue": {
+      "value": {
+       "time": "+1927-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8539$D74CC97E-0401-489C-A6AD-4619E92780A0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8aabb4a0f99fd6da32accbcfa5cda95f66c52c2a",
+     "datavalue": {
+      "value": {
+       "time": "+2006-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8539$32B75FA8-24EB-4C9F-9919-4F02C27BDDB7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "30b64e24bc4b442518ad31b194d4d10ddb198a35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2590,
+       "id": "Q2590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8539$C5307766-B6EB-4F29-99E0-CFBE85692687",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8941c21d0176ade69924653e92b94fc5ce7ca051",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8540,
+       "id": "Q8540"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8539$7576A7AF-B58B-4F37-91AC-321066CAF88E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

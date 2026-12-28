@@ -1,0 +1,143 @@
+{
+ "pageid": 41331,
+ "ns": 860,
+ "title": "Item:Q8375",
+ "lastrevid": 307553,
+ "modified": "2026-12-27T08:11:30Z",
+ "type": "item",
+ "id": "Q8375",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Echidna"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "ancient Greek mythological monster, the mother of monsters"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8375$319AB08D-2464-4586-A8B0-4BC789A55280",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "72284a1cbb392c33b443f21d109bda538d53c537",
+     "datavalue": {
+      "value": "Q185670",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8375$E8775932-D659-466E-B503-4679CDF72FFA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "342555257472f1509ad871e456c0a39cacb4d0ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8374,
+       "id": "Q8374"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8375$A4547B80-1BDA-488F-845C-8BB2B53CB788",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4e680353d50f7daf555cba5bcb3e9eb13aeb0220",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8381,
+       "id": "Q8381"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8375$38E9648C-05DA-4BE7-ACBE-33FB80BBD5B0",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a10bb5eb419a26c7910da44b6e5392edda3de9b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1465,
+       "id": "Q1465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8375$0114EB76-F9B5-42B6-BD1D-D4B1E7CDDFA3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

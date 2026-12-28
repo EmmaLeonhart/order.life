@@ -1,0 +1,132 @@
+{
+ "pageid": 41562,
+ "ns": 860,
+ "title": "Item:Q8606",
+ "lastrevid": 308140,
+ "modified": "2026-12-27T09:27:34Z",
+ "type": "item",
+ "id": "Q8606",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Eugenia Brin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "researcher at Goddard Space Flight Center"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8606$17BA1DA2-9DCE-4FDA-9D6E-A5F52F691FFE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "54bc5f7332020e3f47309059e5fba83e8ba5cef4",
+     "datavalue": {
+      "value": "Q13377792",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8606$D3CB20D8-6A4A-4E3F-A87C-14B01D5D0696",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "2e0435e568deef935a22a45fb6b62e32cbca8530",
+     "datavalue": {
+      "value": {
+       "time": "+1949-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8606$CE7035BB-FC2F-4160-8352-9063396C8517",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "613ee069688db3b6d007f0a771dc62fa1f4fd12a",
+     "datavalue": {
+      "value": {
+       "time": "+2024-12-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8606$F9AD298B-4EB7-4A46-8242-434CBBAB088A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e4fc6e67c3a845d9fc77aed4689915455000c67c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2568,
+       "id": "Q2568"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8606$6966569B-3488-4D31-8C55-D2B3C58F7FA1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

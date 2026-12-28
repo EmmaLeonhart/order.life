@@ -1,0 +1,84 @@
+{
+ "pageid": 41360,
+ "ns": 860,
+ "title": "Item:Q8404",
+ "lastrevid": 307404,
+ "modified": "2026-12-27T07:51:55Z",
+ "type": "item",
+ "id": "Q8404",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ce Tecpatl Mixcoatl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ce Acatl Topiltzin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8404$A5FF4A03-8F56-4C9E-9707-266EDF53844B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "9c99deacfe37993cdb75a0a6407bdd1f97363310",
+     "datavalue": {
+      "value": "Q4846641",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8404$B31F97F6-F8ED-4DD2-8023-9F69F775EC5F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f78e5a1eb8a8f5ca5ea43e30567df5345b0acd17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1996,
+       "id": "Q1996"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8404$572A0055-E5EF-4BD9-BA29-0EA29BA9EC68",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41530,
+ "ns": 860,
+ "title": "Item:Q8574",
+ "lastrevid": 308108,
+ "modified": "2026-12-27T09:23:39Z",
+ "type": "item",
+ "id": "Q8574",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stanley Ann Dunham"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American anthropologist, mother of Barack Obama (1942–1995)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8574$63AA2071-20F1-4D74-AB75-2D9279EA57F0",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "022485a547377462f9e157700f2e5c4eff472f04",
+     "datavalue": {
+      "value": "Q766106",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8574$F1C0597F-7455-4138-81E7-3076514F7C60",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "98cb1a6d9960c57acdb86f60d8332c128facf9d8",
+     "datavalue": {
+      "value": {
+       "time": "+1942-11-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8574$75EAE5D5-5824-47B3-A3D7-695C43484A9F",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "a68c7b5e72ac13d89f15f8f06894c576541cfd44",
+     "datavalue": {
+      "value": {
+       "time": "+1995-11-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8574$5309DD28-94FF-4B58-B4A5-FB66BD7828EF",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e6ccbd8fa2eb02b31acb60403f45c9a3e315c0b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8571,
+       "id": "Q8571"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8574$314EDF1B-8C50-4128-ABFE-C4F2564C5E8C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "327d5b2750c8e6d86e654240fd80514eb55f52a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2609,
+       "id": "Q2609"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8574$3859BEB7-7ED9-4A2F-82D9-CF6D783C8112",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

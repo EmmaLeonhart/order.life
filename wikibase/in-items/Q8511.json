@@ -1,0 +1,88 @@
+{
+ "pageid": 41467,
+ "ns": 860,
+ "title": "Item:Q8511",
+ "lastrevid": 307783,
+ "modified": "2026-12-27T08:39:36Z",
+ "type": "item",
+ "id": "Q8511",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gu Shi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Yang Xiuqing"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8511$C797C98B-E95B-4886-B0CD-6416306F2864",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a4b64056fa0c9adc42173a55cd27eb7e03e9c8be",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2320,
+       "id": "Q2320"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8511$8606E081-2A5F-4BDD-A77D-212B380DEECA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fe70c0b95404ec6b07d4b1457952d8a6fea9da4e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8510,
+       "id": "Q8510"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8511$D8341F11-1898-4370-B67C-66B2C8312AC9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

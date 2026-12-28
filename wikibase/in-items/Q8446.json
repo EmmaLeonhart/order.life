@@ -1,0 +1,67 @@
+{
+ "pageid": 41402,
+ "ns": 860,
+ "title": "Item:Q8446",
+ "lastrevid": 307567,
+ "modified": "2026-12-27T08:13:41Z",
+ "type": "item",
+ "id": "Q8446",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tolmai"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Bartholomew"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8446$13064598-4F0E-44D1-A401-0F59A8737421",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "543e036cd2ddc6482377bda8e606a78b767ab47c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1679,
+       "id": "Q1679"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8446$47ACA679-40D8-4E3F-9D1F-A2710F20BDF4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

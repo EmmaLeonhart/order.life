@@ -1,0 +1,67 @@
+{
+ "pageid": 41454,
+ "ns": 860,
+ "title": "Item:Q8498",
+ "lastrevid": 307619,
+ "modified": "2026-12-27T08:19:54Z",
+ "type": "item",
+ "id": "Q8498",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elisha Hayyim ben Jacob"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Nathan of Gaza"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8498$35DDE16D-62CF-43E8-B5C4-C5EB204CF4DC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b54ef60d8167db3a6de6f79347b52e771e2089c9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2208,
+       "id": "Q2208"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8498$EC28D598-BEAE-4AD5-9127-172FFC23C945",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

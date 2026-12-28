@@ -1,0 +1,67 @@
+{
+ "pageid": 41426,
+ "ns": 860,
+ "title": "Item:Q8470",
+ "lastrevid": 307591,
+ "modified": "2026-12-27T08:16:32Z",
+ "type": "item",
+ "id": "Q8470",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aedesius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Margaret"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8470$E865D7E3-2C67-4D60-B81C-9CBF0FD527AE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "5d75f43592a50f72e4ae907f74da23119566d52b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1956,
+       "id": "Q1956"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8470$262C46B4-7217-461B-A49F-B2CCB088E1A1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

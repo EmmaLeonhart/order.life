@@ -1,0 +1,153 @@
+{
+ "pageid": 41580,
+ "ns": 860,
+ "title": "Item:Q8624",
+ "lastrevid": 308158,
+ "modified": "2026-12-27T09:29:51Z",
+ "type": "item",
+ "id": "Q8624",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Robert Trump"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American businessman (1948–2020)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8624$7DD796D2-54BE-48A2-BE58-4229CD3F3DD6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "36554dbac9a0ea65e0847a4b53856d8a6263e68e",
+     "datavalue": {
+      "value": "Q28748031",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8624$3BC46F40-B228-4E0B-9A5B-F2595E586212",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f23e098422eae4093db883b188721deadb10a745",
+     "datavalue": {
+      "value": {
+       "time": "+1948-08-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8624$2A76C335-B695-429E-A3BE-D696B0F23AA8",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e29205c7f819a3b52239fe3146a439518bb596a9",
+     "datavalue": {
+      "value": {
+       "time": "+2020-08-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8624$0CD55C69-581C-4638-BDFC-83159FF965A1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "28c13facd4674d06c59d0b3d9c14d5daf4c3e759",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8584,
+       "id": "Q8584"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8624$C80E0061-04AD-4584-B90D-7CA3C7DF385D",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "93207ecddf6bbc0adc320bab4fbd703c55ba44bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8620,
+       "id": "Q8620"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8624$97170861-3F22-4D2F-B5F9-D96598C0EA49",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

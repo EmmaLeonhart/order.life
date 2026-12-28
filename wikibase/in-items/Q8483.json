@@ -1,0 +1,67 @@
+{
+ "pageid": 41439,
+ "ns": 860,
+ "title": "Item:Q8483",
+ "lastrevid": 307604,
+ "modified": "2026-12-27T08:18:05Z",
+ "type": "item",
+ "id": "Q8483",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Rufinus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Sylvester"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8483$19E1F43F-185B-428D-922A-834633EB0D97",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f089bfd84f141022e900f2a70d23e4b60cf4a514",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2067,
+       "id": "Q2067"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8483$562477BC-D6E6-45E2-9327-E950FE790C2C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

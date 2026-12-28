@@ -1,0 +1,88 @@
+{
+ "pageid": 41393,
+ "ns": 860,
+ "title": "Item:Q8437",
+ "lastrevid": 307677,
+ "modified": "2026-12-27T08:26:58Z",
+ "type": "item",
+ "id": "Q8437",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Charsani"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Valmiki"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8437$852B06CE-AA3C-4CE4-B5A0-E621A4D35FDD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ad1ff13b7799a246104843c651420a5187802795",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1363,
+       "id": "Q1363"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8437$1E282425-91A3-46BB-8983-8722D03838D3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "f51cb20f5bc70e1b2af5196257866caca8e52376",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8436,
+       "id": "Q8436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8437$2FFB04B6-A6EE-4C8D-A0A4-30B34CE67019",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

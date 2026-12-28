@@ -1,0 +1,153 @@
+{
+ "pageid": 41583,
+ "ns": 860,
+ "title": "Item:Q8627",
+ "lastrevid": 308329,
+ "modified": "2026-12-27T09:50:53Z",
+ "type": "item",
+ "id": "Q8627",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Edwin Eugene Aldrin Sr."
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "United States Army officer and aviator"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8627$473B455E-6B7E-4E6A-8C4F-C9722052B895",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "de6a24fb94c683c97e5971f83816ac19537ca784",
+     "datavalue": {
+      "value": "Q58176045",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8627$DD707EBC-AFD6-4B84-8D6E-B6A83D7073E0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0449416dea6e8d23628cfb5953a35d84f55782c9",
+     "datavalue": {
+      "value": {
+       "time": "+1896-04-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8627$B0EB4DB2-01C8-4FDD-B5D2-8876A2303D90",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "e337e6121018f195bb405c899f6e8cfcd4ee0bfb",
+     "datavalue": {
+      "value": {
+       "time": "+1974-12-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8627$2A30E4C6-6578-4577-BBE9-BAEB1F4BB8CB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "74de7f718bb5dc8a9482975e2e40c316b9a79dd1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2483,
+       "id": "Q2483"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8627$7E2BA62C-893F-444F-A613-51333C116D0A",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0c20642f82148712d6866953896ed13841a56689",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8652,
+       "id": "Q8652"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8627$CBAC746F-513A-4E88-A491-0AFD4820838E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

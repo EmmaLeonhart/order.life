@@ -1,0 +1,67 @@
+{
+ "pageid": 41478,
+ "ns": 860,
+ "title": "Item:Q8522",
+ "lastrevid": 307643,
+ "modified": "2026-12-27T08:22:48Z",
+ "type": "item",
+ "id": "Q8522",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Samuel Robbins Church"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Alonzo Church"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8522$699BF827-BEF8-49A6-AC74-E5ABF8DDE4F9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d98583a299874f6c0a6b73716f03707e617d5026",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2418,
+       "id": "Q2418"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8522$9C10B5E3-EB21-4B41-933C-DBD58E1412E2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

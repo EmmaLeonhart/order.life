@@ -1,0 +1,153 @@
+{
+ "pageid": 41514,
+ "ns": 860,
+ "title": "Item:Q8558",
+ "lastrevid": 308291,
+ "modified": "2026-12-27T09:46:18Z",
+ "type": "item",
+ "id": "Q8558",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Horst Kasner"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "German theologian and father of Angela Merkel (1926–2011)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8558$25DFDCD0-3808-44BC-B7A8-F3218C699200",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3fac56323cb0c1b8c5355f1bb97eac07f1f929e6",
+     "datavalue": {
+      "value": "Q70045",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8558$925F9261-FB64-4104-929E-A6DDD0602148",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "fb606bf523bf0c05c014653f82b83e07316aa1a3",
+     "datavalue": {
+      "value": {
+       "time": "+1926-08-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8558$54A1310F-4CCE-481C-B876-F85F3D5E93EA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b723c853877fcaa19cabdb47fbb99b5d74bf3f19",
+     "datavalue": {
+      "value": {
+       "time": "+2011-09-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8558$B64F7311-CDBC-4355-B122-7D231296495D",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7519f5617918b1b868e685e74bb781ef96774c40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2585,
+       "id": "Q2585"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8558$12595D98-3E87-48E9-B83A-13C4F9E58C3C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6a5b40e50d3c7abe5efe77983980e5d734a4e345",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8607,
+       "id": "Q8607"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8558$858472C4-F69D-486A-973D-C8EC9ED76229",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

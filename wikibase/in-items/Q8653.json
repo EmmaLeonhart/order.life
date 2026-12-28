@@ -1,0 +1,129 @@
+{
+ "pageid": 41609,
+ "ns": 860,
+ "title": "Item:Q8653",
+ "lastrevid": 308335,
+ "modified": "2026-12-27T09:51:37Z",
+ "type": "item",
+ "id": "Q8653",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mildred Agnes Martinez"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Pope Leo XIV"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8653$497AFD3C-D9F3-4112-BE04-99BFB5D63E67",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "380184b644d08d60638775ffdd92a4df01585781",
+     "datavalue": {
+      "value": "Q134397053",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8653$D5324368-45C4-4373-917F-B0FDB2151BD3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "43fcdf6f599412e9a2f09fea7163c390e1f32809",
+     "datavalue": {
+      "value": {
+       "time": "+1990-06-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8653$A6E87F1E-FCDE-42C6-AB6F-38C33291A4B4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9d89084e0135ae21916553910430a93485d6f08a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2770,
+       "id": "Q2770"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8653$F27316B2-291C-4783-BB01-0A0EAA678814",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ddec1d51f20e4a54fa32b9713750ff1198409a29",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8654,
+       "id": "Q8654"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8653$15BED396-807E-4B16-A71D-4115EF3F0781",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

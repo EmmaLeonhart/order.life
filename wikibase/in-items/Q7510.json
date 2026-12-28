@@ -2,8 +2,8 @@
  "pageid": 40466,
  "ns": 860,
  "title": "Item:Q7510",
- "lastrevid": 305055,
- "modified": "2026-12-27T02:54:13Z",
+ "lastrevid": 308338,
+ "modified": "2026-12-27T09:52:19Z",
  "type": "item",
  "id": "Q7510",
  "labels": {
@@ -103,6 +103,88 @@
     },
     "type": "statement",
     "id": "Q7510$E38B030C-DD32-4114-A164-255EC23E4651",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "7619c6ca891789cd2146f4efb7a16297a22ff042",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7436,
+       "id": "Q7436"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q7510$154DA6BD-3F43-4357-81E3-CACBFBEE87B4",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "71db12334e07ff60d4aa2045ac82180284ce42bf",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7571,
+       "id": "Q7571"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q7510$9C069541-18DA-4FA1-9453-EEEB7ADCF8E5",
     "rank": "normal"
    }
   ]

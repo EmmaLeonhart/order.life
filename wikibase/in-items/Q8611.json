@@ -1,0 +1,153 @@
+{
+ "pageid": 41567,
+ "ns": 860,
+ "title": "Item:Q8611",
+ "lastrevid": 308145,
+ "modified": "2026-12-27T09:28:15Z",
+ "type": "item",
+ "id": "Q8611",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Khin Kyi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Burmese politician and diplomat (1912-1988)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8611$96BA1403-7F19-4B85-A342-010ACE1ACD99",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "6876cfe94b4b87192a52fa890d7fb7f6249e934a",
+     "datavalue": {
+      "value": "Q16012101",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8611$DC37A3B0-69FF-48FB-9716-31DEBF812A82",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "abb11619482ec58ffed95b24fd695fe72ff4fca0",
+     "datavalue": {
+      "value": {
+       "time": "+1912-04-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8611$48F51BCD-5620-48F2-A123-3671DD8FDD9A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d9e192d105a3e0eb5d25bc09aac8da93ca8c7bdc",
+     "datavalue": {
+      "value": {
+       "time": "+1988-12-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8611$48E56B46-743D-44DD-9CAC-F226F9AF60AA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5b84ec8cdff09d0500e814cf33d19118e98e4c39",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8564,
+       "id": "Q8564"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8611$F7415D93-7CEE-4A91-AE5D-ED36A3A7BE04",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "de08477701585a2c6e2ff388586a8489c1169dfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2690,
+       "id": "Q2690"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8611$78400DA7-4739-464D-A4D3-E33475C846D7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

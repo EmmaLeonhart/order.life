@@ -1,0 +1,126 @@
+{
+ "pageid": 41342,
+ "ns": 860,
+ "title": "Item:Q8386",
+ "lastrevid": 307386,
+ "modified": "2026-12-27T07:49:40Z",
+ "type": "item",
+ "id": "Q8386",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jochebed"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "biblical figure, mother of Moses"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8386$207C30AD-8C26-40AF-9E50-22DF41C8983D",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "d5970ce7c60861275e6d8055c6c03358656a7e4e",
+     "datavalue": {
+      "value": "Q594805",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8386$45FECDCC-D3C7-4CF7-B794-13B49DB772D0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "fa402ec68fc68d6736352f8ab4594f9819280549",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8384,
+       "id": "Q8384"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8386$6D2D08F8-C068-4814-94AE-9BE795D0FEDE",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "8a0abb62daf908ca8e8c4c55a49d1a5938c01a64",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1296,
+       "id": "Q1296"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8386$E1FF441A-3B01-427B-B5C9-4B9FCFF6B1E3",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b6485dff8cb894250bd4054a9182d29279bec1a8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 819,
+       "id": "Q819"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8386$3906A197-DD69-435E-A211-24E8C684859E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

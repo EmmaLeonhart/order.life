@@ -1,0 +1,147 @@
+{
+ "pageid": 41330,
+ "ns": 860,
+ "title": "Item:Q8374",
+ "lastrevid": 307555,
+ "modified": "2026-12-27T08:11:54Z",
+ "type": "item",
+ "id": "Q8374",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "chimera"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mythical or fictional animal with parts taken from various animals"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8374$65277857-43DF-4874-8CFF-6EC68183E600",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "032cef0586d112ce519eefa0e9028d9072ee4324",
+     "datavalue": {
+      "value": "Q182790",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8374$C2856594-2B27-4E90-803A-AC5E65B4436F",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "85618831a715f9144f7609afc65ce997622b2223",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8373,
+       "id": "Q8373"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8374$8FA5BD6D-25B2-4586-871B-A16FFEDAF025",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a10bb5eb419a26c7910da44b6e5392edda3de9b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1465,
+       "id": "Q1465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8374$BDB2E10D-E097-4B99-8CBE-A1251A42F86A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4cb1fbd02972e0c0448f055433835f6d24e564a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8375,
+       "id": "Q8375"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8374$6CC9E596-6620-49EA-8201-536F47F5F5C0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

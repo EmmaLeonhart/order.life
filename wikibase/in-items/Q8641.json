@@ -1,0 +1,132 @@
+{
+ "pageid": 41597,
+ "ns": 860,
+ "title": "Item:Q8641",
+ "lastrevid": 308175,
+ "modified": "2026-12-27T09:31:55Z",
+ "type": "item",
+ "id": "Q8641",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Ebenezer Brown"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Gordon Brown"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8641$C5ACE217-30B4-45F8-B6CF-64BAFB422B62",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f9cf11fe68522068c6bfc77efc4dc1d8cdbebf36",
+     "datavalue": {
+      "value": "Q108840908",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8641$BAF3A159-5011-4ACC-B404-FF4BA8A0AF86",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bee77364beaec981cf0c80903bf09a7d49d6421c",
+     "datavalue": {
+      "value": {
+       "time": "+1914-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8641$A773E845-C14C-42D9-8E0B-B8C7391562B5",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "1f927f01f7858434dedc1c0906f836090be1c2fc",
+     "datavalue": {
+      "value": {
+       "time": "+1998-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8641$A86EDB84-00E1-4B2D-BA42-79265B335947",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "0de30159fdda70a73d6d9f27a3121d101bbb63f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2603,
+       "id": "Q2603"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8641$B322AFA3-D31D-4976-9032-6B12FB4B5AB2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

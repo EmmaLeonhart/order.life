@@ -1,0 +1,153 @@
+{
+ "pageid": 41589,
+ "ns": 860,
+ "title": "Item:Q8633",
+ "lastrevid": 308332,
+ "modified": "2026-12-27T09:51:14Z",
+ "type": "item",
+ "id": "Q8633",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cora Singer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Austrian psychiatrist, mother of philosopher Peter Singer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8633$82367D32-A24A-44C0-BB75-0FB3CF0C7B08",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c28b2055c86da7135c0169c241cbc85ff0cbea1c",
+     "datavalue": {
+      "value": "Q94731547",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8633$5AE79CDE-7C38-40AC-9C41-63411FA1D549",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "0d9d0fd9f0834ff8e0e21ffc0b12f364da785ff4",
+     "datavalue": {
+      "value": {
+       "time": "+1907-12-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8633$1C26589F-6BFD-42E8-B647-7C7392EDDCA6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8ad15b06989cb6a70f8899b9b917a6ad5c423f1d",
+     "datavalue": {
+      "value": {
+       "time": "+2000-08-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8633$AA32AC8E-E776-4418-9C00-BF41C0D5B247",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "20e531e7a119f5b0b156a5184ec472efd87773fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2675,
+       "id": "Q2675"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8633$4A3C4AC5-FB3F-4DDB-9BB3-BC002AD04BA1",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9a5b9143e7d5458c5c89f594724646132c73a0d0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8651,
+       "id": "Q8651"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8633$D4439094-20CF-4D32-A829-782E510E9894",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

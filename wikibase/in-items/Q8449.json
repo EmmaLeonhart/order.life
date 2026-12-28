@@ -1,0 +1,88 @@
+{
+ "pageid": 41405,
+ "ns": 860,
+ "title": "Item:Q8449",
+ "lastrevid": 307875,
+ "modified": "2026-12-27T08:51:52Z",
+ "type": "item",
+ "id": "Q8449",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Naucrates"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Euclid"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8449$3CB4BF94-FF79-42A0-9B9E-926C00D3C3EE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3a111a5187a2229d1f934ddae1b4d2fa0a77b6fc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1742,
+       "id": "Q1742"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "9d9415ba1829aee293ce7b37ec47cf037261964a",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8371,
+         "id": "Q8371"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8449$E6C193B7-7A46-499D-A662-23C8CF5E0012",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

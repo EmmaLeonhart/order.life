@@ -1,0 +1,88 @@
+{
+ "pageid": 41490,
+ "ns": 860,
+ "title": "Item:Q8534",
+ "lastrevid": 307822,
+ "modified": "2026-12-27T08:44:33Z",
+ "type": "item",
+ "id": "Q8534",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Elizabeth Crowdy"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Oswald Avery"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8534$CA806430-7101-485C-9BF1-D2145F715EDE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c9702dde286f991db3231b7a53a299cb864f04b3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2457,
+       "id": "Q2457"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8534$4805EB32-BDBD-475C-8897-ED836AAF124E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "3aef7ca5a0ccc66bf5396279e8dad112865ba703",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8533,
+       "id": "Q8533"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8534$0286FF5D-7754-4F0B-8D9B-9662B4FB49B2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

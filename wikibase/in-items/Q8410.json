@@ -1,0 +1,84 @@
+{
+ "pageid": 41366,
+ "ns": 860,
+ "title": "Item:Q8410",
+ "lastrevid": 307410,
+ "modified": "2026-12-27T07:52:39Z",
+ "type": "item",
+ "id": "Q8410",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xochitl"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Toltec queen"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8410$68D5B37C-1EC6-45A1-9449-330EA0F23FB8",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "afc2a84193010e68e86e810850d69a0430085502",
+     "datavalue": {
+      "value": "Q8044887",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8410$282B4E0D-8ABC-4BE8-B099-C41C4486AF95",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "f78e5a1eb8a8f5ca5ea43e30567df5345b0acd17",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1996,
+       "id": "Q1996"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8410$D6AE3ACE-D9A0-442E-ADD0-2281AA5A3840",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

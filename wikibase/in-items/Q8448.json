@@ -1,0 +1,67 @@
+{
+ "pageid": 41404,
+ "ns": 860,
+ "title": "Item:Q8448",
+ "lastrevid": 307569,
+ "modified": "2026-12-27T08:13:56Z",
+ "type": "item",
+ "id": "Q8448",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ammonius"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Arius"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8448$8778DD4C-8E1C-4D6B-8432-921CA546C1A7",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "505e5223e13c4bf6a7e926ab462851474741d53e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1684,
+       "id": "Q1684"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8448$68DD0D6C-FC80-45D4-AAA8-093FDE5AF637",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

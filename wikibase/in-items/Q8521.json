@@ -1,0 +1,67 @@
+{
+ "pageid": 41477,
+ "ns": 860,
+ "title": "Item:Q8521",
+ "lastrevid": 307642,
+ "modified": "2026-12-27T08:22:39Z",
+ "type": "item",
+ "id": "Q8521",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Syed Saadat Ali"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Amir Ali"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8521$6393B6B7-A884-4176-A7D7-981D008A3872",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "50439140d429bafe66599d2d08a3ff33ed23c3d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2410,
+       "id": "Q2410"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8521$B720B5B9-4AED-4300-93CF-FE6A71151CDE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

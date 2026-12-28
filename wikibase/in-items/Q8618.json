@@ -1,0 +1,153 @@
+{
+ "pageid": 41574,
+ "ns": 860,
+ "title": "Item:Q8618",
+ "lastrevid": 308152,
+ "modified": "2026-12-27T09:29:05Z",
+ "type": "item",
+ "id": "Q8618",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Putina"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Vladimir Putin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8618$475F982B-BA44-4FF1-BC0E-00EFB75CB762",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "83fcda021ca395bc7ff239c01b36fc906861e029",
+     "datavalue": {
+      "value": "Q19300864",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8618$699541CE-408B-4D9B-93EE-BC5EE329300C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "bf1833864433e2157049b4a84e2b15075c5a1cf4",
+     "datavalue": {
+      "value": {
+       "time": "+1911-10-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8618$7695EC50-C325-4CB6-AEDE-D9C69587FF1E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "512507ac230d526905f1df573b54124f2c449c15",
+     "datavalue": {
+      "value": {
+       "time": "+1998-07-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8618$4B299ACB-5F76-4FB1-A406-DA38E432D8F0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "ef45fe25d1684f3c1f4a93e6625c64c2f0092957",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8617,
+       "id": "Q8617"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8618$8F1C27F4-01E3-4660-9C23-B26220B890D1",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ef7f9322fe346885d4113f6be56e3986283098c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2537,
+       "id": "Q2537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8618$F7AE89D9-F60C-45E1-B585-BB5A3F835273",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

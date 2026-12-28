@@ -1,0 +1,153 @@
+{
+ "pageid": 41509,
+ "ns": 860,
+ "title": "Item:Q8553",
+ "lastrevid": 308286,
+ "modified": "2026-12-27T09:45:42Z",
+ "type": "item",
+ "id": "Q8553",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Septimius Severus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Roman emperor from 193 to 211"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8553$775A3996-637A-4FF8-BA0B-ADB9DA5C4E7F",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "75af380fb74e305ab04e4f0abb55f9894f74684d",
+     "datavalue": {
+      "value": "Q1442",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8553$AF111DF8-3AE0-4B06-8821-19DCD583C287",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f549d46685a43ec4827e72f55882e5e95e70c943",
+     "datavalue": {
+      "value": {
+       "time": "+0146-04-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8553$E4759C3E-BBC0-432E-BBF1-91A486453CF2",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "067dd12b6d074edcfc4f19af12949f1e48546b21",
+     "datavalue": {
+      "value": {
+       "time": "+0211-02-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8553$CA454D9F-E075-4B0B-84EB-E30B16B2A88C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "758eaf1df74c31742b53a1c517b6e6ff231357b1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 7333,
+       "id": "Q7333"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8553$A8D138E0-4ED1-4F37-8BCC-69E443FBC54F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "7d6404769d9a0eb831acd97ff6e90e7392fe7207",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8565,
+       "id": "Q8565"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8553$CB09A78B-DB9A-4699-A853-4E8A3713F536",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

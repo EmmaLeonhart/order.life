@@ -1,0 +1,108 @@
+{
+ "pageid": 41372,
+ "ns": 860,
+ "title": "Item:Q8416",
+ "lastrevid": 307416,
+ "modified": "2026-12-27T07:53:26Z",
+ "type": "item",
+ "id": "Q8416",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nefyod Kuzmich Minin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Kuzma Minin"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8416$401A8316-F40C-413E-A78E-DB22DD7C60C1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3273b4efe2c9c8d937a72d4900883901d31e070a",
+     "datavalue": {
+      "value": "Q16676527",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8416$C27D6D3D-DA22-430B-99C5-AC64CC0F1DD1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d52acf129f758c32731f9e53185a32d387ddc104",
+     "datavalue": {
+      "value": {
+       "time": "+1632-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8416$6BDCB1D8-CD2D-4416-930D-96062FBB5BF5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "073555590e7a13eaeb8dd2b2061eb5b94db908a2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2170,
+       "id": "Q2170"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8416$33ACD5C9-E369-4819-9479-38A79F9CB115",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,112 @@
+{
+ "pageid": 41486,
+ "ns": 860,
+ "title": "Item:Q8530",
+ "lastrevid": 307816,
+ "modified": "2026-12-27T08:43:50Z",
+ "type": "item",
+ "id": "Q8530",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nellie Peters"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of John Humphrey"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8530$2C88EC3E-D792-4186-AE31-C9004A7F0AEF",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "54d94b676e8c56e6cd7f1c4888ff3f472322a485",
+     "datavalue": {
+      "value": {
+       "time": "+1916-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8530$7425F924-5958-434E-BBDA-B4BDE34D66AC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4ca1794081434eadbc2f74e60daf4acbeeb2caab",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2446,
+       "id": "Q2446"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8530$FD321567-626A-41ED-9E87-D44F78D311BC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "28aecfdb9a141c4b40303062a9c4b507080a8ef4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8529,
+       "id": "Q8529"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8530$E69608BF-909F-4894-94F8-01A66D5AE8DF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

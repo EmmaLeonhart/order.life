@@ -1,0 +1,84 @@
+{
+ "pageid": 41350,
+ "ns": 860,
+ "title": "Item:Q8394",
+ "lastrevid": 307394,
+ "modified": "2026-12-27T07:50:42Z",
+ "type": "item",
+ "id": "Q8394",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ilmatar"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "goddess in Finnish mythology"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8394$CD7E2483-3878-42A4-90EB-C93BE7060F63",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8bae0f334cdfa650d7b46e0a06185e22ebea212e",
+     "datavalue": {
+      "value": "Q1543077",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8394$B2367356-4DA2-4075-96FF-7CBA2B27525F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9b55d152348c6f1d5e17fcab8f047dbb1cf355ba",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1236,
+       "id": "Q1236"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8394$6788889B-7207-4F23-8186-B948971AF88B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

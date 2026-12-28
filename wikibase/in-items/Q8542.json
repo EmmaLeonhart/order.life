@@ -1,0 +1,136 @@
+{
+ "pageid": 41498,
+ "ns": 860,
+ "title": "Item:Q8542",
+ "lastrevid": 307838,
+ "modified": "2026-12-27T08:46:29Z",
+ "type": "item",
+ "id": "Q8542",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gertrude Maude Coghill"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Peter Higgs"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8542$6A9506EE-F29F-45F0-B3BC-9971D334BC02",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "29fbb1532fd64b153291fda98ab1346017f6af09",
+     "datavalue": {
+      "value": {
+       "time": "+1895-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8542$9F2C4E57-D23E-4BB7-A6DC-B0166DF19126",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "68fb592db8a31cce3be55b924562981d64fa12d6",
+     "datavalue": {
+      "value": {
+       "time": "+1969-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8542$3E3D870A-1C09-4E6C-A705-613CEBDB5B31",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4c5858249c24071caa4d31667e20d5e9fed7c6f7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2641,
+       "id": "Q2641"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8542$3069EB03-03E4-4510-B2D9-C9681E0251AC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "11b8be9bd577e3968f12d5966c28ca9b75e1d9f4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8541,
+       "id": "Q8541"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8542$745827CF-2412-47CA-95DF-0A1DA573CEBE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

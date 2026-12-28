@@ -1,0 +1,153 @@
+{
+ "pageid": 41336,
+ "ns": 860,
+ "title": "Item:Q8380",
+ "lastrevid": 307444,
+ "modified": "2026-12-27T07:56:50Z",
+ "type": "item",
+ "id": "Q8380",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Favila of Asturias"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Asturian king"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8380$4E2151BC-9AFC-4DA6-8F36-3E840EF75EA1",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "3290d5cb1fb9cf394b2268cfc0c93b54a7b0bb32",
+     "datavalue": {
+      "value": "Q333648",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8380$9083A690-B99F-4000-B96C-EA71733F4E9B",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "43a48b4946c0df7f4e74a2be76cf6ea8b1389fa0",
+     "datavalue": {
+      "value": {
+       "time": "+0700-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 8,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8380$C9953E95-C12B-4E54-B157-843F8747521A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7055b5f9e648e0cc01fba66f4dcd6959af4494e6",
+     "datavalue": {
+      "value": {
+       "time": "+0739-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8380$B5348FA6-14C0-4E5B-BF3A-6246B2B5E254",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "0971e79c87ce5d23fd5708b00a8db53c47f09848",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1983,
+       "id": "Q1983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8380$75BBCFFF-4B13-4523-BAAC-E40A5048D86A",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "917a4fdcd47b9d7bf7fabaf592d1874a702134c6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8405,
+       "id": "Q8405"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8380$B38C389D-2B7C-4B02-A1A7-34A946C14DD0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

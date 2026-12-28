@@ -1,0 +1,136 @@
+{
+ "pageid": 41481,
+ "ns": 860,
+ "title": "Item:Q8525",
+ "lastrevid": 307807,
+ "modified": "2026-12-27T08:42:44Z",
+ "type": "item",
+ "id": "Q8525",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "John Amos Snyder"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Betty Snyder"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8525$1CAB8D78-EB26-40CC-A918-F60AD44F80FD",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "ec1e9414572f180d034858a6e68bb9f6356161e1",
+     "datavalue": {
+      "value": {
+       "time": "+1884-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8525$E6F56C78-0B8E-4E19-8C29-90AD6C91946E",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "cf1178066610123aec83492978b2be8f1426c541",
+     "datavalue": {
+      "value": {
+       "time": "+1963-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8525$5B9E653E-E174-48B6-A031-7B16258D4593",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "653db0be1aef1628daa4583ea7f7e5742f1496e6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2431,
+       "id": "Q2431"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8525$74204FC2-18C7-49C2-8CB7-1D8E5EE6BF9B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "67a8e40b6803737121d7429343faaa310b2011a0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8526,
+       "id": "Q8526"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8525$CAC7A550-C2CC-4637-8ECD-658DE48C7453",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

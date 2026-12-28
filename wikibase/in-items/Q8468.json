@@ -1,0 +1,88 @@
+{
+ "pageid": 41424,
+ "ns": 860,
+ "title": "Item:Q8468",
+ "lastrevid": 307720,
+ "modified": "2026-12-27T08:32:11Z",
+ "type": "item",
+ "id": "Q8468",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Brunellesco di Lippo Lapi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Brunelleschi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8468$DA80C5AD-9057-4484-ADF4-C04793629F67",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6a6ea92d965b303488dce53a40ec3c7ac5ea1806",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1937,
+       "id": "Q1937"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8468$0606EE5F-CC88-4683-B05D-3303244C3CEE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c7a44d5405241504c8a3b9fd9ad68751b62cdca8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8469,
+       "id": "Q8469"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8468$DF1099EA-4124-475D-A72A-67D2A38D268F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

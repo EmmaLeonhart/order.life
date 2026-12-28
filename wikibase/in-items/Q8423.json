@@ -1,0 +1,153 @@
+{
+ "pageid": 41379,
+ "ns": 860,
+ "title": "Item:Q8423",
+ "lastrevid": 307423,
+ "modified": "2026-12-27T07:54:16Z",
+ "type": "item",
+ "id": "Q8423",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Assaf Ramon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Israeli fighter pilot (1988-2009)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8423$29F1B101-F0F5-47E9-A1A5-909C0F0EA8D9",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "daff7f6fbd02a8f8dd8a09ca75c70f9a8232b7bd",
+     "datavalue": {
+      "value": "Q47506109",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8423$5F747BC9-0CDC-4F73-8C3D-6899B783BB32",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1422672846e0aae44751d15d761eeec314f98ca2",
+     "datavalue": {
+      "value": {
+       "time": "+1988-02-10T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8423$EA259C8A-9414-4EB0-9FFD-F2AEB0BAED34",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "d2711275e695c0ac9297a4820144b78c0320d318",
+     "datavalue": {
+      "value": {
+       "time": "+2009-09-13T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8423$9DE56233-F021-4E75-BE59-D619679C2E17",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "15d0539b63c8c5b1a143e206df3c378ff445ea89",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8421,
+       "id": "Q8421"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8423$158F464D-F94A-41DB-96D4-B763146F0556",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "27e7bbceef9a930ce93034523246238979c4db30",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2551,
+       "id": "Q2551"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8423$C91DAB93-2EE5-405C-A720-C40B20F39743",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

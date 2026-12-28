@@ -1,0 +1,67 @@
+{
+ "pageid": 41409,
+ "ns": 860,
+ "title": "Item:Q8453",
+ "lastrevid": 307574,
+ "modified": "2026-12-27T08:14:32Z",
+ "type": "item",
+ "id": "Q8453",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Abu al-Qasim Ahmad ibn Rushd"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ibn Rushd"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8453$FB0A63BC-DBE2-4D05-B879-617DF2DB0CE8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ee9c7d7424d5d90e714efa70c8f06fc57705b708",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1751,
+       "id": "Q1751"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8453$21CC1E19-02F4-44DE-9E0B-8EC4B47CE65C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

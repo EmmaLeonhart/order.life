@@ -1,0 +1,84 @@
+{
+ "pageid": 41504,
+ "ns": 860,
+ "title": "Item:Q8548",
+ "lastrevid": 308351,
+ "modified": "2026-12-27T09:55:02Z",
+ "type": "item",
+ "id": "Q8548",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Nachman of Horodenka"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "grandfather of Nachman of Breslov"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8548$541171AB-B1D4-4E0C-8731-CF8F895874E0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c8965f783bff0520aa74628bf92d4e7f636fc637",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8501,
+       "id": "Q8501"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8548$08B6BDEE-3369-42A6-BFEF-1658384D62BE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1769cf3bd7d06c50e393a522d5f2b535938b6a37",
+     "datavalue": {
+      "value": "Q6791156",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8548$43B8B744-2807-4F02-B923-C420132663E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41591,
+ "ns": 860,
+ "title": "Item:Q8635",
+ "lastrevid": 308169,
+ "modified": "2026-12-27T09:31:11Z",
+ "type": "item",
+ "id": "Q8635",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Xi Heping"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "daughter of Xi Zhongxun (1938–1968)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8635$A791F188-F74C-4456-A9AB-F58A7CE2690A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "34ecb3af978e3ebec761f87a6e808a7f77c29b73",
+     "datavalue": {
+      "value": "Q104837711",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8635$32D8784C-08AD-45E3-9EBB-5E373CCE9423",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "61e109994fbeadd5cd696d7d725389a9a94493dc",
+     "datavalue": {
+      "value": {
+       "time": "+1938-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8635$A0DA47D0-764E-4714-A938-5DDDBA80D984",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2e691f8016d345e029175d3af1382d9edfe47b00",
+     "datavalue": {
+      "value": {
+       "time": "+1968-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8635$C32DFB2D-C5B1-498E-A0AA-49FEFC5A9903",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "4ee3bf6c91a9966e6b3950d3009572c7e548b3d2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8568,
+       "id": "Q8568"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8635$67A958AF-253F-44CD-B567-E65C72AA10E1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

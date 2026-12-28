@@ -1,0 +1,108 @@
+{
+ "pageid": 41386,
+ "ns": 860,
+ "title": "Item:Q8430",
+ "lastrevid": 307430,
+ "modified": "2026-12-27T07:55:06Z",
+ "type": "item",
+ "id": "Q8430",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ziya al-Din Yusuf"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "son of Jami"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8430$11EB0248-F902-4EA7-A5A8-B3C004CA1066",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b99b70e38c7eafe7a69fc9a903e4e4a51e53e7b0",
+     "datavalue": {
+      "value": "Q125591433",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8430$1E4A998B-450A-4B1A-89F5-D9B281A04859",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "50bc7fdddd7f1a6d7d42f6d9d5f159dafd7033a9",
+     "datavalue": {
+      "value": {
+       "time": "+1513-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8430$E0B8AE90-8D76-47CE-852B-00905A576A8D",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "1177fa4e0835d4c72629c944a109c883cda7f7e8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1927,
+       "id": "Q1927"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8430$1DDE5403-CDC9-421D-B583-D7518BA8D7FE",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

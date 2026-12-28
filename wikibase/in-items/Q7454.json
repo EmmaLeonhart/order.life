@@ -1,25 +1,46 @@
 {
- "pageid": 40410,
+ "pageid": 29988,
  "ns": 860,
- "title": "Item:Q7454",
- "lastrevid": 304999,
- "modified": "2026-12-27T02:47:25Z",
+ "title": "Item:Q1257",
+ "lastrevid": 307259,
+ "modified": "2026-12-27T07:30:08Z",
+ "redirects": {
+  "from": "Q7454",
+  "to": "Q1257"
+ },
  "type": "item",
- "id": "Q7454",
+ "id": "Q1257",
  "labels": {
   "en": {
    "language": "en",
-   "value": "Sin"
+   "value": "Nanna"
   }
  },
  "descriptions": {
   "en": {
    "language": "en",
-   "value": "Mesopotamian lunar god"
+   "value": "the moon-god of Ur, in the Gaiad (chapter 146)"
   }
  },
  "aliases": {},
  "claims": {
+  "P48": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P48",
+     "hash": "ca0504bf2ad632d55bc5da840ef7f6cd560cfc84",
+     "datavalue": {
+      "value": "f2975e9d-a58d-4678-99b6-4c21fb10c442",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1257$001FC1E2-2418-489C-8F13-5E989F540EAE",
+    "rank": "normal"
+   }
+  ],
   "P31": [
    {
     "mainsnak": {
@@ -37,24 +58,63 @@
      "datatype": "wikibase-item"
     },
     "type": "statement",
-    "id": "Q7454$9AC79080-FFB3-4A07-8DD1-A4DCBAFBA7B8",
+    "qualifiers": {
+     "P2868": [
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "3ec9b2aa9009d651b18f28b4603ad7569250fc63",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3551,
+         "id": "Q3551"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      {
+       "snaktype": "value",
+       "property": "P2868",
+       "hash": "c3811c1d8e526abde2ebcd3969fecbe148abc8b9",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 3552,
+         "id": "Q3552"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P2868"
+    ],
+    "id": "Q1257$C830D677-49E7-4F03-8D93-14BE77605142",
     "rank": "normal"
    }
   ],
-  "P1": [
+  "P22": [
    {
     "mainsnak": {
      "snaktype": "value",
-     "property": "P1",
-     "hash": "01f067e8dd7918982c906228872266cf8665a6d0",
+     "property": "P22",
+     "hash": "31ac082dab58cf8a3a76a4579c74410378bebd02",
      "datavalue": {
-      "value": "Q217420",
-      "type": "string"
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1256,
+       "id": "Q1256"
+      },
+      "type": "wikibase-entityid"
      },
-     "datatype": "external-id"
+     "datatype": "wikibase-item"
     },
     "type": "statement",
-    "id": "Q7454$4A7385FF-A9D3-40DD-BC72-4FDA1F65FAB1",
+    "id": "Q1257$7E543B4E-B346-4258-ACCB-6386128A636B",
     "rank": "normal"
    }
   ],
@@ -75,11 +135,30 @@
      "datatype": "wikibase-item"
     },
     "type": "statement",
-    "id": "Q7454$0709A61E-99C8-418E-83AE-678A78AE54F0",
+    "id": "Q1257$1139C117-FE6A-47DC-9F31-D052A6C5F3FB",
     "rank": "normal"
    }
   ],
   "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1815ae9049bec62d87dea6f48281f079a8bba200",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1280,
+       "id": "Q1280"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q1257$E55E794C-A955-4072-A056-F8695FBCA3BC",
+    "rank": "normal"
+   },
    {
     "mainsnak": {
      "snaktype": "value",
@@ -96,10 +175,33 @@
      "datatype": "wikibase-item"
     },
     "type": "statement",
-    "id": "Q7454$047A4941-EDD1-4FCB-BE33-EAFE8D17427B",
+    "id": "Q1257$29B41779-A302-4AD9-9DCD-53A104FB9591",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "01f067e8dd7918982c906228872266cf8665a6d0",
+     "datavalue": {
+      "value": "Q217420",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1257$9FF77CBA-1DF9-4B74-9AB6-7494C1A74161",
     "rank": "normal"
    }
   ]
  },
- "sitelinks": {}
+ "sitelinks": {
+  "inochiwiki": {
+   "site": "inochiwiki",
+   "title": "Nanna",
+   "badges": []
+  }
+ }
 }

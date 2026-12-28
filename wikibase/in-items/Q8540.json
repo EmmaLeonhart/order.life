@@ -1,0 +1,136 @@
+{
+ "pageid": 41496,
+ "ns": 860,
+ "title": "Item:Q8540",
+ "lastrevid": 307834,
+ "modified": "2026-12-27T08:45:59Z",
+ "type": "item",
+ "id": "Q8540",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Raisa Aleksandrovna Novikova"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Anna Politkovskaya"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8540$6317D19D-693B-46A2-9559-09FB3C7F42AC",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "163c248ef3ae4a528108154f42c4492f70d3d660",
+     "datavalue": {
+      "value": {
+       "time": "+1929-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8540$7E36CB3D-B4EF-4D2B-8A80-8E9F9C9D810D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b9961c0793827180603bd89a6bac90564e188a9d",
+     "datavalue": {
+      "value": {
+       "time": "+2021-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8540$6455B7FD-FA19-4DC5-AB76-823A91A081CC",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "30b64e24bc4b442518ad31b194d4d10ddb198a35",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2590,
+       "id": "Q2590"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8540$A5355680-2EA9-4D33-829B-AD7C636DE3FC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6438237af29628fc15ebd8f481daa2de141d3f98",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8539,
+       "id": "Q8539"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8540$10297FFF-213F-40AB-865C-9D3E791704E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

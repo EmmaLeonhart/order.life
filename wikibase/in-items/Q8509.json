@@ -1,0 +1,67 @@
+{
+ "pageid": 41465,
+ "ns": 860,
+ "title": "Item:Q8509",
+ "lastrevid": 307630,
+ "modified": "2026-12-27T08:21:10Z",
+ "type": "item",
+ "id": "Q8509",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Hajji Mullah Abdullah"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mulla Husayn"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8509$5E2B88F6-F3C4-4F65-B617-B35DE85B9250",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "eace33092720631afd198ff797321057cfa490eb",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2311,
+       "id": "Q2311"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8509$B7399AAC-5AD1-4FBB-A45C-689BB23B02E8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,88 @@
+{
+ "pageid": 41446,
+ "ns": 860,
+ "title": "Item:Q8490",
+ "lastrevid": 307750,
+ "modified": "2026-12-27T08:35:46Z",
+ "type": "item",
+ "id": "Q8490",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Bhai Badre"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mardana"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8490$F048F3E8-D213-418A-9F42-58E6992876BE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c037649b82e6b2d38125f49542815c50d90ed11c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2095,
+       "id": "Q2095"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8490$2A2B075F-EEB7-470C-B441-4FCEC61F2DD9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "5589f010484f1ea869e78c2d06870e3e6c9be4e1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8491,
+       "id": "Q8491"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8490$6A699B8C-782F-45D1-929C-6D0DD409B9A6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,88 @@
+{
+ "pageid": 41442,
+ "ns": 860,
+ "title": "Item:Q8486",
+ "lastrevid": 307744,
+ "modified": "2026-12-27T08:35:03Z",
+ "type": "item",
+ "id": "Q8486",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Angelo Angelerio"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Celestine"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8486$38BA6125-635B-440E-806E-FBCDC902E4F9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cea9e78f2065605e1af87a0da65d248f2ca99938",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2078,
+       "id": "Q2078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8486$7D8F99F4-4FBC-4962-AC9C-EE12A4C29DE9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "c5a0f4faeea7c7ba7cdcc219bee54282d0f153f5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8487,
+       "id": "Q8487"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8486$B467163B-0F7D-45A8-92EE-55170391A16B",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,153 @@
+{
+ "pageid": 41579,
+ "ns": 860,
+ "title": "Item:Q8623",
+ "lastrevid": 308157,
+ "modified": "2026-12-27T09:29:43Z",
+ "type": "item",
+ "id": "Q8623",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Tessa Newsom"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Gavin Newsom"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8623$B3497F1B-6880-41A1-BFFF-998CE9996EF3",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "843531a0a3e04806c3eb0c8b2cf4a81bc60f1ac8",
+     "datavalue": {
+      "value": "Q27139386",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8623$1977BFAC-0591-4747-8548-5F6AD036B351",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5bed7d48e06b6a29a737c4680755da8ef39dddd5",
+     "datavalue": {
+      "value": {
+       "time": "+1946-11-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8623$15FA5E3D-05C7-4973-860F-7F24CA6D7D6D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8ca4baf3c46a499712d8476f931b7eed1b28634f",
+     "datavalue": {
+      "value": {
+       "time": "+2002-05-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8623$6A06C3E0-AEA6-4488-98C7-2CA1A7AFD7EC",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4791693273798513e5bab08fb6a224d5f017f0ec",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8601,
+       "id": "Q8601"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8623$C0F21684-8734-4124-A3BE-85E790BEA527",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "fcda9215ccd3dd43564854d61fe962d908e09c40",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2571,
+       "id": "Q2571"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8623$4FDCC932-9B59-4D81-B96D-DBC9BCEDAB88",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41566,
+ "ns": 860,
+ "title": "Item:Q8610",
+ "lastrevid": 308144,
+ "modified": "2026-12-27T09:28:06Z",
+ "type": "item",
+ "id": "Q8610",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "David Ndesandjo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "half-brother of Barack Obama"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8610$26E44EA5-3353-4EA7-A698-C5B195C384C6",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7b9f75a98ab83e8ed9c99e0c3c8e52c5efd7ed0e",
+     "datavalue": {
+      "value": "Q15982309",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8610$539FB7B8-9647-4494-9966-2A992E60D51D",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "c2ee2e550c0ffb908f7277d9b76d9f8e92299f6f",
+     "datavalue": {
+      "value": {
+       "time": "+1968-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8610$0BDE8114-38A2-428A-9E1C-D1742B7BFB4A",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5ac583f1d311c582c454422f76f6b5678fe0578b",
+     "datavalue": {
+      "value": {
+       "time": "+1987-01-01T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8610$9C01AE2F-DB9A-478E-9927-4C469533C3BB",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "95c1c8c5b89ce27536a58e149258039492935f0f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8571,
+       "id": "Q8571"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8610$4303658D-745C-4F08-8D87-21CB3B386CF4",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

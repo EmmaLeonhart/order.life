@@ -1,0 +1,153 @@
+{
+ "pageid": 41511,
+ "ns": 860,
+ "title": "Item:Q8555",
+ "lastrevid": 308288,
+ "modified": "2026-12-27T09:45:57Z",
+ "type": "item",
+ "id": "Q8555",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mary Lee Woods"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "British mathematician and computer programmer (1924-2017)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8555$366F8048-6DE5-4FB7-8938-2D9230BBAF34",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0279f2d3c443e40ac577def5cac4f593de93843b",
+     "datavalue": {
+      "value": "Q16492",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8555$3E977266-ADE2-4597-955F-D4AA2FD08EB2",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "e42480136d9c3876d1d168f2e427e03b3e2c8c92",
+     "datavalue": {
+      "value": {
+       "time": "+1924-03-12T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8555$9A1614ED-E38C-415D-A7E4-A24461FED188",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "9fdc18b80ec5019d3ec18dfbee5881b1a7e34475",
+     "datavalue": {
+      "value": {
+       "time": "+2017-11-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8555$54D8EF68-3DE3-493B-8527-614607EAE1C9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7e4915d518f299f4666a469ac907ecce4834ff8a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2513,
+       "id": "Q2513"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8555$74302045-D56A-415D-B733-4D490067743C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "afc91483d408a0071cc6a7eba84af969b4c764b6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8588,
+       "id": "Q8588"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8555$3F15C1FA-09F3-4353-B6A6-5B500919B06D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

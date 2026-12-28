@@ -1,0 +1,67 @@
+{
+ "pageid": 41412,
+ "ns": 860,
+ "title": "Item:Q8456",
+ "lastrevid": 307577,
+ "modified": "2026-12-27T08:14:51Z",
+ "type": "item",
+ "id": "Q8456",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Qarin ibn Vindadhhurmuzd"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Mazyar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8456$69614FCE-2C45-476E-BA7E-EAA1F0777EF4",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "6e20a49fce0e296ddeb706e9961453eb56b7752a",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1757,
+       "id": "Q1757"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8456$5DB69CAF-1880-4001-B9F0-97BF478E3E01",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

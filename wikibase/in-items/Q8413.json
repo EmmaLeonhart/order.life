@@ -1,0 +1,174 @@
+{
+ "pageid": 41369,
+ "ns": 860,
+ "title": "Item:Q8413",
+ "lastrevid": 307543,
+ "modified": "2026-12-27T08:09:28Z",
+ "type": "item",
+ "id": "Q8413",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Minamoto no Michichika"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Japanese noble"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8413$6ADCF24C-DFC1-460E-B560-3A16D4BEB4A7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "1d8317882b0b8840249dc6b4a7e7739e6120f5cb",
+     "datavalue": {
+      "value": "Q11564317",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8413$1B0547C5-7585-4C28-90D7-6BE4A8F227B7",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "80eae2bb1304f1784bb7585368b2e308cc87badb",
+     "datavalue": {
+      "value": {
+       "time": "+1149-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8413$BA133522-A47E-433B-A58E-424479FE7073",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "4e15a644e5ec3bf52722543763eff5f69e0771a2",
+     "datavalue": {
+      "value": {
+       "time": "+1202-11-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8413$E93A472B-B805-4F85-8302-DA34714C5920",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "9f261ea69a778d129c54a08b44791f814ab3bac9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8414,
+       "id": "Q8414"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8413$3931A9BD-AA34-448B-8C79-DAA6FFD91BBB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cfddb122aa097d41f39268d71d763828ab6e9a59",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1863,
+       "id": "Q1863"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "aa43d75f38aac13a8328e178c41fab8e218d77cd",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8367,
+         "id": "Q8367"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8413$68DC1600-3E45-4D92-AB92-33F91C7CF6C1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41548,
+ "ns": 860,
+ "title": "Item:Q8592",
+ "lastrevid": 308126,
+ "modified": "2026-12-27T09:25:53Z",
+ "type": "item",
+ "id": "Q8592",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Frances Winfield"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "American writer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8592$49A5CB96-E882-4D7E-8FA8-514CB1A559C2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e73b350fb5efc56b6944ea0ef555aa0428b22520",
+     "datavalue": {
+      "value": "Q5479022",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8592$743F9AFE-423D-4665-BEC6-8DDD447134D9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "3df42774492bcf15d86379f0f838852a47fdc2bf",
+     "datavalue": {
+      "value": {
+       "time": "+1946-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8592$F2E4EEA9-93D9-4236-A927-C5A7D324AEF6",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "6aae874d58445c4660c53482f45fbedd14de4e7f",
+     "datavalue": {
+      "value": {
+       "time": "+2019-04-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8592$DC522203-664F-429E-8ABA-234ED35E45A3",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "2a0052c94f967e5cc2b513f1d33fa6399d0383bd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2555,
+       "id": "Q2555"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8592$2076C846-EB98-4009-B12F-20E620EDD582",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

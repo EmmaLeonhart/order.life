@@ -1,0 +1,153 @@
+{
+ "pageid": 41600,
+ "ns": 860,
+ "title": "Item:Q8644",
+ "lastrevid": 308178,
+ "modified": "2026-12-27T09:32:17Z",
+ "type": "item",
+ "id": "Q8644",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Olinda Bonturi Bolsonaro"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Jair Bolsonaro"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8644$18040600-3954-47D1-9CB1-BE42EF89E6CA",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f475ff131e80785e397ab369591fd6dca670157c",
+     "datavalue": {
+      "value": "Q115099261",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8644$27CD4710-C66A-489F-B262-F88DEB5DF3B0",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "5832f08e77083dd6e779bed49e4d9ce130ea202f",
+     "datavalue": {
+      "value": {
+       "time": "+1927-03-28T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8644$69630BBD-BE00-4B5E-8E02-F130DD9694FD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "2303d1d4569990946ba7a1be3377a69459069aa6",
+     "datavalue": {
+      "value": {
+       "time": "+2022-01-21T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8644$FB5BA676-A4C4-497E-AF2D-08F8708D44C0",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "246e0c73b1380bd1325cd181c55987b58c9c7f80",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8639,
+       "id": "Q8639"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8644$F5A5AA8F-70D5-4F7F-B086-6D4AC3D7000A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c28cdc1760ab5b63c7cc91b02854f65997f19e52",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2720,
+       "id": "Q2720"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8644$3DAF5966-7DAB-424F-8FF1-084A9E81ABA0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

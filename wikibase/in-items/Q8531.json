@@ -1,0 +1,67 @@
+{
+ "pageid": 41487,
+ "ns": 860,
+ "title": "Item:Q8531",
+ "lastrevid": 307652,
+ "modified": "2026-12-27T08:23:54Z",
+ "type": "item",
+ "id": "Q8531",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Yanuary Vyshinsky"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Andrei Vyshinsky"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8531$A15D70E3-5F83-49B4-9DF0-25291B0AF5CE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b0677cb4c0ca68b5bf63ab7606c47a1f15b85776",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2450,
+       "id": "Q2450"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8531$D0F98DBF-1399-4F83-9145-39C7D8BE7760",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

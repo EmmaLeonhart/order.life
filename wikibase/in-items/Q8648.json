@@ -1,0 +1,132 @@
+{
+ "pageid": 41604,
+ "ns": 860,
+ "title": "Item:Q8648",
+ "lastrevid": 308182,
+ "modified": "2026-12-27T09:32:49Z",
+ "type": "item",
+ "id": "Q8648",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Carlos Sheinbaum Yoselevitz"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Mexican chemical engineer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8648$BA92E6C8-0A2F-4911-9551-C28F7E32CC1A",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f810cd2735dd74a6b3a92ac1a275ece6bfe699ee",
+     "datavalue": {
+      "value": "Q120434653",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8648$20FD8E42-6BB5-4534-B5D1-A423A7FFB2DB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "f47662be297a0195232c178ef66e0b29518c1437",
+     "datavalue": {
+      "value": {
+       "time": "+1933-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8648$E042C042-0EEB-4101-AE44-4DD0982811A1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "dca5747b9c0fdba8a308f140f73027a9dbcc8642",
+     "datavalue": {
+      "value": {
+       "time": "+2013-09-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 10,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8648$3C78FEEA-E948-4BE6-935E-F617E1459EBA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "af20b9b704288c9db8ab11046144329be3bcc85d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2763,
+       "id": "Q2763"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8648$6B691E90-E0D4-40EE-A2CF-9E07D7DB5393",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

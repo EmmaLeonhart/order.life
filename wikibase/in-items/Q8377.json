@@ -1,0 +1,132 @@
+{
+ "pageid": 41333,
+ "ns": 860,
+ "title": "Item:Q8377",
+ "lastrevid": 307377,
+ "modified": "2026-12-27T07:48:32Z",
+ "type": "item",
+ "id": "Q8377",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Zhuo Lin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "wife of Deng Xiaoping (1916-2009)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8377$80BBE8BF-BE1E-4431-827B-AC5E7F47529B",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "78c08e9192c6a6fe93f47a4947ef403af3bf92ab",
+     "datavalue": {
+      "value": "Q198231",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8377$AB89EF3D-CFA4-46E1-95C1-50A737362111",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "d8cd7debdd7db29228ee9024f459f90a3a26490e",
+     "datavalue": {
+      "value": {
+       "time": "+1916-04-06T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8377$7D77DE41-95F9-460D-B669-CDC45795558D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3450dd7473d3f4cef6903f647171f2e693470852",
+     "datavalue": {
+      "value": {
+       "time": "+2009-07-29T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8377$DBF4A7E9-5A1B-441E-842A-97BA6EF8AE3B",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1d780df7705b682449ca6622f263636221a0cf2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2497,
+       "id": "Q2497"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8377$3F443131-047B-4B27-A724-03249F0CDE7F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

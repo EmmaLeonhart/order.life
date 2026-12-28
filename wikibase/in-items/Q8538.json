@@ -1,0 +1,88 @@
+{
+ "pageid": 41494,
+ "ns": 860,
+ "title": "Item:Q8538",
+ "lastrevid": 307830,
+ "modified": "2026-12-27T08:45:31Z",
+ "type": "item",
+ "id": "Q8538",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Naz-Baygom"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Shapour Bakhtiar"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8538$50D213EC-BD00-46A3-9D7D-0970BF4D1359",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b99893816c3aca8ddd11609c048fc34049ff1ea7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2500,
+       "id": "Q2500"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8538$E7021ABA-9502-455A-8545-58481445BC42",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e2b40aa457be9a7fe5dad70497b8793245b8150d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8537,
+       "id": "Q8537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8538$6D197F5E-03B0-431B-9F9E-FCDA999F9CC8",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

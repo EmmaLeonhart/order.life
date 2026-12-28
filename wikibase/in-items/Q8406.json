@@ -1,0 +1,153 @@
+{
+ "pageid": 41362,
+ "ns": 860,
+ "title": "Item:Q8406",
+ "lastrevid": 307539,
+ "modified": "2026-12-27T08:08:40Z",
+ "type": "item",
+ "id": "Q8406",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Favila"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Visigoth nobleman"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8406$0050482C-DA3F-4FBD-92ED-2CFE7EED9F91",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8acb7380240480cda1b5400f13bbbde65116df47",
+     "datavalue": {
+      "value": "Q5856863",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8406$CDAED9C3-9257-4071-AAB2-139E9FBBAC5C",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "96725d2226b11d8ff454a1f1595b690475b37e89",
+     "datavalue": {
+      "value": {
+       "time": "+0650-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8406$093C29AC-0993-48D7-B525-246D202C1506",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7a71681064223dd6da7ef35ae46cfb542a617cdf",
+     "datavalue": {
+      "value": {
+       "time": "+0800-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 7,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8406$BACA28EE-4CBB-4E2F-997A-8F7E958BB300",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "322885a46c0d6c83d3990b83e68d28c3254c55b2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1983,
+       "id": "Q1983"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "95bce8068f19a09b69648e91bb3a80f19f69bf0a",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8366,
+         "id": "Q8366"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8406$43CDD304-AEEF-4113-994D-5E52AAD0C546",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,132 @@
+{
+ "pageid": 41533,
+ "ns": 860,
+ "title": "Item:Q8577",
+ "lastrevid": 308111,
+ "modified": "2026-12-27T09:24:00Z",
+ "type": "item",
+ "id": "Q8577",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Dolf Cohen"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Dutch historian (1913–2004)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8577$A3A80E61-90A2-4810-B92D-6F8886C115E7",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dbec2f020ba7c245fd5d7e1ddf05194185cff341",
+     "datavalue": {
+      "value": "Q2275413",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8577$4CFF23FF-AD3C-4461-9993-215F686EAA97",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "1d80f95db43b8aaf0e271a7519d2e5f4eb213659",
+     "datavalue": {
+      "value": {
+       "time": "+1913-12-04T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8577$70D6BC31-44D1-478E-9724-C2957470ED33",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "bd5e907fd59f0ae58593088e4c29994e81ad930a",
+     "datavalue": {
+      "value": {
+       "time": "+2004-06-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8577$3CBC201D-1582-4448-B808-EDCB0014213F",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "3739c7a90a7fcb6c95cafb3ac868702151d9e0c0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2543,
+       "id": "Q2543"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8577$797D734E-7A38-440F-937F-4FD733D0884C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

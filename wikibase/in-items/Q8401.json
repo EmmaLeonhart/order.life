@@ -1,0 +1,132 @@
+{
+ "pageid": 41357,
+ "ns": 860,
+ "title": "Item:Q8401",
+ "lastrevid": 307401,
+ "modified": "2026-12-27T07:51:35Z",
+ "type": "item",
+ "id": "Q8401",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Jin Weiying"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Chinese political figure (1904-1941)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8401$53AB1722-FA83-47DF-B1DD-FEEDDB331DE2",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "8825cbf305cfa68d87df454d1ef545f845d4897a",
+     "datavalue": {
+      "value": "Q4121487",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8401$CA6BAADE-C88A-4879-A75B-10BC345256FB",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "53223a70d6e4c9cb035c243d75df52554503f679",
+     "datavalue": {
+      "value": {
+       "time": "+1904-08-16T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8401$C0087632-252E-43F1-8BBD-518D28A8ADF3",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "22ed9d6b09c43659b4a582c187cd6ebbd7cd6bae",
+     "datavalue": {
+      "value": {
+       "time": "+1941-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8401$99364EC5-DDB2-4E0E-8409-7D7D01FCA9C4",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "1d780df7705b682449ca6622f263636221a0cf2b",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2497,
+       "id": "Q2497"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8401$6EB100A3-DB23-4D41-AEA3-05BC985473BF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

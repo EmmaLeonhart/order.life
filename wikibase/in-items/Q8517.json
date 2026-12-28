@@ -1,0 +1,88 @@
+{
+ "pageid": 41473,
+ "ns": 860,
+ "title": "Item:Q8517",
+ "lastrevid": 307793,
+ "modified": "2026-12-27T08:40:57Z",
+ "type": "item",
+ "id": "Q8517",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Susanna Elisabetha Oechslin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Conrad Habicht"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8517$1C70BE26-F64A-4EBA-990C-E148F73F4912",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a2302ebe79cf5dc5ec712b143f1cfd5df38a1aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2368,
+       "id": "Q2368"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8517$C23B4547-5F6D-41C8-8AB4-792D5DEEE323",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "697561d1d98c99765eac17c945f0b216704a35b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8516,
+       "id": "Q8516"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8517$36540ADC-AAB4-4ADC-9F09-DF6BEFB344C0",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,112 @@
+{
+ "pageid": 41418,
+ "ns": 860,
+ "title": "Item:Q8462",
+ "lastrevid": 307710,
+ "modified": "2026-12-27T08:30:57Z",
+ "type": "item",
+ "id": "Q8462",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mikuni no Tayu Shigetada"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Nichiren"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8462$33BD420F-922B-44DA-B524-907634147829",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "254c7a0cb17a1f4a04d775c878e5a365f165f576",
+     "datavalue": {
+      "value": {
+       "time": "+1258-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8462$FC9AB3CF-2983-4541-9395-EB1CF419A85C",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "22cbbd16aa6e29dfcc2a8b0e5902da249c4d9e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1864,
+       "id": "Q1864"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8462$CAA2A75F-55A3-4E9D-A73B-39E0483491C2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0bb8e29468598e440cc69788c4c55668ce17d3f8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8463,
+       "id": "Q8463"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8462$5F916CAA-2764-4709-A750-07A2138BDFA9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

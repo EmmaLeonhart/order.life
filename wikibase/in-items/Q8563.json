@@ -1,0 +1,191 @@
+{
+ "pageid": 41519,
+ "ns": 860,
+ "title": "Item:Q8563",
+ "lastrevid": 308297,
+ "modified": "2026-12-27T09:47:02Z",
+ "type": "item",
+ "id": "Q8563",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Sheikh Mujibur Rahman"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "President of the Provisional Government of Bangladesh and the 2nd Prime Minister and first President of Bangladesh"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8563$F6C427C0-B256-4E5C-BB4E-C66D62811389",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "c30fa53016200a759d45b9f8b29472d1e97f16f3",
+     "datavalue": {
+      "value": "Q191375",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8563$9609178A-ED5C-40D3-830A-8B784484AF31",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a49807937f935e50dc8fdd93eb0e8100b4becf4c",
+     "datavalue": {
+      "value": {
+       "time": "+1920-03-17T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8563$EDFE6DF5-C5C5-4866-BC9D-E8D02BE279B7",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "b5aebd3d64e8d2e5d4aeef0e4e805201e1770a29",
+     "datavalue": {
+      "value": {
+       "time": "+1975-08-15T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8563$4655D4D5-7EAD-4526-9548-D9EA7348F355",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "95228db8e131d7daa0f94acd9bec534430ec7cb7",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2764,
+       "id": "Q2764"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8563$27C8A5B7-2F19-455B-A83E-4F41AF3FDCB9",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "ea7a3a6e7448c5e304eb130181b2c6985a457352",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8598,
+       "id": "Q8598"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8563$8F658412-B665-44E2-8F7F-5E36DE144EC1",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c0a7778356eeab82860aed3b22007446f219b735",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8599,
+       "id": "Q8599"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8563$C4D2A5B4-F4E5-40FF-82B6-A1B857774CFE",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4e26c6b1af38b1c09ce2f09ee6cbfb1bd078ff2e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8615,
+       "id": "Q8615"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8563$5C95CD5A-F7CC-4AF7-964E-0E169E477FC2",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,67 @@
+{
+ "pageid": 41470,
+ "ns": 860,
+ "title": "Item:Q8514",
+ "lastrevid": 307635,
+ "modified": "2026-12-27T08:21:43Z",
+ "type": "item",
+ "id": "Q8514",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Georg Hollerith"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Herman Hollerith"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8514$1E19E8C9-9A05-491F-BBC1-137DB3E2D58E",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "140a1437830a5dba5deaed336ad8ca2d2b258df2",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2348,
+       "id": "Q2348"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8514$756FD682-2703-4DED-A817-4656F14F2202",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

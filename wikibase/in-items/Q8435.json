@@ -1,0 +1,84 @@
+{
+ "pageid": 41391,
+ "ns": 860,
+ "title": "Item:Q8435",
+ "lastrevid": 308348,
+ "modified": "2026-12-27T09:54:42Z",
+ "type": "item",
+ "id": "Q8435",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ukush"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Lugalzagesi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8435$804DF9D1-F4A4-4E74-8967-12A9EC44E936",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "d622a54ebb7a3018ab0139b37f3051d325c19f66",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1249,
+       "id": "Q1249"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8435$0D8C82D8-4EE1-43B2-BC5C-CE521C2FFEB5",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0cc019dcc74a546ade2218979fc6f61ec23ea321",
+     "datavalue": {
+      "value": "Q96412165",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8435$E78716A1-475B-4AC3-9394-215E048B5339",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

@@ -1,0 +1,109 @@
+{
+ "pageid": 41431,
+ "ns": 860,
+ "title": "Item:Q8475",
+ "lastrevid": 307881,
+ "modified": "2026-12-27T08:53:03Z",
+ "type": "item",
+ "id": "Q8475",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "William Sinclair"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of St. Clair"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8475$499AF9FA-9A9E-48F7-8474-8635F38CA6D5",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "9c6b1c5894e7afb0e73327f00f8383b16663cb3d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2042,
+       "id": "Q2042"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "6a1c39a10588c8e0af812f7a306e93e47a5e21c3",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8368,
+         "id": "Q8368"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8475$DF0BA399-D8D4-42D1-BD96-71B90F63CD84",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "6b4499b79341d1aba1aeb2db07aca31df15824ff",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8476,
+       "id": "Q8476"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8475$DEA45AC4-D437-4952-967F-F1F9F11041FA",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

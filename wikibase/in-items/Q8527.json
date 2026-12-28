@@ -1,0 +1,88 @@
+{
+ "pageid": 41483,
+ "ns": 860,
+ "title": "Item:Q8527",
+ "lastrevid": 307811,
+ "modified": "2026-12-27T08:43:14Z",
+ "type": "item",
+ "id": "Q8527",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ivan Atanasov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of John Atanasoff"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8527$64A29296-B37F-4454-96BA-EB1C58B91D55",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "95097bbbd38a87cef327525afdde09733824a200",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2437,
+       "id": "Q2437"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8527$3D44F904-ADF0-4C42-B486-96DF5D181217",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "e2c11d4e635cfcad98f39c6891eadcc7ce676ed0",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8528,
+       "id": "Q8528"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8527$BEE37B87-45BF-45B0-91ED-F044D7E16AF9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

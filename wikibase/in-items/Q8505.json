@@ -1,0 +1,67 @@
+{
+ "pageid": 41461,
+ "ns": 860,
+ "title": "Item:Q8505",
+ "lastrevid": 307626,
+ "modified": "2026-12-27T08:20:42Z",
+ "type": "item",
+ "id": "Q8505",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Okabe Masanobu"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Kamo no Mabuchi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8505$BDBC97ED-9FB0-40D6-8C26-94FFBB10A81A",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1f66f37b7dfed767e8e8ee966243cf3ce65dd0e9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2282,
+       "id": "Q2282"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8505$D259C9E1-4EBE-4DCB-AC1F-C94B94F6F24E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

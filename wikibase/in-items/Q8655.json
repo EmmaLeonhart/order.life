@@ -1,0 +1,132 @@
+{
+ "pageid": 41611,
+ "ns": 860,
+ "title": "Item:Q8655",
+ "lastrevid": 308189,
+ "modified": "2026-12-27T09:33:40Z",
+ "type": "item",
+ "id": "Q8655",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Robert J. Carney"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Canadian academic (1933–2009)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8655$26E302A6-1A45-4680-89A4-62DC0FC38469",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e549ffbac0a988f25327f87526e3acb505da129d",
+     "datavalue": {
+      "value": "Q135528852",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8655$E1CEA414-892C-4914-9197-6577C5365C28",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "368599af87301c2eea2ccb41140000d34df82d72",
+     "datavalue": {
+      "value": {
+       "time": "+1933-11-03T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8655$16616D9E-6273-4CC7-BD38-E5BD774143C0",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "58e7e95623adcc3abb8b061161bb8a0ce3fa42f0",
+     "datavalue": {
+      "value": {
+       "time": "+2009-12-09T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8655$8D4469A1-3073-4FF7-B4A7-DC937D0360EE",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "b9d08e1b76f62172cac14ee0e384cc46e8addb95",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2767,
+       "id": "Q2767"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8655$0013CC41-4058-415A-82B3-F45E07E9C08A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

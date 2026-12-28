@@ -2,8 +2,8 @@
  "pageid": 30203,
  "ns": 860,
  "title": "Item:Q1472",
- "lastrevid": 307173,
- "modified": "2026-12-27T07:19:26Z",
+ "lastrevid": 307233,
+ "modified": "2026-12-27T07:26:45Z",
  "type": "item",
  "id": "Q1472",
  "labels": {
@@ -231,6 +231,23 @@
     },
     "type": "statement",
     "id": "Q1472$E18BD8B7-004B-4DF2-A0AB-3516EF6FF010",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "08ee13a8e52fc03f58eff82736ff9872a7c18615",
+     "datavalue": {
+      "value": "Q859",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q1472$B4FA5672-2FC3-4588-B530-3F62A77CE41C",
     "rank": "normal"
    }
   ]

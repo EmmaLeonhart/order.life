@@ -1,0 +1,143 @@
+{
+ "pageid": 41329,
+ "ns": 860,
+ "title": "Item:Q8373",
+ "lastrevid": 307549,
+ "modified": "2026-12-27T08:10:41Z",
+ "type": "item",
+ "id": "Q8373",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Typhon"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "deadly monster of Greek mythology"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8373$6F96BC37-0506-4111-9451-9FF510665FCD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "f3895722d21081dabd898a89a0b5e30bfd4965ae",
+     "datavalue": {
+      "value": "Q180237",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8373$7250C7F6-7029-49C7-8910-B14A6B5E1045",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "4e680353d50f7daf555cba5bcb3e9eb13aeb0220",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8381,
+       "id": "Q8381"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8373$575D3E27-369B-4BD9-B518-67740882C6BE",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "342555257472f1509ad871e456c0a39cacb4d0ee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8374,
+       "id": "Q8374"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8373$EBF34F57-01C2-49A3-AE51-2D3BEAB19771",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a10bb5eb419a26c7910da44b6e5392edda3de9b5",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1465,
+       "id": "Q1465"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8373$B051C2A5-A12A-42E2-89B4-8430A9BE15D6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

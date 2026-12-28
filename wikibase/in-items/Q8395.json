@@ -1,0 +1,84 @@
+{
+ "pageid": 41351,
+ "ns": 860,
+ "title": "Item:Q8395",
+ "lastrevid": 307395,
+ "modified": "2026-12-27T07:50:49Z",
+ "type": "item",
+ "id": "Q8395",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Laima"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Goddess of fate in Latvian and Lithuanian mythology"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8395$7ACF883B-FA49-40EF-B5F3-56FB6144A943",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5a3a6762dbd71934a2e4bf50dfdae5a1b4b4d7b3",
+     "datavalue": {
+      "value": "Q1543737",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8395$509E67A8-538F-49AE-9429-F3CEA8A7EEE1",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "f40a769f8160a95e149afc7a5ddab95b4ee5264d",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1932,
+       "id": "Q1932"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8395$4516BCA7-937B-4D6C-B524-19F61D6ADAFD",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

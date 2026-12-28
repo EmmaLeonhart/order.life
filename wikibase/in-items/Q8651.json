@@ -1,0 +1,153 @@
+{
+ "pageid": 41607,
+ "ns": 860,
+ "title": "Item:Q8651",
+ "lastrevid": 308185,
+ "modified": "2026-12-27T09:33:12Z",
+ "type": "item",
+ "id": "Q8651",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ernst Singer"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of philosopher Peter Singer"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8651$9AE30B27-F6AE-4696-9FC9-49DD8248EEF4",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "74645f25159dbc15e8f3eb39cac178f8b606d5ec",
+     "datavalue": {
+      "value": "Q126273327",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8651$97023BCC-AAD1-4DE2-8D42-7393F5A97C08",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "a0814540c064a5943882e7b6601499aa74f83850",
+     "datavalue": {
+      "value": {
+       "time": "+1905-03-26T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8651$9D74EF7C-65D9-49C8-A28D-12181B1BFC58",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8e4a014dc81e306fc418f284163a65f2c656e18c",
+     "datavalue": {
+      "value": {
+       "time": "+1981-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8651$F9371DDE-2CE4-4C63-88FA-21D499942C3C",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "486586b96e7f38297e6f4e8641c4c779b72bb098",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8633,
+       "id": "Q8633"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8651$9B2A9BFD-9750-4753-BF85-F3F3E01496C9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "20e531e7a119f5b0b156a5184ec472efd87773fe",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2675,
+       "id": "Q2675"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8651$CDDD99AE-F0DF-4EC4-8F02-82721350935A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

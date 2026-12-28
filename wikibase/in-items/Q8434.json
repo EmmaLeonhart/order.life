@@ -1,0 +1,84 @@
+{
+ "pageid": 41390,
+ "ns": 860,
+ "title": "Item:Q8434",
+ "lastrevid": 307434,
+ "modified": "2026-12-27T07:55:37Z",
+ "type": "item",
+ "id": "Q8434",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Gao Cuilan"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Journey to the West character"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8434$BD8F39BE-2182-450B-95FA-5F7378D06923",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "e84cf414c9e1975c29afb4b4e539e92c21feaf67",
+     "datavalue": {
+      "value": "Q138108491",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8434$369353EF-6326-4295-9AC0-C15F99406F1E",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "61803c497dfb16756fd4fea6d9f219527d2e3466",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1736,
+       "id": "Q1736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8434$23EA7450-0A93-445D-9FD7-190A62AD051D",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

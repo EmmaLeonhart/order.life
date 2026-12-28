@@ -1,0 +1,153 @@
+{
+ "pageid": 41586,
+ "ns": 860,
+ "title": "Item:Q8630",
+ "lastrevid": 308164,
+ "modified": "2026-12-27T09:30:35Z",
+ "type": "item",
+ "id": "Q8630",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Aristides Inácio da Silva"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Lula"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8630$3F870CAF-47E5-4871-BCD0-CB1F9E91E06C",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "7a7d919181215fa44ab1148a2b232e062ad47dda",
+     "datavalue": {
+      "value": "Q64822382",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8630$2E86188A-9216-488D-998F-4B1A66AA403F",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "676dd68e0a1d2639bf3a212b25bc0bd27f1a79b5",
+     "datavalue": {
+      "value": {
+       "time": "+1913-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8630$BC83424F-077A-45AC-9F56-407E4071B7DA",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "7529f8cb7b7c360229cd9e503137f0dc9ec560eb",
+     "datavalue": {
+      "value": {
+       "time": "+1978-05-18T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8630$8F75C58E-47A3-44D0-A6C0-F7418661178F",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "8ed67608f131bb459f7462f199afc675f463b5dd",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8629,
+       "id": "Q8629"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8630$B5B2FCB5-E912-492F-AFCD-F48A63BAD7E8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a74a508f9e2bfafe330f2a4d6d9138b8db41cdfc",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2752,
+       "id": "Q2752"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8630$1D3C55E2-5FDD-427A-8C5C-B48FB42D534E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

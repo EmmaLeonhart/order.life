@@ -1,0 +1,84 @@
+{
+ "pageid": 41332,
+ "ns": 860,
+ "title": "Item:Q8376",
+ "lastrevid": 307376,
+ "modified": "2026-12-27T07:48:26Z",
+ "type": "item",
+ "id": "Q8376",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Alkmene"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Heracles"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8376$CA9C001B-E982-4E0A-B828-EB0B020E3CBD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "dc6411680d4b08c532670a7a78efe87caf2168ec",
+     "datavalue": {
+      "value": "Q190543",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8376$A25D55F6-CC26-450C-B269-913715B3AE25",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "723f2f873877c68b26b9dfdd007234940ab552da",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1596,
+       "id": "Q1596"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8376$70618DE3-46EB-4907-99E0-6C1A5FC7C10C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

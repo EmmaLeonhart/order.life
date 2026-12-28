@@ -1,0 +1,88 @@
+{
+ "pageid": 41430,
+ "ns": 860,
+ "title": "Item:Q8474",
+ "lastrevid": 307879,
+ "modified": "2026-12-27T08:52:41Z",
+ "type": "item",
+ "id": "Q8474",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Cinquenackqua"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Little Turtle"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8474$046AF218-0037-4C39-A850-218B266583BA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "26cc78f7632e3070b74721e0d0f33635209409f4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2039,
+       "id": "Q2039"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q8474$FBBC412C-231A-42A6-B692-10462A432622",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

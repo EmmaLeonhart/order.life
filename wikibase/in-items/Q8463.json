@@ -1,0 +1,112 @@
+{
+ "pageid": 41419,
+ "ns": 860,
+ "title": "Item:Q8463",
+ "lastrevid": 307711,
+ "modified": "2026-12-27T08:31:04Z",
+ "type": "item",
+ "id": "Q8463",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Umegiku-nyo"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Nichiren"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8463$F6EA3F3F-D1DD-4DA4-8676-E9DAAD5976BD",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "c0a6b0841d6236fbfc821dea9f45db8142e229d3",
+     "datavalue": {
+      "value": {
+       "time": "+1267-00-00T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 9,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8463$ED8EE476-9D23-406E-8FE8-1E393C7CBCC6",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "22cbbd16aa6e29dfcc2a8b0e5902da249c4d9e3c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1864,
+       "id": "Q1864"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8463$035D65F2-EBC1-44F2-BDEC-A533F8658BAA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0a8c7128e1a675c7a9fb8d451f292c3bd62eb529",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8462,
+       "id": "Q8462"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8463$1D7B0790-4E2C-46B9-8157-5EA15334FF7C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

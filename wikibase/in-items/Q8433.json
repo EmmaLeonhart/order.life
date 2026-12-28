@@ -1,0 +1,84 @@
+{
+ "pageid": 41389,
+ "ns": 860,
+ "title": "Item:Q8433",
+ "lastrevid": 307433,
+ "modified": "2026-12-27T07:55:28Z",
+ "type": "item",
+ "id": "Q8433",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Mao Erjie"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Journey to the West character"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8433$761D1A43-95B7-4B91-A5A6-4F140565E8EE",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ced19e0d94c11884dc6e3774a995205d13c502ca",
+     "datavalue": {
+      "value": "Q137944053",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8433$CB4999B8-6B85-42AF-BF32-BCE5241CD4BA",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "61803c497dfb16756fd4fea6d9f219527d2e3466",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1736,
+       "id": "Q1736"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8433$119B9F19-8083-40F2-9BF7-174EB6FC39A9",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

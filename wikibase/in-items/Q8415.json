@@ -1,0 +1,84 @@
+{
+ "pageid": 41371,
+ "ns": 860,
+ "title": "Item:Q8415",
+ "lastrevid": 307415,
+ "modified": "2026-12-27T07:53:17Z",
+ "type": "item",
+ "id": "Q8415",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Heracleides of Kos"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "5th-century BC Greek physician"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8415$4266E91B-8B8B-4AFB-AE25-1EC276316727",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5fa874d96ac87eb551c657d7970de1647fe23876",
+     "datavalue": {
+      "value": "Q11925527",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8415$EF8E1F11-2277-4DAE-9095-533D701C40D8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "c5b7c6b11e6bfe4c696c03962afee2391b69ca0c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1744,
+       "id": "Q1744"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8415$E4CA9ECD-CE6B-4B93-A432-613969B6A80E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

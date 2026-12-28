@@ -1,0 +1,84 @@
+{
+ "pageid": 41559,
+ "ns": 860,
+ "title": "Item:Q8603",
+ "lastrevid": 308137,
+ "modified": "2026-12-27T09:27:12Z",
+ "type": "item",
+ "id": "Q8603",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Harma"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Aram"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8603$1C455B51-2CC6-4F8C-9DC6-74357D3BEA00",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "82a48a293ab9736f96355e25e4b1fb44fccd24af",
+     "datavalue": {
+      "value": "Q12079056",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8603$007EEDCE-84D6-4D05-8A26-A9F2B0306FCD",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1951b335b6ee221c2f1331c1484a13849e457960",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1675,
+       "id": "Q1675"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8603$E9BA86DF-4802-4539-94EB-932DE32DF59C",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

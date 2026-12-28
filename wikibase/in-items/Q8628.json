@@ -1,0 +1,132 @@
+{
+ "pageid": 41584,
+ "ns": 860,
+ "title": "Item:Q8628",
+ "lastrevid": 308162,
+ "modified": "2026-12-27T09:30:20Z",
+ "type": "item",
+ "id": "Q8628",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Shyamala Gopalan Harris"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Indian-born American biomedical scientist (1938–2009)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8628$64C9E743-226E-4F49-9CB1-37A43980ECCD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "0f907c92a3f0093d09195be548cda1c538128aea",
+     "datavalue": {
+      "value": "Q60844968",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8628$F7C20299-758B-4EDF-B388-894FF39A4C0E",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "af3902ba715cc06877eb3c46236f7d124e7c5381",
+     "datavalue": {
+      "value": {
+       "time": "+1938-04-07T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8628$21266D3D-24F1-4949-8C51-4239289AB7D1",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "5f2386126616127b6bcbdc6aa49255f99fda8a21",
+     "datavalue": {
+      "value": {
+       "time": "+2009-02-11T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8628$0F0774A9-9ACB-4744-85C1-360144966EC9",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1309061e5afb53ce59f43acb120dd14aedf277b9",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2765,
+       "id": "Q2765"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8628$BDF92AAC-0583-42C0-9C1E-E255ADB57515",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

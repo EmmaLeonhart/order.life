@@ -1,0 +1,88 @@
+{
+ "pageid": 41472,
+ "ns": 860,
+ "title": "Item:Q8516",
+ "lastrevid": 307792,
+ "modified": "2026-12-27T08:40:49Z",
+ "type": "item",
+ "id": "Q8516",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Johann Conrad Habicht"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Conrad Habicht"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8516$C5DEEE0E-B577-4389-AFAE-2A4F180952ED",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "a2302ebe79cf5dc5ec712b143f1cfd5df38a1aee",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2368,
+       "id": "Q2368"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8516$258168A8-AC04-4FFC-B19F-18124A62EBFD",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "a50b140505ed1a9dbb37ac617161cb6ef3472d7e",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8517,
+       "id": "Q8517"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8516$A1FC379A-143F-4520-94A4-1758C6F88A15",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

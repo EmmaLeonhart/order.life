@@ -1,0 +1,67 @@
+{
+ "pageid": 41441,
+ "ns": 860,
+ "title": "Item:Q8485",
+ "lastrevid": 307606,
+ "modified": "2026-12-27T08:18:19Z",
+ "type": "item",
+ "id": "Q8485",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Quintianus"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Pope Leo I"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8485$316D04EC-0C80-4A65-85C1-C54E16BE0CE0",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "092c7f0054bd29d742144f14af87ee30d0c24bc3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2071,
+       "id": "Q2071"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8485$212536D8-9689-448B-A45A-B4A6E43DD105",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

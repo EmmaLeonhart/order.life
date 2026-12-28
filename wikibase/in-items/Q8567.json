@@ -1,0 +1,132 @@
+{
+ "pageid": 41523,
+ "ns": 860,
+ "title": "Item:Q8567",
+ "lastrevid": 308101,
+ "modified": "2026-12-27T09:22:48Z",
+ "type": "item",
+ "id": "Q8567",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ivana Trump"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "Czech-American businesswoman (1949–2022)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8567$5A1D5126-B308-484F-B2A1-0791E42A1F91",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "5721db5ea1b7de90a2a20f517bed7087d5273c21",
+     "datavalue": {
+      "value": "Q242351",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8567$8D5AA2BB-CFAA-44D0-B7FB-BEF74F4BD2E9",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "8484a229ef2226b8440b501f63455fbf9cac6eef",
+     "datavalue": {
+      "value": {
+       "time": "+1949-02-20T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8567$650AE938-D0E8-46F6-A485-D56F3AFC2776",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "8da0282c0ccd25fcc2b382d9c3fae5ff86fc218d",
+     "datavalue": {
+      "value": {
+       "time": "+2022-07-14T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8567$5DB1D116-9120-4B87-A969-2DD3A1AF2C71",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "354194da9f21539e1a49b0210421bc9e4d09d7b8",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2687,
+       "id": "Q2687"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8567$1D764989-4EC6-4A90-A42A-D71C341207F3",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

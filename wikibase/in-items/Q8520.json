@@ -1,0 +1,67 @@
+{
+ "pageid": 41476,
+ "ns": 860,
+ "title": "Item:Q8520",
+ "lastrevid": 307641,
+ "modified": "2026-12-27T08:22:32Z",
+ "type": "item",
+ "id": "Q8520",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Stepan Demidov"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Anna Demidova"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8520$A72D313D-945E-47D7-85BC-BE72101377D8",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "778a8e5efca57454c5fa224b498a0cc183cc887f",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2399,
+       "id": "Q2399"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8520$C841CABB-5A7C-4B04-A39C-070AF6559B5E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

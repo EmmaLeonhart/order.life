@@ -1,0 +1,88 @@
+{
+ "pageid": 41443,
+ "ns": 860,
+ "title": "Item:Q8487",
+ "lastrevid": 307745,
+ "modified": "2026-12-27T08:35:12Z",
+ "type": "item",
+ "id": "Q8487",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Maria Leone"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "mother of Celestine"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8487$3AE3A55F-8C1E-4DC2-8B64-E6E52A285552",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "cea9e78f2065605e1af87a0da65d248f2ca99938",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2078,
+       "id": "Q2078"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8487$124EC7D5-88F3-43A3-B2B1-23E55F892FF9",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "b7b91724cf97f4b10a7e99cbce86d9e2e40e8f19",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8486,
+       "id": "Q8486"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8487$7835525A-3618-4C32-8269-00D7AC1DA1F1",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

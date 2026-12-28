@@ -1,0 +1,105 @@
+{
+ "pageid": 41367,
+ "ns": 860,
+ "title": "Item:Q8411",
+ "lastrevid": 307477,
+ "modified": "2026-12-27T08:00:44Z",
+ "type": "item",
+ "id": "Q8411",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Kiritsubo Emperor"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "fictional character from The Tale of Genji"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8411$32E5E708-8144-48B2-B86B-2FD65AC81FFD",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "b7797be436c377f405743e71da2a0ba730f5bda2",
+     "datavalue": {
+      "value": "Q11112640",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8411$14E81C12-8104-404B-A1F1-63251C510CDB",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "e1963f882ed4ab0d893d5e48c13dfa24bbdfc0d3",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1793,
+       "id": "Q1793"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8411$36A3B34A-4AD7-45EC-909B-100DBBF14FA2",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "0489926efc95fd70f76aab22b845be929cc3b5d6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8412,
+       "id": "Q8412"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8411$9EF68C6A-B4A8-4AD3-8334-F5703A82435F",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

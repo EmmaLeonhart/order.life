@@ -2,8 +2,8 @@
  "pageid": 30196,
  "ns": 860,
  "title": "Item:Q1465",
- "lastrevid": 281450,
- "modified": "2026-12-15T13:05:03Z",
+ "lastrevid": 307554,
+ "modified": "2026-12-27T08:11:43Z",
  "type": "item",
  "id": "Q1465",
  "labels": {
@@ -1470,6 +1470,170 @@
     },
     "type": "statement",
     "id": "Q1465$DFD07D24-1F13-40E1-9098-4720BE5E93CA",
+    "rank": "normal"
+   }
+  ],
+  "P25": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "620a282ee13d3bd21f2be6ace3b7655393d768a6",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8374,
+       "id": "Q8374"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q1465$E7096D97-3676-49BC-9AB0-49BB3A1B10CF",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P25",
+     "hash": "4cb1fbd02972e0c0448f055433835f6d24e564a1",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8375,
+       "id": "Q8375"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q1465$0419D66F-E14D-4AC4-9EA8-FF12C87019A5",
+    "rank": "normal"
+   }
+  ],
+  "P22": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "85618831a715f9144f7609afc65ce997622b2223",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8373,
+       "id": "Q8373"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q1465$C4F8A741-88B4-471D-9027-73559241C60C",
+    "rank": "normal"
+   },
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P22",
+     "hash": "cb50385062d709aca51fd087529316efaf0d7031",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8381,
+       "id": "Q8381"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "qualifiers": {
+     "P5102": [
+      {
+       "snaktype": "value",
+       "property": "P5102",
+       "hash": "0b48ef066ffb4a3c3d74a1372db93b635e39df47",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 8370,
+         "id": "Q8370"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     ]
+    },
+    "qualifiers-order": [
+     "P5102"
+    ],
+    "id": "Q1465$E07DECD2-DD57-4545-8F7B-9A5DE1CAFF3C",
     "rank": "normal"
    }
   ]

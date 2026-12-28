@@ -1,0 +1,67 @@
+{
+ "pageid": 41410,
+ "ns": 860,
+ "title": "Item:Q8454",
+ "lastrevid": 307575,
+ "modified": "2026-12-27T08:14:39Z",
+ "type": "item",
+ "id": "Q8454",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Ali ibn Muhammad ibn Arabi"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Ibn Arabi"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8454$B8445D2A-8B91-4271-97BE-F22A9BA11EFA",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "1694ab4c61c79ef14b5ca269405b85fc045ec394",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 1753,
+       "id": "Q1753"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8454$050C7F77-F4A3-4B6E-B480-38F4B708650E",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}

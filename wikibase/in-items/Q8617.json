@@ -1,0 +1,153 @@
+{
+ "pageid": 41573,
+ "ns": 860,
+ "title": "Item:Q8617",
+ "lastrevid": 308324,
+ "modified": "2026-12-27T09:50:16Z",
+ "type": "item",
+ "id": "Q8617",
+ "labels": {
+  "en": {
+   "language": "en",
+   "value": "Vladimir Spiridonovich Putin"
+  }
+ },
+ "descriptions": {
+  "en": {
+   "language": "en",
+   "value": "father of Vladimir Putin (1911-1999)"
+  }
+ },
+ "aliases": {},
+ "claims": {
+  "P31": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P31",
+     "hash": "2d2049fb874332f576cc1cad7ada380db0d80993",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 3535,
+       "id": "Q3535"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8617$8CEF663D-A81B-4B82-87BE-F272BA417631",
+    "rank": "normal"
+   }
+  ],
+  "P1": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P1",
+     "hash": "ecac837dd96f1f2daef2869fbb6ceace4f6ee0f0",
+     "datavalue": {
+      "value": "Q19300851",
+      "type": "string"
+     },
+     "datatype": "external-id"
+    },
+    "type": "statement",
+    "id": "Q8617$E9AB9899-C7FA-4EDC-AB64-53E10C86B723",
+    "rank": "normal"
+   }
+  ],
+  "P569": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P569",
+     "hash": "768dd61145c482325f04b558afb1b2e37a9e64a5",
+     "datavalue": {
+      "value": {
+       "time": "+1911-02-23T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8617$B64FD5E5-0D17-4621-A5F1-8A3D8BF2C21D",
+    "rank": "normal"
+   }
+  ],
+  "P570": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P570",
+     "hash": "3438a908f2f862e8b798c016a95c6589afa79f37",
+     "datavalue": {
+      "value": {
+       "time": "+1999-08-02T00:00:00Z",
+       "timezone": 0,
+       "before": 0,
+       "after": 0,
+       "precision": 11,
+       "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+      },
+      "type": "time"
+     },
+     "datatype": "time"
+    },
+    "type": "statement",
+    "id": "Q8617$93E8FC26-21AE-4B05-B890-19DD55E20091",
+    "rank": "normal"
+   }
+  ],
+  "P40": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P40",
+     "hash": "7ef7f9322fe346885d4113f6be56e3986283098c",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2537,
+       "id": "Q2537"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8617$3C1CF5F8-A75E-4CF2-AB2F-40D4A4872710",
+    "rank": "normal"
+   }
+  ],
+  "P26": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P26",
+     "hash": "4d751ac9ce1f6ac0abd8c221fe265defdda27ef4",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 8618,
+       "id": "Q8618"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q8617$7637D629-508E-4D04-A955-3DA7DB75D5CF",
+    "rank": "normal"
+   }
+  ]
+ },
+ "sitelinks": {}
+}
