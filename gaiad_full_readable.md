@@ -53645,7 +53645,7 @@ From them, new stars, the thousands, side by side;
 The two spirals lose their shapes; and, slow, worn,
 
 Settle in one round cloud of old light; called
-{{c|10|Milkomeda}}, by those who chart it; and
+Milkomeda, by those who chart it; and
 This book will use their name for it; enthralled,
 The two are one; the meeting is at hand.
 
