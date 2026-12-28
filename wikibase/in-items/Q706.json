@@ -2,8 +2,8 @@
  "pageid": 29437,
  "ns": 860,
  "title": "Item:Q706",
- "lastrevid": 303635,
- "modified": "2026-12-25T09:03:12Z",
+ "lastrevid": 308474,
+ "modified": "2026-12-28T01:21:21Z",
  "type": "item",
  "id": "Q706",
  "labels": {
@@ -343,6 +343,27 @@
       ]
      }
     ]
+   }
+  ],
+  "P89": [
+   {
+    "mainsnak": {
+     "snaktype": "value",
+     "property": "P89",
+     "hash": "592acbff04dfe4cc93cb25268fcc1e6922833715",
+     "datavalue": {
+      "value": {
+       "entity-type": "item",
+       "numeric-id": 2919,
+       "id": "Q2919"
+      },
+      "type": "wikibase-entityid"
+     },
+     "datatype": "wikibase-item"
+    },
+    "type": "statement",
+    "id": "Q706$365B0469-B9AF-42D4-9A7B-8AA22621E42B",
+    "rank": "normal"
    }
   ]
  },
