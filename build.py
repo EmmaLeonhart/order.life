@@ -2750,8 +2750,8 @@ def build_site():
             characters_dir.mkdir(parents=True, exist_ok=True)
             portraits = load_portraits()
 
-            # Renamed characters: the old address leads to the new one. Milkdromeda is Milkomeda (Emma, 2026-12-27).
-            for old, new in {"milkdromeda": "milkomeda"}.items():
+            # Renamed characters: the old address leads to the new one. Milkomeda is Milkomeda (Emma, 2026-12-27).
+            for old, new in {"milkomeda": "milkomeda"}.items():
                 (characters_dir / old).mkdir(parents=True, exist_ok=True)
                 (characters_dir / old / "index.html").write_text(cal_redirect(f"{base}/gaiad/characters/{new}/"), encoding="utf-8")
 

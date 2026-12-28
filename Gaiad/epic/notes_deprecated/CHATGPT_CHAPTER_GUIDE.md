@@ -64,7 +64,7 @@ The opening chapter of the Gaiad epic establishes the cosmological framework thr
 ### Galactic Evolution
 - **Aster's Form**: Represents the Milky Way galaxy
 - **Andromeda's Approach**: The approaching Andromeda galaxy
-- **Future Merger**: "Milkdromeda" - predicted galactic collision in ~4.5 billion years
+- **Future Merger**: "Milkomeda" - predicted galactic collision in ~4.5 billion years
 
 ## Literary Devices
 
@@ -124,7 +124,7 @@ This chapter serves as both invocation and cosmic introduction, establishing the
 
 ## Astronomical References
 - **Sagittarius**: Direction toward galactic center where Aster resides
-- **Milkdromeda**: Future galactic merger as ultimate cosmic reunion
+- **Milkomeda**: Future galactic merger as ultimate cosmic reunion
 - **Omega Point**: Teilhardian concept of universal convergence and unity
 
 ## Literary Structure
@@ -1135,7 +1135,7 @@ This chapter depicts the transition from the Moon to Earth, introducing the Moon
 
 ## Foreshadowing Elements
 - **Future Return**: Promise of eventual return to claim immortality
-- **Milkdromeda**: Reference to ultimate galactic merger
+- **Milkomeda**: Reference to ultimate galactic merger
 - **Eternal Journey**: Immortal life enabling participation in cosmic events
 - **Nation Building**: Luca's expansion setting stage for human civilization
 

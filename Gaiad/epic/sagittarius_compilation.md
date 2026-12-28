@@ -37,7 +37,7 @@ From threads that snapped, a cosmic scene we view.
 And so, each day, we gaze up to the sky,
 At {{c|Sagittarius}} and the {{c|Princess}}
 We hope their union, once again, draws nigh,
-When {{c|Milkdromeda}} forms from love endless
+When {{c|Milkomeda}} forms from love endless
 
 The {{c|Omega}} point, all will unify,
 As {{c|Aster}} and {{c|Andromeda}} break free.
@@ -76,7 +76,7 @@ Uniting red and blue, a bond to weave.
 And so, each day, we gaze up to the sky,
 At {{c|Sagittarius}} and the {{c|Princess}}
 We hope their union, once again, draws nigh,
-When {{c|Milkdromeda}} forms from love endless
+When {{c|Milkomeda}} forms from love endless
 
 The threads we see above, they are our own,
 Our destinies in red, in green, in blue,
@@ -1351,7 +1351,7 @@ One day your children's chains of time will end."
 And in that distant, ever-reaching sight,
 {{c|Omega}} Point where galaxies shall entwine—
 {{c|Aster}} and {{c|Andromeda}} will unite,
-To form {{c|Milkdromeda}}, a cosmic sign.
+To form {{c|Milkomeda}}, a cosmic sign.
 
 As moonset came, young {{c|Luca}} turned away
 To swampy homes, her nation to expand;
