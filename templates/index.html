@@ -62,6 +62,35 @@
   {% endif %}
   </article>
 
+  {# The Week of Milkomeda (Emma, 2026-12-27): a long year has a 53rd week, days 365 to 371, with no chapter of its own. The homepage
+     explains it instead of standing empty; the script below shows it on those days and picks out the day's feast. #}
+  <article class="chapter-content daily-meditation" id="milkomeda-week"{% if gaian_today.month != 14 %} hidden{% endif %}>
+    <div class="chapter-header">
+      <p class="daily-meditation-label" id="milkomeda-day">The days outside the months</p>
+      <h1>The Week of Milkomeda</h1>
+    </div>
+    <p style="margin-bottom: 1.2em;">The year has thirteen months of twenty-eight days, 364 in all, and the Gaiad has a chapter for each of them. Every five or six years
+      it needs one week more to keep step with the sun. That week belongs to no month and has no chapter.</p>
+    <p style="margin-bottom: 1.2em;">It is the last day of the year made long. On that day, in <a href="{{ base }}/gaiad/364/">Chapter 364</a>, Aster and Andromeda meet:
+      two galaxies fall together and become one, Milkomeda. In a long year the feast of their meeting lasts through this week, until
+      <a href="{{ base }}/gaiad/001/">Aster Day</a>, when the yarn is spun again from the beginning. The last day of the old year, the seven
+      days and the first day of the new one are the nine-day feast.</p>
+    <p style="margin-bottom: 1.2em;">The calendar also calls these days <a href="{{ base }}/calendar/14/">Horus</a>. The Egyptians kept five days outside their months,
+      one for the birth of each child of the sky, and they are kept here too, in the same order:</p>
+    <ul id="milkomeda-feasts" style="list-style: none; padding-left: 0;">
+      {% for day, feast in [
+        ('Monday', 'the birth of Osiris'), ('Tuesday', 'the birth of Horus'), ('Wednesday', 'the birth of Set'),
+        ('Thursday', 'the birth of Isis'), ('Friday', 'the birth of Nephthys, and the Sabbath'), ('Saturday', 'the Sabbath'),
+        ('Sunday', "New Year's Eve")] %}
+      <li data-day="{{ loop.index }}"{% if gaian_today.month == 14 and gaian_today.day == loop.index %} style="font-weight: bold;"{% endif %}><a href="{{ base }}/calendar/14/{{ '%02d' % loop.index }}/">{{ day }}</a>: {{ feast }}</li>
+      {% endfor %}
+    </ul>
+    <div class="chapter-nav">
+      <a href="{{ base }}/gaiad/364/">← Chapter 364</a>
+      <a href="{{ base }}/gaiad/001/">Chapter 1 →</a>
+    </div>
+  </article>
+
   <nav class="epic-quick-links">
     <a class="epic-quick-link" href="{{ base }}/gaiad/">{{ t.nav.scripture }}</a>
     <a class="epic-quick-link" href="{{ base }}/calendar/">{{ t.nav.calendar }}</a>
@@ -76,7 +105,8 @@
 // Today's reading, chosen in the browser. The page was built on whatever day GitHub ran the build, and
 // GitHub runs the midnight rebuild hours late, so the build's chapter is only the fallback: when the
 // visitor's date (visitorToday in gaian-calendar.js) has moved on, the day's chapter is fetched from its
-// own page, /gaiad/NNN/, and put in its place. A Horus day has no chapter, so the reading is hidden.
+// own page, /gaiad/NNN/, and put in its place. A day of the
+// Week of Milkomeda (Horus) has no chapter, so the reading is hidden and the page about the week is shown.
 (function () {
   var BASE = {{ base | tojson }};
   var T = {
@@ -145,11 +175,20 @@
     if (!art || typeof visitorToday !== 'function') return;
     var g = gregorianToGaian(visitorToday());
     var ch = g.month <= 13 ? dayOfYear(g.month, g.day) : 0;
+    var week = document.getElementById('milkomeda-week');
+    if (week) {
+      week.hidden = !!ch;
+      if (!ch) {
+        document.getElementById('milkomeda-day').textContent = 'Day ' + g.day + ' of 7';
+        var feasts = week.querySelectorAll('#milkomeda-feasts li');
+        for (var i = 0; i < feasts.length; i++) feasts[i].style.fontWeight = i + 1 === g.day ? 'bold' : '';
+      }
+    }
     if (ch === parseInt(art.dataset.chapter, 10)) return;  // the build's day is still today
     if (!ch) {                                              // a Horus day: no chapter to read
       art.hidden = true;
       art.dataset.chapter = '0';
-      document.title = T.gaiad + ' — ' + T.kanji;
+      document.title = 'The Week of Milkomeda — ' + T.kanji;
       return;
     }
     fetch(BASE + '/gaiad/' + pad(ch, 3) + '/')
