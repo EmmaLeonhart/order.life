@@ -99,7 +99,7 @@ function gaianToGreg(gy, gm, gd) {
 }
 
 function initPicker() {
-  const today = gregorianToGaian(pacificToday());
+  const today = gregorianToGaian(visitorToday());
   pickerMonth = today.month;
   pickerYear = today.year;
   pickerSelectedDay = today.day;
@@ -167,7 +167,7 @@ function renderPicker() {
   const grid = document.getElementById('pickerDays');
   grid.innerHTML = '';
 
-  const today = gregorianToGaian(pacificToday());
+  const today = gregorianToGaian(visitorToday());
 
   renderPickerMonthSelector();
 

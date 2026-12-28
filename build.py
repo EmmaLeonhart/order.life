@@ -672,7 +672,7 @@ SITE_TIME_ZONE = "Etc/GMT+7"   # UTC-7: British Columbia time all year, not Cali
 def site_today():
     """The site's day: the date in BC time, not the build runner's UTC. Pages built from it are only
     the no-JS fallback, since GitHub runs the midnight rebuild hours late; the browser works out today
-    itself (pacificToday in static/js/gaian-calendar.js)."""
+    itself (visitorToday in static/js/gaian-calendar.js)."""
     return datetime.datetime.now(ZoneInfo(SITE_TIME_ZONE)).date()
 
 

@@ -22,27 +22,12 @@ const GAIAN_MONTHS = [
 ];
 
 /**
- * Today in the site's time zone. order.life's day is British Columbia time, UTC-7 all year, whoever is
- * visiting and whenever GitHub got round to rebuilding the site: the day turns at midnight in BC, not in
- * California (UTC-8 in winter). Etc/GMT+7 is UTC-7; it is used rather than America/Vancouver because older
- * browsers still think Vancouver changes its clocks.
- * Returns a local Date at midnight carrying the BC year, month and day, so the local-date
- * arithmetic below (getDay, getISOWeekInfo) works on it unchanged. Without Intl time zones it falls
- * back to the visitor's own date.
+ * Today by the visitor's own clock (Emma, 2026-12-27): the day turns at midnight wherever they are,
+ * whenever GitHub got round to rebuilding the site. Returns a local Date at midnight.
  */
-const SITE_TIME_ZONE = 'Etc/GMT+7';
-
-function pacificToday(now) {
+function visitorToday(now) {
   now = now || new Date();
-  try {
-    const parts = new Intl.DateTimeFormat('en-US', {
-      timeZone: SITE_TIME_ZONE, year: 'numeric', month: 'numeric', day: 'numeric',
-    }).formatToParts(now);
-    const get = type => parseInt(parts.find(p => p.type === type).value, 10);
-    return new Date(get('year'), get('month') - 1, get('day'));
-  } catch (e) {
-    return new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  }
+  return new Date(now.getFullYear(), now.getMonth(), now.getDate());
 }
 
 function getISODayOfWeek(date) {
@@ -85,7 +70,7 @@ function dayOfYear(monthNum, dayInMonth) {
  * Expects data attributes for localized month names on the element.
  */
 function updateLiveGaianDate() {
-  const now = pacificToday();
+  const now = visitorToday();
   const today = gregorianToGaian(now);
   const els = document.querySelectorAll('.gaian-date-live');
   els.forEach(el => {

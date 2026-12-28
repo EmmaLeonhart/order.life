@@ -205,9 +205,9 @@
 
 <script>
 // Recalculate the "today" highlight in the browser: the build's day can be hours stale (GitHub runs
-// the midnight rebuild late), and the site's day is BC time (pacificToday in gaian-calendar.js).
+// the midnight rebuild late), and the day is the visitor's own (visitorToday in gaian-calendar.js).
 (function() {
-  var g = gregorianToGaian(pacificToday());
+  var g = gregorianToGaian(visitorToday());
   var chapter = (g.month <= 13) ? dayOfYear(g.month, g.day) : null;
   if (!chapter) {
     // a Horus day has no chapter: clear a highlight the build left behind
