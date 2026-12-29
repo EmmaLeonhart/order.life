@@ -2922,6 +2922,12 @@ def build_site():
     # Built locally from docs/artifact.md with pandoc + Typst (CI has no CJK fonts), so the PDF itself is committed.
     shutil.copy(SCRIPT_DIR / "docs" / "artifact.pdf", SITE_TMP_DIR / "artifact.pdf")
 
+    # order.life/genealogy.pdf: "The Ancestry of Emma Leonhart", the genealogy book.
+    # Emma, 2026-12-29: the address has to exist so the book is citable, even while the
+    # text is in preparation - "IT can initially make just a tiny thing there so that it
+    # is a citable address basically." The PDF is committed, like artifact.pdf.
+    shutil.copy(SCRIPT_DIR / "docs" / "genealogy.pdf", SITE_TMP_DIR / "genealogy.pdf")
+
     # Swap temp build into place
     if SITE_DIR.exists():
         shutil.rmtree(SITE_DIR, ignore_errors=True)
