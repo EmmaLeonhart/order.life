@@ -42,9 +42,14 @@ SENTINEL = "-"
 # column held the legacy GEDCOMs' "REFN Qn TYPE order.life", i.e. OLD Wikibase numbers, and @S@ people were joined on
 # them. Now: wiki_order_life holds in: numbers of the new wiki only (filled from its own creation records); the old
 # numbers sit in old_wikibase as old:Qn and join nothing; wikidata holds wd:Qn.
-COLUMNS = ["uuid", "redirect", "wiki_order_life", "familysearch", "geni", "wikidata",
+COLUMNS = ["uuid", "redirect", "wiki_order_life", "familysearch", "geni", "wikidata", "findagrave",
            "gaiad_legacy_number", "gaiad_verse_uid", "emma_ancestry", "old_wikibase", "other"]
 JOIN_COLUMNS = ("familysearch", "geni", "wikidata")   # what an @S@ may be joined on; never wiki_order_life or old_wikibase
+# findagrave (added 2026-12-30): the Find a Grave memorial id, another external authority beside wikidata. It is NOT a
+# JOIN_COLUMN and must not become one: Find a Grave is user-generated, so it is an id we record on an individual we
+# have already resolved, never evidence that two records are the same individual. No source table fills it; it is
+# written by hand or by the Find a Grave sweep and CARRIED FORWARD here, the way the UUIDs are.
+CARRY_COLUMNS = ("findagrave",)
 
 FS_RE = re.compile(r"[0-9A-Z]{4}-[0-9A-Z]{3,4}")
 GENI_RE = re.compile(r"6\d{15,18}")
@@ -85,6 +90,7 @@ for r in csv.DictReader(open(LEGACY, encoding="utf-8"), delimiter="\t"):
 # are stable identifiers). 5,807 of those joins had been made only through an old-Wikibase Q; they are kept
 # as made, by the @S@ id, and no new join is ever made through an old Q.
 old, carried, s_row = {}, [], {}
+kept_vals = {}   # legacy number -> the CARRY_COLUMNS values the existing file holds, which no source table can refill
 if OUT.exists():
     for r in csv.DictReader(open(OUT, encoding="utf-8"), delimiter="\t"):
         if not r["gaiad_legacy_number"]:
@@ -92,6 +98,7 @@ if OUT.exists():
         for n in r["gaiad_legacy_number"].split("|"):
             if n:
                 old[n] = r["uuid"]
+                kept_vals[n] = {c: (r.get(c) or "") for c in CARRY_COLUMNS}
                 for s in filter(None, r.get("emma_ancestry", "").split("|")):
                     s_row[s] = n
 carried_s = {s for r in carried for s in filter(None, r.get("emma_ancestry", "").split("|"))}
@@ -197,6 +204,14 @@ if ITEMS.exists():
 uid = {n: old.get(n) or str(uuid.uuid4()) for n in rows}
 report["new UUIDs"] = sum(1 for n in rows if n not in old)
 
+# ---- CARRY_COLUMNS: kept from the existing file the same way, since no source table can refill them ----
+for n in rows:
+    for c in CARRY_COLUMNS:
+        v = kept_vals.get(n, {}).get(c, "")
+        if v:
+            rows[n][c].update(filter(None, v.split("|")))
+report["findagrave ids carried forward"] = sum(1 for n in rows if rows[n].get("findagrave"))
+
 redirect = {}
 for r in _merges:
     if r["action"] == "into" and r["legacy_number"] in uid and r["target"] in uid:
@@ -237,7 +252,8 @@ with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
         for c, v in keys:
             cols[c].add(v)
         w.writerow([str(uuid.uuid4()), SENTINEL, ""] + [join(cols[c]) for c in ("familysearch", "geni", "wikidata")]
-                   + ["", "", S, join(cols["old_wikibase"]), ""])
+                   + ["", "", "", S, join(cols["old_wikibase"]), ""])
+        #            ^ findagrave: this row is written positionally, so a column added to COLUMNS needs a slot here too.
 report["rows new since the legacy freeze, kept"] = len(carried)
 report["@S@ rows of their own, new this run"] = len(own)
 print(f"{len(rows)} individuals -> {OUT.relative_to(ROOT)}")
