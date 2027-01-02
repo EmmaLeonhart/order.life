@@ -15,6 +15,7 @@ been keyed on whatever external id it happened to carry.
 
     python authority/mint_missing.py <table.tsv> [more.tsv ...]        what it would add
     python authority/mint_missing.py <table.tsv> --write               append the rows
+    python authority/mint_missing.py <table.tsv> --fill [--write]      fill an id a matched row lacks
 
 An input table is a TSV with any of the columns `wikidata`, `familysearch`, `geni` (also accepted: `qid`
 for wikidata, `fs_id` for familysearch, `geni_id` for geni). A row matching an existing person on ANY of
@@ -25,12 +26,15 @@ a UUID is one per individual and never reissued. Rows are appended, never rewrit
 Stdlib only.
 """
 import csv
+import gzip
 import sys
 import uuid
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 INDIVIDUALS = HERE / "individuals.tsv"
+#: The other half of the same system: 2,488,182 record keys, each mapped to the UUID of the person.
+TREE = HERE / "tree-individuals.tsv.gz"
 JOIN = ("wikidata", "familysearch", "geni")
 ALIASES = {"qid": "wikidata", "fs_id": "familysearch", "geni_id": "geni", "geni_ids": "geni",
            "familysearch_id": "familysearch", "wikidata_qid": "wikidata"}
@@ -42,7 +46,14 @@ def read_columns() -> list[str]:
 
 
 def index() -> dict[str, dict[str, str]]:
-    """`{column: {id: uuid}}` over every id the file already holds."""
+    """`{column: {id: uuid}}` over every id ALREADY KNOWN -- in `individuals.tsv` and in the tree table.
+
+    ⛔ Both halves, always. On 2027-01-01 this read `individuals.tsv` alone and minted 1,980 UUIDs; 1,095
+    of those people already had one in `tree-individuals.tsv.gz`, put there by the generator that no longer
+    exists, so they briefly had two. A UUID is one per individual and permanent, so a second one is a
+    defect, and it had to be repaired with `redirect_duplicate_uuids.py`. The tree table is keyed by record
+    -- a Geni id, or `FS<id without the dash>` -- so a FamilySearch id is looked up in both forms.
+    """
     out: dict[str, dict[str, str]] = {c: {} for c in JOIN}
     with INDIVIDUALS.open(encoding="utf-8") as fh:
         for row in csv.DictReader(fh, delimiter="\t"):
@@ -51,6 +62,16 @@ def index() -> dict[str, dict[str, str]]:
                     one = one.strip()
                     if one:
                         out[c].setdefault(one, row["uuid"])
+    if TREE.exists():
+        with gzip.open(TREE, "rt", encoding="utf-8") as fh:
+            next(fh, None)
+            for line in fh:
+                p = line.rstrip("\n").split("\t")
+                if len(p) >= 3 and p[0] and p[2]:
+                    if p[0].startswith("FS"):
+                        out["familysearch"].setdefault(p[1] or p[0][2:], p[2])
+                    else:
+                        out["geni"].setdefault(p[0], p[2])
     return out
 
 
@@ -70,9 +91,58 @@ def wanted(paths: list[Path]) -> list[dict[str, str]]:
     return rows
 
 
+def fill(paths: list[Path], write: bool) -> int:
+    """Add an id a row is missing, to the row that already holds the person.
+
+    A UUID names a PERSON, and a person's row should carry every id their records are keyed by, or the
+    UUID reaches only some of those records. The 1,980 rows minted on 2027-01-01 carried a Wikidata and a
+    FamilySearch id, so `tree-individuals.tsv.gz` could map only the FamilySearch-side record to them and
+    the genealogy pick kept falling back to external ids for the Geni-side one.
+
+    An id already present is never changed: this only fills an empty column, and only on a row found by
+    one of the person's other ids.
+    """
+    columns = read_columns()
+    idx = index()
+    rows: list[dict[str, str]] = []
+    with INDIVIDUALS.open(encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh, delimiter="\t"))
+    by_uuid = {r["uuid"]: r for r in rows}
+    filled, clashed = 0, 0
+    for r in wanted(paths):
+        hit = next((idx[c][r[c]] for c in JOIN if r.get(c) and r[c] in idx[c]), None)
+        if not hit or hit not in by_uuid:
+            continue
+        row = by_uuid[hit]
+        for c in JOIN:
+            v = r.get(c)
+            if not v:
+                continue
+            if not (row.get(c) or "").strip():
+                row[c] = v
+                idx[c][v] = hit
+                filled += 1
+            elif v not in [x.strip() for x in (row[c] or "").split("|")]:
+                clashed += 1   # the row already names a different id in that column: left alone
+    print(f"  ids filled in: {filled:,}")
+    print(f"  left alone because the row already names another id there: {clashed:,}")
+    if not write:
+        print("\n  (dry run: pass --write to save them)")
+        return 0
+    with INDIVIDUALS.open("w", encoding="utf-8", newline="\n") as fh:
+        w = csv.writer(fh, delimiter="\t", lineterminator="\n")
+        w.writerow(columns)
+        for r in rows:
+            w.writerow([r.get(c, "") or "" for c in columns])
+    print(f"  rewritten: {INDIVIDUALS.name} ({len(rows):,} rows)")
+    return 0
+
+
 def main() -> int:
-    args = [a for a in sys.argv[1:] if a != "--write"]
+    args = [a for a in sys.argv[1:] if a not in ("--write", "--fill")]
     write = "--write" in sys.argv[1:]
+    if "--fill" in sys.argv[1:]:
+        return fill([Path(a) for a in args], write)
     if not args:
         print(__doc__.strip().splitlines()[0])
         return 2

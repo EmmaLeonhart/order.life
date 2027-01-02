@@ -8438,3 +8438,31 @@ an hour ago carry each person's Wikidata and FamilySearch ids, so their UUID nam
 record only. Most of those people's record in the synoptic tree is Geni-keyed, so the UUID does not reach
 it. Writing each one's Geni id into their authority row -- it is in `genealogy/reports/derived-family.csv`,
 joined on the Q -- is what would finish it.
+
+## 2027-01-01 18:21 BCST — the minting gave 1,095 people a second UUID; repaired, and the cause fixed
+
+⛔ **My error, an hour old.** `mint_missing.py` matched against `individuals.tsv` alone. The other half of
+the same system, `tree-individuals.tsv.gz`, already held a UUID for 1,095 of those people -- put there by
+the generator that no longer exists -- so tonight's minting gave them a second one. A UUID is one per
+individual and permanent, so that is a defect and not a variation.
+
+**The repair**, `authority/redirect_duplicate_uuids.py` (new): the file's own `redirect` column, used as
+`gaiad_legacy_merges.tsv` uses it. The older UUID wins, because 2,488,182 tree rows are keyed on it and
+nothing at all is keyed on tonight's.
+
+    redirects written                                           1,073
+    left alone, pointing at MORE THAN ONE tree UUID                22   authority/uuid-clash-ambiguous.tsv
+    clashing rows OUTSIDE tonight's list, reported not changed    887
+
+The 22 are the tree holding several UUIDs for one person: a merge decision, not a repair to guess at.
+**The 887 are pre-existing and are not mine to rewrite** -- rows of hers whose records point at a different
+UUID in the tree table. They are reported here and left exactly as they were.
+
+**The cause**, fixed so it cannot recur: `index()` now reads both halves, looking a FamilySearch id up in
+both the dashed and the `FS`-prefixed form. Re-run against the same 1,999 entry points it now reports
+**0 to mint** -- every one of them resolves to a UUID that already existed somewhere in the system. Had it
+read both an hour ago it would have minted about 900, and nobody would have had two.
+
+Also this tick: `mint_missing.py --fill` adds an id a matched row was missing (1,086 Geni ids written onto
+entry-point rows, 1 left alone where the row already named a different id), so a person's UUID reaches
+every record of them rather than only the FamilySearch-side one.
