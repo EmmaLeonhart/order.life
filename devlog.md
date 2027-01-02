@@ -8391,3 +8391,31 @@ of first appearance, strictly from the text, no links (4,786 individuals; false 
 said); then her ancestry from her family tree (`Gaiad/ancestry/second_attempt.ged`, the RootsMagic conversion of her
 FamilySearch tree: 53,984 people, 26,547 families), her record resolved as I2. 15.6 MB; no dangling pointers. One file:
 the zips package the same file. The old exporter (`export_gedcom7.py`, the wikibase base) is no longer called.
+
+## 2027-01-01 18:10 BCST — 1,980 UUIDs minted: the genealogy entry points enter the authority system
+
+Emma, 2027-01-01: "Everything needs to be keyed to uuids bitch doesn't the llm wiki say that". It does, and
+the section is two days old — `inochi-no-michikyo/wiki/glossary.md`, *the authority control system*:
+"Our UUIDs are the primary key, and everything is keyed off of it", and nothing "should never touch an item
+except while using the UUID of it". It even carries a heading for the failure: *What sessions have got
+wrong* — keying work on Wikidata item numbers, then on Geni and FamilySearch ids.
+
+Measured first: of the genealogy pipeline's 1,999 rebuilt entry points, **19 had a UUID. Of the 477 that
+pass her FamilySearch gate, 2.** Matching on all three join ids rather than Wikidata alone added none.
+
+`authority/mint_missing.py` (new) is the step that was missing. `build_individuals.py` mints for the people
+its own sources name and for nobody else, so a roster built anywhere else had no way in. The new script
+gives a UUID to anyone in a list who has none, matching on any of `wikidata`, `familysearch` and `geni`
+first so that nobody gets a second one — a UUID is one per individual and is never reissued. Rows are
+appended, and the builder carries them forward as "rows new since the legacy freeze, kept".
+
+    individuals.tsv   91,674 -> 93,654 individuals
+
+Her rule is that they are given out freely: "They should be assigned relatively liberally", and a person who
+turns up without one is given one "instead of being worked on by a Geni, FamilySearch or Wikidata number".
+
+**Reported rather than passed over: `authority/tree-individuals.tsv.gz` has no generator in either repo.**
+It holds 2,484,435 record-to-UUID keys and nothing in `order.life/` or `genealogy/` can rebuild it, so
+tonight's 1,980 UUIDs do not yet reach the tree records of those people: the genealogy picker resolves 1
+entry point by UUID and still falls back to external ids for the rest. Writing that resolver is what would
+finish the keying.
