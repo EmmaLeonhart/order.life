@@ -8466,3 +8466,30 @@ read both an hour ago it would have minted about 900, and nobody would have had 
 Also this tick: `mint_missing.py --fill` adds an id a matched row was missing (1,086 Geni ids written onto
 entry-point rows, 1 left alone where the row already named a different id), so a person's UUID reaches
 every record of them rather than only the FamilySearch-side one.
+
+## 2027-01-02 00:37 BCST — Wikibase of 2027-01-02: 8,656 items, and the GEDCOM built from it
+
+The midnight cron. `python scripts/download_in_items.py --refresh`: **8,656 written, 0 failed**. One item
+actually changed, `Q1224` Methuselah, which is tonight's generation-138 edit on the wiki.
+
+`wiki-scripts/wikibase_gedcom.py` rebuilt the authoritative GEDCOM: **103,932 people** (4,726 from the
+Wikibase), 43,701 families, 49,315 descending from Aster. Joins: 85,049 people added from
+`emma-ancestry.ged`, 14,157 from `adam-descendants.ged`, 3,569 in both trees, 265 written twice and joined,
+420 already on the Wikibase, 228 above Adam and Eve and left out, 134 children given a second couple of
+parents.
+
+**Two people stopped being written as "Living", because the calendar rolled over.** The masking line is
+`wiki-scripts/wikibase_gedcom.py:266`: someone is treated as possibly living if their estimated year is
+within 110 years of today. Yesterday that line was 1916; today it is 1917, so a person born `ABT 1916` is now
+presumed dead and their name, birth year and place are published. The built GEDCOM's masked count went 174 ->
+172, and one record in `wikibase/sources/adam-descendants.ged` changed from `1 NAME Living` to
+`Adon /bint Aphial/`, b. ABT 1916, Canaan, Israel. This repo is public, so it is recorded here rather than
+passed over: it is the rule working as written (§ 4 of that program's header), not a leak, and it will happen
+to a few more people every New Year.
+
+Two other things checked before committing rather than after: `authority/tree-individuals.tsv.gz` showed as
+modified but its 2,488,183 rows are byte-identical once unzipped -- only the gzip header's timestamp moved --
+so it is restored rather than committed. And `gaiad-keys.tsv` grew by 2 rows, the same two people.
+
+Still open, reported not fixed: **20 loops of ancestry over 349 people** (largest 244), none of them from the
+Wikibase, and **one Wikidata id carried by two people** in the keys table.
