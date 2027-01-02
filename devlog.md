@@ -8419,3 +8419,22 @@ It holds 2,484,435 record-to-UUID keys and nothing in `order.life/` or `genealog
 tonight's 1,980 UUIDs do not yet reach the tree records of those people: the genealogy picker resolves 1
 entry point by UUID and still falls back to external ids for the rest. Writing that resolver is what would
 finish the keying.
+
+## 2027-01-01 18:17 BCST — the tree table learns the new UUIDs; Emma's own record key was missing from it
+
+`authority/extend_tree_individuals.py` (new) adds the record keys that `individuals.tsv` implies and
+`tree-individuals.tsv.gz` does not hold. It does not rebuild the table: that file has no generator left in
+either repo, and rebuilding would reissue UUIDs, which are permanent ("The UUIDs are extremely persistent",
+Emma, 2026-12-30). Existing rows are streamed through byte for byte and the new keys appended.
+
+    tree-individuals.tsv.gz   2,484,435 -> 2,488,182 rows (3,747 keys added)
+
+**The first key it added was `FSPFR5LDS` — Emma's own FamilySearch record** (`PFR5-LDS`), which has an
+authority UUID (`7a09570f-…`) and had no row in the table that maps tree records to people.
+
+**What it does not yet fix, measured rather than assumed.** The genealogy pick still resolves only 1 entry
+point by UUID and 8 by a FamilySearch key. The reason is in the data, not the lookup: the 1,980 rows minted
+an hour ago carry each person's Wikidata and FamilySearch ids, so their UUID names the FamilySearch-side
+record only. Most of those people's record in the synoptic tree is Geni-keyed, so the UUID does not reach
+it. Writing each one's Geni id into their authority row -- it is in `genealogy/reports/derived-family.csv`,
+joined on the Q -- is what would finish it.
